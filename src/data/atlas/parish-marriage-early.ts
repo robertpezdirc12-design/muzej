@@ -1610,6 +1610,54 @@ export const PREDHODNIK_265_KORPUS = {
   leta: "1828–1839 + 1873 (12 let notranjosti!-13-koledarskih!) — P264-1838-+-P265-1839 = prvi-1839-v-notranjosti!-",
 } as const;
 
+/** P266-korpus: +3 blokov (h55/h67/h67); vitals 2097→2100; 01738 = 85→88; hiše 53→54; h55 PRVI 01738-blok (dvig 21 let!); h67 ×2 v istem dnevu! */
+export const PREDHODNIK_266_KORPUS = {
+  noviBloki: 3,
+  vpisi: 9,
+  vitalsTotal: 2100,
+  byBook01738: 88,
+  hise01738: 54,
+  dvigi: {
+    h55: "1860 → 1839 (21 let — PRVI-01738-blok!-knjige-4→5!-span-64→85!) — h55-je-bil-doslej-najpoznejša-hiša (1860–1924),-zdaj-sega-v-prvo-poročno-knjigo!",
+  },
+  brezDviga: {
+    h67: "×2 (št.-16-nevesta-Maria-15 + št.-19-ženin-Georg-28) — DRUGI-in-TRETJI-01738-blok (1838-P264 + 1839×2-P266);-firstYear-1838-ostaja,-knjige-4!-h67-DVAKRAT-V-ENEM-DNEVU!",
+  },
+  polniDvojni: ["h55×h67 (št. 16 — oba partnerja iz Gribelj!)"],
+  petKnjiznih: 26,
+  stiriknjiznih: 6,
+  leta: "1828–1839 + 1873 (12 let notranjosti!-13-koledarskih!) — P266-1839-=-drugi-1839-sken!",
+} as const;
+
+/** Bloki P266: 3 bloki — 1 POLNI DVOJNI (h55×h67) — h67 ×2 v istem dnevu — 1 nov 01738-blok (h55!). */
+export const PREDHODNIK_266_BLOKI = {
+  si: "★★★★★ 3 GRIBLJE BLOKI — 1 POLNI DVOJNI — h67-DVAKRAT-V-ISTEM-DNEVU: h55 (št.-16-6.-Feb-1839-ženin-Peter-[~Schimig]-21-l-GRIBLE-55-LEDIG × nevesta-Maria-[~Poshek]-15-l-GRIBLE-67-=-POLNI-DVOJNI!-PRVI-01738-blok-h55-dvig-21-let!-knjige-4→5!) + h67 (št.-16-nevesta-Maria-15 + št.-19-ženin-Georg-[~Poshed]-28-×-Maria-[~Skmajigh?]-19-BLED-23) — ★★★ h67-=-1838-P264-blok-+-2×1839-P266-blok-=-3-bloki-01738!-★-starši-ženina-št.-19-=-ISTI-kot-starši-neveste-št.-16-(Georg-[~Poshed]-×-Dorothea-[~Friz])-→-[X-OPEN-brat-in-sestra-iz-h67-poročena-istega-dneva?]",
+  en: "★★★★★ 3 GRIBLJE BLOCKS — 1 FULL DOUBLE — h67-TWICE-IN-ONE-DAY: h55 (No-16-Feb-6-1839-groom-Peter-[~Schimig]-21-GRIBLE-55 × bride-Maria-[~Poshek]-15-GRIBLE-67 = FULL-DOUBLE!-first-01738-block-of-h55-lift-21-y!) + h67 (No-16-bride-Maria-15 + No-19-groom-Georg-[~Poshed]-28 × Maria-[~Skmajigh?]-19-BLED-23) — ★★★ h67 = 1838 + 2×1839 = 3 blocks of 01738!-★-the-No-19-groom's-parents = THE-SAME-as-the-No-16-bride's-(Georg-[~Poshed]-×-Dorothea-[~Friz]) → [X-OPEN-siblings-married-same-day?]",
+} as const;
+
+/** Struktura P266: DRUGI MNOŽIČNI DAN ZAPORED (9 porok 6. februarja 1839!) + 6. februar se ponavlja (P259 1833 + P266 1839). */
+export const PREDHODNIK_266_STRUKTURA = {
+  stevilcenje: "št. 12–20 = VSI 6. Februar 1839 (9 porok v enem dnevu — DRUGI MNOŽIČNI DAN ZAPORED: P265 8×30.-jan + P266 9×6.-feb!) — nadaljevanje pastoralnega leta 1839 brez restarta!",
+  ponavljajociDatum: "6.-FEBRUAR-=-PONAVLJAJOČI-SE-POROČNI-DATUM: P259-13-parov-6.-2.-1833-+-P266-9-parov-6.-2.-1839 (6-let-razlike,-isti-dan!)",
+  praznina: "30. januar 1839 (P265) → 6. februar 1839 (P266) = 7 dni premora, nato-9-porok-na-en-dan (pustni-val!)",
+  foliacija: "Pag = 2·sken − 3 (s22 = 41/42) — serija-19/19-notranjosti (P259-10/10 + P260-3/3 + P261-1/1 + P262-1/1 + P263-1/1 + P264-1/1 + P265-1/1 + P266-1/1!) — ZAKLJUČENA! (s23-ostaja-rezerva 8c64fd37)",
+  urkunden: "št.-12-'Mit obrigkeitlicher Einwilligung … dto 9. Jänner 1839'-št.-13-'… dto 16. Jänner 1839'-št.-14-'Mit k.k.? gütlichen Einwilligung'-št.-16-'Mit k.k.? obrigkeitlicher Einwilligung'-št.-17/18-'laut Aufgebot'-št.-19-'Mit k.k. obrigkeitlicher … Einwilligung'-št.-20-'dto.'",
+  duhovniki: "TRI-roke-na-strani: [~Georg-Krafovig?]-Pfarrer (št.-12,-velik-zaključek)-+ [~Kempf/Krampf?] (št.-13–17)-+ [~Schem?] (št.-18–20)-X-OPEN-identifikacija!",
+  dokaz: "research/issue17/p266-work/ (s22-1:1-md5-e66f3d8a-534595B-2123×1500 + transcript.md — 30-izrezov!) — metoda-AGENT-VIZIJA-0-VLM-klicev",
+  korekcija: "KONSOLIDAT-p263-facts-s19s23.json-za-s21-je-NEPRAVILEN (hiše-h17/h35/h28/h15/h5–h9-in-avg.–sep.-datumi)-→-s21-je-bil-bran-na-NOVO-v-P265,-s22-v-P266; konsolidat-za-s22-prav-tako-ne-uporabljen!",
+} as const;
+
+/** Niti P266: SCHIMIG ×3 (P265 h29/h39 + P266 h55) + POSHED/POSHEK + FRIZ + JUREJEFZHIG + KRAL ×2. */
+export const PREDHODNIK_266_NITI = {
+  si: "★★★★ SCHIMIG/ŠIMIČ-×3-čez-dve-strani: P265-št.-4-ženin-Peter-h29-+-št.-5-nevesta-Barbara-h39-+-P266-št.-16-ženin-Peter-h55 → najmočnejša-gribeljska-družina-1839!-★-POSHED/POSHEK: št.-16-nevestin-oče-Georg-[~Poshed]-+-št.-19-ženin-Georg-[~Poshed] (ista-hiša-h67,-isti-starši!)-+-št.-16-nevesta-Maria-[~Poshek] → [X-OPEN: ena-družina-ali-dve-različni-pisavi?]-★-FRIZ/Dorothea-×2 (mati-neveste-št.-16-+-mati-ženina-št.-19)-★-JUREJEFZHIG-×1 (št.-17-nevesta-Katherina-h?-23-l — nadaljevanje-P263/P264/P265)-★-KRAL-×2 (št.-18-Johann-26-+-št.-20-Georg-18,-oba-Koplje-9!)-★-JALLIGH-×2 (št.-15-Georg-+-št.-18-nevestin-oče-Nicolaus)",
+  en: "★★★★ SCHIMIG-×3-across-two-pages: P265-No-4-groom-Peter-h29 + No-5-bride-Barbara-h39 + P266-No-16-groom-Peter-h55 → the-strongest-Griblje-family-of-1839!-★-POSHED/POSHEK + ★-FRIZ-×2 + ★-JUREJEFZHIG + ★-KRAL-×2-(both-Koplje-9!) + ★-JALLIGH-×2",
+} as const;
+
+/** Kraji P266: GRIBLE ×3 bloki (h55 + h67×2) + Krafing/Semel/Dragosche/Po?eml/Kranojig/Koplje/Bled (druge vasi!). */
+export const PREDHODNIK_266_KRAJI = {
+  si: "GRIBLE: h55 (št.-16-ženin) + h67 (št.-16-nevesta-+-št.-19-ženin) — 3-od-9-vpisov; DRUGE-VASI: Krafing-6/18 (št.-12),-Semel-24 (št.-13),-Dragosche-5 (št.-14),-Semel-22 + [~Po?eml]-2 (št.-15),-Kranojig-13 + [~Ohlud]-17 (št.-17),-Koplje-9 + Semel-15 (št.-18),-Bled-23 (št.-19),-Koplje-9 + Semel-16 (št.-20) — [X-OPEN: Ohlud/Po?eml-beri-še-enkrat!]",
+  en: "GRIBLE: h55 (No-16-groom) + h67 (No-16-bride + No-19-groom) — 3-of-9-entries; OTHER-VILLAGES: Krafing-6/18, Semel-24, Dragosche-5, Semel-22 + [~Po?eml]-2, Kranojig-13 + [~Ohlud]-17, Koplje-9 + Semel-15, Bled-23, Koplje-9 + Semel-16",
+} as const;
 /** Bloki P265: 9 blokov — 4 POLNI DVOJNI (h29×h8 + h8×h39 + h52×h29 + h40×h22!) — 2 nova 01738-bloka (h40/h52!). */
 export const PREDHODNIK_265_BLOKI = {
   si: "★★★★★ 9 GRIBLJE BLOKOV — 4 POLNI DVOJNI — 2 NOVA 01738-BLOKA: h29 (št.-4-30.-Jan-1839-ženin-Peter-[~Schimig]-34-l-GRÜBLE-29-»¼güldner« × Anna-[~Tolhofzhig]-21-l-GRÜBLE-8 = POLNI-DVOJNI!-3.-01738-blok!) + h8 (št.-4-nevesta-Anna-+-št.-5-ženin-Michael-[~Schofzhig]-18-l-GRÜBLE-8 × Barbara-[~Schimig]-20-l-GRÜBLE-39 = POLNI-DVOJNI!-h8-DVAKRAT-V-ENEM-DNEVU!-3.-01738-blok!) + h39 (št.-5-Barbara-[~Schimig]-oče-Mathias-Schimig-2.-01738-blok!) + h27 (št.-6-Johann-[~Malefzhig]-20-l-GRÜBLE-27 × Prilojze-27-Anna-[~Shegina]-2.-01738-blok!) + h52 (št.-8-Johann-[~Pödiz]-22-l-GRÜBLE-52-**5,5×-potrjeno-52-NE-32!** × Katherina-MILICH-21-l-GRÜBLE-29 = POLNI-DVOJNI!-PRVI-01738-blok-DVIG-1857→1839-ZA-18-LET-knjige-4→5!) + h40 (št.-9-Nicolaus-KOZALA-27-l-GRÜBLE-40 × Katherina-MILICH-26-l-GRÜBLE-22 = POLNI-DVOJNI!-PRVI-01738-blok-DVIG-1867→1839-ZA-28-LET-ŠEST-KNJIŽNI-KLUB-43→44-5→6-knjig!-span-80!) + h22 (št.-9-Katherina-MILICH-26-l-oče-Johann-Milich-»pulte-güldner«-5.-01738-blok!) — POLNI DVOJNI = h29×h8 + h8×h39 + h52×h29 + h40×h22 (4-od-5-gribeljskih-vpisov!) · ★★★ MNOŽIČNI-DAN: 8-porok-30.-januarja-1839 (št.-4–11!-le-št.-3-=-29.-jan!) · [~X-OPEN]: nevesta-št.-6-starost · duhovnik-[~Kempf/Krampf?]",

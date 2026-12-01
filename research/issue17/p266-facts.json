@@ -1,0 +1,78 @@
+{
+  "faza": "P266",
+  "sken": "s22",
+  "stran": "41/42",
+  "foliacija": "Pag = 2*sken - 3",
+  "vir": "research/issue17/p266-work/s22.jpg",
+  "md5": "e66f3d8aa2ede04a793bc99f745641a1",
+  "bajtov": 534595,
+  "dimenzije": "2123x1500",
+  "metoda": "AGENT-VIZIJA",
+  "vlmKlicev": 0,
+  "izrezov": 15,
+  "vpisi": 9,
+  "stevilcenje": "12-20",
+  "datum": "6. Februar 1839 (vsi vpisi)",
+  "griblje": {
+    "hise": [
+      "55",
+      "67"
+    ],
+    "bloki": 3,
+    "polniDvojni": [
+      "h55×h67 (št. 16)"
+    ]
+  },
+  "dvigi": [
+    {
+      "hisa": "55",
+      "od": 1860,
+      "na": 1839,
+      "let": 21,
+      "knjigePrej": 4,
+      "knjigeZdaj": 5,
+      "spanPrej": 64,
+      "spanZdaj": 85
+    }
+  ],
+  "brezDviga": [
+    {
+      "hisa": "67",
+      "bloki": "+2",
+      "firstYear": 1838,
+      "knjige": 4,
+      "span": 62
+    }
+  ],
+  "korpus": {
+    "vitalsTotal": 2100,
+    "byBook01738": 88,
+    "hise01738": 54,
+    "petKnjiznih": 26,
+    "stiriknjiznih": 6,
+    "sestKnjiznih": 44
+  },
+  "drugiMnozicniDan": "9 porok 6. 2. 1839 (po 8 porokah 30. 1. 1839 v P265)",
+  "ponavljajociDatum": "6. februar: P259 13 parov (1833) + P266 9 parov (1839)",
+  "drugeVasi": [
+    "Krafing 6/18",
+    "Semel 24",
+    "Dragosche 5",
+    "Semel 22",
+    "[~Po?eml] 2",
+    "Kranojig 13",
+    "[~Ohlud] 17",
+    "Koplje 9",
+    "Semel 15",
+    "Bled 23",
+    "Semel 16"
+  ],
+  "odprto": [
+    "imena prič (Beystände) — branje pri 4x+",
+    "identifikacija treh rok duhovnika",
+    "ali sta Georg (28, št. 19) in Maria (15, št. 16) iz h67 brat in sestra",
+    "pisanje POSHED vs POSHEK (ena ali dve družini)"
+  ],
+  "foliacijaSerija": "19/19 notranjosti (P259 10/10 + P260 3/3 + P261 1/1 + P262 1/1 + P263 1/1 + P264 1/1 + P265 1/1 + P266 1/1) — ZAKLJUCENA",
+  "korekcija": "konsolidat p263-facts-s19s23.json se ne ujema z resnicno stranjo — ni uporabljen"
+}

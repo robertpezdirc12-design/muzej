@@ -2751,6 +2751,74 @@ function Notranjost01738Leto1838() {
   );
 }
 
+function Notranjost01738Leto1839S22() {
+  const { t } = useLang();
+  const rows: { m: string; h?: string; x?: boolean }[] = [
+    { m: "12", x: true },
+    { m: "13", x: true },
+    { m: "14", x: true },
+    { m: "15", x: true },
+    { m: "16", h: "55·67" },
+    { m: "17", x: true },
+    { m: "18", x: true },
+    { m: "19", h: "67" },
+    { m: "20", x: true },
+  ];
+  return (
+    <div className="rounded-xl border bg-card/60 p-5">
+      <h3 className="flex items-center gap-2 font-serif text-lg font-semibold">
+        <BookOpenCheck className="h-4 w-4 text-primary" aria-hidden />
+        {t(
+          "Notranjost knjige 01738: leto 1839 (s22 = Pag. 41/42) — 9 vpisov 6. februarja 1839, Griblje samo 2 hiši, dvig 21 let",
+          "The interior of the book 01738: the year 1839 (s22 = Pag. 41/42) — 9 entries on Feb 6 1839, Griblje in only 2 houses, a lift of 21 years",
+        )}
+      </h3>
+      <p className="mt-2 text-sm text-muted-foreground [overflow-wrap:anywhere]">
+        {t(
+          `★★★★★ VSI vpisi št. 12–20 so z istega dne: 6. FEBRUAR 1839 — to je DRUGI množični dan zapored (P265 je imel 8 porok 30. januarja 1839). ★★★ 6. februar se ponavlja: P259 je na 6. 2. 1833 zabeležil 13 parov, P266 na 6. 2. 1839 devet — isti dan v mesecu, šest let razlike. ★★ Griblje so na tej strani samo dve hiši, a zato toliko bolj zanimivi: h55 in h67. ★ Folacija Pag = 2·sken − 3; serija notranjosti je s tem skenom ZAKLJUČENA (19/19).`,
+          `★★★★★ ALL entries No 12–20 are from one single day: FEB 6 1839 — the SECOND mass day in a row (P265 had 8 weddings on Jan 30 1839). ★★★ Feb 6 recurs: P259 recorded 13 couples on Feb 6 1833, P266 nine on Feb 6 1839 — same day of the month, six years apart. ★★ Griblje appears in only two houses on this page: h55 and h67. ★ Foliation Pag = 2·scan − 3; the interior series closes with this scan (19/19).`,
+        )}
+      </p>
+
+      <div className="mt-4 rounded-lg border border-emerald-500/40 bg-emerald-500/10 p-4">
+        <p className="text-sm font-medium text-emerald-700 dark:text-emerald-300 [overflow-wrap:anywhere]">
+          {t("★★★★★ 3 GRIBLJE BLOKI — 1 POLNI DVOJNI — h67 DVAKRAT V ENEM DNEVU: ", "★★★★★ 3 GRIBLJE BLOCKS — 1 FULL DOUBLE — h67 TWICE IN ONE DAY: ")}
+          {t(
+            `h55 (št. 16 — ženin Peter [~Schimig/Šimič] 21 l, Grible 55 × nevesta Maria [~Poshek] 15 l, Grible 67 = POLNI DVOJNI! PRVI 01738-blok h55: dvig 1860→1839 ZA 21 LET, knjige 4→5, span 64→85) · h67 (št. 16 nevesta Maria 15 + št. 19 ženin Georg [~Poshed] 28, Grible 67 — ista hiša, dve poroki istega dne; tretji 01738-blok h67, firstYear 1838 ostaja). Starši neveste št. 16 in ženina št. 19 so ISTI (Georg [~Poshed] × Dorothea [~Friz]) — [X-OPEN]: brat in sestra iz h67, poročena istega dne?`,
+            `h55 (No 16 — groom Peter [~Schimig] 21, Grible 55 × bride Maria [~Poshek] 15, Grible 67 = FULL DOUBLE! The FIRST 01738 block of h55: a lift 1860→1839 BY 21 YEARS, books 4→5, span 64→85) · h67 (No 16 bride Maria 15 + No 19 groom Georg [~Poshed] 28, Grible 67 — same house, two weddings the same day; the third 01738 block of h67, firstYear 1838 stays). The parents of the No 16 bride and the No 19 groom are THE SAME (Georg [~Poshed] × Dorothea [~Friz]) — [X-OPEN]: a brother and sister from h67 married the same day?`,
+          )}
+        </p>
+      </div>
+
+      <div className="mt-4 rounded-lg border border-primary/50 bg-primary/10 p-4">
+        <p className="text-sm font-medium [overflow-wrap:anywhere]">
+          {t(
+            "★★★ SCHIMIG/ŠIMIČ ×3 čez dve strani: P265 št. 4 ženin Peter h29 + št. 5 nevesta Barbara h39 + P266 št. 16 ženin Peter h55 — najmočnejša gribeljska družina leta 1839. ★★ POSHED/POSHEK: nevestin oče št. 16 in ženin št. 19 sta oba Georg [~Poshed] iz h67. ★★ KRAL ×2 (št. 18 Johann 26 in št. 20 Georg 18, oba Koplje 9) — nadaljevanje niti iz P264. ★ JUREJEFZHIG se vrača (št. 17 nevesta Katherina 23, št. 15 mati Margareth).",
+            "★★★ SCHIMIG ×3 across two pages: P265 No 4 groom Peter h29 + No 5 bride Barbara h39 + P266 No 16 groom Peter h55 — the strongest Griblje family of 1839. ★★ POSHED/POSHEK: the No 16 bride's father and the No 19 groom are both Georg [~Poshed] of h67. ★★ KRAL ×2 (No 18 Johann 26 and No 20 Georg 18, both Koplje 9) — the thread from P264 continues. ★ JUREJEFZHIG returns (No 17 bride Katherina 23, No 15 mother Margareth).",
+          )}
+        </p>
+      </div>
+
+      <div className="mt-4 overflow-x-auto pb-1">
+        <p className="mb-1 text-xs font-semibold text-muted-foreground">{t("Vrstice s22: št. 12–20 — vse 6. februar 1839; gribeljske hiše označene", "The s22 rows: No 12–20 — all Feb 6 1839; Griblje houses marked")}</p>
+        <div className="flex min-w-[880px] items-end gap-1 sm:min-w-0" role="listbox" aria-label={t("Vrstice s22-P266", "The rows of s22-P266")}>
+          {rows.map((e, i) => {
+            const isDouble = (e.h || "").includes("·");
+            return (
+              <div key={`p266-${e.m}-${i}`} role="option" aria-selected={false} className="flex flex-1 flex-col items-center gap-1 rounded-lg border border-transparent px-1 py-2">
+                <span className="text-[10px] font-medium text-muted-foreground" style={{ overflowWrap: "anywhere" }}>6. feb. 1839</span>
+                <span className={`flex h-9 min-w-9 items-center justify-center rounded-full border px-1 text-[11px] font-semibold ${isDouble ? "border-emerald-500 bg-emerald-500/20 text-emerald-700 dark:text-emerald-300" : e.h ? "border-primary/50 bg-primary/15 text-primary" : "border-border bg-muted/40 text-muted-foreground"}`}>{e.m}</span>
+                <span className="text-[10px] text-muted-foreground" style={{ overflowWrap: "anywhere" }}>
+                  {e.h ? (isDouble ? `h${e.h.replace("·", " × h")}` : `h${e.h}`) : ""}
+                </span>
+              </div>
+            );
+          })}
+        </div>
+      </div>
+    </div>
+  );
+}
 function Notranjost01738Leto1839() {
   const { t } = useLang();
   const rows: { m: string; d: string; h?: string; x?: boolean }[] = [
@@ -4394,6 +4462,7 @@ function ParishTab() {
       <Notranjost01738Leto1837 />
       <Notranjost01738Leto1838 />
       <Notranjost01738Leto1839 />
+      <Notranjost01738Leto1839S22 />
 
       {/* brskalnik knjig */}
       <div>

@@ -14790,6 +14790,37 @@ export const HOUSE_VITALS: HouseVital[] = [
     status: "DOCUMENTED" as const,
   },
 
+  // ——— P266: NOTRANJOST-01738 — LETO 1839 (s22 = Pag. 41/42; foliacija-serija-19/19-notranjosti!-s22-md5-e66f3d8a-1:1!-534595-B-2123×1500!-metoda-AGENT-VIZIJA-0-VLM-klicev!) — 9-VPISOV (št.-12–20: VSI-6.-Februar-1839!) · ★★★★★ DRUGI-MNOŽIČNI-DAN-ZAPORED: 9-porok-na-6.-februar-1839 (po-P265-8-porok-na-30.-januar-1839!) · ★★★ 6.-FEBRUAR-JE-PONAVLJAJOČI-SE-DATUM: P259-13-parov-6.-2.-1833-+-P266-9-parov-6.-2.-1839! · ★★ GRIBLJE-SAMO-2-HIŠI: h55 (NOV-01738-blok!-dvig-1860→1839-ZA-21-LET!) + h67 (×2-v-istem-dnevu: št.-16-nevesta-+-št.-19-ženin!) — 3-bloki, 1-POLNI-DVOJNI (h55-×-h67, št.-16)
+  {
+    houseNo: "55",
+    bookSignature: "01738",
+    year: 1839,
+    scan: 22,
+    page: 41,
+    whatSi: "poroka m16 (6. Februar 1839, št. 16, s22 = Pag. 41/42) — ŽENIN Peter [~Schimig/Šimič], 21 l, GRIBLJE 55 (»Grible 55«-1:1), ledig × nevesta Maria [~Poshek/Pošek?], 15 l, GRIBLJE 67 (»Grible 67«-1:1), ledig — ★★★★★ POLNI DVOJNI h55 × h67 (oba partnerja iz Gribelj!); starši ženina: Johann Schimig (»¼ güldner«) × Anna [~Poschig] (Kräuerin); starši neveste: Georg [~Poshed] (»fult güldner«) × Dorothea [~Friz] (Kräuerin); ★★★★ PRVI 01738-BLOK h55 → ★★★ DVIG firstYear 1860→1839 ZA 21 LET + knjige 4→5 (01738 + 04104/04105/04106/04894) + span 1839–1924 = 85; ★★★ h55 je bil doslej pozna hiša (1860–1924) — zdaj sega v prvo poročno knjigo; ★★ SCHIMIG tretji nastop v 01738 (P265 h29/h39 + P266 h55)",
+    whatEn: "marriage m16 (Feb 6-1839, No 16, s22 = Pag. 41/42) — GROOM Peter [~Schimig/Šimič], 21, GRIBLJE 55 (»Grible 55«-1:1), single × bride Maria [~Poshek], 15, GRIBLJE 67 (»Grible 67«-1:1) — ★★★★★ THE-FULL-DOUBLE-h55×h67; the-groom's-parents: Johann Schimig (»¼ güldner«) × Anna [~Poschig] (Kräuerin); the-bride's: Georg [~Poshed] (»fult güldner«) × Dorothea [~Friz]; ★★★★ THE-FIRST-01738-BLOCK-of-h55 → ★★★ THE-LIFT-1860→1839-BY-21-YEARS + books-4→5 + span-85; ★★ SCHIMIG-third-appearance",
+    status: "DOCUMENTED" as const,
+  },
+  {
+    houseNo: "67",
+    bookSignature: "01738",
+    year: 1839,
+    scan: 22,
+    page: 41,
+    whatSi: "poroka m16 (6. Februar 1839, št. 16, s22) — NEVESTA Maria [~Poshek/Pošek?], 15 l, GRIBLJE 67 (»Grible 67«-1:1), ledig × ženin Peter [~Schimig], 21 l, GRIBLJE 55 — ★★★★★ POLNI DVOJNI h55 × h67; njeni starši: Georg [~Poshed] (»fult güldner«) × Dorothea [~Friz] (Kräuerin); ★★★ DRUGI 01738-BLOK h67 (1838 P264 + 1839 P266) — BREZ DVIGA (firstYear 1838 ostaja; knjige 4) + ★★★ h67 DVAKRAT V ISTEM DNEVU (št. 16 nevesta Maria, 15 + št. 19 ženin Georg, 28 — RAZLIČNI OSEBI!); ★★ POSHED/POSHEK imena iste družine v obeh vlogah [X-OPEN]",
+    whatEn: "marriage m16 (Feb 6-1839, No 16, s22) — BRIDE Maria [~Poshek], 15, GRIBLJE 67 (»Grible 67«-1:1), single × groom Peter [~Schimig], 21, GRIBLJE 55 — ★★★★★ THE-FULL-DOUBLE-h55×h67; her-parents: Georg [~Poshed] × Dorothea [~Friz]; ★★★ the-h67-SECOND-01738-BLOCK (1838 + 1839) — NO-LIFT (firstYear 1838, books 4) + ★★★ the-h67-TWICE-IN-ONE-DAY (No-16-bride-Maria-15 + No-19-groom-Georg-28 — DIFFERENT-PEOPLE)",
+    status: "DOCUMENTED" as const,
+  },
+  {
+    houseNo: "67",
+    bookSignature: "01738",
+    year: 1839,
+    scan: 22,
+    page: 41,
+    whatSi: "poroka m19 (6. Februar 1839, št. 19, s22 = Pag. 41/42) — ŽENIN Georg [~Poshed], 28 l, GRIBLJE 67 (»Grible 67«-1:1), ledig × nevesta Maria [~Skmajigh?], 19 l, BLED 23 (druga vas!) — ★★★ TRETJI 01738-BLOK h67 (1838 P264 + 1839 ×2 P266: št. 16 nevesta + št. 19 ženin) — knjige 4, firstYear 1838, span 1838–1900 = 62; ★★★ h67 DVAKRAT V ISTEM DNEVU — ženin Georg (28) in nevesta Maria (15) iz iste hiše; ★★ starši ženina: Georg [~Poshed] (»lituel güldner«) × Dorothea [~Friz] (Kräuerin) — ISTI STARŠI kot nevesta št. 16 → [X-OPEN: brat in sestra iz h67, poročena istega dne?]; urkunda »Mit k.k. obrigkeitlicher … Einwilligung«",
+    whatEn: "marriage m19 (Feb 6-1839, No 19, s22) — GROOM Georg [~Poshed], 28, GRIBLJE 67 (»Grible 67«-1:1), single × bride Maria [~Skmajigh?], 19, BLED 23 (other-village) — ★★★ the-h67-THIRD-01738-BLOCK (1838 + 1839×2) — books-4, firstYear-1838, span-62; ★★★ the-h67-TWICE-IN-ONE-DAY (groom-Georg-28 + bride-Maria-15, same-house); ★★ the-groom's-parents: Georg [~Poshed] × Dorothea [~Friz] — THE-SAME-PARENTS-as-the-No-16-bride → [X-OPEN: siblings-married-same-day?]",
+    status: "DOCUMENTED" as const,
+  },
   // ——— P265: NOTRANJOST-01738 — LETO 1839 (s21 = Pag. 39/40; foliacija-serija-18/18-notranjosti-P259-10/10-+-P260-3/3-+-P261-1/1-+-P262-1/1-+-P263-1/1-+-P264-1/1-+-P265-1/1!-s21-md5-8c0faae3-1:1-+-inventar-147-URL-1:1!-metoda-AGENT-VIZIJA-0-VLM-klicev!-24-izrezov!) — 9-VPISOV (št.-3–11: 29.-Jänner-+-8×-30.-Jänner-1839!) · ★★★★★ STRUKTURNO: PASTORALNO-LETO-Nov→Nov-PREŽIVI-KOLEDARSKO-MEJO (št.-3–11-januarja-1839-BREZ-restarta-1.-januarja-=-drugi-neodvisni-dokaz-P264-modela!) · ★★★ MNOŽIČNI-DAN (8-porok-30.-januarja-1839!) · ★★★★★ 9-GRIBLJE-BLOKOV — 4-POLNI-DVOJNI — 2-NOVA-01738-BLOKA: h52 (št.-8-ženin-Johann-[~Pödiz]-22-l-GRÜBLE-52!-PRVI-01738-blok-DVIG-1857→1839-ZA-18-LET!) + h40 (št.-9-ženin-Nicolaus-KOZALA-27-l-GRÜBLE-40!-PRVI-01738-blok-DVIG-1867→1839-ZA-28-LET-=-NAJVEČJI-po-P259-h51-33!-ŠEST-KNJIŽNI-KLUB-43→44!) + h29-×2 (št.-4-ženin-Peter-[~Schimig]-34-l-+-št.-8-nevesta-Katherina-MILICH-21-l!) + h8-×2 (št.-4-nevesta-Anna-[~Tolhofzhig]-+-št.-5-ženin-Michael-[~Schofzhig]-18-l-=-ISTA-HIŠA-DVAKRAT-V-ENEM-DNEVU-RAZLIČNI-OSEBI!) + h39 (št.-5-Barbara-[~Schimig]-20-l!) + h27 (št.-6-Johann-[~Malefzhig]-20-l!) + h22 (št.-9-Katherina-MILICH-26-l!) · ★★★ POLNI-DVOJNI: h29×h8 + h8×h39 + h52×h29 + h40×h22 (4-od-5-gribeljskih-vpisov!) · ★★★ NITI: MILICH-×2 (dve-Katherini-očeta-Stanislaus-h29-vs-Johann-h22-=-DVE-družini!) + SCHIMIG-×3 (Peter-h29-+-oče-Matheus-+-Barbara-h39!) + TOLHOFZHIG-×4 (Anna-h8-+-oče-Mathias-+-mati-h27-Katherina-+-priča-Peter!) + JUREJEFZHIG-×3 (mati-h40-+-oče-neveste-št.-11-+-ženin-št.-7!) + MALEFZHIG-×2 · ★★★ URKUNDEN: »Mit-obrigkeitlicher-Einwilligung-…-dto-12.-Jänner-1839« (št.-10) + »laut-…-dto-22.-Jänner-839« (št.-11) + 7×-okrnjen-»laut-Aufgebot« + 1×-prazna (št.-9) · [~X-OPEN-ostanki: nevesta-št.-6-starost · imena-[~Leupitz]-[~Gagel]-[~Schimig]-[~Tolhofzhig]-[~Schofzhig]-[~Dragosch]-[~Malefzhig]-[~Shegina]-[~Jurejefzhig]-[~Toma/Tomz]-[~Pödiz]-[~Harephinig]-[~Hasliz]-[~Nagy] · duhovnik-[~Kempf/Krampf?] · urkunde-št.-3–8-okrnjene · ali-je-MILICH-=-MILIC (nit-h69)? · KOREKCIJA: p263-facts-s19s23.json-za-s21-navaja-h17/h35/h28/h15/h5-h9-in-datume-avg.–sep.-=-NE-USTREZA-dejanski-strani (s21-=-januar-1839!)-→-s21-treba-brati-na-novo!] ———
   {
     houseNo: "29",

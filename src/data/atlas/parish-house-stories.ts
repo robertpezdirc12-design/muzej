@@ -34,7 +34,7 @@ export interface HouseStoryBookMeta {
 }
 
 export const HOUSE_STORY_BOOKS: HouseStoryBookMeta[] = [
-  { sig: "01738", roleSi: "poročna-predhodnik", roleEn: "marriage predecessor", years: "1828–1839 + 1873", blocks: 85, houses: 53, recordSi: "P264: 3 bloki 1838 (s20 = Pag. 37/38 — h67-1861→1838-DVIG-23 + h64-1857→1838-DVIG-19-ŠEST-KNJIŽNI-42→43 + h24-2.-blok (POLNI-DVOJNI-h67×h64-OBA-GRIBLJE!) + RESTART-1./2.-NOVEMBER-1838 = pastoralno-leto-Nov→Nov-POTRJENO + KRAL-nit-×3-ZAKLEPA!) · P263: 4 bloki 1837 (s19 = Pag. 35/36 — h29-01738-PRVIČ-DVIG-22-ŠEST-KNJIŽNI-41→42 + h60-2.-blok (isti-ženin-Georg-ŠIMIČ-59→62-l-kronološka-kontrola-1:1!) + h11-×2 (POLNI-DVOJNI-h11×h11!) + MILEK-h29-nit-37-let + BRODARIČ/JURJEFZHIG/PAPIČ/KLEPEC-niti + foliacija-16/16!) · P262: 4 bloki 1838 (s18 — h17-DVIG-37-2.-NAJVEČJI-NOTRANJOSTI + h31-DVIG-19 + h63×h31-POLNI-DVOJNI-ALL-GRABLJE + KRIŠAN-×4 + RESTART-1.-FEBRUAR-1838-7-poroke-VSI-d°-PROKLAMACIJE-1-Nov/6-Nov-1837!) · P261: 8 bloki 1836/1837 (s17 — h39/h41/h7-DVIGI-23/30/31 + PEZDIRC-×6 + KRIŽAN-1837 + RESTART-1.-NOVEMBER-1836-2-poroke-ISTI-DAN!) · P260: 4 bloki 1835/1836 (s14–s16 — h4-39 = NOV-ABSOLUTNI-REKORD-DVIGA-POROČNEGA-KORPUSA + SIBLING-SWAP-h9×h63 + DUEL-63-RAZREŠEN + 1.-VELIKA-GLAVA-'1836'!) · P259: bloki 1833-nadaljevanje/1834 (s11–s13 — 13-porok-6.-Febr-1833-NOVI-REKORD + robno-številčenje-čez-mejo-leta + 5.-restart-1834!) · P258: 16 blokov 1831/32/33 (h8-40 = 2. dvig!) · P253: šiv-1873!" },
+  { sig: "01738", roleSi: "poročna-predhodnik", roleEn: "marriage predecessor", years: "1828–1839 + 1873", blocks: 88, houses: 54, recordSi: "P264: 3 bloki 1838 (s20 = Pag. 37/38 — h67-1861→1838-DVIG-23 + h64-1857→1838-DVIG-19-ŠEST-KNJIŽNI-42→43 + h24-2.-blok (POLNI-DVOJNI-h67×h64-OBA-GRIBLJE!) + RESTART-1./2.-NOVEMBER-1838 = pastoralno-leto-Nov→Nov-POTRJENO + KRAL-nit-×3-ZAKLEPA!) · P263: 4 bloki 1837 (s19 = Pag. 35/36 — h29-01738-PRVIČ-DVIG-22-ŠEST-KNJIŽNI-41→42 + h60-2.-blok (isti-ženin-Georg-ŠIMIČ-59→62-l-kronološka-kontrola-1:1!) + h11-×2 (POLNI-DVOJNI-h11×h11!) + MILEK-h29-nit-37-let + BRODARIČ/JURJEFZHIG/PAPIČ/KLEPEC-niti + foliacija-16/16!) · P262: 4 bloki 1838 (s18 — h17-DVIG-37-2.-NAJVEČJI-NOTRANJOSTI + h31-DVIG-19 + h63×h31-POLNI-DVOJNI-ALL-GRABLJE + KRIŠAN-×4 + RESTART-1.-FEBRUAR-1838-7-poroke-VSI-d°-PROKLAMACIJE-1-Nov/6-Nov-1837!) · P261: 8 bloki 1836/1837 (s17 — h39/h41/h7-DVIGI-23/30/31 + PEZDIRC-×6 + KRIŽAN-1837 + RESTART-1.-NOVEMBER-1836-2-poroke-ISTI-DAN!) · P260: 4 bloki 1835/1836 (s14–s16 — h4-39 = NOV-ABSOLUTNI-REKORD-DVIGA-POROČNEGA-KORPUSA + SIBLING-SWAP-h9×h63 + DUEL-63-RAZREŠEN + 1.-VELIKA-GLAVA-'1836'!) · P259: bloki 1833-nadaljevanje/1834 (s11–s13 — 13-porok-6.-Febr-1833-NOVI-REKORD + robno-številčenje-čez-mejo-leta + 5.-restart-1834!) · P258: 16 blokov 1831/32/33 (h8-40 = 2. dvig!) · P253: šiv-1873!" },
   { sig: "04104", roleSi: "krstna-predzgodovina", roleEn: "baptism prehistory", years: "1871–1885", blocks: 288, houses: 72, recordSi: "h6 · h40 · h[?] (8 blokov vsak)" },
   { sig: "04105", roleSi: "krstna-linija", roleEn: "baptism line", years: "1887–1919", blocks: 502, houses: 89, recordSi: "h24 (18 blokov!)" },
   { sig: "04455", roleSi: "poročna-linija + predzgodovina", roleEn: "marriage line + prehistory", years: "1873–1922", blocks: 269, houses: 82, recordSi: "h27 SEGINA (8 blokov)" },
@@ -98,7 +98,7 @@ export const HOUSE_STORIES: HouseStory[] = [
   { houseNo: "52", kind: "griblje", blocks: 15, books: 5, perBook: [{ sig: "01738", n: 1 }, { sig: "04105", n: 3 }, { sig: "04455", n: 2 }, { sig: "04106", n: 5 }, { sig: "04894", n: 4 }], firstYear: 1839, lastYear: 1908, span: 69 },
   { houseNo: "53", kind: "griblje", blocks: 34, books: 6, perBook: [{ sig: "01738", n: 1 }, { sig: "04104", n: 5 }, { sig: "04105", n: 7 }, { sig: "04455", n: 4 }, { sig: "04106", n: 6 }, { sig: "04894", n: 11 }], firstYear: 1833, lastYear: 1924, span: 91 },
   { houseNo: "54", kind: "griblje", blocks: 18, books: 5, perBook: [{ sig: "01738", n: 1 }, { sig: "04105", n: 6 }, { sig: "04455", n: 3 }, { sig: "04106", n: 6 }, { sig: "04894", n: 2 }], firstYear: 1831, lastYear: 1917, span: 86 },
-  { houseNo: "55", kind: "griblje", blocks: 18, books: 4, perBook: [{ sig: "04104", n: 5 }, { sig: "04105", n: 3 }, { sig: "04106", n: 6 }, { sig: "04894", n: 4 }], firstYear: 1860, lastYear: 1924, span: 64 },
+  { houseNo: "55", kind: "griblje", blocks: 19, books: 5, perBook: [{ sig: "01738", n: 1 }, { sig: "04104", n: 5 }, { sig: "04105", n: 3 }, { sig: "04106", n: 6 }, { sig: "04894", n: 4 }], firstYear: 1839, lastYear: 1924, span: 85 },
   { houseNo: "56", kind: "griblje", blocks: 15, books: 6, perBook: [{ sig: "01738", n: 2 }, { sig: "04104", n: 2 }, { sig: "04105", n: 3 }, { sig: "04455", n: 3 }, { sig: "04106", n: 3 }, { sig: "04894", n: 2 }], firstYear: 1831, lastYear: 1908, span: 77 },
   { houseNo: "57", kind: "griblje", blocks: 21, books: 5, perBook: [{ sig: "04104", n: 2 }, { sig: "04105", n: 5 }, { sig: "04455", n: 1 }, { sig: "04106", n: 7 }, { sig: "04894", n: 6 }], firstYear: 1859, lastYear: 1912, span: 53 },
   { houseNo: "58", kind: "griblje", blocks: 28, books: 5, perBook: [{ sig: "04104", n: 2 }, { sig: "04105", n: 8 }, { sig: "04455", n: 2 }, { sig: "04106", n: 5 }, { sig: "04894", n: 11 }], firstYear: 1859, lastYear: 1918, span: 59 },
@@ -110,7 +110,7 @@ export const HOUSE_STORIES: HouseStory[] = [
   { houseNo: "64", kind: "griblje", blocks: 21, books: 6, perBook: [{ sig: "01738", n: 1 }, { sig: "04104", n: 3 }, { sig: "04105", n: 2 }, { sig: "04455", n: 3 }, { sig: "04106", n: 5 }, { sig: "04894", n: 7 }], firstYear: 1838, lastYear: 1923, span: 85 },
   { houseNo: "65", kind: "griblje", blocks: 44, books: 6, perBook: [{ sig: "01738", n: 1 }, { sig: "04104", n: 4 }, { sig: "04105", n: 11 }, { sig: "04455", n: 5 }, { sig: "04106", n: 14 }, { sig: "04894", n: 9 }], firstYear: 1831, lastYear: 1914, span: 83 },
   { houseNo: "66", kind: "griblje", blocks: 14, books: 5, perBook: [{ sig: "01738", n: 1 }, { sig: "04104", n: 2 }, { sig: "04105", n: 4 }, { sig: "04106", n: 5 }, { sig: "04894", n: 2 }], firstYear: 1832, lastYear: 1909, span: 77 },
-  { houseNo: "67", kind: "griblje", blocks: 6, books: 4, perBook: [{ sig: "01738", n: 1 }, { sig: "04105", n: 1 }, { sig: "04455", n: 1 }, { sig: "04106", n: 3 }], firstYear: 1838, lastYear: 1900, span: 62 },
+  { houseNo: "67", kind: "griblje", blocks: 8, books: 4, perBook: [{ sig: "01738", n: 3 }, { sig: "04105", n: 1 }, { sig: "04455", n: 1 }, { sig: "04106", n: 3 }], firstYear: 1838, lastYear: 1900, span: 62 },
   { houseNo: "68", kind: "griblje", blocks: 20, books: 5, perBook: [{ sig: "01738", n: 1 }, { sig: "04104", n: 6 }, { sig: "04455", n: 2 }, { sig: "04106", n: 8 }, { sig: "04894", n: 3 }], firstYear: 1834, lastYear: 1924, span: 90 },
   { houseNo: "69", kind: "griblje", blocks: 26, books: 5, perBook: [{ sig: "04104", n: 4 }, { sig: "04105", n: 8 }, { sig: "04455", n: 3 }, { sig: "04106", n: 6 }, { sig: "04894", n: 5 }], firstYear: 1859, lastYear: 1924, span: 65 },
   { houseNo: "70", kind: "griblje", blocks: 9, books: 4, perBook: [{ sig: "04105", n: 3 }, { sig: "04455", n: 1 }, { sig: "04106", n: 3 }, { sig: "04894", n: 2 }], firstYear: 1865, lastYear: 1924, span: 59 },
@@ -215,8 +215,8 @@ export interface HouseStoryTier {
 /* Pokritje po številu knjig: 36/32/8/8/8/8 = 100 (P260!). */
 export const HOUSE_STORY_TIERS: HouseStoryTier[] = [
   { books: 6, houses: 44, labelSi: "šešt-knjižne (polni cikel!)" },
-  { books: 5, houses: 25, labelSi: "pet-knjižne" },
-  { books: 4, houses: 7, labelSi: "štiri-knjižne" },
+  { books: 5, houses: 26, labelSi: "pet-knjižne" },
+  { books: 4, houses: 6, labelSi: "štiri-knjižne" },
   { books: 3, houses: 8, labelSi: "tri-knjižne" },
   { books: 2, houses: 8, labelSi: "dvo-knjižne" },
   { books: 1, houses: 8, labelSi: "eno-knjižne" },
@@ -227,10 +227,10 @@ export const HOUSE_STORY_TOTALS = {
   griblje: 78,
   drugaVas: 16,
   neznano: 6,
-  blocks: 2097,
+  blocks: 2100,
   sixBook: 44,
-  fiveBook: 25,
-  fourBook: 7,
+  fiveBook: 26,
+  fourBook: 6,
   bothEraKrstna: 69,
   bothEraMrliska: 75,
   bothEraPorocna: 42,
@@ -250,6 +250,7 @@ export const HOUSE_STORY_TOTALS = {
   p262Dvigi: "h17-37 (1875→1838!-2.-NAJVEČJI-DVIG-NOTRANJOSTI-PO-h22-41-P255!-ŠEST-KNJIŽNA-5→6!)/h31-19 (1857→1838!-ŠEST-KNJIŽNA-5→6!) + h36-2.-blok-h63-4.-blok-BREZ-dviga (P262-s18!)",
   p263Dvigi: "h29-22 (1859→1837!-m14-nevesta-Anna-MILEK-45-l-GRÜBLE-29 — PRVI-01738-blok-h29-ŠEST-KNJIŽNI-KLUB-41→42!) + h60-2.-blok (1833+1837-isti-ženin-Georg-SIMIG-59→62-l!) + h11-×2-BREZ-dviga (POLNI-DVOJNI-h11×h11-1837!-firstYear-1831-ostaja)",
   p265Dvigi: "h40-28 (1867→1839!-št.-9-ženin-Nicolaus-KOZALA-27-l-GRÜBLE-40 — PRVI-01738-blok-ŠEST-KNJIŽNI-KLUB-43→44!) + h52-18 (1857→1839!-št.-8-ženin-Johann-[~Pödiz]-22-l-GRÜBLE-52 — PRVI-01738-blok-4→5-knjig!) + h8/h22/h27/h29/h39-BREZ-dviga (POLNI-DVOJNI-h29×h8 + h8×h39 + h52×h29 + h40×h22!) + [KOREKCIJA: stranska-1839-=-8-porok-30.-januarja!]",
+  p266Dvigi: "h55-21 (1860→1839!-št.-16-ženin-Peter-[~Schimig]-21-l-GRIBLE-55 — PRVI-01738-blok-4→5-knjig!-POLNI-DVOJNI-h55×h67!) + h67-BREZ-dviga (št.-16-nevesta-Maria-15-+-št.-19-ženin-Georg-28 — 2-bloka-1839-v-istem-dnevu!-firstYear-1838-ostaja-knjige-4) + [6.-februar-=-DRUGI-MNOŽIČNI-DAN-ZAPORED: 9-porok!]",
   p264Dvigi: "h67-23 (1861→1838!-m6-ženin-Marcus-[~Spring]-30-l-GRÜBLE-67 — PRVI-01738-blok!) + h64-19 (1857→1838!-m6-nevesta-Dorothea-[~Thimig]-25-l-GRÜBLE-64 — PRVI-01738-blok-ŠEST-KNJIŽNI-KLUB-42→43!) + h24-BREZ-dviga (1838-2.-blok-firstYear-1833-ostaja!-POLNI-DVOJNI-h67×h64!)",
 } as const;
 
