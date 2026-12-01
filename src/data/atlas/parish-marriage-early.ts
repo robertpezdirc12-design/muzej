@@ -1587,6 +1587,59 @@ export const PREDHODNIK_264_NITI = {
   en: "★★★★★ the-KRAL-THREAD-×3-CLOSES (m6-the-groom's-mother-Anna-KRAL-h67 ↔ P262-m10-bride-Maria-KRAL ↔ P263-m18-»Maria-[~Kraz/Kral]«-h11!) + ★★★★ JUREJEFZHIG-×4 + ★★★ KLEPEC-×3 + ★★★ KRIŽAN/KRISBAN (Otok-4-outside-Griblje!) + ★★★ DRNIG-×3 (a-NEW-family-at-h24!) + ★★ DOLINŠEK-m2 + ★★ the-»in gulden«-note-×5-of-6-rows [X-OPEN]",
 } as const;
 
+/** P265-korpus: +9 blokov (h29×2/h8×2/h39/h27/h52/h40/h22); vitals 2088→2097; 01738 = 76→85; hiše 51→53; ŠEST-KNJIŽNI-KLUB 43→44! */
+export const PREDHODNIK_265_KORPUS = {
+  noviBloki: 9,
+  vpisi: 9,
+  vitalsTotal: 2097,
+  byBook01738: 85,
+  hise01738: 53,
+  dvigi: {
+    h40: "1867 → 1839 (28 let — PRVI-01738-blok!-knjige-5→6-=-ŠEST-KNJIŽNI-KLUB-43→44!) — NAJVEČJI-posamični-dvig-po-P259-h51-33!",
+    h52: "1857 → 1839 (18 let — PRVI-01738-blok!-knjige-4→5!) — fiveBook-25-ostaja (h40-−1-+-h52-+1 = neto-0!)",
+  },
+  brezDviga: {
+    h8: "+2 (št.-4-nevesta-Anna-[~Tolhofzhig] + št.-5-ženin-Michael-[~Schofzhig] — ISTA-HIŠA-DVAKRAT-V-ENEM-DNEVU!) — firstYear-1831-ostaja (P258-dvig-40!), knjige-6!",
+    h29: "+2 (št.-4-ženin-Peter-[~Schimig] + št.-8-nevesta-Katherina-MILICH) — firstYear-1837-ostaja (P263-m14!), knjige-6!",
+    h22: "+1 (št.-9-nevesta-Katherina-MILICH) — 5.-01738-blok (1828-×2 + 1829 + 1830 + 1832 + 1839!) — firstYear-1828-ostaja!",
+    h27: "+1 (št.-6-ženin-Johann-[~Malefzhig]) — 2.-01738-blok (1831 + 1839) — firstYear-1831-ostaja!",
+    h39: "+1 (št.-5-nevesta-Barbara-[~Schimig]) — 2.-01738-blok (1836 + 1839) — firstYear-1836-ostaja!",
+  },
+  sestKnjizniKlub: 44,
+  petKnjiznih: 25,
+  leta: "1828–1839 + 1873 (12 let notranjosti!-13-koledarskih!) — P264-1838-+-P265-1839 = prvi-1839-v-notranjosti!-",
+} as const;
+
+/** Bloki P265: 9 blokov — 4 POLNI DVOJNI (h29×h8 + h8×h39 + h52×h29 + h40×h22!) — 2 nova 01738-bloka (h40/h52!). */
+export const PREDHODNIK_265_BLOKI = {
+  si: "★★★★★ 9 GRIBLJE BLOKOV — 4 POLNI DVOJNI — 2 NOVA 01738-BLOKA: h29 (št.-4-30.-Jan-1839-ženin-Peter-[~Schimig]-34-l-GRÜBLE-29-»¼güldner« × Anna-[~Tolhofzhig]-21-l-GRÜBLE-8 = POLNI-DVOJNI!-3.-01738-blok!) + h8 (št.-4-nevesta-Anna-+-št.-5-ženin-Michael-[~Schofzhig]-18-l-GRÜBLE-8 × Barbara-[~Schimig]-20-l-GRÜBLE-39 = POLNI-DVOJNI!-h8-DVAKRAT-V-ENEM-DNEVU!-3.-01738-blok!) + h39 (št.-5-Barbara-[~Schimig]-oče-Mathias-Schimig-2.-01738-blok!) + h27 (št.-6-Johann-[~Malefzhig]-20-l-GRÜBLE-27 × Prilojze-27-Anna-[~Shegina]-2.-01738-blok!) + h52 (št.-8-Johann-[~Pödiz]-22-l-GRÜBLE-52-**5,5×-potrjeno-52-NE-32!** × Katherina-MILICH-21-l-GRÜBLE-29 = POLNI-DVOJNI!-PRVI-01738-blok-DVIG-1857→1839-ZA-18-LET-knjige-4→5!) + h40 (št.-9-Nicolaus-KOZALA-27-l-GRÜBLE-40 × Katherina-MILICH-26-l-GRÜBLE-22 = POLNI-DVOJNI!-PRVI-01738-blok-DVIG-1867→1839-ZA-28-LET-ŠEST-KNJIŽNI-KLUB-43→44-5→6-knjig!-span-80!) + h22 (št.-9-Katherina-MILICH-26-l-oče-Johann-Milich-»pulte-güldner«-5.-01738-blok!) — POLNI DVOJNI = h29×h8 + h8×h39 + h52×h29 + h40×h22 (4-od-5-gribeljskih-vpisov!) · ★★★ MNOŽIČNI-DAN: 8-porok-30.-januarja-1839 (št.-4–11!-le-št.-3-=-29.-jan!) · [~X-OPEN]: nevesta-št.-6-starost · duhovnik-[~Kempf/Krampf?]",
+  en: "★★★★★ 9 GRIBLJE BLOCKS — 4 FULL DOUBLES — 2 NEW 01738-BLOCKS: h29 (No-4-Jan-30-1839-groom-Peter-[~Schimig]-34-GRÜBLE-29 × Anna-[~Tolhofzhig]-21-GRÜBLE-8 = FULL-DOUBLE!-3rd-01738-block!) + h8 (No-4-bride-Anna-+-No-5-groom-Michael-[~Schofzhig]-18-GRÜBLE-8 × Barbara-[~Schimig]-20-GRÜBLE-39 = FULL-DOUBLE!-h8-TWICE-IN-ONE-DAY!-3rd-block!) + h39 (No-5-Barbara-[~Schimig]-2nd-block!) + h27 (No-6-Johann-[~Malefzhig]-20-GRÜBLE-27 × Prilojze-27-Anna-[~Shegina]-2nd-block!) + h52 (No-8-Johann-[~Pödiz]-22-GRÜBLE-52-**5.5×-confirmed-52-NOT-32!** × Katherina-MILICH-21-GRÜBLE-29 = FULL-DOUBLE!-the-FIRST-01738-block-LIFT-1857→1839-BY-18-YEARS-books-4→5!) + h40 (No-9-Nicolaus-KOZALA-27-GRÜBLE-40 × Katherina-MILICH-26-GRÜBLE-22 = FULL-DOUBLE!-the-FIRST-01738-block-LIFT-1867→1839-BY-28-YEARS-THE-SIX-BOOK-CLUB-43→44-books-5→6!-span-80!) + h22 (No-9-Katherina-MILICH-26-5th-01738-block!) — 4-from-5-Griblje-entries-are-FULL-DOUBLES! · ★★★ THE-MASS-DAY: 8-weddings-on-Jan-30-1839 · [~X-OPEN]: bride-No-6-age · priest-[~Kempf/Krampf?]",
+} as const;
+
+/** Struktura P265: pastoralno leto Nov→Nov PREŽIVI KOLEDARSKO MEJO + množični dan 30. 1. 1839 (8 porok!). */
+export const PREDHODNIK_265_STRUKTURA = {
+  stevilcenje: "št. 3 = 29. Jänner 1839 → št. 4–11 = 30. Jänner 1839 (MNOŽIČNI DAN: 8 porok v enem dnevu!)",
+  model: "PASTORALNO-LETO-Nov→Nov-PREŽIVI-KOLEDARSKO-MEJO: št.-3–11-tečejo-januarja-1839-BREZ-restarta-1.-januarja (št.-1–2-=-1./2.-november-1838-=-pastoralno-leto-1839!) — DRUGI-neodvisni-dokaz-modela-iz-P264!",
+  praznina: "2. november 1838 → 29. januar 1839 = 3 mesece brez porok (zima!) — nato-8-porok-na-en-dan (30.-jan!) = poročni-val-pred-pustom",
+  popravek: "PREGEDNO-BRANJE-=-NAPAKA: prvi-pogled-je-datume-bral-»4.–11.-Februar«; pri-3,4×-je-mesec-nedvoumno-Jäner-in-pri-6×-dnevni-žig-30.tn → POPRAVLJENO-v-januar-1839!",
+  foliacija: "Pag = 2·sken − 3 (s21 = 39/40) — serija-18/18-notranjosti (P259-10/10 + P260-3/3 + P261-1/1 + P262-1/1 + P263-1/1 + P264-1/1 + P265-1/1!)",
+  urkunden: "'Mit obrigkeitlicher Einwilligung … dto 12. Jänner 1839' (št. 10) + 'laut … dto 22. Jänner 839' (št. 11) + 6×-okrnjen-'laut-Aufgebot' (št. 4–8) + 1×-PRAZNA (št. 9) + št. 3-[~Trauschein]",
+  duhovniki: "[~Kempf/Krampf?] — ena roka skozi celo stran (isti-podpis-kot-P263/P264!-X-OPEN-identifikacija) + [~Georg-Krafovig?]-Pfarrer-na-vrhu-strani (št. 3)",
+  dokaz: "research/issue17/p265-work/ (s21-1:1-md5-8c0faae3-527361B-2128×1500 + transcript.md — 24-izrezov; s22/s23-rezerve-md5-1:1!) — metoda-AGENT-VIZIJA-0-VLM-klicev",
+  p266: "s22 = Pag. 41/42 (md5 e66f3d8a) + s23 = Pag. 43/44 (md5 8c64fd37) — zadnji-dve-notranjosti-serije (19/19!); OBVEZNO: ponovno-branje-s21–s23-pred-uporabo-konsolidata-p263-facts-s19s23.json (KOREKCIJA!)",
+} as const;
+
+/** Niti P265: MILICH-×2 (dve družini!) + SCHIMIG-×3 + TOLHOFZHIG-×4 + JUREJEFZHIG-×3 + MALEFZHIG-×2. */
+export const PREDHODNIK_265_NITI = {
+  si: "★★★★★ MILICH-×2-V-ENEM-DNEVU-Z-DVEMA-OČETOMA: Katherina-Milich-h29 (oče-Stanislaus-Milich-»¼güldner«) + Katherina-Milich-h22 (oče-Johann-Milich-»pulte-güldner«) → DVE-ločeni-miliški-družini,-NE-ena!-[X-OPEN: MILICH-=-MILIC/Milić?-nit-h69?] + ★★★ SCHIMIG/ŠIMIČ-×3 (ženin-Peter-h29 + nevesta-Barbara-h39-oče-Mathias + oče-ženina-Matheus-h29 — ista-družina-v-TREH-vlogah!) + ★★★ TOLHOFZHIG-×4 (nevesta-Anna-h8 + njen-oče-Mathias + mati-ženina-h27-Katherina + priča-Peter-št.-4 — NAJMOČNEJŠI-priimek-strani!-[X-OPEN: Tolhopf?]) + ★★★ JUREJEFZHIG-×3 (mati-h40-Anna + oče-neveste-št.-11-Nicolaus + ženin-št.-7-Nicolaus — nadaljevanje-P263/P264-×4!) + ★★ MALEFZHIG-×2 (št.-6-ženin-Johann + št.-11-mati-Anna) + ★★ KOZALA/PÖDIZ/NAGY/TOMZ = novi-priimki-te-strani + ★★ Häuslerin-×4-pri-materah (št.-4/5/6/9 — slojna-oznaka-žene-bajtarja!-očetje-»¼güldner«/»pulte-güldner«)",
+  en: "★★★★★ MILICH-×2-IN-ONE-DAY-WITH-TWO-FATHERS: Katherina-Milich-h29 (father-Stanislaus-»¼güldner«) + Katherina-Milich-h22 (father-Johann-»pulte-güldner«) → TWO-separate-families,-NOT-one! + ★★★ SCHIMIG-×3 (groom-Peter-h29 + bride-Barbara-h39-father-Mathias + the-groom's-father-Matheus-h29!) + ★★★ TOLHOFZHIG-×4 (bride-Anna-h8 + her-father-Mathias + the-h27-groom's-mother-Katherina + witness-Peter-No-4!) + ★★★ JUREJEFZHIG-×3 + ★★ MALEFZHIG-×2 + ★★ KOZALA/PÖDIZ/NAGY/TOMZ = the-scan's-NEW-surnames + ★★ Häuslerin-×4 (a-cottager's-wife-marker!)",
+} as const;
+
+/** Kraji P265: GRÜBLE ×7 hiš (vseh 9 blokov!) + GRADAZ ×2 + PRIMOSTEK ×4 + Prilojze/Gern/Semel. */
+export const PREDHODNIK_265_KRAJI = {
+  si: "GRÜBLE (GRIBLJE): h8 + h22 + h27 + h29 + h39 + h40 + h52 = 7-hiš-v-9-blokih — VSI-gribeljski-bloki-tega-skena-so-Grüble! · GRADAZ (GRADAC): h26 (št.-3-ženin-43-l!) + h44 (št.-3-nevesta-28-l!) = 2 · PRIMOSTEK: h11 (št.-7-ženin!) + h14 (št.-7-nevesta) + h10 (št.-11-ženin) + h11 (št.-11-nevesta) = 4-omembe (najpogostejša-vas-izven-Gribelj!) · PRILOJZE: h27 (št.-6-nevesta-Anna-[~Shegina]!) · GERN: h28 (št.-10-ženin-Mathias-TOMZ) · SEMEL: h21 (št.-10-nevesta-Margareth-[~Hasliz]) · [X-OPEN]: Semel-21 · Prilojze-27 (kanonična-uvrstitev?)",
+  en: "GRÜBLE (GRIBLJE): h8 + h22 + h27 + h29 + h39 + h40 + h52 = 7-houses-in-9-blocks — ALL-Griblje-blocks-of-this-scan-are-Grüble! · GRADAZ: h26 + h44 = 2 · PRIMOSTEK: h11 + h14 + h10 + h11 = 4-mentions (the-most-frequent-non-Griblje-village!) · PRILOJZE: h27 · GERN: h28 · SEMEL: h21",
+} as const;
 /** Kraji P264: GRÜBLE ×3 hiše + Krafing ×4 + Gradaz + Otok + 3 X-OPEN vasi. */
 export const PREDHODNIK_264_KRAJI = {
   si: "GRÜBLE (GRIBLJE): h67 + h64 + h24 — vsi trije bloki tega skena! · KRAFING: h43 (m3-nevesta) + h9 (m1-ženin) + h29 (m1-nevesta) = 4 omembe (najpogostejša vas skena — kanonična uvrstitev [X-OPEN: Krasinec?]) · GRADAZ (GRADAC): h17 (m4-ženin!) · OTOK: h4 × h4 (m5-POLNI-DVOJNI-izven-Gribelj!) · [~X-OPEN]: [~Jerlsche/Gerlsche]-h17 (m3-ženin) · [~Dorscht]-h20 (m4-nevesta) · [~Fehirsche]-h4 (m2-nevesta)",

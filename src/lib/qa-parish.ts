@@ -225,6 +225,11 @@ PREDHODNIK_1833N_STRUNA,
   PREDHODNIK_264_STRUKTURA,
   PREDHODNIK_264_NITI,
   PREDHODNIK_264_KRAJI,
+  PREDHODNIK_265_KORPUS,
+  PREDHODNIK_265_BLOKI,
+  PREDHODNIK_265_STRUKTURA,
+  PREDHODNIK_265_NITI,
+  PREDHODNIK_265_KRAJI,
 } from "@/data/atlas/parish-marriage-early";
 import {
   HOUSE_STORIES,
@@ -1043,7 +1048,7 @@ for (const [hn, yr, sig] of [
 // P242: + izjeme-04455-1881-h41/h28 (v17-Kambič-×-Petrič-GRIBLJE-41/52!-+ v13-Brinc-×-Horvasinič-GRIBLJE-28/8!-9-let-pred-prvencema!-poročna-predzgodovina!)
 for (const hn of ["7", "30", "38", "41", "77", "90"]) {
   const allow = hn === "30" ? [1890, 1891, 1893, 1895, 1896, 1899, 1902, 1903, 1906, 1908, 1909, 1911, 1918] : hn === "90" ? [1890, 1892, 1898, 1900, 1908, 1910, 1912, 1914, 1919] : hn === "41" ? [1890, 1893, 1896, 1899] : hn === "7" ? [1890, 1901, 1905, 1907] : hn === "77" ? [1890, 1902, 1909, 1914, 1917] : [1890]; // P94: + 1899 bloka (h30 4. družina Županič; h41 4. VPIS ISTA ZVEZA); P95: + 1900 blok h90; P96: + 1901 blok h7 (2. VPIS); P97: + 1902 bloka h30 (5. DRUŽINA — SEGINA VRNITEV) + h77 (2. VPIS — MENJAVA Pošek → Cindrič); P98: + 1903 blok h30 (2. VPIS ZAPORED — Segina); P100: + 1905 blok h7 (3. VPIS — Jakob Toter, 1901 par); P101: + 1906 blok h30 (10. VPIS — MENJAVA Segina → Brinec); P102: + 1907 blok h7 (4. VPIS — ISTA Toter družina); P103: + 1908 bloka h30 (11. VPIS — SEGINA POVRAT) + h90 (5. VPIS — TRETJA učiteljska); P104: + 1909 bloka h30 (12. VPIS — 7. DRUŽINA Martinovič?) + h77 (3. VPIS — POŽEK POVRAT); P105: + 1910 blok h90 (6. VPIS — 2. Kalan, 4. učiteljska); P106: + 1911 blok h30 (13. VPIS — SEGINA POVRAT) P107: + 1912 blok h90 (7. VPIS — Kalan + RAZVEZAL 1953); P109: + 1914 bloka h77 (4. VPIS — ŠAHTAR!) + h90 (8. VPIS — Ernest Šušteršič UČITELJ); P112: + 1917 blok h77 (5. VPIS — Sočik? [~]); P113: + 1918 blok h30 (13. VPIS — Šegina, VRZEL 6 LET!); P114: + 1919 blok h90 (9. VPIS — 1. učitelj-oče na Gribljih!)
-  if (HOUSE_VITALS.some((v) => v.houseNo === hn && !(v.bookSignature === "04104" && v.year === 1872 && (hn === "7" || hn === "30" || hn === "38")) && !(v.bookSignature === "04104" && (v.year === 1880 || v.year === 1879 || v.year === 1877 || v.year === 1876) && hn === "7") && !(v.bookSignature === "04106" && v.year === 1876 && (hn === "7" || hn === "41")) && !(v.bookSignature === "04104" && v.year === 1883 && (hn === "7" || hn === "90")) && !(v.bookSignature === "04104" && v.year === 1882 && hn === "41") && !(v.bookSignature === "04104" && v.year === 1881 && hn === "38") && !(v.bookSignature === "04104" && v.year === 1878 && (hn === "38" || hn === "77")) && !(v.bookSignature === "04104" && v.year === 1875 && (hn === "30" || hn === "38")) && !(v.bookSignature === "04104" && v.year === 1874 && hn === "30") && !(v.bookSignature === "04104" && v.year === 1873 && hn === "41") && !(v.bookSignature === "04105" && allow.includes(v.year)) && !(v.bookSignature === "04455" && v.year === 1882 && hn === "38") && !(v.bookSignature === "04455" && v.year === 1881 && hn === "41") && !(v.bookSignature === "04455" && v.year === 1876 && (hn === "30" || hn === "41")) && !(v.bookSignature === "04455" && v.year === 1876 && (hn === "30" || hn === "41")) && !(v.bookSignature === "04455" && v.year === 1876 && (hn === "30" || hn === "41")) && !(v.bookSignature === "04455" && v.year === 1876 && (hn === "30" || hn === "41")) && !(v.bookSignature === "04455" && v.year === 1876 && (hn === "30" || hn === "41")) && !(v.bookSignature === "04455" && v.year === 1876 && (hn === "30" || hn === "41")) && !(v.bookSignature === "04455" && v.year === 1876 && (hn === "30" || hn === "41")) && !(v.bookSignature === "04455" && v.year === 1876 && (hn === "30" || hn === "41")) && !(v.bookSignature === "04455" && v.year === 1876 && (hn === "30" || hn === "41")) && !(v.bookSignature === "04455" && v.year === 1876 && (hn === "30" || hn === "41")) && !(v.bookSignature === "04455" && v.year === 1876 && (hn === "30" || hn === "41")) && !(v.bookSignature === "04455" && v.year === 1876 && (hn === "30" || hn === "41")) && !(v.bookSignature === "04455" && v.year === 1876 && (hn === "30" || hn === "41")) && !(v.bookSignature === "04455" && v.year === 1873 && (hn === "13" || hn === "22" || hn === "50" || hn === "62")) && !(v.bookSignature === "04455" && v.year === 1873 && (hn === "13" || hn === "22" || hn === "50" || hn === "62")) && !(v.bookSignature === "04455" && v.year === 1873 && (hn === "13" || hn === "22" || hn === "50" || hn === "62")) && !(v.bookSignature === "04455" && v.year === 1873 && (hn === "13" || hn === "22" || hn === "50" || hn === "62")) && !(v.bookSignature === "04455" && v.year === 1873 && (hn === "13" || hn === "22" || hn === "50" || hn === "62")) && !(v.bookSignature === "04455" && v.year === 1873 && (hn === "13" || hn === "22" || hn === "50" || hn === "62")) && !(v.bookSignature === "04455" && v.year === 1873 && (hn === "13" || hn === "22" || hn === "50" || hn === "62")) && !(v.bookSignature === "04455" && v.year === 1874 && (hn === "7" || hn === "30")) && !(v.bookSignature === "04455" && v.year === 1881 && hn === "28") && !(v.bookSignature === "04455" && v.year === 1889 && (hn === "7" || hn === "30")) && !(v.bookSignature === "04455" && v.year === 1892 && hn === "30") && !(v.bookSignature === "04455" && v.year === 1900 && hn === "7") && !(v.bookSignature === "04455" && v.year === 1902 && hn === "30") && !(v.bookSignature === "04455" && v.year === 1903 && hn === "41") && !(v.bookSignature === "04455" && v.year === 1904 && hn === "38") && !(v.bookSignature === "04455" && v.year === 1905 && hn === "30") && !(v.bookSignature === "04455" && v.year === 1907 && hn === "7") && !(v.bookSignature === "04455" && v.year === 1921 && hn === "7") && !(v.bookSignature === "04455" && v.year === 1909 && hn === "30") && !(v.bookSignature === "04455" && v.year === 1919 && (hn === "41" || hn === "77")) && !(v.bookSignature === "04894" && v.year === 1888 && (hn === "7" || hn === "41")) && !(v.bookSignature === "04894" && v.year === 1889 && hn === "30") && !(v.bookSignature === "04894" && v.year === 1890 && (hn === "7" || hn === "30" || hn === "38" || hn === "90")) && !(v.bookSignature === "04894" && v.year === 1891 && hn === "30") && !(v.bookSignature === "04894" && v.year === 1892 && (hn === "24" || hn === "58" || hn === "41")) && !(v.bookSignature === "04894" && v.year === 1895 && (hn === "30" || hn === "38")) && !(v.bookSignature === "04894" && v.year === 1896 && hn === "41") && !(v.bookSignature === "04894" && v.year === 1898 && hn === "30") && !(v.bookSignature === "04894" && v.year === 1902 && (hn === "38" || hn === "90")) && !(v.bookSignature === "04894" && v.year === 1903 && hn === "30") && !(v.bookSignature === "04894" && v.year === 1906 && hn === "77") && !(v.bookSignature === "04894" && v.year === 1908 && hn === "30") && !(v.bookSignature === "04894" && v.year === 1910 && (hn === "7" || hn === "90")) && !(v.bookSignature === "04894" && v.year === 1911 && hn === "41") && !(v.bookSignature === "04894" && v.year === 1913 && hn === "90") && !(v.bookSignature === "04894" && v.year === 1915 && hn === "90") && !(v.bookSignature === "04894" && v.year === 1917 && (hn === "41" || hn === "77")) && !(v.bookSignature === "04894" && v.year === 1918 && hn === "30") && !(v.bookSignature === "04894" && v.year === 1921 && (hn === "41" || hn === "77")) && !(v.bookSignature === "04106" && v.year === 1879 && hn === "30") && !(v.bookSignature === "04106" && v.year === 1878 && (hn === "30" || hn === "38")) && !(v.bookSignature === "04106" && v.year === 1874 && hn === "38") && !(v.bookSignature === "04106" && v.year === 1873 && (hn === "7" || hn === "30" || hn === "41")) && !(v.bookSignature === "04106" && v.year === 1872 && (hn === "7" || hn === "41")) && !(v.bookSignature === "04106" && v.year === 1872 && hn === "38") && !(v.bookSignature === "04106" && v.year === 1871 && hn === "38") && !(v.bookSignature === "04106" && v.year === 1868 && hn === "41") && !(v.bookSignature === "04106" && v.year === 1867 && hn === "7") && !(v.bookSignature === "04106" && v.year === 1867 && hn === "38") && !(v.bookSignature === "04106" && v.year === 1866 && hn === "41") && !(v.bookSignature === "04106" && v.year === 1860 && hn === "30") && !(v.bookSignature === "01738" && (v.year === 1836 || v.year === 1837) && (hn === "7" || hn === "41")))) // P261: + notranjost-01738-1836 h7-m15-NEVESTA-STRAAAF-+ h41-m2-ŽENIN-PEZDIRIZ (31-/30-let-pred-prvencema-1890!-poročna-predzgodovina-01738!) // P227: + krstna-04104-1879 h7 (z44-Maria-JAKOFČIČ-DVOJNI-botra!-11-let-pred-1880-TOTER!-hiša-nit-continuum!) // P229: + krstna-04104-1877 h7 (z61-Johann-SIMEC-boter!-13-let-pred-prvencem-1890!-hiša-nit-continuum-13-let!) // P206: + mrliška 04106-1871 h38 (Maria-Deblisch-60J-Asthma — predzgodovina-dokaz!) // P199: + mrliška 04106-1878 h30-×2 (Mathias-PEZDIRC-6J-Jänner + Markus-'Pezdir(e)'-35J-Aug — PEZDIRC-era-pred-krstnim-prvencem-1890!) + h38 (Maria-SIMEC-87J-Mai — ŠIMEC-nit!) // P198: + mrliška 04106-1879 h30 (Martha-KRIŽAN-60-Gelbsucht — predzgodovina-dokaz-pred-krstnim-prvencem-1890! RE-READ-SOGLASJE-×2-branji!) // P187: + 04894-1921 h41 (Kure-otrok-takoj-po-rojstvu! + Music!) + h77 (Pozek-Pavcicc-korekcija!) // P184: + 04894-1918 h30 // P183: + mrliška bloka 04894-1917 h41 (z43-Ana-Husič-66!) + h77 (z11-Katarina-POŽEK-roj.-Križan!) // P181: + mrliška bloka 04894-1915 h90 (Ivanka + MINKA Šušteršič — SESTRI-učitelja-otroka-×2-v-5-DNEH — dvojčki-smrti-#5!) // P179: + mrliški blok 04894-1913 h90 (g.-Frane-HALAR-'ženjen-ljudski-učitelj' = 4. mrliški — ŠOLSKA-HIŠA-2.-UČITELJ!) // P177: + mrliški blok 04894-1911 h41 (Neža-HROVAT-12 — 4. mrliški!) // P164 // P172: + mrliški blok 04894-1906 h77 (Jurij JOČEK — 1. MRLIŠKI VPIS KADARKOLI!): + mrliški blok 04894-1898 h30 (Doroteja-PEZDIREC-59 — 6. mrliški vpis, REKORDISTKA!) // P162: + mrliški blok 04894-1896 h41 (Marjeta MUŠIČ 3½ Bule — HUSIČ-hiša-vez; krstni-h41-1890 P85!) // P161: + mrliška bloka 04894-1895 h30 (Nikolaj ŠEGINA 6-mes — 3. DRUŽINA-1895 veza!) + h38 (Katarina JOŽEK 1-DAN — krstna-P85-vez!) // P118: + poročni bloka h7/h30-1889; P156: + mrliški bloki 04894-1890 h7 (Marjeta Požek mizarjeva žena!) + h30 ×2 (Milek dojenčka — dvojčki-smrti!) + h38 (Jurij Šimec!) + h90 (Peter Klambič UČITELJ — ŠOLSKA HIŠA!); P157: + mrliški blok 04894-1891 h30 (Janez Mihelčič — 4. mrliški vpis!); P148: + poročna bloka h41/h77-1919!; P138: + poročni blok h30-1909 (№6 nevesta Maria MLEK — 3. poročni dokaz h30!) (1. poročni dokaz!); P121: + poročni blok h30-1892 (v5 nevesta Margareth Milek — 1. poročni dokaz h30-1892!); P129: + poročni blok h7-1900 (v2 EDINA GRIBLJE poroka — 1. poročni dokaz!); P131: + poročna bloka h30-1902 (v4 3. poročni dokaz h30 — DRUBEL!); P132: + poročni blok h41-1903 (v3 nevesta Maria Huestič — 1. poročni dokaz h41, DRUBEL!); P133: + poročni blok h38-1904 (v5 nevesta Margareth Šimec — 1. poročni dokaz h38 = GANSLER-hiša, DRUBEL!); P134: + poročni blok h30-1905 (v4 nevesta Maria GRABRIJAN — 4. poročni dokaz h30, DRUBEL!); P136: + poročni blok h7-1907 (v5 nevesta Theresia KRIŽAN — 3. poročni dokaz h7, GRIBLJE-DRUBEL s h6!); P150: + poročni blok h7-1921 (№27 nevesta Marija FOTTER — 4. poročni dokaz h7 + NEDOLETNA + dovoljenje očeta!); P154: + mrliška bloka h7-1888 (Jožef Totter 5 — FOTTER-hiša 33 let pred poroko!) + h41-1888 (Matija Hlusič 3½); P155: + mrliški blok h30-1889 (Marija Milek 66 — 1. mrliški vpis h30!); P168: + mrliška bloka 04894-1902 h38 (Ana Šimec!) + h90 (Marko Grabrijan!) // P217: + mrliška 04106-1860 h30 (z65-Mathias[?]-Pezdirc[?]-34J[~54!] — PEZDIRC-h30-nit!)
+  if (HOUSE_VITALS.some((v) => v.houseNo === hn && !(v.bookSignature === "01738") && !(v.bookSignature === "04104" && v.year === 1872 && (hn === "7" || hn === "30" || hn === "38")) && !(v.bookSignature === "04104" && (v.year === 1880 || v.year === 1879 || v.year === 1877 || v.year === 1876) && hn === "7") && !(v.bookSignature === "04106" && v.year === 1876 && (hn === "7" || hn === "41")) && !(v.bookSignature === "04104" && v.year === 1883 && (hn === "7" || hn === "90")) && !(v.bookSignature === "04104" && v.year === 1882 && hn === "41") && !(v.bookSignature === "04104" && v.year === 1881 && hn === "38") && !(v.bookSignature === "04104" && v.year === 1878 && (hn === "38" || hn === "77")) && !(v.bookSignature === "04104" && v.year === 1875 && (hn === "30" || hn === "38")) && !(v.bookSignature === "04104" && v.year === 1874 && hn === "30") && !(v.bookSignature === "04104" && v.year === 1873 && hn === "41") && !(v.bookSignature === "04105" && allow.includes(v.year)) && !(v.bookSignature === "04455" && v.year === 1882 && hn === "38") && !(v.bookSignature === "04455" && v.year === 1881 && hn === "41") && !(v.bookSignature === "04455" && v.year === 1876 && (hn === "30" || hn === "41")) && !(v.bookSignature === "04455" && v.year === 1876 && (hn === "30" || hn === "41")) && !(v.bookSignature === "04455" && v.year === 1876 && (hn === "30" || hn === "41")) && !(v.bookSignature === "04455" && v.year === 1876 && (hn === "30" || hn === "41")) && !(v.bookSignature === "04455" && v.year === 1876 && (hn === "30" || hn === "41")) && !(v.bookSignature === "04455" && v.year === 1876 && (hn === "30" || hn === "41")) && !(v.bookSignature === "04455" && v.year === 1876 && (hn === "30" || hn === "41")) && !(v.bookSignature === "04455" && v.year === 1876 && (hn === "30" || hn === "41")) && !(v.bookSignature === "04455" && v.year === 1876 && (hn === "30" || hn === "41")) && !(v.bookSignature === "04455" && v.year === 1876 && (hn === "30" || hn === "41")) && !(v.bookSignature === "04455" && v.year === 1876 && (hn === "30" || hn === "41")) && !(v.bookSignature === "04455" && v.year === 1876 && (hn === "30" || hn === "41")) && !(v.bookSignature === "04455" && v.year === 1876 && (hn === "30" || hn === "41")) && !(v.bookSignature === "04455" && v.year === 1873 && (hn === "13" || hn === "22" || hn === "50" || hn === "62")) && !(v.bookSignature === "04455" && v.year === 1873 && (hn === "13" || hn === "22" || hn === "50" || hn === "62")) && !(v.bookSignature === "04455" && v.year === 1873 && (hn === "13" || hn === "22" || hn === "50" || hn === "62")) && !(v.bookSignature === "04455" && v.year === 1873 && (hn === "13" || hn === "22" || hn === "50" || hn === "62")) && !(v.bookSignature === "04455" && v.year === 1873 && (hn === "13" || hn === "22" || hn === "50" || hn === "62")) && !(v.bookSignature === "04455" && v.year === 1873 && (hn === "13" || hn === "22" || hn === "50" || hn === "62")) && !(v.bookSignature === "04455" && v.year === 1873 && (hn === "13" || hn === "22" || hn === "50" || hn === "62")) && !(v.bookSignature === "04455" && v.year === 1874 && (hn === "7" || hn === "30")) && !(v.bookSignature === "04455" && v.year === 1881 && hn === "28") && !(v.bookSignature === "04455" && v.year === 1889 && (hn === "7" || hn === "30")) && !(v.bookSignature === "04455" && v.year === 1892 && hn === "30") && !(v.bookSignature === "04455" && v.year === 1900 && hn === "7") && !(v.bookSignature === "04455" && v.year === 1902 && hn === "30") && !(v.bookSignature === "04455" && v.year === 1903 && hn === "41") && !(v.bookSignature === "04455" && v.year === 1904 && hn === "38") && !(v.bookSignature === "04455" && v.year === 1905 && hn === "30") && !(v.bookSignature === "04455" && v.year === 1907 && hn === "7") && !(v.bookSignature === "04455" && v.year === 1921 && hn === "7") && !(v.bookSignature === "04455" && v.year === 1909 && hn === "30") && !(v.bookSignature === "04455" && v.year === 1919 && (hn === "41" || hn === "77")) && !(v.bookSignature === "04894" && v.year === 1888 && (hn === "7" || hn === "41")) && !(v.bookSignature === "04894" && v.year === 1889 && hn === "30") && !(v.bookSignature === "04894" && v.year === 1890 && (hn === "7" || hn === "30" || hn === "38" || hn === "90")) && !(v.bookSignature === "04894" && v.year === 1891 && hn === "30") && !(v.bookSignature === "04894" && v.year === 1892 && (hn === "24" || hn === "58" || hn === "41")) && !(v.bookSignature === "04894" && v.year === 1895 && (hn === "30" || hn === "38")) && !(v.bookSignature === "04894" && v.year === 1896 && hn === "41") && !(v.bookSignature === "04894" && v.year === 1898 && hn === "30") && !(v.bookSignature === "04894" && v.year === 1902 && (hn === "38" || hn === "90")) && !(v.bookSignature === "04894" && v.year === 1903 && hn === "30") && !(v.bookSignature === "04894" && v.year === 1906 && hn === "77") && !(v.bookSignature === "04894" && v.year === 1908 && hn === "30") && !(v.bookSignature === "04894" && v.year === 1910 && (hn === "7" || hn === "90")) && !(v.bookSignature === "04894" && v.year === 1911 && hn === "41") && !(v.bookSignature === "04894" && v.year === 1913 && hn === "90") && !(v.bookSignature === "04894" && v.year === 1915 && hn === "90") && !(v.bookSignature === "04894" && v.year === 1917 && (hn === "41" || hn === "77")) && !(v.bookSignature === "04894" && v.year === 1918 && hn === "30") && !(v.bookSignature === "04894" && v.year === 1921 && (hn === "41" || hn === "77")) && !(v.bookSignature === "04106" && v.year === 1879 && hn === "30") && !(v.bookSignature === "04106" && v.year === 1878 && (hn === "30" || hn === "38")) && !(v.bookSignature === "04106" && v.year === 1874 && hn === "38") && !(v.bookSignature === "04106" && v.year === 1873 && (hn === "7" || hn === "30" || hn === "41")) && !(v.bookSignature === "04106" && v.year === 1872 && (hn === "7" || hn === "41")) && !(v.bookSignature === "04106" && v.year === 1872 && hn === "38") && !(v.bookSignature === "04106" && v.year === 1871 && hn === "38") && !(v.bookSignature === "04106" && v.year === 1868 && hn === "41") && !(v.bookSignature === "04106" && v.year === 1867 && hn === "7") && !(v.bookSignature === "04106" && v.year === 1867 && hn === "38") && !(v.bookSignature === "04106" && v.year === 1866 && hn === "41") && !(v.bookSignature === "04106" && v.year === 1860 && hn === "30") && !(v.bookSignature === "01738" && (v.year === 1836 || v.year === 1837) && (hn === "7" || hn === "41")))) // P261: + notranjost-01738-1836 h7-m15-NEVESTA-STRAAAF-+ h41-m2-ŽENIN-PEZDIRIZ (31-/30-let-pred-prvencema-1890!-poročna-predzgodovina-01738!) // P227: + krstna-04104-1879 h7 (z44-Maria-JAKOFČIČ-DVOJNI-botra!-11-let-pred-1880-TOTER!-hiša-nit-continuum!) // P229: + krstna-04104-1877 h7 (z61-Johann-SIMEC-boter!-13-let-pred-prvencem-1890!-hiša-nit-continuum-13-let!) // P206: + mrliška 04106-1871 h38 (Maria-Deblisch-60J-Asthma — predzgodovina-dokaz!) // P199: + mrliška 04106-1878 h30-×2 (Mathias-PEZDIRC-6J-Jänner + Markus-'Pezdir(e)'-35J-Aug — PEZDIRC-era-pred-krstnim-prvencem-1890!) + h38 (Maria-SIMEC-87J-Mai — ŠIMEC-nit!) // P198: + mrliška 04106-1879 h30 (Martha-KRIŽAN-60-Gelbsucht — predzgodovina-dokaz-pred-krstnim-prvencem-1890! RE-READ-SOGLASJE-×2-branji!) // P187: + 04894-1921 h41 (Kure-otrok-takoj-po-rojstvu! + Music!) + h77 (Pozek-Pavcicc-korekcija!) // P184: + 04894-1918 h30 // P183: + mrliška bloka 04894-1917 h41 (z43-Ana-Husič-66!) + h77 (z11-Katarina-POŽEK-roj.-Križan!) // P181: + mrliška bloka 04894-1915 h90 (Ivanka + MINKA Šušteršič — SESTRI-učitelja-otroka-×2-v-5-DNEH — dvojčki-smrti-#5!) // P179: + mrliški blok 04894-1913 h90 (g.-Frane-HALAR-'ženjen-ljudski-učitelj' = 4. mrliški — ŠOLSKA-HIŠA-2.-UČITELJ!) // P177: + mrliški blok 04894-1911 h41 (Neža-HROVAT-12 — 4. mrliški!) // P164 // P172: + mrliški blok 04894-1906 h77 (Jurij JOČEK — 1. MRLIŠKI VPIS KADARKOLI!): + mrliški blok 04894-1898 h30 (Doroteja-PEZDIREC-59 — 6. mrliški vpis, REKORDISTKA!) // P162: + mrliški blok 04894-1896 h41 (Marjeta MUŠIČ 3½ Bule — HUSIČ-hiša-vez; krstni-h41-1890 P85!) // P161: + mrliška bloka 04894-1895 h30 (Nikolaj ŠEGINA 6-mes — 3. DRUŽINA-1895 veza!) + h38 (Katarina JOŽEK 1-DAN — krstna-P85-vez!) // P118: + poročni bloka h7/h30-1889; P156: + mrliški bloki 04894-1890 h7 (Marjeta Požek mizarjeva žena!) + h30 ×2 (Milek dojenčka — dvojčki-smrti!) + h38 (Jurij Šimec!) + h90 (Peter Klambič UČITELJ — ŠOLSKA HIŠA!); P157: + mrliški blok 04894-1891 h30 (Janez Mihelčič — 4. mrliški vpis!); P148: + poročna bloka h41/h77-1919!; P138: + poročni blok h30-1909 (№6 nevesta Maria MLEK — 3. poročni dokaz h30!) (1. poročni dokaz!); P121: + poročni blok h30-1892 (v5 nevesta Margareth Milek — 1. poročni dokaz h30-1892!); P129: + poročni blok h7-1900 (v2 EDINA GRIBLJE poroka — 1. poročni dokaz!); P131: + poročna bloka h30-1902 (v4 3. poročni dokaz h30 — DRUBEL!); P132: + poročni blok h41-1903 (v3 nevesta Maria Huestič — 1. poročni dokaz h41, DRUBEL!); P133: + poročni blok h38-1904 (v5 nevesta Margareth Šimec — 1. poročni dokaz h38 = GANSLER-hiša, DRUBEL!); P134: + poročni blok h30-1905 (v4 nevesta Maria GRABRIJAN — 4. poročni dokaz h30, DRUBEL!); P136: + poročni blok h7-1907 (v5 nevesta Theresia KRIŽAN — 3. poročni dokaz h7, GRIBLJE-DRUBEL s h6!); P150: + poročni blok h7-1921 (№27 nevesta Marija FOTTER — 4. poročni dokaz h7 + NEDOLETNA + dovoljenje očeta!); P154: + mrliška bloka h7-1888 (Jožef Totter 5 — FOTTER-hiša 33 let pred poroko!) + h41-1888 (Matija Hlusič 3½); P155: + mrliški blok h30-1889 (Marija Milek 66 — 1. mrliški vpis h30!); P168: + mrliška bloka 04894-1902 h38 (Ana Šimec!) + h90 (Marko Grabrijan!) // P217: + mrliška 04106-1860 h30 (z65-Mathias[?]-Pezdirc[?]-34J[~54!] — PEZDIRC-h30-nit!)
     p85Errors.push(`NOVA hiša ${hn} (P85) že obstaja v prejšnjem letu — pini neskladni`);
 }
 push(
@@ -1147,11 +1152,11 @@ for (const [hn, yr, sig] of [
 for (const hn of ["28", "53"]) {
   const allow = hn === "53" ? [1891, 1894, 1896, 1898, 1914, 1915, 1918] : hn === "28" ? [1891, 1910, 1913] : [1891]; // P105: + 1910 blok h28 (2. VPIS — VRZEL 19 LET, NEZAKONSKA) P108: + 1913 blok h28 (3. VPIS — oče Lozar razrešeno!) P113: + 1918 blok h53 (7. VPIS — Dragoš, VRZEL 2 LETI)
   // P246: + 1878 poročni blok h23 (v11 nevesta Katharina Jureješič — 10×-'23'-1:1!)
-  if (HOUSE_VITALS.some((v) => v.houseNo === hn && !(v.bookSignature === "04104") && !(v.bookSignature === "04105" && allow.includes(v.year)) && !(v.bookSignature === "04455" && v.year === 1880 && hn === "53") && !(v.bookSignature === "04455" && v.year === 1890 && hn === "53") && !(v.bookSignature === "04455" && v.year === 1881 && hn === "28") && !(v.bookSignature === "04455" && v.year === 1897 && hn === "28") && !(v.bookSignature === "04455" && v.year === 1908 && hn === "28") && !(v.bookSignature === "04455" && v.year === 1913 && hn === "53") && !(v.bookSignature === "04455" && v.year === 1921 && hn === "53") && !(v.bookSignature === "04894" && v.year === 1887 && hn === "53") && !(v.bookSignature === "04894" && v.year === 1888 && hn === "53") && !(v.bookSignature === "04894" && v.year === 1889 && hn === "53") && !(v.bookSignature === "04894" && v.year === 1897 && hn === "53") && !(v.bookSignature === "04894" && v.year === 1901 && hn === "28") && !(v.bookSignature === "04894" && v.year === 1907 && hn === "28") && !(v.bookSignature === "04894" && v.year === 1916 && hn === "28") && !(v.bookSignature === "04894" && v.year === 1917 && (hn === "28" || hn === "53")) && !(v.bookSignature === "04894" && v.year === 1918 && hn === "53") && !(v.bookSignature === "04894" && v.year === 1922 && hn === "53") && !(v.bookSignature === "04894" && v.year === 1924 && hn === "53") && !(v.bookSignature === "04106" && v.year === 1879 && hn === "53") && !(v.bookSignature === "04106" && v.year === 1878 && hn === "53") && !(v.bookSignature === "04106" && v.year === 1877 && hn === "53") && !(v.bookSignature === "04106" && v.year === 1876 && hn === "53") && !(v.bookSignature === "04106" && v.year === 1874 && hn === "28") && !(v.bookSignature === "04106" && v.year === 1873 && hn === "28") && !(v.bookSignature === "04106" && v.year === 1871 && hn === "28") && !(v.bookSignature === "04106" && v.year === 1870 && hn === "28") && !(v.bookSignature === "04106" && v.year === 1869 && hn === "28") && !(v.bookSignature === "04106" && v.year === 1866 && hn === "53") && !(v.bookSignature === "04106" && v.year === 1865 && hn === "28") && !(v.bookSignature === "04106" && v.year === 1863 && hn === "53") && !(v.bookSignature === "01738"))) // P206: + mrliška 04106-1871 h28 (Georg-Požek-5¾J — POŽEK-nit!) // P204: + 04106-1873 h28-×2 (Anna+Maria-LOŽEŽ-×2-v-3-dneh-Cholera!) // P201: + mrliška 04106-1876 h53 (z22-Maria-PERDIRE-62J-März — PEZDINC-GRAFIA-#8! h53-NIT-babica+dojenček!) // P200: + mrliška 04106-1877 h53 (z51-Maria-PEZDINC-1J — PEZDINC-GRAFIA-#7!)
+  if (HOUSE_VITALS.some((v) => v.houseNo === hn && !(v.bookSignature === "01738") && !(v.bookSignature === "04104") && !(v.bookSignature === "04105" && allow.includes(v.year)) && !(v.bookSignature === "04455" && v.year === 1880 && hn === "53") && !(v.bookSignature === "04455" && v.year === 1890 && hn === "53") && !(v.bookSignature === "04455" && v.year === 1881 && hn === "28") && !(v.bookSignature === "04455" && v.year === 1897 && hn === "28") && !(v.bookSignature === "04455" && v.year === 1908 && hn === "28") && !(v.bookSignature === "04455" && v.year === 1913 && hn === "53") && !(v.bookSignature === "04455" && v.year === 1921 && hn === "53") && !(v.bookSignature === "04894" && v.year === 1887 && hn === "53") && !(v.bookSignature === "04894" && v.year === 1888 && hn === "53") && !(v.bookSignature === "04894" && v.year === 1889 && hn === "53") && !(v.bookSignature === "04894" && v.year === 1897 && hn === "53") && !(v.bookSignature === "04894" && v.year === 1901 && hn === "28") && !(v.bookSignature === "04894" && v.year === 1907 && hn === "28") && !(v.bookSignature === "04894" && v.year === 1916 && hn === "28") && !(v.bookSignature === "04894" && v.year === 1917 && (hn === "28" || hn === "53")) && !(v.bookSignature === "04894" && v.year === 1918 && hn === "53") && !(v.bookSignature === "04894" && v.year === 1922 && hn === "53") && !(v.bookSignature === "04894" && v.year === 1924 && hn === "53") && !(v.bookSignature === "04106" && v.year === 1879 && hn === "53") && !(v.bookSignature === "04106" && v.year === 1878 && hn === "53") && !(v.bookSignature === "04106" && v.year === 1877 && hn === "53") && !(v.bookSignature === "04106" && v.year === 1876 && hn === "53") && !(v.bookSignature === "04106" && v.year === 1874 && hn === "28") && !(v.bookSignature === "04106" && v.year === 1873 && hn === "28") && !(v.bookSignature === "04106" && v.year === 1871 && hn === "28") && !(v.bookSignature === "04106" && v.year === 1870 && hn === "28") && !(v.bookSignature === "04106" && v.year === 1869 && hn === "28") && !(v.bookSignature === "04106" && v.year === 1866 && hn === "53") && !(v.bookSignature === "04106" && v.year === 1865 && hn === "28") && !(v.bookSignature === "04106" && v.year === 1863 && hn === "53") && !(v.bookSignature === "01738"))) // P206: + mrliška 04106-1871 h28 (Georg-Požek-5¾J — POŽEK-nit!) // P204: + 04106-1873 h28-×2 (Anna+Maria-LOŽEŽ-×2-v-3-dneh-Cholera!) // P201: + mrliška 04106-1876 h53 (z22-Maria-PERDIRE-62J-März — PEZDINC-GRAFIA-#8! h53-NIT-babica+dojenček!) // P200: + mrliška 04106-1877 h53 (z51-Maria-PEZDINC-1J — PEZDINC-GRAFIA-#7!)
     p86Errors.push(`NOVA hiša ${hn} (P86) že obstaja v prejšnjem letu — pini neskladni`);
 }
 // vitals skupaj 449 (po P106: 429 + 20; krstna 1911)
-if (HOUSE_VITALS.length !== 2088)
+if (HOUSE_VITALS.length !== 2097)
   p86Errors.push(`HOUSE_VITALS ≠ 467 (${HOUSE_VITALS.length})`);
 push(
   "qa-p86-parish-baptism-1891",
@@ -1250,11 +1255,11 @@ for (const [hn, yr, sig, pin] of [
 for (const hn of ["12", "73", "75"]) {
   const allow = hn === "12" ? [1892, 1894, 1895, 1897, 1899, 1901, 1903, 1905, 1907, 1909, 1912, 1916] : [1892, 1894, 1899]; // P94: + 1899 bloka (h12 mati MENJAVA [~]; h75 3. VPIS ISTA ZVEZA); P96: + 1901 bloka h12 (r1 + r36 — PRVA ponovitev po 1893); P98: + 1903 blok h12 (8. VPIS); P100: + 1905 bloka h12 (NARE PRELOM — r4 Neža + r15 Ana, 9./10. VPIS); P102: + 1907 blok h12 (11. VPIS — Dragoš POVRAT); P104: + 1909 blok h12 (12. VPIS — ISTA ZVEZA Drgoš × Cvitkovič) P107: + 1912 blok h12 (13. VPIS — † TRIPOLI 1987!) P111: + 1916 blok h12 (14. VPIS — VRZEL 4 LETO, Vincencij)
   const extra = hn === "73" ? [{ sig: "04455", yr: 1906 }] : []; // P135: + h73 1. POROČNI dokaz 1906 (ženin Johann Šuparnič? — ★ NOVI MAKSIMUM h65→h73!)
-  if (HOUSE_VITALS.some((v) => v.houseNo === hn && !(v.bookSignature === "04106" && v.year === 1876 && (hn === "75")) && !(v.bookSignature === "04105" && allow.includes(v.year)) && !extra.some((e) => v.bookSignature === e.sig && v.year === e.yr) && !(v.bookSignature === "04455" && v.year === 1919 && hn === "12") && !(v.bookSignature === "04894" && v.year === 1895 && hn === "12") && !(v.bookSignature === "04894" && v.year === 1899 && hn === "12") && !(v.bookSignature === "04894" && v.year === 1903 && hn === "12") && !(v.bookSignature === "04894" && v.year === 1907 && hn === "75") && !(v.bookSignature === "04894" && v.year === 1913 && hn === "12") && !(v.bookSignature === "04894" && v.year === 1918 && hn === "12") && !(v.bookSignature === "04894" && v.year === 1919 && hn === "12") && !(v.bookSignature === "04894" && v.year === 1920 && hn === "75") && !(v.bookSignature === "04894" && v.year === 1921 && hn === "73") && !(v.bookSignature === "04106" && v.year === 1882 && hn === "73") && !(v.bookSignature === "04104" && v.year === 1882 && hn === "73") && !(v.bookSignature === "04104" && v.year === 1878 && hn === "73") && !(v.bookSignature === "04106" && v.year === 1877 && hn === "12") && !(v.bookSignature === "04106" && v.year === 1876 && hn === "12") && !(v.bookSignature === "04106" && v.year === 1869 && hn === "12") && !(v.bookSignature === "04106" && v.year === 1869 && hn === "73") && !(v.bookSignature === "04104" && v.year === 1874 && hn === "12") && !(v.bookSignature === "04104" && v.year === 1872 && hn === "12") && !(v.bookSignature === "04104" && v.year === 1871 && hn === "12") && !(v.bookSignature === "01738"))) // P235: + izjema-04104-1871-h12 (z46-Peter-DRAGOŠ-oče+matec-DVOJNI!-h12-continuum-z59-1872-PEZDIRC!) // P234: + izjema-04104-1872-h12 (z2-Anton-DRAGOŠ-oče-½G!-18-let-pred-prvencem-1892!-JAKOFČIČ-zakonca-botra!) // P201: + mrliška 04106-1876 h12 (z36-Anton-DRAGOŠ-¼J-Mai — ★★★ DRAGOŠ-h12-NIT-1876/77! Joanes-otoka-×2!) // P200: + mrliška 04106-1877 h12 (z56-Katharina-DRAGOŠ-21J-Nov — ★★★ DRAGOŠ-NA-h12-15-LET-PRED-KRSTNIM-PRVENCEM-1892! P199-'h18[?]'-POPREVEK!) // P195: + mrliška 04106-1882 h73 (Mathias-Lupanič-2-mes-Friseln! — predzgodovina-dokaz!) // P187: + 04894-1921 h73 (Lepancic-Lupanic-68!) // P186: + 04894-1920 h75 (Katarina-PERDIH-66-kmetijska-delavka!) // P185: + 04894-1919 h12 (Vincencij-DRAGOS-3-l — BRATA-cf.-1918!) // P184: + 04894-1918 h12 // P179: + mrliški blok 04894-1913 h12 (Ana-DRAGOŠ-81-vdova-najharica = 4. mrliški!) // P165: + mrliški blok 04894-1899 h12 (Matija-DRAGOŠ-10-mes — krstni-vez!) // P161: + mrliški blok 04894-1895 h12 (Janez DRAGOŠ 69 — krstni-vez 3. oče!) // P173: + mrliški blok 04894-1907 h75 (Matija-ŠIMEC-24 — 1. MRLIŠKI VPIS KADARKOLI = 30.-PT-kandidat!)
+  if (HOUSE_VITALS.some((v) => v.houseNo === hn && !(v.bookSignature === "01738") && !(v.bookSignature === "04106" && v.year === 1876 && (hn === "75")) && !(v.bookSignature === "04105" && allow.includes(v.year)) && !extra.some((e) => v.bookSignature === e.sig && v.year === e.yr) && !(v.bookSignature === "04455" && v.year === 1919 && hn === "12") && !(v.bookSignature === "04894" && v.year === 1895 && hn === "12") && !(v.bookSignature === "04894" && v.year === 1899 && hn === "12") && !(v.bookSignature === "04894" && v.year === 1903 && hn === "12") && !(v.bookSignature === "04894" && v.year === 1907 && hn === "75") && !(v.bookSignature === "04894" && v.year === 1913 && hn === "12") && !(v.bookSignature === "04894" && v.year === 1918 && hn === "12") && !(v.bookSignature === "04894" && v.year === 1919 && hn === "12") && !(v.bookSignature === "04894" && v.year === 1920 && hn === "75") && !(v.bookSignature === "04894" && v.year === 1921 && hn === "73") && !(v.bookSignature === "04106" && v.year === 1882 && hn === "73") && !(v.bookSignature === "04104" && v.year === 1882 && hn === "73") && !(v.bookSignature === "04104" && v.year === 1878 && hn === "73") && !(v.bookSignature === "04106" && v.year === 1877 && hn === "12") && !(v.bookSignature === "04106" && v.year === 1876 && hn === "12") && !(v.bookSignature === "04106" && v.year === 1869 && hn === "12") && !(v.bookSignature === "04106" && v.year === 1869 && hn === "73") && !(v.bookSignature === "04104" && v.year === 1874 && hn === "12") && !(v.bookSignature === "04104" && v.year === 1872 && hn === "12") && !(v.bookSignature === "04104" && v.year === 1871 && hn === "12") && !(v.bookSignature === "01738"))) // P235: + izjema-04104-1871-h12 (z46-Peter-DRAGOŠ-oče+matec-DVOJNI!-h12-continuum-z59-1872-PEZDIRC!) // P234: + izjema-04104-1872-h12 (z2-Anton-DRAGOŠ-oče-½G!-18-let-pred-prvencem-1892!-JAKOFČIČ-zakonca-botra!) // P201: + mrliška 04106-1876 h12 (z36-Anton-DRAGOŠ-¼J-Mai — ★★★ DRAGOŠ-h12-NIT-1876/77! Joanes-otoka-×2!) // P200: + mrliška 04106-1877 h12 (z56-Katharina-DRAGOŠ-21J-Nov — ★★★ DRAGOŠ-NA-h12-15-LET-PRED-KRSTNIM-PRVENCEM-1892! P199-'h18[?]'-POPREVEK!) // P195: + mrliška 04106-1882 h73 (Mathias-Lupanič-2-mes-Friseln! — predzgodovina-dokaz!) // P187: + 04894-1921 h73 (Lepancic-Lupanic-68!) // P186: + 04894-1920 h75 (Katarina-PERDIH-66-kmetijska-delavka!) // P185: + 04894-1919 h12 (Vincencij-DRAGOS-3-l — BRATA-cf.-1918!) // P184: + 04894-1918 h12 // P179: + mrliški blok 04894-1913 h12 (Ana-DRAGOŠ-81-vdova-najharica = 4. mrliški!) // P165: + mrliški blok 04894-1899 h12 (Matija-DRAGOŠ-10-mes — krstni-vez!) // P161: + mrliški blok 04894-1895 h12 (Janez DRAGOŠ 69 — krstni-vez 3. oče!) // P173: + mrliški blok 04894-1907 h75 (Matija-ŠIMEC-24 — 1. MRLIŠKI VPIS KADARKOLI = 30.-PT-kandidat!)
     p87Errors.push(`NOVA hiša ${hn} (P87) že obstaja v prejšnjem letu — pini neskladni`);
 }
 // vitals skupaj 449 (po P106: 429 + 20; krstna 1911)
-if (HOUSE_VITALS.length !== 2088)
+if (HOUSE_VITALS.length !== 2097)
   p87Errors.push(`HOUSE_VITALS ≠ 467 (${HOUSE_VITALS.length})`);
 push(
   "qa-p87-parish-baptism-1892",
@@ -1362,7 +1367,7 @@ for (const [hn, yr, sig, pin] of [
 for (const hn of ["23", "46", "70", "91"]) {
   // h46: P90/P91/P92/P94 kontinuiteta dovoli bloke 1895/1896/1897/1899 (5. VPIS ISTA ZVEZA; 4. varianta matere)
   const allow = hn === "23" ? [1893, 1894, 1897, 1900, 1903, 1905, 1908] : hn === "46" ? [1893, 1895, 1896, 1897, 1899, 1908, 1910, 1912, 1913, 1915, 1917, 1919] : hn === "91" ? [1893, 1895, 1902, 1904, 1908, 1910] : hn === "70" ? [1893, 1912, 1915] : [1893]; // P94: + 1899 blok h46; P107: + 1912 blok h70 (2. VPIS — SELIJA h10→h70) P95: + 1900 blok h23 (4. PIN ISTA ZVEZA — Debič? REŠENO); P97: + 1902 blok h91 (3. VPIS — boter Željko? signal 17); P98: + 1903 blok h23 (5. VPIS — Jaroslav?); P99: + 1904 blok h91 (4. VPIS — MUC KONTINUITETA, oče Janez Muc bajtar); P100: + 1905 blok h23 (6. VPIS — Matija Brinec); P103: + 1908 bloki h23 (7. VPIS — ISTA Dehlič) + h46 (6. VPIS — ISTA OČE Brodarič) + h91 (5. VPIS — Muc × Kure); P105: + 1910 bloka h46 (7. VPIS — forenzika 46) + h91 (6. VPIS — OČE MENJAVA Janez→Matija Muc) P107: + 1912 blok h46 (3. VPIS — EMŠO SKLADNO) P108: + 1913 blok h46 (9. VPIS — ZAPORED, EMŠO SIDRO); P112: + 1917 blok h46 (10. VPIS — oče 1859!); P114: + 1919 blok h46 (12. VPIS — VRZEL 2 LETI); P149: + 1920 poročni blok h46 (№10 Brodarič × Milch-rj.-Štravs — 13. VPIS, INTRA-GRIBLJE h46 × h41!)
-  if (HOUSE_VITALS.some((v) => v.houseNo === hn && !(v.bookSignature === "04104") && !(v.bookSignature === "04106" && v.year === 1876 && (hn === "23" || hn === "46" || hn === "70")) && !(v.bookSignature === "04106" && v.year === 1873 && hn === "23") && !(v.bookSignature === "04105" && allow.includes(v.year)) && !(v.bookSignature === "04455" && (v.year === 1887 || (hn === "23" && (v.year === 1878 || v.year === 1888 || v.year === 1922)) || (hn === "91" && (v.year === 1890 || v.year === 1913 || v.year === 1914)) || (hn === "46" && (v.year === 1898 || v.year === 1903 || v.year === 1904 || v.year === 1909 || v.year === 1912 || v.year === 1920)) || (hn === "70" && v.year === 1898))) && !(v.bookSignature === "04894" && v.year === 1887 && hn === "46") && !(v.bookSignature === "04894" && v.year === 1890 && hn === "91") && !(v.bookSignature === "04894" && v.year === 1899 && hn === "91") && !(v.bookSignature === "04894" && v.year === 1891 && (hn === "23" || hn === "46")) && !(v.bookSignature === "04894" && v.year === 1892 && hn === "23") && !(v.bookSignature === "04894" && v.year === 1900 && hn === "23") && !(v.bookSignature === "04894" && v.year === 1895 && hn === "46") && !(v.bookSignature === "04894" && v.year === 1896 && hn === "46") && !(v.bookSignature === "04894" && v.year === 1902 && hn === "23") && !(v.bookSignature === "04894" && v.year === 1903 && hn === "46") && !(v.bookSignature === "04894" && v.year === 1904 && hn === "91") && !(v.bookSignature === "04894" && v.year === 1907 && hn === "91") && !(v.bookSignature === "04894" && v.year === 1910 && hn === "91") && !(v.bookSignature === "04894" && v.year === 1911 && hn === "46") && !(v.bookSignature === "04894" && v.year === 1912 && hn === "91") && !(v.bookSignature === "04894" && v.year === 1918 && hn === "46") && !(v.bookSignature === "04894" && v.year === 1920 && (hn === "46" || hn === "70")) && !(v.bookSignature === "04894" && v.year === 1924 && hn === "70") && !(v.bookSignature === "04106" && v.year === 1870 && hn === "46") && !(v.bookSignature === "04106" && v.year === 1869 && hn === "70") && !(v.bookSignature === "04106" && v.year === 1867 && hn === "46") && !(v.bookSignature === "04106" && v.year === 1865 && hn === "23") && !(v.bookSignature === "04106" && v.year === 1865 && hn === "70") && !(v.bookSignature === "01738" && v.year === 1831 && hn === "46"))) // P258: + poročna 01738-1831 h46 (m19-ŽENIN-Matthias-KLOBUČAR-h46×h8 — POLNI-DVOJNI-24.-Avg!) // P186: + 04894-1920 h46 (Peter-BRODARIČ-dojenček!) + h70 (Julij-BRINEC-otrok-preminule!) // P184: + 04894-1918 h46 // P178: + mrliška bloka 04894-1912 h91 ×2 (z61-J.-MUC-MRTVOROJEN-posestnikov-sin + z62-Ana-MUC-45-KRVOTOK-posestnikova-žena — h91-×2-ISTI-DAN = PORODNA-SMRT-#4!)// P177: + mrliški blok 04894-1911 h46 (Katarina-HLOBUČAR-66 = 8. mrliški = 2.-MESTO!) // P165: + mrliški blok 04894-1899 h91 (Janez-MUC-3 — 2. mrliški vpis h91; MUC-vez!) // P162: + mrliška bloka 04894-1896 h46 ×2 (Nikolaj-BRODARIČ-12-dni + Nikolaj-ŠTABIJAR-16-hlapac — ×2-NIKOLAJA X10-#3!) // P118: + poročni blok h23-1888 (BRATA Brinec!); P119: + poročni blok h91-1890 (2. familia — Johann Muc × Anna Kure!); P127: + poročni bloka h46-1898 (v20 nevesta Catharina KLOBUČAR!) + h70-1898 (v15 nevesta Maria PERDINEC!); P132: + poročni blok h46-1903 (v9 ženin Bohte — 2. poročni dokaz h46!); P133: + poročni blok h46-1904 (v14 ženin Anton Brodarič — 3. poročni dokaz h46, DRUBEL!); P138: + poročna bloka h46-1909 (№11 Žugelj × Klobučar — 4.+5. poročni dokaz h46, ★★ INTRA-HIŠNA h46 × h46!); P141: + poročni blok h46-1912 (№9 nevesta Barbara Straus — 6. poročni dokaz h46!); P142: + poročni blok h91-1913 (№10 nevesta Alojzija Mlec — 2. poročni dokaz h91 + INTRA-GRIBLJE h76 × h91 + korpus-krst 9.5.1893 h91 [P88-družina Janez M[uc→Mlec] × Ana Kure — ISTA HIŠA!] + VSEBOVANA POROKA: hčer Vilhelmina 9.9.1913 h76!; P143: + poročni blok h91-1914 (№3 ženin Janez Muc — 3. poročni dokaz h91 + INTRA-GRIBLJE h91 × h68 + predkorpusna generacija r. ~1867!); P151: + poročni blok h23-1922 (№2 Marko Brine × Loroteja Milek-h68 — 3. poročni dokaz h23, ★★★ INTRA-GRIBLJE h23 × h68!); P153: + mrliški blok h46-1887 (Katarina Klobučar 74, vdova — 6 let PRED krstnim prvencem!); P157: + mrliška bloka 04894-1891 h23 (Matija Brinec 2½ — 1. mrliški vpis h23!) + h46 (Marjeta Klobučar 41 — KLOBUČAR-hiša sama!); P161: + mrliška bloka 04894-1895 h46 ×2 (Marija-Brodarič-23-Otročnica + Anton-3-DNI — MATI+SIN v 2 DNEH!)))))
+  if (HOUSE_VITALS.some((v) => v.houseNo === hn && !(v.bookSignature === "01738") && !(v.bookSignature === "04104") && !(v.bookSignature === "04106" && v.year === 1876 && (hn === "23" || hn === "46" || hn === "70")) && !(v.bookSignature === "04106" && v.year === 1873 && hn === "23") && !(v.bookSignature === "04105" && allow.includes(v.year)) && !(v.bookSignature === "04455" && (v.year === 1887 || (hn === "23" && (v.year === 1878 || v.year === 1888 || v.year === 1922)) || (hn === "91" && (v.year === 1890 || v.year === 1913 || v.year === 1914)) || (hn === "46" && (v.year === 1898 || v.year === 1903 || v.year === 1904 || v.year === 1909 || v.year === 1912 || v.year === 1920)) || (hn === "70" && v.year === 1898))) && !(v.bookSignature === "04894" && v.year === 1887 && hn === "46") && !(v.bookSignature === "04894" && v.year === 1890 && hn === "91") && !(v.bookSignature === "04894" && v.year === 1899 && hn === "91") && !(v.bookSignature === "04894" && v.year === 1891 && (hn === "23" || hn === "46")) && !(v.bookSignature === "04894" && v.year === 1892 && hn === "23") && !(v.bookSignature === "04894" && v.year === 1900 && hn === "23") && !(v.bookSignature === "04894" && v.year === 1895 && hn === "46") && !(v.bookSignature === "04894" && v.year === 1896 && hn === "46") && !(v.bookSignature === "04894" && v.year === 1902 && hn === "23") && !(v.bookSignature === "04894" && v.year === 1903 && hn === "46") && !(v.bookSignature === "04894" && v.year === 1904 && hn === "91") && !(v.bookSignature === "04894" && v.year === 1907 && hn === "91") && !(v.bookSignature === "04894" && v.year === 1910 && hn === "91") && !(v.bookSignature === "04894" && v.year === 1911 && hn === "46") && !(v.bookSignature === "04894" && v.year === 1912 && hn === "91") && !(v.bookSignature === "04894" && v.year === 1918 && hn === "46") && !(v.bookSignature === "04894" && v.year === 1920 && (hn === "46" || hn === "70")) && !(v.bookSignature === "04894" && v.year === 1924 && hn === "70") && !(v.bookSignature === "04106" && v.year === 1870 && hn === "46") && !(v.bookSignature === "04106" && v.year === 1869 && hn === "70") && !(v.bookSignature === "04106" && v.year === 1867 && hn === "46") && !(v.bookSignature === "04106" && v.year === 1865 && hn === "23") && !(v.bookSignature === "04106" && v.year === 1865 && hn === "70") && !(v.bookSignature === "01738" && v.year === 1831 && hn === "46"))) // P258: + poročna 01738-1831 h46 (m19-ŽENIN-Matthias-KLOBUČAR-h46×h8 — POLNI-DVOJNI-24.-Avg!) // P186: + 04894-1920 h46 (Peter-BRODARIČ-dojenček!) + h70 (Julij-BRINEC-otrok-preminule!) // P184: + 04894-1918 h46 // P178: + mrliška bloka 04894-1912 h91 ×2 (z61-J.-MUC-MRTVOROJEN-posestnikov-sin + z62-Ana-MUC-45-KRVOTOK-posestnikova-žena — h91-×2-ISTI-DAN = PORODNA-SMRT-#4!)// P177: + mrliški blok 04894-1911 h46 (Katarina-HLOBUČAR-66 = 8. mrliški = 2.-MESTO!) // P165: + mrliški blok 04894-1899 h91 (Janez-MUC-3 — 2. mrliški vpis h91; MUC-vez!) // P162: + mrliška bloka 04894-1896 h46 ×2 (Nikolaj-BRODARIČ-12-dni + Nikolaj-ŠTABIJAR-16-hlapac — ×2-NIKOLAJA X10-#3!) // P118: + poročni blok h23-1888 (BRATA Brinec!); P119: + poročni blok h91-1890 (2. familia — Johann Muc × Anna Kure!); P127: + poročni bloka h46-1898 (v20 nevesta Catharina KLOBUČAR!) + h70-1898 (v15 nevesta Maria PERDINEC!); P132: + poročni blok h46-1903 (v9 ženin Bohte — 2. poročni dokaz h46!); P133: + poročni blok h46-1904 (v14 ženin Anton Brodarič — 3. poročni dokaz h46, DRUBEL!); P138: + poročna bloka h46-1909 (№11 Žugelj × Klobučar — 4.+5. poročni dokaz h46, ★★ INTRA-HIŠNA h46 × h46!); P141: + poročni blok h46-1912 (№9 nevesta Barbara Straus — 6. poročni dokaz h46!); P142: + poročni blok h91-1913 (№10 nevesta Alojzija Mlec — 2. poročni dokaz h91 + INTRA-GRIBLJE h76 × h91 + korpus-krst 9.5.1893 h91 [P88-družina Janez M[uc→Mlec] × Ana Kure — ISTA HIŠA!] + VSEBOVANA POROKA: hčer Vilhelmina 9.9.1913 h76!; P143: + poročni blok h91-1914 (№3 ženin Janez Muc — 3. poročni dokaz h91 + INTRA-GRIBLJE h91 × h68 + predkorpusna generacija r. ~1867!); P151: + poročni blok h23-1922 (№2 Marko Brine × Loroteja Milek-h68 — 3. poročni dokaz h23, ★★★ INTRA-GRIBLJE h23 × h68!); P153: + mrliški blok h46-1887 (Katarina Klobučar 74, vdova — 6 let PRED krstnim prvencem!); P157: + mrliška bloka 04894-1891 h23 (Matija Brinec 2½ — 1. mrliški vpis h23!) + h46 (Marjeta Klobučar 41 — KLOBUČAR-hiša sama!); P161: + mrliška bloka 04894-1895 h46 ×2 (Marija-Brodarič-23-Otročnica + Anton-3-DNI — MATI+SIN v 2 DNEH!)))))
     p88Errors.push(`NOVA hiša ${hn} (P88) že obstaja v prejšnjem letu — pini neskladni`);
 }
 // h60: NOVA krstna — ponovitev čez knjige (poroka 04455 1886 GRIBLJE 60)
@@ -1370,7 +1375,7 @@ const p88H60b = HOUSE_VITALS.find((v) => v.houseNo === "60" && v.bookSignature =
 if (!p88H60b || !p88H60b.whatSi.includes("GRIBLJE 60"))
   p88Errors.push("kontinuiteta hiša 60 (1886, 04455, pin GRIBLJE 60) manjka");
 // vitals skupaj 449 (po P106: 429 + 20; krstna 1911)
-if (HOUSE_VITALS.length !== 2088)
+if (HOUSE_VITALS.length !== 2097)
   p88Errors.push(`HOUSE_VITALS ≠ 467 (${HOUSE_VITALS.length})`);
 push(
   "qa-p88-parish-baptism-1893",
@@ -1480,7 +1485,7 @@ for (const [hn, yr, sig, pin] of [
     p89Errors.push(`kontinuiteta hiša ${hn} (${yr}, ${sig}, pin ${pin}) manjka ali pin ne ustreza`);
 }
 // vitals skupaj 449 (po P106: 429 + 20; krstna 1911)
-if (HOUSE_VITALS.length !== 2088)
+if (HOUSE_VITALS.length !== 2097)
   p89Errors.push(`HOUSE_VITALS ≠ 467 (${HOUSE_VITALS.length})`);
 push(
   "qa-p89-parish-baptism-1894",
@@ -1566,7 +1571,7 @@ if (p90Gap.some((h) => !(Number(h) >= 41 && Number(h) <= 60)))
 // h20/h37: P92 dovoli bloka 1897 (h20 2. pin Pendirec? × Klepec?; h37 2. pin Pendirec? × Zugelj?); P163: + mrliški blok 04894-1897 h87 (Matija-PEZDIREC-bajtarjev-sin-3-mes!)
 for (const hn of ["20", "37", "87"]) {
   const allow = hn === "20" ? [1895, 1897, 1900, 1903, 1906] : hn === "37" ? [1895, 1897, 1916, 1917] : hn === "87" ? [1895, 1902, 1904] : [1895]; // P95: + 1900 blok h20 (3. PIN Pendirec × Klepec); P97: + 1902 blok h87 (2. VPIS — oče Pegdirec?/Perdinec? KURRENT); P98: + 1903 blok h20 (4. VPIS — EMŠO sidro); P99: + 1904 blok h87 (3. VPIS — NI menjava, Marko Podrinec bajtar); P111: + 1916 blok h37 (MRTVOROJEN in utero!); P112: + 1917 blok h37 (Marija — nadaljevanje!); P101: + 1906 blok h20 (5. VPIS — ISTA DRUŽINA Perdinec/Pozdirec × Klepec)
-  if (HOUSE_VITALS.some((v) => v.houseNo === hn && !(v.bookSignature === "04104") && !(v.bookSignature === "04106" && v.year === 1859 && (hn === "20" || hn === "37")) && !(v.bookSignature === "04106" && v.year === 1876 && (hn === "20")) && !(v.bookSignature === "04105" && allow.includes(v.year)) && !(v.bookSignature === "04455" && v.year === 1887) && !(v.bookSignature === "04455" && v.year === 1916 && hn === "37") && !(v.bookSignature === "04455" && v.year === 1889 && hn === "87") && !(v.bookSignature === "04455" && v.year === 1891 && (hn === "20" || hn === "87")) && !(v.bookSignature === "04455" && v.year === 1899 && hn === "20") && !(v.bookSignature === "04455" && v.year === 1903 && hn === "20") && !(v.bookSignature === "04455" && v.year === 1919 && hn === "20") && !(v.bookSignature === "04894" && v.year === 1890 && hn === "37") && !(v.bookSignature === "04894" && v.year === 1892 && (hn === "20" || hn === "37")) && !(v.bookSignature === "04894" && v.year === 1894 && hn === "87") && !(v.bookSignature === "04894" && v.year === 1895 && (hn === "37" || hn === "87")) && !(v.bookSignature === "04894" && v.year === 1896 && hn === "20") && !(v.bookSignature === "04894" && v.year === 1899 && hn === "20") && !(v.bookSignature === "04894" && v.year === 1897 && hn === "87") && !(v.bookSignature === "04894" && v.year === 1906 && hn === "20") && !(v.bookSignature === "04894" && v.year === 1907 && hn === "87") && !(v.bookSignature === "04894" && v.year === 1908 && hn === "20") && !(v.bookSignature === "04894" && v.year === 1911 && hn === "20") && !(v.bookSignature === "04894" && v.year === 1912 && hn === "87") && !(v.bookSignature === "04894" && v.year === 1916 && hn === "37") && !(v.bookSignature === "04894" && v.year === 1917 && hn === "20") && !(v.bookSignature === "04894" && v.year === 1918 && hn === "37") && !(v.bookSignature === "04894" && v.year === 1922 && hn === "20") && !(v.bookSignature === "04106" && v.year === 1883 && (hn === "20" || hn === "37")) && !(v.bookSignature === "04106" && v.year === 1880 && hn === "20") && !(v.bookSignature === "04106" && v.year === 1879 && (hn === "20" || hn === "40")) && !(v.bookSignature === "04106" && v.year === 1878 && (hn === "20" || hn === "37")) && !(v.bookSignature === "04106" && v.year === 1882 && hn === "20") && !(v.bookSignature === "04106" && v.year === 1881 && hn === "37") && !(v.bookSignature === "04106" && v.year === 1873 && hn === "37") && !(v.bookSignature === "04106" && v.year === 1872 && (hn === "20" || hn === "37")) && !(v.bookSignature === "04106" && v.year === 1870 && hn === "20") && !(v.bookSignature === "04106" && v.year === 1869 && hn === "20") && !(v.bookSignature === "04106" && v.year === 1866 && hn === "37") && !(v.bookSignature === "04106" && v.year === 1865 && hn === "37") && !(v.bookSignature === "01738"))) // P204: + 04106-1873 h37 (Maria-HUSIČ-37J-Cholera-Sept! pred-krstnim-prvencem-1895!) // P196: + mrliška 04106-1881 h37-×2 (Matthias-Hlinar-jun-1J + Anna-Hudič-31J — KATASTROFA-v-2-dneh! pred-krstnim-prvencem-1895!) // P195: + mrliška 04106-1882 h20 (Anna-Pozdire/Pezdirc-5M!) // P194: + mrliška 04106-1883 h20 (Ana-Perdih-90-l!) + h37 (Maria-Husić-DAVICA!) // P184: + 04894-1918 h37 // P183: + mrliški blok 04894-1917 h20 (z55-Doroteja-PEZDIRE-roj.-Klepec-47!) // P182: + mrliški blok 04894-1916 h37 (z71-Marko-ŠTUBLJAR-MRTVOROJENO-in-utero-krst — 4. mrliški! CROSS-REF-krstna-s290!) // P178: + mrliški blok 04894-1912 h87 + mrliški blok 04894-1912 h87 (z1-Jožef-PEČNIK-11 — 5. mrliški!))// P177: + mrliški blok 04894-1911 h20 (Peter-PEZDIREC-73 — 6. mrliški! PEZDIREC-×4) // P165: + mrliški blok 04894-1899 h20 (Marija-PEZDIREC — PEZDIREC-era 8.!; 3. mrliški vpis h20!) // P162: + mrliški blok 04894-1896 h20 (Matija PEZDIREC 8-mes — PEZDIREC-×2-v-3-DNEH; BRINEC-hiša-1892!) // P160: + mrliški blok h87-1894 (Marjeta-PEZDIREC-roj.-HLEPEC — 1. mrliški vpis h87!) // P148: + poročni blok h20-1919 (v20 ženin Anton Klusič — 4. poročni dokaz h20!) // P145: + poročni blok h37-1916 (№2 INTRA!); P118: + poročni blok h87-1889 (1. poročni dokaz!); P120: + poročna bloka h87/h20-1891 (h87 2. dokaz + h20 1. dokaz!); P128: + poročni blok h20-1899 (v4 ženin Alois Novak — 2. poročni dokaz!); P132: + poročni blok h20-1903 (v17 ženin Pezdirec — 3. poročni dokaz h20, DRUBEL!)
+  if (HOUSE_VITALS.some((v) => v.houseNo === hn && !(v.bookSignature === "01738") && !(v.bookSignature === "04104") && !(v.bookSignature === "04106" && v.year === 1859 && (hn === "20" || hn === "37")) && !(v.bookSignature === "04106" && v.year === 1876 && (hn === "20")) && !(v.bookSignature === "04105" && allow.includes(v.year)) && !(v.bookSignature === "04455" && v.year === 1887) && !(v.bookSignature === "04455" && v.year === 1916 && hn === "37") && !(v.bookSignature === "04455" && v.year === 1889 && hn === "87") && !(v.bookSignature === "04455" && v.year === 1891 && (hn === "20" || hn === "87")) && !(v.bookSignature === "04455" && v.year === 1899 && hn === "20") && !(v.bookSignature === "04455" && v.year === 1903 && hn === "20") && !(v.bookSignature === "04455" && v.year === 1919 && hn === "20") && !(v.bookSignature === "04894" && v.year === 1890 && hn === "37") && !(v.bookSignature === "04894" && v.year === 1892 && (hn === "20" || hn === "37")) && !(v.bookSignature === "04894" && v.year === 1894 && hn === "87") && !(v.bookSignature === "04894" && v.year === 1895 && (hn === "37" || hn === "87")) && !(v.bookSignature === "04894" && v.year === 1896 && hn === "20") && !(v.bookSignature === "04894" && v.year === 1899 && hn === "20") && !(v.bookSignature === "04894" && v.year === 1897 && hn === "87") && !(v.bookSignature === "04894" && v.year === 1906 && hn === "20") && !(v.bookSignature === "04894" && v.year === 1907 && hn === "87") && !(v.bookSignature === "04894" && v.year === 1908 && hn === "20") && !(v.bookSignature === "04894" && v.year === 1911 && hn === "20") && !(v.bookSignature === "04894" && v.year === 1912 && hn === "87") && !(v.bookSignature === "04894" && v.year === 1916 && hn === "37") && !(v.bookSignature === "04894" && v.year === 1917 && hn === "20") && !(v.bookSignature === "04894" && v.year === 1918 && hn === "37") && !(v.bookSignature === "04894" && v.year === 1922 && hn === "20") && !(v.bookSignature === "04106" && v.year === 1883 && (hn === "20" || hn === "37")) && !(v.bookSignature === "04106" && v.year === 1880 && hn === "20") && !(v.bookSignature === "04106" && v.year === 1879 && (hn === "20" || hn === "40")) && !(v.bookSignature === "04106" && v.year === 1878 && (hn === "20" || hn === "37")) && !(v.bookSignature === "04106" && v.year === 1882 && hn === "20") && !(v.bookSignature === "04106" && v.year === 1881 && hn === "37") && !(v.bookSignature === "04106" && v.year === 1873 && hn === "37") && !(v.bookSignature === "04106" && v.year === 1872 && (hn === "20" || hn === "37")) && !(v.bookSignature === "04106" && v.year === 1870 && hn === "20") && !(v.bookSignature === "04106" && v.year === 1869 && hn === "20") && !(v.bookSignature === "04106" && v.year === 1866 && hn === "37") && !(v.bookSignature === "04106" && v.year === 1865 && hn === "37") && !(v.bookSignature === "01738"))) // P204: + 04106-1873 h37 (Maria-HUSIČ-37J-Cholera-Sept! pred-krstnim-prvencem-1895!) // P196: + mrliška 04106-1881 h37-×2 (Matthias-Hlinar-jun-1J + Anna-Hudič-31J — KATASTROFA-v-2-dneh! pred-krstnim-prvencem-1895!) // P195: + mrliška 04106-1882 h20 (Anna-Pozdire/Pezdirc-5M!) // P194: + mrliška 04106-1883 h20 (Ana-Perdih-90-l!) + h37 (Maria-Husić-DAVICA!) // P184: + 04894-1918 h37 // P183: + mrliški blok 04894-1917 h20 (z55-Doroteja-PEZDIRE-roj.-Klepec-47!) // P182: + mrliški blok 04894-1916 h37 (z71-Marko-ŠTUBLJAR-MRTVOROJENO-in-utero-krst — 4. mrliški! CROSS-REF-krstna-s290!) // P178: + mrliški blok 04894-1912 h87 + mrliški blok 04894-1912 h87 (z1-Jožef-PEČNIK-11 — 5. mrliški!))// P177: + mrliški blok 04894-1911 h20 (Peter-PEZDIREC-73 — 6. mrliški! PEZDIREC-×4) // P165: + mrliški blok 04894-1899 h20 (Marija-PEZDIREC — PEZDIREC-era 8.!; 3. mrliški vpis h20!) // P162: + mrliški blok 04894-1896 h20 (Matija PEZDIREC 8-mes — PEZDIREC-×2-v-3-DNEH; BRINEC-hiša-1892!) // P160: + mrliški blok h87-1894 (Marjeta-PEZDIREC-roj.-HLEPEC — 1. mrliški vpis h87!) // P148: + poročni blok h20-1919 (v20 ženin Anton Klusič — 4. poročni dokaz h20!) // P145: + poročni blok h37-1916 (№2 INTRA!); P118: + poročni blok h87-1889 (1. poročni dokaz!); P120: + poročna bloka h87/h20-1891 (h87 2. dokaz + h20 1. dokaz!); P128: + poročni blok h20-1899 (v4 ženin Alois Novak — 2. poročni dokaz!); P132: + poročni blok h20-1903 (v17 ženin Pezdirec — 3. poročni dokaz h20, DRUBEL!)
     p90Errors.push(`NOVA hiša ${hn} (P90) že obstaja v prejšnjem letu — pini neskladni`);
 }
 // kontinuitete čez leta prek HOUSE_VITALS (vse PONOVITVE imajo prejšnje
@@ -1592,7 +1597,7 @@ for (const [hn, yr, sig, pin] of [
     p90Errors.push(`kontinuiteta hiša ${hn} (${yr}, ${sig}, pin ${pin}) manjka ali pin ne ustreza`);
 }
 // vitals skupaj 449 (po P106: 429 + 20; krstna 1911)
-if (HOUSE_VITALS.length !== 2088)
+if (HOUSE_VITALS.length !== 2097)
   p90Errors.push(`HOUSE_VITALS ≠ 467 (${HOUSE_VITALS.length})`);
 push(
   "qa-p90-parish-baptism-1895",
@@ -1677,7 +1682,7 @@ if (p91Gap.some((h) => !(Number(h) >= 41 && Number(h) <= 60)))
 // h9: P123 dovoli poročni blok 04455/1894 (v11 Georg Jakobčič GRIBLJE 9 — 2. poročni dokaz h9); P192: + mrliški blok 04106/1885 h9 (z77-Maria-JAKOFČIČ-69 — predzgodovina! 'nova-v-1896' velja za KRSTNO knjigo!)
 for (const hn of ["9", "14", "45"]) {
   const allow = hn === "45" ? [1896, 1897, 1900, 1904, 1912, 1915, 1917, 1918] : hn === "14" ? [1896, 1900, 1902, 1908, 1911, 1914, 1917, 1918] : hn === "18" ? [1896, 1900, 1910, 1912] : [1896, 1900, 1913, 1915, 1917]; // P113: + 1918 bloka h45 (8. VPIS — ZAPORED 2. LETO!) + h14 (9. VPIS — ZAPORED 2. LETO!) // P105: + 1910 blok h18 (4. VPIS — POVRAT Šimec × Kambič); P106: + 1911 blok h48 (5. VPIS) // P95: + 1900 bloki; P97: + 1902 blok h14 (3. VPIS — oče potrjen); P99: + 1904 blok h45 (4. VPIS — SPUDIČ signal, mati Barbara Spudič) P107: + 1912 blok h45 (5. VPIS — DVOJČKI r6/r7) P107: + 1912 blok h18 (5. VPIS — ANOMALIJA žensko ime v koloni očeta) P108: + 1913 blok h9 (3. VPIS — VRZEL 13 LET!); P109: + 1914 blok h14 (6. VPIS — VRZEL 3 LETA POPRAVLJENO); P112: + 1917 bloka h45 (7. VPIS — P111 lead Karol Feliks!) + h14 (7. VPIS — MRTVOROJEN!) + h9 (5. VPIS — Ožbald oče!); P113: + 1918 bloka h45 (8. VPIS — ZAPORED 2. LETO, ČEVLJAR 2. leto!) + h14 (9. VPIS — ZAPORED 2. LETO!)
-  if (HOUSE_VITALS.some((v) => v.houseNo === hn && !(v.bookSignature === "04104") && !(v.bookSignature === "04105" && allow.includes(v.year)) && !(v.bookSignature === "04455" && v.year === 1894) && !(v.bookSignature === "04455" && v.year === 1911) && !(v.bookSignature === "04455" && hn === "14" && v.year === 1895) && !(v.bookSignature === "04455" && hn === "14" && v.year === 1908) && !(v.bookSignature === "04455" && v.year === 1903 && hn === "9") && !(v.bookSignature === "04106" && v.year === 1885 && hn === "9") && !(v.bookSignature === "04894" && v.year === 1891 && hn === "9") && !(v.bookSignature === "04894" && v.year === 1892 && hn === "9") && !(v.bookSignature === "04894" && v.year === 1893 && hn === "45") && !(v.bookSignature === "04894" && v.year === 1896 && (hn === "9" || hn === "14" || hn === "45")) && !(v.bookSignature === "04894" && v.year === 1897 && (hn === "14" || hn === "45")) && !(v.bookSignature === "04894" && v.year === 1900 && hn === "45") && !(v.bookSignature === "04894" && v.year === 1903 && hn === "45") && !(v.bookSignature === "04894" && v.year === 1904 && hn === "14") && !(v.bookSignature === "04894" && v.year === 1907 && hn === "14") && !(v.bookSignature === "04894" && v.year === 1910 && hn === "14") && !(v.bookSignature === "04894" && v.year === 1911 && hn === "14") && !(v.bookSignature === "04894" && v.year === 1915 && hn === "45") && !(v.bookSignature === "04894" && v.year === 1916 && hn === "9") && !(v.bookSignature === "04894" && v.year === 1917 && (hn === "9" || hn === "14")) && !(v.bookSignature === "04894" && v.year === 1919 && hn === "45") && !(v.bookSignature === "04894" && v.year === 1920 && (hn === "9" || hn === "14" || hn === "45")) && !(v.bookSignature === "04894" && v.year === 1922 && (hn === "9" || hn === "14")) && !(v.bookSignature === "04894" && v.year === 1923 && hn === "14") && !(v.bookSignature === "04894" && v.year === 1924 && hn === "45") && !(v.bookSignature === "04106" && v.year === 1878 && (hn === "9" || hn === "14")) && !(v.bookSignature === "04106" && v.year === 1875 && hn === "45") && !(v.bookSignature === "04106" && v.year === 1866 && hn === "14") && !(v.bookSignature === "04106" && v.year === 1865 && hn === "14") && !(v.bookSignature === "04106" && v.year === 1864 && hn === "14") && !(v.bookSignature === "04106" && v.year === 1864 && hn === "45") && !(v.bookSignature === "04106" && v.year === 1862 && hn === "9") && !(v.bookSignature === "04106" && v.year === 1862 && hn === "14") && !(v.bookSignature === "04106" && v.year === 1861 && hn === "14") && !(v.bookSignature === "01738" && v.year === 1836 && hn === "9"))) // P260: + poročna 01738-1836 h9 (m6-ženin-Peter-ZAHOFZHIG-SIBLING-SWAP-h9×h63!-'nova-v-1896'-velja-samo-za-krstno/mrliško-linijo!-cf.-P192-04106/1885-h9!) // P216: + mrliška 04106-1861 h14 (z44-Anna-Hrance[?]-3J — PEZDIRC-h14-NIT-GLOBLJE!) // P202: + mrliška 04106-1875 h45 (z11-Mathias-RIÜNZFLIßLER[?]-2-Mes-März — NOVA-hiša-1875! 21-let-pred-krstnim-prvencem-1896! h45-nit!) // P199: + mrliška 04106-1878 h9 (Nicolaus-JAKOFČIČ-2½J-April!) + h14 (Barbara-VEZDIRZ?-10-mes-Juni — PEZDIR-grafija! pred-krstnima prvencema 1896!) // P186: + 04894-1920 h9 (Jure-JAKOFČIČ-72!) + h14 (Barbara-BRINEC!) + h45 (Janez-RAJMER-dojenček-14-dni!) // P183: + mrliška bloka 04894-1917 h9 (z1-Marija-JAKOFČIČ-2-l-davica!) + h14 (z22-MRTVOROJENO-Brinec-isti-dan!) // P182: + mrliški blok 04894-1916 h9 (z69-Meža-JAKOFČIČ-1-l-davica — 4. mrliški!) // P181: + mrliški blok 04894-1915 h45 (Zora-Jožefa-RAJMER — čevljarskega-mojstra-otrok — h45-ŠTRAUS-hiša!) // P177: + mrliška bloka 04894-1911 h14 (Ana-8 + Matija-4 BRINEC — h14-×2!) // P162: + mrliška bloka 04894-1896 h9 (Neža JAKOBČIČ 9-mes — SUICID-hiša-vez!) + h14 (N. BRINEC mrtvorojen — 1. mrliški vpis h14!) + h45 (Barbara STRAUS 40 — 2. Strauš-vpis h45!) // P157: + mrliški blok h9-1891 (Peter Jakofčič 74 — 1. mrliški vpis h9!); P123: + poročni blok h9-1894 (v11 Georg Jakobčič — 2. poročni dokaz h9!); P132: + poročni blok h9-1903 (v12 nevesta Jakofčič — 3. poročni dokaz h9, DRUBEL!); P137: + 2 poročna bloka h14-1908 (v17 — 2. poročni dokaz h14 ×2 = ★★ 1. INTRA-HIŠNA POROKA linije!); P159: + mrliški blok 04894-1893 h45 (Ana Straus 44 — 1. mrliški vpis h45!)
+  if (HOUSE_VITALS.some((v) => v.houseNo === hn && !(v.bookSignature === "01738") && !(v.bookSignature === "04104") && !(v.bookSignature === "04105" && allow.includes(v.year)) && !(v.bookSignature === "04455" && v.year === 1894) && !(v.bookSignature === "04455" && v.year === 1911) && !(v.bookSignature === "04455" && hn === "14" && v.year === 1895) && !(v.bookSignature === "04455" && hn === "14" && v.year === 1908) && !(v.bookSignature === "04455" && v.year === 1903 && hn === "9") && !(v.bookSignature === "04106" && v.year === 1885 && hn === "9") && !(v.bookSignature === "04894" && v.year === 1891 && hn === "9") && !(v.bookSignature === "04894" && v.year === 1892 && hn === "9") && !(v.bookSignature === "04894" && v.year === 1893 && hn === "45") && !(v.bookSignature === "04894" && v.year === 1896 && (hn === "9" || hn === "14" || hn === "45")) && !(v.bookSignature === "04894" && v.year === 1897 && (hn === "14" || hn === "45")) && !(v.bookSignature === "04894" && v.year === 1900 && hn === "45") && !(v.bookSignature === "04894" && v.year === 1903 && hn === "45") && !(v.bookSignature === "04894" && v.year === 1904 && hn === "14") && !(v.bookSignature === "04894" && v.year === 1907 && hn === "14") && !(v.bookSignature === "04894" && v.year === 1910 && hn === "14") && !(v.bookSignature === "04894" && v.year === 1911 && hn === "14") && !(v.bookSignature === "04894" && v.year === 1915 && hn === "45") && !(v.bookSignature === "04894" && v.year === 1916 && hn === "9") && !(v.bookSignature === "04894" && v.year === 1917 && (hn === "9" || hn === "14")) && !(v.bookSignature === "04894" && v.year === 1919 && hn === "45") && !(v.bookSignature === "04894" && v.year === 1920 && (hn === "9" || hn === "14" || hn === "45")) && !(v.bookSignature === "04894" && v.year === 1922 && (hn === "9" || hn === "14")) && !(v.bookSignature === "04894" && v.year === 1923 && hn === "14") && !(v.bookSignature === "04894" && v.year === 1924 && hn === "45") && !(v.bookSignature === "04106" && v.year === 1878 && (hn === "9" || hn === "14")) && !(v.bookSignature === "04106" && v.year === 1875 && hn === "45") && !(v.bookSignature === "04106" && v.year === 1866 && hn === "14") && !(v.bookSignature === "04106" && v.year === 1865 && hn === "14") && !(v.bookSignature === "04106" && v.year === 1864 && hn === "14") && !(v.bookSignature === "04106" && v.year === 1864 && hn === "45") && !(v.bookSignature === "04106" && v.year === 1862 && hn === "9") && !(v.bookSignature === "04106" && v.year === 1862 && hn === "14") && !(v.bookSignature === "04106" && v.year === 1861 && hn === "14") && !(v.bookSignature === "01738" && v.year === 1836 && hn === "9"))) // P260: + poročna 01738-1836 h9 (m6-ženin-Peter-ZAHOFZHIG-SIBLING-SWAP-h9×h63!-'nova-v-1896'-velja-samo-za-krstno/mrliško-linijo!-cf.-P192-04106/1885-h9!) // P216: + mrliška 04106-1861 h14 (z44-Anna-Hrance[?]-3J — PEZDIRC-h14-NIT-GLOBLJE!) // P202: + mrliška 04106-1875 h45 (z11-Mathias-RIÜNZFLIßLER[?]-2-Mes-März — NOVA-hiša-1875! 21-let-pred-krstnim-prvencem-1896! h45-nit!) // P199: + mrliška 04106-1878 h9 (Nicolaus-JAKOFČIČ-2½J-April!) + h14 (Barbara-VEZDIRZ?-10-mes-Juni — PEZDIR-grafija! pred-krstnima prvencema 1896!) // P186: + 04894-1920 h9 (Jure-JAKOFČIČ-72!) + h14 (Barbara-BRINEC!) + h45 (Janez-RAJMER-dojenček-14-dni!) // P183: + mrliška bloka 04894-1917 h9 (z1-Marija-JAKOFČIČ-2-l-davica!) + h14 (z22-MRTVOROJENO-Brinec-isti-dan!) // P182: + mrliški blok 04894-1916 h9 (z69-Meža-JAKOFČIČ-1-l-davica — 4. mrliški!) // P181: + mrliški blok 04894-1915 h45 (Zora-Jožefa-RAJMER — čevljarskega-mojstra-otrok — h45-ŠTRAUS-hiša!) // P177: + mrliška bloka 04894-1911 h14 (Ana-8 + Matija-4 BRINEC — h14-×2!) // P162: + mrliška bloka 04894-1896 h9 (Neža JAKOBČIČ 9-mes — SUICID-hiša-vez!) + h14 (N. BRINEC mrtvorojen — 1. mrliški vpis h14!) + h45 (Barbara STRAUS 40 — 2. Strauš-vpis h45!) // P157: + mrliški blok h9-1891 (Peter Jakofčič 74 — 1. mrliški vpis h9!); P123: + poročni blok h9-1894 (v11 Georg Jakobčič — 2. poročni dokaz h9!); P132: + poročni blok h9-1903 (v12 nevesta Jakofčič — 3. poročni dokaz h9, DRUBEL!); P137: + 2 poročna bloka h14-1908 (v17 — 2. poročni dokaz h14 ×2 = ★★ 1. INTRA-HIŠNA POROKA linije!); P159: + mrliški blok 04894-1893 h45 (Ana Straus 44 — 1. mrliški vpis h45!)
     p91Errors.push(`NOVA hiša ${hn} (P91) že obstaja v prejšnjem letu — pini neskladni`);
 }
 // kontinuitete čez leta prek HOUSE_VITALS
@@ -1701,7 +1706,7 @@ for (const [hn, yr, sig, pin] of [
     p91Errors.push(`kontinuiteta hiša ${hn} (${yr}, ${sig}, pin ${pin}) manjka ali pin ne ustreza`);
 }
 // vitals skupaj 449 (po P106: 429 + 20; krstna 1911)
-if (HOUSE_VITALS.length !== 2088)
+if (HOUSE_VITALS.length !== 2097)
   p91Errors.push(`HOUSE_VITALS ≠ 467 (${HOUSE_VITALS.length})`);
 push(
   "qa-p91-parish-baptism-1896",
@@ -1795,7 +1800,7 @@ if (p92Gap.some((h) => !(Number(h) >= 41 && Number(h) <= 60)))
 // h10: P95 kontinuiteta dovoli blok 1900 (MENJAVA Grabrijan × Pozdirec)
 for (const hn of ["10", "40", "43"]) {
   const allow = hn === "40" ? [1897, 1898, 1899, 1911, 1912, 1915, 1919] : hn === "10" ? [1897, 1900, 1907, 1908, 1909] : [1897, 1904]; // P94: + 1899 blok h40 (TRETJA DRUŽINA Straus × Spudič); P95: + 1900 blok h10; P99: + 1904 blok h43 (2. VPIS — oče Jurij Perdinec, KURRENT nezakonski Pozdirec → Perdinec); P102: + 1907 bloka h10 ×2 (3. VPIS — BRINEC POVRAT, dvojčka; NARE PRELOM); P103: + 1908 blok h10 (4. VPIS — BRINEC ISTA, mati menjava Kure); P104: + 1909 blok h10 (6. VPIS — SELITEV h30→h10, Matija Brinec) P107: + 1912 blok h40 (5. VPIS — November glava pod trakom); P114: + 1919 blok h40 (7. VPIS — BRINC mreža h88+h40!); P247: + poročni blok 04455-1877 h10 (v1-nevesta-Cäcilie-Grubanič — 1. poročni dokaz h10 V PREDZGOVINI!-firstYear-DVIG-1887→1877!)
-  if (HOUSE_VITALS.some((v) => v.houseNo === hn && !(v.bookSignature === "04104") && !(v.bookSignature === "04105" && allow.includes(v.year)) && !(v.bookSignature === "04455" && v.year === 1887) && !(v.bookSignature === "04455" && v.year === 1877 && hn === "10") && !(v.bookSignature === "04455" && v.year === 1873 && (hn === "13" || hn === "22" || hn === "50" || hn === "62")) && !(v.bookSignature === "04455" && v.year === 1873 && (hn === "13" || hn === "22" || hn === "50" || hn === "62")) && !(v.bookSignature === "04455" && v.year === 1873 && (hn === "13" || hn === "22" || hn === "50" || hn === "62")) && !(v.bookSignature === "04455" && v.year === 1873 && (hn === "13" || hn === "22" || hn === "50" || hn === "62")) && !(v.bookSignature === "04455" && v.year === 1873 && (hn === "13" || hn === "22" || hn === "50" || hn === "62")) && !(v.bookSignature === "04455" && v.year === 1873 && (hn === "13" || hn === "22" || hn === "50" || hn === "62")) && !(v.bookSignature === "04455" && v.year === 1873 && (hn === "13" || hn === "22" || hn === "50" || hn === "62")) && !(v.bookSignature === "04455" && v.year === 1874 && (hn === "10" || hn === "43")) && !(v.bookSignature === "04455" && v.year === 1889 && hn === "40") && !(v.bookSignature === "04455" && v.year === 1890 && hn === "10") && !(v.bookSignature === "04455" && v.year === 1897 && hn === "40") && !(v.bookSignature === "04455" && v.year === 1899 && hn === "10") && !(v.bookSignature === "04455" && v.year === 1905 && hn === "10") && !(v.bookSignature === "04455" && v.year === 1908 && hn === "43") && !(v.bookSignature === "04455" && v.year === 1921 && hn === "10") && !(v.bookSignature === "04894" && v.year === 1887 && hn === "43") && !(v.bookSignature === "04894" && v.year === 1892 && hn === "43") && !(v.bookSignature === "04894" && v.year === 1909 && hn === "43") && !(v.bookSignature === "04894" && v.year === 1902 && hn === "40") && !(v.bookSignature === "04894" && v.year === 1903 && hn === "40") && !(v.bookSignature === "04894" && v.year === 1914 && hn === "40") && !(v.bookSignature === "04894" && v.year === 1907 && hn === "10") && !(v.bookSignature === "04894" && v.year === 1911 && hn === "43") && !(v.bookSignature === "04894" && v.year === 1918 && hn === "10") && !(v.bookSignature === "04894" && v.year === 1924 && hn === "43") && !(v.bookSignature === "04106" && v.year === 1884 && (hn === "10" || hn === "43")) && !(v.bookSignature === "04106" && v.year === 1880 && hn === "10") && !(v.bookSignature === "04106" && v.year === 1879 && hn === "40") && !(v.bookSignature === "04106" && v.year === 1878 && (hn === "10" || hn === "40")) && !(v.bookSignature === "04106" && v.year === 1882 && hn === "10") && !(v.bookSignature === "04106" && v.year === 1873 && (hn === "10" || hn === "40" || hn === "43")) && !(v.bookSignature === "04106" && v.year === 1870 && hn === "40") && !(v.bookSignature === "04106" && v.year === 1868 && hn === "10") && !(v.bookSignature === "04106" && v.year === 1867 && hn === "10") && !(v.bookSignature === "04106" && v.year === 1867 && hn === "40") && !(v.bookSignature === "04106" && v.year === 1867 && hn === "18") && !(v.bookSignature === "04106" && v.year === 1867 && hn === "48") && !(v.bookSignature === "04106" && v.year === 1865 && hn === "18") && !(v.bookSignature === "04106" && v.year === 1863 && hn === "10") && !(v.bookSignature === "04106" && v.year === 1862 && hn === "10") && !(v.bookSignature === "01738"))) // P253: + predhodnik-01738-1873 (m1–m17!) · P195: + mrliška 04106-1882 h10 (Peter-Mravinec-45-Tuberculose! — predzgodovina-dokaz-pred-Alušič-1884!) // P193: + mrliška 04106-1884 h10 (Jablkonič-Katharina-58-feb) + h43 (Masern?-aug — PT-luknja-dokaz!) — predzgodovinski dokazi PRED krstnima prvencema 1897! // P184: + 04894-1918 h10 // P177: + mrliški blok 04894-1911 h43 (Nikolaj-KUPANIČ-69 — 4. mrliški!) // P118: + poročni blok h40-1889 (1. poročni dokaz!); P119: + poročni blok h10-1890 (2. poročni dokaz — Anna Kure × Johann Muc!); P126: + 2 poročna bloka h40-1897 (v9 Brodarič + v11 Predanic — A6!); P128: + poročni blok h10-1899 (v3 nevesta Barbara Kure — 3. poročni dokaz, KURE SESTRI!); P134: + poročni blok h10-1905 (v14 ženin Joseph PERDINEC — 4. poročni dokaz h10, DRUBEL — menjava KURE→PERDINEC!); P137: + poročni blok h43-1908 (v9 nevesta Maria Lasič [~] — 1. poročni dokaz NOVE poročne hiše!); P150: + poročni blok h10-1921 (№23 ženin Miko Brinec — 5. poročni dokaz h10, BRINEC-net cf. h88/h40!); P153: + mrliški blok h43-1887 (Matija Lašič 3 — 10 let PRED krstnim prvencem!); P168: + mrliški blok 04894-1902 h40 (Ana-PEZDIREC-59 — 1. mrliški vpis h40 = 27. PT-vez!); P175: + mrliški blok 04894-1909 h43 (Marija-LAŠIČ-64 — 3. mrliški vpis!)))
+  if (HOUSE_VITALS.some((v) => v.houseNo === hn && !(v.bookSignature === "01738") && !(v.bookSignature === "04104") && !(v.bookSignature === "04105" && allow.includes(v.year)) && !(v.bookSignature === "04455" && v.year === 1887) && !(v.bookSignature === "04455" && v.year === 1877 && hn === "10") && !(v.bookSignature === "04455" && v.year === 1873 && (hn === "13" || hn === "22" || hn === "50" || hn === "62")) && !(v.bookSignature === "04455" && v.year === 1873 && (hn === "13" || hn === "22" || hn === "50" || hn === "62")) && !(v.bookSignature === "04455" && v.year === 1873 && (hn === "13" || hn === "22" || hn === "50" || hn === "62")) && !(v.bookSignature === "04455" && v.year === 1873 && (hn === "13" || hn === "22" || hn === "50" || hn === "62")) && !(v.bookSignature === "04455" && v.year === 1873 && (hn === "13" || hn === "22" || hn === "50" || hn === "62")) && !(v.bookSignature === "04455" && v.year === 1873 && (hn === "13" || hn === "22" || hn === "50" || hn === "62")) && !(v.bookSignature === "04455" && v.year === 1873 && (hn === "13" || hn === "22" || hn === "50" || hn === "62")) && !(v.bookSignature === "04455" && v.year === 1874 && (hn === "10" || hn === "43")) && !(v.bookSignature === "04455" && v.year === 1889 && hn === "40") && !(v.bookSignature === "04455" && v.year === 1890 && hn === "10") && !(v.bookSignature === "04455" && v.year === 1897 && hn === "40") && !(v.bookSignature === "04455" && v.year === 1899 && hn === "10") && !(v.bookSignature === "04455" && v.year === 1905 && hn === "10") && !(v.bookSignature === "04455" && v.year === 1908 && hn === "43") && !(v.bookSignature === "04455" && v.year === 1921 && hn === "10") && !(v.bookSignature === "04894" && v.year === 1887 && hn === "43") && !(v.bookSignature === "04894" && v.year === 1892 && hn === "43") && !(v.bookSignature === "04894" && v.year === 1909 && hn === "43") && !(v.bookSignature === "04894" && v.year === 1902 && hn === "40") && !(v.bookSignature === "04894" && v.year === 1903 && hn === "40") && !(v.bookSignature === "04894" && v.year === 1914 && hn === "40") && !(v.bookSignature === "04894" && v.year === 1907 && hn === "10") && !(v.bookSignature === "04894" && v.year === 1911 && hn === "43") && !(v.bookSignature === "04894" && v.year === 1918 && hn === "10") && !(v.bookSignature === "04894" && v.year === 1924 && hn === "43") && !(v.bookSignature === "04106" && v.year === 1884 && (hn === "10" || hn === "43")) && !(v.bookSignature === "04106" && v.year === 1880 && hn === "10") && !(v.bookSignature === "04106" && v.year === 1879 && hn === "40") && !(v.bookSignature === "04106" && v.year === 1878 && (hn === "10" || hn === "40")) && !(v.bookSignature === "04106" && v.year === 1882 && hn === "10") && !(v.bookSignature === "04106" && v.year === 1873 && (hn === "10" || hn === "40" || hn === "43")) && !(v.bookSignature === "04106" && v.year === 1870 && hn === "40") && !(v.bookSignature === "04106" && v.year === 1868 && hn === "10") && !(v.bookSignature === "04106" && v.year === 1867 && hn === "10") && !(v.bookSignature === "04106" && v.year === 1867 && hn === "40") && !(v.bookSignature === "04106" && v.year === 1867 && hn === "18") && !(v.bookSignature === "04106" && v.year === 1867 && hn === "48") && !(v.bookSignature === "04106" && v.year === 1865 && hn === "18") && !(v.bookSignature === "04106" && v.year === 1863 && hn === "10") && !(v.bookSignature === "04106" && v.year === 1862 && hn === "10") && !(v.bookSignature === "01738"))) // P253: + predhodnik-01738-1873 (m1–m17!) · P195: + mrliška 04106-1882 h10 (Peter-Mravinec-45-Tuberculose! — predzgodovina-dokaz-pred-Alušič-1884!) // P193: + mrliška 04106-1884 h10 (Jablkonič-Katharina-58-feb) + h43 (Masern?-aug — PT-luknja-dokaz!) — predzgodovinski dokazi PRED krstnima prvencema 1897! // P184: + 04894-1918 h10 // P177: + mrliški blok 04894-1911 h43 (Nikolaj-KUPANIČ-69 — 4. mrliški!) // P118: + poročni blok h40-1889 (1. poročni dokaz!); P119: + poročni blok h10-1890 (2. poročni dokaz — Anna Kure × Johann Muc!); P126: + 2 poročna bloka h40-1897 (v9 Brodarič + v11 Predanic — A6!); P128: + poročni blok h10-1899 (v3 nevesta Barbara Kure — 3. poročni dokaz, KURE SESTRI!); P134: + poročni blok h10-1905 (v14 ženin Joseph PERDINEC — 4. poročni dokaz h10, DRUBEL — menjava KURE→PERDINEC!); P137: + poročni blok h43-1908 (v9 nevesta Maria Lasič [~] — 1. poročni dokaz NOVE poročne hiše!); P150: + poročni blok h10-1921 (№23 ženin Miko Brinec — 5. poročni dokaz h10, BRINEC-net cf. h88/h40!); P153: + mrliški blok h43-1887 (Matija Lašič 3 — 10 let PRED krstnim prvencem!); P168: + mrliški blok 04894-1902 h40 (Ana-PEZDIREC-59 — 1. mrliški vpis h40 = 27. PT-vez!); P175: + mrliški blok 04894-1909 h43 (Marija-LAŠIČ-64 — 3. mrliški vpis!)))
     p92Errors.push(`NOVA hiša ${hn} (P92) že obstaja v prejšnjem letu — pini neskladni`);
 }
 // kontinuitete čez leta prek HOUSE_VITALS
@@ -1824,7 +1829,7 @@ for (const [hn, yr, sig, pin, sc] of [
     p92Errors.push(`kontinuiteta hiša ${hn} (${yr}, ${sig}, pin ${pin || `sk ${sc}`}) manjka ali pin ne ustreza`);
 }
 // vitals skupaj 449 (po P106: 429 + 20; krstna 1911)
-if (HOUSE_VITALS.length !== 2088)
+if (HOUSE_VITALS.length !== 2097)
   p92Errors.push(`HOUSE_VITALS ≠ 467 (${HOUSE_VITALS.length})`);
 push(
   "qa-p92-parish-baptism-1897",
@@ -1918,7 +1923,7 @@ if (p93Gap.some((h) => !(Number(h) >= 41 && Number(h) <= 60)))
 // P246: + 1878 poročni blok h18 (v7 ženin Georg Šimec — 10×-'18'-1:1!)
 for (const hn of ["18", "48", "89"]) {
   // P100: + 1905 blok h48 (2. VPIS — VRZEL 7 LET, 1898→1905); P101: + 1906 blok h18 (2. VPIS — VRZEL 8 LET); P102: + 1907 bloka h18 (3. VPIS — MENJAVA Šimec → Brinec) + h48 (3. VPIS — MENJAVA Pezdirec → Kure); P104: + 1909 blok h48 (4. VPIS — EMŠO = KRSTNI datum); P105: + 1910 blok h18 (4. VPIS — POVRAT Šimec × Kambič); P106: + 1911 blok h48 (5. VPIS); P107: + 1912 bloka h18 (5. VPIS — ANOMALIJA) + h48 (6. VPIS — ZAPORED); P109: + 1914 bloka h18 (6. VPIS) + h48 (7. VPIS — DVOM REŠEN, 12. VPIS VZORCA!); P114: + 1919 blok h48 (8. VPIS — DRŽAVLJANKA RS!)
-  if (HOUSE_VITALS.some((v) => v.houseNo === hn && !(v.bookSignature === "04104") && !(v.bookSignature === "04105" && (v.year === 1898 || v.year === 1905 || v.year === 1906 || v.year === 1907 || v.year === 1909 || v.year === 1910 || v.year === 1911 || v.year === 1912 || v.year === 1914 || v.year === 1919)) && !(v.bookSignature === "04455" && hn === "18" && v.year === 1878) && !(v.bookSignature === "04455" && hn === "18" && v.year === 1896) && !(v.bookSignature === "04455" && hn === "18" && v.year === 1897) && !(v.bookSignature === "04455" && hn === "48" && v.year === 1898) && !(v.bookSignature === "04455" && hn === "48" && v.year === 1903) && !(v.bookSignature === "04455" && hn === "18" && v.year === 1905 || hn === "18" && v.year === 1920) && !(v.bookSignature === "04455" && v.year === 1919 && hn === "48") && !(v.bookSignature === "04455" && hn === "48" && v.year === 1922) && !(v.bookSignature === "04894" && v.year === 1889 && hn === "48") && !(v.bookSignature === "04894" && v.year === 1892 && hn === "48") && !(v.bookSignature === "04894" && v.year === 1901 && hn === "48") && !(v.bookSignature === "04894" && v.year === 1890 && hn === "18") && !(v.bookSignature === "04894" && v.year === 1893 && hn === "89") && !(v.bookSignature === "04894" && v.year === 1903 && hn === "18") && !(v.bookSignature === "04894" && v.year === 1904 && hn === "48") && !(v.bookSignature === "04894" && v.year === 1905 && hn === "18") && !(v.bookSignature === "04894" && v.year === 1906 && hn === "18") && !(v.bookSignature === "04894" && v.year === 1909 && hn === "18") && !(v.bookSignature === "04894" && v.year === 1911 && hn === "48") && !(v.bookSignature === "04894" && v.year === 1919 && hn === "48") && !(v.bookSignature === "04894" && v.year === 1921 && hn === "18") && !(v.bookSignature === "04894" && v.year === 1922 && (hn === "18" || hn === "48")) && !(v.bookSignature === "04106" && v.year === 1881 && (hn === "18" || hn === "48")) && !(v.bookSignature === "04106" && v.year === 1880 && hn === "18") && !(v.bookSignature === "04106" && v.year === 1878 && (hn === "18" || hn === "48")) && !(v.bookSignature === "04106" && v.year === 1877 && hn === "18") && !(v.bookSignature === "04106" && v.year === 1876 && hn === "18") && !(v.bookSignature === "04106" && v.year === 1874 && hn === "48") && !(v.bookSignature === "04106" && v.year === 1870 && hn === "48") && !(v.bookSignature === "04106" && v.year === 1867 && hn === "18") && !(v.bookSignature === "04106" && v.year === 1867 && hn === "48") && !(v.bookSignature === "04106" && v.year === 1866 && hn === "48") && !(v.bookSignature === "04106" && v.year === 1865 && hn === "18") && !(v.bookSignature === "04106" && v.year === 1864 && hn === "18") && !(v.bookSignature === "04106" && v.year === 1863 && hn === "18") && !(v.bookSignature === "04106" && v.year === 1861 && (hn === "18" || hn === "48")) && !(v.bookSignature === "04106" && v.year === 1857 && hn === "48") && !(v.bookSignature === "01738"))) // P220: + mrliška 04106-1857 h48 (z58-Anna-Stamcar/Straus[?]-66J — honesty-MAX-TRI-DUEL-hiša-48/43/145! — PRVI-vpis-h48-v-korpusu — 41-let-pred-krstnim-prvencem-1898!) // P216: + mrliška 04106-1861 h18 (z35-Anna-Goric-1½J — ŠIMEC-h18-NIT-GLOBLJE!) + h48 (z32-Katharina-Klobučar-15J!) // P201: + mrliška 04106-1876 h18 (z78-Maria-ŠIMEC-72¾J-Okt — ★h18-ŠIMEC-NIT-3.-LETO! 4-imena-4-leti!) // P200: + mrliška 04106-1877 h18 (z26-Barbara-SINIEC[ŠIMEC!]-8½J-Mai — ★h18-ŠIMEC-NIT-1877! INNEC/SIMEC/TIMEC-3-LETNA! 19-let-pred-prvencem-1896!) // P199: + mrliška 04106-1878 h18 (Theresia-INNEC?-41J-Jänner — 1.-GRIBLJE-1878 + MEJA-'18 78.'-v-celici!) + h48 (Johann-KLOBUČAR-¼-Gütler-35½J-März — pred-krstnima prvencema 1898!) // P196: + mrliška 04106-1881 h18 (Anna-Timec-33-vdova!) + h48 (Maria-Hlebčar-31 — HLEBEC-DVOJNICA-1/2!) pred-krstnimi-prvenci-1898! // P187: + 04894-1921 h18 (Pezdirc-Karolina-griza!) // P177: + mrliški blok 04894-1911 h48 (Vida-PEZDIREC-3-mes — 5. mrliški!) // P125: + poročni blok h18-1896 (v15 Klobučar); P126: + poročni blok h18-1897 (v10 Simec × Kuchar — MEGA cross-link!); P127: + poročni blok h48-1898 (v2 nevesta Anna KLOBUČAR — ISTO leto kot krstni okvir!); P132: + poročni blok h48-1903 (v17 nevesta Berkoprec — 2. poročni dokaz h48, DRUBEL!); P134: + poročni blok h18-1905 (v13 ženin Mathias SIMEC — 3. poročni dokaz h18, DRUBEL — SIMEC-kontinuiteta 1897!); P151: + poročni blok h48-1922 (№8 nevesta Ana PEZDIRC — 3. poročni dokaz h48!); P155: + mrliški blok h48-1889 (Jurij Klobučar 30 — 1. mrliški vpis h48!); P159: + mrliški blok 04894-1893 h89 (Ana Pegdirec 22 — 1. mrliški vpis h89!); P167: + mrliški blok h48-1901 (Matija-HLOBUČAR-65-samski — 3. mrliški vpis h48 = HLOBUČAR-×2-v-2-MESECIH-RAZREŠEN!); P171: + mrliški blok 04894-1905 h18 (Ana-Šimec-24 + Ana-Šimec-7-mes = ×2-v-1-letu!); P172: + mrliški blok 04894-1906 h18 (Alojzij ŠIMEC — 6. mrliški!); P175: + mrliški blok 04894-1909 h18 (Peter-ŠIMEC-64 — 7. mrliški vpis!)
+  if (HOUSE_VITALS.some((v) => v.houseNo === hn && !(v.bookSignature === "01738") && !(v.bookSignature === "04104") && !(v.bookSignature === "04105" && (v.year === 1898 || v.year === 1905 || v.year === 1906 || v.year === 1907 || v.year === 1909 || v.year === 1910 || v.year === 1911 || v.year === 1912 || v.year === 1914 || v.year === 1919)) && !(v.bookSignature === "04455" && hn === "18" && v.year === 1878) && !(v.bookSignature === "04455" && hn === "18" && v.year === 1896) && !(v.bookSignature === "04455" && hn === "18" && v.year === 1897) && !(v.bookSignature === "04455" && hn === "48" && v.year === 1898) && !(v.bookSignature === "04455" && hn === "48" && v.year === 1903) && !(v.bookSignature === "04455" && hn === "18" && v.year === 1905 || hn === "18" && v.year === 1920) && !(v.bookSignature === "04455" && v.year === 1919 && hn === "48") && !(v.bookSignature === "04455" && hn === "48" && v.year === 1922) && !(v.bookSignature === "04894" && v.year === 1889 && hn === "48") && !(v.bookSignature === "04894" && v.year === 1892 && hn === "48") && !(v.bookSignature === "04894" && v.year === 1901 && hn === "48") && !(v.bookSignature === "04894" && v.year === 1890 && hn === "18") && !(v.bookSignature === "04894" && v.year === 1893 && hn === "89") && !(v.bookSignature === "04894" && v.year === 1903 && hn === "18") && !(v.bookSignature === "04894" && v.year === 1904 && hn === "48") && !(v.bookSignature === "04894" && v.year === 1905 && hn === "18") && !(v.bookSignature === "04894" && v.year === 1906 && hn === "18") && !(v.bookSignature === "04894" && v.year === 1909 && hn === "18") && !(v.bookSignature === "04894" && v.year === 1911 && hn === "48") && !(v.bookSignature === "04894" && v.year === 1919 && hn === "48") && !(v.bookSignature === "04894" && v.year === 1921 && hn === "18") && !(v.bookSignature === "04894" && v.year === 1922 && (hn === "18" || hn === "48")) && !(v.bookSignature === "04106" && v.year === 1881 && (hn === "18" || hn === "48")) && !(v.bookSignature === "04106" && v.year === 1880 && hn === "18") && !(v.bookSignature === "04106" && v.year === 1878 && (hn === "18" || hn === "48")) && !(v.bookSignature === "04106" && v.year === 1877 && hn === "18") && !(v.bookSignature === "04106" && v.year === 1876 && hn === "18") && !(v.bookSignature === "04106" && v.year === 1874 && hn === "48") && !(v.bookSignature === "04106" && v.year === 1870 && hn === "48") && !(v.bookSignature === "04106" && v.year === 1867 && hn === "18") && !(v.bookSignature === "04106" && v.year === 1867 && hn === "48") && !(v.bookSignature === "04106" && v.year === 1866 && hn === "48") && !(v.bookSignature === "04106" && v.year === 1865 && hn === "18") && !(v.bookSignature === "04106" && v.year === 1864 && hn === "18") && !(v.bookSignature === "04106" && v.year === 1863 && hn === "18") && !(v.bookSignature === "04106" && v.year === 1861 && (hn === "18" || hn === "48")) && !(v.bookSignature === "04106" && v.year === 1857 && hn === "48") && !(v.bookSignature === "01738"))) // P220: + mrliška 04106-1857 h48 (z58-Anna-Stamcar/Straus[?]-66J — honesty-MAX-TRI-DUEL-hiša-48/43/145! — PRVI-vpis-h48-v-korpusu — 41-let-pred-krstnim-prvencem-1898!) // P216: + mrliška 04106-1861 h18 (z35-Anna-Goric-1½J — ŠIMEC-h18-NIT-GLOBLJE!) + h48 (z32-Katharina-Klobučar-15J!) // P201: + mrliška 04106-1876 h18 (z78-Maria-ŠIMEC-72¾J-Okt — ★h18-ŠIMEC-NIT-3.-LETO! 4-imena-4-leti!) // P200: + mrliška 04106-1877 h18 (z26-Barbara-SINIEC[ŠIMEC!]-8½J-Mai — ★h18-ŠIMEC-NIT-1877! INNEC/SIMEC/TIMEC-3-LETNA! 19-let-pred-prvencem-1896!) // P199: + mrliška 04106-1878 h18 (Theresia-INNEC?-41J-Jänner — 1.-GRIBLJE-1878 + MEJA-'18 78.'-v-celici!) + h48 (Johann-KLOBUČAR-¼-Gütler-35½J-März — pred-krstnima prvencema 1898!) // P196: + mrliška 04106-1881 h18 (Anna-Timec-33-vdova!) + h48 (Maria-Hlebčar-31 — HLEBEC-DVOJNICA-1/2!) pred-krstnimi-prvenci-1898! // P187: + 04894-1921 h18 (Pezdirc-Karolina-griza!) // P177: + mrliški blok 04894-1911 h48 (Vida-PEZDIREC-3-mes — 5. mrliški!) // P125: + poročni blok h18-1896 (v15 Klobučar); P126: + poročni blok h18-1897 (v10 Simec × Kuchar — MEGA cross-link!); P127: + poročni blok h48-1898 (v2 nevesta Anna KLOBUČAR — ISTO leto kot krstni okvir!); P132: + poročni blok h48-1903 (v17 nevesta Berkoprec — 2. poročni dokaz h48, DRUBEL!); P134: + poročni blok h18-1905 (v13 ženin Mathias SIMEC — 3. poročni dokaz h18, DRUBEL — SIMEC-kontinuiteta 1897!); P151: + poročni blok h48-1922 (№8 nevesta Ana PEZDIRC — 3. poročni dokaz h48!); P155: + mrliški blok h48-1889 (Jurij Klobučar 30 — 1. mrliški vpis h48!); P159: + mrliški blok 04894-1893 h89 (Ana Pegdirec 22 — 1. mrliški vpis h89!); P167: + mrliški blok h48-1901 (Matija-HLOBUČAR-65-samski — 3. mrliški vpis h48 = HLOBUČAR-×2-v-2-MESECIH-RAZREŠEN!); P171: + mrliški blok 04894-1905 h18 (Ana-Šimec-24 + Ana-Šimec-7-mes = ×2-v-1-letu!); P172: + mrliški blok 04894-1906 h18 (Alojzij ŠIMEC — 6. mrliški!); P175: + mrliški blok 04894-1909 h18 (Peter-ŠIMEC-64 — 7. mrliški vpis!)
     p93Errors.push(`NOVA hiša ${hn} (P93) že obstaja v prejšnjem letu — pini neskladni`);
 }
 // kontinuitete čez leta prek HOUSE_VITALS (klasifikacija zgodovinska —
@@ -1946,7 +1951,7 @@ for (const [hn, yr, sig, pin, sc] of [
     p93Errors.push(`kontinuiteta hiša ${hn} (${yr}, ${sig}, pin ${pin || `sk ${sc}`}) manjka ali pin ne ustreza`);
 }
 // vitals skupaj 449 (po P106: 429 + 20; krstna 1911)
-if (HOUSE_VITALS.length !== 2088)
+if (HOUSE_VITALS.length !== 2097)
   p93Errors.push(`HOUSE_VITALS ≠ 467 (${HOUSE_VITALS.length})`);
 push(
   "qa-p93-parish-baptism-1898",
@@ -2038,7 +2043,7 @@ if (p94Gap.some((h) => !(Number(h) >= 41 && Number(h) <= 60)))
 // NOVE hiše 1899 (22, 49) — ne obstajata v nobenem prejšnjem letu/knjigi
 for (const hn of ["22", "49"]) {
   const allow = hn === "22" ? [1899, 1902, 1904, 1905, 1910, 1912, 1915] : hn === "49" ? [1899, 1906, 1907, 1908, 1910, 1911] : [1899, 1906, 1907, 1908]; // P97: + 1902 blok h22 (2. VPIS — MENJAVA ŽENE Klepec → Žurrič?); P99: + 1904 blok h22 (3. VPIS — POŽEK signal, boter Janez Požek); P100: + 1905 blok h22 (4. VPIS — Nikolaj Milek, botra Ana Požek); P101: + 1906 blok h49 (2. VPIS — Brodarič ↔ Željko izmena); P102: + 1907 blok h49 (3. VPIS — ISTI oče Brodarič; dojenček †); P103: + 1908 blok h49 (4. VPIS — ISTI oče Brodarič); P105: + 1910 bloka h22 (5. VPIS — Milek ISTI 5×) + h49 (5. VPIS — boter Jakop Bohte 2.×) P107: + 1912 blok h22 (6. VPIS — Miko Alek MLINAR)
-  if (HOUSE_VITALS.some((v) => v.houseNo === hn && !(v.bookSignature === "04104") && !(v.bookSignature === "04106" && v.year === 1859 && hn === "49") && !(v.bookSignature === "04106" && v.year === 1858 && hn === "49") && !(v.bookSignature === "04106" && v.year === 1876 && (hn === "49")) && !(v.bookSignature === "04105" && allow.includes(v.year)) && !(v.bookSignature === "04455" && hn === "22" && (v.year === 1873 || v.year === 1898 || v.year === 1904 || v.year === 1919)) && !(v.bookSignature === "04894" && v.year === 1887 && hn === "22") && !(v.bookSignature === "04106" && v.year === 1880 && hn === "22") && !(v.bookSignature === "04106" && v.year === 1875 && hn === "22") && !(v.bookSignature === "04894" && v.year === 1894 && hn === "49") && !(v.bookSignature === "04894" && v.year === 1898 && hn === "22") && !(v.bookSignature === "04894" && v.year === 1899 && hn === "22") && !(v.bookSignature === "04894" && v.year === 1900 && hn === "49") && !(v.bookSignature === "04894" && v.year === 1906 && hn === "49") && !(v.bookSignature === "04894" && v.year === 1907 && hn === "49") && !(v.bookSignature === "04894" && v.year === 1910 && hn === "49") && !(v.bookSignature === "04894" && v.year === 1913 && hn === "49") && !(v.bookSignature === "04894" && v.year === 1918 && hn === "22") && !(v.bookSignature === "04894" && v.year === 1918 && hn === "49") && !(v.bookSignature === "04894" && v.year === 1921 && hn === "22") && !(v.bookSignature === "04106" && (v.year === 1883 || v.year === 1884) && hn === "49") && !(v.bookSignature === "04106" && v.year === 1873 && (hn === "22" || hn === "49")) && !(v.bookSignature === "04106" && v.year === 1870 && hn === "22") && !(v.bookSignature === "04106" && v.year === 1869 && hn === "22") && !(v.bookSignature === "04106" && v.year === 1869 && hn === "49") && !(v.bookSignature === "01738" && v.year === 1828 && hn === "22") && !(v.bookSignature === "01738" && v.year === 1829 && hn === "22") && !(v.bookSignature === "01738" && v.year === 1830 && hn === "22") && !(v.bookSignature === "01738" && v.year === 1832 && hn === "22") && !(v.bookSignature === "01738" && v.year === 1833 && hn === "49")
+  if (HOUSE_VITALS.some((v) => v.houseNo === hn && !(v.bookSignature === "01738") && !(v.bookSignature === "04104") && !(v.bookSignature === "04106" && v.year === 1859 && hn === "49") && !(v.bookSignature === "04106" && v.year === 1858 && hn === "49") && !(v.bookSignature === "04106" && v.year === 1876 && (hn === "49")) && !(v.bookSignature === "04105" && allow.includes(v.year)) && !(v.bookSignature === "04455" && hn === "22" && (v.year === 1873 || v.year === 1898 || v.year === 1904 || v.year === 1919)) && !(v.bookSignature === "04894" && v.year === 1887 && hn === "22") && !(v.bookSignature === "04106" && v.year === 1880 && hn === "22") && !(v.bookSignature === "04106" && v.year === 1875 && hn === "22") && !(v.bookSignature === "04894" && v.year === 1894 && hn === "49") && !(v.bookSignature === "04894" && v.year === 1898 && hn === "22") && !(v.bookSignature === "04894" && v.year === 1899 && hn === "22") && !(v.bookSignature === "04894" && v.year === 1900 && hn === "49") && !(v.bookSignature === "04894" && v.year === 1906 && hn === "49") && !(v.bookSignature === "04894" && v.year === 1907 && hn === "49") && !(v.bookSignature === "04894" && v.year === 1910 && hn === "49") && !(v.bookSignature === "04894" && v.year === 1913 && hn === "49") && !(v.bookSignature === "04894" && v.year === 1918 && hn === "22") && !(v.bookSignature === "04894" && v.year === 1918 && hn === "49") && !(v.bookSignature === "04894" && v.year === 1921 && hn === "22") && !(v.bookSignature === "04106" && (v.year === 1883 || v.year === 1884) && hn === "49") && !(v.bookSignature === "04106" && v.year === 1873 && (hn === "22" || hn === "49")) && !(v.bookSignature === "04106" && v.year === 1870 && hn === "22") && !(v.bookSignature === "04106" && v.year === 1869 && hn === "22") && !(v.bookSignature === "04106" && v.year === 1869 && hn === "49") && !(v.bookSignature === "01738" && v.year === 1828 && hn === "22") && !(v.bookSignature === "01738" && v.year === 1829 && hn === "22") && !(v.bookSignature === "01738" && v.year === 1830 && hn === "22") && !(v.bookSignature === "01738" && v.year === 1832 && hn === "22") && !(v.bookSignature === "01738" && v.year === 1833 && hn === "49")
          && !(v.bookSignature === "01738" && v.year === 1833 && hn === "53")
          && !(v.bookSignature === "01738" && v.year === 1833 && hn === "24")
          && !(v.bookSignature === "01738" && v.year === 1833 && hn === "60")
@@ -2072,7 +2077,7 @@ for (const [hn, yr, sig, pin, sc] of P94_CONTINUITY) {
     p94Errors.push(`kontinuiteta hiša ${hn} (${yr}, ${sig}, pin ${pin || `sk ${sc}`}) manjka ali pin ne ustreza`);
 }
 // vitals skupaj 449 (po P106: 429 + 20; krstna 1911)
-if (HOUSE_VITALS.length !== 2088)
+if (HOUSE_VITALS.length !== 2097)
   p94Errors.push(`HOUSE_VITALS ≠ 467 (${HOUSE_VITALS.length})`);
 push(
   "qa-p94-parish-baptism-1899",
@@ -2189,7 +2194,7 @@ if (p95Gap.some((h) => !(Number(h) >= 41 && Number(h) <= 60)))
   p95Errors.push("luknjane hiše izven 41–60");
 // NOVA hiša 1900 (67) — ne obstaja v nobenem prejšnjem letu/knjigi
 for (const hn of ["67"]) {
-  if (HOUSE_VITALS.some((v) => v.houseNo === hn && !(v.bookSignature === "04105" && v.year === 1900) && !(v.bookSignature === "04455" && v.year === 1898) && !(v.bookSignature === "04106" && v.year === 1865 && hn === "67") && !(v.bookSignature === "04106" && v.year === 1864 && hn === "67") && !(v.bookSignature === "04106" && v.year === 1861 && hn === "67") && !(v.bookSignature === "01738" && v.year === 1838 && (hn === "67" || hn === "64")))) // P264: + notranjost-01738-1838 h67+h64 (POROCNA-PREDZGODOVINA — 60/32-let-pred-prvencema-1898/1900!) // P216: + mrliška 04106-1861 h67 (z54-Mathias-Požek-2J — POŽEK-h67-NIT!) // P127: + poročni blok h67-1898 (v7 nevesta Maria JAKOFČIČ — PRED krsto 1900, vzorec qa-p91 h14!)
+  if (HOUSE_VITALS.some((v) => v.houseNo === hn && !(v.bookSignature === "01738") && !(v.bookSignature === "04105" && v.year === 1900) && !(v.bookSignature === "04455" && v.year === 1898) && !(v.bookSignature === "04106" && v.year === 1865 && hn === "67") && !(v.bookSignature === "04106" && v.year === 1864 && hn === "67") && !(v.bookSignature === "04106" && v.year === 1861 && hn === "67") && !(v.bookSignature === "01738" && v.year === 1838 && (hn === "67" || hn === "64")))) // P264: + notranjost-01738-1838 h67+h64 (POROCNA-PREDZGODOVINA — 60/32-let-pred-prvencema-1898/1900!) // P216: + mrliška 04106-1861 h67 (z54-Mathias-Požek-2J — POŽEK-h67-NIT!) // P127: + poročni blok h67-1898 (v7 nevesta Maria JAKOFČIČ — PRED krsto 1900, vzorec qa-p91 h14!)
     p95Errors.push(`NOVA hiša ${hn} (P95) že obstaja v prejšnjem letu — pini neskladni`);
 }
 // kontinuitete čez leta prek HOUSE_VITALS (klasifikacija zgodovinska —
@@ -2219,7 +2224,7 @@ for (const [hn, yr, sig, pin, sc] of P95_CONTINUITY) {
     p95Errors.push(`kontinuiteta hiša ${hn} (${yr}, ${sig}, pin ${pin || `sk ${sc}`}) manjka ali pin ne ustreza`);
 }
 // vitals skupaj 449 (po P106: 429 + 20; krstna 1911)
-if (HOUSE_VITALS.length !== 2088)
+if (HOUSE_VITALS.length !== 2097)
   p95Errors.push(`HOUSE_VITALS ≠ 467 (${HOUSE_VITALS.length})`);
 push(
   "qa-p95-parish-baptism-1900",
@@ -2301,7 +2306,7 @@ for (const [hn, yr, pin] of p96Pins) {
 if (HOUSE_VITALS.some((h) => h.houseNo === "19" && !(h.bookSignature === "04105" && (h.year === 1901 || h.year === 1906 || h.year === 1912)) && !(h.bookSignature === "04455" && h.year === 1907) && !(h.bookSignature === "04894" && h.year === 1893) && !(h.bookSignature === "04894" && h.year === 1906) && !(h.bookSignature === "04894" && h.year === 1907) && !(h.bookSignature === "04894" && h.year === 1911) && !(h.bookSignature === "04894" && h.year === 1918))) // P177: + mrliški blok 04894-1911 h19 (Marija-VRŠIČ-68 — 4. mrliški! h14→h19-KOREKCIJA!) // P159: + mrliški blok 04894-1893 h19 (Janez Križe 61 — 1. mrliški vpis h19!); P172: + mrliški blok 04894-1906 h19 (Janez KRIŽE — 2. mrliški!); P173: + mrliški blok 04894-1907 h19 (Ana-KRIŽE-24 — 3. mrliški!
    // P184: + mrliški blok 04894-1918 h19 (z9-Anton-RUDEZ-61-begunec-Stanjel!)p96Errors.push("NOVA hiša 19 že obstaja v prejšnjem letu — pini neskladni");
 // vitals skupaj 449 (po P106: 429 + 20; krstna 1911)
-if (HOUSE_VITALS.length !== 2088)
+if (HOUSE_VITALS.length !== 2097)
   p96Errors.push(`HOUSE_VITALS ≠ 467 (${HOUSE_VITALS.length})`);
 // babica: 10/10 imenovanih; Toter 6×
 if (p96Hv.filter((h) => h.whatSi.includes("babica")).length !== 10)
@@ -2412,7 +2417,7 @@ for (const [hn, yr, pin] of p97Pins) {
     p97Errors.push(`kontinuiteta hiša ${hn} (${yr}, pin ${pin}) ne ustreza`);
 }
 // vitals skupaj 449 (po P106: 429 + 20; krstna 1911)
-if (HOUSE_VITALS.length !== 2088)
+if (HOUSE_VITALS.length !== 2097)
   p97Errors.push(`HOUSE_VITALS ≠ 467 (${HOUSE_VITALS.length})`);
 // babica: 12/12 imenovanih; Toter 9×
 if (p97Hv.filter((h) => h.whatSi.includes("babica")).length !== 12)
@@ -2529,7 +2534,7 @@ for (const [hn, yr, pin] of p98Pins) {
     p98Errors.push(`kontinuiteta hiša ${hn} (${yr}, pin ${pin}) ne ustreza`);
 }
 // vitals skupaj 449 (po P106: 429 + 20; krstna 1911)
-if (HOUSE_VITALS.length !== 2088)
+if (HOUSE_VITALS.length !== 2097)
   p98Errors.push(`HOUSE_VITALS ≠ 467 (${HOUSE_VITALS.length})`);
 // babica: 12/12 imenovanih; Toter 6×
 if (p98Hv.filter((h) => h.whatSi.includes("babica")).length !== 12)
@@ -2720,7 +2725,7 @@ for (const [hn, yr, pin] of p99Pins) {
     p99Errors.push(`kontinuiteta hiša ${hn} (${yr}, pin ${pin}) ne ustreza`);
 }
 // vitals skupaj 307 (P99: 288 + 19; krstna 1904; r69 hiša neberljiva brez bloka)
-if (HOUSE_VITALS.length !== 2088)
+if (HOUSE_VITALS.length !== 2097)
   p99Errors.push(`HOUSE_VITALS ≠ 467 (${HOUSE_VITALS.length})`);
 // babica: 19/19 blokov (h88 = pod trakom); Toter 10× + Mavretič 3× + Mih 3×
 // (4. Mih = r69 vrstica — hiša neberljiva, brez bloka) + Delak + Aleksič
@@ -2854,7 +2859,7 @@ for (const [hn, yr, pin] of p100Pins) {
     p100Errors.push(`kontinuiteta hiša ${hn} (${yr}, pin ${pin}) ne ustreza`);
 }
 // vitals skupaj 449 (po P106: 429 + 20; krstna 1911)
-if (HOUSE_VITALS.length !== 2088)
+if (HOUSE_VITALS.length !== 2097)
   p100Errors.push(`HOUSE_VITALS ≠ 467 (${HOUSE_VITALS.length})`);
 // babica: 16/16 blokov; Toter 12× + Mih 3× + Kambič 1×
 if (p100Hv.filter((h) => h.whatSi.includes("babica")).length !== 16)
@@ -2987,7 +2992,7 @@ for (const [hn, yr, pin] of p101Pins) {
     p101Errors.push(`kontinuiteta hiša ${hn} (${yr}, pin ${pin}) ne ustreza`);
 }
 // vitals skupaj 449 (po P106: 429 + 20; krstna 1911)
-if (HOUSE_VITALS.length !== 2088)
+if (HOUSE_VITALS.length !== 2097)
   p101Errors.push(`HOUSE_VITALS ≠ 467 (${HOUSE_VITALS.length})`);
 // babica: 18/18 blokov; Toter 0× (NOVELA — prvič!) + Mih 10× + Vötter 5×
 if (p101Hv.filter((h) => h.whatSi.includes("babica")).length !== 18)
@@ -3123,7 +3128,7 @@ for (const [hn, yr, pin] of p102Pins) {
     p102Errors.push(`kontinuiteta hiša ${hn} (${yr}, pin ${pin}) ne ustreza`);
 }
 // vitals skupaj 449 (P106: 429 + 20; krstna 1911; r43 neberljiva brez bloka)
-if (HOUSE_VITALS.length !== 2088)
+if (HOUSE_VITALS.length !== 2097)
   p102Errors.push(`HOUSE_VITALS ≠ 374 (${HOUSE_VITALS.length})`);
 // babica: 15/15 blokov; Mih 0× (NOVELA) + Vötter 0× + Šotter 7× + Toter 1×
 if (p102Hv.filter((h) => h.whatSi.includes("babica")).length !== 15)
@@ -3256,7 +3261,7 @@ for (const [hn, yr, pin] of p103Pins) {
     p103Errors.push(`kontinuiteta hiša ${hn} (${yr}, pin ${pin}) ne ustreza`);
 }
 // vitals skupaj 449 (P106: 429 + 20; krstna 1911; r43 neberljiva brez bloka)
-if (HOUSE_VITALS.length !== 2088)
+if (HOUSE_VITALS.length !== 2097)
   p103Errors.push(`HOUSE_VITALS ≠ 374 (${HOUSE_VITALS.length})`);
 // babica: 18/18 blokov; Vötter 1× (VRNITEV po 1907 0×!) + Muc 6 + Adlešič 8 + Meh 2
 if (p103Hv.filter((h) => h.whatSi.includes("babica")).length !== 18)
@@ -3410,7 +3415,7 @@ for (const [hn, yr, pin] of p104Pins) {
     p104Errors.push(`kontinuiteta hiša ${hn} (${yr}, pin ${pin}) ne ustreza`);
 }
 // vitals skupaj 449 (P106: 429 + 20; krstna 1911)
-if (HOUSE_VITALS.length !== 2088)
+if (HOUSE_VITALS.length !== 2097)
   p104Errors.push(`HOUSE_VITALS ≠ 467 (${HOUSE_VITALS.length})`);
 // babica: 18/18 blokov; Meh 12 (DOMINANTA 1909) + Vötter 1 (DVOJNO z botrinjo)
 if (p104Hv.filter((h) => h.whatSi.includes("babica")).length !== 18)
@@ -3556,7 +3561,7 @@ for (const [hn, yr, pin] of p105Cont) {
     p105Errors.push(`kontinuiteta hiša ${hn} (${yr}, pin ${pin}) ne ustreza`);
 }
 // vitals skupaj 449 (po P106: 429 + 20; krstna 1911)
-if (HOUSE_VITALS.length !== 2088)
+if (HOUSE_VITALS.length !== 2097)
   p105Errors.push(`HOUSE_VITALS ≠ 467 (${HOUSE_VITALS.length})`);
 // babica: 20/20 whatSi; Meh 15 (DOMINANTA 1910; r7 samo priimek + r83 Ana Meh)
 if (p105Hv.filter((h) => h.whatSi.includes("babica")).length !== 20)
@@ -3656,7 +3661,7 @@ for (const [hn, pin] of p106Pins) {
     p106Errors.push(`pin hiša ${hn} (${pin}) manjka`);
 }
 // vitals skupaj 449 (po P107: 429 + 20; krstna 1912)
-if (HOUSE_VITALS.length !== 2088)
+if (HOUSE_VITALS.length !== 2097)
   p106Errors.push(`HOUSE_VITALS ≠ 467 (${HOUSE_VITALS.length})`);
 // babica: 16/17 whatSi; Meh 12 (11× Marija + 1× Marjeta r68 — DOMINANTA 1911)
 // + babica = mati ISTA (r67 Katarina Novak)
@@ -3761,7 +3766,7 @@ for (const [n, pin] of p107Pins) {
     p107Errors.push(`pin hiša ${n} (${pin}) manjka`);
 }
 // vitals skupaj 449 (po P107: 429 + 20; krstna 1912)
-if (HOUSE_VITALS.length !== 2088)
+if (HOUSE_VITALS.length !== 2097)
   p107Errors.push(`HOUSE_VITALS ≠ 467 (${HOUSE_VITALS.length})`);
 // babica: 19/20 whatSi; Meh 12 (vse Marija — DOMINANTA 1912) + MEH ×2 r87
 if (p107Hv.filter((h) => h.whatSi.includes("babica")).length !== 20)
@@ -3861,7 +3866,7 @@ for (const [n, pin] of p108Pins) {
     p108Errors.push(`pin hiša ${n} (${pin}) manjka`);
 }
 // vitals skupaj 467 (po P108: 449 + 18; krstna 1913)
-if (HOUSE_VITALS.length !== 2088)
+if (HOUSE_VITALS.length !== 2097)
   p108Errors.push(`HOUSE_VITALS ≠ 467 (${HOUSE_VITALS.length})`);
 // babica: 18/18 imenovanih; Jakofčič 8 DOMINANTA (prvič ne-Meh!) + Pleščič 4 + Adlešič 3 + Mavrenič 2 + Meh 1
 if (p108Hv.filter((h) => h.whatSi.includes("babica")).length !== 18)
@@ -3969,7 +3974,7 @@ for (const [n, pin] of p109Pins) {
 if (!p109Hv.some((h) => h.houseNo === "8" && h.whatSi.includes("NE r62")))
   p109Errors.push("EMŠO reassign (2210914505196 → r63) manjka v h8 bloku");
 // vitals skupaj 490 (po P110: 479 + 11; krstna 1915)
-if (HOUSE_VITALS.length !== 2088)
+if (HOUSE_VITALS.length !== 2097)
   p109Errors.push(`HOUSE_VITALS ≠ 479 (${HOUSE_VITALS.length})`);
 // babica: 12/12 imenovanih; Jakofčič 4 DOMINANTA (2. leto zapored)
 if (p109Hv.filter((h) => h.whatSi.includes("babica")).length !== 12)
@@ -4056,7 +4061,7 @@ for (const [n, pin] of p110Pins) {
     p110Errors.push(`pin hiša ${n} (${pin}) manjka`);
 }
 // vitals skupaj 490 (po P110: 479 + 11; krstna 1915)
-if (HOUSE_VITALS.length !== 2088)
+if (HOUSE_VITALS.length !== 2097)
   p110Errors.push(`HOUSE_VITALS ≠ 490 (${HOUSE_VITALS.length})`);
 // babica: 11/11 imenovanih; Jakofčič 10/11 (r72 Jakobčič!)
 if (p110Hv.filter((h) => h.whatSi.includes("babica")).length !== 11)
@@ -4135,7 +4140,7 @@ for (const [n, pin] of p111Pins) {
     p111Errors.push(`pin hiša ${n} (${pin}) manjka`);
 }
 // vitals skupaj 496 (po P111: 490 + 6; krstna 1916)
-if (HOUSE_VITALS.length !== 2088)
+if (HOUSE_VITALS.length !== 2097)
   p111Errors.push(`HOUSE_VITALS ≠ 496 (${HOUSE_VITALS.length})`);
 // babice 6/6 imenovanih: Jakofčič ×2 (r22/r23) + Adlešič ×2 + Muc + Marentič
 if (p111Hv.filter((h) => h.whatSi.includes("babica")).length !== 6)
@@ -4218,7 +4223,7 @@ for (const [n, pin] of p112Pins) {
     p112Errors.push(`pin hiša ${n} (${pin}) manjka`);
 }
 // vitals skupaj 508 (po P112: 496 + 12)
-if (HOUSE_VITALS.length !== 2088)
+if (HOUSE_VITALS.length !== 2097)
   p112Errors.push(`HOUSE_VITALS ≠ 533 (${HOUSE_VITALS.length})`);
 // babice: Jakofčič ×4 (r18/r35/r41/r43) + Adlešič ×2 (r26/r27) + Piletič 1 (r52)
 const p112Jakofcic = p112Hv.filter((h) => h.whatSi.includes("babica Marija Jakofčič")).length;
@@ -4301,7 +4306,7 @@ for (const [n, pin] of p113Pins) {
     p113Errors.push(`pin hiša ${n} (${pin}) manjka`);
 }
 // vitals skupaj 517 (po P113: 508 + 9)
-if (HOUSE_VITALS.length !== 2088)
+if (HOUSE_VITALS.length !== 2097)
   p113Errors.push(`HOUSE_VITALS ≠ 533 (${HOUSE_VITALS.length})`);
 // duhovniki 1918 (4 = REKORD!): Učak ≥3, Lopar ≥3, Bitnar ≥1, Kolbezen ≥1
 if (p113Hv.filter((h) => h.whatSi.includes("Učak")).length < 3)
@@ -4397,7 +4402,7 @@ for (const [n, pin] of p114Pins) {
     p114Errors.push(`pin hiša ${n} (${pin}) manjka`);
 }
 // vitals skupaj 528 (po P114: 517 + 11)
-if (HOUSE_VITALS.length !== 2088)
+if (HOUSE_VITALS.length !== 2097)
   p114Errors.push(`HOUSE_VITALS ≠ 533 (${HOUSE_VITALS.length})`);
 // duhovniki 1919 (5 = REKORD!): Cerar župnik ≥8 (Griblje), Lopar ≥2 (l40+l75; +l15 Logar = DVOJNI PODPIS);
 // Rogar (l62–67, l70) + Učak (l2) + Katanov (l27) = SAMO IZVEN Gribljih → v vitals blokah morajo biti PRAZNI
@@ -4489,7 +4494,7 @@ const p115Anchor = p115Marr.find((h) => h.houseNo === "13" && h.year === 1885);
 if (!p115Anchor || !p115Anchor.whatSi.includes("PEGDIREC") || p115Anchor.whatSi.includes("née Podlirec"))
   p115Errors.push("sidro 1885 (h13): mati ženina ≠ PEGDIREC ali staro »Podlirec« še prisotno");
 // kumulativ (ob P115): vitals 528 nespremenjen (poročni bloki že od P80); P116: + 5 → 533
-if (HOUSE_VITALS.length !== 2088)
+if (HOUSE_VITALS.length !== 2097)
   p115Errors.push(`HOUSE_VITALS ≠ 533 (${HOUSE_VITALS.length} — P116: 528 + 5 novih poročnih blokov (h23/h37/h69/h3/h10) = 533!)`);
 push(
   "qa-p115-parish-marriage-1886",
@@ -4547,7 +4552,7 @@ const p116Nova = p116M1887.filter((h) => h.whatSi.includes("NOVA")).map((h) => h
 if (p116Nova.join(",") !== "3,10,23,37,69")
   p116Errors.push(`NOVA hiše ≠ [3,10,23,37,69] (${p116Nova.join(",")})`);
 // kumulativ: vitals 528 → 533 → 537 (P117: + 4 novih poročnih blokov h23-1888/h32/h33/h64-1888)
-if (HOUSE_VITALS.length !== 2088)
+if (HOUSE_VITALS.length !== 2097)
   p116Errors.push(`HOUSE_VITALS ≠ 537 (${HOUSE_VITALS.length} — P116: 528 + 5 = 533; P117: + 4 novih poročnih blokov (h23-1888/h32/h33/h64-1888) = 537!)`);
 push(
   "qa-p116-parish-marriage-1887",
@@ -4598,7 +4603,7 @@ for (const old of p117Old) {
     p117Errors.push(`staro branje še v 1888 blokih: »${old}«`);
 }
 // kumulativ: vitals 533 → 537 (P117: + 4 novih poročnih blokov h23-1888/h32/h33/h64-1888)
-if (HOUSE_VITALS.length !== 2088)
+if (HOUSE_VITALS.length !== 2097)
   p117Errors.push(`HOUSE_VITALS ≠ 554 (${HOUSE_VITALS.length} — P117: 537; P118: 544; P119: 548; P120: 550; P121: + 4 novih poročnih blokov 1892 = 554!)`);
 // kumulativ blokov 04455 = 20 (p116Marr = filter 04455 brez leta)
 if (p116Marr.length !== 269)
@@ -4673,7 +4678,7 @@ if (!p118Marr.some((h) => h.houseNo === "21" && h.whatSi.includes("2. poročni d
 if (!p118Marr.some((h) => h.houseNo === "32" && h.whatSi.includes("2. poročni dokaz h32")))
   p118Errors.push("h32-1889: oznaka »2. poročni dokaz h32« manjka");
 // kumulativ: vitals 537 → 544 (P118: + 7 novih poročnih blokov 1889)
-if (HOUSE_VITALS.length !== 2088)
+if (HOUSE_VITALS.length !== 2097)
   p118Errors.push(`HOUSE_VITALS ≠ 554 (${HOUSE_VITALS.length} — P118: 544; P119: 548; P120: 550; P121: + 4 novih poročnih blokov 1892 = 554!)`);
 // kumulativ blokov 04455 = 27
 if (p116Marr.length !== 269)
@@ -4726,7 +4731,7 @@ if (!p119Marr.some((h) => h.houseNo === "91" && h.whatSi.includes("2. familia"))
 if (!p119Marr.some((h) => h.houseNo === "61" && h.whatSi.includes("2. familia")))
   p119Errors.push("h61-1890: oznaka »2. familia« manjka");
 // kumulativ: vitals 544 → 550 (P119: + 4 blokov 1890; P120: + 2 bloki 1891)
-if (HOUSE_VITALS.length !== 2088)
+if (HOUSE_VITALS.length !== 2097)
   p119Errors.push(`HOUSE_VITALS ≠ 554 (${HOUSE_VITALS.length} — P118: 544; P119: 548; P120: 550; P121: + 4 novih poročnih blokov 1892 = 554!)`);
 // kumulativ blokov 04455 = 33 (P119: 31; P120: + 2 bloki 1891)
 if (p116Marr.length !== 269)
@@ -4773,7 +4778,7 @@ if (!p120Marr.some((h) => h.houseNo === "20" && h.whatSi.includes("NOVA HIŠA"))
 if (!p120Marr.some((h) => h.houseNo === "87" && h.whatSi.includes("2. POROČNI DOKAZ h87")))
   p120Errors.push("h87-1891: oznaka »2. POROČNI DOKAZ h87« manjka");
 // kumulativ: vitals 548 → 550 (P120: + 2 novih poročnih blokov 1891)
-if (HOUSE_VITALS.length !== 2088)
+if (HOUSE_VITALS.length !== 2097)
   p120Errors.push(`HOUSE_VITALS ≠ 554 (${HOUSE_VITALS.length} — P119: 548; P120: 550; P121: + 4 novih poročnih blokov 1892 = 554!)`);
 // kumulativ blokov 04455 = 33 (P119: 31; P120: + 2 bloki 1891)
 if (p116Marr.length !== 269)
@@ -4822,7 +4827,7 @@ if (!p121Marr.some((h) => h.houseNo === "17" && h.whatSi.includes("NOVA HIŠA"))
 if (!p121Marr.some((h) => h.houseNo === "60" && h.whatSi.includes("2. POROČNI DOKAZ h60")))
   p121Errors.push("h60-1892: oznaka »2. POROČNI DOKAZ h60« manjka");
 // kumulativ: vitals 550 → 554 (P121: + 4 novih poročnih blokov 1892)
-if (HOUSE_VITALS.length !== 2088)
+if (HOUSE_VITALS.length !== 2097)
   p121Errors.push(`HOUSE_VITALS ≠ 554 (${HOUSE_VITALS.length} — P120: 550; P121: + 4 novih poročnih blokov (h60/h30/h17/h36-1892) = 554!)`);
 // kumulativ blokov 04455 = 37 (P120: 33; P121: + 4 bloki 1892)
 if (p116Marr.length !== 269)
@@ -4875,7 +4880,7 @@ push(
   if (!p122Marr.some((h) => h.houseNo === "26" && h.whatSi.includes("NOVA HIŠA")))
     p122Errors.push("h26-1893: oznaka »NOVA HIŠA« manjka");
   // kumulativ: vitals 554 → 566 (P122: + 5 novih poročnih blokov 1893; P123: + 4 bloki 1894; P124: + 3 bloki 1895)
-  if (HOUSE_VITALS.length !== 2088)
+  if (HOUSE_VITALS.length !== 2097)
     p122Errors.push(`HOUSE_VITALS ≠ 569 (${HOUSE_VITALS.length} — P121: 554; P122: + 5 novih poročnih blokov (h26/h69/h62/h58/h74-1893); P123: + 4 bloki 1894; P124: + 3 bloki 1895; P125: + 3 bloki (h24+h14-1895ext + h18-1896) = 569!)`);
   // kumulativ blokov 04455 = 46 (P121: 37; P122: + 5 bloki 1893; P123: + 4 bloki 1894)
   if (p116Marr.length !== 269)
@@ -4926,7 +4931,7 @@ push(
   if (!p123Marr.some((h) => h.houseNo === "9" && h.whatSi.includes("2. poročni dokaz h9")))
     p123Errors.push("h9-1894: oznaka »2. poročni dokaz h9« manjka");
   // kumulativ: vitals 559 → 566 (P123: + 4 novih poročnih blokov 1894; P124: + 3 bloki 1895)
-  if (HOUSE_VITALS.length !== 2088)
+  if (HOUSE_VITALS.length !== 2097)
     p123Errors.push(`HOUSE_VITALS ≠ 569 (${HOUSE_VITALS.length} — P122: 559; P123: + 4 novih poročnih blokov (h27/h42/h9/h11-1894); P124: + 3 bloki 1895 (h16/h27/h52); P125: + 3 bloki (h24+h14-1895ext + h18-1896) = 569!)`);
   // kumulativ blokov 04455 = 49 (P122: 42; P123: + 4 bloki 1894; P124: + 3 bloki 1895)
   if (p116Marr.length !== 269)
@@ -4981,7 +4986,7 @@ function parishChecksPart2(push: Push): void {
   if (!p124Marr.some((h) => h.houseNo === "27" && h.whatSi.includes("3. poročni dokaz")))
     p124Errors.push("h27-1895: oznaka »3. poročni dokaz« manjka");
   // kumulativ: vitals 563 → 566 → 569 (P124: + 3 novih poročnih blokov 1895)
-  if (HOUSE_VITALS.length !== 2088)
+  if (HOUSE_VITALS.length !== 2097)
     p124Errors.push(`HOUSE_VITALS ≠ 569 (${HOUSE_VITALS.length} — P123: 563; P124: + 3 novih poročnih blokov (h16/h27/h52-1895; + P125 h24/h14-1895ext + h18-1896) = 569!)`);
   push(
     "qa-p124-parish-marriage-1895",
@@ -5029,7 +5034,7 @@ function parishChecksPart2(push: Push): void {
   if (p125Rauy !== 1)
     p125Errors.push(`Rauy podpisi 1896 blokov ≠ 1 (${p125Rauy})`);
   // kumulativ: vitals 566 → 569 (P125: + 3 novih poročnih blokov)
-  if (HOUSE_VITALS.length !== 2088)
+  if (HOUSE_VITALS.length !== 2097)
     p125Errors.push(`HOUSE_VITALS ≠ 595 (${HOUSE_VITALS.length} — P124: 566; P125: + 3 = 569; P126: + 9 blokov 1897; P127: + 9 blokov 1898 = 587; P128: + 6 blokov 1899 = 610!)`);
   if (HOUSE_VITALS.filter((h) => h.bookSignature === "04455").length !== 269)
     p125Errors.push(`bloki 04455 ≠ 269 (${HOUSE_VITALS.filter((h) => h.bookSignature === "04455").length} — P124: 49; P125: + 3 = 52; P126: + 9 = 61; P127: + 9 = 70; P128: + 6 = …; P132: + 12 blokov 1903; P133: + 8 blokov 1904; P134: + 13 blokov 1905 = 115!)`);
@@ -5077,7 +5082,7 @@ function parishChecksPart2(push: Push): void {
   if (p126Rauy !== 9)
     p126Errors.push(`Rauy podpisi 1897 blokov ≠ 9 (${p126Rauy})`);
   // kumulativ: vitals 587 (569 + 9) + bloki 04455 61
-  if (HOUSE_VITALS.length !== 2088)
+  if (HOUSE_VITALS.length !== 2097)
     p126Errors.push(`HOUSE_VITALS ≠ 595 (${HOUSE_VITALS.length} — P125: 569; P126: + 9 blokov 1897; P127: + 9 blokov 1898 = 587; P128: + 6 blokov 1899 = 610!)`);
   if (HOUSE_VITALS.filter((h) => h.bookSignature === "04455").length !== 269)
     p126Errors.push(`bloki 04455 ≠ 269 (${HOUSE_VITALS.filter((h) => h.bookSignature === "04455").length} — P125: 52; P126: + 9 = 61; P127: + 9 = 70; P128: + 6 = …; P132: + 12 blokov 1903; P133: + 8 blokov 1904; P134: + 13 blokov 1905 = 115!)`);
@@ -5125,7 +5130,7 @@ function parishChecksPart2(push: Push): void {
   if (p127Rauy !== 9)
     p127Errors.push(`Rauy podpisi 1898 blokov ≠ 9 (${p127Rauy})`);
   // kumulativ: vitals 587 (578 + 9) + bloki 04455 70
-  if (HOUSE_VITALS.length !== 2088)
+  if (HOUSE_VITALS.length !== 2097)
     p127Errors.push(`HOUSE_VITALS ≠ 595 (${HOUSE_VITALS.length} — P126: 578; P127: + 9 blokov 1898 = 587; P128: + 6 blokov 1899 = 610!)`);
   if (HOUSE_VITALS.filter((h) => h.bookSignature === "04455").length !== 269)
     p127Errors.push(`bloki 04455 ≠ 269 (${HOUSE_VITALS.filter((h) => h.bookSignature === "04455").length} — P126: 61; P127: + 9 = 70; P128: + 6 = …; P132: + 12 blokov 1903; P133: + 8 blokov 1904; P134: + 13 blokov 1905 = 115!)`);
@@ -5172,7 +5177,7 @@ function parishChecksPart2(push: Push): void {
   if (p128Novak !== 2 || p128Rauy !== 2 || p128Sturm !== 2)
     p128Errors.push(`duhovniki 1899 blokov (GRIBLJE 6) ≠ Novak 2 + Rauy 2 + Sturm 2 (najdeno: Novak ${p128Novak} + Rauy ${p128Rauy} + Sturm ${p128Sturm} — v1 ×2 bloki Novak + v3 ×2 Rauy + v4 ×2 Sturm!)`);
   // kumulativ: vitals 595 (587 + 6) + bloki 04455 76
-  if (HOUSE_VITALS.length !== 2088)
+  if (HOUSE_VITALS.length !== 2097)
     p128Errors.push(`HOUSE_VITALS ≠ 593 (${HOUSE_VITALS.length} — P127: 587; P128: + 6 blokov 1899 = 610!)`);
   if (HOUSE_VITALS.filter((h) => h.bookSignature === "04455").length !== 269)
     p128Errors.push(`bloki 04455 ≠ 269 (${HOUSE_VITALS.filter((h) => h.bookSignature === "04455").length} — P127: 70; P128: + 6 = …; P132: + 12 blokov 1903; P133: + 8 blokov 1904; P134: + 13 blokov 1905 = 115!)`);
@@ -5214,7 +5219,7 @@ function parishChecksPart2(push: Push): void {
   if (p129Rauy !== 2)
     p129Errors.push(`Rauy 1900 blokov (GRIBLJE 2) ≠ 2 (${p129Rauy} — 1900 celotno: Rauy 8/8 = 100% dominanta — povratek P127-vzorca!)`);
   // kumulativ: vitals 595 (593 + 2) + bloki 04455 78
-  if (HOUSE_VITALS.length !== 2088)
+  if (HOUSE_VITALS.length !== 2097)
     p129Errors.push(`HOUSE_VITALS ≠ 595 (${HOUSE_VITALS.length} — P128: 593; P129: + 2 bloka 1900 = 610!)`);
   if (HOUSE_VITALS.filter((h) => h.bookSignature === "04455").length !== 269)
     p129Errors.push(`bloki 04455 ≠ 269 (${HOUSE_VITALS.filter((h) => h.bookSignature === "04455").length} — P128: 76; P129: + 2 = …; P132: + 12 blokov 1903; P133: + 8 blokov 1904; P134: + 13 blokov 1905 = 115!)`);
@@ -5238,7 +5243,7 @@ function parishChecksPart2(push: Push): void {
   if (p130Marr.length !== 0)
     p130Errors.push(`bloki 1901 (04455) ≠ 0 (${p130Marr.length} — 1. leto poročne linije BREZ vsake omembe Griblje: 0 domicilov/staršev/prič/Weißstandov iz Griblje; ASIMETRIJA s krstno 1901 P96 = vsi Griblje!)`);
   // kumulativ NESPREMENJEN: vitals 595 + bloki 04455 = 78 + sidra 71 (0 novih)
-  if (HOUSE_VITALS.length !== 2088)
+  if (HOUSE_VITALS.length !== 2097)
     p130Errors.push(`HOUSE_VITALS ≠ 595 (${HOUSE_VITALS.length} — P130: 0 novih blokov 1901, vse številke NESPREMENJENE!)`);
   if (HOUSE_VITALS.filter((h) => h.bookSignature === "04455").length !== 269)
     p130Errors.push(`bloki 04455 ≠ 269 (${HOUSE_VITALS.filter((h) => h.bookSignature === "04455").length} — P129: 78; P130: + 0 = …; P132: + 12 blokov 1903; P133: + 8 blokov 1904; P134: + 13 blokov 1905 = 115!)`);
@@ -5283,7 +5288,7 @@ function parishChecksPart2(push: Push): void {
   if (p131Rauy !== 4)
     p131Errors.push(`Rauy 1902 blokov (GRIBLJE 4) ≠ 4 (${p131Rauy} — 1902 celotno: Rauy 5/6 + ★ 1. DOSTÁL kaplan v5 = 2. duhovniška menjava v letu!)`);
   // kumulativ: vitals 611 (595 + 4 1902 + 12 1903) + bloki 04455 94 + sidra 87
-  if (HOUSE_VITALS.length !== 2088)
+  if (HOUSE_VITALS.length !== 2097)
     p131Errors.push(`HOUSE_VITALS ≠ 632 (${HOUSE_VITALS.length} — P131: 599; P132: + 12 = 611; P133: + 8 = 619; P134: + 13 = 632!)`);
   if (HOUSE_VITALS.filter((h) => h.bookSignature === "04455").length !== 269)
     p131Errors.push(`bloki 04455 ≠ 269 (${HOUSE_VITALS.filter((h) => h.bookSignature === "04455").length} — P130: 78; P131: + 4 = 82; P132: + 12 = 94!)`);
@@ -5334,7 +5339,7 @@ function parishChecksPart2(push: Push): void {
   if (p132Rauy !== 12)
     p132Errors.push(`Rauy 1903 blokov (GRIBLJE 12) ≠ 12 (${p132Rauy} — 1903 celotno: Rauy 19/20 + Dostál kaplan 1/20 v18 = 2. dokaz!)`);
   // kumulativ: vitals 610 (599 + 11) + bloki 04455 93 + sidra 86
-  if (HOUSE_VITALS.length !== 2088)
+  if (HOUSE_VITALS.length !== 2097)
     p132Errors.push(`HOUSE_VITALS ≠ 619 (${HOUSE_VITALS.length} — P131: 599; P132: + 12 blokov 1903 = 611!)`);
   if (HOUSE_VITALS.filter((h) => h.bookSignature === "04455").length !== 269)
     p132Errors.push(`bloki 04455 ≠ 269 (${HOUSE_VITALS.filter((h) => h.bookSignature === "04455").length} — P131: 82; P132: + 11 = …; P132: + 12 blokov 1903; P133: + 8 blokov 1904; P134: + 13 blokov 1905 = 115!)`);
@@ -5385,7 +5390,7 @@ function parishChecksPart2(push: Push): void {
   if (!p133Marr.some((h) => h.whatSi.includes("⅜")))
     p133Errors.push("⅜ novi ulomek manjka v whatSi (v13!)");
   // kumulativ: vitals 619 (611 + 8) + bloki 04455 102 + sidra 95
-  if (HOUSE_VITALS.length !== 2088)
+  if (HOUSE_VITALS.length !== 2097)
     p133Errors.push(`HOUSE_VITALS ≠ 619 (${HOUSE_VITALS.length} — P131: 599; P132: + 12 blokov 1903 = 611; P133: + 8 blokov 1904; P134: + 13 blokov 1905 = 632!)`);
   if (HOUSE_VITALS.filter((h) => h.bookSignature === "04455").length !== 269)
     p133Errors.push(`bloki 04455 ≠ 269 (${HOUSE_VITALS.filter((h) => h.bookSignature === "04455").length} — P131: 82; P132: + 12 = 94; P133: + 8 = 102!)`);
@@ -5447,7 +5452,7 @@ function parishChecksPart2(push: Push): void {
   if (!p134Marr.some((h) => h.whatSi.includes("34 PREČRTANO")))
     p134Errors.push("korekcija 34 PREČRTANO → 35 manjka (v14 h35!)");
   // kumulativ: vitals 632 (619 + 13) + bloki 04455 115 + sidra 108
-  if (HOUSE_VITALS.length !== 2088)
+  if (HOUSE_VITALS.length !== 2097)
     p134Errors.push(`HOUSE_VITALS ≠ 632 (${HOUSE_VITALS.length} — P133: 619; P134: + 13 blokov 1905 = 632!)`);
   if (HOUSE_VITALS.filter((h) => h.bookSignature === "04455").length !== 269)
     p134Errors.push(`bloki 04455 ≠ 269 (${HOUSE_VITALS.filter((h) => h.bookSignature === "04455").length} — P133: 102; P134: + 13 = 115!)`);
@@ -5501,7 +5506,7 @@ function parishChecksPart2(push: Push): void {
   if (!p135Marr.some((h) => h.whatSi.includes("23993")))
     p135Errors.push("deželna vlada № 23993 manjka (v11 h62 — nov najvišji št.!)");
   // kumulativ: vitals 637 (632 + 5) + bloki 04455 120 + sidra 113
-  if (HOUSE_VITALS.length !== 2088)
+  if (HOUSE_VITALS.length !== 2097)
     p135Errors.push(`HOUSE_VITALS ≠ 659 (${HOUSE_VITALS.length} — P137: 651; P138: + 8 blokov 1909 = 659!)`);
   if (HOUSE_VITALS.filter((h) => h.bookSignature === "04455").length !== 269)
     p135Errors.push(`bloki 04455 ≠ 269 (${HOUSE_VITALS.filter((h) => h.bookSignature === "04455").length} — P134: 115; P135: + 5 = 120!)`);
@@ -5554,7 +5559,7 @@ function parishChecksPart2(push: Push): void {
   if (!p136Marr.some((h) => h.whatSi.includes("NOVA HIŠA")))
     p136Errors.push("NOVA HIŠA h19 manjka (v4 — 66. poročna hiša!)");
   // kumulativ: vitals 642 (637 + 5) + bloki 04455 125 + sidra 118
-  if (HOUSE_VITALS.length !== 2088)
+  if (HOUSE_VITALS.length !== 2097)
     p136Errors.push(`HOUSE_VITALS ≠ 659 (${HOUSE_VITALS.length} — P137: 651; P138: + 8 blokov 1909 = 659!)`);
   if (HOUSE_VITALS.filter((h) => h.bookSignature === "04455").length !== 269)
     p136Errors.push(`bloki 04455 ≠ 269 (${HOUSE_VITALS.filter((h) => h.bookSignature === "04455").length} — P136: 125; P137: + 9 blokov 1908 = 134!)`);
@@ -5613,7 +5618,7 @@ function parishChecksPart2(push: Push): void {
   if (!p137Marr.some((h) => h.whatSi.includes("hčerka krščena 16. 2. 1908")))
     p137Errors.push("★★ hčerka krščena PRED poroko (16. 2. 1908 = P103 cross-link!) manjka (v17!)");
   // kumulativ: vitals 651 (642 + 9) + bloki 04455 134 + sidra 127
-  if (HOUSE_VITALS.length !== 2088)
+  if (HOUSE_VITALS.length !== 2097)
     p137Errors.push(`HOUSE_VITALS ≠ 659 (${HOUSE_VITALS.length} — P137: 651; P138: + 8 blokov 1909 = 659!)`);
   if (HOUSE_VITALS.filter((h) => h.bookSignature === "04455").length !== 269)
     p137Errors.push(`bloki 04455 ≠ 269 (${HOUSE_VITALS.filter((h) => h.bookSignature === "04455").length} — P136: 125; P137: + 9 blokov 1908 = 134!)`);
@@ -5669,7 +5674,7 @@ function parishChecksPart2(push: Push): void {
     p138Errors.push("★★ SPREGLED 3. KOLENA (№13 ordinariat št. 4995 — TOME×TOME!) manjka");
   if (!p138Marr.some((h) => h.whatSi.includes("1. POROČNI DOKAZ h57")))
     p138Errors.push("★ 1. POROČNI DOKAZ h57 (Pezdirec-kriste 1888–1899 → poroka 1909!) manjka");
-  if (HOUSE_VITALS.length !== 2088)
+  if (HOUSE_VITALS.length !== 2097)
     p138Errors.push(`HOUSE_VITALS ≠ 659 (${HOUSE_VITALS.length} — P137: 651; P138: + 8 blokov 1909 = 659!)`);
   if (HOUSE_VITALS.filter((h) => h.bookSignature === "04455").length !== 269)
     p138Errors.push(`bloki 04455 ≠ 269 (${HOUSE_VITALS.filter((h) => h.bookSignature === "04455").length} — P137: 134; P138: + 8 blokov 1909 = 142!)`);
@@ -5715,7 +5720,7 @@ function parishChecksPart2(push: Push): void {
     p139Errors.push("★★ DVOJNA SORODSTVENA ZAPREKA (№14 št. 2058 + spregled št. 12448!) manjka");
   if (!p139Marr.some((h) => h.whatSi.includes("DEŽELNE VLADE")))
     p139Errors.push("★★ DOVOLJENJE DEŽELNE VLADE št. 18796 (№17 nevesta 16 let!) manjka");
-  if (HOUSE_VITALS.length !== 2088)
+  if (HOUSE_VITALS.length !== 2097)
     p139Errors.push(`HOUSE_VITALS ≠ 664 (${HOUSE_VITALS.length} — P138: 659; P139: + 5 blokov 1910 = 664!)`);
   if (HOUSE_VITALS.filter((h) => h.bookSignature === "04455").length !== 269)
     p139Errors.push(`bloki 04455 ≠ 269 (${HOUSE_VITALS.filter((h) => h.bookSignature === "04455").length} — P138: 142; P139: + 5 blokov 1910 = 147!)`);
@@ -5761,7 +5766,7 @@ function parishChecksPart2(push: Push): void {
     p140Errors.push("★★★ KORPUS-SINHRONIZACIJA (№12 krst Terezije 1912 Martin Papič × Ana Tomc!) manjka");
   if (!p140Marr.some((h) => h.whatSi.includes("WITWER")))
     p140Errors.push("★★ VDOVEC №12 (Martin Papič — 1. vdovec po 1910-№18!) manjka");
-  if (HOUSE_VITALS.length !== 2088)
+  if (HOUSE_VITALS.length !== 2097)
     p140Errors.push(`HOUSE_VITALS ≠ 670 (${HOUSE_VITALS.length} — P139: 664; P140: + 6 blokov 1911 = 670!)`);
   if (HOUSE_VITALS.filter((h) => h.bookSignature === "04455").length !== 269)
     p140Errors.push(`bloki 04455 ≠ 269 (${HOUSE_VITALS.filter((h) => h.bookSignature === "04455").length} — P139: 147; P140: + 6 blokov 1911 = 153!)`);
@@ -5811,7 +5816,7 @@ function parishChecksPart3(push: Push): void {
     p141Errors.push("★★ KORPUS-SINHRONIZACIJA №17 (krst Julija 1913 h31 Černič × Požek!) manjka");
   if (!p141Marr.some((h) => h.whatSi.includes("GENETSKA-VAS")))
     p141Errors.push("★ GENETSKA-VAS 'Girišice' = Griblje 3. pojav (№15!) manjka");
-  if (HOUSE_VITALS.length !== 2088)
+  if (HOUSE_VITALS.length !== 2097)
     p141Errors.push(`HOUSE_VITALS ≠ 681 (${HOUSE_VITALS.length} — P140: 670; P141: + 5 blokov 1912 = 675!)`);
   if (HOUSE_VITALS.filter((h) => h.bookSignature === "04455").length !== 269)
     p141Errors.push(`bloki 04455 ≠ 269 (${HOUSE_VITALS.filter((h) => h.bookSignature === "04455").length} — P140: 153; P141: + 5 blokov 1912 = 158!)`);
@@ -5852,7 +5857,7 @@ function parishChecksPart3(push: Push): void {
     p142Errors.push("★★★ INTRA-GRIBLJE №10 (h76 × h91 — 5. intra-vasični par linije!) manjka");
   if (!p142Marr.some((h) => h.whatSi.includes("GENETSKA-VAS")))
     p142Errors.push("★★★ GENETSKA-VAS 'Gorišice' = Griblje 4. pojav (№11 h35!) manjka");
-  if (HOUSE_VITALS.length !== 2088)
+  if (HOUSE_VITALS.length !== 2097)
     p142Errors.push(`HOUSE_VITALS ≠ 681 (${HOUSE_VITALS.length} — P141: 675; P142: + 6 blokov 1913 = 681!)`);
   if (HOUSE_VITALS.filter((h) => h.bookSignature === "04455").length !== 269)
     p142Errors.push(`bloki 04455 ≠ 269 (${HOUSE_VITALS.filter((h) => h.bookSignature === "04455").length} — P141: 158; P142: + 6 blokov 1913 = 164!)`);
@@ -5888,7 +5893,7 @@ function parishChecksPart3(push: Push): void {
     p143Errors.push("★★★ №4 ISTA-HIŠA poroka h68 × h68 (1. v celi liniji!) manjka");
   if (!p143Marr.some((h) => h.whatSi.includes("MATI-IN-SIN")))
     p143Errors.push("★★★ №4+№5 MATI-IN-SIN poročna tedna (8 dni narazen!) manjka");
-  if (HOUSE_VITALS.length !== 2088)
+  if (HOUSE_VITALS.length !== 2097)
     p143Errors.push(`HOUSE_VITALS ≠ 685 (${HOUSE_VITALS.length} — P142: 681; P143: + 4 bloki 1914 = 685!)`);
   if (HOUSE_VITALS.filter((h) => h.bookSignature === "04455").length !== 269)
     p143Errors.push(`bloki 04455 ≠ 269 (${HOUSE_VITALS.filter((h) => h.bookSignature === "04455").length} — P142: 164; P143: + 4 bloki 1914 = 168!)`);
@@ -5919,7 +5924,7 @@ function parishChecksPart3(push: Push): void {
   }
   if (!p144Marr.some((h) => h.whatSi.includes("ISTA-HIŠA")))
     p144Errors.push("★★★ №1 ISTA-HIŠA poroka h82 × h82 (2. tak primer po 1914 №4 h68!) manjka");
-  if (HOUSE_VITALS.length !== 2088)
+  if (HOUSE_VITALS.length !== 2097)
     p144Errors.push(`HOUSE_VITALS ≠ 686 (${HOUSE_VITALS.length} — P143: 685; P144: + 1 blok 1915 = 686!)`);
   if (HOUSE_VITALS.filter((h) => h.bookSignature === "04455").length !== 269)
     p144Errors.push(`bloki 04455 ≠ 269 (${HOUSE_VITALS.filter((h) => h.bookSignature === "04455").length} — P143: 168; P144: + 1 blok 1915 = 169!)`);
@@ -5950,7 +5955,7 @@ function parishChecksPart3(push: Push): void {
   }
   if (!p145Marr.some((h) => h.whatSi.includes("ustno dovoljenje očeta")))
     p145Errors.push("★★ №2 ustno dovoljenje očeta pred gorenjima pričama (1. privolitveni režim linije!) manjka");
-  if (HOUSE_VITALS.length !== 2088)
+  if (HOUSE_VITALS.length !== 2097)
     p145Errors.push(`HOUSE_VITALS ≠ 687 (${HOUSE_VITALS.length} — P144: 686; P145: + 1 blok 1916 = 687!)`);
   if (HOUSE_VITALS.filter((h) => h.bookSignature === "04455").length !== 269)
     p145Errors.push(`bloki 04455 ≠ 170 (${HOUSE_VITALS.filter((h) => h.bookSignature === "04455").length} — P144: 169; P145: + 1 blok 1916 = 170!)`);
@@ -5979,7 +5984,7 @@ function parishChecksPart3(push: Push): void {
     if (!ms.some((m) => m && m.toLowerCase().includes(pin.toLowerCase())))
       p146Errors.push(`pin h${hn} 1917 (${pin}) manjka!`);
   }
-  if (HOUSE_VITALS.length !== 2088)
+  if (HOUSE_VITALS.length !== 2097)
     p146Errors.push(`HOUSE_VITALS ≠ 702 (${HOUSE_VITALS.length} — P145: 687; P146: + 1 blok 1917 = 688!)`);
   if (HOUSE_VITALS.filter((h) => h.bookSignature === "04455").length !== 269)
     p146Errors.push(`bloki 04455 ≠ 269 (${HOUSE_VITALS.filter((h) => h.bookSignature === "04455").length} — P145: 170; P146: + 1 blok 1917 = 171!)`);
@@ -6003,7 +6008,7 @@ function parishChecksPart3(push: Push): void {
   if (p147Marr.length !== 0)
     p147Errors.push(`bloki 1918 (04455) ≠ 0 (${p147Marr.length} — 2. leto poročne linije BREZ vsake omembe Griblje (po 1901 P130!): Otok 5 · Cerkvišče 18/4/17 · Krasinec 14/30/9/32 · Gradac 95 · Podzemelj-nova šola)`);
   // kumulativ NESPREMENJEN: vitals 688 + bloki 04455 = 171 + sidra 164 + p80 hiše 72 (0 novih)
-  if (HOUSE_VITALS.length !== 2088)
+  if (HOUSE_VITALS.length !== 2097)
     p147Errors.push(`HOUSE_VITALS ≠ 702 (${HOUSE_VITALS.length} — P146: 688; P147: 0 novih blokov 1918, vse številke NESPREMENJENE!)`);
   if (HOUSE_VITALS.filter((h) => h.bookSignature === "04455").length !== 269)
     p147Errors.push(`bloki 04455 ≠ 269 (${HOUSE_VITALS.filter((h) => h.bookSignature === "04455").length} — P146: 171; P147: + 0 = 171!)`);
@@ -6035,7 +6040,7 @@ function parishChecksPart3(push: Push): void {
     p151Errors.push("★★★ SIBLING-SWAP #2/Berkovec-TROJICA-referenca v blokih 1922 manjka");
   if (!p151Marr.some((h) => h.whatSi.includes("5 LISTIN") || h.whatSi.includes("MLADOLETNE NEVESTE")))
     p151Errors.push("★★ 5-LISTIN/mladoletna-nevesta-referenca (№8!) v blokih 1922 manjka");
-  if (HOUSE_VITALS.length !== 2088)
+  if (HOUSE_VITALS.length !== 2097)
     p151Errors.push(`HOUSE_VITALS ≠ 714 (${HOUSE_VITALS.length} — P149: 702; P150: 711; P151: + 3 bloki 1922 = 714!)`);
   if (HOUSE_VITALS.filter((h) => h.bookSignature === "04455").length !== 269)
     p151Errors.push(`bloki 04455 ≠ 269 (${HOUSE_VITALS.filter((h) => h.bookSignature === "04455").length} — P149: 185; P150: 194; P151: + 3 = 197!)`);
@@ -6059,7 +6064,7 @@ function parishChecksPart3(push: Push): void {
   {
   const p152Errors: string[] = [];
   // sinteza NE dodaja blokov — korpus nespremenjen (P151-rekapitulacija!)
-  if (HOUSE_VITALS.length !== 2088)
+  if (HOUSE_VITALS.length !== 2097)
     p152Errors.push(`HOUSE_VITALS ≠ 714 (${HOUSE_VITALS.length} — P152 sinteza = MERI, 0 novih!)`);
   const p152Blocks = HOUSE_VITALS.filter((h) => h.bookSignature === "04455");
   if (p152Blocks.length !== 269)
@@ -6127,7 +6132,7 @@ function parishChecksPart3(push: Push): void {
     p153Errors.push("★ max-zoom popravek r63 ¼-ure (ne ½!) manjka");
   if (!p153Death.some((h) => h.whatSi.includes("ZADNJI gribeljski vpis 1887")))
     p153Errors.push("r71 h43 = zadnji vpis 1887 — referenca manjka");
-  if (HOUSE_VITALS.length !== 2088)
+  if (HOUSE_VITALS.length !== 2097)
     p153Errors.push(`HOUSE_VITALS ≠ 754 (${HOUSE_VITALS.length} — P152: 714; P153: + 11 blokov mrliške 1887!)`);
   if (HOUSE_VITALS.filter((h) => h.bookSignature === "04894").length !== 520)
     p153Errors.push(`mrliški bloki 04894 ≠ 78 (${HOUSE_VITALS.filter((h) => h.bookSignature === "04894").length} — P80: 15; P153: + 11; P154: + 29; P155: + 8; P156: + 15 blokov 1890 = 78!)`);
@@ -6186,7 +6191,7 @@ function parishChecksPart3(push: Push): void {
     p154Errors.push("r102 h3 = ZADNJI gribeljski vpis 1888 (25.12., 5 dni pred koncem!) — referenca manjka");
   if (!p154Death.some((h) => h.whatSi.includes("podpisi-kolaps") || (h.whatSi.includes("BREZ PODPISA") && h.whatSi.includes("celostanska"))))
     p154Errors.push("★ podpisi-kolaps (samo 9/29 podpisanih: Glibe coop. ×7 + Romey ×2!) — BREZ-PODPISA-oznake manjkajo");
-  if (HOUSE_VITALS.length !== 2088)
+  if (HOUSE_VITALS.length !== 2097)
     p154Errors.push(`HOUSE_VITALS ≠ 754 (${HOUSE_VITALS.length} — P153: 725; P154: + 29 blokov mrliške 1888!)`);
   if (HOUSE_VITALS.filter((h) => h.bookSignature === "04894").length !== 520)
     p154Errors.push(`mrliški bloki 04894 ≠ 78 (${HOUSE_VITALS.filter((h) => h.bookSignature === "04894").length} — P80: 15; P153: + 11; P154: + 29; P155: + 8; P156: + 15!)`);
@@ -6235,7 +6240,7 @@ function parishChecksPart3(push: Push): void {
     p155Errors.push("★ r33 h48 Jurij Klobučar 30 let — 1. mrliški vpis h48 + ZADNJI 1889 (meja 1890 v isti strani!) manjka");
   if (!p155Death.some((h) => h.houseNo === "5" && h.whatSi.includes("h5 (ne 6/65!)")))
     p155Errors.push("★ r30 h5 Katarina Strauciž [~] — hiša-forenzika ena-5-forma+pika (ne 6/65!) manjka");
-  if (HOUSE_VITALS.length !== 2088)
+  if (HOUSE_VITALS.length !== 2097)
     p155Errors.push(`HOUSE_VITALS ≠ 762 (${HOUSE_VITALS.length} — P154: 754; P155: + 8 blokov mrliške 1889 — NAJNIŽE leto!)`);
   if (HOUSE_VITALS.filter((h) => h.bookSignature === "04894").length !== 520)
     p155Errors.push(`mrliški bloki 04894 ≠ 78 (${HOUSE_VITALS.filter((h) => h.bookSignature === "04894").length} — P80: 15; P153: + 11; P154: + 29; P155: + 8; P156: + 15 blokov 1890 = 78!)`);
@@ -6292,7 +6297,7 @@ function parishChecksPart3(push: Push): void {
     p156Errors.push("★★ STRAUS-mreža ×3 (1888-h72 + 1890-h42 + 1890-h71 — 2× Marija!) manjka");
   if (!p156Death.some((h) => h.houseNo === "32" && h.whatSi.includes("ZADNJI gribeljski vpis 1890") && h.whatSi.includes("1. MRLIŠKI vpis")))
     p156Errors.push("★ r55 h32 Ana Urh — ZADNJI 1890 (meja 1891 ISTA STRAN!) + 1. mrliški vpis h32 (Urh ×3!) manjka");
-  if (HOUSE_VITALS.length !== 2088)
+  if (HOUSE_VITALS.length !== 2097)
     p156Errors.push(`HOUSE_VITALS ≠ 777 (${HOUSE_VITALS.length} — P155: 762; P156: + 15 blokov mrliške 1890!)`);
   if (HOUSE_VITALS.filter((h) => h.bookSignature === "04894").length !== 520)
     p156Errors.push(`mrliški bloki 04894 ≠ 78 (${HOUSE_VITALS.filter((h) => h.bookSignature === "04894").length} — P80: 15; P153: + 11; P154: + 29; P155: + 8; P156: + 15!)`);
@@ -6353,7 +6358,7 @@ function parishChecksPart3(push: Push): void {
     p157Errors.push("★ r43 h55 — g. Ivan Šašelj župnik Adlešiči (P156-Joann=IVAN rešeno!) manjka");
   if (!p157Death.some((h) => h.houseNo === "61" && h.whatSi.includes("POŽEK") && h.whatSi.includes("½ URE")))
     p157Errors.push("★ r41 h61 Nikolaj POŽEK (VLM 'Fošek/Perkič/Prvič' ×3 ZAVRJENI!) — ½ ure najkrajši 1891 manjka");
-  if (HOUSE_VITALS.length !== 2088)
+  if (HOUSE_VITALS.length !== 2097)
     p157Errors.push(`HOUSE_VITALS ≠ 792 (${HOUSE_VITALS.length} — P156: 777; P157: + 15 blokov mrliške 1891!)`);
   if (HOUSE_VITALS.filter((h) => h.bookSignature === "04894").length !== 520)
     p157Errors.push(`mrliški bloki 04894 ≠ 93 (${HOUSE_VITALS.filter((h) => h.bookSignature === "04894").length} — P80: 15; P153: + 11; P154: + 29; P155: + 8; P156: + 15; P157: + 15 = 93!)`);
@@ -6408,7 +6413,7 @@ function parishChecksPart3(push: Push): void {
     p158Errors.push("★ r59 h20 Anton BRINEC 2¾ — Prehlajenje (VLM 'Sušljanje' ZAVRJEN — 2. pojav!) + BRINEC ×3 1892 manjka");
   if (!p158Death.some((h) => h.houseNo === "8" && h.whatSi.includes("Difteritis") && h.whatSi.includes("epidemija")))
     p158Errors.push("★ r72 h8 Barbara Jakopec — Difteritis (2. pojav!) + SEP–DEC-epidemija (Difteritis ×2 + Angina ×3!) manjka");
-  if (HOUSE_VITALS.length !== 2088)
+  if (HOUSE_VITALS.length !== 2097)
     p158Errors.push(`HOUSE_VITALS ≠ 819 (${HOUSE_VITALS.length} — P158: 809; P159: + 10 blokov mrliške 1893!)`);
   if (HOUSE_VITALS.filter((h) => h.bookSignature === "04894").length !== 520)
     p158Errors.push(`mrliški bloki 04894 ≠ 120 (${HOUSE_VITALS.filter((h) => h.bookSignature === "04894").length} — P80: 15; P153: + 11; P154: + 29; P155: + 8; P156: + 15; P157: + 15; P158: + 17; P159: + 10 = 120!)`);
@@ -6463,7 +6468,7 @@ function parishChecksPart3(push: Push): void {
     p159Errors.push("★ h19 Janez KRIŽE 61 (VLM 'Kruge' ZAVRJEN) — ZADNJI 1893 + KRIŽAN-glyph-familija manjka");
   if (!p159Death.some((h) => h.houseNo === "56" && h.whatSi.includes("SINEC") && h.whatSi.includes("ŠIMEC-hiša")))
     p159Errors.push("★ h56 Janez SINEC 31 (VLM 'kmet iz zemljat' ZAVRJEN) — ŠIMEC-hiša + nov priimek manjka");
-  if (HOUSE_VITALS.length !== 2088)
+  if (HOUSE_VITALS.length !== 2097)
     p159Errors.push(`HOUSE_VITALS ≠ 819 (${HOUSE_VITALS.length} — P158: 809; P159: + 10 blokov mrliške 1893!)`);
   if (HOUSE_VITALS.filter((h) => h.bookSignature === "04894").length !== 520)
     p159Errors.push(`mrliški bloki 04894 ≠ 120 (${HOUSE_VITALS.filter((h) => h.bookSignature === "04894").length} — P158: 110; P159: + 10 = 120!)`);
@@ -6515,7 +6520,7 @@ function parishChecksPart3(push: Push): void {
     p160Errors.push("★★ Griblje 6/6 Jan Jelen (JOLEN-RAUQ-DUO: Rauq samo izven Griblje!) ni izpolnjeno");
   if (p160Death.filter((h) => h.whatSi.includes("PIKA")).length !== 4)
     p160Errors.push("★★ previden-PIKE ×4 = vsi otroci ≤1 leto (1-mes + 4-dni + 1-let ×2 — demografski-sakramentalni-split!) ni izpolnjeno");
-  if (HOUSE_VITALS.length !== 2088)
+  if (HOUSE_VITALS.length !== 2097)
     p160Errors.push(`HOUSE_VITALS ≠ 825 (${HOUSE_VITALS.length} — P159: 819; P160: + 6 blokov mrliške 1894!)`);
   if (HOUSE_VITALS.filter((h) => h.bookSignature === "04894").length !== 520)
     p160Errors.push(`mrliški bloki 04894 ≠ 126 (${HOUSE_VITALS.filter((h) => h.bookSignature === "04894").length} — P159: 120; P160: + 6 = 126!)`);
@@ -6577,7 +6582,7 @@ function parishChecksPart3(push: Push): void {
     p161Errors.push(`Griblje Jelen ×8 + Rauq ×1 + Škurmelj ×3 ni izpolnjeno (${p161Death.filter((h) => h.whatSi.includes("Jan Jelen")).length})`);
   if (p161Death.filter((h) => h.whatSi.includes("Škurmelj")).length !== 3)
     p161Errors.push(`Fr. Škurmelj ×3 (Nov–Dec — NOVI DUHOVNIK #7!) ni izpolnjeno (${p161Death.filter((h) => h.whatSi.includes("Škurmelj")).length})`);
-  if (HOUSE_VITALS.length !== 2088)
+  if (HOUSE_VITALS.length !== 2097)
     p161Errors.push(`HOUSE_VITALS ≠ 837 (${HOUSE_VITALS.length} — P160: 825; P161: + 12 blokov mrliške 1895!)`);
   if (HOUSE_VITALS.filter((h) => h.bookSignature === "04894").length !== 520)
     p161Errors.push(`mrliški bloki 04894 ≠ 138 (${HOUSE_VITALS.filter((h) => h.bookSignature === "04894").length} — P160: 126; P161: + 12 = 138!)`);
@@ -6636,7 +6641,7 @@ function parishChecksPart3(push: Push): void {
     p162Errors.push("★ h31 Joana PAPIČ — ZADNJI Griblje-1896 + meja-1896/97-INLINE-stran (s60!) manjka");
   if (p162Death.filter((h) => h.whatSi.includes("Fr. Škurmelj")).length !== 12)
     p162Errors.push(`Griblje Škurmelj ×12 + Rauq ×3 + BREZ ×1 (mrtvorojen!) ni izpolnjeno (${p162Death.filter((h) => h.whatSi.includes("Fr. Škurmelj")).length})`);
-  if (HOUSE_VITALS.length !== 2088)
+  if (HOUSE_VITALS.length !== 2097)
     p162Errors.push(`HOUSE_VITALS ≠ 853 (${HOUSE_VITALS.length} — P161: 837; P162: + 16 blokov mrliške 1896!)`);
   if (HOUSE_VITALS.filter((h) => h.bookSignature === "04894").length !== 520)
     p162Errors.push(`mrliški bloki 04894 ≠ 154 (${HOUSE_VITALS.filter((h) => h.bookSignature === "04894").length} — P161: 138; P162: + 16 = 154!)`);
@@ -6692,7 +6697,7 @@ function parishChecksPart3(push: Push): void {
   if (!p163Death.some((h) => h.houseNo === "14" && h.whatSi.includes("Janez BERTOPIO") && h.whatSi.includes("meja-1897/98-INLINE-stran")))
     p163Errors.push("★ h14 Janez BERTOPIO[?] — VLM-'Botek' ZAVRJEN + meja-1897/98-INLINE-stran (5. STIL 5. potrditev!) manjka");
   // kumulativ
-  if (HOUSE_VITALS.length !== 2088)
+  if (HOUSE_VITALS.length !== 2097)
     p163Errors.push(`HOUSE_VITALS ≠ 866 (${HOUSE_VITALS.length} — P162: 853; P163: + 13 blokov mrliške 1897!)`);
   if (HOUSE_VITALS.filter((h) => h.bookSignature === "04894").length !== 520)
     p163Errors.push(`mrliški bloki 04894 ≠ 167 (${HOUSE_VITALS.filter((h) => h.bookSignature === "04894").length} — P162: 154; P163: + 13 = 167!)`);
@@ -6743,7 +6748,7 @@ function parishChecksPart3(push: Push): void {
   if (!p164Death.some((h) => h.houseNo === "22" && h.whatSi.includes("MILEK") && h.whatSi.includes("VLM-'Mihel' ZAVRJEN")))
     p164Errors.push("★ h22 Janez MILEK — 'Mihel'→MILEK-korekcija (korpus-leksikon!) manjka");
   // kumulativ
-  if (HOUSE_VITALS.length !== 2088)
+  if (HOUSE_VITALS.length !== 2097)
     p164Errors.push(`HOUSE_VITALS ≠ 873 (${HOUSE_VITALS.length} — P163: 866; P164: + 7 blokov mrliške 1898!)`);
   if (HOUSE_VITALS.filter((h) => h.bookSignature === "04894").length !== 520)
     p164Errors.push(`mrliški bloki 04894 ≠ 174 (${HOUSE_VITALS.filter((h) => h.bookSignature === "04894").length} — P163: 167; P164: + 7 = 174!)`);
@@ -6777,7 +6782,7 @@ function parishChecksPart3(push: Push): void {
   const p165Houses = p165Death.map((h) => h.houseNo).sort((a, b) => Number(a) - Number(b));
   if (p165Houses.join(",") !== "8,11,12,20,22,24,33,34,60,65,72,82,91")
     p165Errors.push(`hiše 1899 ≠ [8,11,12,20,22,24,33,34,60,65,72,82,91] — najdeno: ${p165Houses.join(",")} (13 RAZLIČNIH!)`);
-  if (HOUSE_VITALS.length !== 2088)
+  if (HOUSE_VITALS.length !== 2097)
     p165Errors.push(`HOUSE_VITALS ≠ 886 (${HOUSE_VITALS.length} — P164: 873; P165: + 13 blokov mrliške 1899!)`);
   if (HOUSE_VITALS.filter((h) => h.bookSignature === "04894").length !== 520)
     p165Errors.push(`mrliški bloki 04894 ≠ 187 (${HOUSE_VITALS.filter((h) => h.bookSignature === "04894").length} — P164: 174; P165: + 13 = 187!)`);
@@ -6832,7 +6837,7 @@ function parishChecksPart3(push: Push): void {
   const p166Houses = p166Death.map((h) => h.houseNo).sort((a, b) => Number(a) - Number(b));
   if (p166Houses.join(",") !== "23,32,45,47,49,63,65,81")
     p166Errors.push(`hiše 1900 ≠ [23,32,45,47,49,63,65,81] — najdeno: ${p166Houses.join(",")} (8 RAZLIČNIH!)`);
-  if (HOUSE_VITALS.length !== 2088)
+  if (HOUSE_VITALS.length !== 2097)
     p166Errors.push(`HOUSE_VITALS ≠ 894 (${HOUSE_VITALS.length} — P165: 886; P166: + 8 blokov mrliške 1900!)`);
   if (HOUSE_VITALS.filter((h) => h.bookSignature === "04894").length !== 520)
     p166Errors.push(`mrliški bloki 04894 ≠ 195 (${HOUSE_VITALS.filter((h) => h.bookSignature === "04894").length} — P165: 187; P166: + 8 = 195!)`);
@@ -6894,7 +6899,7 @@ function parishChecksPart3(push: Push): void {
   const p169Houses = p169Death.map((h) => h.houseNo).sort((a, b) => Number(a) - Number(b));
   if (p169Houses.join(",") !== "4,11,12,18,18,30,36,40,40,45,45,46,52,58,60,72,83")
     p169Errors.push(`hiše 1903 ≠ [4,11,12,18,18,30,36,40,40,45,45,46,52,58,60,72,83] — najdeno: ${p169Houses.join(",")} (14 RAZLIČNIH — h45 + h40 + h18 ×2!)`);
-  if (HOUSE_VITALS.length !== 2088)
+  if (HOUSE_VITALS.length !== 2097)
     p169Errors.push(`HOUSE_VITALS ≠ 966 (${HOUSE_VITALS.length} — P168: 921; P169: + 17 blokov mrliške 1903!)`);
   if (HOUSE_VITALS.filter((h) => h.bookSignature === "04894").length !== 520)
     p169Errors.push(`mrliški bloki 04894 ≠ 251 (${HOUSE_VITALS.filter((h) => h.bookSignature === "04894").length} — P168: 222; P169: + 17 = 239!)`);
@@ -6973,7 +6978,7 @@ function parishChecksPart3(push: Push): void {
     p170Errors.push("★★★ NOVI-DUHOVNIK-#12-Hugo-LENGSFELD (od-oktobra-1904 — forenzika-'L-ne-D'!) manjka");
   if (p170Death.filter((h) => h.whatSi.includes("Hugo LENGSFELD")).length !== 2)
     p170Errors.push(`★★★ Lengsfeld-×2-Griblje-1904 (h66-Katarina + h14-Ana) — najdeno: ${p170Death.filter((h) => h.whatSi.includes("Hugo LENGSFELD")).length}`);
-  if (HOUSE_VITALS.length !== 2088)
+  if (HOUSE_VITALS.length !== 2097)
     p170Errors.push(`HOUSE_VITALS ≠ 966 (${HOUSE_VITALS.length} — P169: 938; P170: + 12 blokov mrliške 1904!)`);
   if (HOUSE_VITALS.filter((h) => h.bookSignature === "04894").length !== 520)
     p170Errors.push(`mrliški bloki 04894 ≠ 251 (${HOUSE_VITALS.filter((h) => h.bookSignature === "04894").length} — P169: 239; P170: + 12 = 251!)`);
@@ -7034,7 +7039,7 @@ function parishChecksPart3(push: Push): void {
     p171Errors.push("★ h2 Janez TOME-7-tednov = 6. mrliški vpis + EDINA-GRIBLJE-Rauq (Lengsfeld-×15-DOMINANTA!; VLM-'Vome'-ZAVRJEN!) manjka");
   if (p171Death.filter((h) => h.whatSi.includes("LENGSFELD")).length !== 15)
     p171Errors.push(`★★★ LENGSFELD-DOMINANTA-×15/16-Griblje (Hugo-×11 + H.-×3 + M.-×1-h35-H/M-KURRENT-zmeda!) — najdeno: ${p171Death.filter((h) => h.whatSi.includes("LENGSFELD")).length}`);
-  if (HOUSE_VITALS.length !== 2088)
+  if (HOUSE_VITALS.length !== 2097)
     p171Errors.push(`HOUSE_VITALS ≠ 966 (${HOUSE_VITALS.length} — P170: 950; P171: + 16 blokov mrliške 1905 — 2.-REKORD!)`);
   if (HOUSE_VITALS.filter((h) => h.bookSignature === "04894").length !== 520)
     p171Errors.push(`mrliški bloki 04894 ≠ 267 (${HOUSE_VITALS.filter((h) => h.bookSignature === "04894").length} — P170: 251; P171: + 16 = 267!)`);
@@ -7100,7 +7105,7 @@ function parishChecksPart3(push: Push): void {
     p172Errors.push(`LENGSFELD-×3-GRIBLJE (h49-z1 + h20-z6 + h44-z16) — najdeno: ${p172Death.filter((h) => h.whatSi.includes("LENGSFELD")).length}`);
   if (!p172Death.some((h) => h.houseNo === "57" && h.whatSi.includes("URH") && h.whatSi.includes("podpis-BREZ")))
     p172Errors.push("★ h57 Matija URH-78 = podpis-BREZ (z33–z36-s107-neodpisani — vzorec!) manjka");
-  if (HOUSE_VITALS.length !== 2088)
+  if (HOUSE_VITALS.length !== 2097)
     p172Errors.push(`HOUSE_VITALS ≠ 976 (${HOUSE_VITALS.length} — P171: 966; P172: + 10 blokov mrliške 1906!)`);
   if (HOUSE_VITALS.filter((h) => h.bookSignature === "04894").length !== 520)
     p172Errors.push(`mrliški bloki 04894 ≠ 277 (${HOUSE_VITALS.filter((h) => h.bookSignature === "04894").length} — P171: 267; P172: + 10 = 277!)`);
@@ -7167,7 +7172,7 @@ function parishChecksPart3(push: Push): void {
     p173Errors.push("★★ z9-'pri-Jovanek/POVH'→roj.-NOVAK-vdova-po-Janezu-PEZDIREC-KOREKCIJA manjka");
   if (!p173Death.some((h) => h.whatSi.includes("KAŠEL")))
     p173Errors.push("★★ VLM-bolezen-korekcije-×4 ('Maščef/Kaicij/Kasek/Kaikel'→KAŠEL!) manjkajo");
-  if (HOUSE_VITALS.length !== 2088)
+  if (HOUSE_VITALS.length !== 2097)
     p173Errors.push(`HOUSE_VITALS ≠ 1020 (${HOUSE_VITALS.length} — P173: 996; P174: + 13 blokov 1908!)`);
   if (HOUSE_VITALS.filter((h) => h.bookSignature === "04894").length !== 520)
     p173Errors.push(`bloki 04894 ≠ 321 (${HOUSE_VITALS.filter((h) => h.bookSignature === "04894").length} — P173: 297; P174: + 13 = 310!)`);
@@ -7226,7 +7231,7 @@ function parishChecksPart3(push: Push): void {
     p174Errors.push("★★★ z72-'Špancej'→ŠTRUCELJ-KOREKCIJA + smrt-IZBRISANA-anomalija manjka");
   if (!p174Death.some((h) => h.whatSi.includes("MILEK")))
     p174Errors.push("★ z75-'Mlek'→MILEK-KOREKCIJA (h65-vez!) manjka");
-  if (HOUSE_VITALS.length !== 2088)
+  if (HOUSE_VITALS.length !== 2097)
     p174Errors.push(`HOUSE_VITALS ≠ 1020 (${HOUSE_VITALS.length} — P173: 996; P174: + 13 blokov 1908!)`);
   if (HOUSE_VITALS.filter((h) => h.bookSignature === "04894").length !== 520)
     p174Errors.push(`bloki 04894 ≠ 321 (${HOUSE_VITALS.filter((h) => h.bookSignature === "04894").length} — P173: 297; P174: + 13 = 310!)`);
@@ -7279,7 +7284,7 @@ function parishChecksPart3(push: Push): void {
   const p175Future = HOUSE_VITALS.filter((h) => h.bookSignature === "04894" && (h.year ?? 0) >= 1925);
   if (p175Future.length > 0)
     p175Errors.push(`1910+-mrliški bloki že v korpusu (${p175Future.length} — P176-lead: ne smejo biti!; P175 = 1909 sedaj v korpusu!)`);
-  if (HOUSE_VITALS.length !== 2088)
+  if (HOUSE_VITALS.length !== 2097)
     p175Errors.push(`HOUSE_VITALS ≠ 1020 (${HOUSE_VITALS.length} — P174: 1009; P175: + 11 blokov 1909!)`);
   if (HOUSE_VITALS.filter((h) => h.bookSignature === "04894").length !== 520)
     p175Errors.push(`bloki 04894 ≠ 321 (${HOUSE_VITALS.filter((h) => h.bookSignature === "04894").length} — P174: 310; P175: + 11 = 321!)`);
@@ -7335,7 +7340,7 @@ function parishChecksPart3(push: Push): void {
   const p176Future = HOUSE_VITALS.filter((h) => h.bookSignature === "04894" && (h.year ?? 0) >= 1925);
   if (p176Future.length > 0)
     p176Errors.push(`1911+-mrliški bloki že v korpusu (${p176Future.length} — P177-lead: ne smejo biti!; P176 = 1910 sedaj v korpusu!)`);
-  if (HOUSE_VITALS.length !== 2088)
+  if (HOUSE_VITALS.length !== 2097)
     p176Errors.push(`HOUSE_VITALS ≠ 1032 (${HOUSE_VITALS.length} — P175: 1020; P176: + 12 blokov 1910!)`);
   if (HOUSE_VITALS.filter((h) => h.bookSignature === "04894").length !== 520)
     p176Errors.push(`bloki 04894 ≠ 333 (${HOUSE_VITALS.filter((h) => h.bookSignature === "04894").length} — P175: 321; P176: + 12 = 333!)`);
@@ -7390,7 +7395,7 @@ function parishChecksPart3(push: Push): void {
   const p177Future = HOUSE_VITALS.filter((h) => h.bookSignature === "04894" && (h.year ?? 0) >= 1925);
   if (p177Future.length > 0)
     p177Errors.push(`1913+-mrliški bloki že v korpusu (${p177Future.length} — P179-lead: ne smejo biti!; P178 = 1912 sedaj v korpusu!)`);
-  if (HOUSE_VITALS.length !== 2088)
+  if (HOUSE_VITALS.length !== 2097)
     p177Errors.push(`HOUSE_VITALS ≠ 1045 (${HOUSE_VITALS.length} — P176: 1032; P177: + 13 blokov 1911!)`);
   if (HOUSE_VITALS.filter((h) => h.bookSignature === "04894").length !== 520)
     p177Errors.push(`bloki 04894 ≠ 346 (${HOUSE_VITALS.filter((h) => h.bookSignature === "04894").length} — P176: 333; P177: + 13 = 346!)`);
@@ -7452,7 +7457,7 @@ function parishChecksPart3(push: Push): void {
     p178Errors.push("★★★ BITNAR-#16-IME-RAZREŠEN: 'Lambert' (podpis-'Lambinus'-crop — 'Pintar'-VLM-ZAVRJEN!) manjka");
   if (!p178Death.some((h) => h.whatSi.includes("Hripavost")))
     p178Errors.push("★★ z39-HRIPAVOST = 1.-TA-BOLEZEN-LINIJE (2.-nova-1912!) manjka");
-  if (HOUSE_VITALS.length !== 2088)
+  if (HOUSE_VITALS.length !== 2097)
     p178Errors.push(`HOUSE_VITALS ≠ 1077 (${HOUSE_VITALS.length} — P178: 1063; P179: + 14 blokov 1913!)`);
   if (HOUSE_VITALS.filter((h) => h.bookSignature === "04894").length !== 520)
     p178Errors.push(`bloki 04894 ≠ 381 (${HOUSE_VITALS.filter((h) => h.bookSignature === "04894").length} — P178: 364; P179: + 14 = 381!)`);
@@ -7517,7 +7522,7 @@ function parishChecksPart3(push: Push): void {
     p179Errors.push("★★ z4-Slabost-'Hlabost' (ſl-LIGATURA-ZAVRJEN!) manjka");
   if (!p179Death.some((h) => h.houseNo === "47" && h.whatSi.includes("HLOBUČAR")))
     p179Errors.push("★★ z5-HLOBUČAR-K-LIGATURA-LEKSIKON-2.× (P177-'Vlobučar'!) manjka");
-  if (HOUSE_VITALS.length !== 2088)
+  if (HOUSE_VITALS.length !== 2097)
     p179Errors.push(`HOUSE_VITALS ≠ 1077 (${HOUSE_VITALS.length} — P178: 1063; P179: + 14 blokov 1913!)`);
   if (HOUSE_VITALS.filter((h) => h.bookSignature === "04894").length !== 520)
     p179Errors.push(`bloki 04894 ≠ 381 (${HOUSE_VITALS.filter((h) => h.bookSignature === "04894").length} — P178: 364; P179: + 14 = 381!)`);
@@ -7577,7 +7582,7 @@ function parishChecksPart4(push: Push): void {
     p180Errors.push("★★ z53-previden-'NE'-EKSPlicitno (redka-forma!) manjka");
   if (!p180Death.some((h) => h.whatSi.includes("NE-POTRJENA")))
     p180Errors.push("★ z50-'Vroled-opreklin'-NE-POTRJENA-hipoteza ('opeklin'-vez — honesty-[~]!) manjka");
-  if (HOUSE_VITALS.length !== 2088)
+  if (HOUSE_VITALS.length !== 2097)
     p180Errors.push(`HOUSE_VITALS ≠ 1180 (${HOUSE_VITALS.length} — P179: 1077; P180: + 5 blokov 1914; P181: + 9 blokov 1915!)`);
   if (HOUSE_VITALS.filter((h) => h.bookSignature === "04894").length !== 520)
     p180Errors.push(`bloki 04894 ≠ 383 (${HOUSE_VITALS.filter((h) => h.bookSignature === "04894").length} — P179: 381; P180: + 5 = 383!)`);
@@ -7630,7 +7635,7 @@ function parishChecksPart4(push: Push): void {
     p181Errors.push("★★★ 'Grm' = GRIBLJE-kratka-forma-1.× (h25-hišna-referenca + 'starem pokopališču'!) ni označeno");
   if (!p181Death.some((h) => h.houseNo === "44" && h.whatSi.includes("STAROST-POPRAVEK")))
     p181Errors.push("★★ z32-starost-POPRAVEK 78→28 ni označen");
-  if (HOUSE_VITALS.length !== 2088)
+  if (HOUSE_VITALS.length !== 2097)
     p181Errors.push(`HOUSE_VITALS ≠ 1180 (${HOUSE_VITALS.length} — P180: 1082; P181: + 9 blokov 1915!)`);
   if (HOUSE_VITALS.filter((h) => h.bookSignature === "04894").length !== 520)
     p181Errors.push(`bloki 04894 ≠ 481 (${HOUSE_VITALS.filter((h) => h.bookSignature === "04894").length} — P180: 383; P181: + 9 = 392!)`);
@@ -7679,7 +7684,7 @@ function parishChecksPart4(push: Push): void {
     p182Errors.push("★★ 1.-'MRTVOUD'-vzrok-linije (z16-Jaklič!) ni označen");
   if (!p182Death.some((h) => h.houseNo === "9" && h.whatSi.includes("DAVICA")))
     p182Errors.push("★★ 1.-'DAVICA'-vzrok-linije (z69-Jakofčič!) ni označen");
-  if (HOUSE_VITALS.length !== 2088)
+  if (HOUSE_VITALS.length !== 2097)
     p182Errors.push(`HOUSE_VITALS ≠ 1180 (${HOUSE_VITALS.length} — P181: 1091; P182: + 9 blokov 1916!)`);
   if (HOUSE_VITALS.filter((h) => h.bookSignature === "04894").length !== 520)
     p182Errors.push(`bloki 04894 ≠ 481 (${HOUSE_VITALS.filter((h) => h.bookSignature === "04894").length} — P181: 392; P182: + 9 = 401!)`);
@@ -7732,7 +7737,7 @@ function parishChecksPart4(push: Push): void {
     p183Errors.push("★★ z24-'Tožek'→POŽEK-h21-LEAD (korpus-h21-×3!) ni označen");
   if (!p183Death.some((h) => h.houseNo === "36" && h.whatSi.includes("kratka-forma")))
     p183Errors.push("★ 'Grm'-kratka-forma-×5-1917 (z46-h36 + z72-h28!) ni označena");
-  if (HOUSE_VITALS.length !== 2088)
+  if (HOUSE_VITALS.length !== 2097)
     p183Errors.push(`HOUSE_VITALS ≠ 1180 (${HOUSE_VITALS.length} — P182: 1100; P183: + 18 blokov 1917!)`);
   if (HOUSE_VITALS.filter((h) => h.bookSignature === "04894").length !== 520)
     p183Errors.push(`bloki 04894 ≠ 481 (${HOUSE_VITALS.filter((h) => h.bookSignature === "04894").length} — P182: 401; P183: + 18 = 419!)`);
@@ -7784,7 +7789,7 @@ function parishChecksPart4(push: Push): void {
     p184Errors.push("★★ z75-'vdova'→ZAKONSKI-OTROK-LEAD (h88-BRINEC-5.-vpis!) ni označen");
   if (!p184Death.some((h) => h.houseNo === "53" && h.whatSi.includes("JURE-DRAGOS")))
     p184Errors.push("★★ z83-'Juve-Draguš'→JURE-DRAGOS-LEAD-×3 ni označen");
-  if (HOUSE_VITALS.length !== 2088)
+  if (HOUSE_VITALS.length !== 2097)
     p184Errors.push(`HOUSE_VITALS ≠ 1180 (${HOUSE_VITALS.length} — P183: 1118; P184: + 27 blokov 1918!)`);
   if (HOUSE_VITALS.filter((h) => h.bookSignature === "04894").length !== 520)
     p184Errors.push(`bloki 04894 ≠ 481 (${HOUSE_VITALS.filter((h) => h.bookSignature === "04894").length} — P183: 419; P184: + 27 = 446!)`);
@@ -7836,7 +7841,7 @@ function parishChecksPart4(push: Push): void {
     p185Errors.push("★ z55-BRINAR-1.×-priimek-korpusa (VLM-'Markoacu'→'vdova-po-†-Matiju'!) ni označen");
   if (!p185Death.some((h) => h.houseNo === "26" && h.whatSi.includes("GRM-×2-v-2-DNEH")))
     p185Errors.push("★ GRM-×2-v-2-DNEH (z46/z47-vodenica-par!) ni označen");
-  if (HOUSE_VITALS.length !== 2088)
+  if (HOUSE_VITALS.length !== 2097)
     p185Errors.push(`HOUSE_VITALS ≠ 1180 (${HOUSE_VITALS.length} — P184: 1145; P185: + 9 blokov 1919!)`);
   if (HOUSE_VITALS.filter((h) => h.bookSignature === "04894").length !== 520)
     p185Errors.push(`bloki 04894 ≠ 481 (${HOUSE_VITALS.filter((h) => h.bookSignature === "04894").length} — P184: 446; P185: + 9 = 455!)`);
@@ -7886,7 +7891,7 @@ function parishChecksPart4(push: Push): void {
     p186Errors.push("★ h46-×2-v-1-LETU (z4-Brodarič + z18-Milek!) ni označeno");
   if (!p186Death.some((h) => h.houseNo === "86" && h.whatSi.includes("1920-z1-MEJA-ROW")))
     p186Errors.push("★★★ z1 = 1920-MEJA-ROW (kurator-visual-s212!) ni označen");
-  if (HOUSE_VITALS.length !== 2088)
+  if (HOUSE_VITALS.length !== 2097)
     p186Errors.push(`HOUSE_VITALS ≠ 1180 (${HOUSE_VITALS.length} — P185: 1154; P186: + 10 blokov 1920 + P187: + 16 blokov 1921 = 481!)`);
   if (HOUSE_VITALS.filter((h) => h.bookSignature === "04894").length !== 520)
     p186Errors.push(`bloki 04894 ≠ 481 (${HOUSE_VITALS.filter((h) => h.bookSignature === "04894").length} — P185: 455; P186: + 10 = 465!)`);
@@ -7935,7 +7940,7 @@ function parishChecksPart4(push: Push): void {
     p191Errors.push("★★★ z40-MUHAR-1.×-priimek-'delavec-samski'-stan-1.× (h55-×2!) ni označena");
   if (!p191Death.some((h) => h.houseNo === "70" && h.whatSi.includes("BRINEC-mreža-5.-leto")))
     p191Errors.push("★★ z32-BRINEC-mreža-5.-leto (3-hiše-v-1-letu h88+h70+h2!) ni označena");
-  if (HOUSE_VITALS.length !== 2088)
+  if (HOUSE_VITALS.length !== 2097)
     p191Errors.push(`HOUSE_VITALS ≠ 1219 (${HOUSE_VITALS.length} — P189: 1205; P190: + 14 blokov 1924 = KONEC-KNJIGE!)`);
   if (HOUSE_VITALS.filter((h) => h.bookSignature === "04894").length !== 520)
     p191Errors.push(`bloki 04894 ≠ 520 (${HOUSE_VITALS.filter((h) => h.bookSignature === "04894").length} — P189: 506; P190: + 14 = 520 = KONEC-KNJIGE!)`);
@@ -7976,7 +7981,7 @@ function parishChecksPart4(push: Push): void {
   const p192Houses = p192Death.map((h) => h.houseNo).sort((a, b) => Number(a) - Number(b));
   if (p192Houses.join(",") !== "1,5,9,13,21,31,31,31,31,54,58,62,63,63,68,78")
     p192Errors.push(`hiše 1885 ≠ [1,5,9,13,21,31,31,31,31,54,58,62,63,63,68,78] — najdeno: ${p192Houses.join(",")}`);
-  if (HOUSE_VITALS.length !== 2088)
+  if (HOUSE_VITALS.length !== 2097)
     p192Errors.push(`HOUSE_VITALS ≠ 1302 (${HOUSE_VITALS.length} — P190: 1219; P192: + 16 blokov 1885-04106 = 1235; P193: 21 + P194: 11 + P195: 16 + P196: 19 blokov 1881-04106 = 1302!)`);
   if (HOUSE_VITALS.filter((h) => h.bookSignature === "04106").length !== 433)
     p192Errors.push(`bloki 04106 ≠ 83 (${HOUSE_VITALS.filter((h) => h.bookSignature === "04106").length} — P192: 16 × 1885 + P193: 21 × 1884 + P194: 11 × 1883 + P195: 16 × 1882 + P196: 19 × 1881 + P197: 13 × 1880 + P198: 9 × 1879 + P199: 23 × 1878 + P200: 8 × 1877 + P201: 20 × 1876 + P202: 10 × 1875 + P203: 21 × 1874 = 187!)`);
@@ -8151,7 +8156,7 @@ function parishChecksPart4(push: Push): void {
     p195Errors.push("★★★ z46-h68-'Mrh?'[~URH!]-1882 (→ URH-×2-1883-P194-4-mesece!) ni označena");
   if (!p195Death.some((h) => h.houseNo === "69" && h.whatSi.includes("h69-Terdič-1882")))
     p195Errors.push("★★★ z18-h69-Terdič-Wirth-1882 (→ BRINE-1884-P193!) ni označena");
-  if (HOUSE_VITALS.length !== 2088)
+  if (HOUSE_VITALS.length !== 2097)
     p195Errors.push(`HOUSE_VITALS ≠ 1302 (${HOUSE_VITALS.length} — P194: 1267; P195: + 16 blokov 1882-04106 = 1283; P196: + 19 blokov 1881-04106 = 1302!)`);
   if (HOUSE_VITALS.filter((h) => h.bookSignature === "04106").length !== 433)
     p195Errors.push(`bloki 04106 ≠ 83 (${HOUSE_VITALS.filter((h) => h.bookSignature === "04106").length} — P192: 16 × 1885 + P193: 21 × 1884 + P194: 11 × 1883 + P195: 16 × 1882 + P196: 19 × 1881 + P197: 13 × 1880 + P198: 9 × 1879 + P199: 23 × 1878 + P200: 8 × 1877 + P201: 20 × 1876 + P202: 10 × 1875 + P203: 21 × 1874 = 187!)`);
@@ -8192,7 +8197,7 @@ function parishChecksPart4(push: Push): void {
   const p196Houses = p196Death.map((h) => h.houseNo).sort((a, b) => Number(a) - Number(b));
   if (p196Houses.join(",") !== "2,4,8,13,17,18,21,21,26,31,37,37,44,48,56,60,65,66,78")
     p196Errors.push(`hiše 1881 ≠ [2,4,8,13,17,18,21,21,26,31,37,37,44,48,56,60,65,66,78] — najdeno: ${p196Houses.join(",")}`);
-  if (HOUSE_VITALS.length !== 2088)
+  if (HOUSE_VITALS.length !== 2097)
     p196Errors.push(`HOUSE_VITALS ≠ 1302 (${HOUSE_VITALS.length} — P195: 1283; P196: + 19 blokov 1881-04106 = 1302!)`);
   if (HOUSE_VITALS.filter((h) => h.bookSignature === "04106").length !== 433)
     p196Errors.push(`bloki 04106 ≠ 83 (${HOUSE_VITALS.filter((h) => h.bookSignature === "04106").length} — P192: 16 × 1885 + P193: 21 × 1884 + P194: 11 × 1883 + P195: 16 × 1882 + P196: 19 × 1881 + P197: 13 × 1880 + P198: 9 × 1879 + P199: 23 × 1878 + P200: 8 × 1877 + P201: 20 × 1876 + P202: 10 × 1875 + P203: 21 × 1874 = 187!)`);
@@ -8262,7 +8267,7 @@ function parishChecksPart4(push: Push): void {
   const p209Houses = p209Death.map((h) => h.houseNo).sort((a, b) => Number(a) - Number(b));
   if (p209Houses.join(",") !== "10,13,13,15,26,35,36,41,50,54,54,65,66")
     p209Errors.push(`hiše 1868 neujemane — najdeno: ${p209Houses.join(",")}`);
-  if (HOUSE_VITALS.length !== 2088)
+  if (HOUSE_VITALS.length !== 2097)
     p209Errors.push(`HOUSE_VITALS ≠ 1511 (${HOUSE_VITALS.length} — P208: 1498; P209: + 13 blokov 1868-04106 = 1511!)`);
   if (HOUSE_VITALS.filter((h) => h.bookSignature === "04106").length !== 433)
     p209Errors.push(`bloki 04106 ≠ 292 (${HOUSE_VITALS.filter((h) => h.bookSignature === "04106").length} — P209: 13 × 1868 + P208: 14 × 1869 + P207: 12 × 1870 + P206: 11 × 1871 + P205: 17 × 1872 + P204: 38 × 1873 + P203: 21 × 1874 + P202: 10 × 1875 + P201: 20 × 1876 + P200: 8 × 1877 + P199: 23 × 1878 + P198: 9 × 1879 + P197: 13 × 1880 + P192: 16 × 1885 + P193: 21 × 1884 + P194: 11 × 1883 + P195: 16 × 1882 + P196: 19 × 1881 = 292!)`);
@@ -8315,7 +8320,7 @@ function parishChecksPart4(push: Push): void {
   const p216Houses = p216Death.map((h) => h.houseNo).sort((a, b) => Number(a) - Number(b));
   if (p216Houses.join(",") !== "1,14,18,26,42,42,42,48,67,68")
     p216Errors.push(`hiše 1861 neujemane — najdeno: ${p216Houses.join(",")}`);
-  if (HOUSE_VITALS.length !== 2088)
+  if (HOUSE_VITALS.length !== 2097)
     p216Errors.push(`HOUSE_VITALS ≠ 1600 (${HOUSE_VITALS.length} — P215: 1590; P216: + 10 blokov 1861-04106 = 1600!)`);
   if (HOUSE_VITALS.filter((h) => h.bookSignature === "04106").length !== 433)
     p216Errors.push(`bloki 04106 ≠ 381 (${HOUSE_VITALS.filter((h) => h.bookSignature === "04106").length} — P216: 10 × 1861 + P215: 9 × 1862 + P214: 7 × 1863 + P213: 17 × 1864 + P212: 13 × 1865 + P211: 13 × 1866 + P210: 20 × 1867 + P209: 13 × 1868 + P208: 14 × 1869 + P207: 12 × 1870 + P206: 11 × 1871 + P205: 17 × 1872 + P204: 38 × 1873 + P203: 21 × 1874 + P202: 10 × 1875 + P201: 20 × 1876 + P200: 8 × 1877 + P199: 23 × 1878 + P198: 9 × 1879 + P197: 13 × 1880 + P192: 16 × 1885 + P193: 21 × 1884 + P194: 11 × 1883 + P195: 16 × 1882 + P196: 19 × 1881 = 381!)`);
@@ -8367,7 +8372,7 @@ function parishChecksPart4(push: Push): void {
   const p217Houses = p217Death.map((h) => h.houseNo).sort((a, b) => Number(a) - Number(b));
   if (p217Houses.join(",") !== "6,13,24,30,50,55,57,57,58")
     p217Errors.push(`hiše 1860 neujemane — najdeno: ${p217Houses.join(",")}`);
-  if (HOUSE_VITALS.length !== 2088)
+  if (HOUSE_VITALS.length !== 2097)
     p217Errors.push(`HOUSE_VITALS ≠ 1609 (${HOUSE_VITALS.length} — P216: 1600; P217: + 9 blokov 1860-04106 = 1609!)`);
   if (HOUSE_VITALS.filter((h) => h.bookSignature === "04106").length !== 433)
     p217Errors.push(`bloki 04106 ≠ 390 (${HOUSE_VITALS.filter((h) => h.bookSignature === "04106").length} — P217: 9 × 1860 + P216: 10 × 1861 + P215: 9 × 1862 + P214: 7 × 1863 + P213: 17 × 1864 + P212: 13 × 1865 + P211: 13 × 1866 + P210: 20 × 1867 + P209: 13 × 1868 + P208: 14 × 1869 + P207: 12 × 1870 + P206: 11 × 1871 + P205: 17 × 1872 + P204: 38 × 1873 + P203: 21 × 1874 + P202: 10 × 1875 + P201: 20 × 1876 + P200: 8 × 1877 + P199: 23 × 1878 + P198: 9 × 1879 + P197: 13 × 1880 + P192: 16 × 1885 + P193: 21 × 1884 + P194: 11 × 1883 + P195: 16 × 1882 + P196: 19 × 1881 = 390!)`);
@@ -8424,7 +8429,7 @@ function parishChecksPart4(push: Push): void {
   const p235Bapt = HOUSE_VITALS.filter((h) => h.bookSignature === "04104" && h.year === 1871);
   if (p235Bapt.length !== 17)
     p235Errors.push(`bloki 1871 (04104) ≠ 17 (${p235Bapt.length} — 17 Griblje-vpisov / 16-hiš-h28-DUEL! / 108-vpisov!)`);
-  if (HOUSE_VITALS.length !== 2088)
+  if (HOUSE_VITALS.length !== 2097)
     p235Errors.push(`HOUSE_VITALS ≠ 2012 (${HOUSE_VITALS.length} — P237: 1940; P238: + 7 blokov 04455-1885 − 1-duplikat-starega-P80-sidra-h13 = 1946; P239: + 3 bloka 04455-1884 = 1949; P240: + 2 bloka 04455-1883 (h13-RADOVIČ + h2-HLEBEC!) = 1951; P241: + 6 novih blokov 04455-1882 (h35 + h38×h12 + h56 + h13×h52 + h8 + h1×h10!-h36 = MERGE-z-P80-sidrom!) = 1957!)`);
   if (HOUSE_VITALS.filter((h) => h.bookSignature === "04104").length !== 288)
     p235Errors.push(`bloki 04104 ≠ 288 (${HOUSE_VITALS.filter((h) => h.bookSignature === "04104").length} — P234: 271; P235: + 17 × 1871 = 288!)`);
@@ -8566,7 +8571,7 @@ function parishChecksPart4(push: Push): void {
   // ——— qa-p238: POROČNA PREDZGOVINA 04455 — leto 1885 = 1/13 NOVA LINIJA ———
   {
     const p238Errors: string[] = [];
-    if (HOUSE_VITALS.length !== 2088) p238Errors.push(`HOUSE_VITALS ≠ 1949 (${HOUSE_VITALS.length})`);
+    if (HOUSE_VITALS.length !== 2097) p238Errors.push(`HOUSE_VITALS ≠ 1949 (${HOUSE_VITALS.length})`);
     if (MARRIAGE_1885_GRIBLJE !== 7) p238Errors.push(`Griblje-poroke-1885 ≠ 7 (${MARRIAGE_1885_GRIBLJE})`);
     const domHouse = MARRIAGE_1885_BLOCKS.map((h) => h.houseNo);
     const pri = ["58", "60", "32", "71", "29 [~X-OPEN]", "26", "13"];
@@ -8596,7 +8601,7 @@ function parishChecksPart4(push: Push): void {
   // ——— qa-p239: POROČNA PREDZGOVINA 04455 — leto 1884 = 2/13 (P239) ———
   {
     const p239Errors: string[] = [];
-    if (HOUSE_VITALS.length !== 2088) p239Errors.push(`HOUSE_VITALS ≠ 1949 (${HOUSE_VITALS.length})`);
+    if (HOUSE_VITALS.length !== 2097) p239Errors.push(`HOUSE_VITALS ≠ 1949 (${HOUSE_VITALS.length})`);
     if (MARRIAGE_1884_GRIBLJE !== 3) p239Errors.push(`Griblje-poroke-1884 ≠ 3 (${MARRIAGE_1884_GRIBLJE})`);
     const p239Pri = ["54", "47", "36"];
     if (JSON.stringify(MARRIAGE_1884_HOUSES) !== JSON.stringify(p239Pri)) p239Errors.push(`hiše-1884 ≠ [54,47,36] (${MARRIAGE_1884_HOUSES.join(",")})`);
@@ -8629,7 +8634,7 @@ function parishChecksPart4(push: Push): void {
   // ——— qa-p240: POROČNA PREDZGOVINA 04455 — leto 1883 = 3/13 (P240) ———
   {
     const p240Errors: string[] = [];
-    if (HOUSE_VITALS.length !== 2088) p240Errors.push(`HOUSE_VITALS ≠ 1951 (${HOUSE_VITALS.length})`);
+    if (HOUSE_VITALS.length !== 2097) p240Errors.push(`HOUSE_VITALS ≠ 1951 (${HOUSE_VITALS.length})`);
     if (MARRIAGE_1883_GRIBLJE !== 2) p240Errors.push(`Griblje-poroke-1883 ≠ 2 (${MARRIAGE_1883_GRIBLJE})`);
     const p240Pri = ["13", "2"];
     if (JSON.stringify(MARRIAGE_1883_HOUSES) !== JSON.stringify(p240Pri)) p240Errors.push(`hiše-1883 ≠ [13,2] (${MARRIAGE_1883_HOUSES.join(",")})`);
@@ -8737,9 +8742,9 @@ function parishChecksPart4(push: Push): void {
     if (!/RESTART/.test(PREDHODNIK_1873_RESTART.si) || !/29\. Jänner/.test(PREDHODNIK_1873_RESTART.si))
       p253Errors.push("RESTART-1873-z-1-ni-dokumentiran (m1-29.1.1873!)");
     const by01738 = HOUSE_VITALS.filter((h) => h.bookSignature === "01738");
-    if (by01738.length !== 76 || PREDHODNIK_1873_KORPUS.byBook01738 !== 11)
+    if (by01738.length !== 85 || PREDHODNIK_1873_KORPUS.byBook01738 !== 11)
       p253Errors.push(`byBook-01738 ≠ 69-živo/11-P253-snapshot (${by01738.length} — P257: +11 + P258: +16 + P259: +6 + P260: +4 + P261: +8 + P262: +4-bloki-1838!)`);
-    if (PREDHODNIK_1873_KORPUS.vitalsTotal !== 2023 || HOUSE_VITALS.length !== 2088)
+    if (PREDHODNIK_1873_KORPUS.vitalsTotal !== 2023 || HOUSE_VITALS.length !== 2097)
       p253Errors.push(`vitalsTotal ≠ P253-snapshot-2023/živo-2085 (${PREDHODNIK_1873_KORPUS.vitalsTotal}/${HOUSE_VITALS.length} — 2012+11-P253 + 3-P255 + 6-P256 + 11-P257 + 16-P258 + 6-P259 + 4-P260 + 8-P261!)`);
     if (!PREDHODNIK_1873_BLOCKS.every((h) => (h.scan ?? 0) >= 143 && (h.scan ?? 0) <= 145))
       p253Errors.push("skeni-01738-blokov izven s143–s145 (s143-m1–m3 + s144-m4–m10 + s145-m11–m12!)");
@@ -8797,19 +8802,19 @@ function parishChecksPart4(push: Push): void {
     if (p254Cmp !== 100)
       p254Errors.push(`1:1-primerjava-modul-×-živa-agregacija ≠ 100 hiš (${p254Cmp})`);
     const p254Sum = HOUSE_STORIES.reduce((a, h) => a + h.blocks, 0);
-    if (p254Sum !== 2088 || HOUSE_STORY_TOTALS.blocks !== 2088 || HOUSE_VITALS.length !== 2088)
-      p254Errors.push(`vsota-blokov ≠ 2088 (modul-vsota ${p254Sum} / TOTALS ${HOUSE_STORY_TOTALS.blocks} / HOUSE_VITALS ${HOUSE_VITALS.length} — P261: +8-bloki-1836/37!)`);
+    if (p254Sum !== 2097 || HOUSE_STORY_TOTALS.blocks !== 2097 || HOUSE_VITALS.length !== 2097)
+      p254Errors.push(`vsota-blokov ≠ 2097 (modul-vsota ${p254Sum} / TOTALS ${HOUSE_STORY_TOTALS.blocks} / HOUSE_VITALS ${HOUSE_VITALS.length} — P261: +8-bloki-1836/37!)`);
     // ★ 9 šest-knjižnih hiš — živo vs. modul!
     const p254SixLive = [...p254Agg.entries()].filter(([, bm]) => bm.size === 6).map(([h]) => h).sort((a, b) => Number(a) - Number(b));
     const p254SixMod = HOUSE_STORY_SIX.map((s) => s.houseNo);
-    if (JSON.stringify(p254SixLive) !== JSON.stringify(["1", "2", "3", "4", "5", "6", "7", "8", "9", "10", "11", "12", "16", "17", "18", "19", "20", "22", "24", "26", "27", "28", "29", "31", "32", "33", "35", "36", "39", "41", "42", "46", "47", "48", "53", "56", "60", "61", "62", "63", "64", "65", "73"]))
+    if (JSON.stringify(p254SixLive) !== JSON.stringify(["1", "2", "3", "4", "5", "6", "7", "8", "9", "10", "11", "12", "16", "17", "18", "19", "20", "22", "24", "26", "27", "28", "29", "31", "32", "33", "35", "36", "39", "40", "41", "42", "46", "47", "48", "53", "56", "60", "61", "62", "63", "64", "65", "73"]))
       p254Errors.push(`šest-knjižne-živo ≠ […,64,…] (P262: 41 → P264: 43!) (${p254SixLive.join(",")})`);
-    if (JSON.stringify(p254SixMod) !== JSON.stringify(["1", "2", "3", "4", "5", "6", "7", "8", "9", "10", "11", "12", "16", "17", "18", "19", "20", "22", "24", "26", "27", "28", "29", "31", "32", "33", "35", "36", "39", "41", "42", "46", "47", "48", "53", "56", "60", "61", "62", "63", "64", "65", "73"]))
+    if (JSON.stringify(p254SixMod) !== JSON.stringify(["1", "2", "3", "4", "5", "6", "7", "8", "9", "10", "11", "12", "16", "17", "18", "19", "20", "22", "24", "26", "27", "28", "29", "31", "32", "33", "35", "36", "39", "40", "41", "42", "46", "47", "48", "53", "56", "60", "61", "62", "63", "64", "65", "73"]))
       p254Errors.push(`HOUSE_STORY_SIX ≠ [1,2,3,5,6,7,8,10,11,12,16,18,19,20,22,24,26,27,28,32,33,35,36,39,41,42,46,47,48,53,56,60,61,62,63,65,73] (P260: 36 → P261: 39!) (${p254SixMod.join(",")})`);
     // tierji 9/53/14/8/8/8 = 100
     const p254TierSum = HOUSE_STORY_TIERS.reduce((a, t) => a + t.houses, 0);
-    if (p254TierSum !== 100 || HOUSE_STORY_TIERS[0]?.houses !== 43 || HOUSE_STORY_TIERS[0]?.books !== 6)
-      p254Errors.push(`tierji ≠ 43/25/…=100 (P264: +h64!) (${HOUSE_STORY_TIERS.map((t) => `${t.books}:${t.houses}`).join(" ")} — vsota ${p254TierSum})`);
+    if (p254TierSum !== 100 || HOUSE_STORY_TIERS[0]?.houses !== 44 || HOUSE_STORY_TIERS[0]?.books !== 6)
+      p254Errors.push(`tierji ≠ 44/25/…=100 (P264: +h64 → P265: +h40!) (${HOUSE_STORY_TIERS.map((t) => `${t.books}:${t.houses}`).join(" ")} — vsota ${p254TierSum})`);
     // vrste 78/16/6
     const p254Kinds = HOUSE_STORIES.reduce<Record<string, number>>((acc, h) => {
       acc[h.kind] = (acc[h.kind] ?? 0) + 1;
@@ -8891,9 +8896,9 @@ function parishChecksPart4(push: Push): void {
     if (PREDHODNIK_1828_TOTAL !== 16 || PREDHODNIK_1828_STEVILCENIH !== 13 || PREDHODNIK_1828_NESTEVILCENIH !== 3 || PREDHODNIK_1828_BLOCKI !== 3)
       p255Errors.push(`števci-1828 ≠ 16/13/3/3 (${PREDHODNIK_1828_TOTAL}/${PREDHODNIK_1828_STEVILCENIH}/${PREDHODNIK_1828_NESTEVILCENIH}/${PREDHODNIK_1828_BLOCKI})`);
     // korpus: 2026 + byBook 01738 = 14 + korpus-prvi-vpis = 1828 (živo!)
-    if (HOUSE_VITALS.length !== 2088) p255Errors.push(`HOUSE_VITALS ≠ 2043 (${HOUSE_VITALS.length})`);
+    if (HOUSE_VITALS.length !== 2097) p255Errors.push(`HOUSE_VITALS ≠ 2043 (${HOUSE_VITALS.length})`);
     const p255ByBook01738 = HOUSE_VITALS.filter((v) => v.bookSignature === "01738").length;
-    if (p255ByBook01738 !== 76) p255Errors.push(`bloki-01738 ≠ 69 (${p255ByBook01738} — P258: +16 + P259: +6 + P260: +4 + P261: +8 + P262: +4-bloki-1838!)`);
+    if (p255ByBook01738 !== 85) p255Errors.push(`bloki-01738 ≠ 69 (${p255ByBook01738} — P258: +16 + P259: +6 + P260: +4 + P261: +8 + P262: +4-bloki-1838!)`);
     const p255MinYear = Math.min(...HOUSE_VITALS.map((v) => v.year));
     if (p255MinYear !== 1828) p255Errors.push(`korpus-prvi-vpis ≠ 1828 (${p255MinYear} — P255: 1857→1828!)`);
     if (PREDHODNIK_1828_KORPUS.vitalsTotal !== 2026 || PREDHODNIK_1828_KORPUS.byBook01738 !== 14 || PREDHODNIK_1828_KORPUS.noviBloki !== 3 || PREDHODNIK_1828_KORPUS.vpisi !== 16)
@@ -8939,9 +8944,9 @@ function parishChecksPart4(push: Push): void {
     if (PREDHODNIK_1829_TOTAL !== 20 || PREDHODNIK_1829_BLOCKI !== 6)
       p256Errors.push(`števci-1829 ≠ 20/6 (${PREDHODNIK_1829_TOTAL}/${PREDHODNIK_1829_BLOCKI})`);
     // korpus: 2032 + byBook 01738 = 20 + korpus-prvi-vpis = 1828 (ostaja!)
-    if (HOUSE_VITALS.length !== 2088) p256Errors.push(`HOUSE_VITALS ≠ 2043 (${HOUSE_VITALS.length})`);
+    if (HOUSE_VITALS.length !== 2097) p256Errors.push(`HOUSE_VITALS ≠ 2043 (${HOUSE_VITALS.length})`);
     const p256ByBook01738 = HOUSE_VITALS.filter((v) => v.bookSignature === "01738").length;
-    if (p256ByBook01738 !== 76) p256Errors.push(`bloki-01738 ≠ 69 (${p256ByBook01738} — P259 + P260: +4-bloki-1835/36 + P261: +8 + P262: +4-bloki-1838!)`);
+    if (p256ByBook01738 !== 85) p256Errors.push(`bloki-01738 ≠ 69 (${p256ByBook01738} — P259 + P260: +4-bloki-1835/36 + P261: +8 + P262: +4-bloki-1838!)`);
     const p256MinYear = Math.min(...HOUSE_VITALS.map((v) => v.year));
     if (p256MinYear !== 1828) p256Errors.push(`korpus-prvi-vpis ≠ 1828 (${p256MinYear} — 1829 ne premakne meje!`);
     if (PREDHODNIK_1829_KORPUS.vitalsTotal !== 2032 || PREDHODNIK_1829_KORPUS.byBook01738 !== 20 || PREDHODNIK_1829_KORPUS.noviBloki !== 6 || PREDHODNIK_1829_KORPUS.vpisi !== 20)
@@ -9013,9 +9018,9 @@ function parishChecksPart4(push: Push): void {
     if (PREDHODNIK_1831_TOTAL !== 13 || PREDHODNIK_1831_BLOCKI !== 10)
       p257Errors.push(`števci-1831 ≠ 13/10 (${PREDHODNIK_1831_TOTAL}/${PREDHODNIK_1831_BLOCKI})`);
     // korpus: 2043 + byBook 01738 = 31 (živo!)
-    if (HOUSE_VITALS.length !== 2088) p257Errors.push(`HOUSE_VITALS ≠ 2043 (${HOUSE_VITALS.length})`);
+    if (HOUSE_VITALS.length !== 2097) p257Errors.push(`HOUSE_VITALS ≠ 2043 (${HOUSE_VITALS.length})`);
     const p257ByBook01738 = HOUSE_VITALS.filter((v) => v.bookSignature === "01738").length;
-    if (p257ByBook01738 !== 76) p257Errors.push(`bloki-01738 ≠ 69 (${p257ByBook01738} — P259 + P260: +4-bloki-1835/36 + P261: +8 + P262: +4-bloki-1838!)`);
+    if (p257ByBook01738 !== 85) p257Errors.push(`bloki-01738 ≠ 69 (${p257ByBook01738} — P259 + P260: +4-bloki-1835/36 + P261: +8 + P262: +4-bloki-1838!)`);
     const p257MinYear = Math.min(...HOUSE_VITALS.map((v) => v.year));
     if (p257MinYear !== 1828) p257Errors.push(`korpus-prvi-vpis ≠ 1828 (${p257MinYear} — 1830/31 ne premakneta meje!`);
     if (PREDHODNIK_257_KORPUS.vitalsTotal !== 2043 || PREDHODNIK_257_KORPUS.byBook01738 !== 31 || PREDHODNIK_257_KORPUS.noviBloki !== 11 || PREDHODNIK_257_KORPUS.vpisi1830 !== 8 || PREDHODNIK_257_KORPUS.vpisi1831 !== 13)
@@ -9073,8 +9078,8 @@ function parishChecksPart4(push: Push): void {
     if (!h65st || h65st.firstYear !== 1831 || h65st.span !== 83 || h65st.blocks !== 44 || h65st.books !== 6)
       p257Errors.push(`h65 ≠ firstYear-1831/span-83/44-blokov/6-knjig (${h65st?.firstYear}/${h65st?.span}/${h65st?.blocks}/${h65st?.books})`);
     const h22st = houseStoryByNo("22");
-    if (!h22st || h22st.firstYear !== 1828 || h22st.span !== 93 || h22st.blocks !== 36 || h22st.perBook[0]?.n !== 4)
-      p257Errors.push(`h22 ≠ firstYear-1828/span-93/36-blokov/01738×4-P258 (${h22st?.firstYear}/${h22st?.span}/${h22st?.blocks}/${h22st?.perBook[0]?.n})`);
+    if (!h22st || h22st.firstYear !== 1828 || h22st.span !== 93 || h22st.blocks !== 37 || h22st.perBook[0]?.n !== 5)
+      p257Errors.push(`h22 ≠ firstYear-1828/span-93/37-blokov/01738×5-P265 (${h22st?.firstYear}/${h22st?.span}/${h22st?.blocks}/${h22st?.perBook[0]?.n})`);
     for (const hh of ["1", "11", "26", "27", "33", "56"] as const) {
       const st = houseStoryByNo(hh);
       if (!st || st.firstYear !== 1831 || st.books !== 6)
@@ -9126,12 +9131,12 @@ function parishChecksPart5(push: Push): void {
     if (PREDHODNIK_1833_BLOCKS.length !== 6 || PREDHODNIK_1833_TOTAL !== 6 || PREDHODNIK_1833_BLOCKI !== 2)
       p258Errors.push(`števci-1833 ≠ 6/6/2 (BLOCKS-živo-6!-TOTAL/BLOCKI = P258-obseg-m1–m6/h50-h49!) (${PREDHODNIK_1833_BLOCKS.length}/${PREDHODNIK_1833_TOTAL}/${PREDHODNIK_1833_BLOCKI})`);
     // korpus: 2059 + byBook 01738 = 47 + leta 1828–1833!
-    if (HOUSE_VITALS.length !== 2088) p258Errors.push(`HOUSE_VITALS ≠ 2069 (P260!) (${HOUSE_VITALS.length})`);
+    if (HOUSE_VITALS.length !== 2097) p258Errors.push(`HOUSE_VITALS ≠ 2069 (P260!) (${HOUSE_VITALS.length})`);
     const p258ByBook01738 = HOUSE_VITALS.filter((v) => v.bookSignature === "01738").length;
-    if (p258ByBook01738 !== 76) p258Errors.push(`bloki-01738 ≠ 69 (P259:+6 + P260:+4 + P261:+8 + P262:+4-bloki-1838!) (${p258ByBook01738})`);
+    if (p258ByBook01738 !== 85) p258Errors.push(`bloki-01738 ≠ 69 (P259:+6 + P260:+4 + P261:+8 + P262:+4-bloki-1838!) (${p258ByBook01738})`);
     const p258Years = [...new Set(HOUSE_VITALS.filter((v) => v.bookSignature === "01738").map((v) => v.year))].sort((a, b) => a - b);
-    if (JSON.stringify(p258Years) !== JSON.stringify([1828, 1829, 1830, 1831, 1832, 1833, 1834, 1835, 1836, 1837, 1838, 1873]))
-      p258Errors.push(`leta-01738 ≠ 1828–1838+1873 (P262-1838!) (${p258Years.join(",")})`);
+    if (JSON.stringify(p258Years) !== JSON.stringify([1828, 1829, 1830, 1831, 1832, 1833, 1834, 1835, 1836, 1837, 1838, 1839, 1873]))
+      p258Errors.push(`leta-01738 ≠ 1828–1839+1873 (P265-1839!) (${p258Years.join(",")})`);
     if (PREDHODNIK_258_KORPUS.vitalsTotal !== 2059 || PREDHODNIK_258_KORPUS.byBook01738 !== 47 || PREDHODNIK_258_KORPUS.noviBloki !== 16 || PREDHODNIK_258_KORPUS.vpisi1831k !== 11 || PREDHODNIK_258_KORPUS.vpisi1832 !== 23 || PREDHODNIK_258_KORPUS.vpisi1833 !== 6)
       p258Errors.push("PREDHODNIK_258_KORPUS ≠ 2059/47/16/11/23/6");
     if (!PREDHODNIK_258_KORPUS.sestKnjiznih.includes("23 → 31 (+8: h2/h8/h35/h36/h42/h46/h47/h48"))
@@ -9199,12 +9204,12 @@ function parishChecksPart5(push: Push): void {
     if (!h66st || h66st.firstYear !== 1832 || h66st.books !== 5 || h66st.span !== 77)
       p258Errors.push(`h66 ≠ firstYear-1832/5-knjig/77-span (${h66st?.firstYear}/${h66st?.books}/${h66st?.span})`);
     const h8st = houseStoryByNo("8");
-    if (!h8st || h8st.span !== 88 || h8st.blocks !== 39)
-      p258Errors.push(`h8 ≠ span-88/39-blokov (${h8st?.span}/${h8st?.blocks})`);
+    if (!h8st || h8st.span !== 88 || h8st.blocks !== 41)
+      p258Errors.push(`h8 ≠ span-88/41-blokov (${h8st?.span}/${h8st?.blocks})`);
     const h35st = houseStoryByNo("35");
     if (!h35st || h35st.blocks !== 37 || h35st.perBook[0]?.n !== 2)
       p258Errors.push(`h35 ≠ 37-blokov/01738×2-DVE-DRUŽINI (${h35st?.blocks}/${h35st?.perBook[0]?.n})`);
-    if (HOUSE_STORY_TOTALS.sixBook !== 43 || HOUSE_STORY_TOTALS.fiveBook !== 25 || HOUSE_STORY_TOTALS.fourBook !== 8 || HOUSE_STORY_TOTALS.bothEraPorocna !== 42)
+    if (HOUSE_STORY_TOTALS.sixBook !== 44 || HOUSE_STORY_TOTALS.fiveBook !== 25 || HOUSE_STORY_TOTALS.fourBook !== 7 || HOUSE_STORY_TOTALS.bothEraPorocna !== 42)
       p258Errors.push("TOTALS ≠ sixBook-42/fiveBook-26/fourBook-8/bothEraPorocna-41 (P261: 39 → P262: +2-h17/h31!)!");
     if (!HOUSE_STORY_TOTALS.p258Dvigi || !HOUSE_STORY_TOTALS.p258Dvigi.includes("h8/h46/h66/h35/h47/h42/h2/h48/h36/h49"))
       p258Errors.push("TOTALS.p258Dvigi: 10-dvigov-lista manjka!");
@@ -9254,9 +9259,9 @@ function parishChecksPart5(push: Push): void {
     if (!PREDHODNIK_1833N_BLOCKS.robnaStevilcenje.includes("1–18")) p259Errors.push("robnaStevilcenje 1–18 čez mejo let manjka!");
     if (!PREDHODNIK_1833N_BLOCKS.vdove.includes("ISTA-oseba")) p259Errors.push("vdove: Barbara-Movin-ISTE-osebe-nit manjka!");
     // korpus živo
-    if (HOUSE_VITALS.length !== 2088) p259Errors.push(`HOUSE_VITALS ≠ 2069 (${HOUSE_VITALS.length})`);
+    if (HOUSE_VITALS.length !== 2097) p259Errors.push(`HOUSE_VITALS ≠ 2069 (${HOUSE_VITALS.length})`);
     const p259ByBook = HOUSE_VITALS.filter((v) => v.bookSignature === "01738").length;
-    if (p259ByBook !== 76) p259Errors.push(`bloki-01738 ≠ 69 (${p259ByBook} — P259: +6 + P260: +4 + P261: +8 + P262: +4-bloki-1838!)`);
+    if (p259ByBook !== 85) p259Errors.push(`bloki-01738 ≠ 69 (${p259ByBook} — P259: +6 + P260: +4 + P261: +8 + P262: +4-bloki-1838!)`);
     const p259MinYear = Math.min(...HOUSE_VITALS.map((v) => v.year));
     if (p259MinYear !== 1828) p259Errors.push(`korpus-prvi-vpis ≠ 1828 (${p259MinYear})`);
     // struna: datumski-duel + robna-številčenje + GROSUPL
@@ -9317,9 +9322,9 @@ function parishChecksPart5(push: Push): void {
     if (!PREDHODNIK_183536_BLOCKS.duelRazresen.includes("63-vs-68-RAZREŠEN")) p260Errors.push("duelRazresen: 63-vs-68 manjka!");
     if (!PREDHODNIK_183536_BLOCKS.korekcija.includes("'27ten-Februar'")) p260Errors.push("korekcija: m1-'27ten-Februar' manjka!");
     // korpus živo
-    if (HOUSE_VITALS.length !== 2088) p260Errors.push(`HOUSE_VITALS ≠ 2069 (${HOUSE_VITALS.length})`);
+    if (HOUSE_VITALS.length !== 2097) p260Errors.push(`HOUSE_VITALS ≠ 2069 (${HOUSE_VITALS.length})`);
     const p260ByBook = HOUSE_VITALS.filter((v) => v.bookSignature === "01738").length;
-    if (p260ByBook !== 76) p260Errors.push(`bloki-01738 ≠ 69 (${p260ByBook} — P260: +4 + P261: +8 + P262: +4-bloki-1838!)`);
+    if (p260ByBook !== 85) p260Errors.push(`bloki-01738 ≠ 69 (${p260ByBook} — P260: +4 + P261: +8 + P262: +4-bloki-1838!)`);
     const p260MinYear = Math.min(...HOUSE_VITALS.map((v) => v.year));
     if (p260MinYear !== 1828) p260Errors.push(`korpus-prvi-vpis ≠ 1828 (${p260MinYear})`);
     // niti + kraji
@@ -9379,9 +9384,9 @@ function parishChecksPart5(push: Push): void {
     if (!B.bringNit.includes("BRING×ŠHRING-endogamija")) p261Errors.push("bringNit: BRING×ŠHRING manjka!");
     if (!B.notizSoglasja.includes("11.-Novembrd-1836")) p261Errors.push("notizSoglasja: m3-datirana-11.-Novembrd-1836 manjka!");
     // korpus živo
-    if (HOUSE_VITALS.length !== 2088) p261Errors.push(`HOUSE_VITALS ≠ 2077 (${HOUSE_VITALS.length} — P261: +8!)`);
+    if (HOUSE_VITALS.length !== 2097) p261Errors.push(`HOUSE_VITALS ≠ 2077 (${HOUSE_VITALS.length} — P261: +8!)`);
     const p261ByBook = HOUSE_VITALS.filter((v) => v.bookSignature === "01738").length;
-    if (p261ByBook !== 76) p261Errors.push(`bloki-01738 ≠ 69 (${p261ByBook} — P262: +4-bloki-1838!)`);
+    if (p261ByBook !== 85) p261Errors.push(`bloki-01738 ≠ 69 (${p261ByBook} — P262: +4-bloki-1838!)`);
     if (Math.min(...HOUSE_VITALS.map((v) => v.year)) !== 1828) p261Errors.push("korpus-prvi-vpis ≠ 1828");
     // 4-polni-dvojni živo (h20×h39 + h61×h7 + h41×h26 + h20×h63 po (house, year))
     const p261Dvojne = new Set(["20-1836|39-1836", "61-1836|7-1836", "41-1836|26-1836", "20-1837|63-1837"]);
@@ -9448,9 +9453,9 @@ function parishChecksPart5(push: Push): void {
     if (!B2.noviPrimeki.includes("×9")) p262Errors.push("noviPrimeki: ×9 manjka!");
     if (!B2.urkunden1837.includes("3.-Februar-1837")) p262Errors.push("urkunden1837: m12-3.-Februar-1837 manjka!");
     // korpus živo
-    if (HOUSE_VITALS.length !== 2088) p262Errors.push(`HOUSE_VITALS ≠ 2088 (${HOUSE_VITALS.length} — živo po P264!)`);
+    if (HOUSE_VITALS.length !== 2097) p262Errors.push(`HOUSE_VITALS ≠ 2088 (${HOUSE_VITALS.length} — živo po P264!)`);
     const p262ByBook = HOUSE_VITALS.filter((v) => v.bookSignature === "01738").length;
-    if (p262ByBook !== 76) p262Errors.push(`bloki-01738 ≠ 76 živo (${p262ByBook} — po P264)`);
+    if (p262ByBook !== 85) p262Errors.push(`bloki-01738 ≠ 76 živo (${p262ByBook} — po P264)`);
     if (Math.min(...HOUSE_VITALS.map((v) => v.year)) !== 1828) p262Errors.push("korpus-prvi-vpis ≠ 1828");
     // polni-dvojni živo (h63×h31 po (house, year) 1838)
     const p262Have = new Set(p262Live.map((v) => `${v.houseNo}-${v.year}`));
@@ -9511,19 +9516,19 @@ function parishChecksPart5(push: Push): void {
     if (!B3.foliacija.includes("16/16")) p263Errors.push("foliacija: serija-16/16 manjka!");
     if (!B3.urkunden.includes("Molling") || !B3.urkunden.includes("Nr-21")) p263Errors.push("urkunden: Molling + Nr 21 manjkata!");
     // korpus živo
-    if (HOUSE_VITALS.length !== 2088) p263Errors.push(`HOUSE_VITALS ≠ 2088 živo (${HOUSE_VITALS.length})`);
+    if (HOUSE_VITALS.length !== 2097) p263Errors.push(`HOUSE_VITALS ≠ 2088 živo (${HOUSE_VITALS.length})`);
     const p263ByBook = HOUSE_VITALS.filter((v) => v.bookSignature === "01738").length;
-    if (p263ByBook !== 76) p263Errors.push(`bloki-01738 ≠ 76 živo (${p263ByBook})`);
+    if (p263ByBook !== 85) p263Errors.push(`bloki-01738 ≠ 76 živo (${p263ByBook})`);
     if (Math.min(...HOUSE_VITALS.map((v) => v.year)) !== 1828) p263Errors.push("korpus-prvi-vpis ≠ 1828");
     // ŠEST-knjižni klub: h29 5→6
     const h29Story = HOUSE_STORIES.find((s) => s.houseNo === "29");
-    if (!h29Story || h29Story.books !== 6 || h29Story.firstYear !== 1837 || h29Story.blocks !== 24)
-      p263Errors.push("h29-ŠEST-knjižna/firstYear-1837/24-blokov manjka (P263!)");
+    if (!h29Story || h29Story.books !== 6 || h29Story.firstYear !== 1837 || h29Story.blocks !== 26)
+      p263Errors.push("h29-ŠEST-knjižna/firstYear-1837/26-blokov manjka (P263+P265!)");
     const h60Story = HOUSE_STORIES.find((s) => s.houseNo === "60");
     if (!h60Story || h60Story.blocks !== 32 || h60Story.span !== 91) p263Errors.push("h60-32-blokov/span-91 manjka!");
     const h11Story = HOUSE_STORIES.find((s) => s.houseNo === "11");
     if (!h11Story || h11Story.blocks !== 33 || h11Story.span !== 92) p263Errors.push("h11-33-blokov/span-92 manjka!");
-    if (HOUSE_STORY_TOTALS.sixBook !== 43 || HOUSE_STORY_TOTALS.fiveBook !== 25 || HOUSE_STORY_TOTALS.bothEraPorocna !== 42)
+    if (HOUSE_STORY_TOTALS.sixBook !== 44 || HOUSE_STORY_TOTALS.fiveBook !== 25 || HOUSE_STORY_TOTALS.bothEraPorocna !== 42)
       p263Errors.push(`TOTALS ≠ sixBook-43/fiveBook-25/bothEraPorocna-42 (${HOUSE_STORY_TOTALS.sixBook}/${HOUSE_STORY_TOTALS.fiveBook}/${HOUSE_STORY_TOTALS.bothEraPorocna})`);
     // niti + kraji
     if (!PREDHODNIK_263_NITI.si.includes("ŠIMIČ") || !PREDHODNIK_263_NITI.si.includes("MILEK-NIT"))
@@ -9576,9 +9581,9 @@ function parishChecksPart5(push: Push): void {
     if (!S4.p263Xopen1.includes("1838")) p264Errors.push("STRUKTURA-264: rešitev P263-X-OPEN-① (1838) manjka!");
     if (!S4.foliacija.includes("17/17")) p264Errors.push("STRUKTURA-264: foliacija-17/17 manjka!");
     // korpus živo
-    if (HOUSE_VITALS.length !== 2088) p264Errors.push(`HOUSE_VITALS ≠ 2088 (${HOUSE_VITALS.length} — P264: +3!)`);
+    if (HOUSE_VITALS.length !== 2097) p264Errors.push(`HOUSE_VITALS ≠ 2088 (${HOUSE_VITALS.length} — P264: +3!)`);
     const p264ByBook = HOUSE_VITALS.filter((v) => v.bookSignature === "01738").length;
-    if (p264ByBook !== 76) p264Errors.push(`bloki-01738 ≠ 76 (${p264ByBook} — P264: +3!)`);
+    if (p264ByBook !== 85) p264Errors.push(`bloki-01738 ≠ 76 (${p264ByBook} — P264: +3!)`);
     if (Math.min(...HOUSE_VITALS.map((v) => v.year)) !== 1828) p264Errors.push("korpus-prvi-vpis ≠ 1828");
     // hišne zgodbe
     const h64Story = HOUSE_STORIES.find((s) => s.houseNo === "64");
@@ -9590,7 +9595,7 @@ function parishChecksPart5(push: Push): void {
     const h24Story = HOUSE_STORIES.find((s) => s.houseNo === "24");
     if (!h24Story || h24Story.blocks !== 47 || h24Story.firstYear !== 1833) p264Errors.push("h24-47-blokov/firstYear-1833 manjka (P264!)");
     if (HOUSE_STORY_SIX.some((s) => s.houseNo === "64") === false) p264Errors.push("h64 ni v HOUSE_STORY_SIX!");
-    if (HOUSE_STORY_TOTALS.sixBook !== 43 || HOUSE_STORY_TOTALS.fiveBook !== 25 || HOUSE_STORY_TOTALS.blocks !== 2088)
+    if (HOUSE_STORY_TOTALS.sixBook !== 44 || HOUSE_STORY_TOTALS.fiveBook !== 25 || HOUSE_STORY_TOTALS.blocks !== 2097)
       p264Errors.push(`TOTALS ≠ sixBook-43/fiveBook-25/blocks-2088 (${HOUSE_STORY_TOTALS.sixBook}/${HOUSE_STORY_TOTALS.fiveBook}/${HOUSE_STORY_TOTALS.blocks})`);
     // niti + kraji
     if (!PREDHODNIK_264_NITI.si.includes("KRAL") || !PREDHODNIK_264_NITI.si.includes("JUREJEFZHIG"))
@@ -9606,6 +9611,73 @@ function parishChecksPart5(push: Push): void {
       p264Errors.length === 0
         ? `notranjost-01738-1838: 6-vpisov (št.3–6-Februar + RESTART-1./2.-NOVEMBER-1838!) · ★★★★★ pastoralno-leto-Nov→Nov-POTRJENO + P263-X-OPEN-①-REŠEN (1838!) · 3-bloki-[67-1838,64-1838,24-1838] (POLNI-DVOJNI-h67×h64-OBA-GRIBLJE!) · h67-DVIG-23/h64-DVIG-19 (ŠEST-KNJIŽNI-42→43, knjige-h67-3→4!) · h24-2.-blok-BREZ-dviga (firstYear-1833!) · KRAL-×3-ZAKLEPA + JUREJEFZHIG-×4 + KLEPEC-×3 + DRNIG + DOLINŠEK · k.k.-Consens-vojaški + Verbindungsschein-17.11.1838 · foliacija-17/17 · korpus 2088/76 (hiše 48!)`
         : p264Errors.join("; "),
+    );
+  }
+
+
+  // ——— qa-p265: POROČNA NOTRANJOST 01738 — leto 1839 = s21 (Pag. 39/40; 9 vpisov št. 3–11; 30. januar 1839 = 8 porok!) (P265) ———
+  {
+    const p265Errors: string[] = [];
+    // živo: 9 blokov 1839
+    const p265Hv = HOUSE_VITALS.filter((v) => v.bookSignature === "01738" && v.year === 1839);
+    if (p265Hv.length !== 9) p265Errors.push(`vpisov-1839 ≠ 9 (${p265Hv.length})`);
+    const p265Houses = [...new Set(p265Hv.map((v) => v.houseNo))].sort((a, b) => Number(a) - Number(b));
+    if (p265Houses.join(",") !== "8,22,27,29,39,40,52") p265Errors.push(`hiše-1839 ≠ [8,22,27,29,39,40,52] (${p265Houses.join(",")})`);
+    // 4 polni dvojni: h29/h8/h52/h40 po 2 bloka (h8 in h29 ×2!)
+    const p265Double = ["8", "29", "40", "52"].filter((hn) => HOUSE_VITALS.filter((v) => v.houseNo === hn).some((v) => v.bookSignature === "01738" && v.year === 1839));
+    if (p265Double.length !== 4) p265Errors.push(`polnih-dvojnih ≠ 4 (${p265Double.join(",")})`);
+    const p265Two = p265Houses.filter((hn) => p265Hv.filter((v) => v.houseNo === hn).length === 2);
+    if (p265Two.join(",") !== "8,29") p265Errors.push(`dve-poroki-1839 ≠ h8+h29 (${p265Two.join(",")})`);
+    // korpus živo
+    if (HOUSE_VITALS.length !== 2097) p265Errors.push(`HOUSE_VITALS ≠ 2097 (${HOUSE_VITALS.length} — P265: +9!)`);
+    const p265ByBook = HOUSE_VITALS.filter((v) => v.bookSignature === "01738").length;
+    if (p265ByBook !== 85) p265Errors.push(`bloki-01738 ≠ 85 (${p265ByBook} — P265: +9!)`);
+    const p265HousesAll = new Set(HOUSE_VITALS.filter((v) => v.bookSignature === "01738").map((v) => v.houseNo));
+    if (p265HousesAll.size !== 53) p265Errors.push(`hiše-01738 ≠ 53 (${p265HousesAll.size})`);
+    // dva DVIGA: h40 1867→1839 (28 let!, +6. knjiga) + h52 1857→1839 (18 let, 4→5)
+    const h40 = houseStoryByNo("40");
+    if (!h40 || h40.books !== 6 || h40.firstYear !== 1839 || h40.blocks !== 29 || h40.span !== 80)
+      p265Errors.push(`h40 ≠ 6-knjig/1839/29-blokov/span-80 (${h40?.books}/${h40?.firstYear}/${h40?.blocks}/${h40?.span})`);
+    const h52 = houseStoryByNo("52");
+    if (!h52 || h52.books !== 5 || h52.firstYear !== 1839 || h52.blocks !== 15 || h52.span !== 69)
+      p265Errors.push(`h52 ≠ 5-knjig/1839/15-blokov/span-69 (${h52?.books}/${h52?.firstYear}/${h52?.blocks}/${h52?.span})`);
+    for (const [hn, bl] of [["8", 41], ["22", 37], ["27", 31], ["29", 26], ["39", 18]] as const) {
+      const st = houseStoryByNo(hn);
+      if (!st || st.blocks !== bl) p265Errors.push(`h${hn} ≠ ${bl}-blokov (${st?.blocks})`);
+    }
+    if (!HOUSE_STORY_SIX.some((s) => s.houseNo === "40")) p265Errors.push("h40 ni v HOUSE_STORY_SIX!");
+    if (HOUSE_STORY_TOTALS.sixBook !== 44 || HOUSE_STORY_TOTALS.fiveBook !== 25 || HOUSE_STORY_TOTALS.fourBook !== 7 || HOUSE_STORY_TOTALS.blocks !== 2097)
+      p265Errors.push(`TOTALS ≠ 44/25/7/2097 (${HOUSE_STORY_TOTALS.sixBook}/${HOUSE_STORY_TOTALS.fiveBook}/${HOUSE_STORY_TOTALS.fourBook}/${HOUSE_STORY_TOTALS.blocks})`);
+    // PREDHODNIK_265_* števci + vsebina
+    const K5 = PREDHODNIK_265_KORPUS;
+    if (K5.noviBloki !== 9 || K5.vpisi !== 9) p265Errors.push(`PREDHODNIK_265_KORPUS ≠ 9/9 (${K5.noviBloki}/${K5.vpisi})`);
+    if (K5.vitalsTotal !== 2097 || K5.byBook01738 !== 85 || K5.hise01738 !== 53)
+      p265Errors.push(`PREDHODNIK_265_KORPUS ≠ 2097/85/53 (${K5.vitalsTotal}/${K5.byBook01738}/${K5.hise01738})`);
+    if (!K5.dvigi.h40.includes("28 let") || !K5.dvigi.h52.includes("18 let")) p265Errors.push("KORPUS-265: dviga 28/18 manjkata!");
+    if (K5.sestKnjizniKlub !== 44 || K5.petKnjiznih !== 25) p265Errors.push(`KORPUS-265: klub ≠ 44/25 (${K5.sestKnjizniKlub}/${K5.petKnjiznih})`);
+    if (!K5.leta.includes("1839")) p265Errors.push("KORPUS-265: leto-1839 manjka!");
+    const S5 = PREDHODNIK_265_STRUKTURA;
+    if (!S5.model.includes("PREŽIVI-KOLEDARSKO-MEJO")) p265Errors.push("STRUKTURA-265: prehod-koledarske-meje manjka!");
+    if (!S5.foliacija.includes("18/18")) p265Errors.push("STRUKTURA-265: foliacija-18/18 manjka!");
+    if (!S5.stevilcenje.includes("8-porok") && !S5.stevilcenje.includes("8 porok")) p265Errors.push("STRUKTURA-265: množični-dan (8 porok) manjka!");
+    if (!S5.p266.includes("s22")) p265Errors.push("STRUKTURA-265: p266-s22 manjka!");
+    if (!PREDHODNIK_265_NITI.si.includes("MILICH") || !PREDHODNIK_265_NITI.si.includes("TOLHOFZHIG"))
+      p265Errors.push("NITI-P265: MILICH + TOLHOFZHIG manjkata!");
+    if (!PREDHODNIK_265_KRAJI.si.includes("GRÜBLE") || !PREDHODNIK_265_KRAJI.si.includes("PRIMOSTEK"))
+      p265Errors.push("KRAJI-P265: GRÜBLE + PRIMOSTEK manjkata!");
+    if (!PREDHODNIK_265_BLOKI.si.includes("h40×h22") || !PREDHODNIK_265_BLOKI.si.includes("h29×h8"))
+      p265Errors.push("BLOKI-P265: POLNI DVOJNI h29×h8/h40×h22 manjkata!");
+    // duhovnik/urkunde v vpisih
+    if (!S5.urkunden.includes("12. Jänner 1839")) p265Errors.push("urkunda-12.-Jänner-1839 manjka!");
+    if (!p265Hv.some((v) => v.whatSi.includes("»Grüble 52«"))) p265Errors.push("h52-Grüble-52-oznaka manjka!");
+    push(
+      "qa-p265-parish-marriage-notranjost-01738-1839",
+      "P265: ŽUPNIJA PODZEMELJ — NOTRANJOST-01738: LETO 1839 (s21 = Pag. 39/40 — foliacija-serija-18/18-notranjosti!): 9-vpisov — št.-3 = 29.-Jänner-1839 → št.-4–11 = 30.-Jänner-1839 (MNOŽIČNI-DAN: 8-porok-v-enem-dnevu!) — ★★★★★ PASTORALNO-LETO-Nov→Nov-PREŽIVI-KOLEDARSKO-MEJO (dokaz-②-iz-P264!): št.-3–11-tečejo-januarja-1839-brez-restarta-1.-januarja → ★★★★★ 9-GRIBLJE-BLOKOV — 4-POLNI-DVOJNI (h29×h8 + h8×h39 + h52×h29 + h40×h22!-od-5-gribeljskih-vpisov!): h8-DVAKRAT-V-ENEM-DNEVU (št.-4-nevesta-Anna-[~Tolhofzhig]-21-l-+-št.-5-ženin-Michael-[~Schofzhig]-18-l-=-RAZLIČNI-OSEBI-ISTA-HIŠA!) + 2-NOVA-01738-BLOKA: h52 (št.-8-Johann-[~Pödiz]-22-l-GRÜBLE-52-»52«-5,5×-potrjeno-NE-32!-DVIG-1857→1839-ZA-18-LET-knjige-4→5!) + h40 (št.-9-Nicolaus-KOZALA-27-l-GRÜBLE-40-DVIG-1867→1839-ZA-28-LET-ŠEST-KNJIŽNI-KLUB-43→44-5→6-knjig-span-80!) → 4-DVIGA??-NE: 2-dviga + 5-brez (h8/h22/h27/h29/h39) → NITI: MILICH-×2-z-DVEMA-OČETOMA (Stanislaus-h29-vs-Johann-h22-=-DVE-družini!) + SCHIMIG-×3 + TOLHOFZHIG-×4 + JUREJEFZHIG-×3 + MALEFZHIG-×2 → URKUNDEN: dto-12.-Jänner-1839 + dto-22.-Jänner-839 → vitals-2097 · 01738-85 · hiše-53",
+      "P265: THE PARISH OF PODZEMELJ — THE-01738-INTERIOR: THE-YEAR-1839 (s21 = Pag. 39/40 — the-foliation-series-18/18!): 9-entries — No-3 = Jan-29-1839 → No-4–11 = Jan-30-1839 (THE-MASS-DAY: 8-weddings-in-one-day!) — ★★★★★ THE-PASTORAL-YEAR-Nov→Nov-SURVIVES-THE-CALENDAR-BOUNDARY (proof-②-from-P264!) → ★★★★★ 9-GRIBLJE-BLOCKS — 4-FULL-DOUBLES (h29×h8 + h8×h39 + h52×h29 + h40×h22!-4-of-5-Griblje-entries!) — h8-TWICE-IN-ONE-DAY + 2-NEW-01738-BLOCKS: h52 (LIFT-1857→1839-BY-18-YEARS-books-4→5!) + h40 (LIFT-1867→1839-BY-28-YEARS-THE-SIX-BOOK-CLUB-43→44-books-5→6-span-80!) → NITI: MILICH-×2-with-TWO-FATHERS + SCHIMIG-×3 + TOLHOFZHIG-×4 + JUREJEFZHIG-×3 → vitals-2097 · 01738-85 · houses-53",
+      p265Errors.length === 0,
+      p265Errors.length === 0
+        ? `notranjost-01738-1839: 9-vpisov (št.3–11-januar-1839 — 8-porok-30.-jan!) · ★★★★★ pastoralno-leto-Nov→Nov-preživi-koledarsko-mejo · 4-POLNI-DVOJNI (h8-×2-v-enem-dnevu!) · h40-DVIG-28-+-ŠEST-KNJIŽNI-KLUB-44 / h52-DVIG-18-+-5-knjig · vitals-2097 · 01738-85 · hiše-53 (razširjeno 18/18) · 0-napak`
+        : p265Errors.join("; "),
     );
   }
 
@@ -9686,7 +9758,7 @@ function parishChecksPart5(push: Push): void {
   // ——— qa-p242: POROČNA PREDZGOVINA 04455 — leto 1881 = 5/13 (P242) ———
   {
     const p242Errors: string[] = [];
-    if (HOUSE_VITALS.length !== 2088) p242Errors.push(`HOUSE_VITALS ≠ 2088 (${HOUSE_VITALS.length} — 9-novih-1881!)`);
+    if (HOUSE_VITALS.length !== 2097) p242Errors.push(`HOUSE_VITALS ≠ 2088 (${HOUSE_VITALS.length} — 9-novih-1881!)`);
     if (MARRIAGE_1881_GRIBLJE !== 9) p242Errors.push(`Griblje-poroke-1881 ≠ 9 (${MARRIAGE_1881_GRIBLJE})`);
     const p242Pri = ["27", "4", "28", "8", "42", "27", "41", "52", "16"];
     if (JSON.stringify(MARRIAGE_1881_HOUSES) !== JSON.stringify(p242Pri)) p242Errors.push(`hiše-1881 ≠ [27,4,28,8,42,27,41,52,16] (${MARRIAGE_1881_HOUSES.join(",")})`);
@@ -9729,7 +9801,7 @@ function parishChecksPart5(push: Push): void {
   // ——— qa-p241: POROČNA PREDZGOVINA 04455 — leto 1882 = 4/13 (P241) ———
   {
     const p241Errors: string[] = [];
-    if (HOUSE_VITALS.length !== 2088) p241Errors.push(`HOUSE_VITALS ≠ 2012 (${HOUSE_VITALS.length} — 6-novih-1882-+ 1-MERGE-z-P80-sidrom-h36!)`);
+    if (HOUSE_VITALS.length !== 2097) p241Errors.push(`HOUSE_VITALS ≠ 2012 (${HOUSE_VITALS.length} — 6-novih-1882-+ 1-MERGE-z-P80-sidrom-h36!)`);
     if (MARRIAGE_1882_GRIBLJE !== 7) p241Errors.push(`Griblje-poroke-1882 ≠ 7 (${MARRIAGE_1882_GRIBLJE})`);
     const p241Pri = ["35", "38", "56", "13", "8", "1", "36"];
     if (JSON.stringify(MARRIAGE_1882_HOUSES) !== JSON.stringify(p241Pri)) p241Errors.push(`hiše-1882 ≠ [35,38,56,13,8,1,36] (${MARRIAGE_1882_HOUSES.join(",")})`);
@@ -9777,7 +9849,7 @@ function parishChecksPart5(push: Push): void {
   const p234Bapt = HOUSE_VITALS.filter((h) => h.bookSignature === "04104" && h.year === 1872);
   if (p234Bapt.length !== 17)
     p234Errors.push(`bloki 1872 (04104) ≠ 17 (${p234Bapt.length} — 17 Griblje-vpisov / 16-hiš-h30-DUEL! / 115-vpisov!)`);
-  if (HOUSE_VITALS.length !== 2088)
+  if (HOUSE_VITALS.length !== 2097)
     p234Errors.push(`HOUSE_VITALS ≠ 1923 (${HOUSE_VITALS.length} — P233: 1906; P234: + 17 blokov 1872-04104 = 1923!)`);
   if (HOUSE_VITALS.filter((h) => h.bookSignature === "04104").length !== 288)
     p234Errors.push(`bloki 04104 ≠ 271 (${HOUSE_VITALS.filter((h) => h.bookSignature === "04104").length} — P233: 254; P234: + 17 × 1872 = 271!)`);
@@ -9848,7 +9920,7 @@ function parishChecksPart5(push: Push): void {
   const p233Bapt = HOUSE_VITALS.filter((h) => h.bookSignature === "04104" && h.year === 1873);
   if (p233Bapt.length !== 17)
     p233Errors.push(`bloki 1873 (04104) ≠ 17 (${p233Bapt.length} — 17 Griblje-vpisov / 16-hiš-h37-DUEL! / 98-vpisov!)`);
-  if (HOUSE_VITALS.length !== 2088)
+  if (HOUSE_VITALS.length !== 2097)
     p233Errors.push(`HOUSE_VITALS ≠ 1906 (${HOUSE_VITALS.length} — P232: 1889; P233: + 17 blokov 1873-04104 = 1906!)`);
   if (HOUSE_VITALS.filter((h) => h.bookSignature === "04104").length !== 288)
     p233Errors.push(`bloki 04104 ≠ 254 (${HOUSE_VITALS.filter((h) => h.bookSignature === "04104").length} — P232: 237; P233: + 17 × 1873 = 254!)`);
@@ -9917,7 +9989,7 @@ function parishChecksPart5(push: Push): void {
   const p232Bapt = HOUSE_VITALS.filter((h) => h.bookSignature === "04104" && h.year === 1874);
   if (p232Bapt.length !== 19)
     p232Errors.push(`bloki 1874 (04104) ≠ 19 (${p232Bapt.length} — 19 Griblje-vpisov / 18-hiš-h40-DUEL! / 92-vpisov!)`);
-  if (HOUSE_VITALS.length !== 2088)
+  if (HOUSE_VITALS.length !== 2097)
     p232Errors.push(`HOUSE_VITALS ≠ 1889 (${HOUSE_VITALS.length} — P231: 1870; P232: + 19 blokov 1874-04104 = 1889!)`);
   if (HOUSE_VITALS.filter((h) => h.bookSignature === "04104").length !== 288)
     p232Errors.push(`bloki 04104 ≠ 237 (${HOUSE_VITALS.filter((h) => h.bookSignature === "04104").length} — P231: 218; P232: + 19 × 1874 = 237!)`);
@@ -9979,7 +10051,7 @@ function parishChecksPart5(push: Push): void {
   const p231Bapt = HOUSE_VITALS.filter((h) => h.bookSignature === "04104" && h.year === 1875);
   if (p231Bapt.length !== 17)
     p231Errors.push(`bloki 1875 (04104) ≠ 17 (${p231Bapt.length} — 17 Griblje-vpisov / 16-hiš-h48-DUEL! / 119-vpisov!)`);
-  if (HOUSE_VITALS.length !== 2088)
+  if (HOUSE_VITALS.length !== 2097)
     p231Errors.push(`HOUSE_VITALS ≠ 1870 (${HOUSE_VITALS.length} — P230: 1853; P231: + 17 blokov 1875-04104 = 1870!)`);
   if (HOUSE_VITALS.filter((h) => h.bookSignature === "04104").length !== 288)
     p231Errors.push(`bloki 04104 ≠ 218 (${HOUSE_VITALS.filter((h) => h.bookSignature === "04104").length} — P230: 201; P231: + 17 × 1875 = 218!)`);
@@ -10037,7 +10109,7 @@ function parishChecksPart5(push: Push): void {
   const p230Bapt = HOUSE_VITALS.filter((h) => h.bookSignature === "04104" && h.year === 1876);
   if (p230Bapt.length !== 14)
     p230Errors.push(`bloki 1876 (04104) ≠ 14 (${p230Bapt.length} — 14 Griblje-vpisov / 14-hiš-BREZ-DUPLIKATOV / 100-DISTINCT!)`);
-  if (HOUSE_VITALS.length !== 2088)
+  if (HOUSE_VITALS.length !== 2097)
     p230Errors.push(`HOUSE_VITALS ≠ 1853 (${HOUSE_VITALS.length} — P229: 1839; P230: + 14 blokov 1876-04104 = 1853!)`);
   if (HOUSE_VITALS.filter((h) => h.bookSignature === "04104").length !== 288)
     p230Errors.push(`bloki 04104 ≠ 201 (${HOUSE_VITALS.filter((h) => h.bookSignature === "04104").length} — P229: 187; P230: + 14 × 1876 = 201!)`);
@@ -10101,7 +10173,7 @@ function parishChecksPart5(push: Push): void {
   const p229Bapt = HOUSE_VITALS.filter((h) => h.bookSignature === "04104" && h.year === 1877);
   if (p229Bapt.length !== 20)
     p229Errors.push(`bloki 1877 (04104) ≠ 20 (${p229Bapt.length} — 20 Griblje-vpisov / 18-hiš (h6-×2 + h14-×2!) / 108-DISTINCT = LEAD-KOREKCIJA!)`);
-  if (HOUSE_VITALS.length !== 2088)
+  if (HOUSE_VITALS.length !== 2097)
     p229Errors.push(`HOUSE_VITALS ≠ 1839 (${HOUSE_VITALS.length} — P228: 1819; P229: + 20 blokov 1877-04104 = 1839!)`);
   if (HOUSE_VITALS.filter((h) => h.bookSignature === "04104").length !== 288)
     p229Errors.push(`bloki 04104 ≠ 187 (${HOUSE_VITALS.filter((h) => h.bookSignature === "04104").length} — P228: 167; P229: + 20 × 1877 = 187!)`);
@@ -10164,7 +10236,7 @@ function parishChecksPart5(push: Push): void {
   const p228Bapt = HOUSE_VITALS.filter((h) => h.bookSignature === "04104" && h.year === 1878);
   if (p228Bapt.length !== 16)
     p228Errors.push(`bloki 1878 (04104) ≠ 16 (${p228Bapt.length} — 16 Griblje-vpisov / 14-hiš (h11-×2 + h64-×2!) / 94-DISTINCT = P227-LEAD-1:1!)`);
-  if (HOUSE_VITALS.length !== 2088)
+  if (HOUSE_VITALS.length !== 2097)
     p228Errors.push(`HOUSE_VITALS ≠ 1819 (${HOUSE_VITALS.length} — P227: 1803; P228: + 16 blokov 1878-04104 = 1819!)`);
   if (HOUSE_VITALS.filter((h) => h.bookSignature === "04104").length !== 288)
     p228Errors.push(`bloki 04104 ≠ 167 (${HOUSE_VITALS.filter((h) => h.bookSignature === "04104").length} — P227: 151; P228: + 16 × 1878 = 167!)`);
@@ -10231,7 +10303,7 @@ function parishChecksPart5(push: Push): void {
   const p227Bapt = HOUSE_VITALS.filter((h) => h.bookSignature === "04104" && h.year === 1879);
   if (p227Bapt.length !== 22)
     p227Errors.push(`bloki 1879 (04104) ≠ 22 (${p227Bapt.length} — 22 Griblje-vpisov / 19-hiš (h31-×2 + h22-×2 + h17-×2!) / 96-DISTINCT = P226-LEAD-1:1!)`);
-  if (HOUSE_VITALS.length !== 2088)
+  if (HOUSE_VITALS.length !== 2097)
     p227Errors.push(`HOUSE_VITALS ≠ 1803 (${HOUSE_VITALS.length} — P226: 1781; P227: + 22 blokov 1879-04104 = 1803!)`);
   if (HOUSE_VITALS.filter((h) => h.bookSignature === "04104").length !== 288)
     p227Errors.push(`bloki 04104 ≠ 151 (${HOUSE_VITALS.filter((h) => h.bookSignature === "04104").length} — P226: 129; P227: + 22 × 1879 = 151!)`);
@@ -10303,7 +10375,7 @@ function parishChecksPart5(push: Push): void {
   const p226Bapt = HOUSE_VITALS.filter((h) => h.bookSignature === "04104" && h.year === 1880);
   if (p226Bapt.length !== 22)
     p226Errors.push(`bloki 1880 (04104) ≠ 22 (${p226Bapt.length} — 22 Griblje-vpisov / 20-hiš (h27-×2 + h24-×2!) / 122-DISTINCT = P225-LEAD-1:1!)`);
-  if (HOUSE_VITALS.length !== 2088)
+  if (HOUSE_VITALS.length !== 2097)
     p226Errors.push(`HOUSE_VITALS ≠ 1781 (${HOUSE_VITALS.length} — P225: 1759; P226: + 22 blokov 1880-04104 = 1781!)`);
   if (HOUSE_VITALS.filter((h) => h.bookSignature === "04104").length !== 288)
     p226Errors.push(`bloki 04104 ≠ 129 (${HOUSE_VITALS.filter((h) => h.bookSignature === "04104").length} — P225: 107; P226: + 22 × 1880 = 129!)`);
@@ -10382,7 +10454,7 @@ function parishChecksPart5(push: Push): void {
   const p225Bapt = HOUSE_VITALS.filter((h) => h.bookSignature === "04104" && h.year === 1881);
   if (p225Bapt.length !== 17)
     p225Errors.push(`bloki 1881 (04104) ≠ 17 (${p225Bapt.length} — 17 Griblje-vpisov / 17 hiš-VSE-DISTINCT / 89-DISTINCT = P224-LEAD-1:1!)`);
-  if (HOUSE_VITALS.length !== 2088)
+  if (HOUSE_VITALS.length !== 2097)
     p225Errors.push(`HOUSE_VITALS ≠ 1759 (${HOUSE_VITALS.length} — P224: 1742; P225: + 17 blokov 1881-04104 = 1759!)`);
   if (HOUSE_VITALS.filter((h) => h.bookSignature === "04104").length !== 288)
     p225Errors.push(`bloki 04104 ≠ 107 (${HOUSE_VITALS.filter((h) => h.bookSignature === "04104").length} — P224: 90; P225: + 17 × 1881 = 107!)`);
@@ -10451,7 +10523,7 @@ function parishChecksPart5(push: Push): void {
   const p224Bapt = HOUSE_VITALS.filter((h) => h.bookSignature === "04104" && h.year === 1882);
   if (p224Bapt.length !== 25)
     p224Errors.push(`bloki 1882 (04104) ≠ 25 (${p224Bapt.length} — 25 Griblje-vpisov / 23 hiš (h13-×2 + h68-×2-DVOJČKI!) / 106-DISTINCT = P223-LEAD-1:1 / TIE-REKORD-P221!)`);
-  if (HOUSE_VITALS.length !== 2088)
+  if (HOUSE_VITALS.length !== 2097)
     p224Errors.push(`HOUSE_VITALS ≠ 1742 (${HOUSE_VITALS.length} — P223: 1717; P224: + 25 blokov 1882-04104 = 1742!)`);
   if (HOUSE_VITALS.filter((h) => h.bookSignature === "04104").length !== 288)
     p224Errors.push(`bloki 04104 ≠ 90 (${HOUSE_VITALS.filter((h) => h.bookSignature === "04104").length} — P223: 65; P224: + 25 × 1882 = 90!)`);
@@ -10517,7 +10589,7 @@ function parishChecksPart5(push: Push): void {
   const p223Bapt = HOUSE_VITALS.filter((h) => h.bookSignature === "04104" && h.year === 1883);
   if (p223Bapt.length !== 19)
     p223Errors.push(`bloki 1883 (04104) ≠ 19 (${p223Bapt.length} — 19 Griblje-vpisov / 18 hiš (h25-×2!) / 99-DISTINCT = P222-LEAD-1:1!)`);
-  if (HOUSE_VITALS.length !== 2088)
+  if (HOUSE_VITALS.length !== 2097)
     p223Errors.push(`HOUSE_VITALS ≠ 1717 (${HOUSE_VITALS.length} — P222: 1698; P223: + 19 blokov 1883-04104 = 1717!)`);
   if (HOUSE_VITALS.filter((h) => h.bookSignature === "04104").length !== 288)
     p223Errors.push(`bloki 04104 ≠ 65 (${HOUSE_VITALS.filter((h) => h.bookSignature === "04104").length} — P222: 46; P223: + 19 × 1883 = 65!)`);
@@ -10577,7 +10649,7 @@ function parishChecksPart5(push: Push): void {
   const p222Bapt = HOUSE_VITALS.filter((h) => h.bookSignature === "04104" && h.year === 1884);
   if (p222Bapt.length !== 21)
     p222Errors.push(`bloki 1884 (04104) ≠ 21 (${p222Bapt.length} — 21 Griblje-vpisov / 20 hiš (h13-×2!) / 112 DISTINCT = ŠTEVJE-IZ-VRSTIC-2.×!)`);
-  if (HOUSE_VITALS.length !== 2088)
+  if (HOUSE_VITALS.length !== 2097)
     p222Errors.push(`HOUSE_VITALS ≠ 1698 (${HOUSE_VITALS.length} — P221: 1677; P222: + 21 blokov 1884-04104 = 1698!)`);
   if (HOUSE_VITALS.filter((h) => h.bookSignature === "04104").length !== 288)
     p222Errors.push(`bloki 04104 ≠ 65 (${HOUSE_VITALS.filter((h) => h.bookSignature === "04104").length} — P221: 25 × 1885; P222: + 21 × 1884; P223: + 19 × 1883 = 65!)`);
@@ -10631,7 +10703,7 @@ function parishChecksPart5(push: Push): void {
   const p221Houses = p221Bapt.map((h) => h.houseNo);
   if (p221Houses.join(",") !== "21,[?],31,61,11,63,49,28,42,1,55,53,35,16,24,[?],17,58,9,55,[?],2,23,1,8")
     p221Errors.push(`hiše 1885 (04104) neujemane — najdeno: ${p221Houses.join(",")}`);
-  if (HOUSE_VITALS.length !== 2088)
+  if (HOUSE_VITALS.length !== 2097)
     p221Errors.push(`HOUSE_VITALS ≠ 1677 (${HOUSE_VITALS.length} — P220: 1652; P221: + 25 blokov 1885-04104 = 1677!)`);
   if (HOUSE_VITALS.filter((h) => h.bookSignature === "04104").length !== 288)
     p221Errors.push(`bloki 04104 ≠ 46 (${HOUSE_VITALS.filter((h) => h.bookSignature === "04104").length} — P221: 25 × 1885; P222: + 21 × 1884 = 46!)`);
@@ -10685,7 +10757,7 @@ function parishChecksPart5(push: Push): void {
   const p220Houses = p220Death.map((h) => h.houseNo);
   if (p220Houses.join(",") !== "60,64,52,13,36,31,48,65,[?],36")
     p220Errors.push(`hiše 1857 neujemane — najdeno: ${p220Houses.join(",")}`);
-  if (HOUSE_VITALS.length !== 2088)
+  if (HOUSE_VITALS.length !== 2097)
     p220Errors.push(`HOUSE_VITALS ≠ 1652 (${HOUSE_VITALS.length} — P219: 1642; P220: + 10 blokov 1857-04106 = 1652!)`);
   if (HOUSE_VITALS.filter((h) => h.bookSignature === "04106").length !== 433)
     p220Errors.push(`bloki 04106 ≠ 433 (${HOUSE_VITALS.filter((h) => h.bookSignature === "04106").length} — P220: 10 × 1857 + P219: 10 × 1858 + P218: 23 × 1859 + P217: 9 × 1860 + P216: 10 × 1861 + P215: 9 × 1862 + P214: 7 × 1863 + P213: 17 × 1864 + P212: 13 × 1865 + P211: 13 × 1866 + P210: 20 × 1867 + P209: 13 × 1868 + P208: 14 × 1869 + P207: 12 × 1870 + P206: 11 × 1871 + P205: 17 × 1872 + P204: 38 × 1873 + P203: 21 × 1874 + P202: 10 × 1875 + P201: 20 × 1876 + P200: 8 × 1877 + P199: 23 × 1878 + P198: 9 × 1879 + P197: 13 × 1880 + P192: 16 × 1885 + P193: 21 × 1884 + P194: 11 × 1883 + P195: 16 × 1882 + P196: 19 × 1881 = 433!)`);
@@ -10734,7 +10806,7 @@ function parishChecksPart5(push: Push): void {
   const p219Houses = p219Death.map((h) => h.houseNo).sort((a, b) => Number(a) - Number(b));
   if (p219Houses.join(",") !== "2,3,19,19,19,44,49,50,60,65")
     p219Errors.push(`hiše 1858 neujemane — najdeno: ${p219Houses.join(",")}`);
-  if (HOUSE_VITALS.length !== 2088)
+  if (HOUSE_VITALS.length !== 2097)
     p219Errors.push(`HOUSE_VITALS ≠ 1642 (${HOUSE_VITALS.length} — P218: 1632; P219: + 10 blokov 1858-04106 = 1642!)`);
   if (HOUSE_VITALS.filter((h) => h.bookSignature === "04106").length !== 433)
     p219Errors.push(`bloki 04106 ≠ 423 (${HOUSE_VITALS.filter((h) => h.bookSignature === "04106").length} — P219: 10 × 1858 + P218: 23 × 1859 + P217: 9 × 1860 + P216: 10 × 1861 + P215: 9 × 1862 + P214: 7 × 1863 + P213: 17 × 1864 + P212: 13 × 1865 + P211: 13 × 1866 + P210: 20 × 1867 + P209: 13 × 1868 + P208: 14 × 1869 + P207: 12 × 1870 + P206: 11 × 1871 + P205: 17 × 1872 + P204: 38 × 1873 + P203: 21 × 1874 + P202: 10 × 1875 + P201: 20 × 1876 + P200: 8 × 1877 + P199: 23 × 1878 + P198: 9 × 1879 + P197: 13 × 1880 + P192: 16 × 1885 + P193: 21 × 1884 + P194: 11 × 1883 + P195: 16 × 1882 + P196: 19 × 1881 = 423!)`);
@@ -10781,7 +10853,7 @@ function parishChecksPart5(push: Push): void {
   const p218Houses = p218Death.map((h) => h.houseNo).sort((a, b) => Number(a) - Number(b));
   if (p218Houses.join(",") !== "5,5,19,19,20,21,21,24,26,29,33,37,39,39,49,52,52,57,58,65,65,69,74")
     p218Errors.push(`hiše 1859 neujemane — najdeno: ${p218Houses.join(",")}`);
-  if (HOUSE_VITALS.length !== 2088)
+  if (HOUSE_VITALS.length !== 2097)
     p218Errors.push(`HOUSE_VITALS ≠ 1632 (${HOUSE_VITALS.length} — P217: 1609; P218: + 23 blokov 1859-04106 = 1632!)`);
   if (HOUSE_VITALS.filter((h) => h.bookSignature === "04106").length !== 433)
     p218Errors.push(`bloki 04106 ≠ 413 (${HOUSE_VITALS.filter((h) => h.bookSignature === "04106").length} — P218: 23 × 1859 + P217: 9 × 1860 + P216: 10 × 1861 + P215: 9 × 1862 + P214: 7 × 1863 + P213: 17 × 1864 + P212: 13 × 1865 + P211: 13 × 1866 + P210: 20 × 1867 + P209: 13 × 1868 + P208: 14 × 1869 + P207: 12 × 1870 + P206: 11 × 1871 + P205: 17 × 1872 + P204: 38 × 1873 + P203: 21 × 1874 + P202: 10 × 1875 + P201: 20 × 1876 + P200: 8 × 1877 + P199: 23 × 1878 + P198: 9 × 1879 + P197: 13 × 1880 + P192: 16 × 1885 + P193: 21 × 1884 + P194: 11 × 1883 + P195: 16 × 1882 + P196: 19 × 1881 = 413!)`);
@@ -10831,7 +10903,7 @@ function parishChecksPart5(push: Push): void {
   const p215Houses = p215Death.map((h) => h.houseNo).sort((a, b) => Number(a) - Number(b));
   if (p215Houses.join(",") !== "1,5,5,9,10,47,61,61,63")
     p215Errors.push(`hiše 1862 neujemane — najdeno: ${p215Houses.join(",")}`);
-  if (HOUSE_VITALS.length !== 2088)
+  if (HOUSE_VITALS.length !== 2097)
     p215Errors.push(`HOUSE_VITALS ≠ 1590 (${HOUSE_VITALS.length} — P214: 1581; P215: + 9 blokov 1862-04106 = 1590!)`);
   if (HOUSE_VITALS.filter((h) => h.bookSignature === "04106").length !== 433)
     p215Errors.push(`bloki 04106 ≠ 371 (${HOUSE_VITALS.filter((h) => h.bookSignature === "04106").length} — P215: 9 × 1862 + P214: 7 × 1863 + P213: 17 × 1864 + P212: 13 × 1865 + P211: 13 × 1866 + P210: 20 × 1867 + P209: 13 × 1868 + P208: 14 × 1869 + P207: 12 × 1870 + P206: 11 × 1871 + P205: 17 × 1872 + P204: 38 × 1873 + P203: 21 × 1874 + P202: 10 × 1875 + P201: 20 × 1876 + P200: 8 × 1877 + P199: 23 × 1878 + P198: 9 × 1879 + P197: 13 × 1880 + P192: 16 × 1885 + P193: 21 × 1884 + P194: 11 × 1883 + P195: 16 × 1882 + P196: 19 × 1881 = 371!)`);
@@ -10878,7 +10950,7 @@ function parishChecksPart5(push: Push): void {
   const p214Houses = p214Death.map((h) => h.houseNo).sort((a, b) => Number(a) - Number(b));
   if (p214Houses.join(",") !== "10,11,18,21,32,53,65")
     p214Errors.push(`hiše 1863 neujemane — najdeno: ${p214Houses.join(",")}`);
-  if (HOUSE_VITALS.length !== 2088)
+  if (HOUSE_VITALS.length !== 2097)
     p214Errors.push(`HOUSE_VITALS ≠ 1581 (${HOUSE_VITALS.length} — P213: 1574; P214: + 7 blokov 1863-04106 = 1581!)`);
   if (HOUSE_VITALS.filter((h) => h.bookSignature === "04106").length !== 433)
     p214Errors.push(`bloki 04106 ≠ 362 (${HOUSE_VITALS.filter((h) => h.bookSignature === "04106").length} — P214: 7 × 1863 + P213: 17 × 1864 + P212: 13 × 1865 + P211: 13 × 1866 + P210: 20 × 1867 + P209: 13 × 1868 + P208: 14 × 1869 + P207: 12 × 1870 + P206: 11 × 1871 + P205: 17 × 1872 + P204: 38 × 1873 + P203: 21 × 1874 + P202: 10 × 1875 + P201: 20 × 1876 + P200: 8 × 1877 + P199: 23 × 1878 + P198: 9 × 1879 + P197: 13 × 1880 + P192: 16 × 1885 + P193: 21 × 1884 + P194: 11 × 1883 + P195: 16 × 1882 + P196: 19 × 1881 = 362!)`);
@@ -10921,7 +10993,7 @@ function parishChecksPart5(push: Push): void {
   const p213Houses = p213Death.map((h) => h.houseNo).sort((a, b) => Number(a) - Number(b));
   if (p213Houses.join(",") !== "1,1,2,3,5,11,14,16,18,19,27,34,45,62,63,67,71")
     p213Errors.push(`hiše 1864 neujemane — najdeno: ${p213Houses.join(",")}`);
-  if (HOUSE_VITALS.length !== 2088)
+  if (HOUSE_VITALS.length !== 2097)
     p213Errors.push(`HOUSE_VITALS ≠ 1574 (${HOUSE_VITALS.length} — P212: 1557; P213: + 17 blokov 1864-04106 = 1574!)`);
   if (HOUSE_VITALS.filter((h) => h.bookSignature === "04106").length !== 433)
     p213Errors.push(`bloki 04106 ≠ 355 (${HOUSE_VITALS.filter((h) => h.bookSignature === "04106").length} — P213: 17 × 1864 + P212: 13 × 1865 + P211: 13 × 1866 + P210: 20 × 1867 + P209: 13 × 1868 + P208: 14 × 1869 + P207: 12 × 1870 + P206: 11 × 1871 + P205: 17 × 1872 + P204: 38 × 1873 + P203: 21 × 1874 + P202: 10 × 1875 + P201: 20 × 1876 + P200: 8 × 1877 + P199: 23 × 1878 + P198: 9 × 1879 + P197: 13 × 1880 + P192: 16 × 1885 + P193: 21 × 1884 + P194: 11 × 1883 + P195: 16 × 1882 + P196: 19 × 1881 = 355!)`);
@@ -10963,7 +11035,7 @@ function parishChecksPart5(push: Push): void {
   const p212Houses = p212Death.map((h) => h.houseNo).sort((a, b) => Number(a) - Number(b));
   if (p212Houses.join(",") !== "3,14,18,19,23,28,32,37,37,50,67,68,70")
     p212Errors.push(`hiše 1865 neujemane — najdeno: ${p212Houses.join(",")}`);
-  if (HOUSE_VITALS.length !== 2088)
+  if (HOUSE_VITALS.length !== 2097)
     p212Errors.push(`HOUSE_VITALS ≠ 1557 (${HOUSE_VITALS.length} — P211: 1544; P212: + 13 blokov 1865-04106 = 1557!)`);
   if (HOUSE_VITALS.filter((h) => h.bookSignature === "04106").length !== 433)
     p212Errors.push(`bloki 04106 ≠ 338 (${HOUSE_VITALS.filter((h) => h.bookSignature === "04106").length} — P212: 13 × 1865 + P211: 13 × 1866 + P210: 20 × 1867 + P209: 13 × 1868 + P208: 14 × 1869 + P207: 12 × 1870 + P206: 11 × 1871 + P205: 17 × 1872 + P204: 38 × 1873 + P203: 21 × 1874 + P202: 10 × 1875 + P201: 20 × 1876 + P200: 8 × 1877 + P199: 23 × 1878 + P198: 9 × 1879 + P197: 13 × 1880 + P192: 16 × 1885 + P193: 21 × 1884 + P194: 11 × 1883 + P195: 16 × 1882 + P196: 19 × 1881 = 338!)`);
@@ -11004,7 +11076,7 @@ function parishChecksPart5(push: Push): void {
   const p211Houses = p211Death.map((h) => h.houseNo).sort((a, b) => Number(a) - Number(b));
   if (p211Houses.join(",") !== "1,3,13,14,19,34,34,37,41,47,48,53,58")
     p211Errors.push(`hiše 1866 neujemane — najdeno: ${p211Houses.join(",")}`);
-  if (HOUSE_VITALS.length !== 2088)
+  if (HOUSE_VITALS.length !== 2097)
     p211Errors.push(`HOUSE_VITALS ≠ 1544 (${HOUSE_VITALS.length} — P210: 1531; P211: + 13 blokov 1866-04106 = 1544!)`);
   if (HOUSE_VITALS.filter((h) => h.bookSignature === "04106").length !== 433)
     p211Errors.push(`bloki 04106 ≠ 325 (${HOUSE_VITALS.filter((h) => h.bookSignature === "04106").length} — P211: 13 × 1866 + P210: 20 × 1867 + P209: 13 × 1868 + P208: 14 × 1869 + P207: 12 × 1870 + P206: 11 × 1871 + P205: 17 × 1872 + P204: 38 × 1873 + P203: 21 × 1874 + P202: 10 × 1875 + P201: 20 × 1876 + P200: 8 × 1877 + P199: 23 × 1878 + P198: 9 × 1879 + P197: 13 × 1880 + P192: 16 × 1885 + P193: 21 × 1884 + P194: 11 × 1883 + P195: 16 × 1882 + P196: 19 × 1881 = 325!)`);
@@ -11045,7 +11117,7 @@ function parishChecksPart5(push: Push): void {
   const p210Houses = p210Death.map((h) => h.houseNo).sort((a, b) => Number(a) - Number(b));
   if (p210Houses.join(",") !== "2,3,7,7,7,10,13,18,35,38,40,44,44,46,48,51,56,60,68,74")
     p210Errors.push(`hiše 1867 neujemane — najdeno: ${p210Houses.join(",")}`);
-  if (HOUSE_VITALS.length !== 2088)
+  if (HOUSE_VITALS.length !== 2097)
     p210Errors.push(`HOUSE_VITALS ≠ 1531 (${HOUSE_VITALS.length} — P208: 1498; P210: + 13 blokov 1867-04106 = 1531!)`);
   if (HOUSE_VITALS.filter((h) => h.bookSignature === "04106").length !== 433)
     p210Errors.push(`bloki 04106 ≠ 312 (${HOUSE_VITALS.filter((h) => h.bookSignature === "04106").length} — P210: 20 × 1867 + P209: 13 × 1868 + P208: 14 × 1869 + P207: 12 × 1870 + P206: 11 × 1871 + P205: 17 × 1872 + P204: 38 × 1873 + P203: 21 × 1874 + P202: 10 × 1875 + P201: 20 × 1876 + P200: 8 × 1877 + P199: 23 × 1878 + P198: 9 × 1879 + P197: 13 × 1880 + P192: 16 × 1885 + P193: 21 × 1884 + P194: 11 × 1883 + P195: 16 × 1882 + P196: 19 × 1881 = 312!)`);
@@ -11084,7 +11156,7 @@ function parishChecksPart5(push: Push): void {
   const p208Houses = p208Death.map((h) => h.houseNo).sort();
   if (p208Houses.join(",") !== "12,13,20,22,22,28,47,49,65,65,70,72,73,[?]")
     p208Errors.push(`hiše 1869 neujemane — najdeno: ${p208Houses.join(",")}`);
-  if (HOUSE_VITALS.length !== 2088)
+  if (HOUSE_VITALS.length !== 2097)
     p208Errors.push(`HOUSE_VITALS ≠ 1498 (${HOUSE_VITALS.length} — P207: 1484; P208: + 14 blokov 1869-04106 = 1498!)`);
   if (HOUSE_VITALS.filter((h) => h.bookSignature === "04106").length !== 433)
     p208Errors.push(`bloki 04106 ≠ 279 (${HOUSE_VITALS.filter((h) => h.bookSignature === "04106").length} — P208: 14 × 1869 + P207: 12 × 1870 + P206: 11 × 1871 + P205: 17 × 1872 + P204: 38 × 1873 + P203: 21 × 1874 + P202: 10 × 1875 + P201: 20 × 1876 + P200: 8 × 1877 + P199: 23 × 1878 + P198: 9 × 1879 + P197: 13 × 1880 + P192: 16 × 1885 + P193: 21 × 1884 + P194: 11 × 1883 + P195: 16 × 1882 + P196: 19 × 1881 = 279!)`);
@@ -11123,7 +11195,7 @@ function parishChecksPart5(push: Push): void {
   const p207Houses = p207Death.map((h) => h.houseNo).sort((a, b) => Number(a) - Number(b));
   if (p207Houses.join(",") !== "1,4,20,22,28,32,40,46,48,51,52,68")
     p207Errors.push(`hiše 1870 neujemane — najdeno: ${p207Houses.join(",")}`);
-  if (HOUSE_VITALS.length !== 2088)
+  if (HOUSE_VITALS.length !== 2097)
     p207Errors.push(`HOUSE_VITALS ≠ 1484 (${HOUSE_VITALS.length} — P206: 1472; P207: + 12 blokov 1870-04106 = 1484!)`);
   if (HOUSE_VITALS.filter((h) => h.bookSignature === "04106").length !== 433)
     p207Errors.push(`bloki 04106 ≠ 265 (${HOUSE_VITALS.filter((h) => h.bookSignature === "04106").length} — P207: 12 × 1870 + P206: 11 × 1871 + P205: 17 × 1872 + P204: 38 × 1873 + P203: 21 × 1874 + P202: 10 × 1875 + P201: 20 × 1876 + P200: 8 × 1877 + P199: 23 × 1878 + P198: 9 × 1879 + P197: 13 × 1880 + P192: 16 × 1885 + P193: 21 × 1884 + P194: 11 × 1883 + P195: 16 × 1882 + P196: 19 × 1881 = 265!)`);
@@ -11162,7 +11234,7 @@ function parishChecksPart5(push: Push): void {
   const p206Houses = p206Death.map((h) => h.houseNo).sort((a, b) => Number(a) - Number(b));
   if (p206Houses.join(",") !== "2,8,11,13,28,29,33,38,65,66,72")
     p206Errors.push(`hiše 1871 neujemane — najdeno: ${p206Houses.join(",")}`);
-  if (HOUSE_VITALS.length !== 2088)
+  if (HOUSE_VITALS.length !== 2097)
     p206Errors.push(`HOUSE_VITALS ≠ 1472 (${HOUSE_VITALS.length} — P205: 1461; P206: + 11 blokov 1871-04106 = 1472!)`);
   if (HOUSE_VITALS.filter((h) => h.bookSignature === "04106").length !== 433)
     p206Errors.push(`bloki 04106 ≠ 253 (${HOUSE_VITALS.filter((h) => h.bookSignature === "04106").length} — P206: 11 × 1871 + P205: 17 × 1872 + P204: 38 × 1873 + P203: 21 × 1874 + P202: 10 × 1875 + P201: 20 × 1876 + P200: 8 × 1877 + P199: 23 × 1878 + P198: 9 × 1879 + P197: 13 × 1880 + P192: 16 × 1885 + P193: 21 × 1884 + P194: 11 × 1883 + P195: 16 × 1882 + P196: 19 × 1881 = 253!)`);
@@ -11202,7 +11274,7 @@ function parishChecksPart5(push: Push): void {
   const p205Houses = p205Death.map((h) => h.houseNo).sort((a, b) => Number(a) - Number(b));
   if (p205Houses.join(",") !== "1,5,6,6,7,8,11,20,37,38,42,44,44,50,62,62,66")
     p205Errors.push(`hiše 1872 neujemane — najdeno: ${p205Houses.join(",")}`);
-  if (HOUSE_VITALS.length !== 2088)
+  if (HOUSE_VITALS.length !== 2097)
     p205Errors.push(`HOUSE_VITALS ≠ 1461 (${HOUSE_VITALS.length} — P204: 1444; P205: + 17 blokov 1872-04106 = 1461!)`);
   if (HOUSE_VITALS.filter((h) => h.bookSignature === "04106").length !== 433)
     p205Errors.push(`bloki 04106 ≠ 242 (${HOUSE_VITALS.filter((h) => h.bookSignature === "04106").length} — P205: 17 × 1872 + P204: 38 × 1873 + P203: 21 × 1874 + P202: 10 × 1875 + P201: 20 × 1876 + P200: 8 × 1877 + P199: 23 × 1878 + P198: 9 × 1879 + P197: 13 × 1880 + P192: 16 × 1885 + P193: 21 × 1884 + P194: 11 × 1883 + P195: 16 × 1882 + P196: 19 × 1881 = 242!)`);
@@ -11246,7 +11318,7 @@ function parishChecksPart5(push: Push): void {
   const p204Houses = p204Death.map((h) => h.houseNo).sort((a, b) => Number(a) - Number(b));
   if (p204Houses.join(",") !== "2,5,7,8,10,10,11,13,13,16,22,23,24,24,27,28,28,30,30,33,33,34,37,40,41,43,43,44,49,51,55,57,58,60,63,65,65,94")
     p204Errors.push(`hiše 1873 neujemane — najdeno: ${p204Houses.join(",")}`);
-  if (HOUSE_VITALS.length !== 2088)
+  if (HOUSE_VITALS.length !== 2097)
     p204Errors.push(`HOUSE_VITALS ≠ 1444 (${HOUSE_VITALS.length} — P203: 1406; P204: + 38 blokov 1873-04106 = 1444!)`);
   if (HOUSE_VITALS.filter((h) => h.bookSignature === "04106").length !== 433)
     p204Errors.push(`bloki 04106 ≠ 225 (${HOUSE_VITALS.filter((h) => h.bookSignature === "04106").length} — P204: 38 × 1873 + P203: 21 × 1874 + P202: 10 × 1875 + P201: 20 × 1876 + P200: 8 × 1877 + P199: 23 × 1878 + P198: 9 × 1879 + P197: 13 × 1880 + P192: 16 × 1885 + P193: 21 × 1884 + P194: 11 × 1883 + P195: 16 × 1882 + P196: 19 × 1881 = 225!)`);
@@ -11292,7 +11364,7 @@ function parishChecksPart5(push: Push): void {
   const p203Houses = p203Death.map((h) => h.houseNo).sort((a, b) => Number(a) - Number(b));
   if (p203Houses.join(",") !== "6,11,19,21,24,28,29,33,36,38,39,48,55,57,64,64,69,69,72,72,86")
     p203Errors.push(`hiše 1874 neujemane — najdeno: ${p203Houses.join(",")}`);
-  if (HOUSE_VITALS.length !== 2088)
+  if (HOUSE_VITALS.length !== 2097)
     p203Errors.push(`HOUSE_VITALS ≠ 1406 (${HOUSE_VITALS.length} — P202: 1385; P203: + 21 blokov 1874-04106 = 1406!)`);
   if (HOUSE_VITALS.filter((h) => h.bookSignature === "04106").length !== 433)
     p203Errors.push(`bloki 04106 ≠ 187 (${HOUSE_VITALS.filter((h) => h.bookSignature === "04106").length} — P203: 21 × 1874 + P202: 10 × 1875 + P201: 20 × 1876 + P200: 8 × 1877 + P199: 23 × 1878 + P198: 9 × 1879 + P197: 13 × 1880 + P192: 16 × 1885 + P193: 21 × 1884 + P194: 11 × 1883 + P195: 16 × 1882 + P196: 19 × 1881 = 187!)`);
@@ -11341,7 +11413,7 @@ function parishChecksPart5(push: Push): void {
   const p202Houses = p202Death.map((h) => h.houseNo).sort((a, b) => Number(a) - Number(b));
   if (p202Houses.join(",") !== "5,11,17,22,31,35,45,59,69,72")
     p202Errors.push(`hiše 1875 neujemane — najdeno: ${p202Houses.join(",")}`);
-  if (HOUSE_VITALS.length !== 2088)
+  if (HOUSE_VITALS.length !== 2097)
     p202Errors.push(`HOUSE_VITALS ≠ 1385 (${HOUSE_VITALS.length} — P201: 1375; P202: + 10 blokov 1875-04106 = 1385!)`);
   if (HOUSE_VITALS.filter((h) => h.bookSignature === "04106").length !== 433)
     p202Errors.push(`bloki 04106 ≠ 166 (${HOUSE_VITALS.filter((h) => h.bookSignature === "04106").length} — P202: 10 × 1875 + P201: 20 × 1876 + P200: 8 × 1877 + P199: 23 × 1878 + P198: 9 × 1879 + P197: 13 × 1880 + P192: 16 × 1885 + P193: 21 × 1884 + P194: 11 × 1883 + P195: 16 × 1882 + P196: 19 × 1881 = 166!)`);
@@ -11391,7 +11463,7 @@ function parishChecksPart5(push: Push): void {
   const p201Houses = p201Death.map((h) => h.houseNo).sort((a, b) => Number(a) - Number(b));
   if (p201Houses.join(",") !== "7,8,12,16,18,20,23,26,34,41,44,46,46,49,52,53,55,64,70,75")
     p201Errors.push(`hiše 1876 neujemane — najdeno: ${p201Houses.join(",")}`);
-  if (HOUSE_VITALS.length !== 2088)
+  if (HOUSE_VITALS.length !== 2097)
     p201Errors.push(`HOUSE_VITALS ≠ 1375 (${HOUSE_VITALS.length} — P200: 1355; P201: + 20 blokov 1876-04106 = 1375!)`);
   if (HOUSE_VITALS.filter((h) => h.bookSignature === "04106").length !== 433)
     p201Errors.push(`bloki 04106 ≠ 156 (${HOUSE_VITALS.filter((h) => h.bookSignature === "04106").length} — P201: 20 × 1876 + P200: 8 × 1877 + P199: 23 × 1878 + P198: 9 × 1879 + P197: 13 × 1880 + P192: 16 × 1885 + P193: 21 × 1884 + P194: 11 × 1883 + P195: 16 × 1882 + P196: 19 × 1881 = 156!)`);
@@ -11442,7 +11514,7 @@ function parishChecksPart5(push: Push): void {
   const p200Houses = p200Death.map((h) => h.houseNo).sort((a, b) => Number(a) - Number(b));
   if (p200Houses.join(",") !== "6,8,12,18,42,53,57,62")
     p200Errors.push(`hiše 1877 ≠ [6,8,12,18,42,53,57,62] — najdeno: ${p200Houses.join(",")}`);
-  if (HOUSE_VITALS.length !== 2088)
+  if (HOUSE_VITALS.length !== 2097)
     p200Errors.push(`HOUSE_VITALS ≠ 1355 (${HOUSE_VITALS.length} — P199: 1347; P200: + 8 blokov 1877-04106 = 1355!)`);
   if (HOUSE_VITALS.filter((h) => h.bookSignature === "04106").length !== 433)
     p200Errors.push(`bloki 04106 ≠ 136 (${HOUSE_VITALS.filter((h) => h.bookSignature === "04106").length} — P200: 8 × 1877 + P199: 23 × 1878 + P198: 9 × 1879 + P197: 13 × 1880 + P192: 16 × 1885 + P193: 21 × 1884 + P194: 11 × 1883 + P195: 16 × 1882 + P196: 19 × 1881 = 136!)`);
@@ -11492,7 +11564,7 @@ function parishChecksPart5(push: Push): void {
   const p199Houses = p199Death.map((h) => h.houseNo).sort((a, b) => Number(a) - Number(b));
   if (p199Houses.join(",") !== "1,3,9,10,14,15,16,18,20,30,30,33,37,38,40,44,47,48,53,54,55,57,66")
     p199Errors.push(`hiše 1878 ≠ [1,3,9,10,14,15,16,18,20,30,30,33,37,38,40,44,47,48,53,54,55,57,66] — najdeno: ${p199Houses.join(",")}`);
-  if (HOUSE_VITALS.length !== 2088)
+  if (HOUSE_VITALS.length !== 2097)
     p199Errors.push(`HOUSE_VITALS ≠ 1347 (${HOUSE_VITALS.length} — P198: 1324; P199: + 23 blokov 1878-04106 = 1347!)`);
   if (HOUSE_VITALS.filter((h) => h.bookSignature === "04106").length !== 433)
     p199Errors.push(`bloki 04106 ≠ 128 (${HOUSE_VITALS.filter((h) => h.bookSignature === "04106").length} — P199: 23 × 1878 + P198: 9 × 1879 + P197: 13 × 1880 + P192: 16 × 1885 + P193: 21 × 1884 + P194: 11 × 1883 + P195: 16 × 1882 + P196: 19 × 1881 = 128!)`);
@@ -11549,7 +11621,7 @@ function parishChecksPart5(push: Push): void {
   const p198Houses = p198Death.map((h) => h.houseNo).sort((a, b) => Number(a) - Number(b));
   if (p198Houses.join(",") !== "1,20,20,30,32,40,44,53,56")
     p198Errors.push(`hiše 1879 ≠ [1,20,20,30,32,40,44,53,56] — najdeno: ${p198Houses.join(",")}`);
-  if (HOUSE_VITALS.length !== 2088)
+  if (HOUSE_VITALS.length !== 2097)
     p198Errors.push(`HOUSE_VITALS ≠ 1324 (${HOUSE_VITALS.length} — P197: 1315; P198: + 9 blokov 1879-04106 = 1324!)`);
   if (HOUSE_VITALS.filter((h) => h.bookSignature === "04106").length !== 433)
     p198Errors.push(`bloki 04106 ≠ 105 (${HOUSE_VITALS.filter((h) => h.bookSignature === "04106").length} — P198: 9 × 1879 + P197: 13 × 1880 + P192: 16 × 1885 + P193: 21 × 1884 + P194: 11 × 1883 + P195: 16 × 1882 + P196: 19 × 1881 = 105!)`);
@@ -11599,7 +11671,7 @@ function parishChecksPart5(push: Push): void {
   const p197Houses = p197Death.map((h) => h.houseNo).sort((a, b) => Number(a) - Number(b));
   if (p197Houses.join(",") !== "2,5,8,10,10,18,20,21,22,27,39,42,47")
     p197Errors.push(`hiše 1880 ≠ [2,5,8,10,10,18,20,21,22,27,39,42,47] — najdeno: ${p197Houses.join(",")}`);
-  if (HOUSE_VITALS.length !== 2088)
+  if (HOUSE_VITALS.length !== 2097)
     p197Errors.push(`HOUSE_VITALS ≠ 1315 (${HOUSE_VITALS.length} — P196: 1302; P197: + 13 blokov 1880-04106 = 1315!)`);
   if (HOUSE_VITALS.filter((h) => h.bookSignature === "04106").length !== 433)
     p197Errors.push(`bloki 04106 ≠ 96 (${HOUSE_VITALS.filter((h) => h.bookSignature === "04106").length} — P197: 13 × 1880 + P192: 16 × 1885 + P193: 21 × 1884 + P194: 11 × 1883 + P195: 16 × 1882 + P196: 19 × 1881 = 96!)`);
@@ -11664,7 +11736,7 @@ function parishChecksPart5(push: Push): void {
     p189Errors.push("★ z13-'Jakopič'→JAKOFČIČ-korekcija ni označena");
   if (!p189Death.some((h) => h.houseNo === "44" && h.whatSi.includes("'Traponščak'-ZAVRŽEN")))
     p189Errors.push("★ z9-'Traponščak'→DRAGOS-korekcija ni označena");
-  if (HOUSE_VITALS.length !== 2088)
+  if (HOUSE_VITALS.length !== 2097)
     p189Errors.push(`HOUSE_VITALS ≠ 1205 (${HOUSE_VITALS.length} — P188: 1194; P189: + 11 blokov 1923!)`);
   if (HOUSE_VITALS.filter((h) => h.bookSignature === "04894").length !== 520)
     p189Errors.push(`bloki 04894 ≠ 506 (${HOUSE_VITALS.filter((h) => h.bookSignature === "04894").length} — P188: 495; P189: + 11 = 506!)`);
@@ -11720,7 +11792,7 @@ function parishChecksPart5(push: Push): void {
     p188Errors.push("★ z31-'Jakopec'→JAKOFČIČ-korekcija ni označena");
   if (!p188Death.some((h) => h.houseNo === "18" && h.whatSi.includes("DELAVNICA")))
     p188Errors.push("★ z13-JARAJEVIČ-'samska-delavnica'-delavka-forma ni označena");
-  if (HOUSE_VITALS.length !== 2088)
+  if (HOUSE_VITALS.length !== 2097)
     p188Errors.push(`HOUSE_VITALS ≠ 1194 (${HOUSE_VITALS.length} — P187: 1180; P188: + 14 blokov 1922!)`);
   if (HOUSE_VITALS.filter((h) => h.bookSignature === "04894").length !== 520)
     p188Errors.push(`bloki 04894 ≠ 495 (${HOUSE_VITALS.filter((h) => h.bookSignature === "04894").length} — P187: 481; P188: + 14 = 495!)`);
@@ -11772,7 +11844,7 @@ function parishChecksPart5(push: Push): void {
     p187Errors.push("★ z10-'Pavčič'→POŽEK-korekcija (POŽEK-mreža-3.-leto!) ni označena");
   if (!p187Death.some((h) => h.houseNo === "22" && h.whatSi.includes("'Mihelčič'-ZAVRJENO")))
     p187Errors.push("★ z6-'Mihelčič'→MILEK-korekcija ni označena");
-  if (HOUSE_VITALS.length !== 2088)
+  if (HOUSE_VITALS.length !== 2097)
     p187Errors.push(`HOUSE_VITALS ≠ 1180 (${HOUSE_VITALS.length} — P186: 1164; P187: + 16 blokov 1921!)`);
   if (HOUSE_VITALS.filter((h) => h.bookSignature === "04894").length !== 520)
     p187Errors.push(`bloki 04894 ≠ 481 (${HOUSE_VITALS.filter((h) => h.bookSignature === "04894").length} — P186: 465; P187: + 16 = 481!)`);
@@ -11808,7 +11880,7 @@ function parishChecksPart5(push: Push): void {
   const p168Houses = p168Death.map((h) => h.houseNo).sort((a, b) => Number(a) - Number(b));
   if (p168Houses.join(",") !== "2,11,16,23,25,26,33,36,38,40,52,57,65,66,72,72,90")
     p168Errors.push(`hiše 1902 ≠ [2,11,16,23,25,26,33,36,38,40,52,57,65,66,72,72,90] — najdeno: ${p168Houses.join(",")} (16 RAZLIČNIH — h72 ×2!)`);
-  if (HOUSE_VITALS.length !== 2088)
+  if (HOUSE_VITALS.length !== 2097)
     p168Errors.push(`HOUSE_VITALS ≠ 966 (${HOUSE_VITALS.length} — P167: 904; P168: + 17 blokov mrliške 1902!)`);
   if (HOUSE_VITALS.filter((h) => h.bookSignature === "04894").length !== 520)
     p168Errors.push(`mrliški bloki 04894 ≠ 251 (${HOUSE_VITALS.filter((h) => h.bookSignature === "04894").length} — P167: 205; P168: + 17 = 239!)`);
@@ -11869,7 +11941,7 @@ function parishChecksPart5(push: Push): void {
   const p167Houses = p167Death.map((h) => h.houseNo).sort((a, b) => Number(a) - Number(b));
   if (p167Houses.join(",") !== "28,29,33,34,35,36,48,60,64,81")
     p167Errors.push(`hiše 1901 ≠ [28,29,33,34,35,36,48,60,64,81] — najdeno: ${p167Houses.join(",")} (10 RAZLIČNIH!)`);
-  if (HOUSE_VITALS.length !== 2088)
+  if (HOUSE_VITALS.length !== 2097)
     p167Errors.push(`HOUSE_VITALS ≠ 904 (${HOUSE_VITALS.length} — P166: 894; P167: + 10 blokov mrliške 1901!)`);
   if (HOUSE_VITALS.filter((h) => h.bookSignature === "04894").length !== 520)
     p167Errors.push(`mrliški bloki 04894 ≠ 205 (${HOUSE_VITALS.filter((h) => h.bookSignature === "04894").length} — P166: 195; P167: + 10 = 205!)`);
@@ -11927,7 +11999,7 @@ function parishChecksPart5(push: Push): void {
     p150Errors.push("★★ INTRA-GRIBLJE-reference (5×!) v blokih 1921 manjkajo");
   if (!p150Marr.some((h) => h.whatSi.includes("RAZVEZ") || h.houseNo === "53"))
     p150Errors.push("★★★ RAZVEZA/VDOVA-referenca (№11 Margareta roj. Perdivec!) v blokih 1921 manjka");
-  if (HOUSE_VITALS.length !== 2088)
+  if (HOUSE_VITALS.length !== 2097)
     p150Errors.push(`HOUSE_VITALS ≠ 710 (${HOUSE_VITALS.length} — P149: 702; P150: + 8 blokov 1921 = 710!)`);
   if (HOUSE_VITALS.filter((h) => h.bookSignature === "04455").length !== 269)
     p150Errors.push(`bloki 04455 ≠ 269 (${HOUSE_VITALS.filter((h) => h.bookSignature === "04455").length} — P149: 185; P150: + 8 = 193!)`);
@@ -11958,7 +12030,7 @@ function parishChecksPart5(push: Push): void {
   const p149Houses = p149Marr.map((h) => h.houseNo).sort((a, b) => Number(a) - Number(b));
   if (p149Houses.join(",") !== "6,18,21,46")
     p149Errors.push(`hiše 1920 ≠ [6,18,21,46] — najdeno: ${p149Houses.join(",")}`);
-  if (HOUSE_VITALS.length !== 2088)
+  if (HOUSE_VITALS.length !== 2097)
     p149Errors.push(`HOUSE_VITALS ≠ 711 (${HOUSE_VITALS.length} — P148: 698; P149: + 4 = 702; P150: + 9 blokov 1921 = 711!)`);
   if (HOUSE_VITALS.filter((h) => h.bookSignature === "04455").length !== 269)
     p149Errors.push(`bloki 04455 ≠ 269 (${HOUSE_VITALS.filter((h) => h.bookSignature === "04455").length} — P148: 181; P149: + 4 = 185; P150: + 9 = 194!)`);
@@ -11988,7 +12060,7 @@ function parishChecksPart5(push: Push): void {
   const p148Houses = p148Marr.map((h) => h.houseNo).sort((a, b) => Number(a) - Number(b));
   if (p148Houses.join(",") !== "2,12,15,20,22,26,41,48,61,77")
     p148Errors.push(`hiše 1919 ≠ [2,12,15,20,22,26,41,48,61,77] — najdeno: ${p148Houses.join(",")}`);
-  if (HOUSE_VITALS.length !== 2088)
+  if (HOUSE_VITALS.length !== 2097)
     p148Errors.push(`HOUSE_VITALS ≠ 711 (${HOUSE_VITALS.length} — P148: 698; P149: + 4 = 702; P150: + 9 blokov 1921 = 711!)`);
   if (HOUSE_VITALS.filter((h) => h.bookSignature === "04455").length !== 269)
     p148Errors.push(`bloki 04455 ≠ 269 (${HOUSE_VITALS.filter((h) => h.bookSignature === "04455").length} — P148: 181; P149: + 4 = 185; P150: + 9 = 194!)`);

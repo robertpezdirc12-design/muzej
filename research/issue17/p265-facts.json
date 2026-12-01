@@ -1,0 +1,426 @@
+{
+ "phase": "P265",
+ "scope": "NOTRANJOST-01738 — leto 1839 (s21 = Pag. 39/40)",
+ "vir": {
+  "sken": "s21.jpg",
+  "bajtov": 527361,
+  "dimenzije": [
+   2128,
+   1500
+  ],
+  "md5": "8c0faae39039b4529a7ce4605b4960a0",
+  "foliacija": "levo 39 / desno 40 → Pag = 2·sken − 3, serija 18/18 notranjosti",
+  "inventar147": "https://data.matricula-online.eu/sl/slovenia/ljubljana/podzemelj/01738/ (1:1)",
+  "metoda": "AGENT-VIZIJA, 0 VLM klicev — 24 izrezov (full ×2, polovici ×2, datumski stolpec ×5, pasovi po 2 vrstici ×4, hišne številke ×4 pri 5,5×, imena ×3, starši ×2, priče/urkunde/podpis ×2)"
+ },
+ "struktura": {
+  "letnica": 1839,
+  "stevilcenje": "3–11 (29./30. januar 1839), nadaljevanje pastoralnega leta 1839 iz s20 (nr 1–2 = 1./2. november 1838)",
+  "model": "PASTORALNO LETO Nov→Nov PREŽIVI KOLEDARSKO MEJO: nr 3–11 tečejo januarja 1839 brez restarta 1. januarja — drugi neodvisni dokaz modela (prvi P264)",
+  "mnozicniDan": "30. januar 1839 — 8 porok v enem dnevu (št. 4–11); le št. 3 je 29. januar",
+  "pomembno": "pregledno branje (cel stran) je datume sprva bralo kot 4.–11. februar — pri 3,4× je mesec nedvoumno Jäner, pri 6× dnevni žig 30.tn; popravljeno"
+ },
+ "vpisi": [
+  {
+   "st": 3,
+   "datum": "29. Jänner 1839",
+   "zenin": {
+    "ime": "Mathias [~Leupitz]",
+    "starost": 43,
+    "wohnort": "Gradaz",
+    "hisa": 26,
+    "stan": "ledig",
+    "pripis": "Töpfer und Gürtler? [~]",
+    "starsi": {
+     "oce": "Valentin [~Leupitz] (pulte güldner)",
+     "mati": "Margareth [~Vesel]"
+    }
+   },
+   "nevesta": {
+    "ime": "Maria [~Gagel]",
+    "starost": 28,
+    "wohnort": "Gradaz",
+    "hisa": 44,
+    "stan": "ledig",
+    "starsi": {
+     "oce": "Andreas [~Gagel?] (¼ güldner)",
+     "mati": "…"
+    }
+   },
+   "urkunde": "[~Trauschein]",
+   "duhovnik": "[~Georg Krafovig?] Pfarrer",
+   "prici": [
+    "[~Jacob Dilihzhig?]",
+    "[~Josef …]"
+   ],
+   "blok": false
+  },
+  {
+   "st": 4,
+   "datum": "30. Jänner 1839",
+   "zenin": {
+    "ime": "Peter [~Schimig] (Šimič?)",
+    "starost": 34,
+    "wohnort": "Grüble",
+    "hisa": 29,
+    "stan": "ledig",
+    "pripis": "¼ güldner",
+    "starsi": {
+     "oce": "Matheus Schimig (¼ güldner)",
+     "mati": "Anna [~Tilek?] (Häuslerin)"
+    }
+   },
+   "nevesta": {
+    "ime": "Anna [~Tolhofzhig]",
+    "starost": 21,
+    "wohnort": "Grüble",
+    "hisa": 8,
+    "stan": "ledig",
+    "starsi": {
+     "oce": "Mathias [~Tolhofzhig] (¼ güldner)",
+     "mati": "…"
+    }
+   },
+   "urkunde": "[~laut Aufgebot]",
+   "duhovnik": "[~Kempf?]",
+   "prici": [
+    "Peter [~Tolhofzhig]",
+    "Joh. [~Masig?]"
+   ],
+   "blok": true,
+   "hisi": [
+    29,
+    8
+   ],
+   "opazka": "★★★ POLNI DVOJNI h29 × h8 (oba Grüble!)"
+  },
+  {
+   "st": 5,
+   "datum": "30. Jänner 1839",
+   "zenin": {
+    "ime": "Michael [~Schofzhig]",
+    "starost": 18,
+    "wohnort": "Grüble",
+    "hisa": 8,
+    "stan": "ledig",
+    "starsi": {
+     "oce": "Mathias [~Schofzhig] (¼ güldner)",
+     "mati": "Dorothea [~Dragosch] (Häuslerin)"
+    }
+   },
+   "nevesta": {
+    "ime": "Barbara [~Schimig]",
+    "starost": 20,
+    "wohnort": "Grüble",
+    "hisa": 39,
+    "stan": "ledig",
+    "starsi": {
+     "oce": "Mathias Schimig (¼ güldner)",
+     "mati": "…"
+    }
+   },
+   "urkunde": "[~laut Aufgebot]",
+   "duhovnik": "[~Kempf?]",
+   "prici": [
+    "[~Nicolaus …]",
+    "[~Georg …]"
+   ],
+   "blok": true,
+   "hisi": [
+    8,
+    39
+   ],
+   "opazka": "h8 v istem dnevu dvakrat: nevestina hiša (št. 4) in ženinova hiša (št. 5) — različni osebi; ★★★ POLNI DVOJNI h8 × h39"
+  },
+  {
+   "st": 6,
+   "datum": "30. Jänner 1839",
+   "zenin": {
+    "ime": "Johann [~Malefzhig]",
+    "starost": 20,
+    "wohnort": "Grüble",
+    "hisa": 27,
+    "stan": "ledig",
+    "starsi": {
+     "oce": "Johann [~Malefzhig] (¼ güldner)",
+     "mati": "Katherina [~Tolhofzhig] (Häuslerin)"
+    }
+   },
+   "nevesta": {
+    "ime": "Anna [~Shegina]",
+    "starost": null,
+    "wohnort": "Prilojze",
+    "hisa": 27,
+    "stan": "ledig",
+    "starsi": {
+     "oce": "Mathias [~Shegina] (¼ güldner)",
+     "mati": "…"
+    }
+   },
+   "urkunde": "[~laut Aufgebot]",
+   "duhovnik": "[~Kempf?]",
+   "blok": true,
+   "hisi": [
+    27
+   ]
+  },
+  {
+   "st": 7,
+   "datum": "30. Jänner 1839",
+   "zenin": {
+    "ime": "Nicolaus [~Jurejefzhig]",
+    "starost": 23,
+    "wohnort": "Primostek",
+    "hisa": 11,
+    "stan": "ledig",
+    "starsi": {
+     "oce": "Nicolaus [~Jurejefzhig] (pulte güldner)",
+     "mati": "Margareth [~Grahek] (Häuslerin)"
+    }
+   },
+   "nevesta": {
+    "ime": "Barbara [~Toma]",
+    "starost": 24,
+    "wohnort": "Primostek",
+    "hisa": 14,
+    "stan": "ledig",
+    "starsi": {
+     "oce": "Michael [~Toma/Tomz] (¼ güldner)",
+     "mati": "…"
+    }
+   },
+   "urkunde": "[~laut Aufgebot]",
+   "duhovnik": "[~Kempf?]",
+   "blok": false
+  },
+  {
+   "st": 8,
+   "datum": "30. Jänner 1839",
+   "zenin": {
+    "ime": "Johann [~Pödiz]",
+    "starost": 22,
+    "wohnort": "Grüble",
+    "hisa": 52,
+    "stan": "ledig",
+    "starsi": {
+     "oce": "Peter [~Pödiz] (¼ güldner)",
+     "mati": "Anna [~Harephinig?] (Häuslerin)"
+    }
+   },
+   "nevesta": {
+    "ime": "Katherina MILICH",
+    "starost": 21,
+    "wohnort": "Grüble",
+    "hisa": 29,
+    "stan": "ledig",
+    "starsi": {
+     "oce": "Stanislaus Milich (¼ güldner)",
+     "mati": "…"
+    }
+   },
+   "urkunde": "[~laut Einwilligung]",
+   "duhovnik": "[~Kempf?]",
+   "prici": [
+    "[~Mathias Krugel?]",
+    "[~Math. Nowak]"
+   ],
+   "blok": true,
+   "hisi": [
+    52,
+    29
+   ],
+   "opazka": "★★★ h52 = PRVI 01738-blok — dvig 1857→1839 (18 let), knjige 4→5; POLNI DVOJNI h52 × h29 (h29 drugič v skenu)"
+  },
+  {
+   "st": 9,
+   "datum": "30. Jänner 1839",
+   "zenin": {
+    "ime": "Nicolaus KOZALA",
+    "starost": 27,
+    "wohnort": "Grüble",
+    "hisa": 40,
+    "stan": "ledig",
+    "starsi": {
+     "oce": "Nicolaus Kozala (¼ güldner)",
+     "mati": "Anna Jurejefzhig (Häuslerin)"
+    }
+   },
+   "nevesta": {
+    "ime": "Katherina MILICH",
+    "starost": 26,
+    "wohnort": "Grüble",
+    "hisa": 22,
+    "stan": "ledig",
+    "starsi": {
+     "oce": "Johann Milich (pulte güldner)",
+     "mati": "…"
+    }
+   },
+   "urkunde": "—",
+   "duhovnik": "[~Kempf?]",
+   "blok": true,
+   "hisi": [
+    40,
+    22
+   ],
+   "opazka": "★★★★★ h40 = PRVI 01738-blok — dvig 1867→1839 ZA 28 LET + ŠEST-KNJIŽNI KLUB 43→44; POLNI DVOJNI h40 × h22"
+  },
+  {
+   "st": 10,
+   "datum": "30. Jänner 1839",
+   "zenin": {
+    "ime": "Mathias TOMZ",
+    "starost": 20,
+    "wohnort": "Gern",
+    "hisa": 28,
+    "stan": "ledig",
+    "starsi": {
+     "oce": "Mathias Tomz (¼ güldner)",
+     "mati": "Dorothea [~Kutala?] (Häuslerin)"
+    }
+   },
+   "nevesta": {
+    "ime": "Margareth [~Hasliz]",
+    "starost": 19,
+    "wohnort": "Semel",
+    "hisa": 21,
+    "stan": "ledig",
+    "starsi": {
+     "oce": "Mathias [~Hasliz] (pulte güldner)",
+     "mati": "…"
+    }
+   },
+   "urkunde": "Mit obrigkeitlicher Einwilligung … dto 12. Jänner 1839",
+   "duhovnik": "[~Kempf?]",
+   "prici": [
+    "Nicolaus [~Hasliz]",
+    "Georg [~Hasliz]"
+   ],
+   "blok": false
+  },
+  {
+   "st": 11,
+   "datum": "30. Jänner 1839",
+   "zenin": {
+    "ime": "Nicolaus NAGY",
+    "starost": 30,
+    "wohnort": "Primostek",
+    "hisa": 10,
+    "stan": "ledig",
+    "starsi": {
+     "oce": "Nicolaus Nagy (pulte güldner)",
+     "mati": "Anna [~Malefzhig] (Häuslerin)"
+    }
+   },
+   "nevesta": {
+    "ime": "Anna [~Jurejefzhig]",
+    "starost": 19,
+    "wohnort": "Primostek",
+    "hisa": 11,
+    "stan": "ledig",
+    "starsi": {
+     "oce": "Nicolaus [~Jurejefzhig] (pulte güldner)",
+     "mati": "…"
+    }
+   },
+   "urkunde": "[~laut …] dto 22. Jänner 839",
+   "duhovnik": "[~Kempf?]",
+   "prici": [
+    "[~Georg Puf?]",
+    "[~Math. Zumer?]"
+   ],
+   "blok": false
+  }
+ ],
+ "blokiGriblje": {
+  "skupaj": 9,
+  "hise": [
+   29,
+   8,
+   8,
+   39,
+   27,
+   52,
+   29,
+   40,
+   22
+  ],
+  "unikatneHise": [
+   8,
+   22,
+   27,
+   29,
+   39,
+   40,
+   52
+  ],
+  "polniDvojni": "h29 × h8 (št. 4) · h8 × h39 (št. 5) · h52 × h29 (št. 8) · h40 × h22 (št. 9) — 4 polni dvojni od 5 gribeljskih vpisov",
+  "dvigi": {
+   "h40": "1867 → 1839 (28 let)",
+   "h52": "1857 → 1839 (18 let)"
+  },
+  "brezDviga": {
+   "h8": "firstYear 1831 (P258 dvig-40) ostaja; 3. 01738-blok",
+   "h22": "firstYear 1828 ostaja; 5. 01738-blok",
+   "h27": "firstYear 1831 ostaja; 2. blok",
+   "h29": "firstYear 1837 ostaja; 3. blok",
+   "h39": "firstYear 1836 ostaja; 2. blok"
+  },
+  "sestKnjizniKlub": "43 → 44 (h40: 5 → 6 knjig)",
+  "petKnjiznih": "25 (h40 −1, h52 +1 — neto 0)"
+ },
+ "niti": {
+  "MILICH": "×2 v istem dnevu: Katherina Milich h29 (oče Stanislaus) in Katherina Milich h22 (oče Johann) → dve miliški družini; [X-OPEN: MILICH = MILIC/Milić (nit h69?)]",
+  "SCHIMIG": "×3 v skenu: ženin Peter (h29), nevesta Barbara (h39, oče Mathias), oče Matheus (h29) → ŠIMIČ v treh vlogah",
+  "TOLHOFZHIG": "×4: nevesta Anna (h8), oče Mathias, mati ženina h27 Katherina, priča Peter (št. 4) — najmočnejši priimek strani [X-OPEN beri Tolhopf?]",
+  "JUREJEFZHIG": "×3: mati h40 Anna, oče neveste št. 11 Nicolaus, ženin št. 7 Nicolaus → nadaljevanje P263/P264 (×4)",
+  "MALEFZHIG": "×2: ženin št. 6 Johann + mati št. 11 Anna",
+  "HAEUSLERIN": "×4 pri materah (št. 4, 5, 6, 9) — slojna oznaka zakonske žene bajtarja"
+ },
+ "kraji": {
+  "GRUBLE": "7 hiš v 9 blokih (8, 22, 27, 29, 39, 40, 52) — vsi gribeljski bloki so Grüble",
+  "GRADAZ": "št. 3 ×2 (26, 44)",
+  "PRIMOSTEK": "št. 7 ×2 (11, 14), št. 11 ×2 (10, 11)",
+  "PRILOJZE": "št. 6 nevesta — 27",
+  "GERN": "št. 10 ženin — 28",
+  "SEMEL": "št. 10 nevesta — 21",
+  "XOPEN": [
+   "Semel 21",
+   "Prilojze 27"
+  ]
+ },
+ "opazke": [
+  "★★★★★ h40: dvig 28 let (1867→1839) + vstop v šest-knjižni klub — najmočnejši posamični dvig po P259 h51 (33 let)",
+  "★★★ stran je 29.–30. JANUAR 1839 (ne februar) — 8 porok na 30. januar; množični dan",
+  "★★★ pastoralno leto Nov→Nov preživi koledarsko mejo (nr 3–11 januarja 1839 brez restarta)",
+  "4 polni dvojni od 5 gribeljskih vpisov — gostota, ki je P263/P264 nista imela",
+  "h8 se v enem dnevu pojavi kot nevestina in ženinova hiša (št. 4 / št. 5) — različni osebi",
+  "KOREKCIJA: obstoječi konsolidat p263-facts-s19s23.json za s21 navaja hiše h17/h35/h28/h15/h5-h9 in datume avg.–sep. — ne ustreza dejanski strani; s21 je treba brati na novo (P265 ne prevzema ničesar)",
+  "duhovnik podpisuje celo stran z isto roko ([~Kempf/Krampf?]) + [~Georg Krafovig?] Pfarrer na vrhu"
+ ],
+ "korpusUcinek": {
+  "pred": {
+   "vitals": 2088,
+   "01738": 76
+  },
+  "po": {
+   "vitals": 2097,
+   "01738": 85
+  },
+  "hise01738": "51 → 53 (h40, h52 prvič)",
+  "leta01738": "1828–1839 + 1873",
+  "sestKnjizniKlub": 44,
+  "petKnjiznih": 25
+ },
+ "metodaDokaz": {
+  "izrezki": 24,
+  "mapa": "research/issue17/p265-work/",
+  "transcript": "research/issue17/p265-work/transcript.md",
+  "skeniNaDisku": {
+   "s21": "8c0faae3",
+   "s22": "e66f3d8a",
+   "s23": "8c64fd37"
+  }
+ },
+ "pushStatus": "lokalni commit; push na GitHub origin + GitLab mirror (workflow) + Vercel deploy"
+}

@@ -2751,6 +2751,89 @@ function Notranjost01738Leto1838() {
   );
 }
 
+function Notranjost01738Leto1839() {
+  const { t } = useLang();
+  const rows: { m: string; d: string; h?: string; x?: boolean }[] = [
+    { m: "3", d: "29. Jan. 1839", x: true },
+    { m: "4", d: "30. Jan. 1839", h: "29·8" },
+    { m: "5", d: "30. Jan. 1839", h: "8·39" },
+    { m: "6", d: "30. Jan. 1839", h: "27" },
+    { m: "8", d: "30. Jan. 1839", h: "52·29" },
+    { m: "9", d: "30. Jan. 1839", h: "40·22" },
+    { m: "10", d: "30. Jan. 1839", x: true },
+    { m: "11", d: "30. Jan. 1839", x: true },
+  ];
+  return (
+    <div className="rounded-xl border bg-card/60 p-5">
+      <h3 className="flex items-center gap-2 font-serif text-lg font-semibold">
+        <BookOpenCheck className="h-4 w-4 text-primary" aria-hidden />
+        {t(
+          "Notranjost knjige 01738: leto 1839 (s21 = Pag. 39/40) — 9 vpisov, 4 polni dvojni, 2 nova bloka, dvig 28 let",
+          "The interior of the book 01738: the year 1839 (s21 = Pag. 39/40) — 9 entries, 4 full doubles, 2 new blocks, a lift of 28 years",
+        )}
+      </h3>
+      <p className="mt-2 text-sm text-muted-foreground [overflow-wrap:anywhere]">
+        {t(
+          `★★★★★ STRUKTURNO: pastoralno leto nov→nov PREŽIVI koledarsko mejo. Številčenje iz s20 (1–2 = 1./2. november 1838) teče naprej: 3 = 29. JÄNNER 1839, 4–11 = 30. JÄNNER 1839 — brez restarta 1. januarja. To je drugi neodvisni dokaz modela iz P264. ★★★ 30. januar 1839 = MNOŽIČNI DAN: 8 porok v enem dnevu (št. 4–11); le št. 3 je 29. januar. (Prvo pregledno branje je datume bralo kot »4.–11. februar« — pri 3,4× povečavi je mesec nedvoumno Jäner, pri 6× dnevni žig 30.tn; popravljeno.)`,
+          `★★★★★ STRUCTURAL: the pastoral year Nov→Nov SURVIVES the calendar boundary. The numbering from s20 (1–2 = Nov 1/2 1838) continues: 3 = JAN 29 1839, 4–11 = JAN 30 1839 — with no restart on January 1. That is the second independent proof of the P264 model. ★★★ Jan 30 1839 = THE MASS DAY: 8 weddings in one day (No 4–11); only No 3 is January 29. (The first overview reading took the dates as »Feb 4–11« — at 3.4× the month is unambiguously Jäner, at 6× the day mark 30.tn; corrected.)`,
+        )}
+      </p>
+
+      <div className="mt-4 rounded-lg border border-emerald-500/40 bg-emerald-500/10 p-4">
+        <p className="text-sm font-medium text-emerald-700 dark:text-emerald-300 [overflow-wrap:anywhere]">
+          {t("★★★★★ 9 GRIBLJE BLOKOV — 4 POLNI DVOJNI — 2 NOVA 01738-BLOKA: ", "★★★★★ 9 GRIBLJE BLOCKS — 4 FULL DOUBLES — 2 NEW 01738-BLOCKS: ")}
+          {t(
+            `h52 (št. 8 — ženin Johann [~Pödiz] 22 l, Grüble 52 · PRVI 01738-blok · dvig 1857→1839 ZA 18 LET, knjige 4→5) · h40 (št. 9 — ženin Nicolaus KOZALA 27 l, Grüble 40 · PRVI 01738-blok · dvig 1867→1839 ZA 28 LET — največji posamični dvig po P259 h51! · knjige 5→6 = ŠEST-KNJIŽNI KLUB 43→44) · polni dvojni: h29 × h8 (št. 4) · h8 × h39 (št. 5) · h52 × h29 (št. 8) · h40 × h22 (št. 9). h8 se v enem dnevu pojavi DVAKRAT — kot nevestina (št. 4, Anna 21) in kot ženinova hiša (št. 5, Michael 18) — različni osebi, ista hiša. Hkrati h29 dvakrat: ženin Peter (št. 4) in nevesta Katherina Milich (št. 8).`,
+            `h52 (No 8 — groom Johann [~Pödiz] 22, Grüble 52 · the FIRST 01738 block · lift 1857→1839 BY 18 YEARS, books 4→5) · h40 (No 9 — groom Nicolaus KOZALA 27, Grüble 40 · the FIRST 01738 block · lift 1867→1839 BY 28 YEARS — the biggest single lift after P259 h51! · books 5→6 = the SIX-BOOK CLUB 43→44) · full doubles: h29 × h8 (No 4) · h8 × h39 (No 5) · h52 × h29 (No 8) · h40 × h22 (No 9). h8 appears TWICE in one day — as the bride's house (No 4, Anna 21) and as the groom's house (No 5, Michael 18). h29 also twice: groom Peter (No 4) and bride Katherina Milich (No 8).`,
+          )}
+        </p>
+      </div>
+
+      <div className="mt-4 rounded-lg border border-primary/50 bg-primary/10 p-4">
+        <p className="text-sm font-medium [overflow-wrap:anywhere]">
+          {t(
+            "★★★★★ MILICH ×2 z DVEMA OČETOMA v istem dnevu: Katherina Milich h29 (oče Stanislaus Milich, ¼ güldner) in Katherina Milich h22 (oče Johann Milich, pulte güldner) = DVE ločeni miliški družini, ne ena. ★★★ SCHIMIG/ŠIMIČ ×3 (ženin Peter h29 + nevesta Barbara h39, oče Mathias + oče ženina Matheus) · ★★★ TOLHOFZHIG ×4 (nevesta Anna h8 + oče Mathias + mati ženina h27 Katherina + priča Peter) · ★★★ JUREJEFZHIG ×3 (mati h40 Anna + oče neveste št. 11 + ženin št. 7) · ★★ MALEFZHIG ×2. Novi priimki te strani: KOZALA, PÖDIZ, NAGY, TOMZ. Matere ×4 označene »Häuslerin« (zakonska žena bajtarja), očetje »¼ güldner« ali »pulte güldner«.",
+            "★★★★★ MILICH ×2 with TWO DIFFERENT FATHERS on the same day: Katherina Milich h29 (father Stanislaus, ¼ güldner) and Katherina Milich h22 (father Johann, pulte güldner) = TWO separate families, not one. ★★★ SCHIMIG ×3 (groom Peter h29 + bride Barbara h39, father Mathias + the groom's father Matheus) · ★★★ TOLHOFZHIG ×4 · ★★★ JUREJEFZHIG ×3 · ★★ MALEFZHIG ×2. The new surnames of this page: KOZALA, PÖDIZ, NAGY, TOMZ. Mothers ×4 marked »Häuslerin« (a cottager's wife), fathers »¼ güldner« or »pulte güldner«.",
+          )}
+        </p>
+      </div>
+
+      <div className="mt-4 overflow-x-auto pb-1">
+        <p className="mb-1 text-xs font-semibold text-muted-foreground">{t("Vrstice s21: št. 3 (29. jan) → 4–11 (30. jan 1839) — polna dvojna zelena, gribeljske hiše označene", "The s21 rows: No 3 (Jan 29) → 4–11 (Jan 30 1839) — full doubles in green, Griblje houses labelled")}</p>
+        <div className="flex min-w-[880px] items-end gap-1 sm:min-w-0" role="listbox" aria-label={t("Vrstice s21-P265", "The rows of s21-P265")}>
+          {rows.map((e, i) => {
+            const isDouble = (e.h || "").includes("·");
+            return (
+              <div key={`p265-${e.m}-${i}`} role="option" aria-selected={false} className="flex flex-1 flex-col items-center gap-1 rounded-lg border border-transparent px-1 py-2">
+                <span className="text-[10px] font-medium text-muted-foreground" style={{ overflowWrap: "anywhere" }}>{e.d}</span>
+                <span className={`flex h-9 min-w-9 items-center justify-center rounded-full border px-1 text-[11px] font-semibold ${isDouble ? "border-emerald-500 bg-emerald-500/20 text-emerald-700 dark:text-emerald-300" : e.h ? "border-primary/50 bg-primary/10" : "border-muted-foreground/30 text-muted-foreground"}`}>{e.m}</span>
+                <span className="text-[10px] text-muted-foreground" style={{ overflowWrap: "anywhere" }}>
+                  {e.h ? (isDouble ? `h${e.h.replace("·", " × h")}` : `h${e.h}`) : ""}
+                </span>
+              </div>
+            );
+          })}
+        </div>
+      </div>
+
+      <div className="mt-4 rounded-lg border border-amber-500/40 bg-amber-500/10 p-4">
+        <p className="text-sm font-medium text-amber-700 dark:text-amber-300 [overflow-wrap:anywhere]">
+          {t(
+            "★★★ KRAJI P265: GRÜBLE 7 hiš v 9 blokih (8, 22, 27, 29, 39, 40, 52) — vsi gribeljski bloki so Grüble · PRIMOSTEK ×4 (h10/h11/h14 — najpogostejša vas izven Gribelj) · GRADAZ ×2 (št. 3) · PRILOJZE 27, GERN 28, SEMEL 21 [X-OPEN kanonično]. URKUNDEN: »Mit obrigkeitlicher Einwilligung … dto 12. Jänner 1839« (št. 10) in »dto 22. Jänner 839« (št. 11); 6× okrnjen »laut Aufgebot«, št. 9 prazna. Duhovnik [~Kempf/Krampf?] podpisuje celo stran, na vrhu [~Georg Krafovig?] Pfarrer.",
+            "★★★ THE P265 VILLAGES: GRÜBLE 7 houses in 9 blocks (8, 22, 27, 29, 39, 40, 52) — every Griblje block is Grüble · PRIMOSTEK ×4 · GRADAZ ×2 · PRILOJZE 27, GERN 28, SEMEL 21 [X-OPEN canonical]. URKUNDEN: »dto 12. Jänner 1839« and »dto 22. Jänner 839«; 6× abridged »laut Aufgebot«, No 9 blank. The priest [~Kempf/Krampf?] signs the whole page; at the top [~Georg Krafovig?] Pfarrer.",
+          )}
+        </p>
+      </div>
+      <p className="mt-2 text-xs text-muted-foreground" style={{ overflowWrap: "anywhere" }}>
+        {t(
+          `X-OPEN ostanki: priimki [~Leupitz] · [~Gagel] · [~Schimig] (Šimič?) · [~Tolhofzhig] (×4) · [~Schofzhig] · [~Dragosch] · [~Malefzhig] · [~Shegina] · [~Jurejefzhig] (×3) · [~Toma/Tomz] · [~Pödiz] · [~Harephinig?] · [~Hasliz] · [~Nagy] · KOREKCIJA: obstoječi konsolidat p263-facts-s19s23.json za s21 navaja hiše h17/h35/h28/h15/h5–h9 in datume avg.–sep. — to NE ustreza dejanski strani (januar 1839, hiše 8/22/27/29/39/40/52); s21–s23 je treba brati na novo.`,
+          `X-OPEN remains: surnames [~Leupitz] · [~Gagel] · [~Schimig] · [~Tolhofzhig] · [~Schofzhig] · [~Dragosch] · [~Malefzhig] · [~Shegina] · [~Jurejefzhig] · [~Toma/Tomz] · [~Pödiz] · [~Harephinig?] · [~Hasliz] · [~Nagy] · CORRECTION: the existing p263-facts-s19s23.json lists h17/h35/h28/h15/h5–h9 and Aug–Sep dates for s21 — that does NOT match the real page (January 1839, houses 8/22/27/29/39/40/52); s21–s23 must be re-read.`,
+        )}
+      </p>
+    </div>
+  );
+}
+
 function HouseStoriesP254() {
   const { t } = useLang();
   const tierMax = Math.max(...HOUSE_STORY_TIERS.map((x) => x.houses));
@@ -4310,6 +4393,7 @@ function ParishTab() {
       <Notranjost01738Leto1837_1838 />
       <Notranjost01738Leto1837 />
       <Notranjost01738Leto1838 />
+      <Notranjost01738Leto1839 />
 
       {/* brskalnik knjig */}
       <div>
