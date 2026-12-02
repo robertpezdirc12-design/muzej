@@ -31,6 +31,7 @@
 | 12 | `12-osloka-ps-griblje-zgodovina.md` | OŠ Loka Črnomelj — ZGODOVINA šole (+ LDN) | ✅ POBRANO (**verifikacija lead-a 09/6**: 1889/90, Kambič, NOB, 66 učiteljev) |
 | 13 | `13-dolenjski-list-brinc-plosca-spomini.md` | Dolenjski list (Svet24) — Brinc: plošča + spomini | ✅ POBRANO (**polno besedilo**: razčlenitev 200k + pričevanje + šport 1953) |
 | 14 | `14-uskok-delo-odeon-fotografija-1908.md` | Uskoki: Delo (2017) na Radiu Odeon + lead 1908 | ✅ POBRANO (uskalno; korpus `uskoki-in-vojna-krajina` popravljen) |
+| 15 | `15-okupacijskemeje-postojanki-podzemelj-griblje.md` | INZ Okupacijske meje — postojanki Podzemelj + Griblje | ✅ POBRANO (iskalno; **lead »Podzemelj postojanka« VERIFIKACIJA**: 28. 5. 1941 + 2. 4. 1942) |
 
 > **Dopolnjen 2. 12. 2026 (isti dan):** datoteki 12 in 13 — sledita verifikaciji
 > lead-a »šolstvo 1889« (09/6) in so nastali ob integraciji lead-ov #22 v korpus
