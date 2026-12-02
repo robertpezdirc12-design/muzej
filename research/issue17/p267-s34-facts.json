@@ -1,0 +1,106 @@
+{
+  "faza": "P267-nadaljevanje-10",
+  "opseg": "s34 — deseti prirastek po pilotu (za s25–s33: p267-s3[0123]-facts.json in s2[5-9])",
+  "metoda": "AGENT-VIZIJA (Read-tool: s34.jpg celotni sken + L_r2..L_r7 1:1; brez VLM klicev)",
+  "datum": "2026-12-02",
+  "vir": "Matricula Online 01738, Podzemelj, Poročna knjiga 1828–1873; sken s34 (levo = Brautigham/Braut, desno = Eltern/Beystände/Urkunden)",
+  "leto": "★ STRANIČNA MEJA: oktober–november 1843 (margini 23, 1–2) + januar–februar 1844 (margini 3–8) — letnica se na strani spremeni (1843 → 1844)",
+  "folio": "margini beremo 63/64 — X-OPEN-folio nadaljuje",
+  "VPISI_s34": [
+    {
+      "st": 23,
+      "datum": "22. oktober 1843",
+      "kraja": "Gornji?/Gajersht? [~] 22 × Gruble? [4]5/48 [~]",
+      "zenin": "Andreas Zaleshnik? [~] ½ Gribelj (26 let)",
+      "nevesta": "Maria Shlihnigh? [~] ½ Gribelj? Le plum? (29 let)",
+      "opomba": "★ novo naselje Gornji?/Gajersht? [~]; Gruble hiša [4]5/48 X-OPEN (45 = pilotni kandidat!; 48 = s30/s33)"
+    },
+    {
+      "st": 1,
+      "datum": "22. november 1843",
+      "kraja": "Gruble 6 × Gruble 75",
+      "zenin": "Johann Jakopsigh? [~] ½ Griblani (38 let)",
+      "nevesta": "Anna Dregsih? [~] ½ Griblani? Le plum? (25 let)",
+      "opomba": "★★ Gruble 75 — TRETJA najvišja hiša v seriji (po 74 in 63); Gruble 6 = s29 št. 21 drugič; ★ Jakopsigh? = s29 rodbina (Jakop[s]igh? h?) drugič"
+    },
+    {
+      "st": 2,
+      "datum": "22. november 1843",
+      "kraja": "Staf[s]igh? [~] 22 × Otok [~] 4",
+      "zenin": "Johann Pantovigh? [~] ½ Griblani? (34 let)",
+      "nevesta": "Katharina Dalgigh? [~] ½ Griblani? Le plum? (18 let)",
+      "opomba": "★ Otok 4 (s33: Otok? 6) — naselje se konsolidira; ★ Staf[s]igh? = s28 priimek drugič (zdaj naselje?)"
+    },
+    {
+      "st": 3,
+      "datum": "24. januar 1844",
+      "kraja": "Otok 23 × Gruble 17",
+      "zenin": "Niko Derks? [~] pos? ½ Griblani (36 let)",
+      "nevesta": "Annamarija Kral? [~] ½ Griblani? Le plum? (27 let)",
+      "opomba": "★ Otok 23 (nov, visoko); ★ Gruble 17 = s29 št. 16 drugič; ★ Kral? TRETJIČ+ (s30, s31) — in isto ime neveste kot s33 (Katharina Mur? ne — Annamarija Kral?)"
+    },
+    {
+      "st": 4,
+      "datum": "14. februar 1844",
+      "kraja": "Dobršt? [~] 34 × St[of]rovig? [~] 14",
+      "zenin": "Mathias Malejsigh? [~] ½ Griblani? Dsja (17 let)",
+      "nevesta": "Maria Krag[s]ovigh? [~] ½ Griblani? Le plum? (18 let)",
+      "opomba": "★ Dobršt? = novo naselje (št. 4, 6, 7, 8 istega dne); ★ Krag[s]ovigh? = PETA različica klana Krajing/Krafing/Kranovig/Granovige (s28 ×4, s31 Granovige) — konsolidacija"
+    },
+    {
+      "st": 5,
+      "datum": "14. februar 1844",
+      "kraja": "Podbrd? [~] 12 × Zafajzigh? [~] 9",
+      "zenin": "Marcus Vakiligh? [~] ½ Griblani? Dsja (26 let)",
+      "nevesta": "Maria Drunigh? [~] ½ Griblani? [~] (19 let)",
+      "opomba": "★ Podbrd? 12 (s27: Podbrd? 41; s28: Podbrd≈Podbravi?) — konsolidacija; ★ Zafajzigh? 9 = s30 priimek drugič (zdaj naselje?)"
+    },
+    {
+      "st": 6,
+      "datum": "14. februar 1844",
+      "kraja": "Dobršt? [~] 20 × Krop[s]igh? [~] 3",
+      "zenin": "Mathias Mur [~] ½ Griblani? Dsja (22 let)",
+      "nevesta": "Anna Tomig? [~] ½ Griblani? Le plum? (19 let)",
+      "opomba": "★★ Mur TRETJIČ (s32 št. 11, s33 št. 16, s34 št. 6) in Tomi? PETIČ (s32 ×3, s33, s34) — dve najpbogatejši rodbini na isti dan; ★ Dobršt? 20"
+    },
+    {
+      "st": 7,
+      "datum": "14. februar 1844",
+      "kraja": "Dobršt? [~] 16 × Gruble 8",
+      "zenin": "Peter Klopoy? [~] ½ Griblani (21 let)",
+      "nevesta": "Drot[h]ea Jakop[s]igh? [~] ½ Griblani? Le plum? (18 let)",
+      "opomba": "★★ Klopoy? TRETJIČ (s27, s31, s34); ★ Gruble 8 = s31 št. 5 drugič; ★ Jakopsigh? drugič v skenu (št. 1) — ista rodbina, isti dan? X-OPEN"
+    },
+    {
+      "st": 8,
+      "datum": "14. februar 1844",
+      "kraja": "Dobršt? [~] 22 × Gruble [4]5? [~]",
+      "zenin": "Georg Kral? [~] ½ Griblani? Dsja (25 let)",
+      "nevesta": "Maria Stranigh? [~] ½ Griblani? (22 let)",
+      "opomba": "★★ Kral? ČETRTIČ+ in DRUGIČ ISTEGA DNE (št. 3 nevesta Annamarija Kral? +št. 8 ženin Georg Kral? — brata? X-OPEN); ★ Gruble [4]5? = pilotni kandidat 45; ★ Dobršt? 22 — štiri hiše istega naselja na isti dan (16, 20, 22 + 34)"
+    }
+  ],
+  "GRIBLJE_NOVO_s34": [
+    "hišne št. s34 (berljivo): 22 (Gornji?/Gajersht?), [4]5/48 (Gruble), 6, 75 (Gruble), 22 (Staf[s]igh?), 4 (Otok), 23 (Otok), 17 (Gruble), 34 (Dobršt?), 14 (St[of]rovig?), 12 (Podbrd?), 9 (Zafajzigh?), 20 (Dobršt?), 3 (Krop[s]igh?), 16 (Dobršt?), 8 (Gruble), 22 (Dobršt?), [4]5? (Gruble)",
+    "★★ Gruble 75 (št. 1) = NOVA NAJVIŠJA hišna št. v seriji (75 > 74 iz s26; nato 63 iz s29) — ★ pilotni 74 (Pezdirc/»Grizin« Katarina?) ni več rekord",
+    "★★ Kral? ČETRTIČ+ (s30, s31, s34 ×2 isti dan) — druga najbogatejša rodbina po Klebucharju; Klopoy? TRETJIČ; Mur TRETJIČ; Tomi? PETIČ",
+    "★★ Dobršt? = štiri hiše na isti dan (14. 2. 1844: 16, 20, 22, 34) — novo naselje, morda ista kmetija/vas; konsolidacija z Draffigh?/Draigh? [~]",
+    "★ Otok: 4, 6, 23 (s33–s34) — naselje se konsolidira; Zafajzigh? 9 (s30 priimek); Podbrd? 12 (s27 41, s28); Staf[s]igh? 22 (s28 priimek)",
+    "★ Krag[s]ovigh? = PETA različica klana Krajing/Krafing/Kranovig/Granovige — konsolidacija enotnega naselja",
+    "★ Jakopsigh? ×2 v istem skenu (št. 1 ženin, št. 7 nevesta) — ista rodbina, isti dan? X-OPEN",
+    "novi priimki: Zaleshnik?, Shlihnigh?, Dregsih?, Pantovigh?, Dalgigh?, Derks?, Malejsigh?, Drunigh?, Stranigh?",
+    "batch-i: 22. 11. 1843 ×2; 14. 2. 1844 ×5 — ponavljajoči se vzorec snopov (s32 ×10, s33?, s34 ×5)"
+  ],
+  "X_OPEN_s34": [
+    "★ Gruble [4]5 vs 48 (št. 23, 8) — 45 = pilotni kandidat, 48 = s30/s33; ločiti",
+    "★★ Gruble 75 = nova najvišja hišna št. (nad 74) — preveriti s pilotom (74 = Pezdirc/»Grizin« Katarina?)",
+    "★ Kral? ×2 isti dan (Annamarija 27 + Georg 25) — brata/sestreči par? X-OPEN",
+    "★ Jakopsigh? ×2 isti sken (ženin + nevesta) — sorodstvo? X-OPEN",
+    "★ Dobršt? = Draffigh?/Draigh? (s28/s31)? — konsolidacija [~]",
+    "★ Gornji?/Gajersht? (št. 23) — novo naselje, X-OPEN",
+    "★ letnica se na strani spremeni (1843 → 1844) — margini 23, 1–2 = 1843; 3–8 = 1844",
+    "folio-premik: 63/64? — nadaljuje"
+  ],
+  "SHTETEVJE": "9 vrstic (oktober 1843–februar 1844); skupaj s pilotom, s25–s33: 97/120 vrstic serije P267",
+  "SKLEP": "recept potrjen desetič. Nadaljevanje: s35–s37 (3 skeni, ~23 vrstice do konca 120)."
+}
