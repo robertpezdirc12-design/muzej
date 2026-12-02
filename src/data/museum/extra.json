@@ -4074,10 +4074,18 @@
       {
         "year": "1941–1945",
         "stage": "pričevanje",
-        "description": "Otroštvo v vojni — v njegovih spominih: »Ko sem obiskoval prvi razred, so šolsko poslopje zasedli Italijani, zato so pouk preselili v gasilski dom. Pouk je potekal v slovenščini.« Po vojni je šolanje nadaljeval v oddaljenem Črnomlju — gimnazija in internat.",
+        "description": "Otroštvo v vojni — v njegovih spominih: »Ko sem obiskoval prvi razred, so šolsko poslopje zasedli Italijani, zato so pouk preselili v gasilski dom. Pouk je potekal v slovenščini. Kot otrok sem vsak dan hodil mimo oboroženih stražarjev in sem se jim moral tudi prikloniti.« Po vojni je šolanje nadaljeval v desetkilometrnem Črnomlju — gimnazija in internat; peš ob koncih tedna, »takrat smo bili pogosto lačni«.",
         "evidence": "dokumentirano",
         "sourceUrl": "https://dolenjskilist.svet24.si/novice/spominska-plosca-griblje-doktor-franc-brinc-1894366",
         "sourceName": "Dolenjski list (Svet24): Griblje slavile 91 let dobrotnika dr. Brinca — spominska plošča na PŠ Griblje (april 2026; neposredni citat spominov)"
+      },
+      {
+        "year": "1953",
+        "stage": "pričevanje",
+        "description": "Športni vrh iz vojnega hoje peš: spomladi 1953 je v krosu kot gimnazijec zmagal na prvenstvu Slovenije in nato še na prvenstvu Jugoslavije; postal je tudi prvak JLA. Najljubše priznanje ima od Mednarodnega olimpijskega komiteja. Z ženo Marijo (skupaj že 65 let) je prehodil evropski pešpoti E6 in E7, pot Ljubljana–Reka in vse slovenske planinske transverzale; spominska soba v gasilskem domu hrani diplose, fotografije in priznanja.",
+        "evidence": "dokumentirano",
+        "sourceUrl": "https://dolenjskilist.svet24.si/novice/spominska-plosca-griblje-doktor-franc-brinc-1894366",
+        "sourceName": "Dolenjski list (Svet24): Griblje slavile 91 let dobrotnika dr. Brinca — spominska plošča na PŠ Griblje (Milan Glavonjić, 22. 4. 2026; celoten članek)"
       },
       {
         "year": "20. stoletje",
@@ -4102,6 +4110,14 @@
         "evidence": "dokumentirano",
         "sourceUrl": "https://www.radio-odeon.com/novice/krajevna-skupnost-griblje-je-praznovala/",
         "sourceName": "Radio Odeon — Krajevna skupnost Griblje je praznovala (17. september 2024)"
+      },
+      {
+        "year": "april 2026",
+        "stage": "pričevanje",
+        "description": "Ob 91. rojstnem dnevu in odkritju plošče članek Dolenjskega lista razčleni skupaj več kot 200.000 € darov: v zadnjih šestih letih 30.000 € šoli, enak znesek športnemu društvu, 35.000 € PGD Griblje in največji delež — 100.000 € KS Griblje (predsednica KS Romana Husič: od javne razsvetljave in obnove cest do prenove gasilskega doma); že leta 1998 je elektrificiral cerkvene zvone (takrat v tolarjih), sodeloval je tudi pri obnovi cerkvene strehe. Slovesnost so pozdravili vodja šole Marjetka Žunič, ravnatelj OŠ Loka Boštjan Papež in župan Andrej Kavšek; uspehe pripisuje trdemu delu, učenju in življenjski disciplini.",
+        "evidence": "dokumentirano",
+        "sourceUrl": "https://dolenjskilist.svet24.si/novice/spominska-plosca-griblje-doktor-franc-brinc-1894366",
+        "sourceName": "Dolenjski list (Svet24): Griblje slavile 91 let dobrotnika dr. Brinca — spominska plošča na PŠ Griblje (Milan Glavonjić, 22. 4. 2026; celoten članek)"
       },
       {
         "year": "10. april → junij 2026",
@@ -4182,7 +4198,7 @@
       {
         "year": "1864 → 1867",
         "stage": "življenje",
-        "description": "Od 2. novembra 1864 — z devetimi leti — eno uro hoda v šolo v Podzemelj, kjer je bila leta 1857 ustanovljena ljudska šola; z dvanajstimi leti jo konča (1867) in pomaga doma: ovce v breg Kolpe, govedo v brezje, Šutinko pri Goranji lokvi.",
+        "description": "Od 2. novembra 1864 — z devetimi leti — eno uro hoda v šolo v Podzemelj, kjer je bila leta 1857 ustanovljena ljudska šola; v 1. in 2. razredu ji je poučeval Ivan Barle (1841–1930, oče Jankovega in Konradovega — v Podzemlju sta dvakrat učiteljevala; prva služba je torej segala v ta čas), v 3. letniku Luka Kožuh. Z dvanajstimi leti jo konča (1867) in pomaga doma: ovce v breg Kolpe, govedo v brezje, Šutinko pri Goranji lokvi.",
         "evidence": "dokumentirano",
         "sourceUrl": "https://www.etno-muzej.si/files/etnolog/pdf/etnolog_10_11_1937_1939_sopek.pdf",
         "sourceName": "Etnolog 10/11 (1937/1939): Šopek poljskih cvetlic iz Gribelj v Beli krajini — uvod, biografija zapisovalke in izročilo (PDF, Slovenski etnografski muzej)"
