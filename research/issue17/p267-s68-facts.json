@@ -1,0 +1,64 @@
+{
+  "faza": "P301",
+  "opseg": "s68 — 6 vrstic (št. 12–17; februar–junij 1858)",
+  "metoda": "grobo branje iz izrezov p267-work/s68_L_r*.jpg + dates; desna stran ni brana 1:1 — vse z [~]",
+  "datum": "2. 12. 2026",
+  "vir": "Matricula Online 01738, Podzemelj, Poročna knjiga 1828–1873; sken s68 (0068); CI fetch-matricula run 46994888935",
+  "leto": "1858 (februar–junij)",
+  "folio": "margini niso berljivi v izrezih [~]",
+  "x_open": [
+    "št. 12 kraj »Civil?« s podnapisoma »Pfar/Möttling« [~] — morda opomba o civilni pristojnosti, ne kraj",
+    "št. 16: datum ni berljiv (med 3. majem in 16. junijem) [~]",
+    "kraj št. 15 »Kome…?« [~]"
+  ],
+  "VPISI_s68": [
+    {
+      "st": 12,
+      "datum": "10. februar 1858",
+      "kraja": "Civil? 3 [~] (ženin; podnapisa »Pfar«/»Möttling« [~]) / [~] (nevesta)",
+      "zenin": "Gre… Ples…? [~] (½ Güblen [~])",
+      "nevesta": "… [~]",
+      "opomba": "★ ★ MNOŽIČNI DAN 10. 2. 1858 zdaj ×8 (s66 ×2 + s67 ×5 + tu) — največji v seriji s50+"
+    },
+    {
+      "st": 13,
+      "datum": "10. februar 1858",
+      "kraja": "Rosalnice 4 (ženin; podnapis »Pfar Möttling« [~]) / [~] (nevesta)",
+      "zenin": "Gre… Nom…? [~] (½ Güblen [~])",
+      "nevesta": "… [~]",
+      "opomba": "★ Rosalnice — kraj znan (občina Metlika); ★ množični dan ×9 skupaj"
+    },
+    {
+      "st": 14,
+      "datum": "14. februar 1858",
+      "kraja": "Gradac 25 (ženin) / [~] (nevesta)",
+      "zenin": "Pr… Slov…? [~]",
+      "nevesta": "… [~]",
+      "opomba": "★ Gradac 25"
+    },
+    {
+      "st": 15,
+      "datum": "3. maj 1858",
+      "kraja": "Kome…? 10 [~] (ženin) / [~] (nevesta)",
+      "zenin": "Mar… Be…? [~] (½ Güblen [~])",
+      "nevesta": "… [~]",
+      "opomba": "★ kraj [~]"
+    },
+    {
+      "st": 16,
+      "datum": "[maj/junij 1858 ~]",
+      "kraja": "[~] (ženin) / [~] (nevesta)",
+      "zenin": "… [~]",
+      "nevesta": "… [~]",
+      "opomba": "★ vrstica med št. 15 in 17 je v dates izrezu skoraj neberljiva — vse [~]"
+    },
+    {
+      "st": 17,
+      "datum": "16. junij 1858",
+      "kraja": "Krasine 12 (ženin) / [~] (nevesta)",
+      "zenin": "Nik… Har…? [~] (½ Güblen [~])",
+      "nevesta": "… [~]",
+      "opomba": "★ Krasinec 12 (oblika Krasine)"
+    }
+  ]
+}

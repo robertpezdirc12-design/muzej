@@ -1,0 +1,55 @@
+{
+  "faza": "P299",
+  "opseg": "s66 — 5 vrstic (št. 2–6; jänner–februar 1858)",
+  "metoda": "grobo branje iz izrezov p267-work/s66_L_r*.jpg + dates; desna stran ni brana 1:1 — vse z [~]",
+  "datum": "2. 12. 2026",
+  "vir": "Matricula Online 01738, Podzemelj, Poročna knjiga 1828–1873; sken s66 (0066); CI fetch-matricula run 46994888935",
+  "leto": "1858 (jänner–februar)",
+  "folio": "margini niso berljivi v izrezih [~]",
+  "x_open": [
+    "kraj št. 4 »Germ« [~] — možno Grm (pri Podzemlju)",
+    "vsaka imena so groba branja [~]"
+  ],
+  "VPISI_s66": [
+    {
+      "st": 2,
+      "datum": "18. jänner 1858",
+      "kraja": "Gradac 29 (ženin) / [~] (nevesta)",
+      "zenin": "Mar… Dol…? [~]",
+      "nevesta": "… [~]",
+      "opomba": "★ Gradac 29; isti dan kot s65 št. 1 (18. 1. ×2 čez strani)"
+    },
+    {
+      "st": 3,
+      "datum": "24. jänner 1858",
+      "kraja": "Primostek 17 (ženin) / Kras…? [~] (nevesta)",
+      "zenin": "Tomo … [~], 24 let",
+      "nevesta": "… Vesdire? [~] (½ Güblen [~]), 27 let",
+      "opomba": "★ ★ Primostek zapisan »Prime-stok« (deljeno) — ista tehnika kot Prilosje; hišna 17"
+    },
+    {
+      "st": 4,
+      "datum": "februar 1858",
+      "kraja": "Germ? 27 [~] (ženin) / [~] (nevesta)",
+      "zenin": "Gr… Star…? [~] (½ Güblen [~])",
+      "nevesta": "… [~]",
+      "opomba": "★ kraj »Germ« [~] — kandidat Grm pri Podzemlju"
+    },
+    {
+      "st": 5,
+      "datum": "10. februar 1858",
+      "kraja": "Otok 18 (ženin) / Boršt 19 (nevesta)",
+      "zenin": "Paul? Engel? [~] (½ Güblen [~]), 22 let",
+      "nevesta": "Maria Rozman? [~] (½ Güblen [~]), 23 let",
+      "opomba": "★ Otok 18 × Boršt 19; ★ množični dan 10. 2. (št. 5–6)"
+    },
+    {
+      "st": 6,
+      "datum": "10. februar 1858",
+      "kraja": "Krasine 14 (ženin) / [~] (nevesta)",
+      "zenin": "Miha… Gal…? [~] (½ Güblen [~])",
+      "nevesta": "… [~]",
+      "opomba": "★ Krasinec (oblika Krasine) 14 — nova hišna za Krasinec; ★ množični dan 10. 2. ×2"
+    }
+  ]
+}

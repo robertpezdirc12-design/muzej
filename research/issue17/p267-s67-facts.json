@@ -1,0 +1,55 @@
+{
+  "faza": "P300",
+  "opseg": "s67 — 5 vrstic (št. 7–11; vse 10. februar 1858)",
+  "metoda": "grobo branje iz izrezov p267-work/s67_L_r*.jpg + dates; desna stran ni brana 1:1 — vse z [~]",
+  "datum": "2. 12. 2026",
+  "vir": "Matricula Online 01738, Podzemelj, Poročna knjiga 1828–1873; sken s67 (0067); CI fetch-matricula run 46994888935",
+  "leto": "1858 (februar)",
+  "folio": "margini niso berljivi v izrezih [~]",
+  "x_open": [
+    "št. 11: branje Otok 18 × Drasice? 30 (podnapis Möttling) [~]",
+    "imena so groba branja [~]"
+  ],
+  "VPISI_s67": [
+    {
+      "st": 7,
+      "datum": "10. februar 1858",
+      "kraja": "Grüblen 37 (ženin) / [~] (nevesta)",
+      "zenin": "… [~] (½ Güblen [~])",
+      "nevesta": "… [~]",
+      "opomba": "★ ★ MNOŽIČNI DAN 10. 2. 1858 se nadaljuje s s66 (št. 5–6) — skupaj ×7"
+    },
+    {
+      "st": 8,
+      "datum": "10. februar 1858",
+      "kraja": "Grüblen 35 (ženin) / [~] (nevesta)",
+      "zenin": "Mar… Doh…? [~] (½ Güblen [~])",
+      "nevesta": "… [~]",
+      "opomba": "★ množični dan ×2 na skenu"
+    },
+    {
+      "st": 9,
+      "datum": "10. februar 1858",
+      "kraja": "Prilosje 25 (ženin) / [~] (nevesta)",
+      "zenin": "Gre… Klep…? [~] (½ Güblen [~])",
+      "nevesta": "… [~]",
+      "opomba": "★ ★ Prilosje 25 — Priložje zdaj tudi v 1858 (hišna 25 [~], prim. Del A popravek P281); ★ množični dan ×3"
+    },
+    {
+      "st": 10,
+      "datum": "10. februar 1858",
+      "kraja": "Lemes? 14 [~] (ženin) / [~] (nevesta)",
+      "zenin": "Mar… Bah…? [~] (½ Güblen [~])",
+      "nevesta": "… [~]",
+      "opomba": "★ kraj »Lemes?« [~] (prim. Lemes? s65 št. 20); ★ množični dan ×4"
+    },
+    {
+      "st": 11,
+      "datum": "10. februar 1858",
+      "kraja": "Otok 18 (ženin) / Drasice? 30 [~] (nevesta; podnapis »Möttling« [~])",
+      "zenin": "… Engel? [~] (½ Güblen [~])",
+      "nevesta": "… [~] (½ Güblen [~])",
+      "opomba": "★ množični dan 10. 2. 1858 ×5 na skenu (skupaj s s66 ×7); ★ Otok 18 drugič zapored (s66 št. 5)"
+    }
+  ]
+}

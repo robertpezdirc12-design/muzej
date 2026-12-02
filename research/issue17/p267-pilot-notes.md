@@ -592,3 +592,11 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 - **5 vrstic (maj–september 1857 + 18. jänner 1858)**; stran delno prazna (manj porok v drugi polovici 1857). ★ ★ **NOVO LETO 1858** — zaporedje s50+ zdaj obsega 1851–1858.
 - Kraji: Grüblen 32, Otok 4, Cerkovice 22 [~] (prim. Cerkovse? s64 — verjetno isto), Gradac 49 in Gradac 14.
 - Serija s62+: 28 vrstic. Nadaljevanje: s66 (1858).
+
+## Nadaljevanje 56: s66–s68 (2. 12. 2026) — facts v `p267-s66…s68-facts.json`
+
+- **s66: 5 vrstic (št. 2–6, jänner–februar 1858)** — Primostek 17 (zapisan »Prime-stok«), Otok 18 × Boršt 19, Krasine 14.
+- **s67: 5 vrstic (št. 7–11, vse 10. februar 1858)** — Grüblen 37/35, **Prilosje 25** (Priložje tudi v 1858), Lemes? 14, Otok 18.
+- **s68: 6 vrstic (št. 12–17, februar–junij 1858)** — Rosalnice 4, Gradac 25, Krasine 12.
+- ★ ★ ★ **MNOŽIČNI DAN 10. 2. 1858 = ×9 čez tri strani** (s66 št. 5–6 + s67 št. 7–11 + s68 št. 12–13) — največji posamezni dan serije s50+ doslej.
+- Serija s62+: 44 vrstic (1856–1858). Nadaljevanje: s69.
