@@ -80,3 +80,14 @@
 - Hišne št. s31: 8, 8, 28, 1, 28, 29, 26, 41, 21, 9, 24, 14, 6, 35; nove rodbine Mičič, Kropajzigh?, Koral?, Merz?, Tomek?.
 - Naselja konsolidirajo: Dobrau? (18/24/32), Primojost? (1/3/13/14), Granovige (6/14/18/21), Semel (26/28), Draffigh? (9/14/28), Dragoffe (3/5/8).
 - X-OPEN: moško naselje št. 7 (večplastno); »Štvaria? Stara Matingg«; Gruble 8 vs Dragoffe 8; folio-premik (57/58?).
+
+## Nadaljevanje 8: s32 (2. 12. 2026) — facts v `p267-s32-facts.json`
+
+- **10 vrstic (februar 1843, margini 3–12; datumi 16./18. 2. [~])** → skupaj **78/120**.
+- ★ **SKUPINA 10 porok v februarju 1843** — največja gostota v seriji (vzrok neznan, X-OPEN).
+- ★ **Izmenjalna dvojna poroka:** Tomiz? × Bradaritsch? (št. 3 + 4, ista skupina dni, izmenjava nevest) — redko sociološko dejstvo.
+- ★ **Gruble 42 potrjen** (s27-X-OPEN »Pezdirc? 42 vs 52«: obe hiši obstajata); Feddich? (George + Johann) brata?; Mur × Mur (št. 11, isto ime obeh stranki — sorodstvo?); Tomiz? ×3 v skupini.
+- ★ Primošt?/Primojost? = naselje z največ hišnimi števili v seriji (6, 8, 8, 17, 18, 20, 25, 27, 28, 31).
+- Nova naselja: Podvrh?, Boršt?, Rafalajg?/Vestaloyg? »St. Matingg« (ponavljajoče ime s30/s31/s32), Zarkofje?; Gradac 8 (s30: Gradac 22).
+- Desni stolpec (Urkunden): razglasi ~22./23. 1. in 14. 2. 1843 — poroke ~4 tedne pozneje; duhovniška podpis »Jos. Mal...?« X-OPEN.
+- X-OPEN: Mur × Mur (dispensa?); »St. Matingg« identiteta; Primošt? = Primojost?; vzrok gostote 10 porok; folio-premik (59/60?).
