@@ -1,0 +1,88 @@
+{
+  "faza": "P271 — serija s38–s49 (CI fetch-matricula; sken s44 = sedmi sken serije)",
+  "opseg": "s44 — 8 vrstic (št. 1–8); margini 83/84; letnici 1848 (R1–R3: 5., 8., 13.) in 1849 (R4–R8: 4.×5); meseci: März [~] (R1), October (R2), November (R3), Februar [~]/Januar [~] (R4–R8)",
+  "metoda": "AGENT-VIZIJA (Read-tool: s44.jpg celotni sken + 3× cropi z_dates_a/z_dates_b (datum+Wohnort+hišne za vse vrstice) + 8× z_m1 + dates_top/dates_bot 1:1; desna stran grobo, vse z [~])",
+  "datum": "2026-12-02",
+  "vir": "Matricula Online 01738, Podzemelj, Poročna knjiga 1828–1873; sken s44 (levo = Brautgam, desno = Eltern/Beystände/Urkunden/Unterschrift)",
+  "leto": "1848 (celica »18|48«; R1–R3: 5. März [~] → 8. October → 13. November) in 1849 (celica »18|49.«; R4–R8: 4.×5 — mesec »Februar [~]/Januar [~]« F/J negotov); KRIZNI PREGLED s43: kronologija se zapre SAMO, če so s43 R4–R8 = »16./25. Februari 1848« (potem s44 R1 = 5. marec 1848 ✓); branje »Avgušt 1848« bi zahtevalo s44 R1 = 1849 (proti celici »1848«) → degradirano; preskok april–september 1848 brez zapisov [~] in december+januar 1848/49 [~]",
+  "folio": "margini berljivo: leva 83, desna 84 — Δ=2 potrjen (s43 = 81/82); glava »Trauungs= / Buch«",
+  "x_open": [
+    "»Boginja 13 [~]« (R4 ženin) — NOVO X-OPEN naselje (edina pojavitve doslej); pod zapisom »va j [~]« [~]",
+    "»Dobrna? 11/28/18 [~]« (R5 ženin 11, R5 nevesta 28, R6 nevesta 18) — tri pojavitve; primerjava z Dobršt/Dobrau/Dobrn skupino (katalog: 2, 3, 8, 9, 11, 12, 16, 17, 18, 19, 20, 22, 24, 28, 32, 34, 77) — isto ime ali novo naselje? [~]",
+    "»Gmajno 26/30 [~]« (R6, R7 ženin) — novo naselje ali isto kot s42 R5 »Gmaj?«/»Gmajno?« [~]; hišni 26/30 nova",
+    "»Pod?menj?/Podzemelj? 12/10 [~]« (R1, R2 ženin) — če Podzemelj = središče župnije, prva pojava v seriji [~]; hišni 12/10",
+    "»Obl? 14 [~]« (R8 nevesta) — ČETRTA potrditev Obl?/Otbl? (s41: 18/16/16?; s42 R1: 16; tukaj 14) — X-OPEN naselje z naraščajočo hišno številko",
+    "»Pristaj? 33/23 [~]« (R7 nevesta 33, R8 ženin 23) — NOVA hišna za Pristajo (katalog: 3, 22, 42, 28)",
+    "»Grubli?/Gr[m]bl? 23 [~]« (R3 ženin) — NOV hišni za Grubli skupino (katalog: 64, 13?, 44, 36, 12?, 22?)",
+    "Množični dan: 4. ×5 (R4–R8, februar/januar 1849 [~]) — tretji množični dan v seriji po s37 (×7) in s43 (16. ×5)",
+    "Mesec R4–R8 »Februar [~]/Januar [~]« — F/J negotovost (kot s42 R6–R8, s43 R1–R2)",
+    "s43↔s44 kronologija: odprta, dokler s43 R4–R8 mesec ni razrešen (glej s43 facts) [~]",
+    "desna stran (starši/Urkunden) ni brana 1:1 — grobo, vse z [~]"
+  ],
+  "VPISI_s44": [
+    {
+      "st": 1,
+      "datum": "5. [marec?] 1848 [~ mesec]",
+      "kraja": "Pod?menj?/Podzemelj? 12 [~] (ženin) / Grubli 23? [~] (nevesta)",
+      "zenin": "[Ml?nar? ~] [~], 45 let [~]",
+      "nevesta": "Marija? Šib?/Šibej? [~], 29 let [~]",
+      "opomba": "★ »März [~]« (8× z_m1: 4 glifi z umlautom; alternativa »Mai [~]«); ★ »Pod?menj?« = morebitno Podzemelj (središče župnije) — prva pojava; ★ 45 let = drug najstarejši ženin po s42 R1 (53)"
+    },
+    {
+      "st": 2,
+      "datum": "8. oktober 1848",
+      "kraja": "Pod?menj? 10 [~] (ženin) / Gmajno? 22 [~] (nevesta)",
+      "zenin": "Jožef? Per?har?/Pr?har? [~] (½ gub?len), 39 let [~]",
+      "nevesta": "[~], 24 let [~]",
+      "opomba": "★ ista lokacija kot R1 (hišni 12 → 10); ★ preskok marec→oktober (april–september 1848 brez zapisov [~])"
+    },
+    {
+      "st": 3,
+      "datum": "13. november 1848",
+      "kraja": "Grubli?/Gr[m]bl? 23 [~] (ženin) / Grubli 20 [~] (nevesta)",
+      "zenin": "Jožef? Gr?nar?/Gir?nj? [~] (½ gub?len), 24 let [~]",
+      "nevesta": "Ana? Per?har? [~], 20 let [~]",
+      "opomba": "★ Grubli 23 = NOV hišni za skupino; ★ »Per?har?« ponovitev (R2 ženin?); ★ november = drugi november v seriji (s42 R5)"
+    },
+    {
+      "st": 4,
+      "datum": "4. [februar?/januar?] 1849 (množični dan ×5) [~ mesec]",
+      "kraja": "Boginja 13 [~] (ženin) / Gmajno? 22 [~] (nevesta)",
+      "zenin": "Jožef? Ob?mnj?/Obornik? [~] (½ gub?len), 42 let [~]",
+      "nevesta": "Marija? Ren?/Renc? [~], 40 let [~]",
+      "opomba": "★ »Boginja« = NOVO X-OPEN naselje (edina pojava); ★ novo leto 1849 v registerskem smislu (december+januar preskočena [~]); ★ podnaslov »va j [~]« [~]"
+    },
+    {
+      "st": 5,
+      "datum": "4. [~] 1849 (množični dan ×5)",
+      "kraja": "Dobrna? 11 [~] (ženin) / Dobrna? 28 [~] (nevesta)",
+      "zenin": "Jožef? Mr?/P? [~] (½ gub?len), 19 let [~]",
+      "nevesta": "Marija? Šibej? [~] (½ gublen?kht?lon), 19 let [~]",
+      "opomba": "★ »Dobrna« ×2 v isti vrstici (ženin 11, nevesta 28) — poroka znotraj naselja?; ★ 19 let = najmlajši par v vrstici [~]"
+    },
+    {
+      "st": 6,
+      "datum": "4. [~] 1849 (množični dan ×5)",
+      "kraja": "Gmajno 26 [~] (ženin) / Dobrna? 18 [~] (nevesta)",
+      "zenin": "[Ml?nar?] L?h?ler? [~] (½ gub?len), 21 let [~]",
+      "nevesta": "Ana? Lamb?rg? [~] (½ gublen?kht?lon), 21 let [~]",
+      "opomba": "★ »Ml?nar?« (mizar?) kot priimek? [~]; ★ »Dobrna 18« = tretja pojava »Dobrna« [~]"
+    },
+    {
+      "st": 7,
+      "datum": "4. [~] 1849 (množični dan ×5)",
+      "kraja": "Gmajno 30 [~] (ženin) / Pristaj? 33 [~] (nevesta)",
+      "zenin": "[Ml?nar?] [~] (½ gub?len), 21 let [~]",
+      "nevesta": "Marija? Pavin? [~] (½ gublen?kht?lon), 20 let [~]",
+      "opomba": "★ Pristaj? 33 = NOV hišni (katalog: 3, 22, 42, 28); ★ Gmajno 30 = druga hiša istega naselja (R6: 26) [~]"
+    },
+    {
+      "st": 8,
+      "datum": "4. [~] 1849 (množični dan ×5)",
+      "kraja": "Pristaj? 23 [~] (ženin) / Obl? 14 [~] (nevesta)",
+      "zenin": "Jožef? Pri?ger? [~] (½ gublen?kht?lon), 21 let [~]",
+      "nevesta": "Marija? F?n?j? [~] (½ gublen?kht?lon), 20 let [~]",
+      "opomba": "★ Obl? 14 = ČETRTA potrditev Obl?/Otbl? X-OPEN (s41: 18/16/16?; s42: 16); ★ zapira stran 83/84 — naslednja stran (s45) nadaljuje februar/januar 1849 [~]"
+    }
+  ]
+}

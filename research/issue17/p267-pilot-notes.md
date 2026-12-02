@@ -213,3 +213,15 @@
 - ★ Onomastika: **»Viznin?«** (R1 — s41 R1/R4/R9 ponovitev), **»Bizunj?«** (R2+R3 — ista družina?), **»Barbara?«** (R8 — novo žensko ime).
 - Metoda: 4× parni cropi + 8× mesecni cropi + križni pregled s44 (dates_top + 8× z_m1).
 - Desna stran ni brana 1:1 — grobo, vse z [~].
+
+## Nadaljevanje 20: s44 (2. 12. 2026) — facts v `p267-s44-facts.json`
+
+- **8 vrstic (5./8./13. 1848 + 4.×5 1849)**; margini **83/84** (Δ=2 potrjen); letnici »18|48« in »18|49.«; meseci »März [~]« (8×: 4 glifi z umlautom), »October«, »November«, »Februar [~]/Januar [~]« (F/J negotovo).
+- ★ **Kronologija s43↔s44**: zapre se SAMO, če so s43 R4–R8 = »16./25. **februari** 1848« (potem s44 R1 = 5. marec 1848 ✓); »Avgušt 1848« degradirana (zahtevala bi s44 R1 = 1849, proti celici »1848«) — končni dokon 1:1 pass ostane odprt.
+- ★ **Množični dan 4. ×5 (R4–R8)** — tretji v seriji (s37 ×7; s43 16. ×5).
+- ★ Nove X-OPEN lokacije: **»Boginja 13«** (R4, edina pojava), **»Dobrna? 11/28/18«** (R5–R6, tri pojavitve — isto kot Dobršt/Dobrau?), **»Gmajno 26/30«** (R6–R7), **»Pod?menj?/Podzemelj? 12/10«** (R1–R2, prva pojava središča župnije?).
+- ★ **Obl? 14** (R8 nevesta) = ČETRTA potrditev Obl?/Otbl? X-OPEN (s41: 18/16/16?; s42: 16).
+- ★ Nove hišne: **Pristaj? 33/23** (katalog: 3, 22, 42, 28), **Grubli? 23** (katalog: 64, 13?, 44, 36, 12?, 22?).
+- ★ Onomastika: »Per?har?« (R2/R3 ponovitev), »Ml?nar?« (mizar? kot priimek? R1/R6/R7), »Šibej?« (R1/R5 — s39/s42 ponovitev).
+- Metoda: 3× cropi datum+Wohnort+hišne za vse vrstice (z_dates_a/b) — hitrejši pregled kot parni 4×; uporabljati naprej za datumske stolpce.
+- Desna stran ni brana 1:1 — grobo, vse z [~].
