@@ -586,3 +586,9 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 - **s63: 7 vrstic (št. 4–10, februar 1857)** — veriga iz s62 se nadaljuje brez vrzeli. ★ ★ **MNOŽIČNI DAN 11. 2. 1857 ×4** (št. 5–8); Krasinec v treh oblikah na enem skenu: »Krasinz« 37/38/2, »Krasine« 7, polno »**Krasinec**« 6 (št. 7) — pisarjeva polna oblika dokončno potrjuje P282. Par Krasinz 37 × Krasinz 38 (zaporedni hišni, ženin 17 let).
 - **s64: 7 vrstic (št. 11–17, februar–maj 1857)** — množična dneva 18. 2. ×2 in 6. 5. ×2; novi kraji: Dobravce/Dobravice [~], Cerkovse? 1 (×2), Boršt 16; nevesta št. 13 starejša (49? [~]).
 - Skupaj serija s62+ zdaj: 23 vrstic (1856–1857). Nadaljevanje: s65 (št. 18+).
+
+## Nadaljevanje 55: s65 (2. 12. 2026) — facts v `p267-s65-facts.json`
+
+- **5 vrstic (maj–september 1857 + 18. jänner 1858)**; stran delno prazna (manj porok v drugi polovici 1857). ★ ★ **NOVO LETO 1858** — zaporedje s50+ zdaj obsega 1851–1858.
+- Kraji: Grüblen 32, Otok 4, Cerkovice 22 [~] (prim. Cerkovse? s64 — verjetno isto), Gradac 49 in Gradac 14.
+- Serija s62+: 28 vrstic. Nadaljevanje: s66 (1858).

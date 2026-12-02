@@ -1,0 +1,55 @@
+{
+  "faza": "P298",
+  "opseg": "s65 — 5 vrstic (št. 18–21 iz 1857 + št. 1 iz 1858; maj 1857–jänner 1858); več pasov strani je praznih",
+  "metoda": "grobo branje iz izrezov p267-work/s65_L_r*.jpg + dates; desna stran ni brana 1:1 — vse z [~]",
+  "datum": "2. 12. 2026",
+  "vir": "Matricula Online 01738, Podzemelj, Poročna knjiga 1828–1873; sken s65 (0065); CI fetch-matricula run 46994888935",
+  "leto": "1857 (maj–september) → 1858 (jänner)",
+  "folio": "margini niso berljivi v izrezih [~]",
+  "x_open": [
+    "zaporedna št. prve vrstice berljiva kot »13«/18 [~] — verjetno 18 (veriga iz s64)",
+    "kraja »Cerkovice« (št. 20) proti »Cerkovse?« (s64) — možno isto naselje [~]"
+  ],
+  "VPISI_s65": [
+    {
+      "st": 18,
+      "datum": "27. maj 1857",
+      "kraja": "Grüblen 32 (ženin) / [~] (nevesta)",
+      "zenin": "… [~]",
+      "nevesta": "… [~]",
+      "opomba": "★ Griblje 32; isti dan kot s64 št. 17 (27. 5. ×2 čez strani)"
+    },
+    {
+      "st": 19,
+      "datum": "8. junij 1857",
+      "kraja": "Otok 4 (ženin) / [~] (nevesta)",
+      "zenin": "Josef … [~] (½ Güblen [~])",
+      "nevesta": "… [~]",
+      "opomba": "★ Otok — kraj znan že iz Delov A/B"
+    },
+    {
+      "st": 20,
+      "datum": "5. avgust 1857",
+      "kraja": "Cerkovice 22 [~] (ženin) / Lemes? 24 [~] (nevesta)",
+      "zenin": "Anton Kohanič? [~] (½ Güblen [~]), 46 let",
+      "nevesta": "… Jaklič? [~] (½ Güblendorf? [~]), 26 let",
+      "opomba": "★ »Cerkovice« oblika [~] (prim. Cerkovse? s64)"
+    },
+    {
+      "st": 21,
+      "datum": "27. september 1857",
+      "kraja": "Gradac 49 (ženin) / [~] (nevesta)",
+      "zenin": "Josef Kre…? [~]",
+      "nevesta": "… [~]",
+      "opomba": "★ Gradac 49 — visoke hišne v Gradcu"
+    },
+    {
+      "st": 1,
+      "datum": "18. jänner 1858",
+      "kraja": "Gradac 14 (ženin) / [~] (nevesta)",
+      "zenin": "… [~] (½ Güblen [~])",
+      "nevesta": "… [~]",
+      "opomba": "★ ★ NOVO LETO 1858 (številčenje od 1) — serija s50+ zdaj pokriva 1851–1858 (8 koledarskih let)"
+    }
+  ]
+}
