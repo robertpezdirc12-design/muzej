@@ -114,3 +114,14 @@
 - ★ **Krag[s]ovigh? = PETA različica klana Krajing/Krafing/Kranovig/Granovige** — konsolidacija enotnega naselja.
 - batch-i: 22. 11. 1843 ×2; **14. 2. 1844 ×5** — ponavljajoči se vzorec snopov.
 - X-OPEN: Gruble [4]5 vs 48; Kral? ×2 isti dan; Jakopsigh? ×2 isti sken; Dobršt? = Draffigh?; Gornji?/Gajersht? novo; folio-premik (63/64?).
+
+## Nadaljevanje 11: s35 (2. 12. 2026) — facts v `p267-s35-facts.json`
+
+- **9 vrstic (11. + 14. februar 1844, margini 9–17)** → skupaj **106/120**.
+- ★★ **14. februar 1844 = 8 porok na isti dan — NOV REKORD GOSTOTE**.
+- ★★ **Krafing?/Krajing klan = 5 vrstic v enem skenu** (7, 40, 36, 13, 26 + Kranovig? 20) — največja naseljska grupa; konsolidacija ≥10 hišnih števil v eno naselje.
+- ★★ **Kral? ŠESTIČ+** (Barbara + Maria, obe isti dan); **Tomi? ŠESTIČ** + duhovnikov vpis »Tomi? … oder no Mur?« (oklevanje med priimkoma).
+- ★ Krapfal? = pilotni klan Krapf? drugič; **Krainbirh? ×2 isti dan** (oba Nicolaus 28 let — brata? X-OPEN); Starostnikh? ×2 isti dan; Baradartsch? = Bradaritsch? klan tretjič.
+- ★ Zafajz? konsolidira (4, 9, 29, 41); Semel (21, 23, 25, 26, 28); Gruble 50/51 (sosednji, novi) + 24; novo naselje Ober?/Oberdo.? [~].
+- ★ ženin 44 let (št. 9) — najstarejši moški v seriji.
+- X-OPEN: Krainbirh? ×2; Krafing? = Krajing?; Tomi/Mur zamešavka; Kral? ×2; Ober?/Oberdo.?; folio-premik (65/66?).
