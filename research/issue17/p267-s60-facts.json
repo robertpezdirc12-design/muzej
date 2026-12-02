@@ -1,0 +1,97 @@
+{
+  "faza": "P271 — serija s50–s61 (nova serija; CI fetch-matricula run 46967176625; sken s60 = enajsti sken nove serije)",
+  "opseg": "s60 — 9 vrstic (št. 1–9); margini 115/116; letnica 1855 (celica »1855«); meseci: Avgšt (R1), Oktober (R2–R3), November (R4–R6), Jänner [črtano/podčrtano] (R7–R9)",
+  "metoda": "AGENT-VIZIJA (Read-tool: s60.jpg celotni sken + 2× cropi z_dates_a/z_dates_b (datum+Wohnort+hišne+imena za vse vrstice) + dates_top 1:1; desna stran grobo, vse z [~])",
+  "datum": "2026-12-02",
+  "vir": "Matricula Online 01738, Podzemelj, Poročna knjiga 1828–1873; sken s60 (levo = Brautgam, desno = Eltern/Beystände/Urkunden/Unterschrift)",
+  "leto": "1855 (celica »1855«); ★ ★ R7: NOVO LETO — »Jänner« (črtano/podčrtano — AMBIGVALNO) + »1856? [~]« (glif dvoumen: 1836?/1856?) + »13./15.? [~]« — kontekstualno 1856 (po November 1855); R8–R9 = »23. Jänner 1856? [~]«; dnevi: 26. (R1), 21. (R2), 30 (R3), 11. (R4), 14. (R5), 23. (R6), 13./15.? (R7), 23.×2 (R8–R9); ★ meseci pokrivajo Avgust–Jänner (preskok Julij–December [~])",
+  "folio": "margini berljivo: leva 115, desna 116 — korak s59→s60 = 2 (113→115) SKLADEN; glava »Trauungs= / Buch«",
+  "x_open": [
+    "★★ ZALAR? EKSPLODIRA: s60 doda ≥2 (R3 ženin Jožef? Zalar?, R7 nevesta Marija? Zalar?; možno tudi R3 nevesta Marija? Zalar?) — SKUPAJ S s59 (×4) ≥6 POJAV = ZALAR? DRUŽINA/KMEČJA LOZa prevladuje; ★ ★ R3 možna ZAMENjava istega priimka (ženin Zalar? × nevesta Zalar?) — ODPR",
+    "★★ R7 NOVO LETO (AMBIGVALNO): »Jänner« (črtano/podčrtano?) + »1856? [~]« (glif 1836?/1856?) + »13./15.? [~]« — kontekstualno 1856 (po November 1855); R8–R9 = 23. Jänner 1856?; ★ ★ ODPR TO (glif + struktura)",
+    "★★ NOVA ONOMASTIKA: »Brust? [~]« (R1 Wohnort — možno motno branje Prstli?/pridetek); »Hance? [~]« (R5 ženin); »Horyak? [~]« (R8 ženin — madžarsko/hrvaški?) — vsi EDINI pojava — ODPR",
+    "★ Podnapisi: »Prist?n? [~]« (R2 — možna Pristaj?/Prstli? povezanost z X-OPEN); »Baig?n? [~]« (R4); »R. R. Zalar? [~]« (R3 — naslov/kratica?); »Pr?r?…? [~]« (R3); »Laif?kn? [~]« (R1)",
+    "★ ★ Loopf? 22 (R5 ženin) = Loopf?/Loonpf? SKUPINA (s49/s53/s55/s57) — nova hišna; ★ Mlchk? (R6 ženin) = Mlchk? SKUPINA (s53/s54/s57) — nova pojava; ★ Grun? Doly 33 (R9 nevesta) = »Doly« SKUPINA (s41–s58) — nova hišna",
+    "★ Prunfing? 13 (R1 nevesta) = POTRDITEV s51 + s59 R7 (TRETJA pojava hišne 13)",
+    "★ Prstli? ≥22 hišnih (s60: R2 39, R2 nevesta 3, R3 nevesta 4?, R8 6, R8 nevesta 3?); ★ Grubli ≥40 hišnih (s60: R4 28, R4 nevesta 4, R5 nevesta 46, R6 29, R6 nevesta 38, R9 34 — ≥6 NOHIH)",
+    "★ ★ R4 nevesta 49 > ženin 39 (nevesta starejša — kot s55 R5/R6); ★ R7 starosti 24/24 (enake)",
+    "★ Millei? (R7 ženin) = Millei?/M?lling družina (s56/s57); ★ M?lling 66 (R3 Wohnort) = M?lling SKUPINA (nova hišna?)",
+    "★ Obl? 1? (R7 nevesta) = NOVA hišna za Obl? skupino (s54/s56/s57/s59)",
+    "★ 23. ×3 v skenu (R6 November, R8–R9 Jänner?) — 23. Jänner ×2 (R8–R9) možen množični dan",
+    "desna stran (starši/Urkunden) ni brana 1:1 — grobo, vse z [~]"
+  ],
+  "VPISI_s60": [
+    {
+      "st": 1,
+      "datum": "26. avgšt 1855",
+      "kraja": "Brust? [~] 21 (ženin) / Prunfing? 13 [~] (nevesta)",
+      "zenin": "Jožef? Al?n?…? [~] (½ gublen; podnapis »Laif?kn? [~]«), 35 let",
+      "nevesta": "Barbara? … [~], 22 let",
+      "opomba": "★ ★ »Brust? [~]« NOVA ONOMASTIKA (možno motno branje Prstli?) — ODPR; ★ Prunfing? 13 = POTRDITEV s51 + s59 R7 (tretja pojava); ★ ★ NOVO OBDOBJE: Avgšt 1855 (nadgradnja na s59 Junij?)"
+    },
+    {
+      "st": 2,
+      "datum": "21. oktober 1855",
+      "kraja": "Prstli? 39 [~] (ženin) / Prstli? 3 [~] (nevesta)",
+      "zenin": "Mat?ija? Pf?r?…? [~] (podnapis »Prist?n? [~]«), 40 let",
+      "nevesta": "Barbara? … [~], 33 let",
+      "opomba": "★ ★ »Prist?n? [~]« podnapis — možna Pristaj?/Prstli? povezanost (X-OPEN) — ODPR; ★ Prstli? 39 = NOVA hišna; ★ Prstli? 3 = POTRDITEV s58 R5 (druga pojava?)"
+    },
+    {
+      "st": 3,
+      "datum": "30. Oktober 1855 [~ mesec implied iz R2]",
+      "kraja": "M?lling 66 [~] (ženin) / Prstli? 4? [~] (nevesta)",
+      "zenin": "Jožef? Zalar? [~] (podnapisa »Pr?r?…? [~]«, »R. R. Zalar? [~]«; ½ gublen), 43 let [~]",
+      "nevesta": "Marija? Zalar? [~], 28 let",
+      "opomba": "★★ ZALAR? (5. pojava skupine; možno tudi nevesta Zalar? = ZAMENjava istega priimka) — ODPR; ★ M?lling 66 = NOVA hišna za M?lling skupino; ★ mesec [Oktober ~] (30. med Oktober R2 in November R4) — ODPR"
+    },
+    {
+      "st": 4,
+      "datum": "11. november 1855",
+      "kraja": "Grubi? 28 [~] (ženin) / Grubi? 4 [~] (nevesta)",
+      "zenin": "Mat?ija? Pf?r?…? [~] (podnapis »Baig?n? [~]«), 39 let",
+      "nevesta": "Barbara? … [~], 49 let",
+      "opomba": "★★ ★ nevesta 49 > ženin 39 (nevesta starejša — kot s55 R5/R6); ★ ★ NOVO OBDOBJE: November 1855; ★ »Baig?n? [~]« podnapis NOVA ONOMASTIKA — ODPR"
+    },
+    {
+      "st": 5,
+      "datum": "14. november 1855",
+      "kraja": "Loopf? 22 [~] (ženin) / Grubi? 46 [~] (nevesta)",
+      "zenin": "Jožef? Hance? [~] (½ gublen), 36 let",
+      "nevesta": "Katharina? … [~], 21 let",
+      "opomba": "★ ★ Loopf?/Loonpf? SKUPINA (nova hišna 22); ★ ★ »Hance? [~]« NOVA ONOMASTIKA (edina pojava) — ODPR; ★ Grubli 46 = NOVA hišna (≥41)"
+    },
+    {
+      "st": 6,
+      "datum": "23. november 1855",
+      "kraja": "Grubi? 29 [~] (ženin) / Grubi? 38 [~] (nevesta)",
+      "zenin": "Mat?ija? Mlchk? [~] (½ gublen), 32 let",
+      "nevesta": "Barbara? … [~], 24 let",
+      "opomba": "★ ★ Mlchk? SKUPINA (s53/s54/s57 — nova pojava); ★ Grubli 29/38 = NOVI hišni (≥42); ★ 23. ×3 v skenu (R6/R8/R9 — a v različnih mesecih)"
+    },
+    {
+      "st": 7,
+      "datum": "13./15.? jänner 1856? [~]",
+      "kraja": "Prstli?/Prunfing?/Prvn?l? ln/21? [~] (ženin) / Obl? 1? [~] (nevesta)",
+      "zenin": "Mat?ija? Millei? [~] (½ gublen), 24 let [~]",
+      "nevesta": "Marija? Zalar? [~], 24 let [~]",
+      "opomba": "★★ ★ NOVO LETO (AMBIGVALNO): »Jänner« (črtano/podčrtano?) + »1856? [~]« (glif 1836?/1856?) — ODPR; ★ ★ ZALAR? (6. pojava skupine — nevesta); ★ Millei?/M?lling družina; ★ Obl? 1? = NOVA hišna; ★ starosti 24/24 (enake)"
+    },
+    {
+      "st": 8,
+      "datum": "23. jänner 1856? [~]",
+      "kraja": "Prstli? 6 [~] (ženin) / Prstli? 3? [~] (nevesta)",
+      "zenin": "Jožef? Horyak? [~] (½ gublen), 24 let",
+      "nevesta": "Barbara? … [~], 18 let",
+      "opomba": "★ ★ »Horyak? [~]« NOVA ONOMASTIKA (madžarsko/hrvaški? — edina pojava) — ODPR; ★ Prstli? 6 = POTRDITEV s55 (druga pojava?); ★ ★ 23. Jänner ×2 (R8–R9) možen množični dan"
+    },
+    {
+      "st": 9,
+      "datum": "23. jänner 1856? [~]",
+      "kraja": "Grubi? 34 [~] (ženin) / Grun? Doly 33 [~] (nevesta)",
+      "zenin": "Mat?ija? … [~], 30 let",
+      "nevesta": "Lucija? Pf?r?…? [~], 22 let",
+      "opomba": "★ ★ »Doly« SKUPINA (nova hišna 33; s41–s58); ★ Grubli 34 = NOVA hišna (≥43); ★ ★ zapira stran 115/116 — naslednja stran (s61) nadaljuje jänner 1856? [~]"
+    }
+  ]
+}

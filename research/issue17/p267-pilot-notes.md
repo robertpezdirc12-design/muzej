@@ -287,5 +287,287 @@
 - ★ Ženin 48 let (R4) — star; nevesta 16 let (R6) — mlajša.
 - Desna stran ni brana 1:1 — grobo, vse z [~].
 
-### Serija s38–s49 — ZAKLJUČENA (12 skenov, 101 vrstica)
-s38 (8) + s39 (8) + s40 (9) + s41 (8) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + s46 (10) + s47 (8) + s48 (9) + s49 (8) = **101 vrstica**; folio 71→94 (Δ=2 vsi); leto 1845→1850; množični dnevi: 29. 6. 1845 ×7 (s37, pred-serija), 4. ×7 (s44/s45), 14. ×9? (s45/s46), 6. 2. ×5 (s48); X-OPEN rešitve v ločenem passu (Obl? 8+, 9to 7+, Osvit?/Dvan? 6+, Grubli/Pristaj/Dobrn?/Grun? skupine).
+### Serija s38–s49 — ZAKLJUČENA (12 skenov, 102 vrstici)
+s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + s46 (10) + s47 (8) + s48 (9) + s49 (8) = **102 vrstici**; folio 71→94 (Δ=2 vsi); leto 1845→1850; množični dnevi: 29. 6. 1845 ×7 (s37, pred-serija), 4. ×7 (s44/s45), 14. ×9? (s45/s46), 6. 2. ×5 (s48); X-OPEN rešitve v ločenem passu (Obl? 8+, 9to 7+, Osvit?/Dvan? 6+, Grubli/Pristaj/Dobrn?/Grun? skupine).
+
+## Nadaljevanje 26: s50 (2. 12. 2026) — facts v `p267-s50-facts.json` (NOVA SERIJA s50–s61)
+
+- **10 vrstic (12., 16., 16., 19.×7 februar 1851)**; margini **95/96** (Δ=2 potrjen); letnica »1851.«; mesec Februar.
+- ★ **MNOŽIČNI DAN 19. februar 1851 ×7 (R4–R10)** — peti v seriji (s37 ×7; s44/s45 4. ×5–7; s45/s46 14. ×9?; s48 6. 2. ×5; s43 16. ×5).
+- ★ **DVOJNO BRANJE R2**: »Dobrn?/Dobrna 36« ali »77«?! — če 77 = POTRDITEV s39 »Dobrn 77« (ODPR TO).
+- ★ **R3/R7/R9 »Švric?/Primo? 20/17/33«** — možno isto X-OPEN naselje (Primošt?! hišne 17/20/33 bi bile nove; katalog Primošt: 1,2,3,5,6,8,9,13,14,15).
+- ★ Nova X-OPEN naselja: **Blejsl?n? 1?** (R4), **Dow?ng?ij?/M?lling 20** (R5), **Am?d?…? 10 + M?lling** (R6), **Mal? L?…? 1** (R10 — možno Mala Loka?!).
+- ★ **»M?lling« TRETJA/ČETRTA pojava** (R5+R6; s45 R6, s46 R3) — naraščajoče potrjevanje tokena.
+- ★ **Grubli 10 (R1) in 20 (R8) POTRDITVI** (s45 R8, s44 R3); Grubli 34? (R10) možna potrditev s38 R3.
+- ★ **Obl? 18 (R4) = DEVETA potrditev; Obl?/Otbl? 4? (R6) = DESJETA [~]** — Obl?/Otbl? skupina zdaj ≥10 potrditev.
+- ★ R10 oba **49 let** — najstarejši par doslej [~]; R6 nevesta 17 let (druga pojava).
+- Desna stran ni brana 1:1 — grobo, vse z [~].
+
+## Nadaljevanje 27: s51 (2. 12. 2026) — facts v `p267-s51-facts.json`
+
+- **8 vrstic + letna ločnica »1852«** (7. Januar? → 4. februar 1852); margini **97/98** (Δ=2 potrjen); meseci Januar?/Februar?/December/[~] + februar 1852.
+- ★ **KRONOLOŠKI NESKlad**: R1 »7. Jenner [Januar?] 1851« prekaža s50 (februar 12.–19. 1851) — možno Junij/1852/nestrog kronološki register/motno branje — ODPR TO (1:1 pass).
+- ★ **Letnica »1852« v stolpcu Datum** (skribarjeva napaca — podobno s47 »1850.« ločnica).
+- ★ **R5 »22. December 1851«** (možno Novembar [~]) + **R6 »26. [~]«** brez meseca — kronologija R5–R6 negotova.
+- ★ NOVI X-OPEN: **Prunfing? 13/22/30** (Tri pojava + možna Četrta R2 »Pr?n?t? 28«), **Fip?n? 20/14/2** (Tri pojava, R4 »+ in Prucating?«).
+- ★ **»9to 26« (R2) = OSMA pojava** »9to«; ★ »Doly« ŠESTA pojava (R3: Grun? Doly 32).
+- ★ Grubli 11? (R1 nevesta, možna potrditev s46 R1), **Grubli 1 (R4 nevesta) = POTRDITEV pilot 1840**, **Grubli 60 (R6 nevesta) = NOVA hišna**.
+- ★ Onomastika: Prunb?nf? ×3 (R1/R6/R7), Bregunj? ×2 (R3/R5 — možno ista oseba 42 let), Lovren?j? (R4/R8), Pavlin? (R1 nevesta).
+- Desna stran ni brana 1:1 — grobo, vse z [~].
+
+## Nadaljevanje 28: s52 (2. 12. 2026) — facts v `p267-s52-facts.json`
+
+- **8 vidnih vrstic (4., 8., 11.×6 februar 1852)**; 9. vrstica odrezana → s53; margini **99/100**; letnica »185D« (skribarjeva napaka za 1852).
+- ★ **MNOŽIČNI DAN 11. februar 1852 ×6 (R3–R8)** + 9. vrstica (s53) → možno ×7+ — šesti množični dan v seriji.
+- ★ ★ **REŠITEV s50 R2 DVOJNEGA BRANJA**: »Dobrna 11« (R5 ženin) = TRETJA pojava Dobrna skupine (s50: 36/77?, s52: 11) — a možno tudi ista hiša (36/77/11 trije zapisi?) — ODPR TO.
+- ★ **Obl? 19 (R3) in 2 (R7)** = enajsta/dvanajsta potrditev Obl?/Otbl? — hišni 19/2 Nova.
+- ★ NOVI X-OPEN: **Pr?n?…? 30 + »Pf…?Schnig?«** (R1 — možno Prunfing? 30 = s51 R6 ČETRRTA pojava?), **Bregun? 31** (R8 — možno Breginj?!), **Pfarr?…? 22** (R6), **M?lln? 34** (R2 — PETSA pojava M?lling/M?lln?/Mling?).
+- ★ **Fip?n? 9** (R4) = DRUGA pojava (s51: 20/14/2); **Prucating?** (R2 nevesta) = DRUGA pojava (s51 R4).
+- ★ Letnica »185D« + folio Δ=1 (99/100) — IZJEDA od Δ=2 vzorca → oba ODPR TA (1:1 pass).
+- ★ Nevesta 13 let (R1) — najmlajša doslej? (s48 R5: 13).
+- Desna stran ni brana 1:1 — grobo, vse z [~].
+
+## Nadaljevanje 29: s53 (2. 12. 2026) — facts v `p267-s53-facts.json`
+
+- **9 vrstic (1852: Februar 11. → September 8.; 1853: Jäner 23. → 26. [~])**; margini **101/102** (korak 99→101 = 2 SKLADEN); letnici »1852«/»1853.«.
+- ★ ★ **POPRAVEK s52**: »Δ=1 IZJEDA (99/100)« = NAPAČNA DIAGNOZA — 99/100 je normalno (leva=liho/desna=sodo; korak med skeni = 2). Popravljeno v `p267-s52-facts.json`.
+- ★ ★ **Dobrna skupina EKSPLODIRA**: s50 R2 (36/77?), s52 R5 (11), s53 R7 (ženin 12 + nevesta 28) — 4+ hišne = največja skupina po Grubli?/Krafing?; možno Dobrna = Dobrau? (s52: 23/15) — ODPR TO.
+- ★ **R1 »11. februar 1852« = možno ista vrstica kot s52 R9 (odrezana)** — čez-folio nadaljevanje množičnega dne 11. 2. 1852 (podobno s46/s47 4. 11. 1849)!
+- ★ **Obl?/Otbl? 19 (R6) = POTRDITEV s52 R3 ( trinajsta); Otbl? 10 (R8 nevesta) = POTRDITEV s48 R5 (štirajsta, prvič kot nevesta)** — skupina ≥14.
+- ★ **Grubli 21 (R9 nevesta) = POTRDITEV pilot/s30 (tretja pojava)**.
+- ★ NOVI X-OPEN: **Prstli? 7/60?/21** (tri hišne + anotacija »1650?«), **Loopf? 16/20/23** (možna POTRDITEV Loonpf? s49: 17 — štiri hišne!), **Mlchk? 10** (možno Ml?nar?!), **Zmnk? 3?/18**, **Prvn?l? 20** (možno Prstli? 20?!), **Dmnk? 16** (možno Domanj?!).
+- ★ R2 mesec »Junny?/Junij?« X-OPEN (kronologija nakazuje Junij); R2 nevesta »Pr?n?t? 8« možna četrta pojava Prunfing?.
+- ★ Onomastika: Diß? (R7 NOVO), Lovren?j? (R5 ženin 48 let), J?bl?…? (R8).
+- Desna stran ni brana 1:1 — grobo, vse z [~].
+
+## Nadaljevanje 30: s54 (2. 12. 2026) — facts v `p267-s54-facts.json`
+
+- **9 vrstic, VSE »2.« (februar 1853)**; margini **103/104** (korak 101→103 = 2 SKLADEN); letnica »1853«.
+- ★ ★ **MNOŽIČNI DAN 2. februar 1853 ×9 (R1–R9)** — drugi največji v seriji (za 14. ×9?).
+- ★ ★ **ANOMALIJA R5**: »September« v mesečnem stolpcu (dan 2. med februarjem) — možno dopolnjen zapis/napaka/motno branje — ODPR TO.
+- ★ ★ **»9to« DEVETA pojava (R4)** — ★ OBE STRANKI »9to + uni« (ženin 19 + nevesta 10) — drugič v seriji (s48 R3).
+- ★ ★ **Anotacija »1650« ×3** (s53 R4; s54 R3; s54 R8/R9 nevesta) — ponavljajuča se marginalna markacija — ODPR TO.
+- ★ **Grubli 55 (R9 ženin) = POTRDITEV pilot hišne 55** (16. 2. 1839); **Grubli 1?/7? + 1650 (R8/R9 nevesta)** = možna pilot potrditev ali 7 — ODPR TO.
+- ★ **Obl? 18 (R1 ženin + R2 nevesta)** = petnajsta potrditev; hišna 18 = TRETJA pojava (s41/s50); obe stranki ista hiša.
+- ★ **Grun? Doly 54 (R8)** — »Doly« SEDEMA pojava + nova hišna; **Mling? 41 (R6 nevesta)** = nova hišna (skupina 34/38/41/43).
+- ★ **Dobrna 8 (R5 nevesta)** — Dobrna skupina 5+ hišnih (8/11/12/28/36/77?).
+- ★ Mlchk? 11 (R2) in Dmnk? 11 (R3) in Prvn?l? 8 (R6) = druge pojava (s53: 10/16/20); Prstli? 4 (R7) = četrta hišna.
+- Desna stran ni brana 1:1 — grobo, vse z [~].
+
+## Nadaljevanje 31: s55 (2. 12. 2026) — facts v `p267-s55-facts.json`
+
+- **10 vrstic (26. [Jenner?] → 6. november 1853)**; margini **105/106** (korak 103→105 = 2 SKLADEN); letnica »1853«; stran pokriva januar/junij?–november 1853.
+- ★ ★ **GRUBLI 64 (R6 nevesta) = PETA pojava** (s38 R2, s39 R3/R5, s46 R2+R6) — NAJvečji cross-link v seriji.
+- ★ ★ **PRSTLI? SKUPINA EKSPLODIRA: 8 hišnih** (1/4/7/13/19/21/60?/64) — s53 (7/60?/21), s54 (4), s55 (1/13/19/64).
+- ★ ★ **LOONPF?/LOOPF? SKUPINA: 6 hišnih** (5/16/17/20/22/23) — s49 (17), s53 (16/20/23), s55 (5/16/22).
+- ★ **DOBRNA: 6+ hišnih** (8/11/12/13/28/36/77? — R2 nevesta 13 NOVA); **Dobrau? 2** (R1 nevesta) NOVA — možno Dobrna = Dobrau? (ODPR).
+- ★ **Grubli POTRDITVI ×4**: 19 (s46 R7), 11 (s46 R1), 29 (s31/pilot), 42 (s30/s32) — skupina ≥30 hišnih.
+- ★ **PRVN?L?: 5 hišnih** (2/8/14/20/22 — R4/R5 NOVI 2/22).
+- ★ **»9to 3« (R8) = DESETA pojava**; ★ **anotacija »1650« ×4** (s53 R4, s54 R3, s54 R8/R9, s55 R7) — ODPR TO.
+- ★ NOVO X-OPEN: **Stupnig? 33** (R3 ženin) + onomastika »Leonhard?« (R3) + »Margareta?« (R8 nevesta).
+- ★ ★ R1 mesec »Jenner« ANOMALIJA (januar? po februarju s54 ×9) — ODPR TO.
+- ★ ★ R5 nevesta 38 > ženin 28; R6 nevesta 36 > ženin 30 — nevesti starejše od ženinov (redko!).
+- ★ November = prvi v novi seriji.
+- Desna stran ni brana 1:1 — grobo, vse z [~].
+
+## Nadaljevanje 32: s56 (2. 12. 2026) — facts v `p267-s56-facts.json`
+
+- **9 vrstic (1., 3., 8.×5, 13.×2 februar 1854)**; margini **107/108** (korak 105→107 = 2 SKLADEN); letnica »1854« (PRVO v novi seriji).
+- ★ ★ **MNOŽIČNI DAN 8. februar 1854 ×5 (R3–R7)** — šesti v novi seriji.
+- ★ ★ **PRSTLI? SKUPINA EKSPLODIRA NAJMOČNEJŠE: s56 doda 8 NOHIH (2/3/5/6/14/24/30/43) — SKUPAJ 16 HIŠNIH** = največja skupina v registrju; ★ možna zamenjava Prstli?/Pristaj? (X-OPEN) — ODPR TO.
+- ★ ★ **»RESERVE-« token (R7)** — NOVO X-OPEN (nemška beseda v registru?) — ODPR TO.
+- ★ ★ **Grubli 24 OBE STRANKI (R5)** — ista gospodinjstva; POTRDITEV s47 R5/s48 R8 (tretja pojava); ★ podnapis »+ ln« PONOVljen (s55 R4).
+- ★ **Grubli 4 (R1 nevesta) = POTRDITEV s46 R3**; ★ Prstli? 19 (R3) = s55 R7; ★ Prstli? 21 (R8) = s53 R9; ★ Margareta? (R8 nevesta) = s55 R8 — vse druge pojava.
+- ★ »Doly« OSMa pojava (R2: Grun? Doly 13 Nova); ★ »9to« ENAJSTA (R6: 9to 24); ★ »M?lling« podnapis ×2 (R7/R8).
+- ★ PRVN?L?: 7 hišnih (2/8/14/20/22/23/38 — R6/R8 NOVI 23/38).
+- ★ NOVA onomastika: **Galovi?** (R2 ženin).
+- ★ ★ R4/R7 nevesti »Jožef?« (MOŠKO ime!) — možno motno branje/napaka skribarja — ODPR TO.
+- ★ Preskok december 1853/januar 1854 (s55 R10 november → s56 R1 februar) [~].
+- Desna stran ni brana 1:1 — grobo, vse z [~].
+
+## Nadaljevanje 33: s57 (2. 12. 2026) — facts v `p267-s57-facts.json`
+
+- **9 vrstic (februar ×6, julij, september, oktober 1854)**; margini **109/110** (korak 107→109 = 2 SKLADEN); letnica »1854«.
+- ★ ★ **STRAN PRAZNUJE DECERIJ**: februar 1854 (R1–R6) → julij (R7) → september (R8) → Oktober (R9) — stran pokriva februar–oktober 1854; preskok marec–junij [~].
+- ★ ★ **PRSTLI? 17+ HIŠNIH = NAJVEČJA SKUPINA V REGISTRU** (R7: 28 POTRDITEV s53; R9: 23/24 POTRDITVI; R4: 10? Nova).
+- ★ ★ **M?lling SKUPINA 6+ hišnih**: R4 ženin M?lling 4 + R2/R3 podnapis »+M?lling« + s45 R6 + s46 R3 + s50 R5/R6 + s52 R2.
+- ★ ★ **Grubli 26 OBE STRANKI (R5)** = NOVA hišna (skupina ≥32 hišnih); ★ Grubli 62 (R2) = NOVA hišna (≥33); ★ podnapis »+ ln« TRETJIČ PONOVljen (s55/s56/s57) — X-OPEN.
+- ★ ★ **Obl? SKUPINA EKSPLODIRA**: R1 obe stranki Obl? (20/6 — obe NOVI); R6 obe stranki Obl? 9 (POTRDITEV s53/s54, hišna 9 = 3. pojava) — Obl? ≥8 hišnih.
+- ★ »Doly« DEVETA pojava (R3: Grun? Doly 26 Nova + podnapis »M?lling«); ★ »9to« DVAJSTA (R9: 9to 24).
+- ★ PRVN?L? 8 hišnih (R9: 9 NOVA).
+- ★ NOVI X-OPEN: Obl? 9 (R6 nevesta), Pf?r?…? 28 (R7 ženin), Mlchk? 50? (R8 ženin), Prvn?l? (R9 ženin), Stupnig? (R9 nevesta 24).
+- ★ ★ R5/R6 obe stranki = ista gospodinjstva (Grubli 26, Obl? 9) — poroke znotraj hišnih številk? — ODPR TO.
+- ★ ★ R9 mesec »Oktober 23« = NOVO obdobje (oktober 1854) — ★ 
+- Desna stran ni brana 1:1 — grobo, vse z [~].
+
+## Nadaljevanje 34: s58 (2. 12. 2026) — facts v `p267-s58-facts.json`
+
+- **9 vrstic (15./15. november 1854; 28./31. jänner; 7.×3/14.×2 februar 1855)**; margini **111/112** (korak 109→111 = 2 SKLADEN); letnica »1854« + **LOČNICA »1855« po R2** (drugi ločnica v novi seriji: s51 »1852«, s53 »1853«).
+- ★ ★ kronologija SKLADNA s s57 (s57 R9 = 23. Oktober 1854 → s58 R1 = 15. November 1854) — potrjuje zaporedno branje s56→s57→s58.
+- ★ ★ **MNOŽIČNI DAN 7. februar 1855 ×3 (R5–R7)** — sedmi v novi seriji.
+- ★ ★ **PRSTLI? ≥20 hišnih** (s58 doda ≥4: R4 4? [~], R5 3, R6 nevesta 19?, R8 nevesta 40?) — ★ možna zamenjava Prstli?/Pristaj? (X-OPEN) — ODPR.
+- ★ ★ **NOVI X-OPEN onomastiki**: »Savo? gupfn [~]« (R2 Wohnort, edina pojava); »Kljufec? 36 [~]« (R5 nevesta, edina pojava); »Za…? [~]« (R6 ženin, edina pojava).
+- ★ Grubli ≥35 hišnih (s58 doda ≥6: R1 18, R3 nevesta 3, R7 nevesta 16?, R8 17, R9 6?/16?, R9 nevesta 20?); Prunfing? 2 NOVI (R3: 17, R7: 26); Obl? ≥4 (R1 nevesta 6?, R4 nevesta 18, R6 ženin 6?).
+- ★ M?lln?/M?lling skupina: R3 ženin (nova pojava).
+- ★ ★ R5 obe starosti 34 let (ženin + nevesta) — X-OPEN; ★ R8 ženin 49 let / R4 47 let = najstarejša v seriji [~].
+- ★ R1 ime ženin »Jožef?«/»Mat?ija?« ODPR; R4/R6/R7/R9 Wohnort-ambiguitete ODPR.
+- Desna stran ni brana 1:1 — grobo, vse z [~].
+
+## Nadaljevanje 35: s59 (2. 12. 2026) — facts v `p267-s59-facts.json`
+
+- **10 vrstic (14.×4, 18.×3, 29.×2, 17. 1855)**; margini **113/114** (korak 111→113 = 2 SKLADEN); letnica »1855«; meseci: Februar (R1–R7), [popravki] (R8–R9), Junij? (R10).
+- ★ ★ ★ **MNOŽIČNI DAN ČEZ MEJO STRANI: 14. februar 1855 ×6 (s58 R8–R9 + s59 R1–R4)** — prvi primer v seriji, da isti dan prekriva preknutje strani.
+- ★ ★ **MNOŽIČNI DAN 18. februar 1855 ×3 (R5–R7)** — osmi v novi seriji.
+- ★ ★ **ZALAR? = NOVA ONOMASTIKA, 4 POJAVE V ENEM SKENU** (R2/R4/R7/R8 ženin) = nova družina/kmečja Loža.
+- ★ ★ **Zablna? NOVO NASELJE — 3 POJAVE** (R3: 31, R8: 9/30?, R9: 30).
+- ★ ★ **R8–R9 POPRAVKI DATUMA**: »April« črtano; 29. februar NEMOGOČ (1855 ni prestopno leto) → mesec popravljen (Augšt?/Jänner?/Mai?); kronologija NEJASNA (če April: skladno; če Avgšt: R10 Junij iz vrste) — ODPR.
+- ★ ★ **R6 ČRTANO IME ŽENINA** (popravek skribarja) + »Sabl?l?c? [~]« + večvrstično polje (»Mlin? Šipni? Gvalidation? [~]«) — NOVO X-OPEN.
+- ★ ★ **R3 nevesta »Leonard?«** in **R4 nevesta »Andreas?«** — moška imena kot nevestina? (primerljivo s56 R4/R7 »Jožef?«) — možno motno branje — ODPR.
+- ★ Prstli? ≥21 hišnih (R1 17? [~], R3 28 POTRDITEV s53, R7 34?, R10 4?); Grubli ≥37 hišnih (≥6 NOHIH).
+- ★ Prunfing? 13 (R7) = POTRDITEV s51 (druga pojava); Obl? 8 (R6 nevesta) = NOVA hišna; Prstli? 24 (R1 nevesta) = POTRDITEV s56 R3.
+- ★ ★ starostne razlike: R3 43/27, R8 42/24 — večje razlike [~].
+- ★ Ingliš? + podnapis »Mll?gl?jško? [~]«; Klain?…? (R8 nevesta) — EDINI pojava.
+- ★ ★ R10 »Junij? [~]« = NOVO OBDOBJE (preskok marec–maj [~]); zapira stran 113/114.
+- Desna stran ni brana 1:1 — grobo, vse z [~].
+
+## Nadaljevanje 36: s60 (2. 12. 2026) — facts v `p267-s60-facts.json`
+
+- **9 vrstic (26. avgšt – 23. jänner 1855/1856?)**; margini **115/116** (korak 113→115 = 2 SKLADEN); letnica »1855«; meseci: Avgšt (R1), Oktober (R2–R3), November (R4–R6), Jänner [?] (R7–R9); dnevi 26./21./30/11./14./23./13.-15./23.×2.
+- ★ ★ ★ **ZALAR? EKSPLODIRA: s60 doda ≥2 (R3 ženin + R7 nevesta; možno tudi R3 nevesta) — SKUPAJ S s59 (×4) ≥6 POJAV = ZALAR? prevladuje**; ★ ★ R3 možna ZAMENjava istega priimka (ženin Zalar? × nevesta Zalar?) — ODPR.
+- ★ ★ ★ **R7 NOVO LETO (AMBIGVALNO)**: »Jänner« (črtano/podčrtano?) + »1856? [~]« (glif 1836?/1856?) + »13./15.? [~]« — kontekstualno 1856 (po November 1855); R8–R9 = 23. Jänner 1856? — ★ ★ ODPR.
+- ★ ★ ★ **NOVA ONOMASTIKA ×3**: »Brust? [~]« (R1 Wohnort — možno motno branje Prstli?), »Hance? [~]« (R5 ženin), »Horyak? [~]« (R8 ženin — madžarsko/hrvaški?) — vsi EDINI pojava — ODPR.
+- ★ Podnapisi: »Prist?n? [~]« (R2 — možna Pristaj?/Prstli? povezanost z X-OPEN), »Baig?n? [~]« (R4), »R. R. Zalar? [~]« (R3 — naslov/kratica?), »Laif?kn? [~]« (R1) — NOVO.
+- ★ ★ **Loopf? 22 (R5 ženin) = nova hišna za Loopf?/Loonpf? skupino; Mlchk? (R6 ženin) = nova pojava skupine; »Doly« 33 (R9 nevesta) = nova hišna za Doly skupino (s41–s58)**.
+- ★ Prunfing? 13 (R1 nevesta) = **TRETJA pojava hišne 13** (s51 + s59 R7) — POTRDITEV.
+- ★ Prstli? ≥22 hišnih; Grubli ≥40 hišnih (≥6 NOHIH); M?lling 66 (R3 Wohnort) NOVA hišna za M?lling; Obl? 1? (R7 nevesta) NOVA hišna.
+- ★ ★ R4 nevesta 49 > ženin 39 (nevesta starejša — kot s55 R5/R6); ★ R7 starosti 24/24 (enake).
+- ★ 23. ×3 v skenu (R6 November, R8–R9 Jänner?) — 23. Jänner ×2 (R8–R9) možen množični dan.
+- ★ Millei? (R7 ženin) = Millei?/M?lling družina (s56/s57).
+- Desna stran ni brana 1:1 — grobo, vse z [~].
+
+## Nadaljevanje 37: s61 (2. 12. 2026) — facts v `p267-s61-facts.json` — ZADNJI SKEN SERIJE s50–s61
+
+- **9 vrstic (22. jänner – 2. februar 1856)**; margini **117/118** (korak 115→117 = 2 SKLADEN); ★ ★ ★ **LETO 1856 (celica »1856« — ŠESTO LETO v seriji!)**; meseci: Jänner (R1–R6), Februar (R7–R9).
+- ★ ★ ★ **LETO 1856 POTRJENO — ŠESTO LETO v seriji**: 1851/1852 (s50–s52), 1853 (s53–s55), 1854 (s56–s58), 1855 (s58–s60), 1856 (s60–s61); ★ ★ ★ s60 R7–R9 (jänner 1856?) SEDAJ POTRJENO (s61 R1–R6 jänner 1856).
+- ★ ★ ★ **R8 POPRAVEK**: »Februar« (podčrtano); R8 »30. Februar 1856? [~]« — 30. februar NEMOGOČ (v nobenem letu ga ni) → 30. Jänner [~] ali drug mesec — ODPR.
+- ★ ★ ★ **MNOŽIČNI DAN 23. Jänner 1856 ×3 (R2–R4) — DESETI v seriji (v letu 1856!)**; ★ ★ ★ **MNOŽIČNI DAN 30. Jänner 1856 ×3 (R6–R8; R8 z popravki [~]) — enajsti v seriji**.
+- ★ ★ ★ **NOVA ONOMASTIKA ×3**: »Planiš? [~]« (R2 ženin — možno motno branje Prstli?/Planina?), »Mlchk? 2? [~]« (R5 nevesta — Mlchk? NOVA hišna?), »Dobrna? 4? [~]« (R9 ženin — možna POTRDITEV s50–s55) — vsi EDINI pojava — ODPR.
+- ★ Podnapisi: »Prstli? [~]« (R2 — možna POTRDITEV X-OPEN), »P. R. Prstli? ln? [~]« (R5 — Kratica + »ln?« kot »+ ln« podnapis ×3+), »R. R. Prstli? [~]« (R6 — Kratica), »Baig?n? [~]« (R9 — kot s60 R4), »Za?ln? [~]« (R3 — NOVA onomastika) — NOVO.
+- ★ ★ ★ **PRSTLI? ≥23 hišnih** (s61: R2 29, R2 nevesta 8, R3 nevesta 14?, R4 13?, R5 21?, R6 32?, R6 nevesta 6?, R7 12?, R9 19?) — ★ ★ ★ PRSTLI?/PRISTAJ? X-OPEN ŠE BOLJ KRITIČEN; ★ Grubli ≥44 hišnih (≥8 NOHIH).
+- ★ ★ ★ Prstli?/Grubli SKUPINI prevladujeta (skupaj ≥67 hišnih v seriji s50–s61) — KRITIČNO ZA identiteto obeh skupin.
+- ★ ★ Mlchk? 42 (R5 nevesta) = Mlchk? SKUPINA (s53/s54/s57/s60) — NOVA hišna?; ★ Obl? 4 (R3) = NOVA hišna za Obl? skupino; ★ ★ Grubli 24 (R7) = možna POTRDITEV s56 R3/R4 (druga pojava?); ★ ★ »Doly« SKUPINA (Grun? Doly 13/21 R4 — NOVI hišni + možna ZAMENjava istega priimka).
+- ★ ★ ★ starosti: R9 48/47 (skoraj enaki — stara starost?); R8 ženin 49 (druga najstarejša v seriji po s58 R8 49); R1 23/16 (7 let).
+- ★ ★ ★ ZAPIS SKENA: folio 117/118 — SKLADEN (korak 2 od s60 115/116); ★ ★ ★ **ZADNJI SKEN SERIJE s50–s61 (12 skenov, folio 95→118, leta 1851–1856, 109 vrstic skupaj)**.
+- Desna stran ni brana 1:1 — grobo, vse z [~].
+
+## Nadaljevanje 38: katalog Del C za s50–s61 (2. 12. 2026) — ZAKLJUČEK SERIJE
+
+- **Del C dodan v `p267-houses-catalog.md`** (233 vrstice): 12 skenov (s50–s61), 109 vrstic, 198 parov (naselje, hišna); folio 95→118; leta 1851–1856.
+- **Glavne skupine Dela C:** Grubli? 27 hiš (združeno z Grubi? — ista skupina); **Prstli? 27 hiš** (1, 2, 3, 4, 5, 6, 7, 9, 10, 12, 13, 14, 19, 21, 23, 24, 26, 28, 29, 30, 32, 34, 39, 40, 43, 60, 64); Obl? 9; Prvn?l? 7; Dobrna 6; 9to 5; Grun? Doly 5; Prunfing? 5; Loopf?/Loonpf? 5 (združeno); Dobrau? 3; Fip?n? 3; Otbl? 3; Zablna? 3; Dmnk? 2; Loopf? 2; M?lling 2; Mlchk? 2; Zmnk? 2; Pfarr?…? 2.
+- **★ ★ ★ PRSTLI? 27 hiš = NAJVEČJA SKUPINA serije** (pred Grubli 27 — izenačeno!, a z X-OPEN možno zamenjavo Prstli?/Pristaj?); ★ Grubli?+Grubi? 27 hiš (skupaj z Delom B: Grubli 29 + Grubli 27 = ≥56).
+- **Manjše skupine (1 hišna):** Am?d?…?, Ble?j?n?, Bregun?, Brust? (NOVO), F?…?, Grun?, Grund?, Grunt?, Kljufec? (NOVO), Mal? L?…?, M?lln?, Mling?, P?r?…?, Primo?, Primošt?, Sabl?l?c? (NOVO), Savo? gupfn (NOVO), Stupnig?, Šva?j?, Švric? — skupaj 20.
+- **Nova X-OPEN naselja serije:** Zablna? (3 pojave — NOVO NASELJE), ZALAR? (≥6 pojav — NOVA DRUŽINA), Sabl?l?c?, Kljufec?, Savo? gupfn, Brust?, Hance?, Horyak?, Planiš?, Stupnig?; »+ ln« podnapis ×3+.
+- **Skupaj serija s50–s61: 12 skenov, 109 vrstic, folio 95→118, leta 1851–1856 (6 let!)** — odprtih X-OPEN: Prstli?/Pristaj? (KRITIČNO), ZALAR?, Prstli?/Prunfing? (možna zamenjava), 23./30. Jänner množična dneva, s60 R7 novo leto, s61 R8 30. februar nemogoč, mesec R8–R9 s59, s61 R2/R3 podnapisi.
+
+## Nadaljevanje 39: 1:1 pass — Prstli?/Pristaj?/Pristaja RAZREŠENO = »Prilosje« (Priložje) (2. 12. 2026) — P276
+
+- ★ ★ ★ **ODLOČITEV: »Prstli?« (Del C), »Pristaj« (Del B) in »Pristaja« (Del A) so ENA IN ISTA naselbina: »Prilosje« = slovensko Priložje** (občina Metlika, sosednje naselje Primostka in Gribelj — skladno z geografijo župnije; v istem izrezu s37 je nevesta iz »Primostek« berljivo, prej brano »Primošt?«).
+- **Dokazi (zoom 1:1 iz izvirnih skenov, `p267-work/`):** (1) s37 št. 6–7 (1845): obe stranki berljivi kot »Prilosje« (ženin št. 27 [~], nevesta 35 [~] — hišni št. v facts 28/25 ob tem passu NESTA usklajeni, glej opombo spodaj); (2) s57 št. 7 (1854): beseda deljena čez vrstici »Prilo- / sje« + hišna 28 — nedvoumno; (3) s53 št. 4: isti dvovrstični zapis oblike »Prilo-/sje« (prej brano »Prstli? 7 / 60?«).
+- **Paleografska razlaga napake:** v kurentu je skupina »-losje« z dolgim ſ in zankama l/j videti kot »-stli« oz. »-staj«; pisarji 1845 (s37) in 1853–1856 (serija s50–s61) pišejo isto besedo, branje se je razcepilo zaradi različnih rokopisov.
+- **Posledice za katalog:** skupine preimenovane v »Prilosje (Priložje)« z ohranjeno sledjo starega branja: Del A 6 hiš (10, 25, 26, 28, 30, 32) + 4 hiše (3, 22, 28, 42); Del B 18 hiš; Del C 27 hiš. Hišne št. se zdaj lahko povezujejo čez dele (npr. 28 se pojavi v vseh treh delih) — povezovanje posameznih hiš je naslednji korak, ni še narejeno.
+- **Kaj NI razrešeno s tem:** »Prvn?l?« in »Prunfing?« OSTAJATA ločeni X-OPEN obliki (vizualno drugačen zapis; možna sorodnost se preveri v ločenem passu, NE združevati samodejno). Posamezne hišne številke znotraj skupine se s tem passom ne spreminjajo.
+- **Odprta neusklajenost (zabeleženo, ne popravljano brez novega branja):** zoom s37 št. 6 kaže hišni 27 (ženin) / 35 (nevesta), facts pa 28/25 — ob naslednjem 1:1 passu s37 preveriti vse hišne te vrstice.
+- Zapis X-OPEN »Prstli?/Pristaj? (KRITIČNO)« je s tem ZAPRTO.
+
+## Nadaljevanje 40: 1:1 pass — Prvn?l?/Prunfing? (še ODPR) + »Möttling« RAZREŠEN (2. 12. 2026) — P278
+
+- **»Prunfing?«:** zoom s51 št. 1 (ženin, hišna 13) potrjuje dobesedno branje v latinici: »Prunfing« [~ oblika: P-r-u-n-f-i-n-g]. Ujemanja s sodobnim naseljem v okolici Metlika/Črnomelj v tem passu NI najdeno (preverjeno tudi s spletnim iskanjem nemških krajevnih imen) — oblika ostane X-OPEN; možna nemška/katastrska oblika neznanega naselja.
+- **»Prvn?l?«:** jasnega zooma v tem passu ni uspelo dobiti (izrezi `sNN_L_rN` so za s53–s59 zamaknjeni za eno vrstico glede na facts — gl. metodno opombo) — oblika ostane X-OPEN, ločena od »Prunfing?«. Prekrivanje hišne 22 (Prunfing? 22 s51; Prvn?l? 22 s55/s56) je le namig, NI dokaz istovetnosti.
+- ★ ★ **DELNA RAZREŠITEV — »M?lling« = »Möttling«:** zoom s56 (hišna 38): podnapis pod Wohnort se jasno bere »Möttling« — nemško ime za **Metlika** (potrjeno tudi v virih: Metlika, German: Möttling). Podnapisi »M?lling« (s56 R7/R8, s57) torej pomenijo okraj/pripadnost Metliki; samostojni Wohnort »M?lling 66« (s60) = Metlika, hišna 66 [~].
+- **Metodna opomba za naslednje passe:** vrstični izrezi serije s50–s61 niso povsod poravnani s številkami vrstic v facts (zamik ±1 vrstica, npr. s53/s54/s59). Za prihodnje 1:1 passe delati zoome iz izvirnih skenov `sNN.jpg` (2114–2126 × 1500) po vsebini vrstice, ne po imenu izreza.
+- Status po tem passu: ODPR še: Prunfing? (oblika potrjena, naselje neznano), Prvn?l? (oblika nepotrjena), ZALAR?, hišne s37 (27/35 vs 28/25), Prstli?/Prunfing? alternativna branja (s58/s59/s60).
+
+## Nadaljevanje 41: 1:1 pass — ZALAR? (še ODPR, delni opisi) (2. 12. 2026) — P280
+
+- **Pojave:** s59 št. 2, 4, 7, 8 (ženini) + s60 št. 3 (ženin in nevesta), št. 7 (nevesta) — skupaj ≥6; podnapis ob priimku dosledno »½ Güblen…« [~].
+- **Zoomi (izrezi, 3× povečava):** priimek je povsod dvovrstični zapis z istim skeletom: razkošna začetnica (Z/S v kurentu) + »…ar…« z zaključnim zavojem; pri s60 št. 3 je sredina berljiva blizu »…ozar…« [~]. Kandidati ostajajo **Zalar? / Kozar? / Žagar?** — ločljivost skenov (1500 px) za dokončno odločitev NE zadošča; branje se NE spreminja.
+- **Preverba navzkrižno:** v poznejših matičnih datotekah repoja (`parish-*-04104/04455`) priimka »Zalar« ni — ni potrditve ne ovržbe (druga župnija/obdobje).
+- **Potrditev metodne opombe §40:** zoom `s59_L_r7` kaže ženina »Martin [~], 30 let«, facts pa za št. 7 pravijo »Jožef? Zalar?, 34 let« — izrezi so torej res zamaknjeni; tudi imena/starosti ob ZALAR? pojavih so do novega branja iz izvirnih skenov [~].
+- Status: ZALAR? ostaja X-OPEN. Za razrešitev je potreben bodisi večji sken (matricula višja ločljivost — nedostopno, TRAJNO blokirano) bodisi vzporedni vir (krstne knjige iste župnije) — zabeleženo kot zunanja odvisnost, ne kot napaka branja.
+
+## Nadaljevanje 42: 1:1 pass hišnih s37 + Priložje čez dele (2. 12. 2026) — P281
+
+- ★ ★ **s37 št. 6 POPRAVEK:** zoom (2×/4×) kaže ženina »Prilosje 27« (Math. Shegina [~], 23 let) in nevesto »Prilosje 35« (Catharina Nemanizh, 24 let) — facts sta prej pravila 28/25. Popravljeno v `p267-s37-facts.json` (kraja, opomba, povzetek). Posledica: trditev »Pristaja? 28 dvakrat istega dne« (št. 6+7) NE drži več — št. 7 ženin je 28, št. 6 pa 27.
+- **s37 št. 7 POTRJENO:** »Prilosje 28« (Johan Shegina [~]) × »Krafing? 2« (Catharina Pesdirz, 17 let). Mimogrede: nevestin kraj se v zoomu bere blizu »Krasin…« — namig za Krasinec (preveri se ob naslednjem passu, ne spreminjaj še).
+- **Priložje čez vse dele (povezava):** Del A 7 hiš (10, 26, 27, 28, 30, 32, 35 — po popravku: brez 25, z 27 in 35), Del B 18, Del C 27; **unija 33 hišnih številk**; hiši **28 in 30 sta v vseh treh delih** (1845 → 1856, kandidatki za najdaljšo kontinuiteto vasi); zapisano tudi v katalog ob skupini Dela C.
+- Odprto za Priložje: povezovanje posameznih hiš (priimki ob hišnih 28/30 čez obdobje) — rodbinski pass, še ni narejen.
+
+## Nadaljevanje 43: 1:1 pass — Krafing? RAZREŠENO = »Krasinz« (Krasinec) (2. 12. 2026) — P282
+
+- ★ ★ ★ **ODLOČITEV: »Krafing?« (Del A, 13 pojav v s23/s35–s37) je »Krasinz« = slovensko Krasinec** (naselje v občini Metlika, v isti mikroregiji kot Priložje/Primostek/Griblje).
+- **Dokaz:** zoom s35 št. 12 (ženin, hišna 40): beseda berljiva črko za črko »Krasinz« (K-r-a-s-i-n-z; nemški z za c). Podporno: s37 št. 7 nevesta »Krasinz 2« (prej »Krafing? 2«). Napačno branje »Krafing« je nastalo iz kurentnih oblik s→f in z→g.
+- **Posledice:** katalog: oznaka klana spremenjena v »Krasinz (Krasinec) [prej Krafing]/Krajing klan« (»Krajing?« in druge oblike klana ostajajo ločene oznake — stara X-OPEN združitev klana se s tem NE potrjuje in NE spreminja); hišne Krasinca v Delu A: 2, 6, 7, 11, 13, 26, 36, 38, 40 (iz facts; brez sprememb številk). Facts JSON ohranjajo izvirno branje »Krafing?« — vir resnice za obliko je ta odločitev (§43), enako kot pri Priložju (P276).
+- Zaprtih X-OPEN krajevnih imen zdaj: Prilosje=Priložje, Krasinz=Krasinec, Möttling=Metlika. Odprto krajevno: Prunfing? (oblika potrjena, naselje neznano), Prvn?l?, Zablna?.
+
+## Nadaljevanje 44: 1:1 pass — Zablna? (izboljšan skelet, še ODPR) (2. 12. 2026) — P283
+
+- **Zoomi (izrez + izvirni sken s59, spodnje vrstice):** vse tri pojave (št. 3 hišna 31; št. 8 hišna 9 nad prečrtano 30; št. 9 hišna 30) kažejo ISTI dvovrstični zapis Wohnorta: prva vrstica »Duben,« / »Debna,« [~], druga vrstica »…zij« [~]. Skelet je torej **D-b-n + …zij**, kar se s prejšnjim branjem »Zablna?« NE ujema dobro — »Zablna?« se umika kot manj verjetno, dokončna oblika pa ostaja X-OPEN (kandidata tipa »Duben…zij« / deljeni zapis dveh besed; naselja s takim imenom v okolici Metlika/Črnomelj v tem passu ni najdeno).
+- **Potrjeno mimogrede:** št. 3 nevesta »Prilo-/sje 28« (deljeni zapis, kot s57) — dodatna potrditev P276; št. 8 hišna ima popravek številke (9 nad 30) — facts »9/30?« s tem pojasnjeno kot pisarjev popravek, ne dve hiši.
+- Status: kraj ostaja X-OPEN z zabeleženim skeletom; facts se ne spreminjajo (oblika v facts je že označena z ? in [~]).
+
+## Nadaljevanje 45: 1:1 pass — Prvn?l? (skelet »Prunf-«, še ODPR) (2. 12. 2026) — P284
+
+- **Zoom s54 št. 1 (nevesta, hišna 14; vrstica potrjena po nevesti Katharina, 23 let):** kraj se bere »Prunf« [~] s kratko zaključno potezo — skelet **P-r-u-n-f-**, torej verjetno okrajšava iste besede kot »Prunfing« (s51, latinica, polna oblika). Oblika »Prvn?l?« iz grobih branj se umika; delovna oblika: **»Prunf…?«**.
+- **Posledica (previdno):** »Prvn?l?« (hišne 2, 8, 9, 14, 20, 22, 23, 38) in »Prunfing?« (13, 17, 22, 26, 30) sta **verjetno isto naselje** (prekrivanje hišne 22 + isti skelet), a združitev v katalogu NI uporabljena — dokler naselja ne identificiramo, ostajata dve oznaki z zabeleženo verjetno istovetnostjo.
+- **Identifikacija naselja:** še vedno odprta. »Prunfing« je videti kot nemška (katastrska?) oblika; ujemanja z današnjim naseljem v tem passu ni potrjeno. Kandidatni vir za naslednjič: seznam nemških oblik v franciscejskem katastru za okraj Metlika (»Möttling«) — zunanji vir, v tem okolju nedostopen.
+- Status: Prunfing?/Prvn?l? = ena X-OPEN postavka odslej (»Prunf…?«), naselje neznano.
+
+## Nadaljevanje 46: rodbinski pass — Priložje hiši 28 in 30 (2. 12. 2026) — P285
+
+**Hiša 28 (5 pojav, 1845–1855):** s37 št. 7 ženin Johann Šte[g]ina? (25 let); s43 št. 2 ženin Jožef? Bizunj?/Bregunj? (28); s45 št. 1 ženin Jožef? P?r?har?/Pri?ger? (21); s57 št. 7 ženin Simon? Pf?r?…? (36); s59 št. 3 nevesta … Leonard? [~] (27).
+**Hiša 30 (4 pojave, 1845–1854):** s36 št. 21 ženin Marcus Kablevigh? (25); s46 št. 5 ženin Jožef? [~] (28); s56 št. 1 ženin Jožef? Pf?r?…? (21); s57 št. 8 nevesta (ženin Martin? Mlchk?, 30).
+
+- **Sklep:** priimki ob hišah 28 in 30 se **med pojavami ne ponavljajo** (≥4 različni priimki pri hiši 28) — iz poročnih knjig kontinuitete ENE rodbine na hiši **ni mogoče potrditi** (poroka pokaže en dogodek; hiša lahko menja rodbino ali pa se priimki berejo preveč negotovo [~]). Hiši 28/30 sta torej »v vseh treh delih« le kot številki, ne kot rodbini.
+- **Kaj bi kontinuiteto lahko pokazalo:** krstne/mrtve knjige iste župnije z vezavo hišna→rojstvo (v repoju ni za to župnijo/obdobje) — zunanja odvisnost, enako kot ZALAR?.
+- **Opazka za naprej:** priimek »Pf?r?…?« se ponavlja pri ženinih iz krajev Prunf…?/Prilosje (s53–s57, s60) — če se Pf?r? razreši, bo to močnejša rodbinska nit kot hišni številki; zabeleženo kot kandidat za naslednji onomastični pass.
+
+## Nadaljevanje 47: onomastični pass — Pf?r?…? (anomalija pogostosti, še ODPR) (2. 12. 2026) — P286
+
+- **Pogostost:** oblika »Pf?r?…?« (in variante Pf…?…?/Pf?l?…?) je v facts zabeležena pri **~34 od 109 ženinov** Dela C (s52–s61) — skoraj tretjina. To je za en priimek izjemno veliko in dviguje sum, da gre bodisi za resnično prevladujočo lokalno rodbino bodisi za **sistematično napačno branje ponavljajočega se zapisa** (npr. okrajšava stanu/poklica ali zelo pogost priimek v pisarjevi okrajšavi).
+- **Zoomi:** 3 primeri (s54/s55/s57) pri ločljivosti 1500 px ne dajo berljive oblike; vrstice so poleg tega zamaknjene (§40), zato tudi potrditev »isti zapis povsod« ni mogoča. Kandidatov NE ugibamo.
+- **Posledica:** »Pf?r?…?« se **ne** sme uporabljati kot rodbinska nit (preklicuje se namig iz §46 — hiši Priložje 28/30 s tem ne dobita skupnega priimka). Ostaja X-OPEN z oznako »sum sistematičnega branja«.
+- **Merilo za razrešitev:** en sam berljiv primerek z jasnim zoomom (izvirni sken, potrjena vrstica po imenu+starosti) ali vzporedni vir; do takrat facts ostanejo nespremenjeni.
+
+## Nadaljevanje 48: poskus nadaljevanja s62+ — vir BLOKIRAN (2. 12. 2026) — P289
+
+- **Identifikacija knjige (iz `p267-work/inventory.json` in fetch skript):** župnija **Podzemelj**, »Poročne knjige P Podzemelj 1828–1873« (matricula 01738); inventar ima **147 slik**; preslikava je 1:1 — sken sNN = slika št. NN (npr. s61 = 0061).
+- **Stanje:** lokalno so preneseni skeni le do s61 (leto 1856). Nadaljevanje do konca knjige (1873) bi pomenilo slike 0062–0147 (~86 skenov).
+- **Blokada:** `hosted-images.matricula-online.eu` iz tega okolja ni dosegljiv (curl: 000) — enako kot prej ugotovljeno TRAJNO blokado matricula-online. Prenos s62+ tu ni mogoč; ni napaka v skriptah (`fetch_*.py` so pravilne, preslikava preverjena).
+- **Naslednji korak ob dostopu:** zagnati fetch po vzoru `fetch_batch.py` za SCANS 62… (po serijah), nato prepisi po uveljavljenem receptu (facts + § v notes); pričakovano nadaljevanje let 1856–1873.
+
+## Nadaljevanje 49: revizija podvajanja na uporabnikovo opozorilo (2. 12. 2026) — P290
+
+- **Ugotovitev:** isto knjigo 01738 so pred P267 že obdelovale faze P258–P266 (veriga …–s10, s11–s13, s14–s16, s17, s18, s19–s23). P267 se na to verigo **nadaljuje** (s25–s61); edino prekrivanje je pilot s23 — namerna ponovna človeška 1:1 potrditev (issue #12), s kontinuiteto na P266 (dvigi hiš 55/67/1) že v pilot-facts.
+- **Skenov s62+ v repoju ni** (preverjeno: ni datotek s62…/slike 0062+; `parish-marriage-1873-*` = naslednja knjiga 04455, ne dvojnik). Nadaljevanje torej ne bi podvajalo ničesar — blokira ga le nedostopnost matricula (§48).
+- Razmejitvena tabela je dodana tudi v `p267-summary.md`.
+
+## Nadaljevanje 50: vsebinska primerjava prekrivanja s23 (P263 vs P267 pilot) (2. 12. 2026) — P291
+
+- **P263 (`p263-facts-s19s23.json`, »s23«):** 8 vnosov, marg. 11–17, datumi **december 1837** (3.–31. 10ber/Xber), kraji večinoma Grüble.
+- **P267 pilot (`p267-pilot-facts.json`, s23 = slika 0023, Pag 43/44):** 9 vnosov, št. 12–20, datumi **12.–20. februar 1839** (Krajing/Semel/Dragoši/Grible …).
+- **Sklep 1 — ni podvajanja vsebine:** noben vnos (datum + hiša + osebi) se ne ponovi v obeh; gre za **različni strani**.
+- **Sklep 2 — trk oznak, ne vsebine:** oznaka »s23« v starejši fazi P263 (interna foliacija Pag = 2·sken − 3 prek s19–s23) ne pomeni iste slike kot P267 »s23 = slika 0023«. Pri sklicevanju na stare faze je treba navesti fazo (P263-s23 ≠ P267-s23). Edina skupna točka: hiša Griblje 55 nastopa v obeh, a v različnih dogodkih (1837: nevesta 18; 1839: nevesta 67).
+- Posledica: revizija P290 stoji — P267 ne duplikira P263; dodano opozorilo o trku oznak.
+
+## Nadaljevanje 51: zaključna QA revizija serije P267 (2. 12. 2026) — P292
+
+- **Validacija facts:** vseh 38 datotek (`p267-pilot-facts.json` + s25–s61) se nalaga z `json.loads` brez napak; štetje `VPISI_*` = **336 vrstic** (ujema katalog/summary).
+- **Artefakti:** v vseh `p267-*.md/json` ni kirilice (0) in ni zvezdnih nizov ≥4 (0) — artefaktna klasa iz zgodnjih osnutkov je izkoreninjena.
+- **Navzkrija številk:** katalog (336 vrstic, 615 parov, 488 unikatnih) = summary = dejansko štetje.
+- **CI PR #63:** `build` PASS, `sync` PASS; Vercel »fail« = build-rate-limit računa (ni napaka kode); Cubic skipping.
+- Sklep: serija P267 je tehnično in vsebinsko zaključena; odprto ostaja le zunanje (skeni s62+, merge PR).
+
+## Nadaljevanje 52: Prunf…? — interni viri izčrpani (negativni rezultat) (2. 12. 2026) — P293
+
+- Preiskan repo (`research/`, `src/`, `public/`): oblika »Prunf/Brunf…« se zunaj P267 facts/notes/kataloga **ne pojavlja nikjer**; katastrski datoteki (`kataster.json`, `kamra-kataster.json`) ne vsebujeta uporabnega seznama krajevnih oblik za okraj Podzemelj.
+- Identifikacija »Prunf…?« torej ostaja odvisna izključno od zunanjega vira (franciscejski kataster / Ortsverzeichnis za Möttling) — stanje nespremenjeno od §45, tu le dokumentirano, da interne poti ni več.

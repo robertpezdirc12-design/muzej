@@ -1,0 +1,108 @@
+{
+  "faza": "P271 — serija s50–s61 (nova serija; CI fetch-matricula run 46967176625; sken s55 = šesti sken nove serije)",
+  "opseg": "s55 — 10 vrstic (št. 1–10); margini 105/106; letnica 1853 (celica »1853«); dnevi: 26. [Jenner/Februar?], 2. [~], 2. [~], 6. [~], 13. April, 2. Maj, 5. [Maj], 15. [Maj], 10. Julij, 6. November 1853",
+  "metoda": "AGENT-VIZIJA (Read-tool: s55.jpg celotni sken + 2× cropi z_dates_a/z_dates_b (datum+Wohnort+hišne+imena za vse vrstice) + dates_top 1:1; desna stran grobo, vse z [~])",
+  "datum": "2026-12-02",
+  "vir": "Matricula Online 01738, Podzemelj, Poročna knjiga 1828–1873; sken s55 (levo = Brautgam, desno = Eltern/Beystände/Urkunden/Unterschrift)",
+  "leto": "1853 (celica »1853«; vse vrstice); meseci: Jenner/Februar? (R1 — ★ ANOMALIJA: »Jenner« = januar BI bil nerekronološki po s54 (2. februar ×9); možno februar [~]), 2. [~] (R2/R3 — februar/marec), 6. [~] (R4), April (R5: 13.), Maj (R6: 2.; R7: 5.; R8: 15.), Julij (R9: 10.), November (R10: 6.); ★ ★ stran pokriva JANUAR/JUNIJ?–NOVEMBER 1853 (dolgo obdobje na eni strani); ★ preskogji: junij?/avgust/oktober/december [~]",
+  "folio": "margini berljivo: leva 105, desna 106 — korak s54→s55 = 2 (103→105) SKLADEN; glava »Trauungs= / Buch«",
+  "x_open": [
+    "★★ GRUBLI 64 (R6 nevesta) = PETA pojava (s38 R2, s39 R3/R5, s46 R2+R6) — ★★ NAJvečji cross-link v seriji (64 = »podpisana« hiša)",
+    "★★ PRSTLI? SKUPINA EKSPLODIRA: 1/4/7/13/19/21/60?/64 — 8 HIŠNIH (s53: 7/60?/21; s54: 4; s55: 1/13/19/64) — druga največja skupina po Grubli?/Krafing?/Dobrna?",
+    "★★ LOONPF?/LOOPF? SKUPINA: 5/16/17/20/22/23 — 6 HIŠNIH (s49: 17; s53: 16/20/23; s55: 5/16/22) — ★ R1 ženin »Loopf? 16« + R2 ženin »Loopf? 22« + R9 nevesta »Loonpf? 5«",
+    "★ DOBRNA SKUPINA: 8/11/12/13/28/36/77? — 6+ HIŠNIH (s55 R2 nevesta »Dobrna 13« = NOVA hišna); ★ Dobrau? 2 (R1 nevesta) = NOVA hišna (2/15/23) — možno Dobrna = Dobrau? (ODPR TO)",
+    "★ GRUBLI POTRDITVI: 19 (R4 ženin) = s46 R7 (druga pojava); 11 (R5 ženin) = s46 R1 (tretja pojava); 29 (R6 ženin) = s31 R8/pilot (druga pojava); 42 (R9 ženin) = s30 R23/s32 R6 (tretja pojava) — ★ Grubli skupina zdaj ≥30 hišnih",
+    "★ PRVN?L? SKUPINA: 2/8/14/20/22 — 5 HIŠNIH (s53: 20; s54: 8/14; s55: 2/22 — NOVI hišni 2/22)",
+    "★ »9to 3« (R8 ženin) = DESETA pojava »9to« (s42–s54: ≥9) — rešiti v passu",
+    "★★ ANOTACIJA »1650« ×4 (s53 R4; s54 R3; s54 R8/R9; s55 R7 ob »Prstli? 19«) — PONAVLJAJČA SE marginalna markacija (knjižnica/folio referenca?) — ODPR TO",
+    "»Stupnig? 33 [~]« (R3 ženin) — NOVO X-OPEN (edina pojava; možno »Stupnik?«/»Stubnig?«?)",
+    "★ Podnapisi: »Grubli? 19 + ln [~]« (R4) in »Grubli? 11 + mir?n [~]« (R5) — podnapisi X-OPEN [~]",
+    "★ R1 mesec »Jenner« [Januar?] ANOMALIJA (nerekronološki po s54 februar ×9) — možno februar/motno branje — ODPR TO",
+    "★ Onomastika: Mling? (R1 ženin priimek — s38/s40/s50/s54 ponovitev), Ml?nar? (R6 ženin priimek — s43/s45/s46/s48/s49 ponovitev), Margareta? (R8 nevesta — NOVO), Pf?r?…? (R3/R4/R7/R8/R9)",
+    "★ ★ R6 nevesta 36 let > ženin 30 let; R5 nevesta 38 > ženin 28 — nevesti starejše odženinov (redko!); ★ R10 nevesta 36 let",
+    "★ November = PRVI november v novi seriji (s46: november 1849)",
+    "desna stran (starši/Urkunden) ni brana 1:1 — grobo, vse z [~]"
+  ],
+  "VPISI_s55": [
+    {
+      "st": 1,
+      "datum": "26. [Jenner/Januar?/Februar?] 1853 [★ ANOMALIJA meseca]",
+      "kraja": "Loopf?/Loonpf? 16 [~] (ženin) / Dobrau? 2 [~] (nevesta)",
+      "zenin": "Jožef? Mling?…/Mling…? (½ gub?len), 24 let",
+      "nevesta": "Katharina? … [~], 18 let",
+      "opomba": "★ ★ »Loopf? 16« = Loonpf? skupina (s49: 17; s53: 16/20/23); ★ »Dobrau? 2« NOVA hišna (2/15/23); ★ ★ mesec ANOMALIJA (Jenner? po februarju s54)"
+    },
+    {
+      "st": 2,
+      "datum": "2. [februar/marec?] 1853 [~ mesec]",
+      "kraja": "Loopf?/Loonpf? 22 [~] (ženin) / Dobrna 13 [~] (nevesta)",
+      "zenin": "Mat?ija? Plevlj?…?/Ple…? [~] (½ gublen), 24 let",
+      "nevesta": "Marija? … [~], 18 let",
+      "opomba": "★ »Loopf? 22« NOVA hišna Loonpf? skupine; ★ »Dobrna 13« NOVA hišna Dobrna skupine (8/11/12/13/28/36/77?)"
+    },
+    {
+      "st": 3,
+      "datum": "2. [februar/marec?] 1853 [~ mesec]",
+      "kraja": "»Stupnig? 33 [~]« (ženin) / Grun? 20 [~] (nevesta)",
+      "zenin": "Leonhard? Pf?r?…?/Pf…?…? (½ gublen), 21 let",
+      "nevesta": "Marija? … [~], 22 let",
+      "opomba": "★ »Stupnig? 33« NOVO X-OPEN (edina pojava); ★ »Leonhard?« NOVA onomastika; ★ Grun? 20 = Nova hišna Grun? skupine"
+    },
+    {
+      "st": 4,
+      "datum": "6. [februar/marec?] 1853 [~ mesec]",
+      "kraja": "Grubli? 19 + »ln [~]« (ženin) / Prvn?l? 2 [~] (nevesta)",
+      "zenin": "Mat?ija? Pf?r?…? [~] (½ gublen), 23 let",
+      "nevesta": "Marija? … [~], 19 let",
+      "opomba": "★ Grubli 19 = POTRDITEV s46 R7 (druga pojava); ★ »Prvn?l? 2« NOVA hišna (2/8/14/20/22); ★ podnapis »ln [~]« X-OPEN"
+    },
+    {
+      "st": 5,
+      "datum": "13. april 1853",
+      "kraja": "Grubli? 11 + »mir?n [~]« (ženin) / Prvn?l? 22 [~] (nevesta)",
+      "zenin": "Mat?ija? Pf?r?…?/Pf?l?…? [~] (½ gublen), 28 let",
+      "nevesta": "Marija? … [~], 38 let",
+      "opomba": "★ Grubli 11 = POTRDITEV s46 R1 (tretja pojava); ★ »Prvn?l? 22« NOVA hišna; ★ ★ nevesta 38 let > ženin 28 (nevesta starejša); ★ april = prvi april v 1853"
+    },
+    {
+      "st": 6,
+      "datum": "2. maj 1853",
+      "kraja": "Grubli? 29 [~] (ženin) / Grubli? 64 [~] (nevesta)",
+      "zenin": "Mat?ija? Ml?nar? [~] (½ gublen), 30 let",
+      "nevesta": "Marija? … [~], 36 let",
+      "opomba": "★★ Grubli 64 = PETA pojava (s38/s39/s46 ×2) — NAJvečji cross-link; ★ Grubli 29 = POTRDITEV s31 R8/pilot (druga pojava); ★ ★ nevesta 36 > ženin 30; ★ »Ml?nar?« = s43/s45/s46/s48/s49 ponovitev; ★ maj = prvi maj v 1853"
+    },
+    {
+      "st": 7,
+      "datum": "5. [maj?] 1853 [~ mesec]",
+      "kraja": "»Prstli? 19 + 1650 [~]« (ženin) / »Prstli? 64 [~]« (nevesta)",
+      "zenin": "Jožef? Pf?r?…?/Pf…?…? (½ gublen), 23 let",
+      "nevesta": "Katharina? … [~], 18 let",
+      "opomba": "★★ Prstli? 19/64 = PRSTLI? skupina 8 hišnih (1/4/7/13/19/21/60?/64); ★ ★ anotacija »1650« ×4; ★ obe stranki Prstli? (ista skupnost)"
+    },
+    {
+      "st": 8,
+      "datum": "15. [maj?] 1853 [~ mesec]",
+      "kraja": "»9to 3 [~]« (ženin) / [~] 3 [~] (nevesta)",
+      "zenin": "Mat?ija? Pf?r?…?…/Ml?nar? [~] (Ml?dz?n?kh?), 32 let",
+      "nevesta": "Margareta? [~], 20 let",
+      "opomba": "★ »9to« DESETA pojava; ★ »Margareta?« NOVA onomastika; ★ nevesta Wohnort [~] 3 [~]"
+    },
+    {
+      "st": 9,
+      "datum": "10. julij 1853",
+      "kraja": "Grubli? 42 [~] (ženin) / Loonpf? 5 [~] (nevesta)",
+      "zenin": "Mat?ija? Pf?r?…?/Pf…?…? (½ gublen), 29 let",
+      "nevesta": "Lucija? … [~], 24 let",
+      "opomba": "★ Grubli 42 = POTRDITEV s30 R23/s32 R6 (tretja pojava); ★ ★ »Loonpf? 5« NOVA hišna (Loonpf? skupina 5/16/17/20/22/23); ★ julij = prvi julij v 1853"
+    },
+    {
+      "st": 10,
+      "datum": "6. november 1853",
+      "kraja": "Prstli? 13 [~] (ženin) / Prstli? 1 [~] (nevesta)",
+      "zenin": "Jožef? … [~] (½ gublen), 26 let",
+      "nevesta": "Marija? … [~], 36 let",
+      "opomba": "★ Prstli? 13/1 = NOVI hišni (skupina 1/4/7/13/19/21/60?/64); ★ ★ nevesta 36 let; ★ ★ NOVEMBER = prvi v novi seriji; ★ ★ zapira stran 105/106 — naslednja stran (s56) nadaljuje 1853/1854 [~]"
+    }
+  ]
+}

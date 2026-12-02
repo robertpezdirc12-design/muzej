@@ -18,10 +18,10 @@
     {
       "st": 6,
       "datum": "29. junij 1845",
-      "kraja": "Pristaja? [~] 28 × Pristaja? [~] 25",
+      "kraja": "Prilosje 27 × Prilosje 35",
       "zenin": "Math. Šte[g]ina? [~] ¼ Gribljo[š?] (23 let)",
       "nevesta": "Catharina Nemanich? [~] ½ Gribljo[š?] (21 let)",
-      "opomba": "★ Pristaja? 28 + 25 (klaster: 10, 25, 26, 28, 30, 32)"
+      "opomba": "★ Prilosje 27 + 35 (POPRAVEK P281: prej brano 28/25; klaster: 10, 26, 27, 28, 30, 32, 35)"
     },
     {
       "st": 7,
@@ -29,7 +29,7 @@
       "kraja": "Pristaja? [~] 28 × Krafing? [~] 2",
       "zenin": "Johann Šte[g]ina? [~] ¼ Gribl. (25 let)",
       "nevesta": "Catharina Bedir? [~] ½ Gribl. Le plum? (17 let)",
-      "opomba": "★★ Pristaja? 28 DRUGIČ ISTEGA DNE (št. 6 + 7); ★ Krafing? 2 nova hišna (klaster: 2, 6, 7, 11, 13, 26, 36, 38, 40 + 20)"
+      "opomba": "★ Prilosje 28 (POPRAVEK P281: št. 6 ženin je 27, ne 28 — ni dvojne pojave iste hiše istega dne); ★ Krafing? 2 nova hišna (klaster: 2, 6, 7, 11, 13, 26, 36, 38, 40 + 20)"
     },
     {
       "st": 8,
@@ -89,7 +89,7 @@
     }
   ],
   "GRIBLJE_NOVO_s37": [
-    "hišne št. s37 (berljivo): 14 (Unter-Zgaurs? Gass Matingg), 2 (Primošt?), 28/25 (Pristaja?), 2 (Krafing?), 2 (Boršt?), 21/25/19 (Oberdo.?), 11 (Krafing?), 35 (Gruble), 60 (Gruble), 4 (Otok), 23 (Dožinus? Gass Matingg), 30/25 (Zafajz?), 18?/[~], 13 (Lisinc? Gass)",
+    "hišne št. s37 (berljivo): 14 (Unter-Zgaurs? Gass Matingg), 2 (Primošt?), 27/35 (Prilosje), 2 (Krafing?), 2 (Boršt?), 21/25/19 (Oberdo.?), 11 (Krafing?), 35 (Gruble), 60 (Gruble), 4 (Otok), 23 (Dožinus? Gass Matingg), 30/25 (Zafajz?), 18?/[~], 13 (Lisinc? Gass)",
     "★★ Matingg/Mottling/Gass klaster: »Unter-Zgaurs? Gass Matingg 14« + »Dožinus? Dorf Gass Matingg 23« + s36 »Sturigr? Gass 10 Mottling« + s30/s31/s32 »St. Matingg« — ENO krajinsko ime z okrnjenimi oblikami in elementom »Gass« (dedelnik?)",
     "★★★ TOMAŽIČ/TOMAŽINČIČ (št. 10) = SLOVENSKI PRIIMEK v nemškem registerju (oče Matth. Tomažich?); desni stolpec št. 14: »Jurgij? Domanjns? Španovščičanom?« — onomastika: mejni pas Nemet/Slovenec; register ima nemško opombo »poreslov.« [~]",
     "★★ Gruble 60 (št. 10) — četrta najvišja hišna (75 > 63 > 60); ★★ ženin 48 let — najstarejši moški v seriji",

@@ -1,11 +1,11 @@
-# P267 — katalog hišnih številk serije (pilot + s25–s37 + s38–s49)
+# P267 — katalog hišnih številk serije (pilot + s25–s37 + s38–s49 + s50–s61)
 
 Nastalo: 2. 12. 2026 · metoda: programska ekstrakcija iz `p267-pilot-facts.json` in `p267-s25…s37-facts.json` (polje `kraja` vsake vrstice).
 Obseg: 15 skenov, 125 vrstic, 238 parov (naselje, hišna). Hišne št. v tej matriki so **prebivališke, ne edinstvene** (ista št. se pojavi kot ženinova in nevestina; s35/s36/s37).
-**Dodano 2. 12. 2026: Del B (serija s38–s49, 12 skenov, 101 vrstica, 179 parov) — glej spodnji del datoteke.** Skupaj: 27 skenov, 226 vrstic.
+**Dodano 2. 12. 2026: Del B (serija s38–s49, 12 skenov, 102 vrstici, 179 parov) in Del C (serija s50–s61, 12 skenov, 109 vrstic, 198 parov) — glej spodnja dela datoteke.** Skupaj: 39 skenov, 336 vrstic, 615 parov (238 + 179 + 198; v katalogu navedenih 488 unikatnih parov: 187 + 159 + 142).
 
 **Omejitve:** priimki so groba heuristika iz polj `zenin`/`nevesta` (zadnji bes pred krajškim priponkom); niso paleografsko potrjeni. Tokeni kot »Le«/»Dsja?«/»full« niso priimki, temveč ostanki krajših priponk — brati skupaj z virom (facts JSON). Naselja z manj kot 2 hišami so v spodnjem razdelku.
-**Združitve (X-OPEN):** Krafing?=Krajing?/Kranovig?/Granovige?/Krag[s]ovigh?; Dobršt?=Dobrau?/Dobran?/Draffigh?; Zinkofče?=Zarkofče?; Matingg?=Mottling?=Gass; Primošt?=Primojost?; Oberdo?=Obervl?.
+**Združitve (X-OPEN):** Krasinz (Krasinec) [prej »Krafing?«]=Krajing?/Kranovig?/Granovige?/Krag[s]ovigh?; Dobršt?=Dobrau?/Dobran?/Draffigh?; Zinkofče?=Zarkofče?; Matingg?=Mottling?=Gass; Primošt?=Primojost?; Oberdo?=Obervl?.
 
 ## Glavne skupine (≥2 hišne številke)
 
@@ -47,7 +47,7 @@ Obseg: 15 skenov, 125 vrstic, 238 parov (naselje, hišna). Hišne št. v tej mat
 | 74 | s26 (št. 16, 24. avgust 1840; Dragoffl) |
 | 75 | s34 (št. 1, 22. november 1843; Le) |
 
-### Krafing/Krajing klan — 23 hiš: 2, 3, 4, 6, 7, 11, 13, 14, 15, 16, 18, 20, 21, 23, 24, 26, 28, 29, 36, 38, 40, 42, 43
+### Krasinz (Krasinec) [prej »Krafing«]/Krajing klan — 23 hiš: 2, 3, 4, 6, 7, 11, 13, 14, 15, 16, 18, 20, 21, 23, 24, 26, 28, 29, 36, 38, 40, 42, 43
 
 | hiša | pojavitve (sken, št. vrstice, datum; ženin · nevesta) |
 |---|---|
@@ -157,7 +157,7 @@ Obseg: 15 skenov, 125 vrstic, 238 parov (naselje, hišna). Hišne št. v tej mat
 | 28 | s25 (št. 7, 18. februar 1840; Stanzlmigh?)) |
 | 41 | s27 (št. 2, 3. januar 1841; Dsja?) · s27 (št. 3, 3. januar 1841; Dsja?) |
 
-### Pristaja — 6 hiš: 10, 25, 26, 28, 30, 32
+### Prilosje (Priložje) [prej brano »Pristaja«] — 7 hiš: 10, 26, 27, 28, 30, 32, 35
 
 | hiša | pojavitve (sken, št. vrstice, datum; ženin · nevesta) |
 |---|---|
@@ -298,13 +298,13 @@ Obseg: 15 skenov, 125 vrstic, 238 parov (naselje, hišna). Hišne št. v tej mat
 
 | naselje | hiša | pojavitve | imenovane pojavitve |
 |---|---|---|---|
-| Krafing/Krajing klan | 13 | 6 | 5 |
+| Krasinz (Krasinec) [prej »Krafing«]/Krajing klan | 13 | 6 | 5 |
 | Podbrd | 11 | 4 | 4 |
-| Krafing/Krajing klan | 6 | 4 | 3 |
+| Krasinz (Krasinec) [prej »Krafing«]/Krajing klan | 6 | 4 | 3 |
 | Gruble | 21 | 3 | 3 |
 | Gruble | 48 | 3 | 3 |
 | Gruble | 67 | 3 | 3 |
-| Krafing/Krajing klan | 7 | 3 | 3 |
+| Krasinz (Krasinec) [prej »Krafing«]/Krajing klan | 7 | 3 | 3 |
 | Primošt/Primojost | 3 | 3 | 3 |
 | Boršt | 18 | 2 | 2 |
 | Dobršt/Dobrau/Dobran | 9 | 2 | 2 |
@@ -320,10 +320,10 @@ Obseg: 15 skenov, 125 vrstic, 238 parov (naselje, hišna). Hišne št. v tej mat
 | Gruble | 42 | 2 | 2 |
 | Gruble | 44 | 2 | 2 |
 | Gruble | 52 | 2 | 2 |
-| Krafing/Krajing klan | 11 | 2 | 2 |
-| Krafing/Krajing klan | 14 | 2 | 2 |
-| Krafing/Krajing klan | 18 | 2 | 2 |
-| Krafing/Krajing klan | 40 | 2 | 2 |
+| Krasinz (Krasinec) [prej »Krafing«]/Krajing klan | 11 | 2 | 2 |
+| Krasinz (Krasinec) [prej »Krafing«]/Krajing klan | 14 | 2 | 2 |
+| Krasinz (Krasinec) [prej »Krafing«]/Krajing klan | 18 | 2 | 2 |
+| Krasinz (Krasinec) [prej »Krafing«]/Krajing klan | 40 | 2 | 2 |
 | Otok | 4 | 2 | 2 |
 | Podbrd | 8 | 2 | 2 |
 | Podbrd | 41 | 2 | 2 |
@@ -344,7 +344,7 @@ Pilot v `src/data/atlas/houses.ts` šele po človeški paleografski potrditvi im
 ## Del B: serija s38–s49 — katalog hišnih številk (dodano 2. 12. 2026)
 
 Nastalo: 2. 12. 2026 · metoda: programska ekstrakcija iz `p267-s38…s49-facts.json` (polje `kraja` vsake vrstice).
-Obseg: 12 skenov, 101 vrstica, 179 parov (naselje, hišna) v Delu B.
+Obseg: 12 skenov, 102 vrstici, 179 parov (naselje, hišna) v Delu B.
 
 **Omejitve (Del B):** priimki v tabelah so groba heuristika (včasih imensko ime namesto priimka) in NISO paleografsko potrjeni — vir resnice so facts JSON (`p267-sNN-facts.json`, polji `zenin`/`nevesta`/`kraja`). Hišne št. z [?] v facts so negotove in tu brez oznake. Del B je indeks, ne nadomestek 1:1 branja.
 
@@ -387,7 +387,7 @@ Obseg: 12 skenov, 101 vrstica, 179 parov (naselje, hišna) v Delu B.
 | 63 | s46 (št. 6, 19. junij 1849; Pri?ger?) |
 | 64 | s39 (št. 3, 20. marec 1846; Zvagrer?) · s39 (št. 5, 3. maj 1846; Mareding?) · s46 (št. 2, 14. [~] 1849; Gr?nar?) |
 
-#### Pristaj — 18 hiš: 2, 4, 5, 6, 11, 12, 13, 18, 21, 23, 27, 28, 29, 30, 31, 33, 39, 40
+#### Prilosje (Priložje) [prej brano »Pristaj«] — 18 hiš: 2, 4, 5, 6, 11, 12, 13, 18, 21, 23, 27, 28, 29, 30, 31, 33, 39, 40
 
 | hiša | pojavitve (sken, št. vrstice, datum; priimek?) |
 |---|---|
@@ -490,7 +490,7 @@ Obseg: 12 skenov, 101 vrstica, 179 parov (naselje, hišna) v Delu B.
 | 36 | s38 (št. 1, 15. julij 1845; Romarig?) |
 | 77 | s38 (št. 5, 23. november 1845; Zangl?) |
 
-#### Pristaja — 4 hiš: 3, 22, 28, 42
+#### Prilosje (Priložje) [prej brano »Pristaja«] — 4 hiš: 3, 22, 28, 42
 
 | hiša | pojavitve (sken, št. vrstice, datum; priimek?) |
 |---|---|
@@ -650,3 +650,236 @@ Obseg: 12 skenov, 101 vrstica, 179 parov (naselje, hišna) v Delu B.
 - s47 št. 6 (nevesta): »9to? [~]«
 - s48 št. 6 (nevesta): [~]
 - s48 št. 8 (nevesta): Prstaj? [~]
+
+## Del C: serija s50–s61 — katalog hišnih številk (dodano 2. 12. 2026)
+
+Nastalo: 2. 12. 2026 · metoda: programska ekstrakcija iz `p267-s50…s61-facts.json` (polje `kraja` vsake vrstice).
+Obseg: 12 skenov (s50–s61), 109 vrstic, 198 parov (naselje, hišna) v Delu C; folio 95→118; leta 1851–1856.
+
+**Omejitve (Del C):** priimki v tabelah so groba heuristika (včasih imensko ime namesto priimka) in NISO paleografsko potrjeni — vir resnice so facts JSON (`p267-sNN-facts.json`, polji `zenin`/`nevesta`/`kraja`). Hišne št. z [?] v facts so negotove in tu brez oznake. Del C je indeks, ne nadomestek 1:1 branja.
+
+**Združitve (X-OPEN, potrjene v seriji):** Grubli?=Grubi? (ista skupina, združeno); Loopf?=Loonpf? (združeno); Prstli?/Pristaj?/Pristaja = RAZREŠENO (P276, glej notes §39): vse tri oblike so isto naselje »Prilosje« = Priložje (1:1 zoom: s37 »Prilosje«, s57 deljeno »Prilo-/sje«); Prunfing?/Pr?n?f?/Pr?n?…? (združeno v Prunfing?); Grun? Doly? (združeno); Dobrna/Dobrau? (možna ista skupina — tu ločeno, kot v Delu B); Obl?/Otbl? (možna ista skupina — tu ločeno); M?lling/M?lln?/Mling? (možna ista družina — tu ločeno); Primošt?/Primo? (možna ista skupina — tu ločeno).
+**Nova X-OPEN naselja (edina pojava):** Zablna? (3 pojave, s59 — NOVO NASELJE); ZALAR? (≥6 pojav, s59+s60 — NOVA DRUŽINA); Sabl?l?c? (s58); Kljufec? (s58); Savo? gupfn (s58); Brust? (s60); Hance? (s60); Horyak? (s60); Planiš? (s61); Stupnig? (s55/s57); »+ ln« podnapis ×3+ (s57/s58/s61).
+
+### Glavne skupine Dela C (≥2 hišne številke)
+
+#### Grubli? — 27 hiš: 1, 3, 4, 6, 7, 8, 10, 11, 16, 17, 18, 19, 20, 21, 23, 24, 26, 28, 29, 34, 38, 42, 46, 55, 60, 62, 64
+
+| hiša | pojavitve (sken, št. vrstice, vloga; datum) |
+|---|---|
+| 1 | s51 (št. 4, nevesta; 20. [Februar?] 1851 [~ mesec]) · s54 (št. 8, nevesta; 2. februar 1853) · s54 (št. 9, nevesta; 2. februar 1853) |
+| 3 | s58 (št. 3, nevesta; 28. jänner 1855) · s59 (št. 5, ženin; 18. februar 1855) · s59 (št. 9, nevesta; 29. [isti mesec kot R8?] 1855) |
+| 4 | s56 (št. 1, nevesta; 1. februar 1854) · s60 (št. 4, nevesta; 11. november 1855) |
+| 6 | s58 (št. 9, ženin; 14. februar 1855) |
+| 7 | s50 (št. 8, ženin; 19. februar 1851) |
+| 8 | s61 (št. 2, ženin; 23. jänner 1856) |
+| 10 | s50 (št. 1, nevesta; 12. februar 1851) |
+| 11 | s55 (št. 5, ženin; 13. april 1853) |
+| 16 | s58 (št. 7, nevesta; 7. februar 1855) |
+| 17 | s58 (št. 8, ženin; 14. februar 1855) |
+| 18 | s58 (št. 1, ženin; 15. november 1854) · s58 (št. 2, nevesta; 15. november 1854) |
+| 19 | s55 (št. 4, ženin; 6. [februar/marec?] 1853 [~ mesec]) |
+| 20 | s50 (št. 8, nevesta; 19. februar 1851) · s58 (št. 9, nevesta; 14. februar 1855) |
+| 21 | s53 (št. 9, nevesta; 26. [~] 1853 [~ mesec; možno 28.]) |
+| 23 | s59 (št. 2, ženin; 14. februar 1855) |
+| 24 | s56 (št. 5, ženin; 8. februar 1854) · s56 (št. 5, nevesta; 8. februar 1854) · s61 (št. 7, ženin; 30. jänner 1856 [~ mesec implied]) · s61 (št. 7, nevesta; 30. jänner 1856 [~ mesec implied]) |
+| 26 | s57 (št. 5, ženin; 26. februar 1854) · s57 (št. 5, nevesta; 26. februar 1854) |
+| 28 | s60 (št. 4, ženin; 11. november 1855) |
+| 29 | s55 (št. 6, ženin; 2. maj 1853) · s59 (št. 10, ženin; 17. junij? [~] 1855) · s60 (št. 6, ženin; 23. november 1855) · s61 (št. 1, ženin; 22. jänner 1856) |
+| 34 | s50 (št. 10, ženin; 19. februar 1851) · s60 (št. 9, ženin; 23. jänner 1856? [~]) |
+| 38 | s59 (št. 4, nevesta; 14. februar 1855) · s60 (št. 6, nevesta; 23. november 1855) |
+| 42 | s55 (št. 9, ženin; 10. julij 1853) |
+| 46 | s59 (št. 8, nevesta; 29. [mesec s popravki — April črtano; Augšt?/Jänner? ~] 1855) · s60 (št. 5, nevesta; 14. november 1855) |
+| 55 | s54 (št. 9, ženin; 2. februar 1853) |
+| 60 | s51 (št. 6, nevesta; 26. [~] 1851 [~ mesec]) · s59 (št. 4, ženin; 14. februar 1855) |
+| 62 | s57 (št. 2, ženin; 15. februar 1854) · s57 (št. 2, nevesta; 15. februar 1854) · s59 (št. 2, nevesta; 14. februar 1855) |
+| 64 | s55 (št. 6, nevesta; 2. maj 1853) |
+
+#### Prilosje (Priložje) [prej brano »Prstli?«] — 27 hiš: 1, 2, 3, 4, 5, 6, 7, 9, 10, 12, 13, 14, 19, 21, 23, 24, 26, 28, 29, 30, 32, 34, 39, 40, 43, 60, 64
+**Priložje čez vse dele (P281):** unija 33 hišnih: 1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12, 13, 14, 18, 19, 21, 23, 24, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 39, 40, 43, 60, 64; v vseh treh delih: 28, 30; Del A∩C: 10, 26, 28, 30, 32; Del B∩C: 2, 4, 5, 6, 12, 13, 21, 23, 28, 29, 30, 39, 40.
+
+| hiša | pojavitve (sken, št. vrstice, vloga; datum) |
+|---|---|
+| 1 | s55 (št. 10, nevesta; 6. november 1853) |
+| 2 | s56 (št. 9, ženin; 13. februar 1854) · s61 (št. 9, nevesta; 2. februar 1856) |
+| 3 | s56 (št. 9, nevesta; 13. februar 1854) · s58 (št. 5, ženin; 7. februar 1855) · s60 (št. 2, nevesta; 21. oktober 1855) · s60 (št. 8, nevesta; 23. jänner 1856? [~]) |
+| 4 | s54 (št. 7, nevesta; 2. februar 1853) · s58 (št. 4, ženin; 31. jänner 1855) · s59 (št. 10, nevesta; 17. junij? [~] 1855) · s60 (št. 3, nevesta; 30. Oktober 1855 [~ mesec implied iz R2]) |
+| 5 | s56 (št. 4, ženin; 8. februar 1854) |
+| 6 | s56 (št. 7, nevesta; 8. februar 1854) · s60 (št. 8, ženin; 23. jänner 1856? [~]) · s61 (št. 6, nevesta; 30. jänner 1856) |
+| 7 | s53 (št. 4, ženin; 29. [~] 1852 [~ mesec]) |
+| 9 | s57 (št. 8, ženin; 10. september 1854) |
+| 10 | s57 (št. 4, nevesta; 22. februar 1854) · s61 (št. 5, nevesta; 24. jänner 1856) |
+| 12 | s61 (št. 8, ženin; 30. februar 1856? [~]) |
+| 13 | s55 (št. 10, ženin; 6. november 1853) |
+| 14 | s56 (št. 4, nevesta; 8. februar 1854) |
+| 19 | s55 (št. 7, ženin; 5. [maj?] 1853 [~ mesec]) · s56 (št. 3, ženin; 8. februar 1854) · s58 (št. 6, nevesta; 7. februar 1855) · s61 (št. 9, ženin; 2. februar 1856) |
+| 21 | s53 (št. 9, ženin; 26. [~] 1853 [~ mesec; možno 28.]) · s56 (št. 8, nevesta; 13. februar 1854) · s57 (št. 3, nevesta; 22. februar 1854) · s61 (št. 5, ženin; 24. jänner 1856) |
+| 23 | s57 (št. 9, ženin; 23. oktober 1854) |
+| 24 | s56 (št. 3, nevesta; 8. februar 1854) · s57 (št. 9, nevesta; 23. oktober 1854) · s59 (št. 1, nevesta; 14. februar 1855) |
+| 26 | s57 (št. 7, nevesta; 9. julij 1854) |
+| 28 | s57 (št. 7, ženin; 9. julij 1854) · s59 (št. 3, nevesta; 14. februar 1855) |
+| 29 | s61 (št. 2, nevesta; 23. jänner 1856) |
+| 30 | s56 (št. 1, ženin; 1. februar 1854) · s57 (št. 8, nevesta; 10. september 1854) |
+| 32 | s61 (št. 6, ženin; 30. jänner 1856) |
+| 34 | s59 (št. 7, nevesta; 18. februar 1855) |
+| 39 | s60 (št. 2, ženin; 21. oktober 1855) |
+| 40 | s58 (št. 8, nevesta; 14. februar 1855) |
+| 43 | s56 (št. 2, nevesta; 3. februar 1854) |
+| 60 | s53 (št. 4, nevesta; 29. [~] 1852 [~ mesec]) |
+| 64 | s55 (št. 7, nevesta; 5. [maj?] 1853 [~ mesec]) |
+
+#### Obl? — 9 hiš: 1, 2, 4, 6, 8, 9, 18, 19, 20
+
+| hiša | pojavitve (sken, št. vrstice, vloga; datum) |
+|---|---|
+| 1 | s60 (št. 7, nevesta; 13./15.? jänner 1856? [~]) |
+| 2 | s52 (št. 7, ženin; 11. februar 1852) |
+| 4 | s61 (št. 3, ženin; 23. jänner 1856) |
+| 6 | s57 (št. 1, nevesta; 15. februar 1854) · s58 (št. 1, nevesta; 15. november 1854) · s58 (št. 6, ženin; 7. februar 1855) |
+| 8 | s59 (št. 5, nevesta; 18. februar 1855) · s59 (št. 6, nevesta; 18. februar 1855) |
+| 9 | s57 (št. 6, ženin; 26. februar 1854) · s57 (št. 6, nevesta; 26. februar 1854) |
+| 18 | s50 (št. 4, nevesta; 19. februar 1851) · s54 (št. 1, ženin; 2. februar 1853) · s54 (št. 2, nevesta; 2. februar 1853) · s58 (št. 4, nevesta; 31. jänner 1855) |
+| 19 | s52 (št. 3, ženin; 11. februar 1852) |
+| 20 | s57 (št. 1, ženin; 15. februar 1854) |
+
+#### Prvn?l? — 7 hiš: 2, 8, 14, 20, 22, 23, 38
+
+| hiša | pojavitve (sken, št. vrstice, vloga; datum) |
+|---|---|
+| 2 | s55 (št. 4, nevesta; 6. [februar/marec?] 1853 [~ mesec]) |
+| 8 | s54 (št. 6, ženin; 2. februar 1853) |
+| 14 | s54 (št. 1, nevesta; 2. februar 1853) |
+| 20 | s53 (št. 6, nevesta; 8. september 1852) |
+| 22 | s55 (št. 5, nevesta; 13. april 1853) · s56 (št. 7, ženin; 8. februar 1854) |
+| 23 | s56 (št. 6, nevesta; 8. februar 1854) |
+| 38 | s56 (št. 8, ženin; 13. februar 1854) |
+
+#### Dobrna — 6 hiš: 8, 11, 12, 13, 28, 36
+
+| hiša | pojavitve (sken, št. vrstice, vloga; datum) |
+|---|---|
+| 8 | s54 (št. 5, nevesta; 2. [September?? 1853] [★ ANOMALIJA]) |
+| 11 | s52 (št. 5, ženin; 11. februar 1852) |
+| 12 | s53 (št. 7, ženin; 23. jänner (januar) 1853) |
+| 13 | s55 (št. 2, nevesta; 2. [februar/marec?] 1853 [~ mesec]) |
+| 28 | s53 (št. 7, nevesta; 23. jänner (januar) 1853) |
+| 36 | s50 (št. 2, nevesta; 16. februar 1851) |
+
+#### Grun? Doly — 6 hiš: 13, 21, 26, 32, 33, 54
+
+| hiša | pojavitve (sken, št. vrstice, vloga; datum) |
+|---|---|
+| 13 | s56 (št. 2, ženin; 3. februar 1854) · s61 (št. 4, ženin; 23. jänner 1856) |
+| 21 | s61 (št. 4, nevesta; 23. jänner 1856) |
+| 26 | s57 (št. 3, ženin; 22. februar 1854) |
+| 32 | s51 (št. 3, ženin; 19. [~] 1851 [~ mesec]) |
+| 33 | s60 (št. 9, nevesta; 23. jänner 1856? [~]) |
+| 54 | s54 (št. 8, ženin; 2. februar 1853) |
+
+#### Prunfing? — 6 hiš: 8, 13, 17, 22, 26, 30
+
+| hiša | pojavitve (sken, št. vrstice, vloga; datum) |
+|---|---|
+| 8 | s53 (št. 2, nevesta; 9. [Junij?/Junny?] 1852 [★ mesec X-OPEN]) |
+| 13 | s51 (št. 1, ženin; 7. [Jenner/Januar?] 1851 [★ kronološki nesklad s s50]) · s59 (št. 7, ženin; 18. februar 1855) · s60 (št. 1, nevesta; 26. avgšt 1855) |
+| 17 | s58 (št. 3, ženin; 28. jänner 1855) · s59 (št. 1, nevesta; 14. februar 1855) |
+| 22 | s51 (št. 5, ženin; 22. December 1851 [~ leto; možno Novembar]) |
+| 26 | s58 (št. 7, ženin; 7. februar 1855) |
+| 30 | s51 (št. 6, ženin; 26. [~] 1851 [~ mesec]) · s52 (št. 1, ženin; 4. februar 1852) |
+
+#### 9to — 5 hiš: 3, 10, 19, 24, 26
+
+| hiša | pojavitve (sken, št. vrstice, vloga; datum) |
+|---|---|
+| 3 | s55 (št. 8, ženin; 15. [maj?] 1853 [~ mesec]) |
+| 10 | s54 (št. 4, nevesta; 2. februar 1853) |
+| 19 | s54 (št. 4, ženin; 2. februar 1853) |
+| 24 | s56 (št. 6, ženin; 8. februar 1854) |
+| 26 | s51 (št. 2, ženin; 1. [~] 1851 [~ mesec]) |
+
+#### Loopf?/Loonpf? — 4 hiš: 5, 16, 22, 23
+
+| hiša | pojavitve (sken, št. vrstice, vloga; datum) |
+|---|---|
+| 5 | s55 (št. 9, nevesta; 10. julij 1853) |
+| 16 | s53 (št. 1, nevesta; 11. februar 1852) · s55 (št. 1, nevesta; 26. [Jenner/Januar?/Februar?] 1853 [★ ANOMALIJA meseca]) |
+| 22 | s55 (št. 2, nevesta; 2. [februar/marec?] 1853 [~ mesec]) |
+| 23 | s53 (št. 3, nevesta; 16. [~] 1852 [~ mesec]) |
+
+#### Dobrau? — 3 hiš: 2, 15, 23
+
+| hiša | pojavitve (sken, št. vrstice, vloga; datum) |
+|---|---|
+| 2 | s55 (št. 1, nevesta; 26. [Jenner/Januar?/Februar?] 1853 [★ ANOMALIJA meseca]) |
+| 15 | s52 (št. 4, nevesta; 11. februar 1852) |
+| 23 | s52 (št. 1, nevesta; 4. februar 1852) |
+
+#### Fip?n? — 3 hiš: 2, 9, 14
+
+| hiša | pojavitve (sken, št. vrstice, vloga; datum) |
+|---|---|
+| 2 | s51 (št. 8, ženin; 4. februar 1852) |
+| 9 | s52 (št. 4, ženin; 11. februar 1852) |
+| 14 | s51 (št. 7, ženin; 1. februar 1852) |
+
+#### Otbl? — 3 hiš: 4, 10, 19
+
+| hiša | pojavitve (sken, št. vrstice, vloga; datum) |
+|---|---|
+| 4 | s50 (št. 6, nevesta; 19. februar 1851) |
+| 10 | s53 (št. 8, nevesta; 26. [~] 1853 [~ mesec]) |
+| 19 | s53 (št. 6, ženin; 8. september 1852) |
+
+#### Zablna? — 3 hiš: 9, 30, 31
+
+| hiša | pojavitve (sken, št. vrstice, vloga; datum) |
+|---|---|
+| 9 | s59 (št. 8, ženin; 29. [mesec s popravki — April črtano; Augšt?/Jänner? ~] 1855) |
+| 30 | s59 (št. 9, ženin; 29. [isti mesec kot R8?] 1855) |
+| 31 | s59 (št. 3, ženin; 14. februar 1855) |
+
+#### Dmnk? — 2 hiš: 11, 16
+
+| hiša | pojavitve (sken, št. vrstice, vloga; datum) |
+|---|---|
+| 11 | s54 (št. 3, ženin; 2. februar 1853) |
+| 16 | s53 (št. 8, ženin; 26. [~] 1853 [~ mesec]) |
+
+#### Loopf?/Loopf?/Loonpf? — 2 hiš: 20, 22
+
+| hiša | pojavitve (sken, št. vrstice, vloga; datum) |
+|---|---|
+| 20 | s53 (št. 3, nevesta; 16. [~] 1852 [~ mesec]) |
+| 22 | s60 (št. 5, ženin; 14. november 1855) |
+
+#### M?lling — 2 hiš: 20, 66
+
+| hiša | pojavitve (sken, št. vrstice, vloga; datum) |
+|---|---|
+| 20 | s50 (št. 5, nevesta; 19. februar 1851) |
+| 66 | s60 (št. 3, ženin; 30. Oktober 1855 [~ mesec implied iz R2]) |
+
+#### Mlchk? — 2 hiš: 10, 11
+
+| hiša | pojavitve (sken, št. vrstice, vloga; datum) |
+|---|---|
+| 10 | s53 (št. 2, ženin; 9. [Junij?/Junny?] 1852 [★ mesec X-OPEN]) |
+| 11 | s54 (št. 2, ženin; 2. februar 1853) |
+
+#### Pfarr?…? — 2 hiš: 13, 22
+
+| hiša | pojavitve (sken, št. vrstice, vloga; datum) |
+|---|---|
+| 13 | s53 (št. 1, nevesta; 11. februar 1852) |
+| 22 | s52 (št. 6, ženin; 11. februar 1852) |
+
+#### Zmnk? — 2 hiš: 3, 18
+
+| hiša | pojavitve (sken, št. vrstice, vloga; datum) |
+|---|---|
+| 3 | s53 (št. 5, ženin; 22. avgust 1852) |
+| 18 | s53 (št. 5, nevesta; 22. avgust 1852) |
+
+### Manjše/neresolirane skupine Dela C (1 hišna številka)
+
+Naselja z eno hišno številko: Am?d?…? (10), Ble?j?n? (1), Bregun? (31), Brust? (21), F?…? (20), Grun? (20), Grund? (13), Grunt? (11), Kljufec? (36), M?lln? (34), Mal? L?…? (1), Mling? (41), P?r?…? (33), Pr?…? (28), Primo? (20), Primošt? (4), Sabl?l?c? (8), Savo? gupfn (2), Stupnig? (33), Šva?j? (1), Švric? (17)

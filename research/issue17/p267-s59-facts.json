@@ -1,0 +1,104 @@
+{
+  "faza": "P271 — serija s50–s61 (nova serija; CI fetch-matricula run 46967176625; sken s59 = deseti sken nove serije)",
+  "opseg": "s59 — 10 vrstic (št. 1–10); margini 113/114; letnica 1855 (celica »1855«); meseci: Februar (R1–R7), [mesec s popravki] (R8–R9), Junij? (R10)",
+  "metoda": "AGENT-VIZIJA (Read-tool: s59.jpg celotni sken + 2× cropi z_dates_a/z_dates_b (datum+Wohnort+hišne+imena za vse vrstice) + dates_top 1:1; desna stran grobo, vse z [~])",
+  "datum": "2026-12-02",
+  "vir": "Matricula Online 01738, Podzemelj, Poročna knjiga 1828–1873; sken s59 (levo = Brautgam, desno = Eltern/Beystände/Urkunden/Unterschrift)",
+  "leto": "1855 (celica »1855«; vse vrstice); meseci: Februar 1855 (R1–R7), [R8–R9: mesec s popravki — »April« črtano; anotacije Augšt?/Jänner? — ODPR], Junij? 1855 (R10); dnevi: 14.×4 (R1–R4), 18.×3 (R5–R7), 29.×2 (R8–R9), 17. (R10); ★ ★ ★ MNOŽIČNI DAN ČEZ MEJO STRANI: 14. februar 1855 ×6 (s58 R8–R9 + s59 R1–R4) — isti dan se nadaljuje čez preknutje strani; ★ ★ MNOŽIČNI DAN: 18. februar 1855 ×3 (R5–R7); ★ ★ R8–R9: 29. februar NEMOGOČ (1855 ni prestopno leto) → mesec mora biti drug (April?/Avgšt?/Jänner? — popravki) — ODPR",
+  "folio": "margini berljivo: leva 113, desna 114 — korak s58→s59 = 2 (111→113) SKLADEN; glava »Trauungs= / Buch«",
+  "x_open": [
+    "★★ ★ MNOŽIČNI DAN ČEZ MEJO STRANI: 14. februar 1855 ×6 (s58 R8–R9 + s59 R1–R4) — prvi primer v seriji, da isti dan prekriva preknutje strani",
+    "★★ NOVA ONOMASTIKA ZALAR? — 4 POJAVE V ENEM SKENU (R2 ženin, R4 ženin, R7 ženin, R8 ženin) = NOVA DRUŽINA/KMEČJA LOZa; ★ ★ Zablna? NOVO naselje — 3 POJAVE (R3: 31, R8: 9/30?, R9: 30); ★ Ingliš? (R3 ženin) + podnapis »Mll?gl?jško? [~]« — EDINI pojava; ★ Sabl?l?c? (R6 Wohnort) + Klain?…? (R8 nevesta) — EDINI pojava",
+    "★★ R8–R9 POPRAVKI DATUMA: »April« črtano (R8); anotacije Augšt?/Jänner?/Mai?; 29. februar nemogoč → mesec popravljen; kronologija: če April → skladno (Februar→April→Junij); če Avgšt → R10 Junij iz vrste — ODPR TO",
+    "★ ★ R6: ime ženin ČRTANO (popravek skribarja) — »Mat?ija? [črtano besedilo] [~]«; Wohnort »Sabl?l?c? [~] 8 [~]« z več vrsticami v polju (»Mlin? Šipni? Gvalidation? [~]«) — ODPR",
+    "★ Prstli? ≥21 hišnih (s59 doda R1 17? [~], R3 28 POTRDITEV s53, R7 34?, R10 4?) — ★ možna zamenjava Prstli?/Pristaj? (X-OPEN) — ODPR",
+    "★ Grubli ≥37 hišnih (s59 doda R2 23, R4 60, R5 3?, R8 46, R9 3?, R10 29 — ≥6 NOHIH)",
+    "★ Prunfing? 13 (R7 ženin) = POTRDITEV s51 (Prunfing? 13/22/30(+28?)) — druga pojava hišne 13; ★ Obl? 8 (R6 nevesta) = NOVA hišna za Obl? skupino (s57: 9 OBE STRANKI)",
+    "★ ★ starostne razlike: R3 ženin 43/nevesta 27 (16 let); R8 ženin 42/nevesta 24 (18 let); R5 ženin …/nevesta 25 — večje razlike [~]",
+    "★ R1 Wohnort »Prstli?/Prunfing? 17 [~]« — če Prunfing? 17 = POTRDITEV s58 R3; če Prstli? 17 = NOVA hišna — ODPR",
+    "★ R10 mesec »Junij? [~]« (alternativno Maj?) — ★ ★ zadnja vrstica strani 113/114; naslednja stran (s60) nadaljuje [~]",
+    "desna stran (starši/Urkunden) ni brana 1:1 — grobo, vse z [~]"
+  ],
+  "VPISI_s59": [
+    {
+      "st": 1,
+      "datum": "14. februar 1855",
+      "kraja": "Prstli?/Prunfing? 17 [~] (ženin) / Prstli? 24 [~] (nevesta)",
+      "zenin": "Jožef? Pf?r?…? [~] (½ gublen), 21 let",
+      "nevesta": "Marija? … [~], 20 let",
+      "opomba": "★ ★ ★ nadaljevanje množičnega dana 14. 2. 1855 čez preknutje strani (s58 R8–R9 → s59 R1–R4 = ×6); ★ Prstli? 24 = POTRDITEV hišne s56 R3 (druga pojava)"
+    },
+    {
+      "st": 2,
+      "datum": "14. februar 1855",
+      "kraja": "Grubi? 23 [~] (ženin) / Grubi? 62 [~] (nevesta)",
+      "zenin": "Mat?ija? Zalar? [~] (½ gublen), 17 let",
+      "nevesta": "Marija? … [~], 20 let",
+      "opomba": "★★ ZALAR? NOVA ONOMASTIKA (1. od 4 pojav v skenu); ★ ★ ★ množični dan ×6; ★ ženin 17 let (zelo mladenič [~])"
+    },
+    {
+      "st": 3,
+      "datum": "14. februar 1855",
+      "kraja": "Zablna? 31 [~] (ženin) / Prstli? 28 [~] (nevesta)",
+      "zenin": "Mat?ija? Ingliš? [~] (podnapis »Mll?gl?jško? [~]«), 43 let [~]",
+      "nevesta": "Leonard? … [~], 27 let",
+      "opomba": "★★ Zablna? NOVO NASELJE (1. od 3); ★ ★ Ingliš? + Mll?gl?jško? EDINI pojava; ★ Prstli? 28 = POTRDITEV s53 R6 (druga pojava); ★ ★ nevesta »Leonard?« (moško ime?) — možno motno branje — ODPR"
+    },
+    {
+      "st": 4,
+      "datum": "14. februar 1855",
+      "kraja": "Grubi? 60 [~] (ženin) / Grubi? 38 [~] (nevesta)",
+      "zenin": "Jožef? Zalar? [~] (½ gublen), 23 let",
+      "nevesta": "Andreas? [~] (★ možno motno branje — moško ime kot nevestino?), 18 let",
+      "opomba": "★★ ZALAR? (2. od 4); ★ ★ ★ množični dan ×6 (zapira 14. 2. 1855); ★ nevesta »Andreas?« X-OPEN (primerljivo s56 R4/R7 »Jožef?« nevesti)"
+    },
+    {
+      "st": 5,
+      "datum": "18. februar 1855",
+      "kraja": "Grubi? 3? [~] (ženin) / Obl? 8 [~] (nevesta)",
+      "zenin": "Jožef? Za…? [~] (½ gublen), … let [~]",
+      "nevesta": "Lucija? … [~], 25 let",
+      "opomba": "★ ★ ★ nov množični dan 18. 2. 1855 ×3 (R5–R7); ★ Obl? 8 = NOVA hišna za Obl? skupino; ★ poravnava R5/R6 med cropi in celotnim skenom NEJASNA — ODPR"
+    },
+    {
+      "st": 6,
+      "datum": "18. februar 1855",
+      "kraja": "Sabl?l?c? [~] 8 [~] (ženin) / Obl? 8 [~] (nevesta)",
+      "zenin": "Mat?ija? [ČRTANO BESEDILO — popravek] [~], 48 let [~]",
+      "nevesta": "Lucija? … [~], 25 let [~]",
+      "opomba": "★★ R6 ČRTANO IME (popravek skribarja); ★ ★ »Sabl?l?c? [~]« + večvrstično polje (»Mlin? Šipni? Gvalidation? [~]«) — NOVO X-OPEN; ★ ★ množični dan ×3"
+    },
+    {
+      "st": 7,
+      "datum": "18. februar 1855",
+      "kraja": "Prunfing? 13 [~] (ženin) / Prstli? 34 [~] (nevesta)",
+      "zenin": "Jožef? Zalar? [~], 34 let [~]",
+      "nevesta": "Lucija? Saf…? [~], 30 let",
+      "opomba": "★★ ZALAR? (3. od 4); ★ Prunfing? 13 = POTRDITEV s51 (druga pojava hišne 13); ★ ★ ★ množični dan ×3 (zapira 18. 2. 1855)"
+    },
+    {
+      "st": 8,
+      "datum": "29. [mesec s popravki — April črtano; Augšt?/Jänner? ~] 1855",
+      "kraja": "Zablna? 9/30? [~] (ženin) / Grubi? 46 [~] (nevesta)",
+      "zenin": "Jožef? Zalar? [~] (½ gublen), 42 let [~]",
+      "nevesta": "Marija? Klain?…? [~], 24 let",
+      "opomba": "★★ ZALAR? (4. od 4); ★ ★ Zablna? (2. od 3); ★ ★ ★ POPRAVKI DATUMA (April črtano; 29. 2. nemogoč) — mesec ODPR; ★ ★ Klain?…? NOVA ONOMASTIKA (edina pojava); ★ ★ množični dan 29. ×2 (R8–R9)"
+    },
+    {
+      "st": 9,
+      "datum": "29. [isti mesec kot R8?] 1855",
+      "kraja": "Zablna? 30 [~] (ženin) / Grubi? 3? [~] (nevesta)",
+      "zenin": "Mat?ija? Pf?r?…? [~] (½ gublen), 30 let [~]",
+      "nevesta": "Lucija? … [~], 18 let",
+      "opomba": "★ ★ Zablna? (3. od 3); ★ ★ ★ množični dan 29. ×2; ★ ★ zapira mesec z popravki"
+    },
+    {
+      "st": 10,
+      "datum": "17. junij? [~] 1855",
+      "kraja": "Grubi? 29 [~] (ženin) / Prstli? 4 [~] (nevesta)",
+      "zenin": "Jožef? … [~], 20 let [~]",
+      "nevesta": "Marija? … [~], 18 let",
+      "opomba": "★ ★ ★ NOVO OBDOBJE: Junij? 1855 (preskok marec–maj [~]); ★ ★ zadnja vrstica strani 113/114 — naslednja stran (s60) nadaljuje [~]; ★ Prstli? 4 = NOVA hišna?"
+    }
+  ]
+}
