@@ -1,0 +1,89 @@
+{
+  "faza": "P271 — serija s38–s49 (CI fetch-matricula; sken s42 = peti sken serije)",
+  "opseg": "s42 — 8 vrstic (št. 1–8); margini 79/80; letnici 1847 (vrstice 1–5) in 1848 (vrstice 6–8); meseci Maj (30.) → September (8.) → October (2.?, 6.) → November (25.) → Februar (9.×3) [~]",
+  "metoda": "AGENT-VIZIJA (Read-tool: s42.jpg celotni sken + 4×/6× lastni cropi z_r1, z_r2, z_r2w, z_r34, z_r3w, z_r5, z_r6, z_r8b + dates_top/dates_bot/1848/nov 1:1; desna stran grobo, brez [~] klicev)",
+  "datum": "2026-12-02",
+  "vir": "Matricula Online 01738, Podzemelj, Poročna knjiga 1828–1873; sken s42 (levo = Brautgam, desno = Eltern/Beystände/Urkunden/Unterschrift)",
+  "leto": "1847 (celica »18|47«; vrstice 1–5: Maj 30. → September 8. → October 2.?[~] → October 6. → November 25.) in 1848 (celica »18|48«; vrstice 6–8: Februar 9.×3 [~] — mesec v Kurrentu negotov F/J, ~75 % Februar); preskok december+januar 1847/48 brez zapisov [~]",
+  "folio": "margini berljivo: leva 79, desna 80 — Δ=2 potrjen (s41 = 77/78); glava »Trauungs= / Buch«",
+  "x_open": [
+    "[Spodnji?/Zgornji?/Dolenji?/Dobrlji?] 3 (R2) — X-OPEN naselje, Kurrent negotov (Spodnji/Zgornji/Dolenji so podnaseljski kvalifikatorji); opomba v datumski celici »p?m« [~]",
+    "[Jano?…] / Sha?vic? [~] / in Cro?ian? [~] (R3) — X-OPEN večvrstična naslovna opomba v datumskem stolpcu (tri vrstice!)",
+    "[?]odrnjc?/[?]od?[?]ne? 3 (R6) — X-OPEN naselje, črkovanje nerazločljivo",
+    "[9to?/Gr?to?] 48? (R8) — X-OPEN kraj/podštevilka; »9to« morda okrajšava datuma [~]",
+    "Obl?/Otbl? 16 (R1) — DRUGA potrditev istega X-OPEN naselja iz s41 (Otbl? 18/16/16?): hišni 16 se ujemata",
+    "Grun? Doly?/Daly? 4 (R5) — → s41 R2 »Grun? Doly? 21«: ista lokacija, nova hišna 4 [~]",
+    "Grubli?/Grmbl? 44 (R4) in 36 (R7) — NOVI hišni za Grubli/Gruble skupino (katalog: 64 ✓ s38/s39, 13? s41)",
+    "Pristaja? 22 (R6 nevesta) in 42 (R8 nevesta) — NOVI hišni za Pristajo (katalog: 3, s39)",
+    "Množični dan: Februar 9. ×3 (R6–R8) — tretji množični dan v seriji (s37: 29. 6. 1845 ×7; s41: 5. 2. ×3 in 10.? ×3)",
+    "Februar [~] (R6–R8 mesec): Kurrentska glava F/J negotova — ~75 % Februar; če Januar, se preskek December 1847 ne pojavi [~]",
+    "Starostne razlike 4× vs cel sken: R4 (30/20), R5 (37/27), R8 (29/22) — 4× cropi verjetljivi, vseeno [~]",
+    "desna stran (starši/Urkunden) ni brana 1:1 — grobo, vse z [~]"
+  ],
+  "VPISI_s42": [
+    {
+      "st": 1,
+      "datum": "30. maj 1847",
+      "kraja": "Grun? 29 [~] (ženin) / Obl? 16 [~] (nevesta)",
+      "zenin": "Mathias? [~] Reuser?/Ru?ser? [~] (½ gub?len [~]), 53 let",
+      "nevesta": "Anna? Pri?gera?/Pr?šgera? [~], 24 let",
+      "opomba": "★ Obl?/Otbl? = X-OPEN iz s41 (hišni 18/16/16? — tukaj 16, druga potrditev); ★ nadaljevanje s41 (Maj 19. → Maj 30. 1847); ★ 53 let = najstarejši ženin v seriji doslej"
+    },
+    {
+      "st": 2,
+      "datum": "8. september 1847",
+      "kraja": "[Spodnji?/Zgornji?/Dolenji?/Dobrlji?] 3 [~] (ženin) / [~] (nevesta)",
+      "zenin": "Nikol?/Nikola? [~] Ližbar? [~] (½ gub?len), 23 let",
+      "nevesta": "Anna? Leubetzig?/Lebešič? [~], 26 let [~]",
+      "opomba": "★ X-OPEN naselje (4 candidate, Kurrent negotov); ★ preskok Maj→September (junij–avgust 1847 brez zapisov [~]); opomba v datumski celici »p?m« [~]"
+    },
+    {
+      "st": 3,
+      "datum": "2. [~] oktober 1847",
+      "kraja": "[Jano?…] / Sha?vic? [~] / in Cro?ian? [~] (ženin) / [Gmaj?/Grun?] 10? [~] (nevesta)",
+      "zenin": "[Jožef?] Por?har?/Per?har? [~] [Leonhard?/Le?ind? ~], 22 let [~]",
+      "nevesta": "Anna? Mišelj? [~], 23 let [~]",
+      "opomba": "★ X-OPEN večvrstična naslovna opomba (tri vrstice v datumskem stolpcu) — edina take vrste v seriji; »in Cro?ian?« [~] morda etnična/jezikovna opomba [~]"
+    },
+    {
+      "st": 4,
+      "datum": "6. oktober 1847",
+      "kraja": "Grubli?/Grmbl? 44 [~] (ženin) / [~] (nevesta)",
+      "zenin": "Jožef? [~] Hru?pel?/Hrupel? [~] (½ gub?len), 30/20 [~ razlika 4×/cel], let",
+      "nevesta": "Anna? Mlakar?/Mlakarj? [~], 23 let [~]",
+      "opomba": "★ Grubli 44 = NOV hišni za skupino (katalog: 64, 13?); ★ Mlakar? [~] = ponovitev priimka? [~]"
+    },
+    {
+      "st": 5,
+      "datum": "25. november 1847",
+      "kraja": "Grun?/Gr[m]ow? Doly?/Daly? 4 [~] (ženin) / [Gmaj? ~] (nevesta)",
+      "zenin": "[D?min?c?/Dioniz?/D?mi?ter? ~] Smre?kar?/Šm?kar? [~], 37/27 [~ razlika 4×/cel], let",
+      "nevesta": "Ana? Dolin?/Dolnar? [~], 25 let [~]",
+      "opomba": "★ »Daly/Doly« → s41 R2 »Grun? Doly? 21«: ista lokacija, hišna 4 [~]; ★ November = prvi november v seriji"
+    },
+    {
+      "st": 6,
+      "datum": "9. [februar?] 1848 (množični dan ×3) [~ mesec]",
+      "kraja": "[?]odrnjc?/[?]od?[?]ne? 3 [~] (ženin) / Pristaja? 22 [~] (nevesta)",
+      "zenin": "[Jožef?] Mr?[ak?/din?c? ~], 21 let",
+      "nevesta": "Marija? Šibej?/Šebij? [~], 22 let",
+      "opomba": "★ [?]odrnjc? = X-OPEN naselje; ★ Pristaja 22 = NOV hišni (katalog: 3); ★ novo leto 1848 v registerskem smislu (december+januar preskočena [~])"
+    },
+    {
+      "st": 7,
+      "datum": "9. [februar?] 1848 (množični dan ×3) [~ mesec]",
+      "kraja": "Grubli?/Grmbl? 36 [~] (ženin) / [?]tru?/Hru? 28 [~] (nevesta)",
+      "zenin": "[Nikol?/Miklav? ~] Pri?jer?/Per?ger? [~], 29 let",
+      "nevesta": "[Lovra?/Marija? ~] [~], 24 let [~]",
+      "opomba": "★ Grubli 36 = NOV hišni za skupino (katalog: 64, 13?, 44 — tukaj 44 v R4); ★ [?]tru?/Hru? 28 = morebitno novo naselje [~]"
+    },
+    {
+      "st": 8,
+      "datum": "9. [februar?] 1848 (množični dan ×3) [~ mesec]",
+      "kraja": "[9to?/Gr?to?] 48? [~] (ženin) / Pristaja? 42 [~] (nevesta)",
+      "zenin": "[Miklav?/M?r?vi? ~] [P?rc?š?/D?m?r?š? ~], 29/22 [~ razlika 4×/cel], let",
+      "nevesta": "Lovra?/Laura? [~] Rozman? [~], 27 let [~]",
+      "opomba": "★ Pristaja 42 = NOV hišni (katalog: 3, 22 — tukaj 22 v R6); ★ »9to?« [~] X-OPEN; ★ Rozman? [~] = ponovitev priimka? [~]; ★ zapira stran 79/80 — naslednja stran (s43) nadaljuje februar 1848 [~]"
+    }
+  ]
+}

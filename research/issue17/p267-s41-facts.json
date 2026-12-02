@@ -1,0 +1,93 @@
+{
+  "faza": "P271 — serija s38–s49 (CI fetch-matricula; sken s41 = četrti sken serije)",
+  "opseg": "s41 — 9 vrstic (št. 1–9); margini 77/78; letnica 1847 (margina »18-|47.«); meseci Februar (3., 5.×3, 10.?×3) → Maj (12., 19.)",
+  "metoda": "AGENT-VIZIJA (Read-tool: s41.jpg celotni sken + L_r2 + L_r8 1:1; desna stran grobo iz celotnega skena; brez VLM klicev)",
+  "datum": "2026-12-02",
+  "vir": "Matricula Online 01738, Podzemelj, Poročna knjiga 1828–1873; sken s41 (levo = Brautgam, desno = Eltern/Beystände/Urkunden/Unterschrift)",
+  "leto": "1847 (margina »18-|47.« ločena v dveh celicah); Februar (3., 5., 5., 5., 10.?, 10.?, 10.?) → glava »Maj« (12., 19.) — preskok februar→maj brez marec/april [~]",
+  "folio": "margini berljivo: leva 77, desna 78 — Δ=2 potrjen (s40 = 75/76)",
+  "x_open": [
+    "Otbl? (R2 hiša 18; R3 hiši 16 in 16? [~]) — X-OPEN naselje, tri pojavitve v eni vrstici skupini",
+    "Zgrab? 6 (R5) + podnaselje »Dobrau?« [~] — X-OPEN naselje",
+    "R5–R7 mesecne celice PRAZNE (Februar 10. [~] ali Marec 10.?) — X-OPEN",
+    "R6 hišna »34 2« [~] — podštevilka? (hiša 34, objekt 2?)",
+    "R8 priimek »Pristaja?« kot PRIIMEK + ista hišna 13? obeh strank — X-OPEN",
+    "Dobrau 11, 23 in 77 = NOVI za Dobršt/Dobrau/Dobran skupino (katalog: 2, 3, 8, 9, 12, 16, 17, 18, 19, 20, 22, 24, 28, 32, 34); 77 = ista kot s39 »Dobrn 77« (potrjena)",
+    "Množična dneva: 5. februar ×3 (R2–R4) in 10.? ×3 (R5–R7) — kot s37 (29. junij 1845 ×7)",
+    "desna stran (starši/Urkunden) ni brana 1:1 — grobo, vse z [~]"
+  ],
+  "VPISI_s41": [
+    {
+      "st": 1,
+      "datum": "3. februar 1847",
+      "kraja": "Primošt? [hišna ~] (ženin) / Grun? 21 (nevesta)",
+      "zenin": "Johann? Viznin?/Vizinaj? [~] (in Grublew?), 18 let",
+      "nevesta": "Leuuard? Mareding?/Maring? [~] (junggesell?/vollständig? [~]), 21 let",
+      "opomba": "★ »Mareding?« že v s39 R5 in s40 R9 — ponovitev priimka; starši (desno, grobo): Johann? Marian? / Leonard? Marian? [~]; Urkunden: »long. grav.? …« [~]"
+    },
+    {
+      "st": 2,
+      "datum": "5. februar 1847 (množični dan ×3)",
+      "kraja": "Grun? 2 (Dala? [~]) (ženin) / Otbl? 18 [~] (nevesta)",
+      "zenin": "Marien? Steurer? [~] (in Grublew?), 20 let",
+      "nevesta": "Marian? Pringer?/Pinger? [~], 20 let",
+      "opomba": "★ »Dala?« podnaselje tretjič (s39 R2, s40 R1, tukaj); ★ »Otbl?« X-OPEN; starši (desno, grobo): Marinko? Leonard? / Marinko? … [~]"
+    },
+    {
+      "st": 3,
+      "datum": "5. februar 1847 (množični dan ×3)",
+      "kraja": "Otbl? 16 [~] (ženin) / Otbl? 16? [~] (nevesta)",
+      "zenin": "Marien? Viznin?/Viznig? [~] (in Grublew?), 35 let",
+      "nevesta": "Leonhards? [~] (junggesell? [~]), 23 let",
+      "opomba": "★ ista hišna 16? [~] obeh strank (prebivališke, ne edinstvene); »Otbl?« drugič; starši (desno, grobo): Marinko? Marian? / Meßler? Marian? [~]"
+    },
+    {
+      "st": 4,
+      "datum": "5. februar 1847 (množični dan ×3)",
+      "kraja": "Grun? 35 (ženin) / Primošt? 2? [~] (nevesta)",
+      "zenin": "Marien? Viznin?/Vizinaj? [~] (in Grublew?), 20 let",
+      "nevesta": "Marian? Hanig? [~] (in Grublew?), 19 let",
+      "opomba": "★ »Hanig?« že v s40 R6 — ponovitev; starši (desno, grobo): Leonard? Marian? / Johann? … [~]; Urkunden: »… in Grublew?« [~]"
+    },
+    {
+      "st": 5,
+      "datum": "10. [februar? mesec prazen] 1847 [~] (množični dan ×3)",
+      "kraja": "Zgrab? 6 (Dobrau? [~]) (ženin) / Grun? 17? (nevesta)",
+      "zenin": "Johann? Gruber?/Grabrc? [~] (»jan.« [~] in Grublew?), 21 let",
+      "nevesta": "Marian? Schützig?/Schutzig? [~] (in Grublew?), 19 let",
+      "opomba": "★ »Zgrab?« X-OPEN naselje; starši (desno, grobo): Marinko? Leonard? / Johann? … [~]"
+    },
+    {
+      "st": 6,
+      "datum": "10. [~] 1847 (množični dan ×3)",
+      "kraja": "[kraj prazen?] 34 2 [~] (ženin) / Primošt? 28 (nevesta)",
+      "zenin": "Johann? Schützig?/Schutzig? [~] (in Grublew?), 39 let",
+      "nevesta": "Marien? Pribec?/Piberger? [~], 24 let",
+      "opomba": "★ hišna »34 2« [~] — podštevilka/objekt?; kraj v celici PRAZEN [~]; starši (desno, grobo): Gzonig? Leonard? / Johann? … [~]; Urkunden: »M. …« [~]"
+    },
+    {
+      "st": 7,
+      "datum": "10. [~] 1847 (množični dan ×3)",
+      "kraja": "Primošt? 14 (ženin) / Dobrau? 11 [~] (nevesta)",
+      "zenin": "Johann? Ljuberman?/Luberger? [~] (in Grublew?), 29 let",
+      "nevesta": "Marian? Pribec?/Piberger? [~] (in Grublew?), 20 let",
+      "opomba": "Primošt 14 ✓ katalog; ★ Dobrau 11 = NOV za Dobršt skupino; starši (desno, grobo): Gzonig? Leonard? / Leonard? … [~]"
+    },
+    {
+      "st": 8,
+      "datum": "12. maj 1847",
+      "kraja": "Grubli? 13? (ženin) / Grubli? 13? (nevesta)",
+      "zenin": "Johann? Pristaja? [~ kot priimek] (in Grublew?), 23 let",
+      "nevesta": "Leonhards? Domanjns?/Domanin? [~] (in Grublew?), 19 let",
+      "opomba": "★ ista hišna 13? obeh strank; ★ priimek »Pristaja?« [~] (toponim kot priimek — kot Tomažič v s37); »Domanjns?« že v s37 (TOMAŽIČ vrstica) in s39 (R5 alternativa) — ponovitev onomastike mejnega pasu; starši (desno, grobo): Marinko? Leonard? / Marinko? … [~]"
+    },
+    {
+      "st": 9,
+      "datum": "19. maj 1847",
+      "kraja": "Dobrau? 77 (ženin) / Dobrau? 23? [~] (nevesta)",
+      "zenin": "Marien? Viznin?/Vizinaj? [~] (in Grublew?), 29 let",
+      "nevesta": "Marien? Schützig?/Schutzl? [~], 26 let",
+      "opomba": "★ Dobrau 77 = ISTA kot s39 »Dobrn 77« (nova hiša skupine, potrjena v drugem zapisu — različici Dobrn/Dobrau); ★ Dobrau 23? = NOVA (katalog ima 22, 24); starši (desno, grobo): Marinko? Leonard? / Marinko? … [~]; Urkunden: »+ Marinko? Viznin? + Marinko? Viznin?« [~]"
+    }
+  ]
+}

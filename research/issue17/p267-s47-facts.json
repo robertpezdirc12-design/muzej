@@ -1,0 +1,88 @@
+{
+  "faza": "P271 — serija s38–s49 (CI fetch-matricula; sken s47 = deseti sken serije)",
+  "opseg": "s47 — 8 vrstic (št. 1–8); margini 89/90; letnici 1849 (R1–R3: 4., 4., 28. November) in 1850 (R4–R8: 24. [Jano? ~], 20., 20., 3. Februar, 6. [~]); meseci: November (R1–R3), Jano?/Januar [~] (R4), [~] (R5–R6), Februar (R7), [Februar ~] (R8)",
+  "metoda": "AGENT-VIZIJA (Read-tool: s47.jpg celotni sken + 3× cropi z_dates_a/z_dates_b (datum+Wohnort+hišne+imena za vse vrstice) + dates_top 1:1; desna stran grobo, vse z [~])",
+  "datum": "2026-12-02",
+  "vir": "Matricula Online 01738, Podzemelj, Poročna knjiga 1828–1873; sken s47 (levo = Brautgam, desno = Eltern/Beystände/Urkunden/Unterschrift)",
+  "leto": "1849 (celica »1849.«; R1–R3: 4./4./28. November) in 1850 (celica »1850.«; R4–R8); MESECNA KORESPONDENCA R4–R8 V NOTRANJEM PROTISLOVJU: »Jano? 24. → 20. → 20. → Februar 3. → 6.« — 24 > 20 (obrat znotraj januarja?) in Februar 3. pred/za 20.?; možni razlezi: R4 = 24. januar, R5–R6 = 20. februar, R7 = 3. marec [~] ali R4–R8 = December/januar februar mešano [~] — ODPR TO, rešiti v passu",
+  "folio": "margini berljivo: leva 89, desna 90 — Δ=2 potrjen (s46 = 87/88); glava »Trauungs= / Buch«",
+  "x_open": [
+    "»R?lnj?/B?lnj? 9 [~]« (R2 ženin) — NOVO X-OPEN naselje (edina pojava)",
+    "»Prima 9 [~] / Pr? 8 [~]« (R4 ženin) — X-OPEN večvrstična opomba; možno »Primošt«?! (katalog Primošt: 1, 2, 3, 5, 6, 8, 9, 13, 14, 15) — hišna 9 bi potrjevala [~]",
+    "»Obl? 11 [~]« (R6 ženin) — SEDMA potrditev Obl?/Otbl? X-OPEN (s41: 18/16/16?; s42: 16; s44: 14; s45: 1/24; tukaj 11)",
+    "»9to? [~]« (R6 nevesta) — ŠESTA pojava »9to« (s42 R8, s43 R5, s45 R2/R7, s46 R2, tukaj) — kot nevestin kraj; rešiti v passu",
+    "»Osvit? 20 [~]« (R7 nevesta) — TRETJA pojava Osvit?/Dvan? (s46 R4: 19, R8: 13; tukaj 20)",
+    "NOVE hišne: Grubli? 47 (R3 ženin), Grubli? 24 (R5 ženin), Grubli? 28 (R8 ženin), Grun? 3 (R7 ženin), Pristaj? 39 (R1 nevesta), Pristaj? 6 (R2 nevesta), Pristaj? 31 (R4 nevesta), Pristaj? 27? (R5 nevesta), Pristaj? 21? (R8 nevesta)",
+    "★ R2 nevesta 53 let = NAJSTAREJŠA nevesta v seriji (prekači s46 R10 46 let)",
+    "★ R3 »Grubli 47« — Grubli skupina zdaj: 64 ✓, 13?, 44, 36, 12?, 22?, 23, 10, 62, 63/64, 19, 47, 24, 28, 11?, 4, 6, 25?, 35?, 49?",
+    "★ Pristaj skupina zdaj: 3, 22, 42, 28, 33, 23, 29, 30, 40, 2, 11, 39, 6, 31, 27?, 21?",
+    "mesecna korespondenca R4–R8 ODPR TO (notranje protislovje; glej »leto«)",
+    "desna stran (starši/Urkunden) ni brana 1:1 — grobo, vse z [~]"
+  ],
+  "VPISI_s47": [
+    {
+      "st": 1,
+      "datum": "4. november 1849",
+      "kraja": "Grubli?/Gr[m]bl? 23 [~] (ženin) / Pristaj? 39 [~] (nevesta)",
+      "zenin": "Jožef? Pl?…/Pl?men?j? [~], 28 let",
+      "nevesta": "Marija? Pri?ger? [~], 35 let [~]",
+      "opomba": "★ isti dan kot s46 R10 (4. 11. 1849) — SECONDNA pojava istega dneva čez folio; ★ Pristaj? 39 = NOV hišni"
+    },
+    {
+      "st": 2,
+      "datum": "4. [november?] 1849 [~ mesec]",
+      "kraja": "»R?lnj?/B?lnj? 9 [~]« (ženin) / Pristaj? 6 [~] (nevesta)",
+      "zenin": "Jožef? P?r?har? [~] (½ gub?len), 45 let",
+      "nevesta": "Lucija? Per?har? [~], 53 let [~]",
+      "opomba": "★ »R?lnj?/B?lnj?« = NOVO X-OPEN naselje; ★ 53 let = NAJSTAREJŠA nevesta v seriji; ★ »Per?har?« ponovitev (ženin+nevesta isti priimek?)"
+    },
+    {
+      "st": 3,
+      "datum": "28. [november?] 1849 [~ mesec]",
+      "kraja": "Grubli?/Gr[m]bl? 47 [~] (ženin) / Grubli? 6 [~] (nevesta)",
+      "zenin": "Jožef? Pl?men?j?/Ml?nar? [~] (½ gub?len), 35 let",
+      "nevesta": "Marija? Ja?…/P?r?har? [~], 21 let [~]",
+      "opomba": "★ Grubli 47 = NOV hišni; ★ november = zaključek leta 1849 na strani"
+    },
+    {
+      "st": 4,
+      "datum": "24. [jano?/januar?] 1850 [~ mesec]",
+      "kraja": "»Prima 9 [~] / Pr? 8 [~]« (ženin) / Pristaj? 31 [~] (nevesta)",
+      "zenin": "Jožef? F?…/F?bler? [~] (½ gub?len), 34 let [~]",
+      "nevesta": "Katharina? Pri?ger? [~], 45 let [~]",
+      "opomba": "★ »Prima« X-OPEN — možno »Primošt«?! (hišna 9 bi potrjevala katalog Primošt 9); ★ novo leto 1850 v registerskem smislu; ★ mesec ODPR TO (glej »leto«)"
+    },
+    {
+      "st": 5,
+      "datum": "20. [~] 1850 [~ mesec]",
+      "kraja": "Grubli?/Gr[m]bl? 24 [~] (ženin) / Pristaj? 27? [~] (nevesta)",
+      "zenin": "Mat?ija? Lov…/Lovren?j? [~] (½ gub?len), 22 let",
+      "nevesta": "Marija? [~], 18 let [~]",
+      "opomba": "★ Grubli 24 = NOV hišni; ★ mesec ODPR TO (20. po 24.? — notranje protislovje)"
+    },
+    {
+      "st": 6,
+      "datum": "20. [~] 1850 [~ mesec]",
+      "kraja": "Obl? 11 [~] (ženin) / »9to? [~]« (nevesta)",
+      "zenin": "Jožef? Jan?…/P?r?har? [~] (½ gub?len), 20 let",
+      "nevesta": "Lucija? [~], 19 let [~]",
+      "opomba": "★ Obl? 11 = SEDMA potrditev Obl?/Otbl?; ★ »9to?« = ŠESTA pojava (kot nevestin kraj); ★ mesec ODPR TO"
+    },
+    {
+      "st": 7,
+      "datum": "3. februar 1850",
+      "kraja": "Grun? 3 [~] (ženin) / Osvit? 20 [~] (nevesta)",
+      "zenin": "Mat?ija? Škar?…/Pavlin? [~] (½ gub?len), 32 let",
+      "nevesta": "Mat?ija? Lovren?j? [~] (½ gublen?kht?lon), 24 let [~]",
+      "opomba": "★ Grun? 3 = NOV hišni (s41: Doly? 21; s42: 29; s45: 23); ★ »Osvit? 20« = TRETJA pojava Osvit?/Dvan?; ★ februar = prvi mesec 1850 z naslovom"
+    },
+    {
+      "st": 8,
+      "datum": "6. [februar?] 1850 [~ mesec]",
+      "kraja": "Grubli?/Gr[m]bl? 28 [~] (ženin) / Pristaj? 21? [~] (nevesta)",
+      "zenin": "Mat?ija? [~] (½ gub?len), 31 let",
+      "nevesta": "Lovra?/Lavzin? [~], 24 let [~]",
+      "opomba": "★ Grubli 28 = NOV hišni; ★ zapira stran 89/90 — naslednja stran (s48) nadaljuje februar/marec 1850 [~]"
+    }
+  ]
+}

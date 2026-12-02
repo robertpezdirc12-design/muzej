@@ -1,0 +1,95 @@
+{
+  "faza": "P271 — serija s38–s49 (CI fetch-matricula; sken s40 = tretji sken serije)",
+  "opseg": "s40 — 9 vrstic (št. 1–9); margini 75/76; letnica 1846 → 1847 (glava med vrsticama 4 in 5)",
+  "metoda": "AGENT-VIZIJA (Read-tool: s40.jpg celotni sken + L_r5, L_r8 + dates_top + dates_bot 1:1; desna stran grobo iz celotnega skena; brez VLM klicev)",
+  "datum": "2026-12-02",
+  "vir": "Matricula Online 01738, Podzemelj, Poročna knjiga 1828–1873; sken s40 (levo = Brautgam, desno = Eltern/Beystände/Urkunden/Unterschrift)",
+  "leto": "1846 (Juni 28, August 8, 20. [~], November 23) → glava »1847« med vrsticama 4 in 5 → 1847 [~] (Februar 2?/6?, 6., 22., 14., 12. — meseci od vrstice 6 naprej v celicah PRAZNI)",
+  "folio": "margini berljivo: leva 75, desna 76 — Δ=2 potrjen (s39 = 73/74)",
+  "x_open": [
+    "R2/R3 meja: »August 8« (možno črtano/popravljeno v 20.?) vs »20.« z mesecno celico PRAZNO — 1:1 meja ni razrešena (L_r2/L_r3 nista brana ta krog)",
+    "R2 ženin »Zagorje? 8?« + podnaselje »Dala?« — X-OPEN naselje (»Dala?« že v s39 R2 pri »Grun? 16«)",
+    "R3 vsebina ni razrešena 1:1 — iz celotnega skena: ženin ~»Grubli? … 29 [~]«, nevesta ~»… 20 [~]«",
+    "R4 »Doppling? 6?« [~] — X-OPEN naselje (možno Dopplingen/Dopple?)",
+    "R5 mesec »Februar 2?« [~] ali 6.? — letnica 1847 nad vrstico",
+    "R6–R9 mesecne celice PRAZNE (nadaljevanje?): 6., 22., 14., 12. — meseci nedosledni (X-OPEN)",
+    "R7 ženinov kraj ~»J?/Mling? 22?« [~] — Mling skupaj s s38 (43, 20) in s39 (56): hiša 38 = nova zanj",
+    "R9 Matingg 12 in 3? [~] — KATALOG Matingg/Gass = 10, 13, 14, 23, 28, 38 → 12 in 3 bi bili NOVI [~]",
+    "R6 Primošt 6 in 13? — KATALOG Primošt/Primojost vsebuje 6 ✓ in 13 ✓ (NI new); R8 Primošt 14?/13? — 14 ✓ katalog",
+    "desna stran (starši/Urkunden) ni brana 1:1 — grobo, vse z [~]"
+  ],
+  "VPISI_s40": [
+    {
+      "st": 1,
+      "datum": "28. junij 1846",
+      "kraja": "Grub? 53 (ženin) / Grun? 27? [~] (nevesta)",
+      "zenin": "Marien? Viznin?/Vizinaj? [~] (Pristaja? [~] v standu?), 29 let",
+      "nevesta": "Marian? Pisker?/Piper? [~] (jungfrau?), 20 let",
+      "opomba": "★ podnaselje »Dala?« [~] (druga pojava po s39 R2); starši (desno, grobo): Marinko? Leonh. … / Jožef? Marian? [~]; Urkunden: »Legitimat?/Regim.?…« [~]"
+    },
+    {
+      "st": 2,
+      "datum": "8. avgust 1846 [8. morda črtano → 20.? X-OPEN]",
+      "kraja": "Zagorje? 8? (ženin) / Grubli? 22?/13? [~] (nevesta)",
+      "zenin": "Leonard? Golomer?/Galomer? [~] (in Grublew?), 29 let",
+      "nevesta": "Marian? Galovč?/Galović? [~] (in Grublew?), 20 let",
+      "opomba": "★ »Zagorje?« X-OPEN naselje (nov v seriji); starši (desno, grobo): Marinko? Leonhard? / Marian? Leonard? [~]; Urkunden: »long. grav.? M. Steurer?« [~]"
+    },
+    {
+      "st": 3,
+      "datum": "20. [avgust? mesecna celica prazna] 1846",
+      "kraja": "Grubli? [~] (ženin) / [nevesta ~] [~]",
+      "zenin": "[~] (in Grublew?), 29 let [~]",
+      "nevesta": "[~] (in Grublew?), 20 let [~]",
+      "opomba": "★ VRSTICA NI RAZREŠENA 1:1 (L_r3 ni bran ta krog) — meja R2/R3 (8. vs 20.) odprta; grobo iz celotnega skena"
+    },
+    {
+      "st": 4,
+      "datum": "23. november 1846",
+      "kraja": "Grubli? 8? [~] (ženin) / Doppling? 6? [~] (nevesta)",
+      "zenin": "Marien? Schützig?/Schutzig? [~] (in Grublew?), 36 let",
+      "nevesta": "Marian? Jakopsigh?/Jakovc? [~] (in Grublew?), 21 let",
+      "opomba": "★ »Doppling?« X-OPEN naselje; starši (desno, grobo): Marinko? Leonhard? / Marian? Marian? [~]; Urkunden: »8. br. …« [~]"
+    },
+    {
+      "st": 5,
+      "datum": "2. februar [~] 1847 (letnica 1847 nad vrstico; lahko tudi 6.?)",
+      "kraja": "Grun? 28 (ženin) / Grun? 23? [~] (nevesta)",
+      "zenin": "Marien? Steurer?/Steur? [~] (in Grublew?), 28 let",
+      "nevesta": "Marian? Steurer?/Sturmnig?/Sturm? [~] (in … [~]), 24 let",
+      "opomba": "★ glava »1847« med R4 in R5; oba priimka ~Steurer? [~] — možna sorodstvena zveza [~]; starši (desno, grobo): Marinko? … / Jožef? Marian? [~]"
+    },
+    {
+      "st": 6,
+      "datum": "6. [februar? mesec prazen] 1847 [~]",
+      "kraja": "Primošt? 6 (ženin) / Primošt? 13? [~] (nevesta)",
+      "zenin": "Gzonig? Plut? [3?] (in Grublew?), 37 let",
+      "nevesta": "Marian? Hanig? [~] (in Grublew?), 30 let",
+      "opomba": "Primošt 6 in 13? — katalog Primošt/Primojost (1, 2, 3, 5, 6, 8, 9, 13, …) vsebuje obe (NI new); starši (desno, grobo): Marinko? Barbara? / Gzonig? Leonh. [~]"
+    },
+    {
+      "st": 7,
+      "datum": "22. [mesec prazen] 1847 [~]",
+      "kraja": "J?/Mling? 22? [~] (ženin) / Mling? 38 (nevesta)",
+      "zenin": "Jožef? Malgrmajr?/Malgrmajer? [~], 20 let",
+      "nevesta": "Marian? Ložar?/Logar? [~] (jungfrau?), 19 let",
+      "opomba": "★ Mling 38 = X-OPEN naselje, četrta hiša (s38: 43/20; s39: 56; s40: 38); starši (desno, grobo): Marinko? Leonhard? / Leonard? … [~]"
+    },
+    {
+      "st": 8,
+      "datum": "14. [mesec prazen] 1847 [~]",
+      "kraja": "Primošt? 14? [~] (ženin) / Primošt? 13? [~] (nevesta)",
+      "zenin": "Marien? Marts?/Marc? [~] (in Grublew?), 26 let",
+      "nevesta": "Leonhards? Steurer?/Stur? [~] (in Grublew?), 24 let",
+      "opomba": "Primošt 14 ✓ katalog (10, 25, 26, 28, 30, 32 so Pristaja; 14 je v Primošt seznamu 1, 2, 3, 5, 6, 8, 9, 13, 14, 15, …); starši (desno, grobo): Marinko? Leonard? / Gzonig? … [~]"
+    },
+    {
+      "st": 9,
+      "datum": "12. [mesec prazen] 1847 [~]",
+      "kraja": "Matingg? 12 (ženin) / Matingg? 3? [~] (nevesta)",
+      "zenin": "Johann? Mareding?/Maring? [~] (in Grublew?), 28 let",
+      "nevesta": "Marian? Zunic?/Zunic? [~] (junggesell? [~]), 23 let",
+      "opomba": "★ Matingg 12 in 3? [~] — katalog Matingg/Gass = 10, 13, 14, 23, 28, 38 → obe NEW [~]; ★ »Mareding?« že v s39 R5 (nevesta) — ponovitev priimka; starši (desno, grobo): Leonard? Marian? / Marinko? Marian? [~]"
+    }
+  ]
+}

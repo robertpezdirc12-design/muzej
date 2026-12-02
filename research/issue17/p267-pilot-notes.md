@@ -146,3 +146,146 @@
 - ★ Zafajz? konsolidira (4, 9, 25, 29, 30, 41); Oberdo.? (19, 20, 21, 24, 25); Boršt? (2, 18, 28); **29. junij 1845 = 7 porok na isti dan** (druga gostota po 14. 2. 1844).
 - ★ novo naselje »Lisinc? Gass« [~] 13; nevesta 15 let (najmlajša); podpis »Jos. Malézh?« + Idem.
 - X-OPEN: Tomažič/Domanjns? berila; »Gass« element; leto zadnje vrstice (1845/1846?); starost 15; Gruble 60 vs 50?.
+
+## Nadaljevanje 14: s38 — NOVA SERJA s38–s49 (CI fetch) (2. 12. 2026) — facts v `p267-s38-facts.json`
+
+- **CI pipeline ŽIV**: `.github/workflows/fetch-matricula.yml` (workflow_dispatch, input `scans`) pobere skene na GitHub runnerjih in jih commit-a naravnost na veja dispatch refa. Dva kritična spoznanja: (1) artifacti v tem sandboxu NE delujejo (gh run download se prekine na blob.core.windows.net — zunaj egress allowlist-e); (2) **GITHUB_TOKEN ni samodejna env. spremenljivka** — mapira se šele prek `env: GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}` (brez tega prazen → push 401/explicit fail). Run 46959441090 → commit `d10dfc3`: 12 skenov s38–s49, md5 verifikacija (`matricula-checksums-46959441090.txt`), JPEG-magic FFD8.
+- **Cropi vseh 12 skenov** generirani z `make_scan_rows.py` (PIL-port `make_scan_rows.ps1`; geometrija 1:1 preverjena na s37: enake dimenzije, povprečna px-razlika ~3/255 = šum JPEG kodiranja).
+- **s38: 8 vrstic** (15. julij 1845 → 18. februar 1846); velika glava »1 8 4 6.« med vrsticama 6 in 7; folio »42« [~] ali »72« (prečni 7) — X-OPEN glede serijske Δ=2 iz s37 (69/70).
+- ★★ **Gruble 64 = NOVA hiša** za Gruble (katalog: 33 hiš do 75, 64 manjka); **Gradac 3? [~] / 20? [~] = NOVI za Gradac** (katalog Gradac: 8, 16, 22) — vrstica 7 (25. 1. 1846) je ključna za Griblje/Gradac: ženin »Srutog?«/»gradac?« [~].
+- ★ Nova naselja X-OPEN: **Ottning?** (vrstici 1 in 5; hiši 20/36 obstajata v obeh seznamih Gruble in Krafing), **Mling?/Mlinotec?** (vrstici 4 in 6; hiša 43 v Krafing seznamu), **4par?** (vrstica 8); Dobrov? 3? ≈ katalog Dobršt/Dobrau/Dobran (hiša 3 ✓).
+- ★ Vrstica 6: mesecna celica PRAZNA (vpisan samo »24.«) — sklep december iz vrstnega reda.
+- Desna stran (starši/Beystände/Urkunden) razen R_r7 ni brana 1:1 — groba berjava iz celotnega skena, vse z [~].
+- **Katalog hiš (p267-houses-catalog.md) posodobiti po zaključku s38–s49** (nove hiše: Gruble 64; Gradac 3?/20?; nova naselja Ottning?/Mling?/4par?).
+- s39–s49 v vrsti za naslednje ture (isti recept: cel sken → L_r1..L_r8 → dates_top → R kjer potrebno).
+
+## Nadaljevanje 15: s39 (2. 12. 2026) — facts v `p267-s39-facts.json`
+
+- **8 vrstic (22. februar → 14. junij 1846, [~] junij)**; **margini 73/74 berljivo** → potrjuje serijsko Δ=2 in retroaktivno s38 = 71/72 (s38-ov »42« = prečni 7).
+- ★ **Grubli 64 (št. 3) = ista hiša kot s38 Gruble 64** — nova hiša iz s38 potrjena v drugem zapisu (različici Grubli/Gruble).
+- ★ **Griblje marker v STANDU** (št. 1: »in Gribljo?« [~]) — ne v stolpcu kraja; »in Grublew?« v standuštolupcu št. 2/4/6/8.
+- ★ Nove hiše: **Pristaja 3** (katalog max 32), **Dobrn 77** (katalog max 34), **Mling 56** (X-OPEN naselje).
+- ★ X-OPEN naselja: **Grun?/Grün? 16 + Dala?/Dola?** (št. 2), **Dlen? 27?** (št. 8); »Dr. 24?« v standu (št. 5) [~].
+- ★ Vrstni red Maj: 3., 27., 13. — 13. najverjetneje **junij** (naprej); desna stran ni brana 1:1.
+- Najmlajši ženin doslej: 17 let (št. 2); najstarejša nevesta: 44 let (št. 7) [~].
+
+## Nadaljevanje 16: s40 (2. 12. 2026) — facts v `p267-s40-facts.json`
+
+- **9 vrstic (28. junij 1846 → 12. [~] 1847)**; margini **75/76** (Δ=2 potrjen); letnica **1847** med vrsticama 4 in 5.
+- ★ Nova X-OPEN naselja: **Zagorje? 8?** (R2), **Doppling? 6?** (R4); **Dala?** podnaselje drugič (R1, po s39 R2).
+- ★ **Mling** skupaj s s38 (43, 20) in s39 (56): R7 **Mling 38** = nova hiša zanj; R7 ženin »J?/Mling? 22?« [~].
+- ★ **Matingg 12 in 3?** (R9) — katalog Matingg/Gass (10, 13, 14, 23, 28, 38) → obe NEW [~].
+- ★ Primošt 6/13?/14? (R6, R8) — **katalog jih že vsebuje** (NI new); Pristaja 3 (s39 R6) ostaja new.
+- ★ R2/R3 meja (»August 8« črtano? vs »20.« s prazno mesecno celico) **ni razrešena 1:1** (L_r2/L_r3 nista brana ta krog) — R3 facts so grobe; popravek v kasnejšem passu.
+- ★ Mesecne celice R6–R9 PRAZNE (nadaljevanje?) — meseci nedosledni (X-OPEN).
+- Desna stran ni brana 1:1 — grobo iz celotnega skena, vse z [~].
+
+## Nadaljevanje 17: s41 (2. 12. 2026) — facts v `p267-s41-facts.json`
+
+- **9 vrstic (3. februar → 19. maj 1847)**; margini **77/78** (Δ=2 potrjen); margina letnice razdeljena »18-|47.«; preskok februar→maj brez marec/april [~].
+- ★ **Dobrau 77 = ista kot s39 »Dobrn 77«** (nova hiša Dobršt skupine, potrjena v drugem zapisu); ★ **Dobrau 11 in 23?** novi za skupino (katalog max 34, ima 22/24).
+- ★ Nova X-OPEN naselja: **Otbl?** (R2/R3 ×3 pojavitve), **Zgrab? 6** (R5, s podnaseljem »Dobrau?« [~]).
+- ★ Množična dneva: **5. februar ×3** (R2–R4) in **10.? ×3** (R5–R7) — drugi najmočnejši po s37 (29. 6. 1845 ×7).
+- ★ Onomastika mejnega pasu: »Domanjns?« (R8) že v s37 (TOMAŽIČ) in s39; toponim **»Pristaja?« kot priimek** (R8 ženin) [~].
+- ★ R6: kraj v celici **PRAZEN**, hišna »34 2« [~] (podštevilka/objekt?) — X-OPEN.
+- »Mareding?«/»Hanig?«/»Steurer?«/»Schützig?«/»Viznin?«/»Pribec?«/»Primošt?« — ponovitve priimkov/krajev iz s39–s40 (konsolidacija za katalog na koncu serije).
+- Desna stran ni brana 1:1 — grobo iz celotnega skena, vse z [~].
+
+## Nadaljevanje 18: s42 (2. 12. 2026) — facts v `p267-s42-facts.json`
+
+- **8 vrstic (30. maj 1847 → 9. [februar?] 1848)**; margini **79/80** (Δ=2 potrjen); letnici »18|47« in »18|48«; glava »Trauungs=Buch«.
+- ★ **Obl?/Otbl? 16 (R1)** = druga potrditev X-OPEN naselja iz s41 (hišni 16 se ujemata); ★ **Grun? Doly?/Daly? 4 (R5)** → s41 »Grun? Doly? 21« ista lokacija.
+- ★ Nova X-OPEN naselja: **[Spodnji?/Zgornji?/Dolenji?/Dobrlji?] 3** (R2, Kurrent dvoben), **[?]odrnjc? 3** (R6), **[9to?] 48?** (R8); ★ R3 **večvrstična naslovna opomba** (»Jano?… / Sha?vic? / in Cro?ian?«) — edina v seriji.
+- ★ **Grubli? 44 (R4) in 36 (R7)** — nova hišna za Grubli/Gruble skupino (katalog: 64, 13?); ★ **Pristaja? 22 (R6) in 42 (R8)** — nova hišna (katalog: 3).
+- ★ Množični dan: **Februar 9. ×3** (R6–R8) — tretji v seriji; preskočena decembra+januar [~]; mesec »Februar« Kurrentsko dvoben (F/J, ~75 %).
+- ★ Starostne razlike 4× crop vs cel sken: R4 (30/20), R5 (37/27), R8 (29/22) — 4× verjetljivi.
+- Metoda nadgrajena: lastni **4×/6× cropi** (z_r*) za Kurrent — bistveno boljša berljivost kot 1:1; uporabljati naprej.
+- Desna stran ni brana 1:1 — grobo, vse z [~].
+
+## Nadaljevanje 19: s43 (2. 12. 2026) — facts v `p267-s43-facts.json`
+
+- **8 vrstic (9.×2, 16.×5, 25. 1848)**; margini **81/82** (Δ=2 potrjen); letnica »18|48«.
+- ★ **ODPRTO: mesecni naslovi R4–R8** — beseda tipa »Avgušt?« (tudi »Februari?«/»Marti?«), 8× crop NE razreši; **kronološko protislovje**: če avgust 1848, bi moral biti s44 R1 = 1849, a s44 ima celico »18|48« + »März [~]« + »5.« → »Avgušt?« degradiran; rešiti v poznejšem 1:1 passu.
+- ★ **Množični dan 16. ×5 (R3–R7)** — drugi največji v seriji po s37 (×7).
+- ★ R1–R2 »9. Februar [~]«: če isti mesec kot s42 R6–R8, skupaj **5 porok na dan**; s42 mesec je prav tako F/J negotov → verjetno ločena dneva (s42 = Januar?, s43 = Februar?) [~].
+- ★ Nova hišna: **Pristaja? 28** (R2; katalog: 3, 22, 42), **Grubli?/Gr[m]bl? 12** (R1; katalog: 64, 13?, 44, 36), **Grubli? 22?** (R7 nevesta) [~].
+- ★ Morebitni novi naselji: **»Dara? 5«** (R1 nevesta), **»Mlak? 10?«** (R6 nevesta), **»9to? 15«** (R5 ženin — primerljiv »9to?« v s42 R8).
+- ★ Onomastika: **»Viznin?«** (R1 — s41 R1/R4/R9 ponovitev), **»Bizunj?«** (R2+R3 — ista družina?), **»Barbara?«** (R8 — novo žensko ime).
+- Metoda: 4× parni cropi + 8× mesecni cropi + križni pregled s44 (dates_top + 8× z_m1).
+- Desna stran ni brana 1:1 — grobo, vse z [~].
+
+## Nadaljevanje 20: s44 (2. 12. 2026) — facts v `p267-s44-facts.json`
+
+- **8 vrstic (5./8./13. 1848 + 4.×5 1849)**; margini **83/84** (Δ=2 potrjen); letnici »18|48« in »18|49.«; meseci »März [~]« (8×: 4 glifi z umlautom), »October«, »November«, »Februar [~]/Januar [~]« (F/J negotovo).
+- ★ **Kronologija s43↔s44**: zapre se SAMO, če so s43 R4–R8 = »16./25. **februari** 1848« (potem s44 R1 = 5. marec 1848 ✓); »Avgušt 1848« degradirana (zahtevala bi s44 R1 = 1849, proti celici »1848«) — končni dokon 1:1 pass ostane odprt.
+- ★ **Množični dan 4. ×5 (R4–R8)** — tretji v seriji (s37 ×7; s43 16. ×5).
+- ★ Nove X-OPEN lokacije: **»Boginja 13«** (R4, edina pojava), **»Dobrna? 11/28/18«** (R5–R6, tri pojavitve — isto kot Dobršt/Dobrau?), **»Gmajno 26/30«** (R6–R7), **»Pod?menj?/Podzemelj? 12/10«** (R1–R2, prva pojava središča župnije?).
+- ★ **Obl? 14** (R8 nevesta) = ČETRTA potrditev Obl?/Otbl? X-OPEN (s41: 18/16/16?; s42: 16).
+- ★ Nove hišne: **Pristaj? 33/23** (katalog: 3, 22, 42, 28), **Grubli? 23** (katalog: 64, 13?, 44, 36, 12?, 22?).
+- ★ Onomastika: »Per?har?« (R2/R3 ponovitev), »Ml?nar?« (mizar? kot priimek? R1/R6/R7), »Šibej?« (R1/R5 — s39/s42 ponovitev).
+- Metoda: 3× cropi datum+Wohnort+hišne za vse vrstice (z_dates_a/b) — hitrejši pregled kot parni 4×; uporabljati naprej za datumske stolpce.
+- Desna stran ni brana 1:1 — grobo, vse z [~].
+
+## Nadaljevanje 21: s45 (2. 12. 2026) — facts v `p267-s45-facts.json`
+
+- **9 vrstic (4.×2, 13., 14.×6 1849)**; margini **85/86** (Δ=2 potrjen); letnica »1849.«; mesec »Februar [~]« (F/J negotovo).
+- ★ **4. ×7?** — če sta s44 R4–R8 in s45 R1–R2 isti mesec+dan (4. Februar 1849), največji množični dan v seriji (izenačen s37 ×7); ★ **14. ×6 (R4–R9)** — drugi množični dan na isti strani.
+- ★ **»9to?« PONAVLJIV token**: s42 R8, s43 R5, s45 R2 (»9to 10«), s45 R7 (»9to 13«) — štiri pojavitve v štirih skenedh; okrajšava ali kraj? — rešiti v passu.
+- ★ Nove X-OPEN lokacije: **»Gor?Liga?/Gr?Liga? 2«** (R3), **»Brne?/Grne? Daly 23«** (R4 — »Daly« ponovitev), **»M?lling [~]«** (R6 podnaslov — Mling?! katalog: 56, 38, 43, 20), **»Croatio? [~]«** (R7 — ponovitev s42 R3 »in Cro?ian?«).
+- ★ **Obl? 1 in 24** — peta/šesta potrditev Obl?/Otbl? (s41: 18/16/16?; s42: 16; s44: 14); hišna 1 = najnižja doslej.
+- ★ Nove hišne: **Pristaj? 29** (R5), **Grubli? 10** (R8), **Grubli? 62** (R9), **Grun? 23** (R5); ★ **Grubli 22** potrjen (s43 R7).
+- ★ Onomastika: **»Viznin?«** (R1 — tretja pojava: s41, s43), »Lovren?j?« (R4/R7/R9), »Ml?nar?« (R7/R9 — mizar? kot priimek?).
+- ★ **9 vrstic na strani** (ne 8) — L_r cropi serije pokrivajo le 8; 9. vrstica samo s celotnega skena.
+- Desna stran ni brana 1:1 — grobo, vse z [~].
+
+## Nadaljevanje 22: s46 (2. 12. 2026) — facts v `p267-s46-facts.json`
+
+- **10 vrstic (14.×3, 2./17. Maj, 19./20. Junij, 28. Julij?, 12. Avgust, 4. November 1849)**; margini **87/88** (Δ=2 potrjen); letnica »1849«.
+- ★ **14. ×9?** — če sta s45 R4–R9 (×6) in s46 R1–R3 (×3) isti mesec+dan, **največji množični dan v seriji** (prekači s37 ×7) [~].
+- ★ **Grubli 64 = CROSS-LINK s38/s39** (R2 nevesta + R6 ženin 63/64) — TRETJA in ČETRTA pojava hišne 64 → Grubli/Gruble 64 dokončno utrjena.
+- ★ **»9to 24« (R2)** = peta pojava »9to« v seriji (s42 R8, s43 R5, s45 R2/R7) — rešiti v passu.
+- ★ Nove X-OPEN lokacije: **»L?d?nig?/M?lling 19«** (R3 — »M?lling« druga pojava), **»Osvit?/Dvan?e 19«** (R4) in **»Osvit?/Dvan? 13«** (R8) — druga pojava istega imena.
+- ★ Nove hišne: **Pristaj? 30/40/2/11** (R5/R8/R9/R10), **Grubli? 19/13** (R7/R1 — 13 potrjuje s41 R8), Grubli? 11?/4/49?/25?/35? [~].
+- ★ Onomastika: **»Domanj?«** (R6 nevesta) = onomastika mejnega pasu (s37/s39/s41) PONOVITEV; **»Pavlin?«** (R8) = s44 R7 ponovitev.
+- ★ R10 nevesta **46 let = najstarejša nevesta v seriji**; R7 nevesta 17 let [~].
+- ★ **10 vrstic na strani** (nad standardnih 8–9).
+- Desna stran ni brana 1:1 — grobo, vse z [~].
+
+## Nadaljevanje 23: s47 (2. 12. 2026) — facts v `p267-s47-facts.json`
+
+- **8 vrstic (4./4./28. November 1849 → 24./20./20./3./6. [~] 1850)**; margini **89/90** (Δ=2 potrjen); letnici »1849.« in »1850.«.
+- ★ **MESECNA KORESPONDENCA R4–R8 V PROTISLOVJU**: »Jano? 24. → 20. → 20. → Februar 3. → 6.« — 24 > 20 (obrat?), Februar 3. pred/za 20.? — ODPR TO, rešiti v passu.
+- ★ **4. november 1849 ×2 čez folio** (s46 R10 + s47 R1) — isti dan na dveh straneh.
+- ★ Nove X-OPEN lokacije: **»R?lnj?/B?lnj? 9«** (R2, edina pojava), **»Prima 9/Pr? 8«** (R4 — možno **»Primošt«**?! hišna 9 bi potrjevala katalog Primošt 9).
+- ★ **Obl? 11** (R6) = SEDMA potrditev Obl?/Otbl? (s41: 18/16/16?; s42: 16; s44: 14; s45: 1/24); ★ **»9to?«** (R6 nevesta) = ŠESTA pojava.
+- ★ **»Osvit? 20«** (R7 nevesta) = TRETJA pojava Osvit?/Dvan? (s46: 19, 13).
+- ★ Nove hišne: Grubli? **47/24/28** (R3/R5/R8), Grun? **3** (R7), Pristaj? **39/6/31/27?/21?** (R1/R2/R4/R5/R8).
+- ★ R2 nevesta **53 let = najstarejša nevesta v seriji** (prekači s46 R10 46); ★ »Per?har?« (R2 —ženin in nevesta isti priimek?).
+- Desna stran ni brana 1:1 — grobo, vse z [~].
+
+## Nadaljevanje 24: s48 (2. 12. 2026) — facts v `p267-s48-facts.json`
+
+- **9 vrstic (6.×5, 10., 21. April, 12./15. Maj 1850)**; margini **91/92** (Δ=2 potrjen); letnica »1850.«; meseci Februar/April/Maj; marec preskočen [~].
+- ★ **Množični dan 6. februar ×5 (R1–R5)** — četrti v seriji (s37 ×7; s44/s45 4. ×5–7; s45/s46 14. ×9?).
+- ★ **»9to« sedma pojava — PRVIČ OBE STRANKI iste vrstice** (R3: ženin »9to 18« + nevesta »9to 6«) — okrajšava ali kraj? [~].
+- ★ **Obl? 10** (R5) = OSPMA potrditev Obl?/Otbl? (s41: 18/16/16?; s42: 16; s44: 14; s45: 1/24; s47: 11).
+- ★ **Grubli 13 in 24 = POTRDITVI** (s41 R8/s46 R1 in s47 R5) — cross-links delujejo.
+- ★ Nove/možno nove X-OPEN lokacije: **»Pod?menj?/Pod?m? 1 + unO«** (R1 — možno Podzemelj), **»Grud? 13?«** (R2), **»Dobrn?/Osvit? 32«** in **»Dobrn? 28«** (R6/R7 — Dobršt skupina?), **»Pr?mo? 16«** (R7 — možno Primošt?! primerjaj s47 R4 »Prima 9«).
+- ★ **»Doly/Daly« peta pojava** (R2: Grun? Doly 6; R9: Grun? Doly 10) — s41: 21, s42: 4, s45: 23.
+- ★ R6+R7 ženin enak »Mat?ija? Bregunj?« — ista oseba dva dneva zapored? [~].
+- ★ Nove hišne: Grun? 40 (R4), Pristaj? 5 (R5), Grun? Doly? 6/10 (R2/R9); ★ nevesta 13 let (R5) = najmlajša doslej? [~].
+- Desna stran ni brana 1:1 — grobo, vse z [~].
+
+## Nadaljevanje 25: s49 (2. 12. 2026) — facts v `p267-s49-facts.json` (SERIJA ZAKLJUČENA)
+
+- **8 vrstic (29. Maj → 26. December 1850)**; margini **93/94** (Δ=2 potrjen); letnica »1850«; meseci Maj/Junij/Julij/Avgust/September/October/November/December; **april 1850 preskočen** [~].
+- ★ **December = prvi mesec december v seriji** (R8) — »26. December 1850« = zadnji zapis skena.
+- ★ Nove X-OPEN lokacije: **»Loonpf? 17«** (R4 — možno Lenart?), **»Otvit? 33«** (R3 — nova oblika Osvit?/Dvan?), **»P?rn?/Pr? 11 + uni«** (R6), **»Dolina? 42«** (R7 — možno Dolenja vas?!), **»Grgar? 31«** (R8).
+- ★ **Dobrn? 29** (R2) = druga pojava (s48: 32/28); ★ »Doly« peta pojava (R8: Grun? Doly 26; s48: 6/10).
+- ★ Nove hišne: Grubli? **28/9/33** (R1/R5/R7), Grunt? **3/29/26/45/9** (R1–R6/R8), Pristaj? **4?/19?** (R2/R3).
+- ★ Onomastika: **Bregunj? ×2 v isti vrstici** (R7 — s48 R6/R7 ponovitev), Pavlin? (R6 nevesta 16 let — mlajša).
+- ★ Ženin 48 let (R4) — star; nevesta 16 let (R6) — mlajša.
+- Desna stran ni brana 1:1 — grobo, vse z [~].
+
+### Serija s38–s49 — ZAKLJUČENA (12 skenov, 101 vrstica)
+s38 (8) + s39 (8) + s40 (9) + s41 (8) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + s46 (10) + s47 (8) + s48 (9) + s49 (8) = **101 vrstica**; folio 71→94 (Δ=2 vsi); leto 1845→1850; množični dnevi: 29. 6. 1845 ×7 (s37, pred-serija), 4. ×7 (s44/s45), 14. ×9? (s45/s46), 6. 2. ×5 (s48); X-OPEN rešitve v ločenem passu (Obl? 8+, 9to 7+, Osvit?/Dvan? 6+, Grubli/Pristaj/Dobrn?/Grun? skupine).

@@ -1,0 +1,88 @@
+{
+  "faza": "P271 — serija s38–s49 (CI fetch-matricula; sken s49 = DVAJESTOTI in ZADNJI sken serije)",
+  "opseg": "s49 — 8 vrstic (št. 1–8); margini 93/94; letnica 1850 (celica »1850«); dnevi: 29. Maj, 29. Junij, 1. Julij, 15. August, 15. September, 23. October, 3./27. November, 26. December; meseci: Maj/Junij/Julij/Avgust/September/October/November/December (R8)",
+  "metoda": "AGENT-VIZIJA (Read-tool: s49.jpg celotni sken + 3× cropi z_dates_a/z_dates_b (datum+Wohnort+hišne+imena za vse vrstice) + dates_top 1:1; desna stran grobo, vse z [~])",
+  "datum": "2026-12-02",
+  "vir": "Matricula Online 01738, Podzemelj, Poročna knjiga 1828–1873; sken s49 (levo = Brautgam, desno = Eltern/Beystände/Urkunden/Unterschrift)",
+  "leto": "1850 (celica »1850«; vse vrstice); meseci: Maj (R1: 29.), Junij (R2: 29.), Julij (R3: 1.), August (R4: 15.), September (R5: 15.), October (R6: 23.), November (R7: 3./27.), December (R8: 26. [~]); APRIL 1850 PRESKOČEN (brez zapisov) [~]; R6 »23. October 1850« in R8 »26. December [1850?]« [~]",
+  "folio": "margini berljivo: leva 93, desna 94 — Δ=2 potrjen (s48 = 91/92); glava »Trauungs= / Buch«",
+  "x_open": [
+    "»Grun? 28 [~]« (R1 ženin) + podnaslov »ln [~]« —nova hišna; večvrstična opomba [~]",
+    "»Dobrn? 29 [~]« (R2 ženin) — DRUGA pojava Dobršt/Dobrau (s48 R6: 32, R7: 28; tukaj 29)",
+    "»Otvit? 33 [~]« (R3 ženin) — ČETRRTA/POJAVNA oblika Otvit?/Osvit?/Dvan? (s46 R4: 19, R8: 13; s47 R7: 20; s48 R6: 32 [~]); ★ MOŽNO »Otvit« (stolp? brv? — ni v katalogu) [~]",
+    "»Loonpf? 17 [~]« (R4 ženin) — NOVO X-OPEN (možno »Lenart?«/»L??nig?«?) [~]",
+    "»P?rn?/Pr? 11 + uni [~]« (R6 ženin) — NOVO X-OPEN; »uni« = podnaslov [~]",
+    "»Dolina? 42 [~]« (R7 nevesta) — »Dolina« NOVO X-OPEN (možno »Dolenja vas«?! — hišna 42 visoka) [~]",
+    "»Grun? Doly? 26 [~]« (R8 ženin) + starosta [~] — »Doly/Daly« ŠESTA pojava (s41: 21; s42: 4; s45: 23; s48: 6/10; tukaj 26)",
+    "NOVE hišne: Grubli? 28 (R1 ženin), Pristaj? 19? (R2 nevesta), Pristaj? 4? (R3 nevesta), Grubli? 15 (R7 ženin)",
+    "★ R7 nevesta 27 let in R8 nevesta 21 let; R6 nevesta 20 let — mlajši vzorec [~]",
+    "ZAPISNO OKNO: zadnji zapis »26. December 1850« — mesec December se pojavi šele tukaj (prvič v seriji) [~]; ★ knjiga 01738 se nadaljuje (slike 0050+), vendar so to drugi zvezki [~]",
+    "desna stran (starši/Urkunden) ni brana 1:1 — grobo, vse z [~]"
+  ],
+  "VPISI_s49": [
+    {
+      "st": 1,
+      "datum": "29. maj 1850",
+      "kraja": "Grun? 28 [~] + »ln [~]« (ženin) / Grunt? 3 [~] (nevesta)",
+      "zenin": "Jožef? P?r?har? [~] (½ gub?len), 31 let [~]",
+      "nevesta": "Matrijana? [~] (½ gublen?kht?lon), 23 let [~]",
+      "opomba": "★ Grun? 28 = NOVA hišna; ★ maj = drugi maj v 1850 (s48: 12./15.)"
+    },
+    {
+      "st": 2,
+      "datum": "29. junij 1850",
+      "kraja": "Dobrn? 29 [~] (ženin) / Grunt? 29 [~] (nevesta)",
+      "zenin": "Jožef? Per?har? [~] (½ gub?len), 22 let [~]",
+      "nevesta": "Lucija? Pavlin? [~] (½ gublen?kht?), 23 let [~]",
+      "opomba": "★ »Dobrn? 29« = DRUGA pojava (s48: 32/28); ★ junij = prvič v 1850 (s46: 19./20.)"
+    },
+    {
+      "st": 3,
+      "datum": "1. julij 1850",
+      "kraja": "»Otvit? 33 [~]« (ženin) / Pristaj? 4? [~] (nevesta)",
+      "zenin": "Jožef? Šikeri? [~] (½ gub?len), 23 let",
+      "nevesta": "Lucija? [~] (½ gublen?kht?lon), 26 let [~]",
+      "opomba": "★ »Otvit? 33« = nova oblika Osvit?/Dvan?/Otvit? (hišna 33?) [~]; ★ julij = drugič v 1850 (s46: 28.)"
+    },
+    {
+      "st": 4,
+      "datum": "15. avgust 1850",
+      "kraja": "»Loonpf? 17 [~]« (ženin) / Grunt? 26 [~] (nevesta)",
+      "zenin": "Mat?ija? P?r?har? [~] (½ gub?len), 48 let [~]",
+      "nevesta": "Katharina? [~] (½ gublen?kht?lon), 24 let [~]",
+      "opomba": "★ »Loonpf? 17« = NOVO X-OPEN (možno »Lenart?«?) [~]; ★ ženin 48 let [~] — star"
+    },
+    {
+      "st": 5,
+      "datum": "15. september 1850",
+      "kraja": "Grubli? 9 [~] (ženin) / Grunt? 45 [~] (nevesta)",
+      "zenin": "Jožef? Fa?ler? [~] (½ gub?len), 24 let [~]",
+      "nevesta": "Marija? Pre?knar? [~] (½ gublen?kht?lon), 24 let [~]",
+      "opomba": "★ Grubli 9 = NOVA hišna (skupina: 64/44/36/23/10/62/19/13/24/47/28/9); ★ september = prvič v 1850 (s46 preskočil sept./okt.)"
+    },
+    {
+      "st": 6,
+      "datum": "23. october 1850",
+      "kraja": "»P?rn?/Pr? 11 + uni [~]« (ženin) / Grunt? 9 [~] (nevesta)",
+      "zenin": "Jožef? Pavlin? [~] (½ gub?len), 28 let [~]",
+      "nevesta": "Marija? Ml?nar? [~] (½ gublen?kht?lon), 16 let [~]",
+      "opomba": "★ »P?rn?/Pr? 11 + uni« = NOVO X-OPEN; ★ nevesta 16 let [~] — mlajša; ★ oktober = prvič v 1850"
+    },
+    {
+      "st": 7,
+      "datum": "3. november 1850",
+      "kraja": "Grubli? 33 [~] (ženin) / »Dolina? 42 [~]« (nevesta)",
+      "zenin": "Mat?ija? Bregunj? [~] (½ gublen?kht?), [~] let [~]",
+      "nevesta": "Katharina? Bregunj? [~] (½ gublen?kht?lon), 27 let [~]",
+      "opomba": "★ Grubli 33 = NOVA hišna (možno bralno stanje 33/32?); ★ »Dolina? 42« = NOVO X-OPEN (možno »Dolenja vas«?!); ★ ista priimka Bregunj? na obeh straneh (s48 R6/R7 ponovitev?)"
+    },
+    {
+      "st": 8,
+      "datum": "26. december [1850?] [~ mesec/leto]",
+      "kraja": "Grun? Doly? 26 [~] (ženin) / Grgar? 31 [~] (nevesta)",
+      "zenin": "Mat?ija? [~] (½ gublen?kht?), 43 let [~]",
+      "nevesta": "Marija? Pre?knar?/Ml?nar? [~], 21 let [~]",
+      "opomba": "★ December = PRVIČ v seriji (prvi mesec december) [~]; ★ »Doly« peta pojava (hišna 26) [~]; ★ »Grgar? 31« = NOVO X-OPEN (možno Grgar? = katalog?); ★ 26. december 1850 = ZADNJI zapis skena s49 — knjiga se nadaljuje (0050+) [~]"
+    }
+  ]
+}
