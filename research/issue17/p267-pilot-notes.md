@@ -571,3 +571,12 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 
 - Preiskan repo (`research/`, `src/`, `public/`): oblika »Prunf/Brunf…« se zunaj P267 facts/notes/kataloga **ne pojavlja nikjer**; katastrski datoteki (`kataster.json`, `kamra-kataster.json`) ne vsebujeta uporabnega seznama krajevnih oblik za okraj Podzemelj.
 - Identifikacija »Prunf…?« torej ostaja odvisna izključno od zunanjega vira (franciscejski kataster / Ortsverzeichnis za Möttling) — stanje nespremenjeno od §45, tu le dokumentirano, da interne poti ni več.
+
+## Nadaljevanje 53: s62 (2. 12. 2026) — facts v `p267-s62-facts.json` — NOVA SERIJA s62+ (po mergu PR #63)
+
+- **Vir rešen:** po mergu PR #63 (`ea5f6c4`) je CI workflow `fetch-matricula.yml` prenesel skene **s62–s73** na vejo (run 46994888935, checksums potrjeni) — »blokada« iz §48 velja le za neposredni prenos, ne za CI. Izrezi narejeni za vseh 12 skenov (`make_scan_rows.py`).
+- **9 vrstic (februar–november 1856, jänner–februar 1857)**; nova tiskana oblika (Bräutigam/Braut); celici let »1856« in »1857« (št. 1–3 nove verige) — serija zdaj **1851–1857**.
+- ★ Priložje se nadaljuje: Prilosje 7 (R4, ženin 41) in Prilosje 8 (R5, nevesta) — hišna 7 potrjena iz Dela C, 8 [~] nova.
+- ★ »Croatien« podnapis (R5) — čezmejni ženin (hrvaška stran Kolpe)?; ★ »Möttling« podnapis (R7) — skladno s P278.
+- ★ Preskok februar→september 1856 (kot v s57); marginalna št. 16 ob R3 [~]; folio ni berljiv (pričakovano 119/120 — preveri).
+- Nadaljevanje: s63 po istem receptu; po s73 nova CI serija (74–85).
