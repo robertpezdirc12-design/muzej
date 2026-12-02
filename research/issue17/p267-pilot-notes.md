@@ -530,3 +530,10 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 - **Sklep:** priimki ob hišah 28 in 30 se **med pojavami ne ponavljajo** (≥4 različni priimki pri hiši 28) — iz poročnih knjig kontinuitete ENE rodbine na hiši **ni mogoče potrditi** (poroka pokaže en dogodek; hiša lahko menja rodbino ali pa se priimki berejo preveč negotovo [~]). Hiši 28/30 sta torej »v vseh treh delih« le kot številki, ne kot rodbini.
 - **Kaj bi kontinuiteto lahko pokazalo:** krstne/mrtve knjige iste župnije z vezavo hišna→rojstvo (v repoju ni za to župnijo/obdobje) — zunanja odvisnost, enako kot ZALAR?.
 - **Opazka za naprej:** priimek »Pf?r?…?« se ponavlja pri ženinih iz krajev Prunf…?/Prilosje (s53–s57, s60) — če se Pf?r? razreši, bo to močnejša rodbinska nit kot hišni številki; zabeleženo kot kandidat za naslednji onomastični pass.
+
+## Nadaljevanje 47: onomastični pass — Pf?r?…? (anomalija pogostosti, še ODPR) (2. 12. 2026) — P286
+
+- **Pogostost:** oblika »Pf?r?…?« (in variante Pf…?…?/Pf?l?…?) je v facts zabeležena pri **~34 od 109 ženinov** Dela C (s52–s61) — skoraj tretjina. To je za en priimek izjemno veliko in dviguje sum, da gre bodisi za resnično prevladujočo lokalno rodbino bodisi za **sistematično napačno branje ponavljajočega se zapisa** (npr. okrajšava stanu/poklica ali zelo pogost priimek v pisarjevi okrajšavi).
+- **Zoomi:** 3 primeri (s54/s55/s57) pri ločljivosti 1500 px ne dajo berljive oblike; vrstice so poleg tega zamaknjene (§40), zato tudi potrditev »isti zapis povsod« ni mogoča. Kandidatov NE ugibamo.
+- **Posledica:** »Pf?r?…?« se **ne** sme uporabljati kot rodbinska nit (preklicuje se namig iz §46 — hiši Priložje 28/30 s tem ne dobita skupnega priimka). Ostaja X-OPEN z oznako »sum sistematičnega branja«.
+- **Merilo za razrešitev:** en sam berljiv primerek z jasnim zoomom (izvirni sken, potrjena vrstica po imenu+starosti) ali vzporedni vir; do takrat facts ostanejo nespremenjeni.
