@@ -103,3 +103,14 @@
 - ★ vrstni red datumov NI kronološki (23. 2. pred 22. 2.) — potrjuje s30-X-OPEN (vpis po registraciji).
 - Nova naselja: Lešnar? (naselje; s31 priimek), Dobran?, Otok?, Čiol? [~], Pristaja? [~]; nevesta 16 let (najmlajša v seriji).
 - X-OPEN: MOREBITNO DRUG Nicolaus Mur (s32 24×31 vs s33 22×26); starost 16; dva duhovnika; folio-premik (61/62?).
+
+## Nadaljevanje 10: s34 (2. 12. 2026) — facts v `p267-s34-facts.json`
+
+- **9 vrstic (oktober–november 1843, margini 23, 1–2 + januar–februar 1844, margini 3–8)** → skupaj **97/120**; letnica se na strani spremeni (1843 → 1844).
+- ★★ **Gruble 75 = NOVA NAJVIŠJA hišna št. v seriji** (75 > 74 iz s26; pilotni 74 ni več rekord).
+- ★★ **Kral? ČETRTIČ+ in DRUGIČ ISTEGA DNE** (št. 3 nevesta Annamarija + št. 8 ženin Georg — brata? X-OPEN); **Klopoy? TRETJIČ**; **Mur TRETJIČ**; **Tomi? PETIČ**.
+- ★★ **Dobršt? = štiri hiše na isti dan** (14. 2. 1844: 16, 20, 22, 34) — novo naselje, konsolidacija z Draffigh?/Draigh? [~].
+- ★ Otok: 4, 6, 23 (s33–s34 konsolidacija); Zafajzigh? 9 (s30 priimek); Podbrd? 12 (s27 41, s28); Staf[s]igh? 22 (s28 priimek); Gruble 6/8/17 drugič (s29/s31).
+- ★ **Krag[s]ovigh? = PETA različica klana Krajing/Krafing/Kranovig/Granovige** — konsolidacija enotnega naselja.
+- batch-i: 22. 11. 1843 ×2; **14. 2. 1844 ×5** — ponavljajoči se vzorec snopov.
+- X-OPEN: Gruble [4]5 vs 48; Kral? ×2 isti dan; Jakopsigh? ×2 isti sken; Dobršt? = Draffigh?; Gornji?/Gajersht? novo; folio-premik (63/64?).
