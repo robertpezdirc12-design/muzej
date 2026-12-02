@@ -486,3 +486,11 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 - ★ ★ **DELNA RAZREŠITEV — »M?lling« = »Möttling«:** zoom s56 (hišna 38): podnapis pod Wohnort se jasno bere »Möttling« — nemško ime za **Metlika** (potrjeno tudi v virih: Metlika, German: Möttling). Podnapisi »M?lling« (s56 R7/R8, s57) torej pomenijo okraj/pripadnost Metliki; samostojni Wohnort »M?lling 66« (s60) = Metlika, hišna 66 [~].
 - **Metodna opomba za naslednje passe:** vrstični izrezi serije s50–s61 niso povsod poravnani s številkami vrstic v facts (zamik ±1 vrstica, npr. s53/s54/s59). Za prihodnje 1:1 passe delati zoome iz izvirnih skenov `sNN.jpg` (2114–2126 × 1500) po vsebini vrstice, ne po imenu izreza.
 - Status po tem passu: ODPR še: Prunfing? (oblika potrjena, naselje neznano), Prvn?l? (oblika nepotrjena), ZALAR?, hišne s37 (27/35 vs 28/25), Prstli?/Prunfing? alternativna branja (s58/s59/s60).
+
+## Nadaljevanje 41: 1:1 pass — ZALAR? (še ODPR, delni opisi) (2. 12. 2026) — P280
+
+- **Pojave:** s59 št. 2, 4, 7, 8 (ženini) + s60 št. 3 (ženin in nevesta), št. 7 (nevesta) — skupaj ≥6; podnapis ob priimku dosledno »½ Güblen…« [~].
+- **Zoomi (izrezi, 3× povečava):** priimek je povsod dvovrstični zapis z istim skeletom: razkošna začetnica (Z/S v kurentu) + »…ar…« z zaključnim zavojem; pri s60 št. 3 je sredina berljiva blizu »…ozar…« [~]. Kandidati ostajajo **Zalar? / Kozar? / Žagar?** — ločljivost skenov (1500 px) za dokončno odločitev NE zadošča; branje se NE spreminja.
+- **Preverba navzkrižno:** v poznejših matičnih datotekah repoja (`parish-*-04104/04455`) priimka »Zalar« ni — ni potrditve ne ovržbe (druga župnija/obdobje).
+- **Potrditev metodne opombe §40:** zoom `s59_L_r7` kaže ženina »Martin [~], 30 let«, facts pa za št. 7 pravijo »Jožef? Zalar?, 34 let« — izrezi so torej res zamaknjeni; tudi imena/starosti ob ZALAR? pojavih so do novega branja iz izvirnih skenov [~].
+- Status: ZALAR? ostaja X-OPEN. Za razrešitev je potreben bodisi večji sken (matricula višja ločljivost — nedostopno, TRAJNO blokirano) bodisi vzporedni vir (krstne knjige iste župnije) — zabeleženo kot zunanja odvisnost, ne kot napaka branja.
