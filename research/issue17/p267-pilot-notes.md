@@ -190,3 +190,14 @@
 - ★ R6: kraj v celici **PRAZEN**, hišna »34 2« [~] (podštevilka/objekt?) — X-OPEN.
 - »Mareding?«/»Hanig?«/»Steurer?«/»Schützig?«/»Viznin?«/»Pribec?«/»Primošt?« — ponovitve priimkov/krajev iz s39–s40 (konsolidacija za katalog na koncu serije).
 - Desna stran ni brana 1:1 — grobo iz celotnega skena, vse z [~].
+
+## Nadaljevanje 18: s42 (2. 12. 2026) — facts v `p267-s42-facts.json`
+
+- **8 vrstic (30. maj 1847 → 9. [februar?] 1848)**; margini **79/80** (Δ=2 potrjen); letnici »18|47« in »18|48«; glava »Trauungs=Buch«.
+- ★ **Obl?/Otbl? 16 (R1)** = druga potrditev X-OPEN naselja iz s41 (hišni 16 se ujemata); ★ **Grun? Doly?/Daly? 4 (R5)** → s41 »Grun? Doly? 21« ista lokacija.
+- ★ Nova X-OPEN naselja: **[Spodnji?/Zgornji?/Dolenji?/Dobrlji?] 3** (R2, Kurrent dvoben), **[?]odrnjc? 3** (R6), **[9to?] 48?** (R8); ★ R3 **večvrstična naslovna opomba** (»Jano?… / Sha?vic? / in Cro?ian?«) — edina v seriji.
+- ★ **Grubli? 44 (R4) in 36 (R7)** — nova hišna za Grubli/Gruble skupino (katalog: 64, 13?); ★ **Pristaja? 22 (R6) in 42 (R8)** — nova hišna (katalog: 3).
+- ★ Množični dan: **Februar 9. ×3** (R6–R8) — tretji v seriji; preskočena decembra+januar [~]; mesec »Februar« Kurrentsko dvoben (F/J, ~75 %).
+- ★ Starostne razlike 4× crop vs cel sken: R4 (30/20), R5 (37/27), R8 (29/22) — 4× verjetljivi.
+- Metoda nadgrajena: lastni **4×/6× cropi** (z_r*) za Kurrent — bistveno boljša berljivost kot 1:1; uporabljati naprej.
+- Desna stran ni brana 1:1 — grobo, vse z [~].
