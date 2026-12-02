@@ -2511,7 +2511,7 @@
         "description": "Okupator uporablja tudi šolsko poslopje: 8. aprila 1942 fašisti zasedo šolo v Gribljah, denarna straža pa civilno hišo — vasi se vojna dotakne tudi za omaro.",
         "evidence": "dokumentirano",
         "sourceUrl": "https://okupacijskemeje.si/exh04-en-ch02.html",
-        "sourceName": "Okupacijske meje v Beli krajini 1941–1945 — poglavje o postojnkah MVAC in partizanski obveščevalni dejavnosti (okupacijskemeje.si, razstava Sistory; gradiva: Arciv RS)"
+        "sourceName": "Okupacijske meje v Beli krajini 1941–1945 — poglavje o postojnkah MVAC in partizanski obveščevalni dejavnosti (okupacijskemeje.si, razstava Sistory; gradiva: Arhiv RS)"
       },
       {
         "year": "1943 → 1945",
@@ -2730,12 +2730,20 @@
         "sourceName": "Wikipedija: Ljubljanska pokrajina (1941–1943)"
       },
       {
+        "year": "2. april 1942",
+        "stage": "pričevanje",
+        "description": "Utrjevanje okupacijske meje zajame tudi župnijsko vas Podzemelj: prva italijanska postojanka je bila v stari šoli — 28. maja 1941 jo je zasedla obmejna milica (ena učilnica) in ostala okoli dva meseca. 2. aprila 1942 so financarski gardisti zasedli dve civilni hiši (lastnika z družinama se morata odseliti), fašisti pa novo šolo; zasedene objekte obdajo z bodečo žico, zgradijo tri bunkerje in kamnit zid, izkopljejo strelski jarek — pri prevažanju gradiva morajo sodelovati tudi vaščani.",
+        "evidence": "dokumentirano",
+        "sourceName": "Okupacijske meje v Beli krajini 1941–1945 — poglavje o postojnkah MVAC in partizanski obveščevalni dejavnosti (okupacijskemeje.si, razstava Sistory; gradiva: Arhiv RS)",
+        "sourceUrl": "https://okupacijskemeje.si/exh04-en-ch02.html"
+      },
+      {
         "year": "8. april 1942",
         "stage": "pričevanje",
         "description": "Okupator utrjuje meje: postojanko v Gribljah obdajo z žično oviro in utrdivajo s petimi betonskimi bunkri, tremi zakopanimi bunkri ter kamnito-betonsko steno z jarkom; 8. aprila 1942 fašisti zasedo šolsko poslopje, denarna straža civilno hišo. Partizanska skica italijanskega postaj v Gribljah nastane najpozneje do polovice leta 1943.",
         "evidence": "dokumentirano",
         "sourceUrl": "https://okupacijskemeje.si/exh04-en-ch02.html",
-        "sourceName": "Okupacijske meje v Beli krajini 1941–1945 — poglavje o postojnkah MVAC in partizanski obveščevalni dejavnosti (okupacijskemeje.si, razstava Sistory; gradiva: Arciv RS)"
+        "sourceName": "Okupacijske meje v Beli krajini 1941–1945 — poglavje o postojnkah MVAC in partizanski obveščevalni dejavnosti (okupacijskemeje.si, razstava Sistory; gradiva: Arhiv RS)"
       },
       {
         "year": "24. 7. 1960",
