@@ -1,4 +1,4 @@
-# P267 — NOTRANJOST 01738, s23-s31 = Pag. 43/44 do 59/60 (leto 1839)
+# P267 — NOTRANJOST 01738, s23-s34 = Pag. 43/44 do 65/66 (leto 1839)
 
 ## Metadata
 
@@ -18,12 +18,15 @@
 | s29 | 55/56 | 510531 | 2130x1500 | a4f7c0579ebb31b3113d802b6c9a7edb |
 | s30 | 57/58 | 508493 | 2120x1500 | ee9eadfe2336e2f13649da0b9405d9b0 |
 | s31 | 59/60 | 510954 | 2137x1500 | db865ef865704f337459a3d5011230f4 |
+| s32 | 61/62 | 557511 | 2134x1500 | 394d4658715650e5aaf768cbca01f489 |
+| s33 | 63/64 | 551617 | 2133x1500 | 12a624559cbf7399e78d83b71708daea |
+| s34 | 65/66 | 540485 | 2122x1500 | e5e21ef8a23bfd4c8766e356393bcbd0 |
 
 ## Izrezi (p267-work)
 
 - Za vsak sken: `sNN_L_r1..L_r8.jpg`, `sNN_R_r1..R_r8.jpg`, `sNN_dates_top.jpg`, `sNN_dates_bot.jpg`
 - Skupni pregled: `top.jpg`, `left.jpg`, `right.jpg`, `dates.jpg`, `stripA.jpg`, `stripB.jpg`, `stripC.jpg`
-- Skripte: `fetch_s23.py`, `fetch_s24.py`, `fetch_s25.py`, `fetch_batch.py`, `fetch_29_31.py`, `make_crops.ps1`, `make_rows.ps1`, `make_s23_rows.ps1`, `make_s25_rows.ps1`, `make_scan_rows.ps1`
+- Skripte: `fetch_s23.py`, `fetch_s24.py`, `fetch_s25.py`, `fetch_batch.py`, `fetch_29_31.py`, `fetch_32_34.py`, `make_crops.ps1`, `make_rows.ps1`, `make_s23_rows.ps1`, `make_s25_rows.ps1`, `make_scan_rows.ps1`
 
 ## Kontekst v seriji 01738 (1837-1839)
 
@@ -42,6 +45,9 @@
 | P267 | s29 | 55/56 | 1839 | osnutek - 8 vrstic |
 | P267 | s30 | 57/58 | 1839 | osnutek - 8 vrstic |
 | P267 | s31 | 59/60 | 1839 | osnutek - 8 vrstic |
+| P267 | s32 | 61/62 | 1839 | osnutek - 8 vrstic |
+| P267 | s33 | 63/64 | 1839 | osnutek - 8 vrstic |
+| P267 | s34 | 65/66 | 1839 | osnutek - 8 vrstic |
 
 ## Predhodni osnutki (zahteva rocno paleografijo)
 
@@ -93,6 +99,21 @@ Stevilcenje vrstic je ocenjeno po kontinuiteti od P266 (st. 12-20 na s22, 9 vpis
 |---|---|---|---|---|---|---|
 | [~85-92] | [~Oct-Nov 1839] | [~...] | [~...] | [~...] | [~...] | 8 vrstic; preveri Gruble/Griblje |
 
+
+### s32 = Pag. 61/62 (predvidoma st. 93-100)
+| st. | datum | zenin | vas-hisa | nevesta | vas-hisa | opomba |
+|---|---|---|---|---|---|---|
+| [~93-100] | [~Nov 1839] | [~...] | [~...] | [~...] | [~...] | 8 vrstic; preveri Gruble/Griblje |
+
+### s33 = Pag. 63/64 (predvidoma st. 101-108)
+| st. | datum | zenin | vas-hisa | nevesta | vas-hisa | opomba |
+|---|---|---|---|---|---|---|
+| [~101-108] | [~Nov-Dec 1839] | [~...] | [~...] | [~...] | [~...] | 8 vrstic; preveri Gruble/Griblje |
+
+### s34 = Pag. 65/66 (predvidoma st. 109-116)
+| st. | datum | zenin | vas-hisa | nevesta | vas-hisa | opomba |
+|---|---|---|---|---|---|---|
+| [~109-116] | [~Dec 1839] | [~...] | [~...] | [~...] | [~...] | 8 vrstic; preveri Gruble/Griblje |
 ## Griblje kandidati (predhodno)
 
 - Vizualni pregled izrezov kaze vec pojavitev "Gruble/Griblje" na straneh s23-s24; s25-s31 zahtevajo enak sistematicen pregled.
@@ -100,15 +121,15 @@ Stevilcenje vrstic je ocenjeno po kontinuiteti od P266 (st. 12-20 na s22, 9 vpis
 
 ## X-OPEN
 
-1. **Kontinuiteta stevilcenja:** s23 sledi s22 (st. 12-20 na P266) - potrditi zacetno stevilko na s23 in tekoce stevilke do s31.
+1. **Kontinuiteta stevilcenja:** s23 sledi s22 (st. 12-20 na P266) - potrditi zacetno stevilko na s23 in tekoce stevilke do s34.
 2. **Datumi:** mesecni prehodi berljivi le delno iz dates_top/bot; potrebna potrditev.
 3. **Imena/hise:** Kurrent branje ni zanesljivo brez rocne paleografije; vse [~] so kandidati.
 4. **Griblje hisne stevilke:** potrebna potrditev iz ciljnih zoomov.
-5. **Nadaljevanje:** s32 = Pag. 61/62 naprej do konca leta 1839 / knjige 01738.
+5. **Nadaljevanje:** s35 = Pag. 67/68 naprej do konca leta 1839 / knjige 01738.
 
 ## Naslednji koraki
 
-1. Rocna paleografska potrditev s23-s31 (zoom izrezi po vrsticah in stolpcih).
+1. Rocna paleografska potrditev s23-s34 (zoom izrezi po vrsticah in stolpcih).
 2. Izlociti Griblje bloke in jih vpisati v korpus (parish.ts / house-stories / QA).
-3. Prenesti s32+ in nadaljevati po vrsti.
+3. Prenesti s35+ in nadaljevati po vrsti.
 4. Posodobiti worklog in verifikatorje po potrditvi.
