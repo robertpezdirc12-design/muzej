@@ -1,0 +1,95 @@
+{
+  "faza": "P272 — serija s50–s61 (nova serija; CI fetch-matricula run 46967176625; sken s61 = zadnji sken nove serije)",
+  "opseg": "s61 — 9 vrstic (št. 1–9); margini 117/118; ★ ★ ★ letnica 1856 (celica »1856« — TRETJE LETO v seriji!); meseci: Jänner (R1–R6), Februar (R7–R9)",
+  "metoda": "AGENT-VIZIJA (Read-tool: s61.jpg celotni sken + 2× cropi z_dates_a/z_dates_b (datum+Wohnort+hišne+imena za vse vrstice) + dates_top 1:1; desna stran grobo, vse z [~])",
+  "datum": "2026-12-02",
+  "vir": "Matricula Online 01738, Podzemelj, Poročna knjiga 1828–1873; sken s61 (levo = Brautgam, desno = Eltern/Beystände/Urkunden/Unterschrift)",
+  "leto": "★ ★ ★ 1856 (celica »1856« — TRETJE LETO v seriji po 1851–1854 in 1855); ★ ★ ★ NOVO LETO POTRJENO (R7–R9 jänner 1856 nadaljuje s60 R7–R9); dnevi: 22. (R1), 23.×3 (R2–R4), 24. (R5), 30.×3 (R6–R8), 2. (R9); meseci: Jänner (R1–R6: 22./23./23./23./24./30.), Februar (R7–R9: 30.?/2./2.); ★ ★ ★ R8–R9 POPRAVKI: »Februar« (podčrtano); R8 »30. Februar 1856? [~]« — 30. februar NEMOGOČ (v nobenem letu ga ni) → 30. Jänner [~] ali drug mesec — ODPR",
+  "folio": "margini berljivo: leva 117, desna 118 — korak s60→s61 = 2 (115→117) SKLADEN; glava »Trauungs= / Buch«",
+  "x_open": [
+    "★★ ★ ★ LETO 1856 POTRJENO (celica »1856« — TRETJE LETO v seriji): ★ s60 R7–R9 (jänner 1856?) SEDAJ POTRJENO (s61 R1–R6 jänner 1856); ★ ★ NOVO LETO v seriji — 1851/1852 (s50–s52), 1853 (s53–s55), 1854 (s56–s58), 1855 (s58–s60), 1856 (s60–s61)",
+    "★★ ★ R8 POPRAVEK: »Februar« (podčrtano); R8 »30. Februar 1856? [~]« — 30. februar NEMOGOČ (v nobenem letu ga ni) → 30. Jänner [~] ali drug mesec — ODPR",
+    "★★ ★ MNOŽIČNI DAN 23. Jänner 1856 ×3 (R2–R4) — DESETI v seriji (a v letu 1856!); ★ ★ MNOŽIČNI DAN 30. Jänner 1856 ×3 (R6–R8; R8 z popravki [~]) — enajsti v seriji",
+    "★★ NOVA ONOMASTIKA: »Planiš? [~]« (R2 ženin — možno motno branje Prstli?/Planina?); »Mlchk? 2? [~]« (R5 nevesta — Mlchk? skupina NOVA hišna?); »Dobrna? 4? [~]« (R9 ženin — možna POTRDITEV s50–s55) — vsi EDINI pojava — ODPR",
+    "★ Podnapisi: »Prstli? [~]« (R2 — možna POTRDITEV X-OPEN); »P. R. Prstli? ln? [~]« (R5 — Kratica?); »R. R. Prstli? [~]« (R6 — Kratica?); »Baig?n? [~]« (R9 — kot s60 R4) — NOVO",
+    "★ Prstli? ≥23 hišnih (s61: R2 29, R2 nevesta 8, R3 nevesta 14?, R4 13?, R5 21?, R6 32?, R6 nevesta 6?, R7 12?, R9 19?); ★ ★ ★ PRSTLI?/PRISTAJ? X-OPEN ŠE BOLJ KRITIČEN",
+    "★ Grubli ≥44 hišnih (s61: R2 8, R4 13, R5 15, R6 24, R6 nevesta 6, R7 12, R8 24?, R9 24 — ≥8 NOHIH); ★ Grubli SKUPINA prevladuje (kot v s60)",
+    "★ Prstli?/Grubli SKUPINI prevladujeta (skupaj ≥67 hišnih v seriji s50–s61) — KRITIČNO ZA identiteto obeh skupin",
+    "★ ★ ★ ZAPIS SKENA: folio 117/118 — SKLADEN (korak 2 od s60 115/116); ★ ★ ★ ZADNJI SKEN SERIJE s50–s61 (12 skenov, folio 95→118, leta 1851–1856, ~106 vrstic skupaj)",
+    "★ Desna stran (starši/Urkunden) ni brana 1:1 — grobo, vse z [~]"
+  ],
+  "VPISI_s61": [
+    {
+      "st": 1,
+      "datum": "22. jänner 1856",
+      "kraja": "Grubli? [~] 29? (ženin) / [~] 2 [~] (nevesta)",
+      "zenin": "Nic?l?…? [~] (podnapis »Prstli? ln? [~]«?), 23 let",
+      "nevesta": "Luc?ija? … [~], 16 let",
+      "opomba": "★ ★ ★ LETO 1856 (celica »1856«) — TRETJE LETO v seriji; ★ ★ ★ NOVO LETO v seriji (nadgradnja na s60 R7–R9); ★ ★ ★ Podnapis »Prstli? ln? [~]« — možna POTRDITEV X-OPEN — ODPR; ★ starosti 23/16 (7 let)"
+    },
+    {
+      "st": 2,
+      "datum": "23. jänner 1856",
+      "kraja": "Grubli? 8 [~] (ženin) / Prstli? [~] 29? (nevesta)",
+      "zenin": "Jožef? Planiš? [~] (½ gublen; podnapis »Prstli? [~]«?), 19 let",
+      "nevesta": "Luc?ija? … [~], 19 let",
+      "opomba": "★ ★ ★ MNOŽIČNI DAN 23. Jänner 1856 ×3 (R2–R4) — DESETI v seriji (v letu 1856!); ★ ★ ★ »Planiš? [~]« NOVA ONOMASTIKA (možno motno branje Prstli?/Planina?) — ODPR; ★ ★ Podnapis »Prstli? [~]« — možna POTRDITEV X-OPEN"
+    },
+    {
+      "st": 3,
+      "datum": "23. jänner 1856",
+      "kraja": "Obl? 4 [~] (ženin) / [~] 14? [~] (nevesta)",
+      "zenin": "Mat?ija? Pf?r?…? [~] (½ gublen; podnapis »Za?ln? [~]«?), 24 let",
+      "nevesta": "Marija? … [~], 16 let",
+      "opomba": "★ MNOŽIČNI DAN 23. Jänner 1856 ×3 (R2–R4); ★ Obl? 4 = NOVA hišna za Obl? skupino (s54/s56/s57/s59/s60); ★ ★ Podnapis »Za?ln? [~]« NOVA ONOMASTIKA (možno Zalar?/Za…? povezanost) — ODPR"
+    },
+    {
+      "st": 4,
+      "datum": "23. jänner 1856",
+      "kraja": "Grun? Doly 13? [~] (ženin) / Grun? Doly 21? [~] (nevesta)",
+      "zenin": "Mat?ija? Doly? [~] (podnapis »Grun? Doly [~]«?), 41 let",
+      "nevesta": "Marija? … [~], 21 let",
+      "opomba": "★ ★ MNOŽIČNI DAN 23. Jänner 1856 ×3 (R2–R4); ★ ★ ★ »Doly« SKUPINA (Grun? Doly 13/21 = NOVI hišni za Doly skupino s41–s58; Doly? 41 let = starost?); ★ ★ ★ možna ZAMENjava istega priimka (ženin Doly? × nevesta Doly? — kot s60 R3 Zalar?) — ODPR"
+    },
+    {
+      "st": 5,
+      "datum": "24. jänner 1856",
+      "kraja": "Prstli? 21? [~] (ženin) / Prstli? 10 [~] (nevesta)",
+      "zenin": "Jožef? Prstli? [~] (podnapis »P. R. Prstli? ln? [~]«?), 32 let",
+      "nevesta": "Marija? Mlchk? [~], 42 let",
+      "opomba": "★★ ★ ★ Mlchk? 42 (nevesta) — ★ ★ Mlchk? SKUPINA (s53/s54/s57/s60) — NOVA hišna?; ★ ★ ★ »P. R. Prstli? ln? [~]« podnapis — ★ ★★★ Kratica + »ln?« (kot »+ ln« podnapis ×3+) — X-OPEN"
+    },
+    {
+      "st": 6,
+      "datum": "30. jänner 1856",
+      "kraja": "Prstli? 32? [~] (ženin) / Prstli? 6? [~] (nevesta)",
+      "zenin": "Mat?ija? Prstli? [~] (podnapis »R. R. Prstli? [~]«?), 23 let",
+      "nevesta": "Luc?ija? … [~], 17 let",
+      "opomba": "★ ★ ★ MNOŽIČNI DAN 30. Jänner 1856 ×3 (R6–R8; R8 z popravki [~]) — enajsti v seriji; ★ ★ ★ »R. R. Prstli? [~]« podnapis — Kratica (X-OPEN); ★ ★ Prstli? 32/6 = NOVI hišni (≥23)"
+    },
+    {
+      "st": 7,
+      "datum": "30. jänner 1856 [~ mesec implied]",
+      "kraja": "Grubli? 24 [~] (ženin) / Grubli? 24? [~] (nevesta)",
+      "zenin": "Anton? … [~] (½ gublen), 21 let",
+      "nevesta": "Luc?ija? … [~], 19 let",
+      "opomba": "★ ★ ★ MNOŽIČNI DAN 30. Jänner 1856 ×3 (R6–R8; R8 z popravki [~]); ★ Grubli 24 = NOVA hišna (≥45) — možno POTRDITEV s56 R3/R4 Grubli 24 (druga pojava?)"
+    },
+    {
+      "st": 8,
+      "datum": "30. februar 1856? [~]",
+      "kraja": "Prstli? 12 [~] (ženin) / [~] 24? [~] (nevesta)",
+      "zenin": "Mat?ija? Pf?r?…? [~] (½ gublen), 49 let",
+      "nevesta": "M?rija? … [~], 36 let",
+      "opomba": "★★ ★ ★ R8 POPRAVEK: »Februar« (podčrtano); ★ ★ ★ 30. februar NEMOGOČ (v nobenem letu ga ni) → 30. Jänner [~] ali drug mesec — ODPR; ★ ★ starost 49 (ženin) = druga najstarejša v seriji (po s58 R8 49)"
+    },
+    {
+      "st": 9,
+      "datum": "2. februar 1856",
+      "kraja": "Prstli? 19? [~] (ženin) / Prstli? 2? [~] (nevesta)",
+      "zenin": "Mat?ija? Dobrna? [~] (½ gublen; podnapis »Baig?n? [~]«?), 48 let",
+      "nevesta": "Marija? … [~], 47 let",
+      "opomba": "★ ★ ★ NOVO OBDOBJE: Februar 1856 (po Jänner 1856); ★ ★ ★ »Dobrna? [~]« NOVA ONOMASTIKA (možna POTRDITEV s50–s55 Dobrna 6+/Dobrau? 2 — ali motno branje?) — ODPR; ★ ★ starosti 48/47 (skoraj enaki — stara starost?); ★ ★ ★ zapira stran 117/118 in SERIJO s50–s61 (12 skenov)"
+    }
+  ]
+}

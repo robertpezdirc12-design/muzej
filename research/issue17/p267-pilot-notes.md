@@ -444,3 +444,18 @@ s38 (8) + s39 (8) + s40 (9) + s41 (8) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 - ★ 23. ×3 v skenu (R6 November, R8–R9 Jänner?) — 23. Jänner ×2 (R8–R9) možen množični dan.
 - ★ Millei? (R7 ženin) = Millei?/M?lling družina (s56/s57).
 - Desna stran ni brana 1:1 — grobo, vse z [~].
+
+## Nadaljevanje 37: s61 (2. 12. 2026) — facts v `p267-s61-facts.json` — ZADNJI SKEN SERIJE s50–s61
+
+- **9 vrstic (22. jänner – 2. februar 1856)**; margini **117/118** (korak 115→117 = 2 SKLADEN); ★ ★ ★ **LETO 1856 (celica »1856« — TRETJE LETO v seriji!)**; meseci: Jänner (R1–R6), Februar (R7–R9).
+- ★ ★ ★ **LETO 1856 POTRJENO — TRETJE LETO v seriji**: 1851/1852 (s50–s52), 1853 (s53–s55), 1854 (s56–s58), 1855 (s58–s60), 1856 (s60–s61); ★ ★ ★ s60 R7–R9 (jänner 1856?) SEDAJ POTRJENO (s61 R1–R6 jänner 1856).
+- ★ ★ ★ **R8 POPRAVEK**: »Februar« (podčrtano); R8 »30. Februar 1856? [~]« — 30. februar NEMOGOČ (v nobenem letu ga ni) → 30. Jänner [~] ali drug mesec — ODPR.
+- ★ ★ ★ **MNOŽIČNI DAN 23. Jänner 1856 ×3 (R2–R4) — DESETI v seriji (v letu 1856!)**; ★ ★ ★ **MNOŽIČNI DAN 30. Jänner 1856 ×3 (R6–R8; R8 z popravki [~]) — enajsti v seriji**.
+- ★ ★ ★ **NOVA ONOMASTIKA ×3**: »Planiš? [~]« (R2 ženin — možno motno branje Prstli?/Planina?), »Mlchk? 2? [~]« (R5 nevesta — Mlchk? NOVA hišna?), »Dobrna? 4? [~]« (R9 ženin — možna POTRDITEV s50–s55) — vsi EDINI pojava — ODPR.
+- ★ Podnapisi: »Prstli? [~]« (R2 — možna POTRDITEV X-OPEN), »P. R. Prstli? ln? [~]« (R5 — Kratica + »ln?« kot »+ ln« podnapis ×3+), »R. R. Prstli? [~]« (R6 — Kratica), »Baig?n? [~]« (R9 — kot s60 R4), »Za?ln? [~]« (R3 — NOVA onomastika) — NOVO.
+- ★ ★ ★ **PRSTLI? ≥23 hišnih** (s61: R2 29, R2 nevesta 8, R3 nevesta 14?, R4 13?, R5 21?, R6 32?, R6 nevesta 6?, R7 12?, R9 19?) — ★ ★ ★ PRSTLI?/PRISTAJ? X-OPEN ŠE BOLJ KRITIČEN; ★ Grubli ≥44 hišnih (≥8 NOHIH).
+- ★ ★ ★ Prstli?/Grubli SKUPINI prevladujeta (skupaj ≥67 hišnih v seriji s50–s61) — KRITIČNO ZA identiteto obeh skupin.
+- ★ ★ Mlchk? 42 (R5 nevesta) = Mlchk? SKUPINA (s53/s54/s57/s60) — NOVA hišna?; ★ Obl? 4 (R3) = NOVA hišna za Obl? skupino; ★ ★ Grubli 24 (R7) = možna POTRDITEV s56 R3/R4 (druga pojava?); ★ ★ »Doly« SKUPINA (Grun? Doly 13/21 R4 — NOVI hišni + možna ZAMENjava istega priimka).
+- ★ ★ ★ starosti: R9 48/47 (skoraj enaki — stara starost?); R8 ženin 49 (druga najstarejša v seriji po s58 R8 49); R1 23/16 (7 let).
+- ★ ★ ★ ZAPIS SKENA: folio 117/118 — SKLADEN (korak 2 od s60 115/116); ★ ★ ★ **ZADNJI SKEN SERIJE s50–s61 (12 skenov, folio 95→118, leta 1851–1856, ~106 vrstic skupaj)**.
+- Desna stran ni brana 1:1 — grobo, vse z [~].
