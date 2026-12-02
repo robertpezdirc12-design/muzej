@@ -508,3 +508,9 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 - **Dokaz:** zoom s35 št. 12 (ženin, hišna 40): beseda berljiva črko za črko »Krasinz« (K-r-a-s-i-n-z; nemški z za c). Podporno: s37 št. 7 nevesta »Krasinz 2« (prej »Krafing? 2«). Napačno branje »Krafing« je nastalo iz kurentnih oblik s→f in z→g.
 - **Posledice:** katalog: oznaka klana spremenjena v »Krasinz (Krasinec) [prej Krafing]/Krajing klan« (»Krajing?« in druge oblike klana ostajajo ločene oznake — stara X-OPEN združitev klana se s tem NE potrjuje in NE spreminja); hišne Krasinca v Delu A: 2, 6, 7, 11, 13, 26, 36, 38, 40 (iz facts; brez sprememb številk). Facts JSON ohranjajo izvirno branje »Krafing?« — vir resnice za obliko je ta odločitev (§43), enako kot pri Priložju (P276).
 - Zaprtih X-OPEN krajevnih imen zdaj: Prilosje=Priložje, Krasinz=Krasinec, Möttling=Metlika. Odprto krajevno: Prunfing? (oblika potrjena, naselje neznano), Prvn?l?, Zablna?.
+
+## Nadaljevanje 44: 1:1 pass — Zablna? (izboljšan skelet, še ODPR) (2. 12. 2026) — P283
+
+- **Zoomi (izrez + izvirni sken s59, spodnje vrstice):** vse tri pojave (št. 3 hišna 31; št. 8 hišna 9 nad prečrtano 30; št. 9 hišna 30) kažejo ISTI dvovrstični zapis Wohnorta: prva vrstica »Duben,« / »Debna,« [~], druga vrstica »…zij« [~]. Skelet je torej **D-b-n + …zij**, kar se s prejšnjim branjem »Zablna?« NE ujema dobro — »Zablna?« se umika kot manj verjetno, dokončna oblika pa ostaja X-OPEN (kandidata tipa »Duben…zij« / deljeni zapis dveh besed; naselja s takim imenom v okolici Metlika/Črnomelj v tem passu ni najdeno).
+- **Potrjeno mimogrede:** št. 3 nevesta »Prilo-/sje 28« (deljeni zapis, kot s57) — dodatna potrditev P276; št. 8 hišna ima popravek številke (9 nad 30) — facts »9/30?« s tem pojasnjeno kot pisarjev popravek, ne dve hiši.
+- Status: kraj ostaja X-OPEN z zabeleženim skeletom; facts se ne spreminjajo (oblika v facts je že označena z ? in [~]).
