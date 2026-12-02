@@ -168,3 +168,14 @@
 - ★ X-OPEN naselja: **Grun?/Grün? 16 + Dala?/Dola?** (št. 2), **Dlen? 27?** (št. 8); »Dr. 24?« v standu (št. 5) [~].
 - ★ Vrstni red Maj: 3., 27., 13. — 13. najverjetneje **junij** (naprej); desna stran ni brana 1:1.
 - Najmlajši ženin doslej: 17 let (št. 2); najstarejša nevesta: 44 let (št. 7) [~].
+
+## Nadaljevanje 16: s40 (2. 12. 2026) — facts v `p267-s40-facts.json`
+
+- **9 vrstic (28. junij 1846 → 12. [~] 1847)**; margini **75/76** (Δ=2 potrjen); letnica **1847** med vrsticama 4 in 5.
+- ★ Nova X-OPEN naselja: **Zagorje? 8?** (R2), **Doppling? 6?** (R4); **Dala?** podnaselje drugič (R1, po s39 R2).
+- ★ **Mling** skupaj s s38 (43, 20) in s39 (56): R7 **Mling 38** = nova hiša zanj; R7 ženin »J?/Mling? 22?« [~].
+- ★ **Matingg 12 in 3?** (R9) — katalog Matingg/Gass (10, 13, 14, 23, 28, 38) → obe NEW [~].
+- ★ Primošt 6/13?/14? (R6, R8) — **katalog jih že vsebuje** (NI new); Pristaja 3 (s39 R6) ostaja new.
+- ★ R2/R3 meja (»August 8« črtano? vs »20.« s prazno mesecno celico) **ni razrešena 1:1** (L_r2/L_r3 nista brana ta krog) — R3 facts so grobe; popravek v kasnejšem passu.
+- ★ Mesecne celice R6–R9 PRAZNE (nadaljevanje?) — meseci nedosledni (X-OPEN).
+- Desna stran ni brana 1:1 — grobo iz celotnega skena, vse z [~].
