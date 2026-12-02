@@ -1,0 +1,15 @@
+{
+  "faza": "P306",
+  "opseg": "s73 — 3 vrstice (št. 12–14; oktober–november 1859); stran delno prazna — zadnji sken CI serije 62–73",
+  "metoda": "grobo branje iz izrezov p267-work/s73_L_r*.jpg + dates; desna stran ni brana 1:1 — vse z [~]",
+  "datum": "2. 12. 2026",
+  "vir": "Matricula Online 01738, Podzemelj, Poročna knjiga 1828–1873; sken s73 (0073); CI fetch-matricula run 46994888935",
+  "leto": "1859 (oktober–november)",
+  "folio": "margini niso berljivi v izrezih [~]",
+  "x_open": [],
+  "VPISI_s73": [
+    {"st": 12, "datum": "23. oktober 1859", "kraja": "Gradac 1 (ženin) / [~] (nevesta)", "zenin": "… [~]", "nevesta": "… [~]", "opomba": "★ Gradac 1 — tretja pojava zapored (s72 št. 9–10 + tu)"},
+    {"st": 13, "datum": "9. november 1859", "kraja": "Grüblen 14 (ženin) / [~] (nevesta)", "zenin": "… [~]", "nevesta": "… [~]", "opomba": "★ Griblje 14 (prim. s69 št. 19)"},
+    {"st": 14, "datum": "10. november 1859", "kraja": "Gradac 1 (ženin) / [~] (nevesta)", "zenin": "… [~]", "nevesta": "… [~]", "opomba": "★ ★ Gradac 1 četrtič v petih vpisih (s72–s73) — hiša 1 je v 1859 izstopajoče dejavna [~ razlog neznan]"}
+  ]
+}

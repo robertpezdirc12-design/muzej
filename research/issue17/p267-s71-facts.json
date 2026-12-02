@@ -1,0 +1,16 @@
+{
+  "faza": "P304",
+  "opseg": "s71 — 4 vrstice (št. 4–7; marec 1859); stran delno prazna",
+  "metoda": "grobo branje iz izrezov p267-work/s71_L_r*.jpg + dates; desna stran ni brana 1:1 — vse z [~]",
+  "datum": "2. 12. 2026",
+  "vir": "Matricula Online 01738, Podzemelj, Poročna knjiga 1828–1873; sken s71 (0071); CI fetch-matricula run 46994888935",
+  "leto": "1859 (marec)",
+  "folio": "margini niso berljivi v izrezih [~]",
+  "x_open": ["kraj št. 4 »…mal« [~]"],
+  "VPISI_s71": [
+    {"st": 4, "datum": "2. marec 1859", "kraja": "…mal? 6 [~] (ženin) / [~] (nevesta)", "zenin": "… [~]", "nevesta": "… [~]", "opomba": "★ množični dan 2. 3. (št. 4–5); isti dan kot s70 št. 3 čez strani"},
+    {"st": 5, "datum": "2. marec 1859", "kraja": "Klošter 50 (ženin) / [~] (nevesta)", "zenin": "… [~]", "nevesta": "… [~]", "opomba": "★ ★ Klošter (zapisan »Kloster«) hišna 50 — kraj znan iz Dela A (Klošter 37) zdaj z visoko hišno"},
+    {"st": 6, "datum": "6. marec 1859", "kraja": "Lemes? 24 [~] (ženin) / [~] (nevesta)", "zenin": "… [~]", "nevesta": "… [~]", "opomba": "★ Lemes? hišna 24"},
+    {"st": 7, "datum": "7. marec 1859 [~]", "kraja": "Gradac 1 (ženin) / [~] (nevesta)", "zenin": "… [~]", "nevesta": "… [~]", "opomba": "★ Gradac 1 (prim. s69 št. 22)"}
+  ]
+}

@@ -600,3 +600,12 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 - **s68: 6 vrstic (št. 12–17, februar–junij 1858)** — Rosalnice 4, Gradac 25, Krasine 12.
 - ★ ★ ★ **MNOŽIČNI DAN 10. 2. 1858 = ×9 čez tri strani** (s66 št. 5–6 + s67 št. 7–11 + s68 št. 12–13) — največji posamezni dan serije s50+ doslej.
 - Serija s62+: 44 vrstic (1856–1858). Nadaljevanje: s69.
+
+## Nadaljevanje 57: s69–s73 (2. 12. 2026) — facts v `p267-s69…s73-facts.json` — ZAKLJUČEK CI SERIJE 62–73
+
+- **s69:** 5 vrstic (št. 18–22, junij–november 1858) — Otok 24, Grüblen 14/27, Gradac 1.
+- **s70:** 5 vrstic (1858 št. 22–23 + 1859 št. 1–3) — ★ **NOVO LETO 1859**; Lemes? se utrjuje (tretja pojava).
+- **s71:** 4 vrstice (marec 1859) — **Klošter 50** (»Kloster«), Lemes 24, Gradac 1.
+- **s72:** 4 vrstice (junij–oktober 1859); **s73:** 3 vrstice (oktober–november 1859).
+- ★ ★ **Gradac hišna 1**: 4 pojave v petih vpisih s72–s73 (poleg s69/s71) — izstopajoč niz, razlog [~] (gostilna/župnijska hiša? — zabeleženo, ne ugibamo).
+- **Serija s62–s73 zaključena: 65 vrstic (1856–1859)**; skupaj korpus s23–s73 = 336 + 65 = 401 vrstica. Naslednja: s74–s85 (skeni že prispeli prek CI; izrezi narejeni), v teku CI 86–97.
