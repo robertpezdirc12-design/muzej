@@ -302,3 +302,15 @@ s38 (8) + s39 (8) + s40 (9) + s41 (8) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 - ★ **Obl? 18 (R4) = DEVETA potrditev; Obl?/Otbl? 4? (R6) = DESJETA [~]** — Obl?/Otbl? skupina zdaj ≥10 potrditev.
 - ★ R10 oba **49 let** — najstarejši par doslej [~]; R6 nevesta 17 let (druga pojava).
 - Desna stran ni brana 1:1 — grobo, vse z [~].
+
+## Nadaljevanje 27: s51 (2. 12. 2026) — facts v `p267-s51-facts.json`
+
+- **8 vrstic + letna ločnica »1852«** (7. Januar? → 4. februar 1852); margini **97/98** (Δ=2 potrjen); meseci Januar?/Februar?/December/[~] + februar 1852.
+- ★ **KRONOLOŠKI NESKlad**: R1 »7. Jenner [Januar?] 1851« prekaža s50 (februar 12.–19. 1851) — možno Junij/1852/nestrog kronološki register/motno branje — ODPR TO (1:1 pass).
+- ★ **Letnica »1852« v stolpcu Datum** (skribarjeva napaca — podobno s47 »1850.« ločnica).
+- ★ **R5 »22. December 1851«** (možno Novembar [~]) + **R6 »26. [~]«** brez meseca — kronologija R5–R6 negotova.
+- ★ NOVI X-OPEN: **Prunfing? 13/22/30** (Tri pojava + možna Četrta R2 »Pr?n?t? 28«), **Fip?n? 20/14/2** (Tri pojava, R4 »+ in Prucating?«).
+- ★ **»9to 26« (R2) = OSMA pojava** »9to«; ★ »Doly« ŠESTA pojava (R3: Grun? Doly 32).
+- ★ Grubli 11? (R1 nevesta, možna potrditev s46 R1), **Grubli 1 (R4 nevesta) = POTRDITEV pilot 1840**, **Grubli 60 (R6 nevesta) = NOVA hišna**.
+- ★ Onomastika: Prunb?nf? ×3 (R1/R6/R7), Bregunj? ×2 (R3/R5 — možno ista oseba 42 let), Lovren?j? (R4/R8), Pavlin? (R1 nevesta).
+- Desna stran ni brana 1:1 — grobo, vse z [~].
