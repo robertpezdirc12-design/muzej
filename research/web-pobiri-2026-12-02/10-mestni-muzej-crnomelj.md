@@ -4,6 +4,11 @@
 - **Pobrano:** 2. 12. 2026 · **Metoda:** fetch_page (celoten, 1 kos)
 - **Status:** ✅ POBRANO (kontekstni vir iz dokumenta §4) — konkretnih Gribljskih
   vsebin na domači strani ni; razstava je regionalna.
+- **DOPOLNJENO 2. 12. 2026 (datoteka 20):** RIC-ova publikacija »MESTNA MUZEJSKA ZBIRKA
+  JE POSTALA MESTNI MUZEJ ČRNOMELJ« (13. 8. 2026) — zgodba projekta 2011–2013 (1,2 mil.
+  EUR, stara glasbena šola 1844, odprtje 4. 7. 2013), preimenovanje po 13 letih,
+  serija »Neobičajna védenja« kot muzejska, sedem knjižnih objav, **pomoč občanom
+  Gribelj ob obletnici cerkve** → integrirano v `petstoletnica-2026`.
 
 ## Stalna razstava »Črnomelj na prepihu tisočletij«
 

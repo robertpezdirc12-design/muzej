@@ -60,3 +60,12 @@
 različica krajša; polno besedilo z biografijo in PGD podatki je na **Moja
 Dolenjska** (izvirnik) in **nova24tv** (ponatis). Citiran je izvirnik
 (moja-dolenjska.si). Vse tri ponavljajo isto vsebino → skladno.
+
+## Negative result: iskanje Odeon »Brinc« (2. 12. 2026, zaključeno)
+
+- Iskanje `radio-odeon.com/iskanje/?q=Brinc` (3 strani; prebrani chunki 0–2):
+  **ni članka o Francu Brincu iz Gribelj**. Zadeti so: Uroš Brinc (kolesar KK
+  Metliška črnina — dirke 2016), Katja Brinc (cvetličarna Brinc, Metlika),
+  Danijel Brinc (učenec, tehnika), Matic Brinc (podpredsednik KUD Plac).
+- **Sklep:**vir za `franc-brinc` ostaja Moja Dolenjska (rojstvo 8. 4. 1935) +
+  Dolenjski list (plošča/spomini, datoteka 13). Lead ZAPRT brez nova vsebina.
