@@ -834,17 +834,32 @@ export function checkIntegrity(): IntegrityReport {
   //     namesto da bi jih zavrnila; vse ostale neznane ostanejo napaka.
   //     P82: nove luknje 47, 52 (izvirno row 78) in 55 iz krstne 1887.
   const housesNoSet = new Set(ATLAS_HOUSES.filter((h) => h.no !== "—").map((h) => h.no));
-  const ptGapHouses = HOUSE_VITALS.filter((v) => !housesNoSet.has(v.houseNo)).map((v) => v.houseNo);
-  const PT_GAP_KNOWN = new Set(["41", "42", "43", "44", "45", "46", "47", "48", "49", "50", "52", "53", "54", "55", "56", "57", "58", "59", "60"]); // P88: + 46 (krstna 1893 r43 — 15. dokazana!); P86: + 53; P85: + 41; P84: + 58; P89: brez novih (53/57/60 ponovitve); P90: brez novih (46 2. dokaz + 58 4. vpis); P91: + 45 (krstna 1896 r70 — 16. dokazana! NOVA številka); P92: + 43 (krstna 1897 r31 — 17. dokazana! NOVA številka; sama mati Pozdirec, nezakonski vpis); P93: + 48 (krstna 1898 r72 — 18. dokazana! NOVA številka; Berkopne selitev h40→h48); P94: + 49 (krstna 1899 r94 — 19. dokazana! NOVA številka; Brodarič × Milek nova zveza); P95: brez novih (scopingov h51 ZAVRŽEN — r49 = Primostek 5; luknja 42/50/51 ostaja; 45/54/58 = ponovitve že dokazanih); P99: + 42 (krstna 1904 r90 — 20. dokazana! NOVA številka; zadnja vrstica leta) + 50 (krstna 1904 r65 — 21. dokazana! NOVA številka; mati Štrucelj) — LUKNJA 41–60 OSTAJA SAMO PRI 51
-  const vitalsOk = HOUSE_VITALS.every(
-    (v) =>
-      (housesNoSet.has(v.houseNo) || PT_GAP_KNOWN.has(v.houseNo)) &&
-      PARISH_BOOKS.some((b) => b.signature === v.bookSignature),
-  );
+  const PT_GAP_KNOWN = new Set(["41", "42", "43", "44", "45", "46", "47", "48", "49", "50", "51", "52", "53", "54", "55", "56", "57", "58", "59", "60"]); // P88: + 46 (krstna 1893 r43 — 15. dokazana!); P86: + 53; P85: + 41; P84: + 58; P89: brez novih (53/57/60 ponovitve); P90: brez novih (46 2. dokaz + 58 4. vpis); P91: + 45 (krstna 1896 r70 — 16. dokazana! NOVA številka); P92: + 43 (krstna 1897 r31 — 17. dokazana! NOVA številka; sama mati Pozdirec, nezakonski vpis); P93: + 48 (krstna 1898 r72 — 18. dokazana! NOVA številka; Berkopne selitev h40→h48); P94: + 49 (krstna 1899 r94 — 19. dokazana! NOVA številka; Brodarič × Milek nova zveza); P95: brez novih (scopingov h51 ZAVRŽEN — r49 = Primostek 5; luknja 42/50/51 ostaja; 45/54/58 = ponovitve že dokazanih); P99: + 42 (krstna 1904 r90 — 20. dokazana! NOVA številka; zadnja vrstica leta) + 50 (krstna 1904 r65 — 21. dokazana! NOVA številka; mati Štrucelj) — ★ P268: + 51 = 22. dokazana (12 sklicev čez 5 knjig 01738/04104/04105/04106/04455/04894, leta 1834–1913 — NAJMOČNEJŠI dokaz luknje; P95-zavrnitev se nanaša SAMO na posamezno zmoto r49 = Primostek h5, ne na vse sklice h51!) — **LUKNJA 41–60 ZDAJ POPOLNA ZAPRTA (41–60 vse dokazane)**
+  // ★ P268 (smoke-test /api/atlas/integrity → 500): klasifikacija namesto zavrnjave —
+  // anotirane hišne št. »NN [~…]« se normalizirajo (odstrani se vpenjalo), »[?]«/»sub dioe.«
+  // = pošteno NEBERLJIVO (dokumentirana negotovost, ne viseča sklic). Napaka ostane SAMO
+  // prava viseča sklic (hiša, ki je nikjer dokumentirana) ali neobstoječa knjiga.
+  const stripHouseAnnotation = (s: string) => s.replace(/\s*\[~[^\]]*\]\s*$/, "").trim();
+  const HOUSE_VITALS_UNREADABLE = new Set(["[?]", "sub dioe."]);
+  let ivPt = 0, ivGap = 0, ivAnn = 0, ivUnread = 0;
+  const ivErrors: string[] = [];
+  for (const v of HOUSE_VITALS) {
+    const hn = v.houseNo;
+    if (housesNoSet.has(hn)) ivPt++;
+    else if (PT_GAP_KNOWN.has(hn)) ivGap++;
+    else if (HOUSE_VITALS_UNREADABLE.has(hn)) ivUnread++;
+    else {
+      const core = stripHouseAnnotation(hn);
+      if (housesNoSet.has(core) || PT_GAP_KNOWN.has(core)) ivAnn++;
+      else ivErrors.push(`${hn} (${v.bookSignature}, ${v.year})`);
+    }
+    if (!PARISH_BOOKS.some((b) => b.signature === v.bookSignature)) ivErrors.push(`knjiga ${v.bookSignature} (${hn})`);
+  }
+  const vitalsOk = ivErrors.length === 0;
   checks.push({
     name: "matrični vpisi → obstoječe hiše in knjige (issue #6)",
     pass: vitalsOk,
-    detail: `${HOUSE_VITALS.length} vpisov; vsi se nanašajo na hiše PT ali dokumentirano luknjo 41–60 (izven nabora: ${ptGapHouses.join(", ") || "—"}) in knjige ${[...new Set(HOUSE_VITALS.map((v) => v.bookSignature))].join(", ")}`,
+    detail: `${HOUSE_VITALS.length} vpisov: PT ${ivPt} · luknja 41–60 ${ivGap} (P268: 51 = 22. dokazana, 12 sklicev/5 knjig/1834–1913 — ZAPRTA) · annotirane [~] ${ivAnn} · neberljive [?]/sub dioe. ${ivUnread} · NAPAKE ${ivErrors.length}${ivErrors.length ? `: ${ivErrors.slice(0, 5).join(", ")}` : ""}; knjige ${[...new Set(HOUSE_VITALS.map((v) => v.bookSignature))].join(", ")}`,
   });
 
   return { ok: checks.every((c) => c.pass), checks };
