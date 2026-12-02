@@ -289,3 +289,16 @@
 
 ### Serija s38–s49 — ZAKLJUČENA (12 skenov, 101 vrstica)
 s38 (8) + s39 (8) + s40 (9) + s41 (8) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + s46 (10) + s47 (8) + s48 (9) + s49 (8) = **101 vrstica**; folio 71→94 (Δ=2 vsi); leto 1845→1850; množični dnevi: 29. 6. 1845 ×7 (s37, pred-serija), 4. ×7 (s44/s45), 14. ×9? (s45/s46), 6. 2. ×5 (s48); X-OPEN rešitve v ločenem passu (Obl? 8+, 9to 7+, Osvit?/Dvan? 6+, Grubli/Pristaj/Dobrn?/Grun? skupine).
+
+## Nadaljevanje 26: s50 (2. 12. 2026) — facts v `p267-s50-facts.json` (NOVA SERIJA s50–s61)
+
+- **10 vrstic (12., 16., 16., 19.×7 februar 1851)**; margini **95/96** (Δ=2 potrjen); letnica »1851.«; mesec Februar.
+- ★ **MNOŽIČNI DAN 19. februar 1851 ×7 (R4–R10)** — peti v seriji (s37 ×7; s44/s45 4. ×5–7; s45/s46 14. ×9?; s48 6. 2. ×5; s43 16. ×5).
+- ★ **DVOJNO BRANJE R2**: »Dobrn?/Dobrna 36« ali »77«?! — če 77 = POTRDITEV s39 »Dobrn 77« (ODPR TO).
+- ★ **R3/R7/R9 »Švric?/Primo? 20/17/33«** — možno isto X-OPEN naselje (Primošt?! hišne 17/20/33 bi bile nove; katalog Primošt: 1,2,3,5,6,8,9,13,14,15).
+- ★ Nova X-OPEN naselja: **Blejsl?n? 1?** (R4), **Dow?ng?ij?/M?lling 20** (R5), **Am?d?…? 10 + M?lling** (R6), **Mal? L?…? 1** (R10 — možno Mala Loka?!).
+- ★ **»M?lling« TRETJA/ČETRTA pojava** (R5+R6; s45 R6, s46 R3) — naraščajoče potrjevanje tokena.
+- ★ **Grubli 10 (R1) in 20 (R8) POTRDITVI** (s45 R8, s44 R3); Grubli 34? (R10) možna potrditev s38 R3.
+- ★ **Obl? 18 (R4) = DEVETA potrditev; Obl?/Otbl? 4? (R6) = DESJETA [~]** — Obl?/Otbl? skupina zdaj ≥10 potrditev.
+- ★ R10 oba **49 let** — najstarejši par doslej [~]; R6 nevesta 17 let (druga pojava).
+- Desna stran ni brana 1:1 — grobo, vse z [~].

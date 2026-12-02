@@ -1,0 +1,107 @@
+{
+  "faza": "P271 — serija s50–s61 (nova serija; CI fetch-matricula run 46967176625; sken s50 = prvi sken nove serije)",
+  "opseg": "s50 — 10 vrstic (št. 1–10); margini 95/96; letnica 1851 (celica »1851.«); dnevi: 12. (R1), 16. (R2), 16. (R3), 19.×7 (R4–R10); mesec: Februar (naslov R1; vse vrstice februar [~])",
+  "metoda": "AGENT-VIZIJA (Read-tool: s50.jpg celotni sken + 2× cropi z_dates_a/z_dates_b (datum+Wohnort+hišne+imena za vse vrstice) + dates_top 1:1; desna stran grobo, vse z [~])",
+  "datum": "2026-12-02",
+  "vir": "Matricula Online 01738, Podzemelj, Poročna knjiga 1828–1873; sken s50 (levo = Brautgam, desno = Eltern/Beystände/Urkunden/Unterschrift)",
+  "leto": "1851 (celica »1851.«; vse vrstice); mesec: Februar (R1 naslov »Februar«; R2–R10 brez novih mesečnih naslovov → februar [~]); dnevi: 12., 16., 16., 19.×7",
+  "folio": "margini berljivo: leva 95, desna 96 — Δ=2 potrjen (s49 = 93/94); glava »Trauungs= / Buch«",
+  "x_open": [
+    "★ MNOŽIČNI DAN: 19. februar 1851 ×7 (R4–R10) — PETI množični dan v seriji (s37: 29. 6. 1845 ×7; s44/s45: 4. ×5–7; s45/s46: 14. ×9?; s48: 6. 2. ×5; s43: 16. ×5)",
+    "»Dobrn?/Dobrna 36 [~]« (R2 ženin) — DVOJNO BRANJE: »36« ali »77«?!; če 77 = POTRDITEV s39 »Dobrn 77« (druga pojava skupine Dobrn?/Dobrna: s39 77, s41 11/23?, s48 32/28, s49 29) — ODPR TO",
+    "»Švric?/Primo? 20 [~]« (R3 ženin) in »Primo?/Švric? 17 [~]« (R7 ženin) — MOREBITNO ISTO X-OPEN naselje (hišni 20/17); možno »Primošt«?! (katalog Primošt: 1,2,3,5,6,8,9,13,14,15 — 17/20 bi Novi) [~]",
+    "»Primošt?/P?r?…? 33 [~]« (R9 ženin) — TREJA možnost Primošt (hišna 33 Nova) [~]",
+    "»Blejsl?n?/Ble?j?n? 1? [~]« (R4 ženin) — NOVO X-OPEN naselje (edina pojava)",
+    "»Dow?ng?ij?/M?lling 20 [~]« (R5 ženin) — NOVO X-OPEN + token »M?lling« (TRETJA pojava: s45 R6 M?lling 19, s46 R3 L?d?nig?/M?lling 19)",
+    "»Am?d?…? 10 [~]« + »M?lling« (R6 ženin) — NOVO X-OPEN + »M?lling« ČETRTA pojava [~]",
+    "»Mal? L?…? 1 [~]« (R10 nevesta) — NOVO X-OPEN (možno »Mala Loka«?! — izven območja župnije Podzemelj??) [~]",
+    "★ Grubli 10 (R1 ženin) = POTRDITEV s45 R8 (druga pojava); Grubli 20 (R8 nevesta) = POTRDITEV s44 R3 (druga pojava); Grubli 34? (R10 ženin) = možna POTRDITEV s38 R3 »Grub? 34?« [~]",
+    "★ Obl? 18 (R4 nevesta) = DEVETA potrditev Obl?/Otbl? (s41: 18; s42: 16; s44: 14; s45: 1/24; s47: 11; s48: 10; tukaj 18); Obl?/Otbl? 4? (R6 nevesta) = DESJETA [~]",
+    "Onomastika: »Maru?b?d?«/»Manub?d?« (R1/R2 ženin — grobo ime? X-OPEN); Pl?n?n? (R1), Jur?…? (R2), Pr?…?/Pri?g?len? (R3), Pl?ck? (R4), Grg?…? (R5), Ob?…? (R6), Hor?…?/Hranuj? (R7), Šiler?/Šilcb? (R10 ženin 49 let), Baloh? (R1 nevesta)",
+    "★ R10 oba starost 49 let [~] — najstarejši par doslej (ženin 49 + nevesta 49; primerjaj s47 R2 nevesta 53)",
+    "★ R6 nevesta 17 let (druga pojava 17 let: s46 R7); R5 ženin 18 let",
+    "desna stran (starši/Urkunden) ni brana 1:1 — grobo, vse z [~]"
+  ],
+  "VPISI_s50": [
+    {
+      "st": 1,
+      "datum": "12. februar 1851",
+      "kraja": "Grubli?/Grublé? 10 [~] (ženin) / Šva?j? 1 [~] (nevesta)",
+      "zenin": "Maru?b?d?/Manub?d? Pl?n?n? [~] (½ gub?len), 20 let",
+      "nevesta": "Lucija? Baloh? [~], 21 let",
+      "opomba": "★ Grubli 10 = POTRDITEV s45 R8 (druga pojava); ★ »Maru?b?d?« X-OPEN grobo ime"
+    },
+    {
+      "st": 2,
+      "datum": "16. februar 1851",
+      "kraja": "Dobrn?/Dobrna 36 [~] (ženin; možno tudi »77« = s39 POTRDITEV — ODPR TO) / [~] (nevesta)",
+      "zenin": "Maru?b?d?/Jur?…? [~], 33 let",
+      "nevesta": "[~], 20 let [~]",
+      "opomba": "★ DVOJNO BRANJE hišne (36/77) — ODPR TO; ★ »Maru?b?d?« Druga pojava (R1+R2)"
+    },
+    {
+      "st": 3,
+      "datum": "16. februar 1851",
+      "kraja": "Švric?/Primo? 20 [~] (ženin) / [~] (nevesta)",
+      "zenin": "Mat?ija? Pr?…?/Pri?g?len? [~], 29 let",
+      "nevesta": "[~], 29 let [~]",
+      "opomba": "★ »Švric?/Primo? 20« X-OPEN (možno Primošt?!; primerjaj R7 17, R9 33)"
+    },
+    {
+      "st": 4,
+      "datum": "19. februar 1851",
+      "kraja": "Blejsl?n?/Ble?j?n? 1? [~] (ženin) / Obl? 18 [~] (nevesta)",
+      "zenin": "Jur?b?d? Pl?ck? [~] (½ gublen?kht? folg?), 23 let",
+      "nevesta": "Lucija? [~], 20 let",
+      "opomba": "★ Obl? 18 = DEVETA potrditev Obl?/Otbl? (s41: 18); ★ »Blejsl?n?« NOVO X-OPEN; ★ 19. ×7 množični dan"
+    },
+    {
+      "st": 5,
+      "datum": "19. februar 1851",
+      "kraja": "Dow?ng?ij?/M?lling 20 [~] (ženin) / [~] (nevesta)",
+      "zenin": "Mat?ija? Grg?…? [~] (½ gublen?kht? folg?), 18 let",
+      "nevesta": "[~], 19 let [~]",
+      "opomba": "★ »Dow?ng?ij?« NOVO X-OPEN + »M?lling« TRETJA pojava; ★ ženin 18 let"
+    },
+    {
+      "st": 6,
+      "datum": "19. februar 1851",
+      "kraja": "Am?d?…? 10 [~] + »M?lling« (ženin) / Obl?/Otbl? 4? [~] (nevesta)",
+      "zenin": "Jožef? Ob?…? [~] (½ gublen?kht? folg?), 24 let",
+      "nevesta": "Lucija? [~], 17 let",
+      "opomba": "★ »M?lling« ČETRTA pojava; ★ nevesta 17 let (druga pojava: s46 R7); ★ Obl? DESJETA [~]"
+    },
+    {
+      "st": 7,
+      "datum": "19. februar 1851",
+      "kraja": "Primo?/Švric? 17 [~] (ženin) / [~] (nevesta)",
+      "zenin": "Mat?ija? Hor?…?/Hranuj? [~] (½ gublen), 22 let",
+      "nevesta": "[~], 19 let [~]",
+      "opomba": "★ »Primo?/Švric? 17« X-OPEN (možno isto naselje kot R3 20)"
+    },
+    {
+      "st": 8,
+      "datum": "19. februar 1851",
+      "kraja": "Grubli? 7? [~] (ženin) / Grubli? 20 [~] (nevesta)",
+      "zenin": "Jožef? P?…? [~] (½ gublen), 21 let",
+      "nevesta": "Lucija? [~], 20 let",
+      "opomba": "★ Grubli 20 = POTRDITEV s44 R3 (druga pojava); ★ obe stranki Grubli (ista skupnost?)"
+    },
+    {
+      "st": 9,
+      "datum": "19. februar 1851",
+      "kraja": "Primošt?/P?r?…? 33 [~] (ženin) / [~] (nevesta)",
+      "zenin": "Jožef? Pr?…? [~] (½ gublen), 24 let",
+      "nevesta": "[~], 20 let [~]",
+      "opomba": "★ »Primošt? 33« TREJA možnost Primošt (hišna 33 Nova) [~]"
+    },
+    {
+      "st": 10,
+      "datum": "19. februar 1851",
+      "kraja": "Grubli? 34? [~] (ženin) / Mal? L?…? 1 [~] (nevesta)",
+      "zenin": "Mat?ija? Šiler?/Šilcb? [~] (½ gublen), 49 let",
+      "nevesta": "Katharina? [~], 49 let [~]",
+      "opomba": "★ Grubli 34? možna POTRDITEV s38 R3; ★ »Mal? L?…?« NOVO X-OPEN (možno Mala Loka?!); ★ oba 49 let — najstarejši par doslej [~]; ★ zapira stran 95/96"
+    }
+  ]
+}
