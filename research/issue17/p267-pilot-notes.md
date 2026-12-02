@@ -353,3 +353,19 @@ s38 (8) + s39 (8) + s40 (9) + s41 (8) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 - ★ **Dobrna 8 (R5 nevesta)** — Dobrna skupina 5+ hišnih (8/11/12/28/36/77?).
 - ★ Mlchk? 11 (R2) in Dmnk? 11 (R3) in Prvn?l? 8 (R6) = druge pojava (s53: 10/16/20); Prstli? 4 (R7) = četrta hišna.
 - Desna stran ni brana 1:1 — grobo, vse z [~].
+
+## Nadaljevanje 31: s55 (2. 12. 2026) — facts v `p267-s55-facts.json`
+
+- **10 vrstic (26. [Jenner?] → 6. november 1853)**; margini **105/106** (korak 103→105 = 2 SKLADEN); letnica »1853«; stran pokriva januar/junij?–november 1853.
+- ★ ★ **GRUBLI 64 (R6 nevesta) = PETA pojava** (s38 R2, s39 R3/R5, s46 R2+R6) — NAJvečji cross-link v seriji.
+- ★ ★ **PRSTLI? SKUPINA EKSPLODIRA: 8 hišnih** (1/4/7/13/19/21/60?/64) — s53 (7/60?/21), s54 (4), s55 (1/13/19/64).
+- ★ ★ **LOONPF?/LOOPF? SKUPINA: 6 hišnih** (5/16/17/20/22/23) — s49 (17), s53 (16/20/23), s55 (5/16/22).
+- ★ **DOBRNA: 6+ hišnih** (8/11/12/13/28/36/77? — R2 nevesta 13 NOVA); **Dobrau? 2** (R1 nevesta) NOVA — možno Dobrna = Dobrau? (ODPR).
+- ★ **Grubli POTRDITVI ×4**: 19 (s46 R7), 11 (s46 R1), 29 (s31/pilot), 42 (s30/s32) — skupina ≥30 hišnih.
+- ★ **PRVN?L?: 5 hišnih** (2/8/14/20/22 — R4/R5 NOVI 2/22).
+- ★ **»9to 3« (R8) = DESETA pojava**; ★ **anotacija »1650« ×4** (s53 R4, s54 R3, s54 R8/R9, s55 R7) — ODPR TO.
+- ★ NOVO X-OPEN: **Stupnig? 33** (R3 ženin) + onomastika »Leonhard?« (R3) + »Margareta?« (R8 nevesta).
+- ★ ★ R1 mesec »Jenner« ANOMALIJA (januar? po februarju s54 ×9) — ODPR TO.
+- ★ ★ R5 nevesta 38 > ženin 28; R6 nevesta 36 > ženin 30 — nevesti starejše od ženinov (redko!).
+- ★ November = prvi v novi seriji.
+- Desna stran ni brana 1:1 — grobo, vse z [~].
