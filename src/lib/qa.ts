@@ -12,7 +12,7 @@ import { buildReconciliation } from "./reconciliation";
 import { NEGATIVE_RESULTS } from "@/data/atlas/sources";
 import { HOUSE_VITALS, PARISH_BOOKS } from "@/data/atlas/parish";
 import { parishChecks } from "./qa-parish";
-import { parishStats, getCoverage, getArchiveInventory } from "./atlas";
+import { parishStats, getCoverage, getArchiveInventory, checkIntegrity } from "./atlas";
 import { PANORAMAS } from "@/data/atlas/panoramas";
 import { TIME_SPOTS } from "@/data/atlas/timespots";
 import {
@@ -2007,6 +2007,25 @@ export function runQA(opts: QAOptions = {}): QAReport {
     "parish registers of Podzemelj: 22 units with links (issue #6)",
     parishBooksOk,
     `${parish.books} knjig (${parish.byType.baptism} krstnih, ${parish.byType.marriage} poročnih, ${parish.byType.death} mrliških), obdobje ${parish.period}; vpisi: ${parish.vitalRecords} za ${parish.housesWithVitals}/${parish.housesTotal} hiš`,
+  );
+
+  // 12b. checkIntegrity() — P268 regression guard: /api/atlas/integrity je
+  //      javljal 500 (stroga besedilna ujemanja houseNo: 27 vpisov), runQA pa
+  //      te funkcije NI pokrival. Zdaj jo: vse integritetne preverbe morajo biti
+  //      zelene + vpisni check mora klasificirati brez NAPAK (PT/luknja/
+  //      annotirane/neberljive — glej P268 v src/lib/atlas.ts).
+  const integrity = checkIntegrity();
+  const integrityFails = integrity.checks.filter((c) => !c.pass).map((c) => c.name);
+  const vitalsCheck = integrity.checks.find((c) => c.name.includes("matrični vpisi"));
+  const vitalsClassOk = !!vitalsCheck && vitalsCheck.pass && vitalsCheck.detail.includes("NAPAKE 0");
+  push(
+    "qa-integrity-guard",
+    "checkIntegrity(): vse integritetne preverbe korpusa zelene (P268 regression guard)",
+    "checkIntegrity(): all corpus integrity checks green (P268 regression guard)",
+    integrity.ok && vitalsClassOk,
+    integrity.ok && vitalsClassOk
+      ? `${integrity.checks.length} preverb zelenih; vpisi: ${vitalsCheck?.detail.slice(0, 180)}`
+      : `neuspeli: ${integrityFails.join(", ") || "vpisna klasifikacija (NAPAKE ≠ 0)"}`,
   );
 
   // 13. HISTORICAL PANORAMA (issue #13): vsaka panorama ima veljavno vez na
