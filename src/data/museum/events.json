@@ -1,5 +1,5 @@
 {
-  "count": 11,
+  "count": 12,
   "events": [
     {
       "id": "0b32dc9c-8640-4bdd-b84e-8ba449def9f4",
@@ -91,6 +91,19 @@
       "eventType": "PRIREDITEV",
       "isExternal": false,
       "externalUrl": null
+    },
+    {
+      "id": "0bdd54d2-f7f1-4a68-9927-212fd270f047",
+      "titleSi": "150-letnica rojstva dr. Nika Županiča — spominska razstava, Belokranjski muzej Metlika",
+      "titleEn": "150th anniversary of the birth of Dr. Niko Županič — memorial exhibition, Belokranjski Museum Metlika",
+      "descriptionSi": "Ob 150-letnici rojstva etnologa in antropologa dr. Nika Županiča (1. 12. 1876, Griblje — 11. 9. 1961, Ljubljana) odpira Belokranjski muzej Metlika 3. decembra 2026 v prvem nadstropju Metliškega grada manjšo spominsko razstavo. Muzej hrani del Županičeve zapuščine od sodelovanja z Jožetom Dularjem (od 1953); leta 2026 je digitaliziral oba ključna rokopisa — govor iz leta 1895 in razpravo o gradu Pobrežju (1557–1957).",
+      "descriptionEn": "Marking the 150th anniversary of the birth of ethnologist and anthropologist Dr. Niko Županič (1 Dec 1876, Griblje — 11 Sep 1961, Ljubljana), the Belokranjski Museum Metlika opens a small memorial exhibition on 3 December 2026 on the first floor of Metlika Castle. The museum holds part of Županič’s legacy from his collaboration with Jože Dular (since 1953); in 2026 it digitised both key manuscripts — an 1895 speech and the treatise on Pobrežje castle (1557–1957).",
+      "startsAt": "2026-12-03T12:00:00.000Z",
+      "locationSi": "Metliški grad, Metlika",
+      "locationEn": "Metlika Castle, Metlika",
+      "eventType": "PRIREDITEV",
+      "isExternal": true,
+      "externalUrl": "https://belokranjski-muzej.si/stran/dr-niko-zupanic-150-let"
     },
     {
       "id": "c4ef0939-7e74-4aa4-956f-e64f1f20decb",

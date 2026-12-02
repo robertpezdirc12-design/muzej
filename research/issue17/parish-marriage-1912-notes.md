@@ -1,7 +1,7 @@
 # P141 — poročna knjiga 04455, leto 1912 (27. leto poročne linije 1886–1912)
 
 **Viri:** skeni s148 (dno) + s149 + s150 + s151 == Pag. 147–150 · s152 = ŽE 1913 (№1 27.1. — P142-lead)
-**Metoda:** ~190 VLM-branj v 6 krogih (36 vrstičnih + 8 dopolnilnih + 4 STRIP + 49 finiх + 6 GRID + 30 celopasovnih multi-render + 38 mikro + 20 finalnih) + korpus-forenzika (04105-krsti + 04455-poroke 1886–1911)
+**Metoda:** ~190 VLM-branj v 6 krogih (36 vrstičnih + 8 dopolnilnih + 4 STRIP + 49 finih + 6 GRID + 30 celopasovnih multi-render + 38 mikro + 20 finalnih) + korpus-forenzika (04105-krsti + 04455-poroke 1886–1911)
 **Posebnost leta 1912:** vpisi so v SLOVENŠČINI z zelo hitro pisavo novega pisarja — najtežja pisava celotne linije; zato STRIP-tehnika (celi datumski stolpci = avtoritativno štetje) + GRID-tehnika (x-koordinate blokov — REZIDENCA JE PRED IMENOM V BLOKU, potrjeno za 1912!) + multi-render pasovi (o/i/d) kot glavna metoda.
 
 ## Štetje (STRIP — avtoritativno)
@@ -16,7 +16,7 @@
 
 - **17 vpisov = 27. leto linije** (P140-lead je poznal samo №1–6 — razširitev na s150+s151!)
 - **s152 = 1913 №1 (27.1.1913 Juvančič × Mihelčič?) = P142-lead** — meja leta dokazana
-- №17 '№19'-branjа (2 kroga) ZAVRŽENA z zaporedno argumentacijo (s151: SAMO 1 vpis po №16; s152 = 1913-№1; Kurrent-7/9 zmeda = P140-lekcija)
+- №17 '№19'-branja (2 kroga) ZAVRŽENA z zaporedno argumentacijo (s151: SAMO 1 vpis po №16; s152 = 1913-№1; Kurrent-7/9 zmeda = P140-lekcija)
 
 ## Glavne ugotovitve
 
@@ -42,7 +42,7 @@
 3. №1 Barbara = sestra 1911-№1 Katarine (h63) ✓
 4. №8 ženinovi starši = 1891 №12 ✓
 5. №8 nevestini starši = 1890 №2 (Schweiger) ✓
-6. №11+№12 sorojencki-sinhrona branjа ✓ (recipročni par)
+6. №11+№12 sorojencki-sinhrona branja ✓ (recipročni par)
 7. №17 par = krst 1913 h31 ✓
 8. №17 Ana Požek = krst 3.4.1890 ✓ (22 let)
 9. №4+№6 brat+sestra Jakofčič (Peter ½) ✓

@@ -10,7 +10,7 @@
 
 ## Struktura strani (faza 2)
 
-- **PAS 1 s139/s140 (y 110–290) = PRAZNA prva vrstica + tiskane glave stolpcev** — NE vpisa! (strukturа analiza lines138b je pas zamenjala za besedilo vpisa; prvi vrstični branj i sta halucinirala vpisa iz priimkov v promptu — **LEKCIJA: brez seznamov priimkov pri morebitno-praznih celicah!**)
+- **PAS 1 s139/s140 (y 110–290) = PRAZNA prva vrstica + tiskane glave stolpcev** — NE vpisa! (struktura analiza lines138b je pas zamenjala za besedilo vpisa; prvi vrstični branj i sta halucinirala vpisa iz priimkov v promptu — **LEKCIJA: brez seznamov priimkov pri morebitno-praznih celicah!**)
 - s139: 4 vpisi (№5 Mai 24 y 290–460 · №6 Jun 14 y 710–929 · №7 Jun 21 y 929–1277 · NEŠT Jul 5 y 1277–1660) + prvi pas prazen.
 - s140: 5 vpisov (№8 Jul 19 y 292–466 · №9 Avg 9 y 466–790 · №10 Okt 25 y 790–1012 · №11 Nov 8 y 1012–1364 · №12 Nov 15 y 1364–1592).
 - s141: №13 (y 140–590 visoka vrstica!) + №14 (y 580–1010) + 1910-№1 (y 990–1500) — 1909/1910 meja na s141!

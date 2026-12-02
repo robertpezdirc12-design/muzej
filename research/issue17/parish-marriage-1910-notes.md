@@ -45,7 +45,7 @@
 
 ## Metoda (100+ VLM branj)
 
-- **1. krog (Task 10)**: 5 overview + ruler branjа (s142–s146 L+R) + 38 vrstičnih branj (19 × L+R) + 8 zoom branj (№14 ime/hiše, №6, №13R, №18, №19, №3).
+- **1. krog (Task 10)**: 5 overview + ruler branja (s142–s146 L+R) + 38 vrstičnih branj (19 × L+R) + 8 zoom branj (№14 ime/hiše, №6, №13R, №18, №19, №3).
 - **2. krog (Task 11 — ta)**: 55+ fini branj (multi-render o/i/d) + **GRID-TEHNIKA** (prostorska preslikava z označenimi črtami — preboj!) + ultra-zoomi 8–10× na kritične številke + korpus-forenzika (h13/h6/h8/h31/h36/h85/h86 + Straus/Križan/Jakobčič/Jakljevič družine).
 - **Popravki 2. kroga** (7 večjih): №4 starost 14→**18** · №10 ime Andreas→**ALFONS** · №14 ženin hiša 36/85/17→**h86** · №14 nevesta hiša 11/21/41/14→**h31** · №9 vas Schwaiger→**VRHOVSKA VAS** · №18 ženin Filovje→**KRASINEC 30** (Filovje 29 = nevesta!) · №2 priimek Gneuf→**GRAF**.
 - **LEKCIJA-ŠTEVLKE**: vsako kritično številko preveriti z ≥2 branjema + oblikoslovno analizo (zaprte zanke vs odprte krivulje; ascender; sredinska prečka) + korpus-prior!

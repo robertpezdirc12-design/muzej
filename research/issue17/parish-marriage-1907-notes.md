@@ -11,10 +11,10 @@
 
 ## Metoda
 
-- Skeni 132–134 (prenos `fetch136.cjs` prek Playwrighta — zajem响应 iz img.data.matricula-online.eu z vseskanimi žetoni csrf+ctrl; izvirni curl 403!) + dodatno s118/s124/s125 (1898/1904 — primerjalna forenzika!) in s131 (konteksta 1906-konca).
+- Skeni 132–134 (prenos `fetch136.cjs` prek Playwrighta — zajem odgovorov iz img.data.matricula-online.eu z vseskanimi žetoni csrf+ctrl; izvirni curl 403!) + dodatno s118/s124/s125 (1898/1904 — primerjalna forenzika!) in s131 (konteksta 1906-konca).
 - **Stolpci L-strani preslikani empirično** (12-celični kompozit v1): № x30–53 · datum x53–110 · **ženi-vas x188–348 (vas+hiša+pf!)** · ime+stan x348–516 · znamenja x516–568 · vera+starost x568–695 · **nevesta-vas x695–856** · ime+stan x856–1023 · znamenja x1023–1075 · vera+starost x1075–1195.
 - **R-stran**: starši-ž x1285–1535 (oče levo/mati desno!) · starši-n x1525–1795 · priči x1745–2020 · listine x2000–2300 · duhovnik x2285–2511.
-- **Ravnila + finirana ravnila** (25px) na vseh straneh; mikro-zoomi 4–14× (~70 VLM branj s 3 renderinги: izvirnik/kontrast/inverzija).
+- **Ravnila + finirana ravnila** (25px) na vseh straneh; mikro-zoomi 4–14× (~70 VLM branj s 3 renderingi: izvirnik/kontrast/inverzija).
 - **PRIMERJALNA FORENZIKA** (ključne rešitve!): v1-vas VOJNA VAS rešena z NEPOSREDNO primerjavo s P133-v11 (1904, isti duhovnik!); v3-mati VERNIKMAN prek P127-v26 (1898); DORN-[~Domušek?] prek P127-v23 (1898 popravek!); podpis v6 (»Nauf«→RAUY) prek primerjave z v9-podpisom; KOVAČ-očeta (Nicolaus≠Georg) prek med-sken primerjave.
 - **R-zamik s132**: vrstice R neodvisne od L (+15…+245px — LEKCIJA-P135 ponovno!) — dodeljevanje po VSEBINI (priimki!). s133/s134 pa poravnani (±40px).
 
