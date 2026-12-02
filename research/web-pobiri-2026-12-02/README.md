@@ -36,6 +36,7 @@
 | 17 | `17-bojanja-vas-pozig-1942-verifikacija.md` | Požig Bojanje vasi 7. 8. 1942 — verifikacija lead-a #22/A1 | ✅ VERIFIKACIJA (**DEJANSKO, a NE Griblje** — integracija zavrnjena; netlify »travma za Griblje« = zmotna) |
 | 18 | `18-radio-odeon-plesi-zupanic-monografija.md` | Radio Odeon — plesi Bele krajine + monografija N. Županiča | ✅ POBRANO (**lead plesov REŠEN** — pravi URL + RTVSLO 174675391; **monografija Jezernika integrirana**, PR #34) |
 | 19 | `19-ljudje-ob-kolpi-indeks-19-episod.md` | Radio Odeon — serija Ljudje ob Kolpi (indeks) + Županič | ✅ POBRANO (19 oseb/3 strani; **brez integracije** — ni gribeljskih postaj; monografija NEPOTRJEBENO) |
+| 20 | `20-ric-mestni-muzej-crnomelj-preimenovan.md` | RIC — Mestna muzejska zbirka → Mestni muzej Črnomelj | ✅ POBRANO + **INTEGRIRANO** (`petstoletnica-2026`: pomoč ob obletnici cerkve; Védenja = muzejska serija) |
 
 > **Dopolnjen 2. 12. 2026 (isti dan):** datoteki 12 in 13 — sledita verifikaciji
 > lead-a »šolstvo 1889« (09/6) in so nastali ob integraciji lead-ov #22 v korpus
