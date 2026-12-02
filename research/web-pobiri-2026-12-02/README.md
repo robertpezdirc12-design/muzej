@@ -37,6 +37,7 @@
 | 18 | `18-radio-odeon-plesi-zupanic-monografija.md` | Radio Odeon — plesi Bele krajine + monografija N. Županiča | ✅ POBRANO (**lead plesov REŠEN** — pravi URL + RTVSLO 174675391; **monografija Jezernika integrirana**, PR #34) |
 | 19 | `19-ljudje-ob-kolpi-indeks-19-episod.md` | Radio Odeon — serija Ljudje ob Kolpi (indeks) + Županič | ✅ POBRANO (19 oseb/3 strani; **brez integracije** — ni gribeljskih postaj; monografija NEPOTRJEBENO) |
 | 20 | `20-ric-mestni-muzej-crnomelj-preimenovan.md` | RIC — Mestna muzejska zbirka → Mestni muzej Črnomelj | ✅ POBRANO + **INTEGRIRANO** (`petstoletnica-2026`: pomoč ob obletnici cerkve; Védenja = muzejska serija) |
+| 21 | `21-pozig-bojanje-vasi-dodatek-koccevar.md` | Požig Bojanje vasi 1942 — DODATEK k pobiru 17 (Kočevarjeva izpoved) | ✅ DODATEK (44/50 hiš + 101 poslopij; letaki; Mačkovec/Hrast; 4 tradicije števil) — **sklep pobira 17 OHRANJEN: brez integracije**; A3 ponovno potrjen |
 
 > **Dopolnjen 2. 12. 2026 (isti dan):** datoteki 12 in 13 — sledita verifikaciji
 > lead-a »šolstvo 1889« (09/6) in so nastali ob integraciji lead-ov #22 v korpus
