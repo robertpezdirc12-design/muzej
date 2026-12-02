@@ -369,3 +369,18 @@ s38 (8) + s39 (8) + s40 (9) + s41 (8) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 - ★ ★ R5 nevesta 38 > ženin 28; R6 nevesta 36 > ženin 30 — nevesti starejše od ženinov (redko!).
 - ★ November = prvi v novi seriji.
 - Desna stran ni brana 1:1 — grobo, vse z [~].
+
+## Nadaljevanje 32: s56 (2. 12. 2026) — facts v `p267-s56-facts.json`
+
+- **9 vrstic (1., 3., 8.×5, 13.×2 februar 1854)**; margini **107/108** (korak 105→107 = 2 SKLADEN); letnica »1854« (PRVO v novi seriji).
+- ★ ★ **MNOŽIČNI DAN 8. februar 1854 ×5 (R3–R7)** — šesti v novi seriji.
+- ★ ★ **PRSTLI? SKUPINA EKSPLODIRA NAJMOČNEJŠE: s56 doda 8 NOHIH (2/3/5/6/14/24/30/43) — SKUPAJ 16 HIŠNIH** = največja skupina v registrju; ★ možna zamenjava Prstli?/Pristaj? (X-OPEN) — ODPR TO.
+- ★ ★ **»RESERVE-« token (R7)** — NOVO X-OPEN (nemška beseda v registru?) — ODPR TO.
+- ★ ★ **Grubli 24 OBE STRANKI (R5)** — ista gospodinjstva; POTRDITEV s47 R5/s48 R8 (tretja pojava); ★ podnapis »+ ln« PONOVljen (s55 R4).
+- ★ **Grubli 4 (R1 nevesta) = POTRDITEV s46 R3**; ★ Prstli? 19 (R3) = s55 R7; ★ Prstli? 21 (R8) = s53 R9; ★ Margareta? (R8 nevesta) = s55 R8 — vse druge pojava.
+- ★ »Doly« OSMa pojava (R2: Grun? Doly 13 Nova); ★ »9to« ENAJSTA (R6: 9to 24); ★ »M?lling« podnapis ×2 (R7/R8).
+- ★ PRVN?L?: 7 hišnih (2/8/14/20/22/23/38 — R6/R8 NOVI 23/38).
+- ★ NOVA onomastika: **Galovi?** (R2 ženin).
+- ★ ★ R4/R7 nevesti »Jožef?« (MOŠKO ime!) — možno motno branje/napaka skribarja — ODPR TO.
+- ★ Preskok december 1853/januar 1854 (s55 R10 november → s56 R1 februar) [~].
+- Desna stran ni brana 1:1 — grobo, vse z [~].
