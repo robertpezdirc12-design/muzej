@@ -26,3 +26,10 @@
 - Novo: hišne št. **47, 3, 28, 40, 11, 1, 21, 9** + negotovi **18/5**; rodbine Mikeligh?, Klebuchar?, Dorfferigh?, Kral, Stabler, Klopevy?, Stuvigh?, Starznigh?, Dragoffe?...
 - X-OPEN: (i) naselja »iz Gribelj« (Krajing, Podbrd, Ferbikje?, Koprivje?, Dorft?, Dragoffe?, Draigh?) = deleži Gribelj?; (ii) fragmenta »Dsja«/»Le plum«; (iii) »Gradac?« v št. 4 (poštno naselje Gribelj = 8332 Gradac → možna varianta za isto vas); (iv) folio 46/47 (margini) vs 47/48 (formula).
 - Množični dnevi potrjeni: 19. 2. 1840 ×3 (št. 8–10), 12. 2. 1840 ×2 (št. 3 s24 + 4).
+
+## Nadaljevanje 2: s26 (2. 12. 2026) — facts v `p267-s26-facts.json`
+
+- **7 vrstic (št. 12–18, maj–september 1840)** → skupaj **32/120**.
+- ★ **Gruble 74** (št. 16, Marius Dragoffl × Catharina Dragoffl) — najvišja hišna št. doslej v seriji; poroka znotraj rodbine Dragoffl/Dragoffe (vez na pilot s23 Dragoši 5).
+- Hišne št. s26: 24?, 18?, 3, 42, 18, 23, 36, **74**, 5, 34, 45, 8, 16; rodbine Starzhinigh (×3!), Angel, Dobsny, Laktzighigh?, Stenar?, Kronigman?...
+- X-OPEN: naselja »Fresen?/Dorst?«, »Trsno?«, »Klac?/Kluc?«; imena [~]; starost neveste št. 14 (20 vs 26); folio-premik (serija marginov interno skladna Δ=2/sken).
