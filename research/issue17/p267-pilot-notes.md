@@ -412,3 +412,20 @@ s38 (8) + s39 (8) + s40 (9) + s41 (8) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 - ★ ★ R5 obe starosti 34 let (ženin + nevesta) — X-OPEN; ★ R8 ženin 49 let / R4 47 let = najstarejša v seriji [~].
 - ★ R1 ime ženin »Jožef?«/»Mat?ija?« ODPR; R4/R6/R7/R9 Wohnort-ambiguitete ODPR.
 - Desna stran ni brana 1:1 — grobo, vse z [~].
+
+## Nadaljevanje 35: s59 (2. 12. 2026) — facts v `p267-s59-facts.json`
+
+- **10 vrstic (14.×4, 18.×3, 29.×2, 17. 1855)**; margini **113/114** (korak 111→113 = 2 SKLADEN); letnica »1855«; meseci: Februar (R1–R7), [popravki] (R8–R9), Junij? (R10).
+- ★ ★ ★ **MNOŽIČNI DAN ČEZ MEJO STRANI: 14. februar 1855 ×6 (s58 R8–R9 + s59 R1–R4)** — prvi primer v seriji, da isti dan prekriva preknutje strani.
+- ★ ★ **MNOŽIČNI DAN 18. februar 1855 ×3 (R5–R7)** — osmi v novi seriji.
+- ★ ★ **ZALAR? = NOVA ONOMASTIKA, 4 POJAVE V ENEM SKENU** (R2/R4/R7/R8 ženin) = nova družina/kmečja Loža.
+- ★ ★ **Zablna? NOVO NASELJE — 3 POJAVE** (R3: 31, R8: 9/30?, R9: 30).
+- ★ ★ **R8–R9 POPRAVKI DATUMA**: »April« črtano; 29. februar NEMOGOČ (1855 ni prestopno leto) → mesec popravljen (Augšt?/Jänner?/Mai?); kronologija NEJASNA (če April: skladno; če Avgšt: R10 Junij iz vrste) — ODPR.
+- ★ ★ **R6 ČRTANO IME ŽENINA** (popravek skribarja) + »Sabl?l?c? [~]« + večvrstično polje (»Mlin? Šipni? Gvalidation? [~]«) — NOVO X-OPEN.
+- ★ ★ **R3 nevesta »Leonard?«** in **R4 nevesta »Andreas?«** — moška imena kot nevestina? (primerljivo s56 R4/R7 »Jožef?«) — možno motno branje — ODPR.
+- ★ Prstli? ≥21 hišnih (R1 17? [~], R3 28 POTRDITEV s53, R7 34?, R10 4?); Grubli ≥37 hišnih (≥6 NOHIH).
+- ★ Prunfing? 13 (R7) = POTRDITEV s51 (druga pojava); Obl? 8 (R6 nevesta) = NOVA hišna; Prstli? 24 (R1 nevesta) = POTRDITEV s56 R3.
+- ★ ★ starostne razlike: R3 43/27, R8 42/24 — večje razlike [~].
+- ★ Ingliš? + podnapis »Mll?gl?jško? [~]«; Klain?…? (R8 nevesta) — EDINI pojava.
+- ★ ★ R10 »Junij? [~]« = NOVO OBDOBJE (preskok marec–maj [~]); zapira stran 113/114.
+- Desna stran ni brana 1:1 — grobo, vse z [~].
