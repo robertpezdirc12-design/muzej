@@ -158,3 +158,13 @@
 - Desna stran (starši/Beystände/Urkunden) razen R_r7 ni brana 1:1 — groba berjava iz celotnega skena, vse z [~].
 - **Katalog hiš (p267-houses-catalog.md) posodobiti po zaključku s38–s49** (nove hiše: Gruble 64; Gradac 3?/20?; nova naselja Ottning?/Mling?/4par?).
 - s39–s49 v vrsti za naslednje ture (isti recept: cel sken → L_r1..L_r8 → dates_top → R kjer potrebno).
+
+## Nadaljevanje 15: s39 (2. 12. 2026) — facts v `p267-s39-facts.json`
+
+- **8 vrstic (22. februar → 14. junij 1846, [~] junij)**; **margini 73/74 berljivo** → potrjuje serijsko Δ=2 in retroaktivno s38 = 71/72 (s38-ov »42« = prečni 7).
+- ★ **Grubli 64 (št. 3) = ista hiša kot s38 Gruble 64** — nova hiša iz s38 potrjena v drugem zapisu (različici Grubli/Gruble).
+- ★ **Griblje marker v STANDU** (št. 1: »in Gribljo?« [~]) — ne v stolpcu kraja; »in Grublew?« v standuštolupcu št. 2/4/6/8.
+- ★ Nove hiše: **Pristaja 3** (katalog max 32), **Dobrn 77** (katalog max 34), **Mling 56** (X-OPEN naselje).
+- ★ X-OPEN naselja: **Grun?/Grün? 16 + Dala?/Dola?** (št. 2), **Dlen? 27?** (št. 8); »Dr. 24?« v standu (št. 5) [~].
+- ★ Vrstni red Maj: 3., 27., 13. — 13. najverjetneje **junij** (naprej); desna stran ni brana 1:1.
+- Najmlajši ženin doslej: 17 let (št. 2); najstarejša nevesta: 44 let (št. 7) [~].
