@@ -42,3 +42,12 @@
 - ★ **Blazh ×2** na isti hiši 41 in isti dan (brata?).
 - Hišne št. s27: 16, 24, 41, 4, 41, 43, 8, 52, 3, 8, 19, 2, 9, 18; rodbine Klopoy?, Klebuchar?, Blazh, Zegarigh? (×2), Novak? (×2), Bizelka?, Vec?righ?, Krugel?, Krečak?, Stenar?.
 - X-OPEN: nova naselja »Podbravi?«, »Dobrau?«; folio-premik (serija marginov ne več skladna).
+
+## Nadaljevanje 4: s28 (2. 12. 2026) — facts v `p267-s28-facts.json`
+
+- **7 vrstic (št. 8–14, 1841)** → skupaj **46/120**.
+- ★ **Množični dan 10. 1. 1841 ×4** (št. 9–12) + 17. 2. 1841 ×2 — v istem letniku kot 3. 1. ×6!
+- ★ **Dobrau? 32 = hiša Krugel?** — dve poroki na istem danu (št. 9 ženin Martin Krugel? + št. 11 nevesta Anna Krugel?).
+- Hišne št. s28: 24, 6, 32, 35, **44, 26**, 28, 32, 2, 15, 13, 15, 18, 13; nove rodbine Rez?, Lovringh?, Klazigh?, Brinz, Pekrafzigh?, Smerdaigh?, Toraj?, Bratovigh?, Krecgar?.
+- Naselja konsolidirajo: Krajing ≈ Krafing ≈ Kranovig ≈ Granovige; Draigh ≈ Draffigh; Podbrd ≈ Podbravi?; Primoj? ≈ Primojost?.
+- X-OPEN: datum št. 8 (3. 1.?); isti priimek obeh strank (Rez?); folio-premik.
