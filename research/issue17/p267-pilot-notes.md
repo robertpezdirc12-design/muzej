@@ -478,3 +478,11 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 - **Kaj NI razrešeno s tem:** »Prvn?l?« in »Prunfing?« OSTAJATA ločeni X-OPEN obliki (vizualno drugačen zapis; možna sorodnost se preveri v ločenem passu, NE združevati samodejno). Posamezne hišne številke znotraj skupine se s tem passom ne spreminjajo.
 - **Odprta neusklajenost (zabeleženo, ne popravljano brez novega branja):** zoom s37 št. 6 kaže hišni 27 (ženin) / 35 (nevesta), facts pa 28/25 — ob naslednjem 1:1 passu s37 preveriti vse hišne te vrstice.
 - Zapis X-OPEN »Prstli?/Pristaj? (KRITIČNO)« je s tem ZAPRTO.
+
+## Nadaljevanje 40: 1:1 pass — Prvn?l?/Prunfing? (še ODPR) + »Möttling« RAZREŠEN (2. 12. 2026) — P278
+
+- **»Prunfing?«:** zoom s51 št. 1 (ženin, hišna 13) potrjuje dobesedno branje v latinici: »Prunfing« [~ oblika: P-r-u-n-f-i-n-g]. Ujemanja s sodobnim naseljem v okolici Metlika/Črnomelj v tem passu NI najdeno (preverjeno tudi s spletnim iskanjem nemških krajevnih imen) — oblika ostane X-OPEN; možna nemška/katastrska oblika neznanega naselja.
+- **»Prvn?l?«:** jasnega zooma v tem passu ni uspelo dobiti (izrezi `sNN_L_rN` so za s53–s59 zamaknjeni za eno vrstico glede na facts — gl. metodno opombo) — oblika ostane X-OPEN, ločena od »Prunfing?«. Prekrivanje hišne 22 (Prunfing? 22 s51; Prvn?l? 22 s55/s56) je le namig, NI dokaz istovetnosti.
+- ★ ★ **DELLNA RAZREŠITEV — »M?lling« = »Möttling«:** zoom s56 (hišna 38): podnapis pod Wohnort se jasno bere »Möttling« — nemško ime za **Metlika** (potrjeno tudi v virih: Metlika, German: Möttling). Podnapisi »M?lling« (s56 R7/R8, s57) torej pomenijo okraj/pripadnost Metliki; samostojni Wohnort »M?lling 66« (s60) = Metlika, hišna 66 [~].
+- **Metodna opomba za naslednje passe:** vrstični izrezi serije s50–s61 niso povsod poravnani s številkami vrstic v facts (zamik ±1 vrstica, npr. s53/s54/s59). Za prihodnje 1:1 passe delati zoome iz izvirnih skenov `sNN.jpg` (2114–2126 × 1500) po vsebini vrstice, ne po imenu izreza.
+- Status po tem passu: ODPR še: Prunfing? (oblika potrjena, naselje neznano), Prvn?l? (oblika nepotrjena), ZALAR?, hišne s37 (27/35 vs 28/25), Prstli?/Prunfing? alternativna branja (s58/s59/s60).
