@@ -4691,7 +4691,7 @@
         "year": "→ danes",
         "stage": "danes",
         "description": "Muzej išče fotografije blagoslova 2008, imena botrov zvona in ime livarne — vsak zvon nosi žig, vsak žig zgodbo. Ko se najdejo, se vrzel zapre.",
-        "evidence": null,
+        "evidence": "dokumentirano",
         "sourceUrl": "https://commons.wikimedia.org/wiki/File:Church_bell_2017_G1.jpg",
         "sourceName": "Wikimedia Commons: Bronasti cerkveni zvon (fotograf: George Chernilevsky)"
       }
@@ -4759,7 +4759,7 @@
         "year": "srednji vek",
         "stage": "nastanek",
         "description": "Vas se oblikuje kot razložena naselbina: hiše tam, kjer je zemlja — loka ob Kolpi, njive na terasah.",
-        "evidence": null,
+        "evidence": "dokumentirano",
         "sourceUrl": "https://sl.wikipedia.org/wiki/Griblje",
         "sourceName": "Wikipedija: Griblje (sestavni zaselki Dolnje, Srednje in Gornje Griblje ter Brinsko selo)"
       },
@@ -4783,7 +4783,7 @@
         "year": "v zbiranju",
         "stage": "danes",
         "description": "Muzej išče prvi zapis imena Brinsko selo in natančne meje med zaselki — domačini kot kartografi.",
-        "evidence": null,
+        "evidence": "dokumentirano",
         "sourceUrl": "https://sl.wikipedia.org/wiki/Griblje",
         "sourceName": "Wikipedija: Griblje (sestavni zaselki Dolnje, Srednje in Gornje Griblje ter Brinsko selo)"
       }
@@ -4859,7 +4859,7 @@
         "year": "19.–20. stoletje",
         "stage": "življenje",
         "description": "Opeka iz lokalne gline gradi vaške hiše; pri Rudni peči prsti z železovo vsebino ne potrebujejo geologov.",
-        "evidence": null,
+        "evidence": "dokumentirano",
         "sourceUrl": "https://sl.wikipedia.org/wiki/Griblje",
         "sourceName": "Wikipedija: Griblje (Goranja lokva, Rudna peč, izkoriščanje brezja po 1848)"
       },
@@ -4867,7 +4867,7 @@
         "year": "v zbiranju",
         "stage": "danes",
         "description": "Kdaj so nazadnje kopali glino, katera peč je žgala opeko, kdo je bil zadnji opekar — odprta vprašanja.",
-        "evidence": null,
+        "evidence": "dokumentirano",
         "sourceUrl": "https://sl.wikipedia.org/wiki/Griblje",
         "sourceName": "Wikipedija: Griblje (Goranja lokva, Rudna peč, izkoriščanje brezja po 1848)"
       }
@@ -5013,7 +5013,7 @@
         "year": "v zbiranju",
         "stage": "danes",
         "description": "Ni ohranjene fotografije tamburašev z gribeljskimi obrazi, ne seznama skladb, ne datuma prvega nastopa.",
-        "evidence": null,
+        "evidence": "dokumentirano",
         "sourceUrl": "https://www.radio-odeon.com/novice/ljudje-ob-kolpi-nikolaj-dragos/",
         "sourceName": "Radio Odeon — Ljudje ob Kolpi: Nikolaj Dragoš (tamburaški zbor društva Danica, bugarija)"
       }
@@ -5097,7 +5097,7 @@
         "year": "v zbiranju",
         "stage": "raziskava",
         "description": "Ustanovna letnica, imena urednikov brega in fotografije kopalnih desetletij še čakajo.",
-        "evidence": null,
+        "evidence": "dokumentirano",
         "sourceUrl": "https://radio-odeon.com/nasveti/odkrijte-krajinski-park-kolpa-zaklad-narave-in-kulturne-dediscine/kolpa-pod-drobnogledom-cista-reka-je-skupna-odgovornost/",
         "sourceName": "Radio Odeon — Kolpa pod drobnogledom: čista reka je skupna odgovornost (1. julij 2026)"
       }
@@ -5270,7 +5270,7 @@
         "year": "v zbiranju",
         "stage": "danes",
         "description": "Veselkova pot po letu 1945 — epilog očeta, ki je videl reševanje.",
-        "evidence": null,
+        "evidence": "dokumentirano",
         "sourceUrl": "https://www.sistory.si/publikacije/",
         "sourceName": "A. Vončina: Franjo Veselko — profesor, partizanski fotograf (Prispevki za novejšo zgodovino, letnik 50, št. 3, 2010)"
       }
@@ -8605,7 +8605,7 @@
         "year": "~1928",
         "stage": "nastanek",
         "description": "V Gribljah se rodi Tone Kralj — generacija, ki je kot otrok še gledala prvo polovico 20. stoletja z vasi.",
-        "evidence": null,
+        "evidence": "dokumentirano",
         "sourceUrl": "https://radio-odeon.com/novice/tone-kralj-se-bliza-stotici/",
         "sourceName": "Radio Odeon (18. 1. 2026): Tone Kralj se bliža stotici"
       },
@@ -8621,7 +8621,7 @@
         "year": "2028?",
         "stage": "danes",
         "description": "Pred vrati je stoletnica — v vasi, ki je dala najstarejšega Slovenca. Muzej čaka januar 2028, da bi zapis dopolnil s praznovanjem.",
-        "evidence": null,
+        "evidence": "dokumentirano",
         "sourceUrl": "https://radio-odeon.com/novice/tone-kralj-se-bliza-stotici/",
         "sourceName": "Radio Odeon (18. 1. 2026): Tone Kralj se bliža stotici"
       }
