@@ -1,0 +1,37 @@
+{
+  "faza": "P267-nadaljevanje-2",
+  "opseg": "s26 — drugi prirastek po pilotu (za s25: p267-s25-facts.json)",
+  "metoda": "AGENT-VIZIJA (Read-tool: s26.jpg celotni sken + L_r2..L_r7 1:1; brez VLM klicev)",
+  "datum": "2026-12-02",
+  "vir": "Matricula Online 01738, Podzemelj, Poročna knjiga 1828–1873; sken s26 (levo = Brautigham/Braut, desno = Eltern/Beystände)",
+  "folio": "margini s26 beremo 48/49; s25 smo berli 46/47 → serija marginov je interno skladna (Δ=2/sken), a absolutni premik (formula −3 vs −4) ostaja X-OPEN (pilot: s23=43/44)",
+  "vrstice": "margini 12–18 → VPISI 1840, št. 12–18 (nadaljevanje s25, ki se konča s št. 11 = 26. 2. 1840); obdobje maj–september 1840",
+
+  "VPISI_s26": [
+    { "st": 12, "datum": "2. maj 1840", "kraja": "[~] Fresen?/Dorst? 24 × [~] Trsno? 28", "zenin": "Johann Lazghnar? [~] [iz Gribelj?] (30 let)", "nevesta": "Anna Angel iz Gribelj (17 let)", "opomba": "naselje obeh strank NEGOTOVO [~] (»Fresen? Dorst?« / »Trsno? glewon?«); hišni št. 24 × 28 berljiva" },
+    { "st": 13, "datum": "20. maj 1840", "kraja": "[~] Klac?/Kluc? 18 × Krajing? [~] 3", "zenin": "Niclaus Zacejzghigh? iz Gribelj (27 let)", "nevesta": "[~] Barbara?/Catharina? Dobsny iz Gribelj (25 let)", "opomba": "moško naselje [~]; žensko beremo Krajing? [~]; ime neveste [~] (1:1 nakloni Barbara?, celotni sken Catharina?)" },
+    { "st": 14, "datum": "27. maj 1840", "kraja": "Krajing 42 × Krajing 18", "zenin": "Georg Laktzighigh? iz Gribelj (30 let)", "nevesta": "Dorothea Starzhinigh iz Gribelj [~20/26] let", "opomba": "starost neveste 1:1 = 20?, celotni sken = 26? [~]" },
+    { "st": 15, "datum": "8. julij 1840", "kraja": "Krajing 23 × Gruble 36", "zenin": "Johann Starzhinigh iz Gribelj (42 let)", "nevesta": "Maria [~Krishan?/Kreslar?] iz Gribelj (24 let)", "opomba": "priimek neveste [~]" },
+    { "st": 16, "datum": "24. avgust 1840", "kraja": "Gruble 74 × Dragoffe 5", "griblje": { "hisaZ": "74", "hisaM": "5 (Dragoffe)" }, "zenin": "Marius Dragoffl iz Gribelj (42 let)", "nevesta": "Catharina Dragoffl iz Gribelj (34 let)", "opomba": "★ GRUBLE 74 — NAJVIŠJA hišna št. doslej v seriji 01738 (korpus je do zdaj znal 54 hiš); poroka znotraj rodbine Dragoffl/Dragoffe (pilot s23 št. 14 Dragoši 5!)" },
+    { "st": 17, "datum": "26. avgust 1840", "kraja": "Gruble 34 × Gruble 45", "zenin": "Mathias Stenar? iz Gribelj (39 let)", "nevesta": "Anna [~Zcras?] iz Gribelj (22 let)", "opomba": "priimek neveste [~]" },
+    { "st": 18, "datum": "13. september 1840", "kraja": "Podbrd 8 × Krajing 16", "zenin": "Michael Kronigman? Hrons?ghigh? Dorst? (26 let)", "nevesta": "[~] Starzhinigh iz Gribelj (26 let)", "opomba": "moško naselje/poklic [~] (»Kronigman? Hrons?ghigh? Dorst?«); žensko ime odrezano na cropu [~]" }
+  ],
+
+  "GRIBLJE_NOVO_s26": [
+    "hišne št. s26 (berljivo): 24? [~naselje], 18? [~], 3 (Krajing?), 42 (Krajing), 18 (Krajing), 23 (Krajing), 36 (Gruble), 74 (Gruble), 5 (Dragoffe), 34 (Gruble), 45 (Gruble), 8 (Podbrd), 16 (Krajing)",
+    "★ Gruble 74 (št. 16) — najvišja doslej; candidate za houses.ts po ročni potrditvi",
+    "nove rodbine: Lazghnar?, Angel, Zacejzghigh?, Dobsny, Laktzighigh?, Starzhinigh (×3!), Krishan?/Kreslar?, Dragoffl, Stenar?, Zcras?, Kronigman?",
+    "Starzhinigh se pojavi TRIKRAT (št. 14 nevesta, št. 15 ženin, št. 18 nevesta) → močna rodbinska nit za onomastiko",
+    "Dragoffl/Dragoffe (št. 16) = vez na pilot s23 Dragoši 5 in na »Dragofi« s25"
+  ],
+
+  "X_OPEN_s26": [
+    "naselji [~]: »Fresen?/Dorst?« (št. 12), »Trsno?« (št. 12), »Klac?/Kluc?« (št. 13), »Krajing?« (št. 13 ženska) — urediti po katalogu/PT skupaj s X-OPEN s25 (Krajing, Podbrd, Ferbikje?, Koprivje?, Dorft?, Dragoffe?, Draigh?)",
+    "imena [~]: Lazghnar?, Dobsny (Barbara?/Catharina?), Krishan?/Kreslar?, Zcras?, Kronigman?, Hrons?ghigh?",
+    "starost neveste št. 14: 20 (1:1) vs 26 (celotni sken)",
+    "folio: absolutni premik marginov (−3 vs −4) — serija interno skladna"
+  ],
+
+  "SHTETEVJE": "7 vrstic (št. 12–18); skupaj s pilotom in s25: 32/120 vrstic serije P267",
+  "SKLEP": "recept se znova POTRJUJE (sken + L-crops 1:1); desna stran (starši) tokrat nista potrebni — hišne št. in kraji so na levi. Nadaljevanje: s27–s37."
+}
