@@ -501,3 +501,10 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 - **s37 št. 7 POTRJENO:** »Prilosje 28« (Johan Shegina [~]) × »Krafing? 2« (Catharina Pesdirz, 17 let). Mimogrede: nevestin kraj se v zoomu bere blizu »Krasin…« — namig za Krasinec (preveri se ob naslednjem passu, ne spreminjaj še).
 - **Priložje čez vse dele (povezava):** Del A 7 hiš (10, 26, 27, 28, 30, 32, 35 — po popravku: brez 25, z 27 in 35), Del B 18, Del C 27; **unija 33 hišnih številk**; hiši **28 in 30 sta v vseh treh delih** (1845 → 1856, kandidatki za najdaljšo kontinuiteto vasi); zapisano tudi v katalog ob skupini Dela C.
 - Odprto za Priložje: povezovanje posameznih hiš (priimki ob hišnih 28/30 čez obdobje) — rodbinski pass, še ni narejen.
+
+## Nadaljevanje 43: 1:1 pass — Krafing? RAZREŠENO = »Krasinz« (Krasinec) (2. 12. 2026) — P282
+
+- ★ ★ ★ **ODLOČITEV: »Krafing?« (Del A, 13 pojav v s23/s35–s37) je »Krasinz« = slovensko Krasinec** (naselje v občini Metlika, v isti mikroregiji kot Priložje/Primostek/Griblje).
+- **Dokaz:** zoom s35 št. 12 (ženin, hišna 40): beseda berljiva črko za črko »Krasinz« (K-r-a-s-i-n-z; nemški z za c). Podporno: s37 št. 7 nevesta »Krasinz 2« (prej »Krafing? 2«). Napačno branje »Krafing« je nastalo iz kurentnih oblik s→f in z→g.
+- **Posledice:** katalog: oznaka klana spremenjena v »Krasinz (Krasinec) [prej Krafing]/Krajing klan« (»Krajing?« in druge oblike klana ostajajo ločene oznake — stara X-OPEN združitev klana se s tem NE potrjuje in NE spreminja); hišne Krasinca v Delu A: 2, 6, 7, 11, 13, 26, 36, 38, 40 (iz facts; brez sprememb številk). Facts JSON ohranjajo izvirno branje »Krafing?« — vir resnice za obliko je ta odločitev (§43), enako kot pri Priložju (P276).
+- Zaprtih X-OPEN krajevnih imen zdaj: Prilosje=Priložje, Krasinz=Krasinec, Möttling=Metlika. Odprto krajevno: Prunfing? (oblika potrjena, naselje neznano), Prvn?l?, Zablna?.

@@ -5,7 +5,7 @@ Obseg: 15 skenov, 125 vrstic, 238 parov (naselje, hišna). Hišne št. v tej mat
 **Dodano 2. 12. 2026: Del B (serija s38–s49, 12 skenov, 102 vrstici, 179 parov) in Del C (serija s50–s61, 12 skenov, 109 vrstic, 198 parov) — glej spodnja dela datoteke.** Skupaj: 39 skenov, 336 vrstic, 615 parov (238 + 179 + 198; v katalogu navedenih 488 unikatnih parov: 187 + 159 + 142).
 
 **Omejitve:** priimki so groba heuristika iz polj `zenin`/`nevesta` (zadnji bes pred krajškim priponkom); niso paleografsko potrjeni. Tokeni kot »Le«/»Dsja?«/»full« niso priimki, temveč ostanki krajših priponk — brati skupaj z virom (facts JSON). Naselja z manj kot 2 hišami so v spodnjem razdelku.
-**Združitve (X-OPEN):** Krafing?=Krajing?/Kranovig?/Granovige?/Krag[s]ovigh?; Dobršt?=Dobrau?/Dobran?/Draffigh?; Zinkofče?=Zarkofče?; Matingg?=Mottling?=Gass; Primošt?=Primojost?; Oberdo?=Obervl?.
+**Združitve (X-OPEN):** Krasinz (Krasinec) [prej »Krafing?«]=Krajing?/Kranovig?/Granovige?/Krag[s]ovigh?; Dobršt?=Dobrau?/Dobran?/Draffigh?; Zinkofče?=Zarkofče?; Matingg?=Mottling?=Gass; Primošt?=Primojost?; Oberdo?=Obervl?.
 
 ## Glavne skupine (≥2 hišne številke)
 
@@ -47,7 +47,7 @@ Obseg: 15 skenov, 125 vrstic, 238 parov (naselje, hišna). Hišne št. v tej mat
 | 74 | s26 (št. 16, 24. avgust 1840; Dragoffl) |
 | 75 | s34 (št. 1, 22. november 1843; Le) |
 
-### Krafing/Krajing klan — 23 hiš: 2, 3, 4, 6, 7, 11, 13, 14, 15, 16, 18, 20, 21, 23, 24, 26, 28, 29, 36, 38, 40, 42, 43
+### Krasinz (Krasinec) [prej »Krafing«]/Krajing klan — 23 hiš: 2, 3, 4, 6, 7, 11, 13, 14, 15, 16, 18, 20, 21, 23, 24, 26, 28, 29, 36, 38, 40, 42, 43
 
 | hiša | pojavitve (sken, št. vrstice, datum; ženin · nevesta) |
 |---|---|
@@ -298,13 +298,13 @@ Obseg: 15 skenov, 125 vrstic, 238 parov (naselje, hišna). Hišne št. v tej mat
 
 | naselje | hiša | pojavitve | imenovane pojavitve |
 |---|---|---|---|
-| Krafing/Krajing klan | 13 | 6 | 5 |
+| Krasinz (Krasinec) [prej »Krafing«]/Krajing klan | 13 | 6 | 5 |
 | Podbrd | 11 | 4 | 4 |
-| Krafing/Krajing klan | 6 | 4 | 3 |
+| Krasinz (Krasinec) [prej »Krafing«]/Krajing klan | 6 | 4 | 3 |
 | Gruble | 21 | 3 | 3 |
 | Gruble | 48 | 3 | 3 |
 | Gruble | 67 | 3 | 3 |
-| Krafing/Krajing klan | 7 | 3 | 3 |
+| Krasinz (Krasinec) [prej »Krafing«]/Krajing klan | 7 | 3 | 3 |
 | Primošt/Primojost | 3 | 3 | 3 |
 | Boršt | 18 | 2 | 2 |
 | Dobršt/Dobrau/Dobran | 9 | 2 | 2 |
@@ -320,10 +320,10 @@ Obseg: 15 skenov, 125 vrstic, 238 parov (naselje, hišna). Hišne št. v tej mat
 | Gruble | 42 | 2 | 2 |
 | Gruble | 44 | 2 | 2 |
 | Gruble | 52 | 2 | 2 |
-| Krafing/Krajing klan | 11 | 2 | 2 |
-| Krafing/Krajing klan | 14 | 2 | 2 |
-| Krafing/Krajing klan | 18 | 2 | 2 |
-| Krafing/Krajing klan | 40 | 2 | 2 |
+| Krasinz (Krasinec) [prej »Krafing«]/Krajing klan | 11 | 2 | 2 |
+| Krasinz (Krasinec) [prej »Krafing«]/Krajing klan | 14 | 2 | 2 |
+| Krasinz (Krasinec) [prej »Krafing«]/Krajing klan | 18 | 2 | 2 |
+| Krasinz (Krasinec) [prej »Krafing«]/Krajing klan | 40 | 2 | 2 |
 | Otok | 4 | 2 | 2 |
 | Podbrd | 8 | 2 | 2 |
 | Podbrd | 41 | 2 | 2 |
