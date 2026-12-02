@@ -1,0 +1,42 @@
+{
+  "faza": "P267-nadaljevanje-7",
+  "opseg": "s31 — sedmi prirastek po pilotu (za s25–s30: p267-s3[0]-facts.json in s2[5-9])",
+  "metoda": "AGENT-VIZIJA (Read-tool: s31.jpg celotni sken + L_r2..L_r7 1:1; brez VLM klicev)",
+  "datum": "2026-12-02",
+  "vir": "Matricula Online 01738, Podzemelj, Poročna knjiga 1828–1873; sken s31 (levo = Brautigham/Braut, desno = Eltern/Beystände)",
+  "leto": "★ MEJNI SKEN: konec 1842 (margini 5–10) + začetek 1843 (margini 1–2)",
+  "folio": "margini beremo 57/58 [~] — X-OPEN-folio nadaljuje",
+  "vrstice": "margini 5–10 (1842) + 1–2 (1843) = 8 vrstic; skupaj 68/120",
+
+  "VPISI_s31": [
+    { "st": 5, "datum": "2. februar 1842", "kraja": "Dragoffe [~] 8 × Gruble 8", "zenin": "Georg Dragoffe? gese iz Gribelj Dsja? (19 let)", "nevesta": "Maria [~]Smerigh?/Lešar? iz Gribelj Le plum? (19 let)", "opomba": "★ Dragoffe/Dragoffl se pojavi znova (s25 h3, s26 h74/h5, pilot Dragoši 5) — zdaj h8; Gruble 8 nova" },
+    { "st": 6, "datum": "24. februar 1842", "kraja": "Semel [~] 28 × Primojost? [~] 1", "zenin": "Mathias Lešnar? [~] iz Gribelj? Dsja? (19 let)", "nevesta": "Barbara Merz? [~] iz Gribelj? Le plum? (21 let)", "opomba": "Semel 28 nova; Lešnar? = pilotska rodbina (s27? ne — pilot Semel; s30? ne) [~]" },
+    { "st": 7, "datum": "16. maj 1842", "kraja": "Obrn?/Dobrau? [~] (Sturigh? in Tori; Dobrau?/Dobrany) × Gruble 28", "zenin": "Mathias Koral? [~] (34 let)", "nevesta": "Katharina Brinz iz Gribelj? Le plum? (27 let)", "opomba": "★ Brinz se pojavi znova (s28 št. 10: Catharina Brinz Gruble 26; tu Gruble 28); moško naselje večplastno [~]" },
+    { "st": 8, "datum": "3. avgust 1842", "kraja": "Gruble 29 × Semel 26", "zenin": "★ Peter ŠIMIČ iz Gribelj? (28 let)", "nevesta": "Anna Mičič [~] iz Gribelj? Le plum? (25 let)", "opomba": "★ ŠIMIČ/ŠIMIG = rodbina iz korpusa P259 (Georg SCHIMIG h60, Maria SHMIG, h56/h49 kandidata) — Peter Šimič Gruble 29 poveže matriko s P259-cenzom; Mičič nova" },
+    { "st": 9, "datum": "27. avgust 1842", "kraja": "Gruble 41 × Granovige [~] 21", "zenin": "Marij? Klopoy? [~] iz Gribelj? (28 let)", "nevesta": "Maria Kral? [~] iz Gribelj? Le plum? (23 let)", "opomba": "★ Klopoy? se pojavi znova (s27 št. 1); Gruble 41 nova (s27 je imel Podbrd? 41 — drugače naselje!); Kral? znova" },
+    { "st": 10, "datum": "17. oktober 1842", "kraja": "Štvaria?/Stara Matingg [~] × Draffigh? [~] 9", "zenin": "Georg Tomek? [Kurek?] (29 let)", "nevesta": "Barbara [~] (27 let)", "opomba": "novi naselji »Štvaria? Stara Matingg« [~] — X-OPEN" },
+    { "st": "1843/1", "datum": "18. januar 1843", "kraja": "Dobrau? [~] 24 × Primojost? [~] 14", "zenin": "Georg Klopoy? [~] iz Gribelj? (25 let)", "nevesta": "Maria Toraj? [~] iz Gribelj? Le plum? (25 let)", "opomba": "★ Toraj? se pojavi znova (s29 ×4 na Primojost? 3/13; tu Primojost? 14); Dobrau? 24 (s27 h18, s28 h32, s30 Obrn? 6 — konsolidacija [~])" },
+    { "st": "1843/2", "datum": "3. februar 1843", "kraja": "Granovige [~] 6 × Gruble 35", "zenin": "Michael Kropajzigh? [~] iz Gribelj Dsja? (38 let)", "nevesta": "Maria Brinz? [~] iz Gribelj? Le plum? (30 let)", "opomba": "★ Brinz? znova (Gruble 35); Kropajzigh? nova" }
+  ],
+
+  "GRIBLJE_NOVO_s31": [
+    "hišne št. s31 (berljivo): 8 (Dragoffe), 8 (Gruble), 28 (Semel), 1 (Primojost?), 28 (Gruble), 29 (Gruble), 26 (Semel), 41 (Gruble), 21 (Granovige), 9 (Draffigh?), 24 (Dobrau?), 14 (Primojost?), 6 (Granovige), 35 (Gruble)",
+    "★ Gruble: 5 novih hiš naenkrat (8, 28, 29, 41, 35) — najbogatejši sken po s25/s26 za hišna števila",
+    "★ ŠIMIČ (Peter, Gruble 29) = vez na korpus P259 (Schimid/Šmig h60/h56/h49) — matrika in ceneni cenz se stikata",
+    "★ Dragoffe 8 = rodbina iz pilota/s25/s26 (Dragoši 5, Dragoffe 3, Dragoffl 74/5)",
+    "★ Toraj? (Primojost? 14), Brinz? (Gruble 28/35), Klopoy? (Gruble 41/Dobrau? 24), Kral? (Granovige 21), Lešnar? (Semel 28) — niti, ki se vlečejo čez ≥3 skene",
+    "nove rodbine: Mičič, Kropajzigh?, Koral?, Merz?, [~]Smerigh?/Lešar?, Tomek?",
+    "naselja konsolidirajo: Dobrau? (18/24/32 + Obrn? 6?), Primojost? (1/3/13/14), Granovige (6/14/18/21), Semel (26/28), Draffigh? (9/14/28), Dragoffe (3/5/8) — katalog hišnih številk dobi prve trde pare"
+  ],
+
+  "X_OPEN_s31": [
+    "moško naselje št. 7: »Obrn?/Sturigh? in Tori / Dobrau?/Dobrany« — večplastno, X-OPEN",
+    "»Štvaria? Stara Matingg« (št. 10) — novo naselje, X-OPEN",
+    "Gruble 8 (št. 5) vs Dragoffe 8 (ista št. v dveh naseljih?) — preveriti",
+    "Lešnar? = pilotska rodbina? (pilot Semel 24/22/27 brez imen) [~]",
+    "folio-premik: 57/58? — nadaljuje"
+  ],
+
+  "SHTETEVJE": "8 vrstic (konec 1842 + začetek 1843); skupaj s pilotom, s25–s30: 68/120 vrstic serije P267",
+  "SKLEP": "recept potrjen sedmič; desna stran nepotrebna. Nadaljevanje: s32–s37."
+}
