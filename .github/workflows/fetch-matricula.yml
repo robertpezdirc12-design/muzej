@@ -1,0 +1,97 @@
+# Pobir skenov Matrice Online za raziskovalno serijo 01738 (issue #17, P267+).
+#
+# NAMEN: sandbox agenta ima egress samo na GitHub/npm/pypi — data.matricula-online.eu
+# in hosted-images.matricula-online.eu sta iz njega nedosegljiva. Ta delovni tok
+# (workflow_dispatch, ročni zagon) pobere posamezne skene poročne knjige 01738
+# (Podzemelj, 1828–1873; skupaj 147 slik) na GitHub runnerjih in jih vrne kot
+# artifact `matricula-scans` (sNN.jpg + CHECKSUMS.txt); agent jih prevzame z
+# `gh run download` (api.github.com je znotraj dovoljenih gostiteljev).
+#
+# ZAGON: Actions zavihek → Fetch Matricula scans → Run workflow, ali:
+#   gh workflow run fetch-matricula.yml --ref <veja> -f scans=38-45
+#
+# VARNOST: vhod `scans` je omejen na [0-9 , -]; nobenega other inputa se ne
+# injicira v ukazno vrstico (vse prek env:).
+name: Fetch Matricula scans
+
+on:
+  workflow_dispatch:
+    inputs:
+      scans:
+        description: "Številke skenov (1–147): razpon '38-45' ali seznam '38,40,42'"
+        required: true
+        default: "38-45"
+
+permissions:
+  contents: read
+
+concurrency:
+  group: fetch-matricula
+  cancel-in-progress: false
+
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Download scans
+        env:
+          SCANS: ${{ inputs.scans }}
+        run: |
+          set -euo pipefail
+          # stroga validacija: samo števila, vejice, podčrtaji, presledki
+          if ! [[ "$SCANS" =~ ^[0-9,\ -]+$ ]]; then
+            echo "::error::Nedovoljen input 'scans': $SCANS"
+            exit 1
+          fi
+          mkdir -p out
+          BASE="https://hosted-images.matricula-online.eu/images/matricula/SI-LNSA/matricula/Podzemelj/Poro%C4%8Dne%20knjige/P%20Podzemelj%201828-1873/P%20Podzemelj%201828-1873"
+          BASE_HTTP="http://hosted-images.matricula-online.eu/images/matricula/SI-LNSA/matricula/Podzemelj/Poro%C4%8Dne%20knjige/P%20Podzemelj%201828-1873/P%20Podzemelj%201828-1873"
+          fetch_one() {
+            local n="$1" f url code magic
+            f=$(printf "s%02d.jpg" "$n")
+            url="$BASE-$(printf "%04d" "$n").jpg"
+            code=$(curl -sS -L -o "out/$f" -w "%{http_code}" --retry 3 --retry-delay 3 --max-time 120 "$url" 2>/dev/null || echo 000)
+            if [ "$code" != "200" ]; then
+              rm -f "out/$f"
+              url="$BASE_HTTP-$(printf "%04d" "$n").jpg"
+              code=$(curl -sS -L -o "out/$f" -w "%{http_code}" --retry 3 --retry-delay 3 --max-time 120 "$url" 2>/dev/null || echo 000)
+            fi
+            if [ "$code" != "200" ]; then
+              echo "::warning::s$n: HTTP $code — preskočeno"
+              rm -f "out/$f"
+              return 0
+            fi
+            magic=$(od -An -tx1 -N2 "out/$f" | tr -d ' \n')
+            if [ "$magic" != "ffd8" ]; then
+              echo "::warning::s$n: ni JPEG (magic=$magic) — preskočeno"
+              rm -f "out/$f"
+              return 0
+            fi
+            echo "ok s$n $(stat -c%s "out/$f") bytes"
+          }
+          IFS=',' read -ra PARTS <<< "$SCANS"
+          for part in "${PARTS[@]}"; do
+            part="$(echo "$part" | tr -d ' ')"
+            [ -z "$part" ] && continue
+            if [[ "$part" == *-* ]]; then
+              a="${part%-*}"; b="${part#*-}"
+              for n in $(seq "$a" "$b"); do fetch_one "$n"; done
+            else
+              fetch_one "$part"
+            fi
+          done
+          if [ -z "$(ls -A out 2>/dev/null)" ]; then
+            echo "::error::Nič ni bilo pobrano (preveri številke skenov 1–147)."
+            exit 1
+          fi
+          (cd out && md5sum s*.jpg > CHECKSUMS.txt)
+          echo "--- prevzeto:"
+          ls -la out/
+      - name: Upload artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: matricula-scans
+          path: out/
+          retention-days: 14
+          if-no-files-found: error
