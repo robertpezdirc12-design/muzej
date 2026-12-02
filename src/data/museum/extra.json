@@ -398,17 +398,17 @@
         "year": "1908",
         "stage": "pričevanje",
         "description": "Fotografija Bojancev in Bojank v tradicionalni noši dokumentira skupnost tri desetletja po ukinitvi krajine.",
-        "evidence": "dokumentirano",
-        "sourceUrl": "https://www.delo.si/",
-        "sourceName": "Delo (2017): Potomci Uskokov ohranjajo vero in običaje"
+        "evidence": "v raziskovanju",
+        "sourceUrl": null,
+        "sourceName": null
       },
       {
         "year": "2017",
         "stage": "raziskava",
         "description": "Delo poroča, da potomci Uskokov v Bojancih in Marindolu še vedno ohranjajo pravoslavno vero in običaje.",
         "evidence": "dokumentirano",
-        "sourceUrl": "https://sl.wikipedia.org/wiki/Bela_krajina",
-        "sourceName": "Wikipedija: Bela krajina (Uskoki, Vojna krajina, Šokčev dvor)"
+        "sourceUrl": "https://www.radio-odeon.com/novice/potomci-uskokov-ohranjajo-vero-in-obicaje/",
+        "sourceName": "Radio Odeon (2017): Potomci Uskokov ohranjajo vero in običaje (vir: Delo; Katarina Fidermuc)"
       },
       {
         "year": "danes",
@@ -3602,48 +3602,48 @@
         "stage": "nastanek",
         "description": "Prvi vpisi v matične knjige župnije Podzemelj — nedaleč od konca tridesetletne vojne se v Beli krajini uredi župnijska uprava.",
         "evidence": "dokumentirano",
-        "sourceUrl": "https://data.matricula-online.eu/en/slovenia/ljubljana/podzemelj/01733/",
-        "sourceName": "Matricula Online — mrliška knjiga župnije Podzemelj 1728–1803 (signatura 01733; v katalogu označena kot Nemški viteški red)"
+        "sourceUrl": "https://data.matricula-online.eu/sl/slovenia/ljubljana/podzemelj/04795/",
+        "sourceName": "Matricula Online — poročna knjiga župnije Podzemelj 1669–1679 (signatura 04795; najstarejša knjiga fonda)"
       },
       {
         "year": "1669 → 1947",
         "stage": "življenje",
         "description": "Krstne, poročne in mrliške knjige neprekinjeno beležijo rojstva, poroke in smrti Gribeljcev (sv. Vid je podružnica) in Cerkviščanov; botri rišejo družbeno mrežo vasi.",
         "evidence": "dokumentirano",
-        "sourceUrl": "https://data.matricula-online.eu/en/slovenia/ljubljana/podzemelj/01733/",
-        "sourceName": "Matricula Online — mrliška knjiga župnije Podzemelj 1728–1803 (signatura 01733; v katalogu označena kot Nemški viteški red)"
+        "sourceUrl": "https://data.matricula-online.eu/sl/slovenia/ljubljana/podzemelj/",
+        "sourceName": "Matricula Online — župnija Podzemelj: 22 matičnih knjig, fond 1669–1947 (Nadškofijski arhiv Ljubljana)"
       },
       {
         "year": "1728",
         "stage": "pričevanje",
         "description": "Župnija začne voditi vzporedni mrliški zvezek z oznako Nemškega viteškega reda (1728–1803) — red, ki je leta 1268 prejel župnijo Črnomelj z podružnicami, piše svoje ime še globoko v 18. stoletje.",
         "evidence": "dokumentirano",
-        "sourceUrl": "https://data.matricula-online.eu/en/slovenia/ljubljana/podzemelj/01733/",
-        "sourceName": "Matricula Online — mrliška knjiga župnije Podzemelj 1728–1803 (signatura 01733; v katalogu označena kot Nemški viteški red)"
+        "sourceUrl": "https://data.matricula-online.eu/sl/slovenia/ljubljana/podzemelj/01733/",
+        "sourceName": "Matricula Online — mrliška knjiga župnije Podzemelj 1728–1803 (signatura 01733; v katalogu Nemški viteški red)"
       },
       {
         "year": "1947",
         "stage": "pričevanje",
         "description": "Zadnji vpisi: državni registri prevzamejo vodenje matičnih knjig — župnijske knjige se zaprejo kot zgodovinski vir.",
         "evidence": "dokumentirano",
-        "sourceUrl": "https://data.matricula-online.eu/en/slovenia/ljubljana/podzemelj/01733/",
-        "sourceName": "Matricula Online — mrliška knjiga župnije Podzemelj 1728–1803 (signatura 01733; v katalogu označena kot Nemški viteški red)"
+        "sourceUrl": "https://data.matricula-online.eu/sl/slovenia/ljubljana/podzemelj/",
+        "sourceName": "Matricula Online — župnija Podzemelj: 22 matičnih knjig, fond 1669–1947 (Nadškofijski arhiv Ljubljana)"
       },
       {
         "year": "digitalizacija",
         "stage": "digitalizacija",
         "description": "Nadškofijski arhiv Ljubljana digitalizira 22 zvezkov in jih objavi v prostem dostopu na Matricula Online.",
         "evidence": "dokumentirano",
-        "sourceUrl": "https://data.matricula-online.eu/en/slovenia/ljubljana/podzemelj/01733/",
-        "sourceName": "Matricula Online — mrliška knjiga župnije Podzemelj 1728–1803 (signatura 01733; v katalogu označena kot Nemški viteški red)"
+        "sourceUrl": "https://data.matricula-online.eu/sl/slovenia/ljubljana/podzemelj/",
+        "sourceName": "Matricula Online — župnija Podzemelj: 22 matičnih knjig, fond 1669–1947 (Nadškofijski arhiv Ljubljana)"
       },
       {
         "year": "danes",
         "stage": "danes",
         "description": "Rodoslovna vrata za Gribeljce po svetu — muzej zapis postavlja kot vabilo k raziskovanju korenin (Totter, Županič, Štrucelj, Piškurič …), ne kot kopijo arhiva.",
         "evidence": "dokumentirano",
-        "sourceUrl": "https://data.matricula-online.eu/en/slovenia/ljubljana/podzemelj/01733/",
-        "sourceName": "Matricula Online — mrliška knjiga župnije Podzemelj 1728–1803 (signatura 01733; v katalogu označena kot Nemški viteški red)"
+        "sourceUrl": "https://data.matricula-online.eu/sl/slovenia/ljubljana/podzemelj/",
+        "sourceName": "Matricula Online — župnija Podzemelj: 22 matičnih knjig, fond 1669–1947 (Nadškofijski arhiv Ljubljana)"
       }
     ],
     "claims": [],
@@ -7754,10 +7754,10 @@
       {
         "year": "od 2010",
         "stage": "življenje",
-        "description": "Izkopavanja v Varstvu spomenikov 46 in raziskave ARHAT (2011, 2021) ravnino potrdijo kot registrirano najdišče EŠD 10094.",
+        "description": "Izkopavanja in raziskave ARHAT (2011, 2021), objavljene v Varstvu spomenikov, ravnino potrdijo kot registrirano najdišče EŠD 10094.",
         "evidence": "dokumentirano",
-        "sourceUrl": "http://www.eheritage.si",
-        "sourceName": "Varstvo spomenikov 46 (2010): Griblje — arheološko najdišče ob Kolpi (Mason, Sakara Sučević, Pintér)"
+        "sourceUrl": "https://www.zvkds.si/wp-content/uploads/2024/03/vs48_w_0-1.pdf",
+        "sourceName": "Varstvo spomenikov 48 — poročila: Griblje – arheološko najdišče ob Kolpi (EŠD 10094), str. 74–76 (Alja Žorž)"
       },
       {
         "year": "danes",

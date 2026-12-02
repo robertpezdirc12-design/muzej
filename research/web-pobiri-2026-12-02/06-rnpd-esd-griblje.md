@@ -22,6 +22,21 @@
 - **Fotografija:** https://ised.gov.si/statika/KF_RNPD/kf_1_10094.jpg
   (Fototeka OE Novo mesto: 2019, **Franc Aš**; z uradnega strežnika registra)
 - **Območje ZVKDS:** Novo mesto.
+- **Raziskovalna poročila (Varstvo spomenikov) — dodano 2. 12.:** EŠD 10094
+  »Griblje – arheološko najdišče ob Kolpi«; terenski pregled **2010**; poročilo
+  izhaja v **VS 48 — poročila (2011), vnosa 30, str. 74–76 (Alja Žorž)**.
+  PDF (ZVKDS, uradno): https://www.zvkds.si/wp-content/uploads/2024/03/vs48_w_0-1.pdf
+  - Zgodnejša poročila istega najdišča: **VS 39–41** (poročila 2000–2004),
+    str. 55–56 (Mason, Grahek, Bricelj, Pinter, Čaval — »Griblje – arheološko
+    območje Griblje«); **VS 42** (poročila), str. 49–51 (Mason, Vareško, Pinter —
+    »Griblje«).
+  - **Popravek citata (2. 12., PR #29):** korpus je postajo `arheolosko-najdigsce-ob-kolpi`
+    [od 2010] vodil z »Varstvo spomenikov **46** (2010) … (Mason, Sakara Sučević,
+    Pintér)« + placeholder `http://www.eheritage.si`. VS 46 (2010) je resnična
+    zvezka (ZVKDS, pokriva dogajanje 2009, 427 str., ISSN 1580-5166), **a** poročilo
+    EŠD 10094 z naslovom »Griblje – arheološko najdišče ob Kolpi« je v **VS 48
+    (Žorž, str. 74–76)** — citat in URL usmerjena nanjo; opis sproščen z konkretno
+    letnico (»objavljene v Varstvu spomenikov«).
 
 ## Cerkev sv. Vida, Griblje — EŠD 2122 (POPRAVEK: ne 1772!)
 
