@@ -544,3 +544,9 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 - **Stanje:** lokalno so preneseni skeni le do s61 (leto 1856). Nadaljevanje do konca knjige (1873) bi pomenilo slike 0062–0147 (~86 skenov).
 - **Blokada:** `hosted-images.matricula-online.eu` iz tega okolja ni dosegljiv (curl: 000) — enako kot prej ugotovljeno TRAJNO blokado matricula-online. Prenos s62+ tu ni mogoč; ni napaka v skriptah (`fetch_*.py` so pravilne, preslikava preverjena).
 - **Naslednji korak ob dostopu:** zagnati fetch po vzoru `fetch_batch.py` za SCANS 62… (po serijah), nato prepisi po uveljavljenem receptu (facts + § v notes); pričakovano nadaljevanje let 1856–1873.
+
+## Nadaljevanje 49: revizija podvajanja na uporabnikovo opozorilo (2. 12. 2026) — P290
+
+- **Ugotovitev:** isto knjigo 01738 so pred P267 že obdelovale faze P258–P266 (veriga …–s10, s11–s13, s14–s16, s17, s18, s19–s23). P267 se na to verigo **nadaljuje** (s25–s61); edino prekrivanje je pilot s23 — namerna ponovna človeška 1:1 potrditev (issue #12), s kontinuiteto na P266 (dvigi hiš 55/67/1) že v pilot-facts.
+- **Skenov s62+ v repoju ni** (preverjeno: ni datotek s62…/slike 0062+; `parish-marriage-1873-*` = naslednja knjiga 04455, ne dvojnik). Nadaljevanje torej ne bi podvajalo ničesar — blokira ga le nedostopnost matricula (§48).
+- Razmejitvena tabela je dodana tudi v `p267-summary.md`.

@@ -14,6 +14,26 @@ ekstrakcija parov (naselje, hišna številka) v `p267-houses-catalog.md` → cil
 | C: s50–s61 | 12 | 109 | 1851–1856 | 95–118 | 198 | 142 |
 | **Skupaj** | **39** | **336** | **1839–1856** | | **615** | **488** |
 
+## Razmejitev do prejšnjih faz iste knjige (revizija P290)
+
+Knjiga 01738 (Podzemelj, poroke 1828–1873) je bila v repoju obdelovana že pred P267
+— **P267 ne podvaja** teh faz; pokritost je verižna:
+
+| Faza | Skeni | Obdobje |
+|---|---|---|
+| P258 in prej | …–s10 | …–1833 |
+| P259 | s11–s13 | 1833–1834 |
+| P260 | s14–s16 | 1834–1836 |
+| P261 | s17 | 1836–1837 |
+| P262 | s18 | 1837 |
+| P263 (+ P264 s20, P265 s21, P266 s22) | s19–s23 | 1837–1839 |
+| **P267 pilot** | **s23–s24** | **1839–1840 (namerna ponovna 1:1 potrditev pilota; navzkrižna kontinuiteta s P266 je v pilot-facts izrecno zabeležena)** |
+| P267 | s25–s61 | 1840–1856 |
+
+Edino prekrivanje je torej **s23 (pilot)** — namerno in dokumentirano, ne podvajanje.
+Skenov s62+ (slike 0062–0147, 1856–1873) v repoju **ni** (preverjeno po imenih in
+vsebini, P290); poznejše datoteke `parish-marriage-1873-*` (04455) so **naslednja knjiga**, ne dvojnik.
+
 ## Razrešena krajevna imena (1:1 passi, P276–P284)
 
 | Grobo branje | Razrešitev | Dokaz |
