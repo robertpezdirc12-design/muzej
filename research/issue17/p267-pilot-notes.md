@@ -384,3 +384,18 @@ s38 (8) + s39 (8) + s40 (9) + s41 (8) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 - ★ ★ R4/R7 nevesti »Jožef?« (MOŠKO ime!) — možno motno branje/napaka skribarja — ODPR TO.
 - ★ Preskok december 1853/januar 1854 (s55 R10 november → s56 R1 februar) [~].
 - Desna stran ni brana 1:1 — grobo, vse z [~].
+
+## Nadaljevanje 33: s57 (2. 12. 2026) — facts v `p267-s57-facts.json`
+
+- **9 vrstic (februar ×6, julij, september, oktober 1854)**; margini **109/110** (korak 107→109 = 2 SKLADEN); letnica »1854«.
+- ★ ★ **STRAN PRAZNUJE DECERIJ**: februar 1854 (R1–R6) → julij (R7) → september (R8) → Oktober (R9) — stran pokriva februar–oktober 1854; preskok marec–junij [~].
+- ★ ★ **PRSTLI? 17+ HIŠNIH = NAJVEČJA SKUPINA V REGISTRU** (R7: 28 POTRDITEV s53; R9: 23/24 POTRDITVI; R4: 10? Nova).
+- ★ ★ **M?lling SKUPINA 6+ hišnih**: R4 ženin M?lling 4 + R2/R3 podnapis »+M?lling« + s45 R6 + s46 R3 + s50 R5/R6 + s52 R2.
+- ★ ★ **Grubli 26 OBE STRANKI (R5)** = NOVA hišna (skupina ≥32 hišnih); ★ Grubli 62 (R2) = NOVA hišna (≥33); ★ podnapis »+ ln« TRETJIČ PONOVljen (s55/s56/s57) — X-OPEN.
+- ★ ★ **Obl? SKUPINA EKSPLODIRA**: R1 obe stranki Obl? (20/6 — obe NOVI); R6 obe stranki Obl? 9 (POTRDITEV s53/s54, hišna 9 = 3. pojava) — Obl? ≥8 hišnih.
+- ★ »Doly« DEVETA pojava (R3: Grun? Doly 26 Nova + podnapis »M?lling«); ★ »9to« DVAJSTA (R9: 9to 24).
+- ★ PRVN?L? 8 hišnih (R9: 9 NOVA).
+- ★ NOVI X-OPEN: Obl? 9 (R6 nevesta), Pf?r?…? 28 (R7 ženin), Mlchk? 50? (R8 ženin), Prvn?l? (R9 ženin), Stupnig? (R9 nevesta 24).
+- ★ ★ R5/R6 obe stranki = ista gospodinjstva (Grubli 26, Obl? 9) — poroke znotraj hišnih številk? — ODPR TO.
+- ★ ★ R9 mesec »Oktober 23« = NOVO obdobje (oktober 1854) — ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★
+- Desna stran ni brana 1:1 — grobo, vse z [~].
