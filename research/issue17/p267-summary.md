@@ -33,7 +33,7 @@ hiši 28 in 30 se pojavita v vseh treh obdobjih (a brez potrjene rodovne kontinu
 |---|---|---|
 | Prunf…? (prej Prunfing?/Prvn?l?) | skelet potrjen, eno naselje verjetno, identiteta neznana | seznam nemških oblik franciscejskega katastra (okraj Möttling) |
 | Zablna? → »Duben…zij« | skelet popravljen, identiteta neznana | berljiv primerek / vzporedni vir |
-| ZALAR? (priimek, ≥6 pojav) | skelet dokumenatiran; kandidati Zalar?/Kozar?/Žagar? | večja ločljivost skena ali krstne knjige iste župnije |
+| ZALAR? (priimek, ≥6 pojav) | skelet dokumentiran; kandidati Zalar?/Kozar?/Žagar? | večja ločljivost skena ali krstne knjige iste župnije |
 | Pf?r?…? (~34/109 ženinov) | sum sistematičnega branja; NE rodbinska nit | en berljiv primerek s potrjeno vrstico |
 | hišne/družine posamezno | poročna knjiga ne dokaže kontinuitete hiš | krstne/mrliške knjige iste župnije |
 
