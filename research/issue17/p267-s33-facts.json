@@ -1,0 +1,114 @@
+{
+  "faza": "P267-nadaljevanje-9",
+  "opseg": "s33 — deveti prirastek po pilotu (za s25–s32: p267-s3[012]-facts.json in s2[5-9])",
+  "metoda": "AGENT-VIZIJA (Read-tool: s33.jpg celotni sken + L_r2..L_r6 1:1; brez VLM klicev)",
+  "datum": "2026-12-02",
+  "vir": "Matricula Online 01738, Podzemelj, Poročna knjiga 1828–1873; sken s33 (levo = Brautigham/Braut, desno = Eltern/Beystände/Urkunden)",
+  "leto": "1843 (margini 13–22); datumi februar–avgust 1843; vrstni red datumov NI kronološki (23. 2. pred 22. 2.) — potrjuje s30-X-OPEN »vpis po registraciji«",
+  "folio": "margini beremo 61/62 — X-OPEN-folio nadaljuje",
+  "VPISI_s33": [
+    {
+      "st": 13,
+      "datum": "23. februar 1843",
+      "kraja": "Zinkofče? 2 × Zinkofče? 18",
+      "zenin": "Peter [~] Kokotschitsch ½ Gribljofen (29 let)",
+      "nevesta": "Maria Schelko ½ Gribljofen (36 let)",
+      "opomba": "★ Kokotschitsch = s32 št. 10 (Zarkofče? 7) —isto priimek, konsolidacija Zinkofče?/Zarkofče?; oboje iz istega naselja"
+    },
+    {
+      "st": 14,
+      "datum": "23. februar 1843",
+      "kraja": "Gruble 36 × Gruble 44",
+      "zenin": "Marcus Krisban? ¼ Gribljofen (21 let)",
+      "nevesta": "Maria Sturkl? ½ Gribljofen (16 let)",
+      "opomba": "★ nevesta 16 let — najmlajša v seriji do zdaj; Gruble 36 + 44 novi (s32: 42)"
+    },
+    {
+      "st": 15,
+      "datum": "22. februar 1843",
+      "kraja": "Lešnar? 8 × Lešnar? 9",
+      "zenin": "Anton Lomig ½ Griblani? Dsja? (18 let)",
+      "nevesta": "Maria Lomig Striglar? Dsja? (20 let)",
+      "opomba": "★ ISTO PRIIMEK OBEJ STRANKI (Lomig × Lomig, 18 × 20) — druga po s32 Mur × Mur; ★ Lomig = s30 (Gradac 22 ženin Dobing?/Lomig?) drugič; Lešnar? kot NASELJE (s31 Lešnar? kot priimek)"
+    },
+    {
+      "st": 16,
+      "datum": "22. februar 1843",
+      "kraja": "Primošt? 9 × Primošt? 18",
+      "zenin": "Nicolaus Mur [~] Dsja? (22 let)",
+      "nevesta": "Katharina Tomi? ½ Griblj. (26 let)",
+      "opomba": "★ Mur drugič (s32 št. 11: Nicolaus Mur 24 × Katharina Mur 31); tu Nicolaus Mur 22 × Katharina Tomi? 26 — MOREBITNO DRUG Nicolaus Mur X-OPEN; Tomi? četrtič v seriji (s32 ×3)"
+    },
+    {
+      "st": 17,
+      "datum": "27. februar 1843",
+      "kraja": "Dobran? [~] 18 × Dobran? [~] 17",
+      "zenin": "Georg Krugl? ½ Griblj Dsja (18 let)",
+      "nevesta": "Anna Stojnirh? [~] ½ Griblj Dsja? (21 let)",
+      "opomba": "★ Krugl? = s28 »Dobrau? 32 = hiša Krugel?« drugič — Dobrau?/Dobran? konsolidacija [~]; oboje iz istega naselja"
+    },
+    {
+      "st": 18,
+      "datum": "27. februar 1843",
+      "kraja": "Zinkofče? 14 × Gruble 20",
+      "zenin": "Mathias Bukovz? ½ Griblj Dsja (18 let)",
+      "nevesta": "Catharina Reschek? ½ Griblj? Dsja? (23 let)",
+      "opomba": "★ Gruble 20 (št. 20: tudi Gruble 20) — ista hiša v istem skenu; Zinkofče? 14 (s32: 7, 18)"
+    },
+    {
+      "st": 19,
+      "datum": "27. februar 1843",
+      "kraja": "Gruble 26 × Gruble 48",
+      "zenin": "Johann Drenz? ½ Grlben (30 let)",
+      "nevesta": "Maria Klebuchar ½ Griblj Dsja (22 let)",
+      "opomba": "★★ Klebuchar ČETRTIČ (s25 št. 5, s27 št. 1, s30 št. 23, s33 št. 19) — najbogatejša rodbina serije; Gruble 48 drugič (s30: 48 × 42)"
+    },
+    {
+      "st": 20,
+      "datum": "10. maj 1843",
+      "kraja": "Gruble 30 × Zinkofče? 6",
+      "zenin": "Mathias Kuble? ½ Griblani? Dsja (20 let)",
+      "nevesta": "Maria Grabian? ½ Griblani? (?) (19 let)",
+      "opomba": "Gruble 30 nova; ★ Zinkofče? 6 (s32: Zarkofče? 7)"
+    },
+    {
+      "st": 21,
+      "datum": "[1]1. junij 1843 [~]",
+      "kraja": "Čiol? [~] 20 × Otok? [~] 6",
+      "zenin": "Peter Kromar? ½ Gribljom? Dsja? (42 let)",
+      "nevesta": "Maria Rosman? ½ Griblj? (26 let)",
+      "opomba": "★ Rosman? = s30 (Martin Rosmann?, Obrn? 6) drugič; ★ starost 42 — najstarejši moški v seriji do zdaj; novo naselje Čiol? [~]"
+    },
+    {
+      "st": 22,
+      "datum": "30. avgust 1843 [~]",
+      "kraja": "Pristaja? [~] 26 × Semel 23",
+      "zenin": "Georg Stegnar? [~] ½ Gribljom? Dsja? (27 let)",
+      "nevesta": "Marij? Šmig? ½ Griblj? (27 let)",
+      "opomba": "★★ Šmig? = korpus P259 (SCHIMIG h60, SHMIG; s31 Šimič Gruble 29) — TRETJI Šimič/Šmig v seriji; Semel 23 (s31: 25/26/28); novo naselje Pristaja? [~]"
+    }
+  ],
+  "GRIBLJE_NOVO_s33": [
+    "hišne št. s33 (berljivo): 2, 18 (Zinkofče?), 36, 44 (Gruble), 8, 9 (Lešnar?), 9, 18 (Primošt?), 18, 17 (Dobran?), 14 (Zinkofče?), 20 (Gruble), 26 (Gruble), 48 (Gruble), 30 (Gruble), 6 (Zinkofče?), 20 (Čiol?), 6 (Otok?), 26 (Pristaja?), 23 (Semel)",
+    "★★ Klebuchar ČETRTIČ (s25, s27, s30, s33) — najbogatejša rodbina v seriji; Gruble 48 drugič",
+    "★★ Šmig? (št. 22, Semel 23) = korpus P259 (SCHIMIG h60, SHMIG) + s31 Šimič Gruble 29 — TRETJI Šimič/Šmig v seriji; matrika in ceneni cenz se vse močneje stikata",
+    "★ Lomig × Lomig (št. 15, 18 × 20) — druga poroka z istim priimkom obeh stranki po s32 Mur × Mur; Lomig = s30 Gradac 22 drugič",
+    "★ Zinkofče?/Zarkofče? = isto naselje (s32 Zarkofče? 7 + s33 2, 18, 14, 6) — konsolidacija; Kokotschitsch oboje",
+    "★ Krugl?/Kugel? drugič (s28 Dobrau? 32; s33 Dobran? 18) — Dobrau?/Dobran? konsolidacija [~]",
+    "★ Rosman? drugič (s30 Rosmann?); Tomi? četrtič (s32 ×3 + s33); Mur drugič (s32 + s33, MOREBITNO DRUG Nicolaus Mur)",
+    "nova naselja: Lešnar? (kot naselje; s31 kot priimek), Dobran? [= Dobrau? ~], Otok?, Čiol? [~], Pristaja? [~]; Primošt?/Primojost? nadaljuje z 9, 18",
+    "desni stolpec: ★ DVA DUHOVNIKA — »Jos. Malézh?« (št. 13–16, 18–19, 21) in »Georg Kroghovig?« (št. 17, 20, 22) — X-OPEN (kurata/koadjutor?); razglasi (Urkunden) ~oktober–december 1842 za februarjske poroke"
+  ],
+  "X_OPEN_s33": [
+    "★★ Mur × Mur (s32) + Lomig × Lomig (s33) + Mur drugič (s33, MOREBITNO DRUG Nicolaus Mur) — vzorec ponavljajočih se imen po porokah; preveriti desni stolpec (Eltern)",
+    "★ nevesta 16 let (št. 14) — najmlajša v seriji; zakonska starost? (16 = polnoletnost? [~])",
+    "★ dva duhovnika (Jos. Malézh? / Georg Kroghovig?) — X-OPEN",
+    "★ Dobrau? (s27/s28/s30/s31) = Dobran? (s33)? — konsolidacija [~]",
+    "★ Lešnar?: priimek (s31) + naselje (s33) — possibly isto ime; preveriti",
+    "Zinkofče?/Zarkofče? = isto naselje — potrjeno (Kokotschitsch)",
+    "★ vrstni red datumov NI kronološki (23. 2. pred 22. 2.) — potrjuje s30-X-OPEN (vpis po registraciji, ne po datumu)",
+    "folio-premik: 61/62? — nadaljuje"
+  ],
+  "SHTETEVJE": "10 vrstic (februar–avgust 1843); skupaj s pilotom, s25–s32: 88/120 vrstic serije P267",
+  "SKLEP": "recept potrjen devetič. Nadaljevanje: s34–s37 (4 skeni, ~30 vrstic do konca)."
+}
