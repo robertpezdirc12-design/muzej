@@ -66,6 +66,21 @@ URL vzorec zvezka: `https://data.matricula-online.eu/sl/slovenia/ljubljana/podze
 detajlni »do 1947« za 01730 je kvirkus vira (zvezek se konča 1847; 1947 je naslov
 fonda na Matricula) — v korpusu je pravilno 1829–1847.
 
+## Popravek citatov `matice-podzemelj` (2. 12., PR #29)
+
+Vseh 6 postaj življenja `matice-podzemelj` je navajalo **isto** knjigo — mrliško
+01733 (1728–1803, »Nemški viteški red«) — in URL `/en/slovenia/ljubljana/` (državni
+landing, ne zbirka). Citati razpršeni na pravilne vire po registeru zgoraj:
+
+| Postaja | Nov vir | Signatura/URL |
+|---|---|---|
+| [1669] »prvi vpisi« | **poročna knjiga 04795** (1669–1679, najstarejša) | `…/sl/…/podzemelj/04795/` |
+| [1728] »vzporedni mrliški zvezek viteškega reda« | mrliška **01733** (1728–1803) — edina pravilna | `…/sl/…/podzemelj/01733/` |
+| [1669 → 1947], [1947], [digitalizacija], [danes] | **zbirka** (fond 22 knjig 1669–1947) | `…/sl/…/podzemelj/` |
+
+Vsi URL-ji usklajeni na `/sl/` (po vzorcu, ki ga potrjuje fetch zgoraj). Vsebina
+opisov ni spremenjena — popravljeni samo `sourceName`/`sourceUrl`.
+
 ## Popravki tabele v `research/griblje-web-viri-2026.md` §1
 
 Tabela v kuriranem dokumentu je **delno rekonstruirana iz spletnih zadetkov** (kako
