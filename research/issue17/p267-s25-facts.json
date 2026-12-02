@@ -1,0 +1,37 @@
+{
+  "faza": "P267-nadaljevanje-1",
+  "opseg": "s25 (od 15 skenov P267) — prvi nenilotski prirastek po pilotu (s23+s24)",
+  "metoda": "AGENT-VIZIJA (Read-tool na obstoječih cropih p267-work/: s25.jpg celotni sken + L_r1..L_r8 + dates_top; brez VLM klicev)",
+  "datum": "2026-12-02",
+  "vir": "Matricula Online 01738, Podzemelj, Poročna knjiga 1828–1873; sken s25 (leva stran = Träutigham/Brautigham + desna = Eltern/Beystände)",
+  "folio": "margini celotnega skena beremo kot 46/47 [~]; pilotska formula Pag=2*sken−3 bi dala 47/48 — SPOR ZAPISAN (X-OPEN-folio)",
+  "naslednje_stevilo_leto": "vrstice v levem marginu: 4–11 → VPISI 1840, št. 4–11 (nadaljevanje s24, ki se konča s št. 3 = 12. 2. 1840)",
+  "množicni_dni": "3 poroke na 19. 2. 1840 (št. 8, 9, 10) + 2 na 12. 2. 1840 (št. 3 s24 +št. 4) — vzorec množičnih dni iz P266 se nadaljuje",
+
+  "VPISI_s25": [
+    { "st": 4, "datum": "12. februar 1840", "kraja": "[~] Gradac?/Grible? 18 × [~] Gradac?/Grible? 5", "zenin": "Martin Mikeligh? Anpfland? (s. Georg Mikeligh iz Gribelj × Anna Pezdigh? Sunnwin — desna stran)", "nevesta": "Anna Selony geb. Strbl?/Strzl? [~] [iz Gribelj?] (s. Joseph Strigl? iz Gribelj × Maria Kunnt?)", "opomba": "NASLOBJE NEGOTOVO [~]: 1:1 crti pokažeta »Gradac?« (6 glyphov), pilotska beseda za Griblje je »Grible/Grüblen«; hišni št. 18 × 5 sta BERLJIVA" },
+    { "st": 5, "datum": "14. februar 1840", "kraja": "Grible 47 × Dragoffe? [~] 3", "griblje": { "hisaZ": "47", "hisaM": "3 [~ naselje Dragoffe?]" }, "zenin": "Peter Klebuchar?/Klebucar? iz Gribelj (26 let; s. Marius Klebuchar iz Gribelj × Catharina?)", "nevesta": "Catharina Dragoffe? iz Gribelj (16 let; s. Mathias Dreghl? iz Gribelj × Kath. Drežigh?)" },
+    { "st": 6, "datum": "16. februar 1840", "kraja": "Krajing 28 × Krajing 40", "zenin": "Michael Dorfferigh?/Dorff(er)igh? Mühlner (30 let; s. Nicolaus Dorfferigh iz Gribelj × Kath. Gragerigh? Sunnwin)", "nevesta": "Anna Frombigh? [~ Königh?] iz Gribelj (20 let; s. Nicolaus Hambrigh? iz Gribelj × Anna? Klepigh?)" },
+    { "st": 7, "datum": "18. februar 1840", "kraja": "Podbrd 11 × Podbrd 28", "zenin": "Stanislav Kral iz Gribelj (31 let; s. Georg Kral iz Gribelj × Catharina Klepovigh? Sunnwin)", "nevesta": "Katharina Ritmanigh?/Ritmajrigh? Mengdi? aus Dragofi? Stuni? Adelshtal? gräning? [~] (38 let; s. Johann Kral × Peter Stanzlmigh?)" },
+    { "st": 8, "datum": "19. februar 1840", "kraja": "Ferbikje? [~] 1 × Ferbikje? [~] 21", "zenin": "Georg Stabler? iz Gribelj? Dsja? [~] (26 let; s. Peter Stabler iz Gribelj × Anna Stibl? Sunnwin)", "nevesta": "Anna Stabler? iz Gribelj? Le plum? [~] (30 let; s. Johann Stabler iz Gribelj × Maria? Orth? Sunnwin)" },
+    { "st": 9, "datum": "19. februar 1840", "kraja": "Koprivje? [~] 21 × Podbrd 11", "zenin": "Johann Stabler iz Gribelj (28 let; s. Johann Stabler iz Gribelj × Maria Orth? Sunnwin)", "nevesta": "Anna Kral iz Gribelj (22 let; s. Stanislav Kral iz Gribelj × Anna? Klepovigh? Sunnwin)" },
+    { "st": 10, "datum": "19. februar 1840", "kraja": "Dorft? [~] 21 × Koprivje? [~] 3", "zenin": "Mathias Klopevy? [~ Koprivy?] iz Gribelj Dsja? [~] (21 let; s. Stanislav Koprivy? iz Gribelj × Catharina Drežigh? Sunnwin)", "nevesta": "Barbara vom? Hofe iz Gribelj Le plum? [~] (22 let; s. Peter Tomig? iz Gribelj × Maria Malovich? Sunnwin)" },
+    { "st": 11, "datum": "26. februar 1840", "kraja": "Draigh? 9 in Softmar? [~] × Ferbikje? [~] 9", "zenin": "Marius Stuvigh?/Straugh? knež? Anpfland? Dsja? [~] (30 let; s. Georg Stuvigh? Anpfland × Maria Agnijz? Starchnigh? iz Gribelj)", "nevesta": "Maria Starznigh?/Starhnigh? iz Gribelj Le plum? [~] (17 let; s. Maria Stabler × Nicolaus Stampuchar? Mathias Migl?)" }
+  ],
+
+  "GRIBLJE_NOVO_s25": [
+    "hišne št. s25 (berljivo): 18 [~naselje], 5 [~naselje], 47 (Grible), 3 (Dragoffe?), 28+40 (Krajing), 11+28 (Podbrd), 1+21 (Ferbikje?), 21 (Koprivje?), 3 (Koprivje?), 21 (Dorft?), 9+9 (Draigh?/Ferbikje?)",
+    "»iz Gribelj« pri naslovih Krajing, Podbrd, Ferbikje?, Koprivje?, Dorft?, Dragoffe?, Draigh? → ta naselja so BRANJA kot deleži Gribelj (skladno z A4: zaselki) — X-OPEN: urediti po katalogu/PT",
+    "Nova imena rodbin (za houses.ts/onomastiko): Mikeligh?, Klebuchar?, Dorfferigh?, Frombigh?, Kral, Ritmanigh?, Stabler, Klopevy?, Stuvigh?, Starznigh?, Dragoffe?, Dreghl?, Tomig?, Stampuchar?",
+    "Ponavljajoče se rodbine s pilotom: Kral (št. 7/9), Stabler (št. 8/9), Koprivy? (št. 10), Dragoffe? ~ Dragoši (pilot s23 št. 14)"
+  ],
+
+  "FRAGMETI_X_OPEN": [
+    "»Dsja« in »Le plum« za »iz Gribelj« — ponavljata se (št. 8, 10, 11): negotova oklepna priimka/statusa; MOŽNO: krajevna priimka ali skrajšave pisarja — REŠITI pri širših cropih s26/s27",
+    "»Gradac?« (št. 4): 1:1 crti ne ločijo reliably Gradac od Grible; Gradac je poštno naselje Gribelj (šola: Griblje 38, 8332 Gradac) → možno, da knjiga za nekatere hiše uporablja »Gradac« — PREVERITI pri s26+",
+    "folio 46/47 (margini) vs 47/48 (formula) — X-OPEN-folio"
+  ],
+
+  "SHTETEVJE": "8 vrstic (št. 4–11), vsi februar 1840; skupaj s pilotom: 25 vrstic (s23: 9, s24: 8, s25: 8) od ~120 v seriji P267",
+  "SKLEP": "s25 bere 1:1 brez VLM; recept pilotu se POTRJUJE (celotni sken za strukturo + L-crops za imena/št. + dates strip za datume). Nadaljevanje: s26–s37 po istem receptu; ločen pilot na houses.ts ostaja korak (b)."
+}
