@@ -19,7 +19,7 @@
 |---|---|---|---|
 | 01 | `01-matricula-podzemelj-22-knjig.md` | Matricula Online — župnija Podzemelj | ✅ POBRANO (register 22 knjig, 1:1 preverjen) |
 | 02 | `02-sem-griblje-zbirka-fotografij.md` | SEM — lokacija Griblje + 5 predmetov | ✅ POBRANO (metapodatki vseh 5) |
-| 03 | `03-zupanic-sopek-etnolog-1937-1939-izvlecki.md` | Etnolog 10/11 (K. Zupanič): Šopek poljskih cvetlic | ✅ POBRANO (vseh 7 delov PDF, izvlečki) |
+| 03 | `03-zupanic-sopek-etnolog-1937-1939-izvlecki.md` | Etnolog 10/11 (K. Zupanič): Šopek poljskih cvetlic | ✅ POBRANO + **INTEGRIRANO (PR #33)**: rodovinski lists, footnotes, Hajde/Dragoš, Brinci/Brinj |
 | 04 | `04-zupanic-150-let-belokranjski-muzej.md` | Belokranjski muzej — dr. Niko Županič 150 let | ✅ POBRANO (biografija + rokopisa 2026) |
 | 05 | `05-zupanic-bibliografija-poiaskanje.md` | COBISS/WorldCat/FE-UNI — Županičevi viri | ✅ POBRANO (iskanje; globoka bibliografija odprta) |
 | 06 | `06-rnpd-esd-griblje.md` | JavniPodatki.si (RNPD zrcalo) — EŠD 10094 + cerkev 2122 | ✅ POBRANO (opisa celoti) |

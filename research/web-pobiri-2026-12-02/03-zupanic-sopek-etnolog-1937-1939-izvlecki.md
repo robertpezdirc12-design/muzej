@@ -219,3 +219,16 @@
 - **Sv. Vida rosa (št. 2)** ↔ praznik sv. Vida 21. junij (MVG zapis »letnica 1526«).
 - **110 domov (1894)** ↔ demografski nizi v korpusu (1468 → 334 (2020) → 329 (2026)).
 - **1524 »niti en plug«** ↔ turški vpadi (15.–16. stol.) v vojni kategoriji zapisa MVG.
+
+### Integrirano 2. 12. 2026 (PR #33)
+
+- **`katarina-zupanic`** + 2 postaji [1937/1939] (raziskava, PDF SEM):
+  ① rodovinska lists »prišverkov« (Šimec←Udbina, Pezdirc←Lopar, Starešinič←Švarča,
+  Brinci←Brinj, Krbavci←Krbava, Mušići←Gomirje, Srbelj←Mala Paka);
+  ② urednikove footnotes (Pozděrc/Pozderac←Una; »Jakovi«←Jakovcič; »berdəm«←»Wer da?«).
+- **`nikolaj-dragos`** + postaja [1937/1939]: opomba ob pesmi št. 5 — »Hajde« =
+  prišverek stare rodbine Dragoš ← spomin na protestantizem; vez na Hajdeč grunt.
+- **`franc-brinc`** + postaja [1937/1939]: Brinci ← Brinj v Liki (rodovina
+  protagonista).
+- Ostale povezave iz §7 (hišne št. 42/73, Krasinec h18, rosa/Vidovdan, 110 domov,
+  1524) so bile že integrirane v predhodnih krogih — glej komentar na issue #22.

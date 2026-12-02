@@ -3338,6 +3338,14 @@
         "sourceName": "Wikimedia Commons: Pogled na Kolpo in Adlešiče (Fran Vesel, 1920)"
       },
       {
+        "year": "1937/1939",
+        "stage": "raziskava",
+        "description": "Objava Šopka Katarine Zupanič (Etnolog 10/11) vsebuje urednikovo opombo ob pesmi št. 5 »Hajde veli …«: »Hajde« je domače ime (prišverek) stare gribeljske rodbine Dragoš — spomin na to, da se je rodbina dolgo držala protestantizma, kar je ostalo narodu v spominu do danes. Priimek tako veže imeno domačije Hajdeč grunt, kjer se je Nikolaj rodil, na staro dragoško prišverko — nit v protestantsko zgodovino Bele krajine (pridigarji 2. pol. 16. stoletja).",
+        "evidence": "dokumentirano",
+        "sourceName": "Etnolog 10/11 (1937/1939): Šopek poljskih cvetlic iz Gribelj v Beli krajini — uvod in omembe (PDF, Slovenski etnografski muzej)",
+        "sourceUrl": "https://www.etno-muzej.si/files/etnolog/pdf/etnolog_10_11_1937_1939_sopek.pdf"
+      },
+      {
         "year": "1941–1945",
         "stage": "pričevanje",
         "description": "Vojni ujetnik: kmetijska dela v Sudetih in Zgornji Avstriji; po vojni služba v Ljudski milici.",
@@ -4096,6 +4104,14 @@
         "sourceUrl": "https://moja-dolenjska.si/velika-pridobitev-za-pgd-griblje/"
       },
       {
+        "year": "1937/1939",
+        "stage": "raziskava",
+        "description": "Uredniški uvod Šopka poljskih cvetlic (Etnolog 10/11) med stare gribeljske rodbine s »prišverki«, ki povedo izvor, našteje tudi Brince: iz Brinja v Liki. Vas je tej rodbini med drugim dala pravnika, univerzitetnega profesorja in največjega dobrotnika Gribelj — dr. Frana Brinca.",
+        "evidence": "dokumentirano",
+        "sourceName": "Etnolog 10/11 (1937/1939): Šopek poljskih cvetlic iz Gribelj v Beli krajini — uvod in omembe (PDF, Slovenski etnografski muzej)",
+        "sourceUrl": "https://www.etno-muzej.si/files/etnolog/pdf/etnolog_10_11_1937_1939_sopek.pdf"
+      },
+      {
         "year": "1941–1945",
         "stage": "pričevanje",
         "description": "Otroštvo v vojni — v njegovih spominih: »Ko sem obiskoval prvi razred, so šolsko poslopje zasedli Italijani, zato so pouk preselili v gasilski dom. Pouk je potekal v slovenščini. Kot otrok sem vsak dan hodil mimo oboroženih stražarjev in sem se jim moral tudi prikloniti.« Po vojni je šolanje nadaljeval v desetkilometrnem Črnomlju — gimnazija in internat; peš ob koncih tedna, »takrat smo bili pogosto lačni«.",
@@ -4258,6 +4274,22 @@
         "evidence": "dokumentirano",
         "sourceUrl": "https://www.slovenska-biografija.si/oseba/sbi915246/",
         "sourceName": "Slovenska biografija — Zupanič Niko (SBL, avtor Vilko Novak)"
+      },
+      {
+        "year": "1937/1939",
+        "stage": "raziskava",
+        "description": "Uredniški uvod Šopka naštene stare »prišverke« (domača imena) hiš in rodbin v Gribljah in Krasincu — imena, ki povedo, odkod so prišle: Šimec (Judbinjak) iz Udbine, Pezdirc (Loparec) iz Loparja v Primorju, Starešinič (Švarščan) iz Švarče pri Karlovcu, Brinci iz Brinja v Liki, Krbavci iz Krbave, Mušići (Gomirec) iz Gomirja pod Podzemljem; nasproti reke rodbina Srbelj iz Male Pake (Srbélji). Na seznamu je tudi očetova rodbina Katarine — Pezdirci iz hišne št. 42.",
+        "evidence": "dokumentirano",
+        "sourceName": "Etnolog 10/11 (1937/1939): Šopek poljskih cvetlic iz Gribelj v Beli krajini — uvod in omembe (PDF, Slovenski etnografski muzej)",
+        "sourceUrl": "https://www.etno-muzej.si/files/etnolog/pdf/etnolog_10_11_1937_1939_sopek.pdf"
+      },
+      {
+        "year": "1937/1939",
+        "stage": "raziskava",
+        "description": "Urednikove onomastične opombe k Šopku: ime Pezdirc Belokranjci izgovarjajo Pozděrc, bližnji Hrvati pa Pozderac — kar spominja na stare muslimanske Pozderce v porečju Une v Bihaću; pridevek »Jakovi« nosi rodbina Jakovcič iz Gornjih Gribelj (pesem št. 53); beseda »berdəm« pa je najbrž od nemškega vojnega klica »Wer da?« — po vojakih jo nosijo v Belokrajno (pregovor št. 145).",
+        "evidence": "dokumentirano",
+        "sourceName": "Etnolog 10/11 (1937/1939): Šopek poljskih cvetlic iz Gribelj v Beli krajini — uvod in omembe (PDF, Slovenski etnografski muzej)",
+        "sourceUrl": "https://www.etno-muzej.si/files/etnolog/pdf/etnolog_10_11_1937_1939_sopek.pdf"
       },
       {
         "year": "danes",
