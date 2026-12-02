@@ -1546,9 +1546,9 @@ export const PREDHODNIK_263_KRAJI = {
 export const PREDHODNIK_264_KORPUS = {
   noviBloki: 3,
   vpisi: 6,
-  vitalsTotal: 2088,
-  byBook01738: 76,
-  hise01738: 48,
+  vitalsTotal: 2105,
+  byBook01738: 93,
+  hise01738: 56,
   dvigi: {
     h67: "1861 → 1838 (23 let — PRVI-01738-blok!-knjige-3→4!)",
     h64: "1857 → 1838 (19 let — PRVI-01738-blok!-knjige-5→6-=-ŠEST-KNJIŽNI-KLUB-42→43!)",
@@ -1556,7 +1556,7 @@ export const PREDHODNIK_264_KORPUS = {
   brezDviga: {
     h24: "+1 (m2-1838-ženin-Marcus-DRNIG!-firstYear-1833-P259-ostaja!-span-1833–1920-=-87!)",
   },
-  sestKnjizniKlub: 43,
+  sestKnjizniKlub: 45,
   petKnjiznih: 25,
   leta: "1828–1838 + 1873 (11 let notranjosti!-12-koledarskih!)",
 } as const;
@@ -1591,9 +1591,9 @@ export const PREDHODNIK_264_NITI = {
 export const PREDHODNIK_265_KORPUS = {
   noviBloki: 9,
   vpisi: 9,
-  vitalsTotal: 2097,
-  byBook01738: 85,
-  hise01738: 53,
+  vitalsTotal: 2105,
+  byBook01738: 93,
+  hise01738: 56,
   dvigi: {
     h40: "1867 → 1839 (28 let — PRVI-01738-blok!-knjige-5→6-=-ŠEST-KNJIŽNI-KLUB-43→44!) — NAJVEČJI-posamični-dvig-po-P259-h51-33!",
     h52: "1857 → 1839 (18 let — PRVI-01738-blok!-knjige-4→5!) — fiveBook-25-ostaja (h40-−1-+-h52-+1 = neto-0!)",
@@ -1605,7 +1605,7 @@ export const PREDHODNIK_265_KORPUS = {
     h27: "+1 (št.-6-ženin-Johann-[~Malefzhig]) — 2.-01738-blok (1831 + 1839) — firstYear-1831-ostaja!",
     h39: "+1 (št.-5-nevesta-Barbara-[~Schimig]) — 2.-01738-blok (1836 + 1839) — firstYear-1836-ostaja!",
   },
-  sestKnjizniKlub: 44,
+  sestKnjizniKlub: 45,
   petKnjiznih: 25,
   leta: "1828–1839 + 1873 (12 let notranjosti!-13-koledarskih!) — P264-1838-+-P265-1839 = prvi-1839-v-notranjosti!-",
 } as const;
@@ -1614,9 +1614,9 @@ export const PREDHODNIK_265_KORPUS = {
 export const PREDHODNIK_266_KORPUS = {
   noviBloki: 3,
   vpisi: 9,
-  vitalsTotal: 2100,
-  byBook01738: 88,
-  hise01738: 54,
+  vitalsTotal: 2105,
+  byBook01738: 93,
+  hise01738: 56,
   dvigi: {
     h55: "1860 → 1839 (21 let — PRVI-01738-blok!-knjige-4→5!-span-64→85!) — h55-je-bil-doslej-najpoznejša-hiša (1860–1924),-zdaj-sega-v-prvo-poročno-knjigo!",
   },
@@ -1624,8 +1624,8 @@ export const PREDHODNIK_266_KORPUS = {
     h67: "×2 (št.-16-nevesta-Maria-15 + št.-19-ženin-Georg-28) — DRUGI-in-TRETJI-01738-blok (1838-P264 + 1839×2-P266);-firstYear-1838-ostaja,-knjige-4!-h67-DVAKRAT-V-ENEM-DNEVU!",
   },
   polniDvojni: ["h55×h67 (št. 16 — oba partnerja iz Gribelj!)"],
-  petKnjiznih: 26,
-  stiriknjiznih: 6,
+  petKnjiznih: 25,
+  stiriknjiznih: 8,
   leta: "1828–1839 + 1873 (12 let notranjosti!-13-koledarskih!) — P266-1839-=-drugi-1839-sken!",
 } as const;
 

@@ -22893,4 +22893,58 @@ export const HOUSE_VITALS: HouseVital[] = [
     whatEn: "marriage (May 22, 1922, entry 8 — MONDAY) — groom Janez ŠUŠTARIČ (a NEW SURNAME — the record-year wave of 16 new ones!), a smallholder, 31 [b. Dec 20, 1890 ✓], PRILOZJE 31 (the lead '3' → the ZOOM 31!) × bride Ana PEZDIRC, a smallholder's daughter, 16 (the 16-year-old #4 of the line!), b. Aug 27, 1905 ✓ [~ Aug 25], GRIBLJE 48 (★ the 2nd marriage evidence of h48 after the P148-№20!; the PEZDIRC network ×152!); parents: Jurij Šuštarič × Ana née JAKOFČIČ (the network ×151!) + Jurij PEZDIRC × Katarina née Pezdirc? [~ — INTRA-PARENTS!]; witnesses Miko BERKOVEC (cf. the №4+№5 Berkovec-TRIO!) + Matija Šuštarič; ★★ 5 DOCUMENTS (the 2nd best-documented entry of the line after №12/1919!): the [kinship?] certificate of the diocesan ordinariate no. 494 · the deanery office Šuhor? [~] no. 109 · the district captain Trnovec? [~] no. 5238 · the police directorate no. 18338 · a WRITTEN CONSENT of the father of the underage bride; priest R. Remigi Jereb",
     status: "DOCUMENTED",
   },
+  // ——— P267: poročna 01738 (Podzemelj 1828–1873) — VZORČNI PREPIS 5 HIŠ (issue #18):
+  // hiše 75, 29, 52, 21, 63 — agent-vizija (Read tool, brez VLM); facts: research/issue17/p267-s29/s30/s31/s34-facts.json
+  // + p267-pilot-facts.json; hišne št. so PREBIVALiške, ne edinstvene (s35–s37 potrjeno); folii iz margin (serija X-OPEN);
+  // poročna = predhodnica 04455 (P253); števila se razlikujejo od PT (opozorilo issue #18) ———
+  {
+    houseNo: "75",
+    bookSignature: "01738",
+    year: 1843,
+    scan: 34,
+    page: 63,
+    whatSi: "poroka (22. 11. 1843, serijska vrstica 1) — ženin Johann Jakopsigh? [~] ½ Griblani (38) × nevesta Anna Dregsih? [~] ½ Griblani? Le plum? (25); GRUBLE 6 × GRUBLE 75; ★ Gruble 75 = TRETJA najvišja hišna v seriji (po 74 iz s26 in 63 iz s29); ★ Jakopsigh? = rodbina Jakop[s]igh? iz s29 drugič; vir: 01738, sken s34 (folio 63/64), agent-vizija (brez VLM); p267-s34-facts.json",
+    whatEn: "marriage (Nov 22, 1843, series entry 1) — groom Johann Jakopsigh? [~] ½ Griblani (38) × bride Anna Dregsih? [~] ½ Griblani? Le plum? (25); GRUBLE 6 × GRUBLE 75; ★ Gruble 75 = the third-highest house number in the series (after 74 in s26 and 63 in s29); ★ Jakopsigh? = the Jakop[s]igh? family from s29 for the second time; source: 01738, scan s34 (folio 63/64), agent vision (no VLM); p267-s34-facts.json",
+    status: "DOCUMENTED",
+  },
+  {
+    houseNo: "29",
+    bookSignature: "01738",
+    year: 1842,
+    scan: 31,
+    page: 57,
+    whatSi: "poroka (3. 8. 1842, serijska vrstica 8) — ženin ★ Peter ŠIMIČ iz Gribelj? (28) × nevesta Anna Mičič [~] iz Gribelj? Le plum? (25); GRUBLE 29 × SEMEL 26; ★★ ŠIMIČ/ŠIMIG = rodbina iz korpusa P259 (Georg SCHIMIG h60, Maria SHMIG, kandidata h56/h49) — matrika in ceneni cenz se stikata 1:1; vir: 01738, sken s31 (folio 57/58), agent-vizija (brez VLM); p267-s31-facts.json",
+    whatEn: "marriage (Aug 3, 1842, series entry 8) — groom ★ Peter ŠIMIČ of Gribelj? (28) × bride Anna Mičič [~] of Gribelj? Le plum? (25); GRUBLE 29 × SEMEL 26; ★★ ŠIMIČ/ŠIMIG = a family from the P259 census corpus (Georg SCHIMIG h60, Maria SHMIG, candidates h56/h49) — the register and the census meet 1:1; source: 01738, scan s31 (folio 57/58), agent vision (no VLM); p267-s31-facts.json",
+    status: "DOCUMENTED",
+  },
+  {
+    houseNo: "52",
+    bookSignature: "01738",
+    year: 1841,
+    scan: 30,
+    page: 55,
+    whatSi: "poroka (29. 6. 1841, serijska vrstica 24) — ženin Johann [Simon?] Dobing? iz Gribelj (25) × nevesta Anna Bebek? [~] iz Gribelj Le plum? (23); GRUBLE 52 × GRUBLE 21; ★ Gruble 52 drugič (s27 vrstica 4: Anna Pezdirc? h52; tu ženin h52 — X-OPEN 42 vs 52); ★ Gruble 21 = hiša iz pilota (s24: Strunig?/Poschen h1×h21) — kontinuiteta čez 2 leti; vir: 01738, sken s30 (folio 55/56), agent-vizija (brez VLM); p267-s30-facts.json",
+    whatEn: "marriage (Jun 29, 1841, series entry 24) — groom Johann [Simon?] Dobing? of Gribelj (25) × bride Anna Bebek? [~] of Gribelj Le plum? (23); GRUBLE 52 × GRUBLE 21; ★ Gruble 52 for the second time (s27 entry 4: Anna Pezdirc? h52; here the groom h52 — X-OPEN 42 vs 52); ★ Gruble 21 = the house from the pilot (s24: Strunig?/Poschen h1×h21) — continuity across two years; source: 01738, scan s30 (folio 55/56), agent vision (no VLM); p267-s30-facts.json",
+    status: "DOCUMENTED",
+  },
+  {
+    houseNo: "21",
+    bookSignature: "01738",
+    year: 1840,
+    scan: 24,
+    page: 45,
+    whatSi: "poroka (1.–2. 2. 1840, pilotni vrstici 1+2 — ZRCALNI PAR) — 1. 2.: Georg Strunig? [~] h. 1 Grüblen × Katharina Poschek [~] h. 21 Grüblen?; 2. 2.: Johann Poschen h. 21 Grüblen × Maria Strunig? [~] h. 1 Grüblen?; GRIBLJE 1 × GRIBLJE 21 (zrcalo 1×21 / 21×1); ★ zrcalni par = dve sestrski hiši, ki si izmenjata partnerja (cf. s29 Toraj? 3×13/13×3); ★ h21 se nadaljuje v s30 vrstica 24 (2 leti pozneje); vir: 01738, sken s24 (folio 45/46), agent-vizija (brez VLM); p267-pilot-facts.json",
+    whatEn: "marriage (Feb 1–2, 1840, pilot entries 1+2 — MIRROR PAIR) — Feb 1: Georg Strunig? [~] h. 1 Grüblen × Katharina Poschek [~] h. 21 Grüblen?; Feb 2: Johann Poschen h. 21 Grüblen × Maria Strunig? [~] h. 1 Grüblen?; GRIBLJE 1 × GRIBLJE 21 (mirror 1×21 / 21×1); ★ the mirror pair = two sister houses exchanging partners (cf. s29 Toraj? 3×13/13×3); ★ h21 continues in s30 entry 24 (two years later); source: 01738, scan s24 (folio 45/46), agent vision (no VLM); p267-pilot-facts.json",
+    status: "DOCUMENTED",
+  },
+  {
+    houseNo: "63",
+    bookSignature: "01738",
+    year: 1841,
+    scan: 29,
+    page: 53,
+    whatSi: "poroka (22. 2. 1841, serijska vrstica 17) — ženin Johann Sturigh? Krz? [full Gribelj?] Dsja? Wibling? (23) × nevesta Catharina Krz? [~] iz Gribelj? Le plum? (18); OBRAN? [~] 10 × GRUBLE 63; ★ Gruble 63 = DRUGA najvišja hišna takrat (po 74); ★ Krz? drugič (s28); vir: 01738, sken s29 (folio 53/54), agent-vizija (brez VLM); p267-s29-facts.json",
+    whatEn: "marriage (Feb 22, 1841, series entry 17) — groom Johann Sturigh? Krz? [full Gribelj?] Dsja? Wibling? (23) × bride Catharina Krz? [~] of Gribelj? Le plum? (18); OBRAN? [~] 10 × GRUBLE 63; ★ Gruble 63 = the second-highest house number at the time (after 74); ★ Krz? for the second time (s28); source: 01738, scan s29 (folio 53/54), agent vision (no VLM); p267-s29-facts.json",
+    status: "DOCUMENTED",
+  },
 ];
