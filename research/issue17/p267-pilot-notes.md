@@ -521,3 +521,12 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 - **Posledica (previdno):** »Prvn?l?« (hišne 2, 8, 9, 14, 20, 22, 23, 38) in »Prunfing?« (13, 17, 22, 26, 30) sta **verjetno isto naselje** (prekrivanje hišne 22 + isti skelet), a združitev v katalogu NI uporabljena — dokler naselja ne identificiramo, ostajata dve oznaki z zabeleženo verjetno istovetnostjo.
 - **Identifikacija naselja:** še vedno odprta. »Prunfing« je videti kot nemška (katastrska?) oblika; ujemanja z današnjim naseljem v tem passu ni potrjeno. Kandidatni vir za naslednjič: seznam nemških oblik v franciscejskem katastru za okraj Metlika (»Möttling«) — zunanji vir, v tem okolju nedostopen.
 - Status: Prunfing?/Prvn?l? = ena X-OPEN postavka odslej (»Prunf…?«), naselje neznano.
+
+## Nadaljevanje 46: rodbinski pass — Priložje hiši 28 in 30 (2. 12. 2026) — P285
+
+**Hiša 28 (5 pojav, 1845–1855):** s37 št. 7 ženin Johann Šte[g]ina? (25 let); s43 št. 2 ženin Jožef? Bizunj?/Bregunj? (28); s45 št. 1 ženin Jožef? P?r?har?/Pri?ger? (21); s57 št. 7 ženin Simon? Pf?r?…? (36); s59 št. 3 nevesta … Leonard? [~] (27).
+**Hiša 30 (4 pojave, 1845–1854):** s36 št. 21 ženin Marcus Kablevigh? (25); s46 št. 5 ženin Jožef? [~] (28); s56 št. 1 ženin Jožef? Pf?r?…? (21); s57 št. 8 nevesta (ženin Martin? Mlchk?, 30).
+
+- **Sklep:** priimki ob hišah 28 in 30 se **med pojavami ne ponavljajo** (≥4 različni priimki pri hiši 28) — iz poročnih knjig kontinuitete ENE rodbine na hiši **ni mogoče potrditi** (poroka pokaže en dogodek; hiša lahko menja rodbino ali pa se priimki berejo preveč negotovo [~]). Hiši 28/30 sta torej »v vseh treh delih« le kot številki, ne kot rodbini.
+- **Kaj bi kontinuiteto lahko pokazalo:** krstne/mrtve knjige iste župnije z vezavo hišna→rojstvo (v repoju ni za to župnijo/obdobje) — zunanja odvisnost, enako kot ZALAR?.
+- **Opazka za naprej:** priimek »Pf?r?…?« se ponavlja pri ženinih iz krajev Prunf…?/Prilosje (s53–s57, s60) — če se Pf?r? razreši, bo to močnejša rodbinska nit kot hišni številki; zabeleženo kot kandidat za naslednji onomastični pass.
