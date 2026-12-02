@@ -135,3 +135,14 @@
 - ★ Bradarich? = Bradaritsch? klan ČETRTIČ; Križan? = Krisban? klan drugič; Boršt? 18 = ista hišna št. kot s32; Otok konsolidira (4, 6, 23, 24); Pristaja? (10, 26, 30, 32).
 - Nova naselja: »Sturigr? Gass 10 Mottling« (Matingg konsolidacija!), »Breginia- vas« 12, »Srebrjane? Hramm?« 11, »Grabo.? glava« 24.
 - X-OPEN: letnica marginov 1–3 (November [1844?] + februar [1845?]); Starostnikh? ×3 isti dan; Križan? ×2; Štemarich? ×2; folio-premik (67/68?).
+
+## Nadaljevanje 13: s37 (ZAKLJUČNI SKEN) (2. 12. 2026) — facts v `p267-s37-facts.json`
+
+- **10 vrstic (junij–november 1845, margini 5–14)** → **SERIJA ZAKLJUČENA: pilot (s23+s24) + s25–s37 = 15 skenov, 125 vrstic** (ocena 120 presežena za 5); cropi serije končajo pri s37.
+- ★★ **Matingg/Mottling/Gass klaster:** »Unter-Zgaurs? Gass Matingg 14« + »Dožinus? Dorf Gass Matingg 23« + s36 »Sturigr? Gass 10 Mottling« + s30/s31/s32 »St. Matingg« — ENO krajinsko ime z okrnjenimi oblikami in elementom »Gass«.
+- ★★★ **TOMAŽIČ/TOMAŽINČIČ (št. 10) = SLOVENSKI PRIIMEK** v nemškem registerju (oče Matth. Tomažich?); desni stolpec št. 14: »Jurgij? Domanjns? Španovščičanom?« — onomastika mejnega pasu; register ima nemško opombo »poreslov.« [~].
+- ★★ **Gruble 60** (četrta najvišja: 75 > 63 > 60); **ženin 48 let — najstarejši moški v seriji**.
+- ★★ **Krafing? klaster = 10 hišnih števili** (2, 6, 7, 11, 13, 26, 36, 38, 40 + 20); Krafing? 11 ×2 isti dan; Pristaja? 28 ×2 isti dan; Otok 4 ×2 (s34); Gruble 35 ×2 (s31) — **hišne št. so prebivališke, ne edinstvene** (potrjeno).
+- ★ Zafajz? konsolidira (4, 9, 25, 29, 30, 41); Oberdo.? (19, 20, 21, 24, 25); Boršt? (2, 18, 28); **29. junij 1845 = 7 porok na isti dan** (druga gostota po 14. 2. 1844).
+- ★ novo naselje »Lisinc? Gass« [~] 13; nevesta 15 let (najmlajša); podpis »Jos. Malézh?« + Idem.
+- X-OPEN: Tomažič/Domanjns? berila; »Gass« element; leto zadnje vrstice (1845/1846?); starost 15; Gruble 60 vs 50?.

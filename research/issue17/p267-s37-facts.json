@@ -1,0 +1,113 @@
+{
+  "faza": "P267-nadaljevanje-13 (ZAKLJUČNI SKEN SERIJE)",
+  "opseg": "s37 — trinajsti prirastek po pilotu; SKUPAJ S SERIJO ZAKLJUČENO (pilot s23+s24 + s25–s37 = 15 skenov)",
+  "metoda": "AGENT-VIZIJA (Read-tool: s37.jpg celotni sken + L_r2..L_r7 1:1; brez VLM klicev)",
+  "datum": "2026-12-02",
+  "vir": "Matricula Online 01738, Podzemelj, Poročna knjiga 1828–1873; sken s37 (levo = Brautigham/Braut, desno = Eltern/Beystände/Urkunden)",
+  "leto": "1845 (margini 5–14): 16. junij + 29. junij (×7) + 23. november [~] + 15. junij [1845/1846? X-OPEN]",
+  "folio": "margini beremo 69/70 — ZADNJI sken serije (cropi končajo pri s37)",
+  "VPISI_s37": [
+    {
+      "st": 5,
+      "datum": "16. junij 1845",
+      "kraja": "Unter-Zgaurs? Gass Matingg [~] 14 × Primošt? [~] 2",
+      "zenin": "Martin Shutl? [~] ¼ Gribljo[š?] (24 let)",
+      "nevesta": "Anna [~]ja? [~] ½ Gribl. Le plum? (25 let)",
+      "opomba": "★★ Matingg z elementom »Gass« (Unter-Zgaurs? Gass Matingg) — konsolidacija s s36 »Sturigr? Gass 10 Mottling« in s30/s31/s32 »St. Matingg«"
+    },
+    {
+      "st": 6,
+      "datum": "29. junij 1845",
+      "kraja": "Pristaja? [~] 28 × Pristaja? [~] 25",
+      "zenin": "Math. Šte[g]ina? [~] ¼ Gribljo[š?] (23 let)",
+      "nevesta": "Catharina Nemanich? [~] ½ Gribljo[š?] (21 let)",
+      "opomba": "★ Pristaja? 28 + 25 (klaster: 10, 25, 26, 28, 30, 32)"
+    },
+    {
+      "st": 7,
+      "datum": "29. junij 1845",
+      "kraja": "Pristaja? [~] 28 × Krafing? [~] 2",
+      "zenin": "Johann Šte[g]ina? [~] ¼ Gribl. (25 let)",
+      "nevesta": "Catharina Bedir? [~] ½ Gribl. Le plum? (17 let)",
+      "opomba": "★★ Pristaja? 28 DRUGIČ ISTEGA DNE (št. 6 + 7); ★ Krafing? 2 nova hišna (klaster: 2, 6, 7, 11, 13, 26, 36, 38, 40 + 20)"
+    },
+    {
+      "st": 8,
+      "datum": "29. junij 1845",
+      "kraja": "Boršt? [~] 2 × Oberdo.? [~] 21",
+      "zenin": "Martin [~]jsich? [~] ½ Gribl. (20 let)",
+      "nevesta": "Catharina Mugel? [~] ½ Gribl. Le plum? (16 let)",
+      "opomba": "★ Boršt? 2 (s32: 18, 28; s36: 18); ★ Oberdo.? 21 (s35: 20, 24 — konsolidacija 19, 20, 21, 24, 25); ★ nevesta 16 let (drugič, po s33)"
+    },
+    {
+      "st": 9,
+      "datum": "29. junij 1845",
+      "kraja": "Krafing? [~] 11 × Gruble 35",
+      "zenin": "Joh. Bernard? [~] ¼ Gribljo[š?] (19 let)",
+      "nevesta": "Drot[h]ea Ćelk? [~] ½ Gribljo[š?] (19 let)",
+      "opomba": "★ Krafing? 11 (drugič isti dan, št. 10); ★ Gruble 35 drugič (s31 št. 8) — ista hišna št. ponovno"
+    },
+    {
+      "st": 10,
+      "datum": "29. junij 1845",
+      "kraja": "Gruble 60 × Krafing? [~] 11",
+      "zenin": "Jakob Tomažinčič? [Tomažič?] (48 let) [oče Matth. Tomažich?]",
+      "nevesta": "Catharina Kvernigh? [~] ½ Gribljo[š?] (26 let)",
+      "opomba": "★★★ TOMAŽIČ/TOMAŽINČIČ = SLOVENSKI PRIIMEK (register ima nemško opombo »poreslov.« [~]); ★★ Gruble 60 nova (četrta najvišja: 75 > 63 > 60); ★★ ženin 48 let — NAJSTAREJŠI MOŠKI v seriji; ★ Krafing? 11 drugič isti dan"
+    },
+    {
+      "st": 11,
+      "datum": "29. junij 1845",
+      "kraja": "Oberdo.? [~] 25 × Otok 4",
+      "zenin": "Martin Bat? [~] ½ Gribljo[š?] (19 let)",
+      "nevesta": "Maria Polzhirh? [~] ½ Gribljo[š?] (17 let)",
+      "opomba": "★ Otok 4 DRUGIČ (s34 št. 2) — ista hišna št. ponovno (prebivališka, ne edinstvena); ★ Oberdo.? 25"
+    },
+    {
+      "st": 12,
+      "datum": "29. junij 1845",
+      "kraja": "Dožinus? Dorf Gass Matingg [~] 23 × Oberdo.? [~] 19",
+      "zenin": "Martin Štraus? [Fera?] ¼ Gribl. Le plum? (22 let)",
+      "nevesta": "Anna Ber. defritsch? [~] ½ Gribljo[š?] (23 let)",
+      "opomba": "★★ Matingg z elementom »Gass« DRUGIČ (Dožinus? Dorf Gass Matingg 23) — klaster Matingg/Mottling/Gass: Unter-Zgaurs?, Dožinus?, Sturigr? + St. Matingg (s30–s32)"
+    },
+    {
+      "st": 13,
+      "datum": "23. november [1845?]",
+      "kraja": "Zafajz? [~] 30 × Zafajz? [~] 25",
+      "zenin": "Peter Lukovich? [~] ¼ Gribljo[š?] (26 let)",
+      "nevesta": "Marija No. [~] ½ Gribl. Le plum? (15 let)",
+      "opomba": "★ Zafajz? konsolidira: 4, 9, 25, 29, 30, 41; ★ nevesta 15 let (najmlajša po s33 16)"
+    },
+    {
+      "st": 14,
+      "datum": "15. junij [1845/1846? X-OPEN]",
+      "kraja": "[~] 18 × Lisinc? Gass [~] 13",
+      "zenin": "Jr. Jakob Zarnikov? [?] (46 let)",
+      "nevesta": "Katarina Strojfig? [?] ½ Gribljo[š?] (30 let)",
+      "opomba": "★★ SLOVENSKA IMENA Tudi Tukaj (desni stolpec: »Jurgij? Domanjns? Španovščičanom?«); ★ novo naselje »Lisinc? Gass« [~] 13 (element Gass!); ★ zadnja vrstica serije (cropi končajo pri s37)"
+    }
+  ],
+  "GRIBLJE_NOVO_s37": [
+    "hišne št. s37 (berljivo): 14 (Unter-Zgaurs? Gass Matingg), 2 (Primošt?), 28/25 (Pristaja?), 2 (Krafing?), 2 (Boršt?), 21/25/19 (Oberdo.?), 11 (Krafing?), 35 (Gruble), 60 (Gruble), 4 (Otok), 23 (Dožinus? Gass Matingg), 30/25 (Zafajz?), 18?/[~], 13 (Lisinc? Gass)",
+    "★★ Matingg/Mottling/Gass klaster: »Unter-Zgaurs? Gass Matingg 14« + »Dožinus? Dorf Gass Matingg 23« + s36 »Sturigr? Gass 10 Mottling« + s30/s31/s32 »St. Matingg« — ENO krajinsko ime z okrnjenimi oblikami in elementom »Gass« (dedelnik?)",
+    "★★★ TOMAŽIČ/TOMAŽINČIČ (št. 10) = SLOVENSKI PRIIMEK v nemškem registerju (oče Matth. Tomažich?); desni stolpec št. 14: »Jurgij? Domanjns? Španovščičanom?« — onomastika: mejni pas Nemet/Slovenec; register ima nemško opombo »poreslov.« [~]",
+    "★★ Gruble 60 (št. 10) — četrta najvišja hišna (75 > 63 > 60); ★★ ženin 48 let — najstarejši moški v seriji",
+    "★★ Krafing? klaster = 10 hišnih števili (2, 6, 7, 11, 13, 26, 36, 38, 40 + 20 Kranovig?); ★ Krafing? 11 drugič isti dan; ★ Pristaja? 28 drugič isti dan",
+    "★ Otok 4 drugič (s34) + Gruble 35 drugič (s31) — hišne št. so prebivališke, ne edinstvene (potrjeno)",
+    "★ Zafajz? konsolidira (4, 9, 25, 29, 30, 41); ★ Oberdo.? konsolidira (19, 20, 21, 24, 25); ★ Boršt? (2, 18, 28)",
+    "★ 29. junij 1845 = 7 porok na isti dan — DRUGA GOSTOTA po 14. 2. 1844 (8)",
+    "★ novo naselje »Lisinc? Gass« [~] 13 (element Gass — possibly ista dedelna okrnjenost kot Matingg/Gass)",
+    "desni stolpec: razglasi (Urkunden) za junij 1845 ≈ december 1844–februar 1845 (št. 10: »1845 Feb. 65?«;št. 12: »27. jan. 1845«); podpis »Jos. Malézh?« + Idem — en duhovnik"
+  ],
+  "X_OPEN_s37": [
+    "★★★ Tomažič/Domanjns?/Španovščičanom? — slovenski priimki; natančna berila (»poreslov.« opomba?) preveriti povečano",
+    "★ »Gass« element (Matingg/Gass, Lisinc? Gass) — dedelnik? naseljska okrnjenost? X-OPEN",
+    "★ zadnja vrstica (št. 14): leto 1845/1846? — X-OPEN",
+    "★ nevesta 15 let (št. 13) — najmlajša v seriji; zakonska starost v 1845? [~]",
+    "★ Pristaja? 28 ×2 isti dan; Krafing? 11 ×2 isti dan; Otok 4 ×2; Gruble 35 ×2 — prebivališka narava hišnih števili potrjena",
+    "★ Gruble 60 — preveriti v catalogu (ali 60 ali 50? — s35 je imel 50/51)"
+  ],
+  "SHTETEVJE": "10 vrstic (junij–november 1845); SKUPAJ S SERIJO: pilot (s23+s24) + s25–s37 = 15 skenov, 125 vrstic (ocena 120 presežena za 5) — SERIJA ZAKLJUČENA",
+  "SKLEP": "recept potrjen trinajstič; cropi serije končajo pri s37. Naslednja faza: houses.ts pilot (kandidati po ročni potrditvi imen) + X-OPEN katalog."
+}
