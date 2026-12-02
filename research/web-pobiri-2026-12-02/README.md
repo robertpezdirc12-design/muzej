@@ -28,6 +28,12 @@
 | 09 | `09-griblje-netlify-app-terciarno.md` | griblje.netlify.app (AI-generirana stran) | ⚠️ POBRANO, NIZKA ZANLJIVOST (lead-i, ne dokaz) |
 | 10 | `10-mestni-muzej-crnomelj.md` | Mestna muzejska zbirka Črnomelj | ✅ POBRANO (kontekst razstave) |
 | 11 | `11-ne-dosegljivi-in-odprti-viri.md` | — | 📋 SEZAM nedosegljivih/odprtih virov |
+| 12 | `12-osloka-ps-griblje-zgodovina.md` | OŠ Loka Črnomelj — ZGODOVINA šole (+ LDN) | ✅ POBRANO (**verifikacija lead-a 09/6**: 1889/90, Kambič, NOB, 66 učiteljev) |
+| 13 | `13-dolenjski-list-brinc-plosca-spomini.md` | Dolenjski list (Svet24) — Brinc: plošča + spomini | ✅ POBRANO (iskalni segment; neposredni citat o pouku v gasilskem domu) |
+
+> **Dopolnjen 2. 12. 2026 (isti dan):** datoteki 12 in 13 — sledita verifikaciji
+> lead-a »šolstvo 1889« (09/6) in so nastali ob integraciji lead-ov #22 v korpus
+> (PR #24/#25). Status lead-a 09/6 v datoteki 09 posodobljen.
 
 ## Ključni popravki (ugotovljeni ob pobiranju) — za fazo urejanja
 

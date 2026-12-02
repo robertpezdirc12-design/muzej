@@ -29,6 +29,11 @@
 6. **Šolstvo:** podružnična šola Griblje (del OŠ Loka Črnomelj) praznovala **2019
    130-letnico → začetki 1889**; uspehi učencev (2. mesto države iz razvedrilne
    matematike) — preveriti pri OŠ.
+   → **✅ VERIFIKACIJA 2. 12. 2026 (datoteka 12):** uradna stran OŠ Loka potrjuje —
+   gradnja ~1888, prvo šolsko leto **1889/90**, prvi učitelj **Peter Kambič** s
+   Krasinca (umrl v istem šolskem letu; pokopan na vaškem pokopališču = MVG-035);
+   130-letnica 2019 (LDN OŠ Loka). »2. mesto države« NI potrjeno → ostane vodilo.
+   Lead integriran v korpus (`vaska-sola`, oznaka dvignjena v »dokumentirano«).
 7. **Cerkev sv. Vida (potrjeno drugje — RNPD datoteka 06):** orientacija vzhod–zahod,
    enoladijska s poligonalnim prezbiterijem; neogotska streha zvonika konec 19. stol.;
    oltarna slika **Franc Blaznik (1829–1899), 1890** (slikar iz tradicije nazarencev);

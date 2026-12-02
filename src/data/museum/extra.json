@@ -2482,12 +2482,12 @@
         "sourceName": "Wikipedija (DE): Reichsvolksschulgesetz 1869 (obvezno šolstvo 6–14 v cesarstvu)"
       },
       {
-        "year": "1889",
+        "year": "1889/90",
         "stage": "nastanek",
-        "description": "Tercierne spletna najdba (griblje.netlify.app) navaja začetke podružnične šole leta 1889 — 2019 naj bi šola praznovala 130-letnico. Muzej vodilo zabeleži in čaka potrditev v šolskem gradivu ter arhivih Občine Črnomelj.",
-        "evidence": "v raziskovanju",
-        "sourceUrl": "https://griblje.netlify.app/zgodovina",
-        "sourceName": "griblje.netlify.app/zgodovina — terciarna (AI-generirana) stran: iskalno vodilo, ne dokaz"
+        "description": "Gradnja šolskega poslopja se je začela približno leta 1888; šolska kronika poroča o prvem šolskem letu 1889/90 in prvem učitelju Petru Kambiču s Krasinca — v tistem letu je zbolel in umrl, pokopan je na vaškem pokopališču (zapis MVG-035). Sprva je imela šola le eno učilnico in stanovanje za učitelja; zunanjo podobo je ohranila do danes.",
+        "evidence": "dokumentirano",
+        "sourceUrl": "https://osloka.splet.arnes.si/podruznica-griblje/",
+        "sourceName": "OŠ Loka Črnomelj — Podružnica Griblje: ZGODOVINA ŠOLE (uradna stran šole; Pobrano 2. 12. 2026)"
       },
       {
         "year": "1870 → 1914",
@@ -2496,6 +2496,14 @@
         "evidence": "dokumentirano",
         "sourceUrl": "http://osloka.splet.arnes.si/podruznica-griblje-naslovna/",
         "sourceName": "OŠ Loka Črnomelj — Podružnica Griblje: 21 učencev v dveh kombiniranih oddelkih (šolsko leto 2023/2024)"
+      },
+      {
+        "year": "NOB 1941 → 1945",
+        "stage": "pričevanje",
+        "description": "Po šolski kroniki: med NOB so italijanski vojaki zasedli šolsko poslopje — pouk je potekal v gasilnem domu. Po vojni se je število učencev povečalo, zato so pouk izvajali tudi v hiši družine Brinc (na danšnjem Bifeju Pezdirc).",
+        "evidence": "dokumentirano",
+        "sourceUrl": "https://osloka.splet.arnes.si/podruznica-griblje/",
+        "sourceName": "OŠ Loka Črnomelj — Podružnica Griblje: ZGODOVINA ŠOLE (uradna stran šole; Pobrano 2. 12. 2026)"
       },
       {
         "year": "8. april 1942",
@@ -2514,12 +2522,44 @@
         "sourceName": "RTV Slovenija — Razglednice preteklosti: 106-letni Niko (1. 12. 2013) — gradnja šole, učitelji Kambič, Kalan, Šušteršič in Uršičeva"
       },
       {
+        "year": "1959 → 1989",
+        "stage": "življenje",
+        "description": "Leta 1959 so v bližini šole zgradili manjšo stavbo z eno učilnico; od šolskega leta 1963/64 je šola podružnica OŠ Mirana Jarca Črnomelj (nižji razredi, dva kombinirana oddelka). Ob prenovi notranjosti 1977/78 so pouk potekali v mali šoli. Ob stoti obletnici delovanja leta 1989 so poslopje prebelili in s pomočjo vaščanov prenovili omet ter okna — od istega leta je šola podružnica OŠ Loka Črnomelj; v stotih letih je na njej poučevalo 66 učiteljev.",
+        "evidence": "dokumentirano",
+        "sourceUrl": "https://osloka.splet.arnes.si/podruznica-griblje/",
+        "sourceName": "OŠ Loka Črnomelj — Podružnica Griblje: ZGODOVINA ŠOLE (uradna stran šole; Pobrano 2. 12. 2026)"
+      },
+      {
+        "year": "2003 → 2009",
+        "stage": "življenje",
+        "description": "Največja kriza obstoja je prizadela šolo v šolskem letu 2003/2004: ostala je samo učiteljica Branka Weiss in trojna kombinacija učencev od 1. do 3. razreda — toda želja krajanov je bila, da šola obstane v vsakem primeru. Septembra 2009 so praznovali 120 let šole v Gribljah.",
+        "evidence": "dokumentirano",
+        "sourceUrl": "https://osloka.splet.arnes.si/podruznica-griblje/",
+        "sourceName": "OŠ Loka Črnomelj — Podružnica Griblje: ZGODOVINA ŠOLE (uradna stran šole; Pobrano 2. 12. 2026)"
+      },
+      {
+        "year": "2019",
+        "stage": "pričevanje",
+        "description": "Ob 130-letnici delovanja so se nekdanji učenci, učitelji in vaščani zbrali na kulturni slovesnosti, ki so jo pripravili skupaj s KS Griblje.",
+        "evidence": "dokumentirano",
+        "sourceUrl": "https://www.os-loka-crnomelj.si/files/2021/10/Priloga2_LDN-O%C5%A0-LOKA-2021-22.pdf",
+        "sourceName": "OŠ Loka Črnomelj: Letno delovni načrt 2021/22, Priloga 2 — Podružnična šola Griblje (uraden dokument)"
+      },
+      {
         "year": "po 1945 → danes",
         "stage": "danes",
         "description": "Otroci ob Kolpi hodijo v krajske šole; kdaj je utihnila vaška šola v Gribljah sama — razredne fotografije, imena učiteljev in učne knjige še čakajo, da jih kdo prinese v muzej.",
         "evidence": "v raziskovanju",
         "sourceUrl": null,
         "sourceName": null
+      },
+      {
+        "year": "2025/26",
+        "stage": "danes",
+        "description": "Šolsko leto 2025/26: podružnično šolo obiskuje 17 učencev v dveh kombiniranih oddelkih (1.–3. in 4.–5. razred); vodja šole je Marjetka Žunič. Jutranji vrtiljak 6.30–8.15, razširjeni program do 15.35 (ekovrt, bralne značke, folklorne urice, pevski zbor …).",
+        "evidence": "dokumentirano",
+        "sourceUrl": "https://osloka.splet.arnes.si/podruznica-griblje/",
+        "sourceName": "OŠ Loka Črnomelj — Podružnica Griblje: ZGODOVINA ŠOLE (uradna stran šole; Pobrano 2. 12. 2026)"
       }
     ],
     "claims": [],
@@ -4033,11 +4073,11 @@
     "lifeStations": [
       {
         "year": "1941–1945",
-        "stage": "življenje",
-        "description": "Otroštvo v vojni: gribeljsko šolo obiskoval med italijansko zasedbo poslopja — pouk takrat beži v gasilski dom.",
+        "stage": "pričevanje",
+        "description": "Otroštvo v vojni — v njegovih spominih: »Ko sem obiskoval prvi razred, so šolsko poslopje zasedli Italijani, zato so pouk preselili v gasilski dom. Pouk je potekal v slovenščini.« Po vojni je šolanje nadaljeval v oddaljenem Črnomlju — gimnazija in internat.",
         "evidence": "dokumentirano",
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Krovska_obrt_v_Beli_krajini.jpg",
-        "sourceName": "Wikimedia Commons: Krovska obrt v Preloki, Bela krajina (Fran Vesel)"
+        "sourceUrl": "https://dolenjskilist.svet24.si/novice/spominska-plosca-griblje-doktor-franc-brinc-1894366",
+        "sourceName": "Dolenjski list (Svet24): Griblje slavile 91 let dobrotnika dr. Brinca — spominska plošča na PŠ Griblje (april 2026; neposredni citat spominov)"
       },
       {
         "year": "20. stoletje",
