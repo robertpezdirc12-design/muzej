@@ -201,3 +201,15 @@
 - ★ Starostne razlike 4× crop vs cel sken: R4 (30/20), R5 (37/27), R8 (29/22) — 4× verjetljivi.
 - Metoda nadgrajena: lastni **4×/6× cropi** (z_r*) za Kurrent — bistveno boljša berljivost kot 1:1; uporabljati naprej.
 - Desna stran ni brana 1:1 — grobo, vse z [~].
+
+## Nadaljevanje 19: s43 (2. 12. 2026) — facts v `p267-s43-facts.json`
+
+- **8 vrstic (9.×2, 16.×5, 25. 1848)**; margini **81/82** (Δ=2 potrjen); letnica »18|48«.
+- ★ **ODPRTO: mesecni naslovi R4–R8** — beseda tipa »Avgušt?« (tudi »Februari?«/»Marti?«), 8× crop NE razreši; **kronološko protislovje**: če avgust 1848, bi moral biti s44 R1 = 1849, a s44 ima celico »18|48« + »März [~]« + »5.« → »Avgušt?« degradiran; rešiti v poznejšem 1:1 passu.
+- ★ **Množični dan 16. ×5 (R3–R7)** — drugi največji v seriji po s37 (×7).
+- ★ R1–R2 »9. Februar [~]«: če isti mesec kot s42 R6–R8, skupaj **5 porok na dan**; s42 mesec je prav tako F/J negotov → verjetno ločena dneva (s42 = Januar?, s43 = Februar?) [~].
+- ★ Nova hišna: **Pristaja? 28** (R2; katalog: 3, 22, 42), **Grubli?/Gr[m]bl? 12** (R1; katalog: 64, 13?, 44, 36), **Grubli? 22?** (R7 nevesta) [~].
+- ★ Morebitni novi naselji: **»Dara? 5«** (R1 nevesta), **»Mlak? 10?«** (R6 nevesta), **»9to? 15«** (R5 ženin — primerljiv »9to?« v s42 R8).
+- ★ Onomastika: **»Viznin?«** (R1 — s41 R1/R4/R9 ponovitev), **»Bizunj?«** (R2+R3 — ista družina?), **»Barbara?«** (R8 — novo žensko ime).
+- Metoda: 4× parni cropi + 8× mesecni cropi + križni pregled s44 (dates_top + 8× z_m1).
+- Desna stran ni brana 1:1 — grobo, vse z [~].

@@ -1,0 +1,88 @@
+{
+  "faza": "P271 — serija s38–s49 (CI fetch-matricula; sken s43 = šesti sken serije)",
+  "opseg": "s43 — 8 vrstic (št. 1–8); margini 81/82; letnica 1848 (celica »18|48«); dnevi: 9.×2, 16.×5, 25.; MESECNI NASLOVI ODPR TO (X-OPEN): R1–R2 »Februar [~]« (F/J negotost iz s42), R3 »Februarij [~]«, R4–R7 beseda tipa »Avgušt?/Februari?/Marti? [~]« (8× nerazločljivo), R8 »25. [~]«",
+  "metoda": "AGENT-VIZIJA (Read-tool: s43.jpg celotni sken + 4× parni cropi z_r12/z_r34/z_r56/z_r78 + 8× mesecni cropi z_r4m/z_r7m + dates_top/dates_bot 1:1; križni pregled s44_dates_top + s44_z_m1 8×; desna stran grobo, vse z [~])",
+  "datum": "2026-12-02",
+  "vir": "Matricula Online 01738, Podzemelj, Poročna knjiga 1828–1873; sken s43 (levo = Brautgam, desno = Eltern/Beystände/Urkunden/Unterschrift)",
+  "leto": "1848 (celica »18|48«; vsi zapisi); meseci ODPR TO: R1–R2 »9. Februar [~]« (naslov »Februar« podčrtan, F/J negotov — prevzeto iz s42), R3 »16. Februarij [~]«, R4–R7 »16. [Avgušt?/Februari?/Marti? ~]«, R8 »25. [~]«; KRIZNI PREGLED s44: celica »18|48« + naslov »März [~]« (alternativa »Mai [~]«) + »5.« — če bi R4–R8 bile avgust 1848, bi moral biti s44 R1 = 1849 (proti celici »1848«) → »Avgušt?« degradiran v zadnjo možnost; kronološko sprejemljivi kandidati: Februari ali MRTI 1848 [~]",
+  "folio": "margini berljivo: leva 81, desna 82 — Δ=2 potrjen (s42 = 79/80); glava »Trauungs= / Buch«",
+  "x_open": [
+    "MESECNI NASLOVI R4–R7: beseda ~»Avgušt?« (tudi »Februari?«/»Marti?«) — 8× crop (z_r7m) NE razreši; kronologija protislovna (glej »leto«) — ODPR TO, rešiti v poznejšem 1:1 passu z boljšo sliko",
+    "Množični dan: 16. ×5 (R3–R7) — drugi največji v seriji po s37 (29. 6. 1845 ×7); če so vsi v istem mesecu [~]",
+    "R1–R2 »9. Februar [~]« — če ist mesec kot s42 R6–R8 (»Februar [~]«), skupaj 5 porok na dan (množični dan); če s42 R6–R8 = Januar, ločena dneva [~]",
+    "Grubli?/Gr[m]bl? 12 (R1) — morebitno NOVO hišno za Grubli/Gruble skupino (katalog: 64, 13?, 44, 36; s43 R7 »Grubli 22?« [~] — še eno) [~]",
+    "Pristaja? 28 (R2) — NOV hišni za Pristajo (katalog: 3, 22, 42 — s42) [~]",
+    "»Dara? 5 [~]« (R1 nevesta) — MOREBITNO NOVO naselje X-OPEN [~]",
+    "»9to? 15 [~]« (R5 Wohnort) — X-OPEN; primerljiv zapisa »9to?« v s42 R8 — morda okrajšava [~]",
+    "»Mlak? 10? [~]« (R6 nevesta) — morebitno novo naselje (primerjaj Mling/Mlakar? skupino) [~]",
+    "R4 groom »14/44 [~]« — 14 let = kanonska starost za moške [~] (ali motno 44)",
+    "s44 križni pregled ODPR TO: prvi mesec »März [~]/Mai [~]« + »5.« + celica »18|48« — kronologija s43↔s44 ni zaprta [~]",
+    "desna stran (starši/Urkunden) ni brana 1:1 — grobo, vse z [~]"
+  ],
+  "VPISI_s43": [
+    {
+      "st": 1,
+      "datum": "9. [februar?] 1848 [~ mesec]",
+      "kraja": "Grubli?/Gr[m]bl? 12 [~] (ženin) / Dara? 5 [~] (nevesta)",
+      "zenin": "Jožef? Viznin?/Viznig? [~] (½ gub?len), 22 let [~]",
+      "nevesta": "Anna? Viznin? [~], 16 let [~]",
+      "opomba": "★ »Viznin?« ponovitev (s41 R1/R4/R9 — ista družina?); ★ »Dara?« morebitno novo X-OPEN naselje; ★ starost 16 [~] — najmlajša nevesta v seriji doslej"
+    },
+    {
+      "st": 2,
+      "datum": "9. [februar?] 1848 [~ mesec]",
+      "kraja": "Pristaja? 28 [~] (ženin) / Grubli? 26 [~] (nevesta)",
+      "zenin": "Jožef? Bizunj?/Bregunj? [~] (½ gub?len), 28 let",
+      "nevesta": "Anna? [~], 24 let [~]",
+      "opomba": "★ Pristaja 28 = NOV hišni (katalog: 3, 22, 42); ★ če isti mesec kot s42 R6–R8: 5. poroka na dan [~]"
+    },
+    {
+      "st": 3,
+      "datum": "16. [februarij?] 1848 [~ mesec]",
+      "kraja": "[kraj ~] 28 [~] (ženin) / [~] (nevesta)",
+      "zenin": "Jožef? Bizunj?/Bregunj? [~] (½ gub?len), 22 let [~]",
+      "nevesta": "Ana? Sever?/Sever [~], 22 let [~]",
+      "opomba": "★ »Bizunj?« ponovitev iz R2 (ista družina? brata?); ★ hišna 28 [~] = lahko ista kot R2 (Pristaja 28?) [~]"
+    },
+    {
+      "st": 4,
+      "datum": "16. [mesec ~: Avgušt?/Februari?/Marti?] 1848",
+      "kraja": "[~] 22 [~] (ženin) / [~] (nevesta)",
+      "zenin": "Jožef? Mon?rij?/Morn?rij? [~], 14/44 [~] let",
+      "nevesta": "[~], 21 let [~]",
+      "opomba": "★ mesec X-OPEN (8× ne razločljivo); ★ »14 [~]« = kanonska starost? [~]"
+    },
+    {
+      "st": 5,
+      "datum": "16. [mesec ~] 1848",
+      "kraja": "»9to?« 15 [~] (ženin) / [~] (nevesta)",
+      "zenin": "Jožef? Lovren?j? [~] (½ gub?len), 20 let",
+      "nevesta": "[~], [~] let [~]",
+      "opomba": "★ »9to?« X-OPEN — primerljiv zapis v s42 R8; ★ množični dan 16. ×5 [~]"
+    },
+    {
+      "st": 6,
+      "datum": "16. [mesec ~] 1848",
+      "kraja": "[~] 1? [~] (ženin) / Mlak? 10? [~] (nevesta)",
+      "zenin": "Jožef? Petri?j? [~] (½ gub?len), 26 let",
+      "nevesta": "Marija? Ren?/Renc? [~], 22 let [~]",
+      "opomba": "★ »Mlak?« morebitno novo naselje (Mling/Mlakar? skupina?); ★ starši (desno, grobo): [~]"
+    },
+    {
+      "st": 7,
+      "datum": "16. [mesec ~] 1848",
+      "kraja": "[~] 2? [~] (ženin) / Grubli? 22? [~] (nevesta)",
+      "zenin": "Jožef? Er?var? [~] (½ gub?len), 22 let [~]",
+      "nevesta": "Marija? O?vi? [~], 25 let [~]",
+      "opomba": "★ Grubli 22? [~] = morebitno novo hišno za skupino (katalog: 64, 13?, 44, 36, 12?) [~]; ★ 8× mesec (z_r7m) ne razločljiv"
+    },
+    {
+      "st": 8,
+      "datum": "25. [mesec ~] 1848",
+      "kraja": "[~] 11? [~] (ženin) / [~] 43? [~] (nevesta)",
+      "zenin": "Jožef? P?r?nj?/Pr?njk? [~] (½ gub?len), 22 let [~]",
+      "nevesta": "Barbara? [~], 20 let [~]",
+      "opomba": "★ »Barbara?« — novo žensko ime v seriji [~]; berljivejše oblike možne [~]; ★ zapira stran 81/82; mesec X-OPEN"
+    }
+  ]
+}
