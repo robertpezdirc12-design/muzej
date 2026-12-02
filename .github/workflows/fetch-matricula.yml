@@ -112,10 +112,6 @@ jobs:
             echo "ni novih datotek (že v veji) — brez commit-a"
             exit 0
           fi
-          git commit -q -m "CI: skeni Matrice 01738 [$SCANS] (fetch-matricula, run $GITHUB_RUN_ID)
-
-Pobrano na GitHub runnerju (sandbox egress do matricula-online.eu blokiran).
-Verifikacija: md5 v matricula-checksums-$GITHUB_RUN_ID.txt; JPEG magic FFD8
-provjerjen v workflow-ju. Delec obdelave: P267/P271 recept (facts → korpus)."
+          git commit -q -m "CI: skeni Matrice 01738 [$SCANS] (fetch-matricula run $GITHUB_RUN_ID) — md5 v matricula-checksums-$GITHUB_RUN_ID.txt; JPEG-magic FFD8 provjerjen"
           git push -q origin "HEAD:$GITHUB_REF_NAME"
           echo "commitan in potisnjen na $GITHUB_REF_NAME"
