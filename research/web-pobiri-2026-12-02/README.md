@@ -34,6 +34,7 @@
 | 15 | `15-okupacijskemeje-postojanki-podzemelj-griblje.md` | INZ Okupacijske meje — postojanki Podzemelj + Griblje | ✅ POBRANO (iskalno; **lead »Podzemelj postojanka« VERIFIKACIJA**: 28. 5. 1941 + 2. 4. 1942) |
 | 16 | `16-moja-dolenjska-pgd-kombi-brinc-rojstvo.md` | Moja Dolenjska — kombi PGD Griblje + biografija Brinca | ✅ POBRANO (**lead »radio.brezice.eu kombi« REŠEN**; rojstvo 8. 4. 1935) |
 | 17 | `17-bojanja-vas-pozig-1942-verifikacija.md` | Požig Bojanje vasi 7. 8. 1942 — verifikacija lead-a #22/A1 | ✅ VERIFIKACIJA (**DEJANSKO, a NE Griblje** — integracija zavrnjena; netlify »travma za Griblje« = zmotna) |
+| 18 | `18-radio-odeon-plesi-zupanic-monografija.md` | Radio Odeon — plesi Bele krajine + monografija N. Županiča | ✅ POBRANO (**lead plesov REŠEN** — pravi URL + RTVSLO 174675391; **monografija Jezernika integrirana**, PR #34) |
 
 > **Dopolnjen 2. 12. 2026 (isti dan):** datoteki 12 in 13 — sledita verifikaciji
 > lead-a »šolstvo 1889« (09/6) in so nastali ob integraciji lead-ov #22 v korpus

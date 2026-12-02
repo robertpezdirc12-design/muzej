@@ -13,13 +13,13 @@ bilo mogoče pobrati — z razlogom in predlogom naslednjega koraka.
 | COBISS/NUK katalog (globoka bibliografija) | https://plus.cobiss.net/cobiss/si/sl/bib/search?q=Griblje+… | JS aplikacija; osnovni zadetki so pobrani prek iskanja (datoteka 05) | COBISS API/brskalnik za celoten seznam |
 | KLD Dravske banovine 1937 (geslo Griblje) | https://www.sistory.si/cdn/publikacije/1-1000/762/1937_Krajevni_leksikon_dravske_banovine.pdf | PDF cele leksikonske knjige; orodje obdela samo prvih 30 strani (črko A–…), geslo G ni dosegljivo | targetirano PDF orodje/ročno branje; nato citat + stran v korpus |
 | fliphtml5 rokopisi (ROKOPIS_1/2, letak 1972) | https://online.fliphtml5.com/liyxu/ROKOPIS_1/ … | flipbook JS — besedilo ni fetch-abilo | BMM (belokranjski.muzej@guest.arnes.si) za digitalizirane PDF-je |
-| Radio Odeon — Slovenski ljudski plesi | https://www.radio-odeon.com/novice/slovenski-ljudski-plesi-bela-krajina-adlesici-stari-trg-predgrad-2/ | fetch ni uspel (2. 12.) | poskusiti pozneje; vir je konteksten, ne nuj |
+| Radio Odeon — Slovenski ljudski plesi | ~~…predgrad-2/~~ **PRAVEN URL: …/predgrad/** (brez `-2`) | ~~fetch ni uspel~~ ✅ **REŠENO 2. 12. (3. poskus, pravi URL)** — vsebina v datoteki 18; RTVSLO popravek spodaj | datoteka 18; konteksten, ne nuj (brez integracije) |
 
 ## B. Neveljavne/preusmerjene povezave (ugotovljene ob pobiranju)
 
 | Vir v dokumentu | Ugotovitev |
 |---|---|
-| RTVSLO arhiv 174584631 »Slovenski ljudski plesi: Bela Krajina« | Povezava je neutemeljena — dejanska vsebina: **Dnevnik, 23. 12. 2018, »Pritiski podjetja Ascent Resources«** (2 min). Iskanje prav cause na 365.rtvslo.si odprto. |
+| RTVSLO arhiv 174584631 »Slovenski ljudski plesi: Bela Krajina« | Povezava je neutemeljena — dejanska vsebina: **Dnevnik, 23. 12. 2018, »Pritiski podjetja Ascent Resources«** (2 min). **POPRAVEK 2. 12. (datoteka 18): pravi arhiv = 174675391 »Plesne oddaje – domača produkcija« (1. 3. 2020).** |
 | Župnija Podzemelj — https://zupnija-podzemelj.rkc.si/ | **Ne obstaja več** — preusmerja na katoliska-cerkev.si (nationalni portal). Pravi vir = Matricula (datoteka 01) + NŠAL (zgoraj). |
 
 ## C. Issue #15 (VIRI — pridobitev)
