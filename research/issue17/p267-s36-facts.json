@@ -1,0 +1,107 @@
+{
+  "faza": "P267-nadaljevanje-12",
+  "opseg": "s36 — dvanajsti prirastek po pilotu (za s25–s35: p267-s3[012345]-facts.json in s2[5-9])",
+  "metoda": "AGENT-VIZIJA (Read-tool: s36.jpg celotni sken + L_r2..L_r7 1:1; brez VLM klicev)",
+  "datum": "2026-12-02",
+  "vir": "Matricula Online 01738, Podzemelj, Poročna knjiga 1828–1873; sken s36 (levo = Brautigham/Braut, desno = Eltern/Beystände/Urkunden)",
+  "leto": "februar 1844 (margini 18–22) → [november?] (margini 1) → [februar?] (margini 2–3) → ★ 13. junij 1845 (margini 4, eksplicitno »1845«) — serija doseže 1845",
+  "folio": "margini beremo 67/68 — X-OPEN-folio nadaljuje",
+  "VPISI_s36": [
+    {
+      "st": 18,
+      "datum": "14. februar 1844",
+      "kraja": "Krafing? [~] 7 × Primošt? [~] 3",
+      "zenin": "Johann Bradarich? ¼ Gribljo[š?] (19 let)",
+      "nevesta": "Anna Tomo? [Tomi?] ½ Gribljo[š?] (18 let)",
+      "opomba": "★★ Bradarich? = klan Bradaritsch?/Baradinch? ČETRTIČ (s32 ×2, s35); ★ Tomi? OSMIČ; ★ Krafing? 7 drugič (s35 št. 9) — ista hišna št. ponovno"
+    },
+    {
+      "st": 19,
+      "datum": "14. februar 1844",
+      "kraja": "Pristaja? [~] 32 × Semel 24",
+      "zenin": "Mathias Starostnikh? ¼ Gribljo[š?] (20 let)",
+      "nevesta": "Anna Mur? ½ Gribljo[š?] (19 let)",
+      "opomba": "★★★ Starostnikh? TRETJIČ ISTEGA DNE (s35 št. 12 nevesta + s35 št. 14 ženin + tu ženin); ★★ Mur ČETRTIČ (Anna Mur?); ★ Pristaja? 32 (s33: 26)"
+    },
+    {
+      "st": 20,
+      "datum": "14. februar 1844",
+      "kraja": "Sturigr? Gass 10 Mottling/Matingg [~] × Primošt? [~] 19",
+      "zenin": "Mathias Štramairh? [Štemarich?] ¼ Gribljo[š?] (18 let)",
+      "nevesta": "Katharina Tomo? [Tomi?] ½ Gribljo[š?] (25 let)",
+      "opomba": "★ novo naselje »Sturigr? Gass 10 Mottling« [~] — Mottling/Matingg = konsolidacijski kandidat (s30/s31/s32 St. Matingg!); ★ Tomi? OSMIČ+; ★ Štemarich? drugič (št. 4 nevesta)"
+    },
+    {
+      "st": 21,
+      "datum": "[18?] februar [~]",
+      "kraja": "Pristaja? [~] 30 × Krafing? [~] 6",
+      "zenin": "Marcus Kablevigh? [~] ¼ Griblani? Dsja (25 let)",
+      "nevesta": "Anna Dabravich? [~] ½ Gribl. Le plum? (23 let)",
+      "opomba": "★ Krafing? 6 (s35 št. 14: Kraf[p]? 6 — ista hišna št.); ★ Pristaja? 30"
+    },
+    {
+      "st": 22,
+      "datum": "22. februar 1844",
+      "kraja": "Krafing? [~] 38 × Boršt? [~] 18",
+      "zenin": "Marcus Križan? [Križban?] ¼ Gribljo[š?] (23 let)",
+      "nevesta": "Maria Škohvarič? [~] ½ Gribl. (26 let)",
+      "opomba": "★ Krafing? 38 (šestič v seriji); ★ Križan? = s33 Krisban? klan drugič (s33 št. 14: Marcus Krisban? Gruble 36); ★ Boršt? 18 = ista hišna št. kot s32 št. 5"
+    },
+    {
+      "st": 1,
+      "datum": "2. november [1844?]",
+      "kraja": "Otok 24 × Grabo.? glava [~] 24",
+      "zenin": "Georg Križan? [?] ½ Gribl. (27 let)",
+      "nevesta": "Anna Gut? [?] ½ Gribl. (31 let)",
+      "opomba": "★ Otok 24 (s33: 6; s34: 4, 23) — Otok konsolidira (4, 6, 23, 24); ★ novo naselje »Grabo.? glava« [~] 24 — X-OPEN"
+    },
+    {
+      "st": 2,
+      "datum": "27. februar [1845?]",
+      "kraja": "Krafing? [~] 7 × Krafing? [~] 13",
+      "zenin": "Niko [?] ¼ Gribljo[š?] (27 let)",
+      "nevesta": "Anna Starostnikh? [?] ½ Gribl. (18 let)",
+      "opomba": "★★ Krafing? 7 TRETJIČ (s35 št. 9, s36 št. 18, tu) + Krafing? 13 drugič (s35 št. 13); ★★ Starostnikh? ČETRTIČ"
+    },
+    {
+      "st": 3,
+      "datum": "27. februar [1845?]",
+      "kraja": "Breginia- vas [~] 12 × Krafing? [~] 13",
+      "zenin": "Peter [?] ¼ Gribljo[š?] (21 let)",
+      "nevesta": "Maria Starostnikh? [?] ½ Gribljo[š?] (21 let)",
+      "opomba": "★★★ Starostnikh? PETIČ (št. 19, 2, 3 + s35 ×2) — najpogostejši priimek bloka 1844; ★★ Krafing? 13 TRETJIČ; ★ novo naselje »Breginia- vas« [~] 12"
+    },
+    {
+      "st": 4,
+      "datum": "13. junij 1845 (eksplicitno »1845«)",
+      "kraja": "Srebrjane? Hramm? [~] 11 Gribljo[š?] × Pristaja? [~] br. Saftava 10",
+      "zenin": "Nicolaus Peter Vran[?]nošič? [?] ¼ Gribljo[š?] (25 let)",
+      "nevesta": "Anna Štemarich? [?] ½ Gribljo[š?] (26 let)",
+      "opomba": "★★★ LETO 1845 SE ZAČNE (margini 4; eksplicitno »1845«); ★★ Štemarich? drugič (št. 20 ženin Mathias + tu nevesta Anna — brata? X-OPEN); ★ Pristaja? 10 (s33: 26; s36: 32, 30); ★ novo naselje »Srebrjane? Hramm?« [~] 11"
+    }
+  ],
+  "GRIBLJE_NOVO_s36": [
+    "hišne št. s36 (berljivo): 7 (Krafing?), 3 (Primošt?), 32 (Pristaja?), 24 (Semel), 10 (Sturigr? Gass Mottling), 19 (Primošt?), 30 (Pristaja?), 6 (Krafing?), 38 (Krafing?), 18 (Boršt?), 24 (Otok), 24 (Grabo.? glava), 7+13 (Krafing?), 12 (Breginia- vas), 11 (Srebrjane? Hramm?), 10 (Pristaja?)",
+    "★★★ STAROSTNIKHI? PETIČ v enem skenu (št. 19, 2, 3 + s35 št. 12, 14) — TRIJE na isti dan 14. 2. 1844; najpogostejši priimek bloka 1844",
+    "★★ KRAFING? 7 TRIJČ (s35 št. 9, s36 št. 18, 2) in KRAFING? 13 TRIJČ (s35 št. 13, s36 št. 2, 3) — ista hišna št. se ponavlja kot ženinova IN nevestina prebivališča: hišne št. v tej matriki so prebivališka, ne edinstvene",
+    "★★ Mur ČETRTIČ (št. 19 Anna Mur?) + Tomi? OSMIČ+ (št. 18, 20) — Tomi/Mur zamešavka iz s35 št. 9 se nadaljuje",
+    "★ Bradarich? = Bradaritsch?/Baradinch? klan ČETRTIČ (št. 18); ★ Križan? = Krisban? klan drugič (št. 22 Marcus + št. 1 Georg; s33 št. 14)",
+    "★ Boršt? 18 = ista hišna št. kot s32 št. 5; ★ Otok konsolidira (4, 6, 23, 24); ★ Pristaja? (10, 26, 30, 32); ★ Primošt? nadaljuje (3, 19)",
+    "nova naselja: »Sturigr? Gass 10 Mottling« [~] (Matingg konsolidacija!), »Breginia- vas« [~] 12, »Srebrjane? Hramm?« [~] 11, »Grabo.? glava« [~] 24",
+    "★★ 1845 SE ZAČNE (št. 4, eksplicitno »1845 / 13. junij«) — serija doseže 1845; margini se ponovno začnejo (1–4)",
+    "★ Štemarich?/Štramairh? drugič (št. 20 ženin + št. 4 nevesta — brata? X-OPEN)",
+    "desni stolpec: razglasi (Urkunden) za februar 1844 ≈ december 1843–januar 1844 (npr. št. 18: »260«; št. 21: »1844 Feb. 20?«; št. 22: »7. feb. 1844«; št. 4: »12. junij 1845«) — potrjuje vzorec ~4 tednov"
+  ],
+  "X_OPEN_s36": [
+    "★★ letnica marginov 1–3 (št. 1–3): November [1844?] + februar [1845?] — margini se med leti ponastavijo, a vrstni red ni kronološki (kot s30/s33/s34)",
+    "★★★ Starostnikh? ×3 isti dan (14. 2. 1844) — sorodstvena skupina?; preveriti desni stolpec (Eltern)",
+    "★★ Krafing? 7/13 trijč — hišne št. so prebivališka, ne edinstvena (metodološko bistveno za houses.ts!)",
+    "★ »Sturigr? Gass Mottling« = St. Matingg (s30/s31/s32)? — konsolidacija [~]",
+    "★ »Grabo.? glava« (št. 1) — novo naselje, X-OPEN",
+    "★ Križan? ×2 v skenu (Marcus + Georg) — brata? X-OPEN",
+    "★ Štemarich? ×2 (ženin + nevesta) — brata? X-OPEN",
+    "folio-premik: 67/68? — nadaljuje"
+  ],
+  "SHTETEVJE": "9 vrstic (februar 1844–junij 1845); skupaj s pilotom, s25–s35: 115/120 vrstic serije P267",
+  "SKLEP": "recept potrjen dvanajstič. Nadaljevanje: s37 (zadnji sken, ~5 vrstic do konca 120)."
+}

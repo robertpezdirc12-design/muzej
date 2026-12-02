@@ -125,3 +125,13 @@
 - ★ Zafajz? konsolidira (4, 9, 29, 41); Semel (21, 23, 25, 26, 28); Gruble 50/51 (sosednji, novi) + 24; novo naselje Ober?/Oberdo.? [~].
 - ★ ženin 44 let (št. 9) — najstarejši moški v seriji.
 - X-OPEN: Krainbirh? ×2; Krafing? = Krajing?; Tomi/Mur zamešavka; Kral? ×2; Ober?/Oberdo.?; folio-premik (65/66?).
+
+## Nadaljevanje 12: s36 (2. 12. 2026) — facts v `p267-s36-facts.json`
+
+- **9 vrstic (februar 1844, margini 18–22 → junij 1845, margini 4)** → skupaj **115/120**; ★ **1845 SE ZAČNE** (št. 4, eksplicitno »1845 / 13. junij«).
+- ★★★ **Starostnikh? PETIČ v enem skenu** (št. 19, 2, 3 + s35 ×2) — TRIJE na isti dan 14. 2. 1844; najpogostejši priimek bloka 1844.
+- ★★ **Krafing? 7 TRIJČ + Krafing? 13 TRIJČ** — ista hišna št. se ponavlja kot ženinova IN nevestina prebivališča: **hišne št. v tej matriki so prebivališke, ne edinstvene** (metodološko bistveno za houses.ts!).
+- ★★ **Mur ČETRTIČ** (Anna Mur?) + **Tomi? OSMIČ+** — Tomi/Mur zamešavka iz s35 se nadaljuje.
+- ★ Bradarich? = Bradaritsch? klan ČETRTIČ; Križan? = Krisban? klan drugič; Boršt? 18 = ista hišna št. kot s32; Otok konsolidira (4, 6, 23, 24); Pristaja? (10, 26, 30, 32).
+- Nova naselja: »Sturigr? Gass 10 Mottling« (Matingg konsolidacija!), »Breginia- vas« 12, »Srebrjane? Hramm?« 11, »Grabo.? glava« 24.
+- X-OPEN: letnica marginov 1–3 (November [1844?] + februar [1845?]); Starostnikh? ×3 isti dan; Križan? ×2; Štemarich? ×2; folio-premik (67/68?).
