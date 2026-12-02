@@ -537,3 +537,10 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 - **Zoomi:** 3 primeri (s54/s55/s57) pri ločljivosti 1500 px ne dajo berljive oblike; vrstice so poleg tega zamaknjene (§40), zato tudi potrditev »isti zapis povsod« ni mogoča. Kandidatov NE ugibamo.
 - **Posledica:** »Pf?r?…?« se **ne** sme uporabljati kot rodbinska nit (preklicuje se namig iz §46 — hiši Priložje 28/30 s tem ne dobita skupnega priimka). Ostaja X-OPEN z oznako »sum sistematičnega branja«.
 - **Merilo za razrešitev:** en sam berljiv primerek z jasnim zoomom (izvirni sken, potrjena vrstica po imenu+starosti) ali vzporedni vir; do takrat facts ostanejo nespremenjeni.
+
+## Nadaljevanje 48: poskus nadaljevanja s62+ — vir BLOKIRAN (2. 12. 2026) — P289
+
+- **Identifikacija knjige (iz `p267-work/inventory.json` in fetch skript):** župnija **Podzemelj**, »Poročne knjige P Podzemelj 1828–1873« (matricula 01738); inventar ima **147 slik**; preslikava je 1:1 — sken sNN = slika št. NN (npr. s61 = 0061).
+- **Stanje:** lokalno so preneseni skeni le do s61 (leto 1856). Nadaljevanje do konca knjige (1873) bi pomenilo slike 0062–0147 (~86 skenov).
+- **Blokada:** `hosted-images.matricula-online.eu` iz tega okolja ni dosegljiv (curl: 000) — enako kot prej ugotovljeno TRAJNO blokado matricula-online. Prenos s62+ tu ni mogoč; ni napaka v skriptah (`fetch_*.py` so pravilne, preslikava preverjena).
+- **Naslednji korak ob dostopu:** zagnati fetch po vzoru `fetch_batch.py` za SCANS 62… (po serijah), nato prepisi po uveljavljenem receptu (facts + § v notes); pričakovano nadaljevanje let 1856–1873.

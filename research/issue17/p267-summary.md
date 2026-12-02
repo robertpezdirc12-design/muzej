@@ -56,4 +56,8 @@ hiši 28 in 30 se pojavita v vseh treh obdobjih (a brez potrjene rodovne kontinu
 - `p267-work/` — skeni in vrstični izrezi (820 datotek)
 - ta povzetek: `p267-summary.md`
 
-Commits: P267–P287 na veji `arena/a9760a4b-muzej` (PR #63).
+Commits: P267–P289 na veji `arena/a9760a4b-muzej` (PR #63).
+
+**Vir in nadaljevanje:** župnija Podzemelj, poročna knjiga 1828–1873 (matricula 01738),
+147 slik; lokalno prenešeno do s61 (1856). Slik 0062–0147 (~1856–1873) ni mogoče
+prenesti — matricula-online je iz tega okolja TRAJNO blokirana (glej notes §48).
