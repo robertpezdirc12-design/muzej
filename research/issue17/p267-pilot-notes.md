@@ -397,7 +397,7 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 - ★ PRVN?L? 8 hišnih (R9: 9 NOVA).
 - ★ NOVI X-OPEN: Obl? 9 (R6 nevesta), Pf?r?…? 28 (R7 ženin), Mlchk? 50? (R8 ženin), Prvn?l? (R9 ženin), Stupnig? (R9 nevesta 24).
 - ★ ★ R5/R6 obe stranki = ista gospodinjstva (Grubli 26, Obl? 9) — poroke znotraj hišnih številk? — ODPR TO.
-- ★ ★ R9 mesec »Oktober 23« = NOVO obdobje (oktober 1854) — ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★
+- ★ ★ R9 mesec »Oktober 23« = NOVO obdobje (oktober 1854) — ★ 
 - Desna stran ni brana 1:1 — grobo, vse z [~].
 
 ## Nadaljevanje 34: s58 (2. 12. 2026) — facts v `p267-s58-facts.json`
