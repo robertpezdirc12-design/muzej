@@ -183,10 +183,10 @@
       {
         "year": "danes",
         "stage": "danes",
-        "description": "Cerkev je registrirana dediščina (EŠD 2122); notranja oprema in vizitacijski zapisi še čakajo na arhiv — časovnica se bo dopolnila.",
+        "description": "Cerkev je registrirana dediščina (RKD/EŠD št. 2122); sodi k župniji Podzemelj (župnijska cerkev sv. Martina, Podzemelj 9) — dekanija Črnomelj, škofija Novo mesto, nadškofija Ljubljana. Župnija ima podružnice tudi v Krasincu, Zemlju, Kloštru in Dobravicah. Notranja oprema in vizitacijski zapisi še čakajo na arhiv — časovnica se bo dopolnila.",
         "evidence": "dokumentirano",
-        "sourceUrl": "https://en.wikipedia.org/wiki/Griblje",
-        "sourceName": "Wikipedia (EN): Griblje (cerkev sv. Vida: prva omemba 1526, sedanja stavba 18. stoletja, župnija Podzemelj, EŠD 2122)"
+        "sourceUrl": "https://sl.wikipedia.org/wiki/Cerkev_sv._Vida,_Griblje",
+        "sourceName": "Wikipedia (SL): Cerkev sv. Vida, Griblje (župnija Podzemelj, dekanija Črnomelj, škofija Novo mesto, RKD št. 2122) + Župnija Podzemelj — ICD imenik, platforma Cerkev + družina (druzina.si)"
       }
     ],
     "claims": [
@@ -929,12 +929,76 @@
         "sourceName": "Wikipedija: Niko Županič (1876–1961)"
       },
       {
+        "year": "1903",
+        "stage": "raziskava",
+        "description": "Po osnovni šoli v Podzemlju in novomeški gimnaziji študira zgodovino, arheologijo in geografijo na Dunaju — leta 1903 doktorira; antropologijo nadaljuje na inštitutih v Münchnu, Zürichu in Baslu.",
+        "evidence": "dokumentirano",
+        "sourceUrl": "https://belokranjski-muzej.si/stran/dr-niko-zupanic-150-let",
+        "sourceName": "Belokranjski muzej Metlika: dr. Niko Županič — 150 let (Leon Gregorčič; naveden vir: Dular, J. (ur.), Ob odkritju spominske plošče …, BMD Metlika 1972; SEM razstava 2016)"
+      },
+      {
+        "year": "1907 → 1918",
+        "stage": "življenje",
+        "description": "Zaradi zagovarjanja združitve južnih Slovanov zapusti Avstro-Ogrsko in odide v Srbijo: leta 1907 kustos Etnografskega muzeja v Beogradu; med I. svetovno vojno prvi Slovenec v Jugoslovanskem odboru v Londonu; po vojni strokovnjak na pariški mirovni konferenci.",
+        "evidence": "dokumentirano",
+        "sourceUrl": "https://belokranjski-muzej.si/stran/dr-niko-zupanic-150-let",
+        "sourceName": "Belokranjski muzej Metlika: dr. Niko Županič — 150 let (Leon Gregorčič; naveden vir: Dular, J. (ur.), Ob odkritju spominske plošče …, BMD Metlika 1972; SEM razstava 2016)"
+      },
+      {
+        "year": "1921 → 1923",
+        "stage": "življenje",
+        "description": "V Ljubljani ustanovi Etnografski inštitut, ki je čez dve leti prerasel v Kraljevi etnografski muzej — današnji Slovenski etnografski muzej; kot upravnik ureja revijo Etnolog; 1922–1923 minister v vladi Kraljevine SHS.",
+        "evidence": "dokumentirano",
+        "sourceUrl": "https://belokranjski-muzej.si/stran/dr-niko-zupanic-150-let",
+        "sourceName": "Belokranjski muzej Metlika: dr. Niko Županič — 150 let (Leon Gregorčič; naveden vir: Dular, J. (ur.), Ob odkritju spominske plošče …, BMD Metlika 1972; SEM razstava 2016)"
+      },
+      {
         "year": "1924",
         "stage": "pričevanje",
         "description": "Ivan Vavpotič naslika oljni portret Županiča — slika, ki jo danes hrani javna zbirka na Wikimedii.",
         "evidence": "dokumentirano",
         "sourceUrl": "https://slov.si/doc/spomeniki_nob_crnomelj.pdf",
         "sourceName": "Občina Črnomelj — Knjižnica Črnomelj: Seznam spominskih obeležij in spomenikov na območju Občine Črnomelj (gradivo za sejo Občinskega sveta v novembru 2015; št. 131-1/2011, 410-267/2012) — vnos: spominska plošča univ. profesorju dr. Niku Županiču, Griblje 35 (objava slov.si)"
+      },
+      {
+        "year": "1940",
+        "stage": "raziskava",
+        "description": "Imenovan za prvega profesorja za splošno in narodno etnologijo na ljubljanski univerzi — temelji institucionalne etnologije v Sloveniji.",
+        "evidence": "dokumentirano",
+        "sourceUrl": "https://belokranjski-muzej.si/stran/dr-niko-zupanic-150-let",
+        "sourceName": "Belokranjski muzej Metlika: dr. Niko Županič — 150 let (Leon Gregorčič; naveden vir: Dular, J. (ur.), Ob odkritju spominske plošče …, BMD Metlika 1972; SEM razstava 2016)"
+      },
+      {
+        "year": "1944",
+        "stage": "življenje",
+        "description": "Med II. svetovno vojno se umakne v rodno Belo krajino; leta 1944 dopisni član Znanstvenega inštituta pri predsedstvu SNOS-a.",
+        "evidence": "dokumentirano",
+        "sourceUrl": "https://belokranjski-muzej.si/stran/dr-niko-zupanic-150-let",
+        "sourceName": "Belokranjski muzej Metlika: dr. Niko Županič — 150 let (Leon Gregorčič; naveden vir: Dular, J. (ur.), Ob odkritju spominske plošče …, BMD Metlika 1972; SEM razstava 2016)"
+      },
+      {
+        "year": "1953",
+        "stage": "pričevanje",
+        "description": "Od leta 1953 sodeluje z ravnateljem Belokranjskega muzeja Jožetom Dularjem na etnoloških ekipah ljubljanske univerze v Beli krajini — iz tega sodelovanja hrani muzej del Županičeve zapuščine: fotografije, korespondenco, predmete in umetninska dela; istega leta nastane v Gribljah terenska fotografija: Dular, Županič in Jernej Šušteršič.",
+        "evidence": "dokumentirano",
+        "sourceUrl": "https://belokranjski-muzej.si/stran/dr-niko-zupanic-150-let",
+        "sourceName": "Belokranjski muzej Metlika: dr. Niko Županič — 150 let (Leon Gregorčič; naveden vir: Dular, J. (ur.), Ob odkritju spominske plošče …, BMD Metlika 1972; SEM razstava 2016)"
+      },
+      {
+        "year": "1957 → 1961",
+        "stage": "življenje",
+        "description": "Po vojni deluje na filozofski fakulteti v Ljubljani do upokojitve leta 1957; umre 11. septembra 1961 v Ljubljani.",
+        "evidence": "dokumentirano",
+        "sourceUrl": "https://belokranjski-muzej.si/stran/dr-niko-zupanic-150-let",
+        "sourceName": "Belokranjski muzej Metlika: dr. Niko Županič — 150 let (Leon Gregorčič; naveden vir: Dular, J. (ur.), Ob odkritju spominske plošče …, BMD Metlika 1972; SEM razstava 2016)"
+      },
+      {
+        "year": "1973",
+        "stage": "nastanek",
+        "description": "Belokranjsko muzejsko društvo pred Metliškim gradom postavi doprsni kip akademskega kiparja Zdenka Kalina in isti dan spominsko ploščo na mestu, kjer je nekoč stala njegova rojstna hiša.",
+        "evidence": "dokumentirano",
+        "sourceUrl": "https://belokranjski-muzej.si/stran/dr-niko-zupanic-150-let",
+        "sourceName": "Belokranjski muzej Metlika: dr. Niko Županič — 150 let (Leon Gregorčič; naveden vir: Dular, J. (ur.), Ob odkritju spominske plošče …, BMD Metlika 1972; SEM razstava 2016)"
       },
       {
         "year": "2016",
@@ -951,6 +1015,22 @@
         "evidence": "dokumentirano",
         "sourceUrl": "https://www.kamra.si/mm-elementi/v-hisi-ki-je-stala-na-tem-kraju-se-je-rodil-univ-profesor-dr-niko-zupanic-zupanic/",
         "sourceName": "Kamra (Knjižnica Črnomelj; avtorja Andrej Črnič, Daniela Žunič): Spominska plošča univ. profesorju dr. Niku Županiču (Županiču) — Griblje (digitalizirano 11. 6. 2016)"
+      },
+      {
+        "year": "2026",
+        "stage": "digitalizacija",
+        "description": "Belokranjski muzej digitalizira oba ključna rokopisa: govor »Vse umre – a smrti ni – prah noben se ne zgubi« (Novo mesto, 24. maj 1895) in razpravo »Štiristoletnica gradu in trdnjave Pobrežje na Kolpi. 1557–1957« (Podzemelj, 30. april 1958); digitalizira tudi letak ob 90. rojstnem dnevu iz leta 1972.",
+        "evidence": "dokumentirano",
+        "sourceUrl": "https://belokranjski-muzej.si/stran/dr-niko-zupanic-150-let",
+        "sourceName": "Belokranjski muzej Metlika: dr. Niko Županič — 150 let (Leon Gregorčič; naveden vir: Dular, J. (ur.), Ob odkritju spominske plošče …, BMD Metlika 1972; SEM razstava 2016)"
+      },
+      {
+        "year": "3. december 2026",
+        "stage": "raziskava",
+        "description": "Ob 150-letnici rojstva Belokranjski muzej Metlika odpre manjšo spominsko razstavo v prvem nadstropju Metliškega gradu — odprtje 3. decembra 2026.",
+        "evidence": "dokumentirano",
+        "sourceUrl": "https://belokranjski-muzej.si/stran/dr-niko-zupanic-150-let",
+        "sourceName": "Belokranjski muzej Metlika: dr. Niko Županič — 150 let (Leon Gregorčič; naveden vir: Dular, J. (ur.), Ob odkritju spominske plošče …, BMD Metlika 1972; SEM razstava 2016)"
       },
       {
         "year": "danes",
@@ -2394,12 +2474,28 @@
         "sourceName": "Wikipedija (DE): Reichsvolksschulgesetz 1869 (obvezno šolstvo 6–14 v cesarstvu)"
       },
       {
+        "year": "1889",
+        "stage": "nastanek",
+        "description": "Tercierne spletna najdba (griblje.netlify.app) navaja začetke podružnične šole leta 1889 — 2019 naj bi šola praznovala 130-letnico. Muzej vodilo zabeleži in čaka potrditev v šolskem gradivu ter arhivih Občine Črnomelj.",
+        "evidence": "v raziskovanju",
+        "sourceUrl": "https://griblje.netlify.app/zgodovina",
+        "sourceName": "griblje.netlify.app/zgodovina — terciarna (AI-generirana) stran: iskalno vodilo, ne dokaz"
+      },
+      {
         "year": "1870 → 1914",
         "stage": "življenje",
         "description": "Vsakdan vaške šole: tablica, kreda, abecednik; klopi prazne ob žetvi in senaši. Žanrska slika Vaška šola (19. st.) iz zbirke Narodnega muzeja Slovenije prikazuje učilnico tistega časa.",
         "evidence": "dokumentirano",
         "sourceUrl": "http://osloka.splet.arnes.si/podruznica-griblje-naslovna/",
         "sourceName": "OŠ Loka Črnomelj — Podružnica Griblje: 21 učencev v dveh kombiniranih oddelkih (šolsko leto 2023/2024)"
+      },
+      {
+        "year": "8. april 1942",
+        "stage": "pričevanje",
+        "description": "Okupator uporablja tudi šolsko poslopje: 8. aprila 1942 fašisti zasedo šolo v Gribljah, denarna straža pa civilno hišo — vasi se vojna dotakne tudi za omaro.",
+        "evidence": "dokumentirano",
+        "sourceUrl": "https://okupacijskemeje.si/exh04-en-ch02.html",
+        "sourceName": "Okupacijske meje v Beli krajini 1941–1945 — poglavje o postojnkah MVAC in partizanski obveščevalni dejavnosti (okupacijskemeje.si, razstava Sistory; gradiva: Arciv RS)"
       },
       {
         "year": "1943 → 1945",
@@ -2584,6 +2680,14 @@
         "evidence": "dokumentirano",
         "sourceUrl": "https://sl.wikipedia.org/wiki/Ljubljanska_pokrajina",
         "sourceName": "Wikipedija: Ljubljanska pokrajina (1941–1943)"
+      },
+      {
+        "year": "8. april 1942",
+        "stage": "pričevanje",
+        "description": "Okupator utrjuje meje: postojanko v Gribljah obdajo z žično oviro in utrdivajo s petimi betonskimi bunkri, tremi zakopanimi bunkri ter kamnito-betonsko steno z jarkom; 8. aprila 1942 fašisti zasedo šolsko poslopje, denarna straža civilno hišo. Partizanska skica italijanskega postaj v Gribljah nastane najpozneje do polovice leta 1943.",
+        "evidence": "dokumentirano",
+        "sourceUrl": "https://okupacijskemeje.si/exh04-en-ch02.html",
+        "sourceName": "Okupacijske meje v Beli krajini 1941–1945 — poglavje o postojnkah MVAC in partizanski obveščevalni dejavnosti (okupacijskemeje.si, razstava Sistory; gradiva: Arciv RS)"
       },
       {
         "year": "24. 7. 1960",
@@ -2776,6 +2880,14 @@
         "evidence": "dokumentirano",
         "sourceUrl": "https://commons.wikimedia.org/wiki/File:Special-Karte_des_Herzogthums_Krain_1843.jpg",
         "sourceName": "Wikimedia Commons: Special-Karte des Herzogthums Krain 1843 (Henrik Freyer) — drugi posnetek istega lista (dLib), ves list na en pogled"
+      },
+      {
+        "year": "1894–95",
+        "stage": "pričevanje",
+        "description": "Poročilo iz leta 1894–95 (objavljeno v Etnologu 1937/39) šteje 110 domov: Griblje je »velika vas ob Kolpi« belokranjskih Poljcev; med vinogradi vasi je tudi Plešivica (366 m) v adlešički župniji.",
+        "evidence": "dokumentirano",
+        "sourceUrl": "https://www.etno-muzej.si/files/etnolog/pdf/etnolog_10_11_1937_1939_sopek.pdf",
+        "sourceName": "Etnolog 10/11 (1937/1939): Šopek poljskih cvetlic iz Gribelj v Beli krajini — uvod, biografija zapisovalke in izročilo (PDF, Slovenski etnografski muzej)"
       },
       {
         "year": "2009",
@@ -4014,18 +4126,34 @@
       {
         "year": "1855",
         "stage": "nastanek",
-        "description": "Rojena Katarina Pezdirc na gribeljski domačiji pri Grizinu — ženska, ki bo znala brati in pisati, kar je za vaško kmetico tega časa redkost.",
+        "description": "Rojena 1855 (leto Krimske vojne) kot hčerka gospodarja Jureta Pezdirc — po domače »Grizin« — na gribeljski hišni št. 42; za Katarino krščena v župnijski cerkvi v Podzemlju. Letnico rojstva je župnik Jožef Grahek pozabil zapisati — verjetno je prišla pomlad, okoli godu sv. Katarine.",
         "evidence": "dokumentirano",
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Herbarij_-_Flysser_1696_-_PMS.jpg",
-        "sourceName": "Wikimedia Commons: Herbarij Janeza Krstnika Flysserja (1696) — najstarejši herbarij s slovenskega tal (fotograf: Eleassar)"
+        "sourceUrl": "https://www.etno-muzej.si/files/etnolog/pdf/etnolog_10_11_1937_1939_sopek.pdf",
+        "sourceName": "Etnolog 10/11 (1937/1939): Šopek poljskih cvetlic iz Gribelj v Beli krajini — uvod, biografija zapisovalke in izročilo (PDF, Slovenski etnografski muzej)"
+      },
+      {
+        "year": "1864 → 1867",
+        "stage": "življenje",
+        "description": "Od 2. novembra 1864 — z devetimi leti — eno uro hoda v šolo v Podzemelj, kjer je bila leta 1857 ustanovljena ljudska šola; z dvanajstimi leti jo konča (1867) in pomaga doma: ovce v breg Kolpe, govedo v brezje, Šutinko pri Goranji lokvi.",
+        "evidence": "dokumentirano",
+        "sourceUrl": "https://www.etno-muzej.si/files/etnolog/pdf/etnolog_10_11_1937_1939_sopek.pdf",
+        "sourceName": "Etnolog 10/11 (1937/1939): Šopek poljskih cvetlic iz Gribelj v Beli krajini — uvod, biografija zapisovalke in izročilo (PDF, Slovenski etnografski muzej)"
+      },
+      {
+        "year": "9. februar 1876",
+        "stage": "življenje",
+        "description": "V Podzemlju se poroči z Mikom Zupaničem — posestnikom iz Krasinca, rojenim 28. decembra 1841 (hišna št. 18), ki se je okoli 1873 preselil v Griblje in kupil hišo št. 73; oče zapisal doto 250 goldinarjev. Istega leta, 1. decembra, se rodi njun sin Niko.",
+        "evidence": "dokumentirano",
+        "sourceUrl": "https://www.etno-muzej.si/files/etnolog/pdf/etnolog_10_11_1937_1939_sopek.pdf",
+        "sourceName": "Etnolog 10/11 (1937/1939): Šopek poljskih cvetlic iz Gribelj v Beli krajini — uvod, biografija zapisovalke in izročilo (PDF, Slovenski etnografski muzej)"
       },
       {
         "year": "1894–1895",
         "stage": "pričevanje",
         "description": "Na željo sina Nika — prihodnjega ustanovitelja slovenske etnologije — zbere in zapiše ljudsko izročilo Gribelj: leto, šege, pesmi in vere, kakor jih živi.",
         "evidence": "dokumentirano",
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Herbarij_-_Flysser_1696_-_PMS.jpg",
-        "sourceName": "Wikimedia Commons: Herbarij Janeza Krstnika Flysserja (1696) — najstarejši herbarij s slovenskega tal (fotograf: Eleassar)"
+        "sourceUrl": "https://www.etno-muzej.si/files/etnolog/pdf/etnolog_10_11_1937_1939_sopek.pdf",
+        "sourceName": "Etnolog 10/11 (1937/1939): Šopek poljskih cvetlic iz Gribelj v Beli krajini — uvod, biografija zapisovalke in izročilo (PDF, Slovenski etnografski muzej)"
       },
       {
         "year": "23. julij 1923",
@@ -4038,7 +4166,7 @@
       {
         "year": "1937",
         "stage": "digitalizacija",
-        "description": "Šopek poljskih cvetlic iz Gribelj v Beli Krajini izide v devetem zvezku Etnologa — v reviji, ki jo je leta 1927 ustanovil njen sin.",
+        "description": "Šopek poljskih cvetlic iz Gribelj v Beli Krajini izide v zvezkih 10/11 Etnologa (1937/1939) — v reviji, ki jo je leta 1927 ustanovil njen sin.",
         "evidence": "dokumentirano",
         "sourceUrl": "https://www.slovenska-biografija.si/oseba/sbi915246/",
         "sourceName": "Slovenska biografija — Zupanič Niko (SBL, avtor Vilko Novak)"
@@ -4048,8 +4176,8 @@
         "stage": "danes",
         "description": "Med najstarejšimi obsežnejšimi zapisi izročila, zapisanimi v Gribljah samih; prva ženska med zapisovalci te zbirke in most med vaškim izročilom in znanostjo.",
         "evidence": "dokumentirano",
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Herbarij_-_Flysser_1696_-_PMS.jpg",
-        "sourceName": "Wikimedia Commons: Herbarij Janeza Krstnika Flysserja (1696) — najstarejši herbarij s slovenskega tal (fotograf: Eleassar)"
+        "sourceUrl": "https://www.etno-muzej.si/files/etnolog/pdf/etnolog_10_11_1937_1939_sopek.pdf",
+        "sourceName": "Etnolog 10/11 (1937/1939): Šopek poljskih cvetlic iz Gribelj v Beli krajini — uvod, biografija zapisovalke in izročilo (PDF, Slovenski etnografski muzej)"
       }
     ],
     "claims": [],
@@ -9420,7 +9548,16 @@
   },
   "turski-vpadi-1524": {
     "slug": "turski-vpadi-1524",
-    "lifeStations": [],
+    "lifeStations": [
+      {
+        "year": "1524",
+        "stage": "pričevanje",
+        "description": "Listine za leto 1524 pišejo za Griblje, »da ni ostal niti eden plug po turškem napadu istega leta« — spomin na turške vpadi, ki ga v sopek prenese Katarina Zupanič; ujema se z listino Hofkammerarhiva iz leta 1556, ki vas opiše kot popolnoma izpraznjeno.",
+        "evidence": "dokumentirano",
+        "sourceUrl": "https://www.etno-muzej.si/files/etnolog/pdf/etnolog_10_11_1937_1939_sopek.pdf",
+        "sourceName": "Etnolog 10/11 (1937/1939): Šopek poljskih cvetlic iz Gribelj v Beli krajini — uvod, biografija zapisovalke in izročilo (PDF, Slovenski etnografski muzej)"
+      }
+    ],
     "claims": [],
     "related": [
       {

@@ -124,7 +124,7 @@
 | s23 r6 | 16 | 30.12.1837 [~] | h55 × h18 [~] | ... (Grüble h55) ⚭ ... (Grüble h18) [~] | **dvojni**; forenzično |
 | s23 r7 | 17 | 31.12.1837 [~] | nev. h9 [~] | ... (Zapudje? h3) ⚭ ... (Grüble h9) [~] | forenzično; zadnji vnos leta |
 
-**Skupaj (delovni konsolidat `p263-facts-s19s23.json`):** **28** potrjenih/verjetnih Griblje vnosov (2 avtoritativna iz s19 po p263-facts.json + 26 forenzičnih/verjetnih iz s20–s23), **6** dvojnih blokov (s19 r2,r6; s20 r2,r5; s23 r3,r6). Večina s20–s23 je `[~]` in zahteva potrditveni prepis. s21 r4 brez očitnega Griblje signala; s19 r7/r8 sta pripisna/izven neposrednega Grüble naslova hiše. Opomba: prejšnji osnutek je napačno bral s19 (odstranjeno). Forenzični signali temeljijo na vizualnem odčitku obstoječih L/R cropov. barchaardsmarб caract,
+**Skupaj (delovni konsolidat `p263-facts-s19s23.json`):** **28** potrjenih/verjetnih Griblje vnosov (2 avtoritativna iz s19 po p263-facts.json + 26 forenzičnih/verjetnih iz s20–s23), **6** dvojnih blokov (s19 r2,r6; s20 r2,r5; s23 r3,r6). Večina s20–s23 je `[~]` in zahteva potrditveni prepis. s21 r4 brez očitnega Griblje signala; s19 r7/r8 sta pripisna/izven neposrednega Grüble naslova hiše. Opomba: prejšnji osnutek je napačno bral s19 (odstranjeno). Forenzični signali temeljijo na vizualnem odčitku obstoječih L/R cropov. barchaardsmarb caract,
 
 ---
 

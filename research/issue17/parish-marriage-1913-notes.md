@@ -1,7 +1,7 @@
 # P142 — poročna knjiga 04455, leto 1913 (28. leto poročne linije 1886–1913)
 
 **Viri:** skeni s152–s154 (top) == Pag. 151–153 · s154 y≈780 = letna glava »1914« (meja leta)
-**Metoda:** 8 krogov VLM-branj (Faza 1: 14 overview + 7 STRIP + 26 vrstičnih + 84 finiх zoomov multi-render o/i/d) + korpus-forenzika (04105-krsti 1885–1919 + 04455-poroke 1886–1912)
+**Metoda:** 8 krogov VLM-branj (Faza 1: 14 overview + 7 STRIP + 26 vrstičnih + 84 finih zoomov multi-render o/i/d) + korpus-forenzika (04105-krsti 1885–1919 + 04455-poroke 1886–1912)
 **Posebnost leta 1913:** isti slovenski pisar kot 1912 (najhiterejša pisava linije) + **SISTEMSKA H/K/M-INITIAL CONFUSION** (Klepec/Hlepec/Hlebec · Kralj/Hvali/Mal/Mali · Kapljišče/Harpišče · Krasinec/Hrašinec · Macel/Mavrel) — vsaka H/M-inicialna beseda je zahtevala korpus-križ.
 
 ## Okvir
@@ -28,10 +28,10 @@
 3. **★★★ №3 DVOTERNA KORPUS-SINHRONIZACIJA PEZDIREC** — nevesta **Marjeta Pezdirec Griblje 53** = korpus-krst 14.8.1891 h53 (Janez Pezdirec ¼ × Marija Križan — starost 21 ✓) + **par-krsti 1915 (Jure Dragos × Marjeta Pezdirc — sin Janez 18.12.1915 h53!) in 1918 (sin Nikolaj h53!)** — par + preselitev na nevestino hišo ×2.
 4. **★★★ №10 INTRA-GRIBLJE h76 × h91 + VSEBOVANA POROKA** — Janko Vranešič (Griblje 76, 20 — **1. poročni dokaz h76 = NOVA p80-hiša 69. → 70.!**) × Alojzija Mlec (Griblje 91, 20 — korpus-krst 9.5.1893 h91!) — **5. intra-Griblje par linije** + **hčer Vilhelmina krščena 9.9.1913 h76 = 7 tednov po poroki** (vsebovana poroka!) + obe mladoletni (proglaš polnoletnosti za nevesto).
 5. **★★ №11 GENETSKA-VAS 'Gorišice' = GRIBLJE 4. pojav** — Rajmund Čeveljak [~ Čeh] (1. ime Rajmund v liniji!) iz Gorišic 35 — 4. pojav genetske-vasi (1910+1911+1912 'Giriči/Girišice' + 1913 'Gorišice') → hiša h35.
-6. **★★ №1 DATUMSKA ANKETA** — 3 nasprotujoča branjа ('24.1.' STRIP / 'junij 27' OV / '27.1.' lead) — rešeno z **dokumentom 25/1.1913 št. 12 + PON + P141-leadom = 27.1.1913** (jan/jun-zmeda = pisarjeva 'a/u' poteza).
-7. **★★ №12 NAJSTAREJŠI PAR LETA** — Janez Simončič (Kloster 82, **66 let** — 2. najstarejši ženin linije!) × Ana Žitav (Zemelj 42, 44) — 110 let skupaj + branjа 'Šitar/Litar/Lojtarjeva' razrešena z očetom **Franc Žitav bajtar** (e12-fath!).
+6. **★★ №1 DATUMSKA ANKETA** — 3 nasprotujoča branja ('24.1.' STRIP / 'junij 27' OV / '27.1.' lead) — rešeno z **dokumentom 25/1.1913 št. 12 + PON + P141-leadom = 27.1.1913** (jan/jun-zmeda = pisarjeva 'a/u' poteza).
+7. **★★ №12 NAJSTAREJŠI PAR LETA** — Janez Simončič (Kloster 82, **66 let** — 2. najstarejši ženin linije!) × Ana Žitav (Zemelj 42, 44) — 110 let skupaj + branja 'Šitar/Litar/Lojtarjeva' razrešena z očetom **Franc Žitav bajtar** (e12-fath!).
 8. **★★ PEZDIREC-MREŽA ×7** — №3 nevesta + №8 mati (Katarina) + №12 mati (Katarina [~ 'Pekdinec']) + №13 mati (Ana) + priči №8 (Martin + Janez — brata?!) + priča №13 (Peter ½ = korpus h20!) = 7 Pezdirec-oseb v 13 vpisih — rekord enega priimka v letu.
-9. **★★ JUVANČIČ ×2** — №1 ženin Matija (oče Jurij) + №5 nevesta Ana (oče Nikolaj) — prvi priimek leta z obema stranema poroke [~ branjа 'Janževič'/'Žužajevič'].
+9. **★★ JUVANČIČ ×2** — №1 ženin Matija (oče Jurij) + №5 nevesta Ana (oče Nikolaj) — prvi priimek leta z obema stranema poroke [~ branja 'Janževič'/'Žužajevič'].
 10. **★ №9 DRUGO-ŽUPNIJSKI ŽENIN** — Jožef Štukelj iz **Petrove vasi (župnija Črnomelj)** + korpus-1918 [~]: 'Jožef Štucelj h44 × Barbara Tome' — morda isti mož po 2. zakonu (Ana Žunič †?).
 11. **★ NOVE OBLASTI** — **ordinariat Ljubljana (dispenza! — 1. v liniji)** + podčastništvo Metlika + kr. kotarsko sodišče Bela Krajina (št. 2165) + škofni urad Črnomelj (št. 239) + župnijski urad Metlika (št. 155) + **župni urad VINICA (št. 26 — drugo-župnijski)** + izpostava Podnanos [~] + [Stari trg pri Ptuju? ~ — najbolj oddaljena oblast linije!].
 12. **★ NOVI POKLICI** — **c.k. poštar** (№7 Šoflak — 1. poštar linije!) + prostovoljka [~] + kovač-posestnik (dvojni poklic očeta №7).

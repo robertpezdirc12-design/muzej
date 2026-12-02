@@ -2146,7 +2146,7 @@ naraščajoče številke); 25 nesoglasij razsodil agent vizualno na 3× izrezih
    razpon (401–420 na obeh — sveže branje p24 = 421–440, oči).
 3. **VLM Kurrent pasti (dokumentirane):** 4↔8 (p5: 41–60 prebrano 81–100 v 1. pozivu),
    7→1 (p41: 741–760 → 141–160), odrezane vodilne števke (p76: 1461 → 161);
-   parzella razponi svežih branj = nizka zaupanja [~], numeralе = visoka
+   parzella razponi svežih branj = nizka zaupanja [~], numerals = visoka
    (2-prehodno soglasje + arbitraža).
 4. **Per-Blatt dvoumnost zdaj MERLJIVA:** od 211 base v2 na več straneh jih 106 sega
    čez ≥2 Blatta (P39: ista številka pod različnima Blattoma = druga parcela);
@@ -2167,15 +2167,15 @@ Kurrent) + zapora P56 odprte točke; sources.ts N083PS opomba P59 (Si+En).
 133–136 in 138–139 ni svežega branja (VLM kvota 429 — odprto). Blatt I strani 3–4
 iz P57 polnega branja (navzkrižje I2: 26 vrstic blatt 'I' == P57 runtime).
 
-**Poštenost:** numeralе visoka zaupanja, parzella razponi nizka (Kurrent pasti —
-avtoritativni ostajajo v2/pageMap podatki); sred-stranske numeralе = extras [~];
+**Poštenost:** numerals visoka zaupanja, parzella razponi nizka (Kurrent pasti —
+avtoritativni ostajajo v2/pageMap podatki); sred-stranske numerals = extras [~];
 ruleCandidate = merjen kandidat, ne izvedena atribucija; identifikacija per-Blatt
 instanc [~] (strojno branje ni dokazni vir); SHEET_GEOREFS in dokazi P40–P58
 nespremenjeni (lekcija P9); P55/P56/P57/P58 runtime nespremenjeni (pini QA).
 
 ## §38 — P60: per-Blatt atribucija ruleCandidate base v2 — izvedba P59 pravila pasu (issue #13, 2026-10-14)
 
-**Kontekst:** P59 je meril per-Blatt instancе 211 dvoumnih base v2 in označil 17
+**Kontekst:** P59 je meril per-Blatt instance 211 dvoumnih base v2 in označil 17
 ruleCandidate (baza z TOČNO eno instanco z median razmerjem v pasu [0.8, 1.25])
 — MERJENO, ne izvedeno. P60 pravilo IZVEDE kot atribucijo, še naprej brez
 prerazporeditev joina (disciplina P56/P58/P59).
@@ -5296,7 +5296,7 @@ klasifikacije zamrznjene); vseh **18 skript p80–p97** --check **PASS**
 98/98** (qa-p97 True); v7 NESPREMENJEN. QA popravki po prvi oceni: qa-p97
 babica literal (h87 »Marjeta Tota« → »Marjeta Toter«, h22 »Toter (Marjeta)«
 → »Marjeta Toter«) + Stanislav Dostál 5× (ne 6×) + †-števec na »dojenček«
-ključko (matičarske † zapisе vsebujejo tudi †).
+ključko (matičarske † zapisi vsebujejo tudi †).
 
 **nextSteps**: ① **P98 = leto 1903** (glava »1903.« SREDINA str. 136 = sken
 144; 1903 r1 = Griblje 24; skeni 141–152 že prenešeni — stran == sken − 8 do
@@ -5879,7 +5879,7 @@ INLINE; 1911 r1 = Begunja vas 14 Anton, 8./9. Januar, EMŠO 0801911500623 — P1
 prva Griblje vrstica 1911 = r3 Griblje 34 Antonia, Janez Brinec × Ana Milek — h34
 TRETJE leto!) == tiskane strani 187–194 (84 vrstic; 1908 = 90, 1909 = 81). NOVELA
 P105 — EN dup par: **216/217 = str. 192** (najmanj od P102: P103 ×3, P104 ×5; s217
-uporabljen za复核 r64–r67 — nalepka maticarja 1953 pokrije r64 vas na dup). Stran ==
+uporabljen za pregled r64–r67 — nalepka maticarja 1953 pokrije r64 vas na dup). Stran ==
 sken − 24 (211–216) / DUP 217 == 192 / − 25 (218–219). VSI vpisi z Griblji: **20
 vpisov / 20 hiš — NARE 20/20** (po P104 prelomu h34×2 spet brez intra-letnih
 ponovitev). 0 NOVIH hiš (6. leto z 0: 0/1/0/0/0/0). PT 15/5 (42+44+46+49+60 v luknji

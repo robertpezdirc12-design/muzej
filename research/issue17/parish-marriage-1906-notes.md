@@ -13,7 +13,7 @@
 
 - Skeni 131–133: `fetch130.py 131 132 133` → `crop_rows_135.py` (26 izrezov: L x 0–1250, R x 1300–W, 2× LANCZOS, ločene L/R y-meje + DODATNO R-okno v401 za s129-zamik).
 - **LEKCIJA-POTRJITEV: R-stran s129 je zamaknjena ~1 celico navzdol** (R-celica v4 = L-v3!) — vsebina dodeljena po konsent-datumih in starših, NE po y! Meje: s129 L [640/875/1080/1290/1575] · s130 L [288/495/692/1000/1245] · s131 L [283/400/590]; R zamik ≈ −55…+35px.
-- Ravnila `rul135*.py` (L + R!) + mikro-zoomi ×3–12 (~40): v1-consent/občina/živilna vas/witwe-marks 6–12×, v2/v3-colone 8×, v8-h73 10×, v6/v8-Šuparnič 8×, v9-Paprič vs Palčič 12× (razrešeno: DVE različni pisavi!), v9/v9m-datuma 12× (obe nedelji!), v10-marks 8×, v9m-签名 6×, v11-consent 6×, P134-sig kalibracija (Jos. Rauy f. — ISTA GLIFA!).
+- Ravnila `rul135*.py` (L + R!) + mikro-zoomi ×3–12 (~40): v1-consent/občina/živilna vas/witwe-marks 6–12×, v2/v3-colone 8×, v8-h73 10×, v6/v8-Šuparnič 8×, v9-Paprič vs Palčič 12× (razrešeno: DVE različni pisavi!), v9/v9m-datuma 12× (obe nedelji!), v10-marks 8×, v9m-signature 6×, v11-consent 6×, P134-sig kalibracija (Jos. Rauy f. — ISTA GLIFA!).
 - **MARKS-KALIBRACIJA**: Ledig/Witwe stolpca — P134 v16 (Maria Pabič, Schmiedmeisters-WITWE) = »· 1« → v1 Catharina »· 1« = WITWE; v2 »1 ·« = LEDIG (»/« = pohitela 1!); v10 ženin »· 1« = WITWER.
 
 ## Ključne rešitve

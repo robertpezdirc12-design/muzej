@@ -48,7 +48,7 @@
 - qa-p140 = 141. kontrola
 
 ## Odprta vprašanja (VERIF)
-- №1 mati ženina: "Margaretha Škrixan" (R-branjе) vs Straus (1886-korpus) — najverjetneje Straus.
+- №1 mati ženina: "Margaretha Škrixan" (R-branje) vs Straus (1886-korpus) — najverjetneje Straus.
 - №4 priča "Stukelj?" — kontaminacija tveganja (korpusni priimek v promptu!).
 - №5 starši obeh (v5R zmedeno), №9 priimek (Marovič/Mavsar) + starši neveste, №10 priči, №12 "foretnik" + št. zglašnice, №13 ordinariat-listina tip.
 - №7 Betetto — zgodovinska identiteta [~ izven korpusa].
