@@ -34,7 +34,7 @@ export const dynamic = "force-static";
 /**
  * ISSUE #3 — avtomatski provenienčni in raziskovalni poročili (strojno berljivo).
  * /api/provenance:
- *  - audit 113 zapisov zbirke (viri, licence, lokacije, evidenceStatus, zastavice)
+ *  - audit vseh zapisov zbirke (viri, licence, lokacije, evidenceStatus, zastavice)
  *  - raziskovalni model: stanje prepisov Kurrent, geodetski viri, šolski arhiv,
  *    Gaspari, F0000212, zemljevid 1812, ustna zgodovina
  *  - katalog 12 enot N83 s statusi prenosa/georeference

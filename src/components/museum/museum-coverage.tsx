@@ -5,7 +5,7 @@
  *
  * Vse številke se izračunajo iz dejanskega podatkovnega modelja
  * (exhibits.json + Atlas): nobena številka ni ročno vpisana.
- *  - coverage 113 zapisov: GPS, slike, 3D, viri, evidenceStatus, obdobja
+ *  - coverage zapisov zbirke: GPS, slike, 3D, viri, evidenceStatus, obdobja
  *  - sistematična 3D/AR priprava: ORIGINAL/DERIVAT/RECONSTRUCTED/INFERRED
  *  - end-to-end QA testi (11) — enaki kot /api/qa
  *  - dokumentirana manjkajoča postaja 32 (NOT_FOUND)
