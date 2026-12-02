@@ -618,3 +618,10 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 - ★ **Čezžupnijski ženini:** Croatien (s78), župnija Črnomelj (s83 št. 5), župnija Semič (s84 št. 10) — poroke segajo čez meje župnij in Kolpo.
 - ★ s79 št. 1: ženin iz Germ 28 berljiv kot »Anton Pez…?« [~] — zabeleženo brez sklepanja.
 - Serija s62–s85 skupaj: 128 vrstic; korpus s23–s85 = 464 vrstic. V teku: prepis s86–s97 (skeni lokalno), CI 98–109.
+
+## Nadaljevanje 59: s86–s97 (2. 12. 2026) — facts v `p267-s86…s97-facts.json` — ZAKLJUČEK SERIJE 86–97
+
+- **61 vrstic** (februar 1863 – februar 1865); nova leta **1864 (s88), 1865 (s94)**.
+- ★ ★ ★ **REKORD: množični dan 3. 2. 1864 = ×10** (s88 št. 6 + s89 št. 7–11 + s90 št. 12–15); nato 8. 2. 1865 ×7 in 15. 2. 1865 ×9.
+- ★ **Prilosje 41** (s90) in **Prilosje 29** (s97) — Priložje sega v 1864/65; ★ Črnomelj 135? (s86), Vojna vas/Črnomelj (s89), Fučkovci (s90).
+- Serija s62–s97 skupaj: 189 vrstic; **korpus s23–s97 = 525 vrstic** (1839–1865). Naprej: s98–s109 (skeni tu), CI 110–121 v teku; knjiga se konča pri sliki 147 (1873).

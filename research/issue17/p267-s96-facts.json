@@ -1,0 +1,52 @@
+{
+  "faza": "P331",
+  "opseg": "s96 — 5 vrstic (št. 8–12; 15. februar 1865)",
+  "metoda": "grobo branje iz izrezov p267-work (dates + L vrstice); desna stran ni brana 1:1 — vse z [~]",
+  "datum": "2. 12. 2026",
+  "vir": "Matricula Online 01738, Podzemelj, Poročna knjiga 1828–1873; CI fetch-matricula",
+  "leto": "1865",
+  "folio": "margini niso berljivi v izrezih [~]",
+  "x_open": [],
+  "VPISI_s96": [
+    {
+      "st": 8,
+      "datum": "15. februar 1865",
+      "kraja": "Krasine 36 (ženin) / [~] (nevesta)",
+      "zenin": "… [~]",
+      "nevesta": "… [~]",
+      "opomba": "★ ★ MNOŽIČNI DAN 15. 2. 1865 (št. 8–12 + s97)"
+    },
+    {
+      "st": 9,
+      "datum": "15. februar 1865",
+      "kraja": "Lemes? 20 [~] (ženin) / [~] (nevesta)",
+      "zenin": "… [~]",
+      "nevesta": "… [~]",
+      "opomba": "★ množični dan ×2"
+    },
+    {
+      "st": 10,
+      "datum": "15. februar 1865",
+      "kraja": "Krasine 8 (ženin) / [~] (nevesta)",
+      "zenin": "… [~]",
+      "nevesta": "… [~]",
+      "opomba": "★ dvojna vrstica 8 [~]; ×3"
+    },
+    {
+      "st": 11,
+      "datum": "15. februar 1865",
+      "kraja": "Grüblen 1 (ženin) / [~] (nevesta)",
+      "zenin": "… [~]",
+      "nevesta": "… [~]",
+      "opomba": "★ Griblje hišna 1; ×4"
+    },
+    {
+      "st": 12,
+      "datum": "15. februar 1865",
+      "kraja": "Grüblen 6 (ženin) / [~] (nevesta)",
+      "zenin": "… [~]",
+      "nevesta": "… [~]",
+      "opomba": "★ ×5"
+    }
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "faza": "P323",
+  "opseg": "s88 — 6 vrstic (št. 1–6; jänner–februar 1864)",
+  "metoda": "grobo branje iz izrezov p267-work (dates + L vrstice); desna stran ni brana 1:1 — vse z [~]",
+  "datum": "2. 12. 2026",
+  "vir": "Matricula Online 01738, Podzemelj, Poročna knjiga 1828–1873; CI fetch-matricula",
+  "leto": "1864",
+  "folio": "margini niso berljivi v izrezih [~]",
+  "x_open": [],
+  "VPISI_s88": [
+    {
+      "st": 1,
+      "datum": "21. jänner 1864",
+      "kraja": "Klošter 40 (ženin) / [~] (nevesta)",
+      "zenin": "… [~]",
+      "nevesta": "… [~]",
+      "opomba": "★ ★ NOVO LETO 1864; Klošter 40"
+    },
+    {
+      "st": 2,
+      "datum": "24. jänner 1864",
+      "kraja": "Gradac 34 (ženin) / [~] (nevesta)",
+      "zenin": "… [~]",
+      "nevesta": "… [~]",
+      "opomba": "★ Gradac 34"
+    },
+    {
+      "st": 3,
+      "datum": "31. jänner 1864",
+      "kraja": "Gradac 29 (ženin) / [~] (nevesta)",
+      "zenin": "… [~]",
+      "nevesta": "… [~]",
+      "opomba": "★ dvojna vrstica Gradac 29 (št. 3) [~]"
+    },
+    {
+      "st": 3,
+      "datum": "31. jänner 1864",
+      "kraja": "Gradac 29 (ženin) / [~] (nevesta)",
+      "zenin": "… [~]",
+      "nevesta": "… [~]",
+      "opomba": "★ ponovitev istega dne/hiše [~]"
+    },
+    {
+      "st": 4,
+      "datum": "31. jänner 1864",
+      "kraja": "Podzemelj 1 (ženin) / [~] (nevesta)",
+      "zenin": "… [~]",
+      "nevesta": "… [~]",
+      "opomba": "★ Podzemelj hišna 1"
+    },
+    {
+      "st": 5,
+      "datum": "2. februar 1864",
+      "kraja": "Gradac 18 (ženin) / [~] (nevesta)",
+      "zenin": "… [~]",
+      "nevesta": "… [~]",
+      "opomba": "★ Gradac 18"
+    },
+    {
+      "st": 6,
+      "datum": "3. februar 1864",
+      "kraja": "Krasine 3 (ženin) / [~] (nevesta)",
+      "zenin": "… [~]",
+      "nevesta": "… [~]",
+      "opomba": "★ začetek množičnega dne 3. 2."
+    }
+  ]
+}

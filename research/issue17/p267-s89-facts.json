@@ -1,0 +1,52 @@
+{
+  "faza": "P324",
+  "opseg": "s89 — 5 vrstic (št. 7–11; vse 3. februar 1864)",
+  "metoda": "grobo branje iz izrezov p267-work (dates + L vrstice); desna stran ni brana 1:1 — vse z [~]",
+  "datum": "2. 12. 2026",
+  "vir": "Matricula Online 01738, Podzemelj, Poročna knjiga 1828–1873; CI fetch-matricula",
+  "leto": "1864",
+  "folio": "margini niso berljivi v izrezih [~]",
+  "x_open": [],
+  "VPISI_s89": [
+    {
+      "st": 7,
+      "datum": "3. februar 1864",
+      "kraja": "Rogina vas 14 (ženin) / [~] (nevesta)",
+      "zenin": "… [~]",
+      "nevesta": "… [~]",
+      "opomba": "★ ★ MNOŽIČNI DAN 3. 2. 1864 (s88 št. 6 + tu št. 7–11 = ×6)"
+    },
+    {
+      "st": 8,
+      "datum": "3. februar 1864",
+      "kraja": "Krasine 7 (ženin) / [~] (nevesta)",
+      "zenin": "… [~]",
+      "nevesta": "… [~]",
+      "opomba": "★ množični dan ×3"
+    },
+    {
+      "st": 9,
+      "datum": "3. februar 1864",
+      "kraja": "Krasine 43 (ženin) / [~] (nevesta)",
+      "zenin": "… [~]",
+      "nevesta": "… [~]",
+      "opomba": "★ dvojna vrstica 43 [~]; množični dan ×4"
+    },
+    {
+      "st": 10,
+      "datum": "3. februar 1864",
+      "kraja": "Otok 5 (ženin) / [~] (nevesta)",
+      "zenin": "… [~]",
+      "nevesta": "… [~]",
+      "opomba": "★ množični dan ×5"
+    },
+    {
+      "st": 11,
+      "datum": "3. februar 1864",
+      "kraja": "Vojna vas 23 (ženin; »Pf. Cernel«) / [~] (nevesta)",
+      "zenin": "… [~]",
+      "nevesta": "… [~]",
+      "opomba": "★ ★ ženin iz Vojne vasi (župnija Črnomelj); množični dan ×6"
+    }
+  ]
+}

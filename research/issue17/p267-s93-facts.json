@@ -1,0 +1,28 @@
+{
+  "faza": "P328",
+  "opseg": "s93 — 2 vrstici (št. 28–29; november 1864); konec leta 1864",
+  "metoda": "grobo branje iz izrezov p267-work (dates + L vrstice); desna stran ni brana 1:1 — vse z [~]",
+  "datum": "2. 12. 2026",
+  "vir": "Matricula Online 01738, Podzemelj, Poročna knjiga 1828–1873; CI fetch-matricula",
+  "leto": "1864",
+  "folio": "margini niso berljivi v izrezih [~]",
+  "x_open": [],
+  "VPISI_s93": [
+    {
+      "st": 28,
+      "datum": "20. november 1864",
+      "kraja": "Krasinec 19 (ženin) / [~] (nevesta)",
+      "zenin": "… [~]",
+      "nevesta": "… [~]",
+      "opomba": "★ zapis »Krasinc« — Krasinec 19"
+    },
+    {
+      "st": 29,
+      "datum": "23. november 1864",
+      "kraja": "Kapluše? 9 [~] (ženin) / [~] (nevesta)",
+      "zenin": "… [~]",
+      "nevesta": "… [~]",
+      "opomba": "★ kraj [~]; zadnji vpis 1864"
+    }
+  ]
+}

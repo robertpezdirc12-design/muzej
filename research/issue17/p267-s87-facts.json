@@ -1,0 +1,52 @@
+{
+  "faza": "P322",
+  "opseg": "s87 — 5 vrstic (št. 12–15; maj–november 1863)",
+  "metoda": "grobo branje iz izrezov p267-work (dates + L vrstice); desna stran ni brana 1:1 — vse z [~]",
+  "datum": "2. 12. 2026",
+  "vir": "Matricula Online 01738, Podzemelj, Poročna knjiga 1828–1873; CI fetch-matricula",
+  "leto": "1863",
+  "folio": "margini niso berljivi v izrezih [~]",
+  "x_open": [],
+  "VPISI_s87": [
+    {
+      "st": 12,
+      "datum": "20. maj 1863",
+      "kraja": "Vranovic? 14 [~] (ženin) / [~] (nevesta)",
+      "zenin": "… [~]",
+      "nevesta": "… [~]",
+      "opomba": "★ par 20. 5. (št. 12–13)"
+    },
+    {
+      "st": 13,
+      "datum": "20. maj 1863",
+      "kraja": "Zemelj? 27 [~] (ženin) / [~] (nevesta)",
+      "zenin": "… [~]",
+      "nevesta": "… [~]",
+      "opomba": "★ verjetno Podzemelj 27 [~]"
+    },
+    {
+      "st": 14,
+      "datum": "13. september 1863",
+      "kraja": "Krasine 30 (ženin) / [~] (nevesta)",
+      "zenin": "… [~]",
+      "nevesta": "… [~]",
+      "opomba": "★ dvojna vrstica Krasine 30 [~]"
+    },
+    {
+      "st": 14,
+      "datum": "13. september 1863",
+      "kraja": "Krasine [~] (ženin) / [~] (nevesta)",
+      "zenin": "… [~]",
+      "nevesta": "… [~]",
+      "opomba": "★ ponovljena vrstica istega dne [~]"
+    },
+    {
+      "st": 15,
+      "datum": "22. november 1863",
+      "kraja": "Krasine 11 (ženin) / [~] (nevesta)",
+      "zenin": "… [~]",
+      "nevesta": "… [~]",
+      "opomba": "★ Krasinec 11"
+    }
+  ]
+}
