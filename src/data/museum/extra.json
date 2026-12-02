@@ -2646,6 +2646,14 @@
         "sourceName": "Bizi.si — poslovni imenik: PROSTOVOLJNO GASILSKO DRUŠTVO GRIBLJE, Griblje 35B, 8332 Gradac"
       },
       {
+        "year": "13. november 2026",
+        "stage": "pričevanje",
+        "description": "Ob pripravi na stoletnico 2027 PGD Griblje prejme nov gasilski kombi — Toyoto Proace Verso, ki jo je pripeljal okoli 17:30 (posnetek predsednice KS Rome Husič: »Naj vam novi kombi dobro služi in naj vas vedno varno pripelje domov.«); nakup je omogočil dobrotnik dr. Franc Brinc. PGD: »Pa smo le dočakali. Novo moštveno vozilo. Potem še nadgradnja in bo v celoti opremljeno vozilo.« Društvo ima GVC s 700 litri vode, 16 dihalnih aparatov in okoli 140 članov (18 operativnih); poveljnik Matija Štrucelj: Brinc je v zadnjih štirih letih doniral več deset tisoč evrov (operativna soba, streha, izolacija, prenova gasilskega doma).",
+        "evidence": "dokumentirano",
+        "sourceName": "Moja Dolenjska (14. 11. 2026): Velika pridobitev za PGD Griblje",
+        "sourceUrl": "https://moja-dolenjska.si/velika-pridobitev-za-pgd-griblje/"
+      },
+      {
         "year": "2027",
         "stage": "danes",
         "description": "Pred stoletnico: muzej išče fotografije doma, imena načelnikov in ustanovitvene zapise.",
@@ -4079,6 +4087,14 @@
   "franc-brinc": {
     "slug": "franc-brinc",
     "lifeStations": [
+      {
+        "year": "8. april 1935",
+        "stage": "nastanek",
+        "description": "Franc Brinc se rodi v Gribljah. Kljub poznejšemu življenju in delu v Ljubljani je ostal tesno povezan z rodnimi Gribljami — krajani ga imenujejo za velikega dobrotnika in mecena vasi.",
+        "evidence": "dokumentirano",
+        "sourceName": "Moja Dolenjska (14. 11. 2026): Velika pridobitev za PGD Griblje",
+        "sourceUrl": "https://moja-dolenjska.si/velika-pridobitev-za-pgd-griblje/"
+      },
       {
         "year": "1941–1945",
         "stage": "pričevanje",
