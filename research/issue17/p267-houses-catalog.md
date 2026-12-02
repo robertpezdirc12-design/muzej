@@ -157,7 +157,7 @@ Obseg: 15 skenov, 125 vrstic, 238 parov (naselje, hišna). Hišne št. v tej mat
 | 28 | s25 (št. 7, 18. februar 1840; Stanzlmigh?)) |
 | 41 | s27 (št. 2, 3. januar 1841; Dsja?) · s27 (št. 3, 3. januar 1841; Dsja?) |
 
-### Pristaja — 6 hiš: 10, 25, 26, 28, 30, 32
+### Prilosje (Priložje) [prej brano »Pristaja«] — 6 hiš: 10, 25, 26, 28, 30, 32
 
 | hiša | pojavitve (sken, št. vrstice, datum; ženin · nevesta) |
 |---|---|
@@ -387,7 +387,7 @@ Obseg: 12 skenov, 102 vrstici, 179 parov (naselje, hišna) v Delu B.
 | 63 | s46 (št. 6, 19. junij 1849; Pri?ger?) |
 | 64 | s39 (št. 3, 20. marec 1846; Zvagrer?) · s39 (št. 5, 3. maj 1846; Mareding?) · s46 (št. 2, 14. [~] 1849; Gr?nar?) |
 
-#### Pristaj — 18 hiš: 2, 4, 5, 6, 11, 12, 13, 18, 21, 23, 27, 28, 29, 30, 31, 33, 39, 40
+#### Prilosje (Priložje) [prej brano »Pristaj«] — 18 hiš: 2, 4, 5, 6, 11, 12, 13, 18, 21, 23, 27, 28, 29, 30, 31, 33, 39, 40
 
 | hiša | pojavitve (sken, št. vrstice, datum; priimek?) |
 |---|---|
@@ -490,7 +490,7 @@ Obseg: 12 skenov, 102 vrstici, 179 parov (naselje, hišna) v Delu B.
 | 36 | s38 (št. 1, 15. julij 1845; Romarig?) |
 | 77 | s38 (št. 5, 23. november 1845; Zangl?) |
 
-#### Pristaja — 4 hiš: 3, 22, 28, 42
+#### Prilosje (Priložje) [prej brano »Pristaja«] — 4 hiš: 3, 22, 28, 42
 
 | hiša | pojavitve (sken, št. vrstice, datum; priimek?) |
 |---|---|
@@ -658,7 +658,7 @@ Obseg: 12 skenov (s50–s61), 109 vrstic, 198 parov (naselje, hišna) v Delu C; 
 
 **Omejitve (Del C):** priimki v tabelah so groba heuristika (včasih imensko ime namesto priimka) in NISO paleografsko potrjeni — vir resnice so facts JSON (`p267-sNN-facts.json`, polji `zenin`/`nevesta`/`kraja`). Hišne št. z [?] v facts so negotove in tu brez oznake. Del C je indeks, ne nadomestek 1:1 branja.
 
-**Združitve (X-OPEN, potrjene v seriji):** Grubli?=Grubi? (ista skupina, združeno); Loopf?=Loonpf? (združeno); Prstli?/Pristaj? = MOŽNA ZAMENJAVA (≥23 hišnih Prstli? + 18 Pristaj v Delu B) — KRITIČNO ODPR; Prunfing?/Pr?n?f?/Pr?n?…? (združeno v Prunfing?); Grun? Doly? (združeno); Dobrna/Dobrau? (možna ista skupina — tu ločeno, kot v Delu B); Obl?/Otbl? (možna ista skupina — tu ločeno); M?lling/M?lln?/Mling? (možna ista družina — tu ločeno); Primošt?/Primo? (možna ista skupina — tu ločeno).
+**Združitve (X-OPEN, potrjene v seriji):** Grubli?=Grubi? (ista skupina, združeno); Loopf?=Loonpf? (združeno); Prstli?/Pristaj?/Pristaja = RAZREŠENO (P276, glej notes §39): vse tri oblike so isto naselje »Prilosje« = Priložje (1:1 zoom: s37 »Prilosje«, s57 deljeno »Prilo-/sje«); Prunfing?/Pr?n?f?/Pr?n?…? (združeno v Prunfing?); Grun? Doly? (združeno); Dobrna/Dobrau? (možna ista skupina — tu ločeno, kot v Delu B); Obl?/Otbl? (možna ista skupina — tu ločeno); M?lling/M?lln?/Mling? (možna ista družina — tu ločeno); Primošt?/Primo? (možna ista skupina — tu ločeno).
 **Nova X-OPEN naselja (edina pojava):** Zablna? (3 pojave, s59 — NOVO NASELJE); ZALAR? (≥6 pojav, s59+s60 — NOVA DRUŽINA); Sabl?l?c? (s58); Kljufec? (s58); Savo? gupfn (s58); Brust? (s60); Hance? (s60); Horyak? (s60); Planiš? (s61); Stupnig? (s55/s57); »+ ln« podnapis ×3+ (s57/s58/s61).
 
 ### Glavne skupine Dela C (≥2 hišne številke)
@@ -695,7 +695,7 @@ Obseg: 12 skenov (s50–s61), 109 vrstic, 198 parov (naselje, hišna) v Delu C; 
 | 62 | s57 (št. 2, ženin; 15. februar 1854) · s57 (št. 2, nevesta; 15. februar 1854) · s59 (št. 2, nevesta; 14. februar 1855) |
 | 64 | s55 (št. 6, nevesta; 2. maj 1853) |
 
-#### Prstli? — 27 hiš: 1, 2, 3, 4, 5, 6, 7, 9, 10, 12, 13, 14, 19, 21, 23, 24, 26, 28, 29, 30, 32, 34, 39, 40, 43, 60, 64
+#### Prilosje (Priložje) [prej brano »Prstli?«] — 27 hiš: 1, 2, 3, 4, 5, 6, 7, 9, 10, 12, 13, 14, 19, 21, 23, 24, 26, 28, 29, 30, 32, 34, 39, 40, 43, 60, 64
 
 | hiša | pojavitve (sken, št. vrstice, vloga; datum) |
 |---|---|
