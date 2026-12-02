@@ -63,8 +63,24 @@
   [3. december 2026] (BMM razstava Metlika). Jezernik/monografija prej v
   korpusu ni bila (grep Jezernik = 0).
 
-## 3) Nov lead (ni pobran)
+## 3) Lead NEOBIČAJNA VÉDENJA #38 — POBRAN (2. poskus, isti dan)
 
-- **NEOBIČAJNA VÉDENJA #38/2** — »drugo predavanje ob 150-letnici rojstva
-  dr. Nika Zupaniča« (Odeon koledar dogodkov, december 2026, 18:00) — morebiten
-  nadaljnji fakt za `niko-zupanic`; pobrati ob naslednjem obisku Odeona.
+- **Odeon dogodek:** https://www.radio-odeon.com/koledar-dogodkov/neobicajna-vedenja-38-2-drugo-predavanje-ob-150-letnici-rojstva-dr-nika-zupanica/
+  (2. 12. ob 18:00; »Vabljeni v Mestni muzej Črnomelj«; banner RIC BK).
+- **Pravi organizator — RIC Bela krajina:**
+  https://ric-belakrajina.si/sl/aktualno/neobicajna-vedenja-38-predavanji-ob-150-letnici-rojstva-dr-nika-zupanica/
+  (objavljeno torka, 24. 11. 2026; **obe predavanji**, sredo 25. 11. in 2. 12.
+  2026, ob 18. uri, **Mestni muzej Črnomelj**):
+  - **25. 11. — dr. Božidar Jezernik:** življenje in delo Nika Županiča
+    (1876–1961) — prvi profesor etnologije na UL, prvi ravnatelj SEM,
+    ustanovitelj revije *Etnolog*, antropolog, raziskovalec etnogeneze,
+    dejaven zagovornik jugoslovanske ideje; pot Bela krajina → Dunaj, Beograd,
+    Rim, Pariz, London, Ljubljana; vprašanje, kako in zakaj je slovenska
+    etnologija ustanovitelja potisnila na obrobje lastne zgodovine.
+  - **2. 12. — dr. Rajko Muršič:** sodobna antropologija na Slovenskem v
+    luči Županičevih nastavkov; preplet znanstvenega dela s političnim,
+    strokovnim in družbenim; biografske/bibliografske točke; družbena
+    odgovornost sodobnih antropoloških sintez.
+- **Integracija (ta PR):** `niko-zupanic` + postaja **[25. november in 2.
+  december 2026]** (`raziskava`), vir: RIC Bela krajina — pred [2. december
+  2026] (SEM/monografija). Serija VÉDENJA prej v korpusu ni bila (grep = 0).
