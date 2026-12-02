@@ -566,3 +566,8 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 - **Navzkrija številk:** katalog (336 vrstic, 615 parov, 488 unikatnih) = summary = dejansko štetje.
 - **CI PR #63:** `build` PASS, `sync` PASS; Vercel »fail« = build-rate-limit računa (ni napaka kode); Cubic skipping.
 - Sklep: serija P267 je tehnično in vsebinsko zaključena; odprto ostaja le zunanje (skeni s62+, merge PR).
+
+## Nadaljevanje 52: Prunf…? — interni viri izčrpani (negativni rezultat) (2. 12. 2026) — P293
+
+- Preiskan repo (`research/`, `src/`, `public/`): oblika »Prunf/Brunf…« se zunaj P267 facts/notes/kataloga **ne pojavlja nikjer**; katastrski datoteki (`kataster.json`, `kamra-kataster.json`) ne vsebujeta uporabnega seznama krajevnih oblik za okraj Podzemelj.
+- Identifikacija »Prunf…?« torej ostaja odvisna izključno od zunanjega vira (franciscejski kataster / Ortsverzeichnis za Möttling) — stanje nespremenjeno od §45, tu le dokumentirano, da interne poti ni več.
