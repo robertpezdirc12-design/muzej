@@ -61,3 +61,12 @@
 - ★ **Semel 19 × Semel 19** (št. 21) — ista hiša za oba stranka (X-OPEN: piska/sorodstvena poroka? Semel = delež Gribelj?).
 - Hišne št. s29: 3, 13, 10, 63, 17, 14, 17, 11, 12, 19, 19; rodbine Toraj? (×4!), Sturigh?, Krz?, Lešlar?, Strigar? (×2), Lešgar?, Milhr?, Lešnar?; Kral? znova.
 - X-OPEN: starost neveste 20 (41 vs 21); datum 20 [~]; naselji Semonigh? hof / Obranik?; folio-premik (53/54?).
+
+## Nadaljevanje 6: s30 (2. 12. 2026) — facts v `p267-s30-facts.json`
+
+- **7 vrstic (konec 1841, margini 22–24 + začetek 1842, margini 1–4)** → skupaj **60/120 = polica serije**.
+- ★ **Gradac 22 × Klošter 37** (št. 22): Gradac = poštno naselje Gribelj (podpira s25-X-OPEN »Gradac?/Grible?«); Klošter = podružnična cerkev Žalostne Matere božje (A7 podružnice župnije Podzemelj).
+- ★ **Gruble 52 (ženin) drugič** (s27: Anna Pezdirc? h52) + **Gruble 21 iz pilota** (s24 Strunig?/Poschen) — kontinuiteta hiš čez 2 leti.
+- ★ Klebuchar? tretjič; Dobsny?, Krz? drugič; Mikheligh?, Selony znova.
+- Števila marginov se med leti ponastavijo (22–24 = 1841, 1–4 = 1842) — letno številčenje potrjeno.
+- X-OPEN: vrstni red bloka 1842 zmedi (7. 11. → 26. 10. → 2./31. 2. → 31. 1.); »31ten Februar« nemogoč; naselja Jacl?/Obrn?/Semel vs Sem?; folio-premik (55/56?).
