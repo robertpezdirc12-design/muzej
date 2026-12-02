@@ -18,3 +18,11 @@
 
 - Pilot = **17 vrstic** (od ~120 v P267-seriji). To NI meritvena pot za merilo »≥10 % vrstic PT/PUA« (tista cilja ATLAS hiše, ne matrike), DOKAZUJE pa delujočo pot: agent-vizija bere Kurrent 1:1, brez VLM kvote.
 - Naslednji koraki: (a) s25–s37 po istem receptu; (b) ločen pilot na `houses.ts` (84 REVIEW vrstic) — tam je merilo #12.
+
+## Nadaljevanje 1: s25 (2. 12. 2026) — facts v `p267-s25-facts.json`
+
+- **8 vrstic (št. 4–11, februar 1840)** → skupaj s pilotom **25/120**.
+- Recept potrjen: `s25.jpg` (struktura + folio + marginale) → `L_r1..L_r8` (imena, kraji, hišne št. obeh strank — obe stolpca sta na LEVI strani) → `dates_top` (datume potrdi). Desna stran (starši/kumci/opažanja) samo kjer potrebno.
+- Novo: hišne št. **47, 3, 28, 40, 11, 1, 21, 9** + negotovi **18/5**; rodbine Mikeligh?, Klebuchar?, Dorfferigh?, Kral, Stabler, Klopevy?, Stuvigh?, Starznigh?, Dragoffe?...
+- X-OPEN: (i) naselja »iz Gribelj« (Krajing, Podbrd, Ferbikje?, Koprivje?, Dorft?, Dragoffe?, Draigh?) = deleži Gribelj?; (ii) fragmenta »Dsja«/»Le plum«; (iii) »Gradac?« v št. 4 (poštno naselje Gribelj = 8332 Gradac → možna varianta za isto vas); (iv) folio 46/47 (margini) vs 47/48 (formula).
+- Množični dnevi potrjeni: 19. 2. 1840 ×3 (št. 8–10), 12. 2. 1840 ×2 (št. 3 s24 + 4).
