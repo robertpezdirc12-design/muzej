@@ -33,3 +33,12 @@
 - ★ **Gruble 74** (št. 16, Marius Dragoffl × Catharina Dragoffl) — najvišja hišna št. doslej v seriji; poroka znotraj rodbine Dragoffl/Dragoffe (vez na pilot s23 Dragoši 5).
 - Hišne št. s26: 24?, 18?, 3, 42, 18, 23, 36, **74**, 5, 34, 45, 8, 16; rodbine Starzhinigh (×3!), Angel, Dobsny, Laktzighigh?, Stenar?, Kronigman?...
 - X-OPEN: naselja »Fresen?/Dorst?«, »Trsno?«, »Klac?/Kluc?«; imena [~]; starost neveste št. 14 (20 vs 26); folio-premik (serija marginov interno skladna Δ=2/sken).
+
+## Nadaljevanje 3: s27 (2. 12. 2026) — facts v `p267-s27-facts.json`
+
+- **7 vrstic (št. 1–7, januar 1841)** → skupaj **39/120**; ★ **NOV LETNIK 1841** (glava strani).
+- ★ **Množični dan 3. 1. 1841 ×6** (št. 2–7) — najmočnejši doslej.
+- ★ **Gruble 52 = Anna Pezdirc?** — PEZDIRC v Gribljah 1841 (Šopek: h. 42 = Pezdirc/»Grizin«); X-OPEN 42 vs 52.
+- ★ **Blazh ×2** na isti hiši 41 in isti dan (brata?).
+- Hišne št. s27: 16, 24, 41, 4, 41, 43, 8, 52, 3, 8, 19, 2, 9, 18; rodbine Klopoy?, Klebuchar?, Blazh, Zegarigh? (×2), Novak? (×2), Bizelka?, Vec?righ?, Krugel?, Krečak?, Stenar?.
+- X-OPEN: nova naselja »Podbravi?«, »Dobrau?«; folio-premik (serija marginov ne več skladna).
