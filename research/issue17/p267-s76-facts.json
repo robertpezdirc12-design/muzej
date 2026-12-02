@@ -1,0 +1,52 @@
+{
+  "faza": "P310",
+  "opseg": "s76 — 5 vrstic (št. 6–10; februar 1860)",
+  "metoda": "grobo branje iz izrezov p267-work (dates + L vrstice); desna stran ni brana 1:1 — vse z [~]",
+  "datum": "2. 12. 2026",
+  "vir": "Matricula Online 01738, Podzemelj, Poročna knjiga 1828–1873; CI fetch-matricula",
+  "leto": "1860",
+  "folio": "margini niso berljivi v izrezih [~]",
+  "x_open": [],
+  "VPISI_s76": [
+    {
+      "st": 6,
+      "datum": "8. februar 1860",
+      "kraja": "Lemes? 28 [~] (ženin) / [~] (nevesta)",
+      "zenin": "… [~]",
+      "nevesta": "… [~]",
+      "opomba": "★ Lemes? 28; ★ množični dan 8. 2. (št. 6–8)"
+    },
+    {
+      "st": 7,
+      "datum": "8. februar 1860",
+      "kraja": "Krasin…? 11 [~] (ženin) / [~] (nevesta)",
+      "zenin": "… [~]",
+      "nevesta": "… [~]",
+      "opomba": "★ množični dan ×2"
+    },
+    {
+      "st": 8,
+      "datum": "8. februar 1860",
+      "kraja": "Krasin…? 32 [~] (ženin) / [~] (nevesta)",
+      "zenin": "… [~]",
+      "nevesta": "… [~]",
+      "opomba": "★ množični dan ×3"
+    },
+    {
+      "st": 9,
+      "datum": "12. februar 1860",
+      "kraja": "Gradac 1 (ženin) / [~] (nevesta)",
+      "zenin": "… [~]",
+      "nevesta": "… [~]",
+      "opomba": "★ Gradac 1; par 12. 2. (št. 9–10)"
+    },
+    {
+      "st": 10,
+      "datum": "12. februar 1860",
+      "kraja": "Gradac 1 (ženin) / [~] (nevesta)",
+      "zenin": "… [~]",
+      "nevesta": "… [~]",
+      "opomba": "★ ★ Gradac 1 dvakrat istega dne"
+    }
+  ]
+}

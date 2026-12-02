@@ -1,0 +1,52 @@
+{
+  "faza": "P316",
+  "opseg": "s82 — 5 vrstic (št. 17–18 iz 1861 + št. 1–3 iz 1862)",
+  "metoda": "grobo branje iz izrezov p267-work (dates + L vrstice); desna stran ni brana 1:1 — vse z [~]",
+  "datum": "2. 12. 2026",
+  "vir": "Matricula Online 01738, Podzemelj, Poročna knjiga 1828–1873; CI fetch-matricula",
+  "leto": "1861–1862",
+  "folio": "margini niso berljivi v izrezih [~]",
+  "x_open": [],
+  "VPISI_s82": [
+    {
+      "st": 17,
+      "datum": "24. november 1861",
+      "kraja": "Gradac 1 (ženin) / [~] (nevesta)",
+      "zenin": "… [~]",
+      "nevesta": "… [~]",
+      "opomba": "★ Gradac 1; par 24. 11. (št. 17–18)"
+    },
+    {
+      "st": 18,
+      "datum": "24. november 1861",
+      "kraja": "Otok 23 (ženin) / [~] (nevesta)",
+      "zenin": "… [~]",
+      "nevesta": "… [~]",
+      "opomba": "★ par 24. 11. ×2"
+    },
+    {
+      "st": 1,
+      "datum": "12. jänner 1862",
+      "kraja": "Gradac 31 (ženin) / [~] (nevesta)",
+      "zenin": "… [~]",
+      "nevesta": "… [~]",
+      "opomba": "★ ★ NOVO LETO 1862"
+    },
+    {
+      "st": 2,
+      "datum": "16. februar 1862",
+      "kraja": "Gradac 2 (ženin) / [~] (nevesta)",
+      "zenin": "… [~]",
+      "nevesta": "… [~]",
+      "opomba": "★ Gradac 2"
+    },
+    {
+      "st": 3,
+      "datum": "19. februar 1862",
+      "kraja": "Germ 27 [~] (ženin) / [~] (nevesta)",
+      "zenin": "… [~]",
+      "nevesta": "… [~]",
+      "opomba": "★ Germ (Grm?) 27; prim. s79 Germ 28"
+    }
+  ]
+}

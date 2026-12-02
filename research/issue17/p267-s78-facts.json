@@ -1,0 +1,68 @@
+{
+  "faza": "P312",
+  "opseg": "s78 — 7 vrstic (št. 16–22; april–november 1860)",
+  "metoda": "grobo branje iz izrezov p267-work (dates + L vrstice); desna stran ni brana 1:1 — vse z [~]",
+  "datum": "2. 12. 2026",
+  "vir": "Matricula Online 01738, Podzemelj, Poročna knjiga 1828–1873; CI fetch-matricula",
+  "leto": "1860",
+  "folio": "margini niso berljivi v izrezih [~]",
+  "x_open": [],
+  "VPISI_s78": [
+    {
+      "st": 16,
+      "datum": "30. april 1860",
+      "kraja": "Klošter 38 (ženin) / [~] (nevesta)",
+      "zenin": "… [~]",
+      "nevesta": "… [~]",
+      "opomba": "★ Klošter 38"
+    },
+    {
+      "st": 17,
+      "datum": "4. junij 1860",
+      "kraja": "Vranovice? 3 [~] (ženin) / [~] (nevesta)",
+      "zenin": "… [~]",
+      "nevesta": "… [~]",
+      "opomba": "★ kraj [~] (prim. s81 Vranovic)"
+    },
+    {
+      "st": 18,
+      "datum": "18. junij 1860",
+      "kraja": "Boršt 19 (ženin) / [~] (nevesta)",
+      "zenin": "… [~]",
+      "nevesta": "… [~]",
+      "opomba": "★ Boršt 19"
+    },
+    {
+      "st": 19,
+      "datum": "avgust 1860 [~]",
+      "kraja": "Rav…tina 47 [~] (ženin; »in Croatien«) / [~] (nevesta)",
+      "zenin": "… [~]",
+      "nevesta": "… [~]",
+      "opomba": "★ ★ čezmejni ženin (Croatien) drugič (prim. s62)"
+    },
+    {
+      "st": 20,
+      "datum": "15. oktober 1860",
+      "kraja": "Fučkovci? 3 [~] (ženin) / [~] (nevesta)",
+      "zenin": "… [~]",
+      "nevesta": "… [~]",
+      "opomba": "★ kraj [~]"
+    },
+    {
+      "st": 21,
+      "datum": "15. oktober 1860",
+      "kraja": "Gradac 16 (ženin) / [~] (nevesta)",
+      "zenin": "… [~]",
+      "nevesta": "… [~]",
+      "opomba": "★ par 15. 10. (št. 20–21)"
+    },
+    {
+      "st": 22,
+      "datum": "26. november 1860",
+      "kraja": "Gradac 14 (ženin) / [~] (nevesta)",
+      "zenin": "… [~]",
+      "nevesta": "… [~]",
+      "opomba": "★ Gradac 14"
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "faza": "P318",
+  "opseg": "s84 — 5 vrstic (št. 9–13; marec–november 1862)",
+  "metoda": "grobo branje iz izrezov p267-work (dates + L vrstice); desna stran ni brana 1:1 — vse z [~]",
+  "datum": "2. 12. 2026",
+  "vir": "Matricula Online 01738, Podzemelj, Poročna knjiga 1828–1873; CI fetch-matricula",
+  "leto": "1862",
+  "folio": "margini niso berljivi v izrezih [~]",
+  "x_open": [],
+  "VPISI_s84": [
+    {
+      "st": 9,
+      "datum": "2. marec 1862",
+      "kraja": "Trebe…vas? 10 [~] (ženin; tuja župnija [~]) / [~] (nevesta)",
+      "zenin": "… [~]",
+      "nevesta": "… [~]",
+      "opomba": "★ ženin iz druge župnije [~]"
+    },
+    {
+      "st": 10,
+      "datum": "9. junij 1862",
+      "kraja": "Moverna vas? 3 [~] (ženin; »Pfarr Semič«) / [~] (nevesta)",
+      "zenin": "… [~]",
+      "nevesta": "… [~]",
+      "opomba": "★ ★ ženin iz župnije Semič"
+    },
+    {
+      "st": 11,
+      "datum": "26. oktober 1862",
+      "kraja": "Gradac 1 (ženin) / [~] (nevesta)",
+      "zenin": "… [~]",
+      "nevesta": "… [~]",
+      "opomba": "★ Gradac 1"
+    },
+    {
+      "st": 12,
+      "datum": "26. november 1862",
+      "kraja": "Pra…tina 48 [~] (ženin) / [~] (nevesta)",
+      "zenin": "… [~]",
+      "nevesta": "… [~]",
+      "opomba": "★ kraj [~]; par 26. 11. (št. 12–13)"
+    },
+    {
+      "st": 13,
+      "datum": "26. november 1862",
+      "kraja": "Grüblen 30 (ženin) / [~] (nevesta)",
+      "zenin": "… [~]",
+      "nevesta": "… [~]",
+      "opomba": "★ par 26. 11. ×2"
+    }
+  ]
+}

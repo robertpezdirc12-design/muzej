@@ -1,0 +1,52 @@
+{
+  "faza": "P311",
+  "opseg": "s77 — 5 vrstic (št. 11–15; februar 1860)",
+  "metoda": "grobo branje iz izrezov p267-work (dates + L vrstice); desna stran ni brana 1:1 — vse z [~]",
+  "datum": "2. 12. 2026",
+  "vir": "Matricula Online 01738, Podzemelj, Poročna knjiga 1828–1873; CI fetch-matricula",
+  "leto": "1860",
+  "folio": "margini niso berljivi v izrezih [~]",
+  "x_open": [],
+  "VPISI_s77": [
+    {
+      "st": 11,
+      "datum": "15. februar 1860",
+      "kraja": "Kap…se? 6 [~] (ženin) / [~] (nevesta)",
+      "zenin": "… [~]",
+      "nevesta": "… [~]",
+      "opomba": "★ kraj [~]; ★ množični dan 15. 2. (št. 11–13)"
+    },
+    {
+      "st": 12,
+      "datum": "15. februar 1860",
+      "kraja": "Otok 8 (ženin) / [~] (nevesta)",
+      "zenin": "… [~]",
+      "nevesta": "… [~]",
+      "opomba": "★ množični dan ×2"
+    },
+    {
+      "st": 13,
+      "datum": "15. februar 1860",
+      "kraja": "Grüblen 44 (ženin) / [~] (nevesta)",
+      "zenin": "… [~]",
+      "nevesta": "… [~]",
+      "opomba": "★ množični dan ×3"
+    },
+    {
+      "st": 14,
+      "datum": "19. februar 1860",
+      "kraja": "Gradac 36 (ženin) / [~] (nevesta)",
+      "zenin": "… [~]",
+      "nevesta": "… [~]",
+      "opomba": "★ par 19. 2. (št. 14–15)"
+    },
+    {
+      "st": 15,
+      "datum": "19. februar 1860",
+      "kraja": "Krasinz 36 (ženin) / [~] (nevesta)",
+      "zenin": "… [~]",
+      "nevesta": "… [~]",
+      "opomba": "★ Krasinz oblika; par 19. 2. ×2"
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "faza": "P317",
+  "opseg": "s83 — 5 vrstic (št. 4–8; februar–marec 1862)",
+  "metoda": "grobo branje iz izrezov p267-work (dates + L vrstice); desna stran ni brana 1:1 — vse z [~]",
+  "datum": "2. 12. 2026",
+  "vir": "Matricula Online 01738, Podzemelj, Poročna knjiga 1828–1873; CI fetch-matricula",
+  "leto": "1862",
+  "folio": "margini niso berljivi v izrezih [~]",
+  "x_open": [],
+  "VPISI_s83": [
+    {
+      "st": 4,
+      "datum": "19. februar 1862",
+      "kraja": "Otok 3 (ženin) / [~] (nevesta)",
+      "zenin": "… [~]",
+      "nevesta": "… [~]",
+      "opomba": "★ množični dan 19. 2. (št. 4–5; +s82 št. 3 = ×3)"
+    },
+    {
+      "st": 5,
+      "datum": "19. februar 1862",
+      "kraja": "Doh…? 3 [~] (ženin; »Pfarr Cernemel«) / [~] (nevesta)",
+      "zenin": "… [~]",
+      "nevesta": "… [~]",
+      "opomba": "★ ★ ženin iz župnije Črnomelj (Cernemel)"
+    },
+    {
+      "st": 6,
+      "datum": "23. februar 1862",
+      "kraja": "Gradac 1 (ženin) / [~] (nevesta)",
+      "zenin": "… [~]",
+      "nevesta": "… [~]",
+      "opomba": "★ Gradac 1"
+    },
+    {
+      "st": 7,
+      "datum": "26. februar 1862",
+      "kraja": "Gradac 1 (ženin) / [~] (nevesta)",
+      "zenin": "… [~]",
+      "nevesta": "… [~]",
+      "opomba": "★ Gradac 1"
+    },
+    {
+      "st": 8,
+      "datum": "2. marec 1862",
+      "kraja": "Gradac 1 (ženin) / [~] (nevesta)",
+      "zenin": "… [~]",
+      "nevesta": "… [~]",
+      "opomba": "★ Gradac 1 tretjič zapored"
+    }
+  ]
+}

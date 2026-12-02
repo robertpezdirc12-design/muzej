@@ -1,0 +1,36 @@
+{
+  "faza": "P308",
+  "opseg": "s74 — 3 vrstice (št. 15–17; november 1859)",
+  "metoda": "grobo branje iz izrezov p267-work (dates + L vrstice); desna stran ni brana 1:1 — vse z [~]",
+  "datum": "2. 12. 2026",
+  "vir": "Matricula Online 01738, Podzemelj, Poročna knjiga 1828–1873; CI fetch-matricula",
+  "leto": "1859",
+  "folio": "margini niso berljivi v izrezih [~]",
+  "x_open": [],
+  "VPISI_s74": [
+    {
+      "st": 15,
+      "datum": "20. november 1859",
+      "kraja": "Gradac 1 (ženin) / [~] (nevesta)",
+      "zenin": "… [~]",
+      "nevesta": "… [~]",
+      "opomba": "★ Gradac 1 — niz se nadaljuje (s72–s74)"
+    },
+    {
+      "st": 16,
+      "datum": "20. november 1859",
+      "kraja": "Grüblen 21 (ženin) / [~] (nevesta)",
+      "zenin": "… [~]",
+      "nevesta": "… [~]",
+      "opomba": "★ množični dan 20. 11. (št. 15–16)"
+    },
+    {
+      "st": 17,
+      "datum": "23. november 1859",
+      "kraja": "Jesine? 25 [~] (ženin) / [~] (nevesta)",
+      "zenin": "… [~]",
+      "nevesta": "… [~]",
+      "opomba": "★ kraj [~]"
+    }
+  ]
+}

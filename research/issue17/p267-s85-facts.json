@@ -1,0 +1,52 @@
+{
+  "faza": "P319",
+  "opseg": "s85 — 5 vrstic (št. 1–5; februar 1863)",
+  "metoda": "grobo branje iz izrezov p267-work (dates + L vrstice); desna stran ni brana 1:1 — vse z [~]",
+  "datum": "2. 12. 2026",
+  "vir": "Matricula Online 01738, Podzemelj, Poročna knjiga 1828–1873; CI fetch-matricula",
+  "leto": "1863",
+  "folio": "margini niso berljivi v izrezih [~]",
+  "x_open": [],
+  "VPISI_s85": [
+    {
+      "st": 1,
+      "datum": "2. februar 1863",
+      "kraja": "Gradac 6 (ženin) / [~] (nevesta)",
+      "zenin": "… [~]",
+      "nevesta": "… [~]",
+      "opomba": "★ ★ NOVO LETO 1863"
+    },
+    {
+      "st": 2,
+      "datum": "4. februar 1863",
+      "kraja": "Podzemelj 28 (ženin) / [~] (nevesta)",
+      "zenin": "… [~]",
+      "nevesta": "… [~]",
+      "opomba": "★ množični dan 4. 2. (št. 2–4)"
+    },
+    {
+      "st": 3,
+      "datum": "4. februar 1863",
+      "kraja": "Primostek 8 (ženin) / [~] (nevesta)",
+      "zenin": "… [~]",
+      "nevesta": "… [~]",
+      "opomba": "★ Primostek 8; množični dan ×2"
+    },
+    {
+      "st": 4,
+      "datum": "4. februar 1863",
+      "kraja": "Cerkovice 26 [~] (ženin) / [~] (nevesta)",
+      "zenin": "… [~]",
+      "nevesta": "… [~]",
+      "opomba": "★ Cerkovice (prim. s65/s64); množični dan ×3"
+    },
+    {
+      "st": 5,
+      "datum": "11. februar 1863",
+      "kraja": "Cerkovice 14 [~] (ženin) / [~] (nevesta)",
+      "zenin": "… [~]",
+      "nevesta": "… [~]",
+      "opomba": "★ Cerkovice 14"
+    }
+  ]
+}
