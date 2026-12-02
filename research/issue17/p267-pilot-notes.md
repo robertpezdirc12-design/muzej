@@ -287,8 +287,8 @@
 - ★ Ženin 48 let (R4) — star; nevesta 16 let (R6) — mlajša.
 - Desna stran ni brana 1:1 — grobo, vse z [~].
 
-### Serija s38–s49 — ZAKLJUČENA (12 skenov, 101 vrstica)
-s38 (8) + s39 (8) + s40 (9) + s41 (8) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + s46 (10) + s47 (8) + s48 (9) + s49 (8) = **101 vrstica**; folio 71→94 (Δ=2 vsi); leto 1845→1850; množični dnevi: 29. 6. 1845 ×7 (s37, pred-serija), 4. ×7 (s44/s45), 14. ×9? (s45/s46), 6. 2. ×5 (s48); X-OPEN rešitve v ločenem passu (Obl? 8+, 9to 7+, Osvit?/Dvan? 6+, Grubli/Pristaj/Dobrn?/Grun? skupine).
+### Serija s38–s49 — ZAKLJUČENA (12 skenov, 102 vrstici)
+s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + s46 (10) + s47 (8) + s48 (9) + s49 (8) = **102 vrstici**; folio 71→94 (Δ=2 vsi); leto 1845→1850; množični dnevi: 29. 6. 1845 ×7 (s37, pred-serija), 4. ×7 (s44/s45), 14. ×9? (s45/s46), 6. 2. ×5 (s48); X-OPEN rešitve v ločenem passu (Obl? 8+, 9to 7+, Osvit?/Dvan? 6+, Grubli/Pristaj/Dobrn?/Grun? skupine).
 
 ## Nadaljevanje 26: s50 (2. 12. 2026) — facts v `p267-s50-facts.json` (NOVA SERIJA s50–s61)
 
@@ -447,8 +447,8 @@ s38 (8) + s39 (8) + s40 (9) + s41 (8) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 
 ## Nadaljevanje 37: s61 (2. 12. 2026) — facts v `p267-s61-facts.json` — ZADNJI SKEN SERIJE s50–s61
 
-- **9 vrstic (22. jänner – 2. februar 1856)**; margini **117/118** (korak 115→117 = 2 SKLADEN); ★ ★ ★ **LETO 1856 (celica »1856« — TRETJE LETO v seriji!)**; meseci: Jänner (R1–R6), Februar (R7–R9).
-- ★ ★ ★ **LETO 1856 POTRJENO — TRETJE LETO v seriji**: 1851/1852 (s50–s52), 1853 (s53–s55), 1854 (s56–s58), 1855 (s58–s60), 1856 (s60–s61); ★ ★ ★ s60 R7–R9 (jänner 1856?) SEDAJ POTRJENO (s61 R1–R6 jänner 1856).
+- **9 vrstic (22. jänner – 2. februar 1856)**; margini **117/118** (korak 115→117 = 2 SKLADEN); ★ ★ ★ **LETO 1856 (celica »1856« — ŠESTO LETO v seriji!)**; meseci: Jänner (R1–R6), Februar (R7–R9).
+- ★ ★ ★ **LETO 1856 POTRJENO — ŠESTO LETO v seriji**: 1851/1852 (s50–s52), 1853 (s53–s55), 1854 (s56–s58), 1855 (s58–s60), 1856 (s60–s61); ★ ★ ★ s60 R7–R9 (jänner 1856?) SEDAJ POTRJENO (s61 R1–R6 jänner 1856).
 - ★ ★ ★ **R8 POPRAVEK**: »Februar« (podčrtano); R8 »30. Februar 1856? [~]« — 30. februar NEMOGOČ (v nobenem letu ga ni) → 30. Jänner [~] ali drug mesec — ODPR.
 - ★ ★ ★ **MNOŽIČNI DAN 23. Jänner 1856 ×3 (R2–R4) — DESETI v seriji (v letu 1856!)**; ★ ★ ★ **MNOŽIČNI DAN 30. Jänner 1856 ×3 (R6–R8; R8 z popravki [~]) — enajsti v seriji**.
 - ★ ★ ★ **NOVA ONOMASTIKA ×3**: »Planiš? [~]« (R2 ženin — možno motno branje Prstli?/Planina?), »Mlchk? 2? [~]« (R5 nevesta — Mlchk? NOVA hišna?), »Dobrna? 4? [~]« (R9 ženin — možna POTRDITEV s50–s55) — vsi EDINI pojava — ODPR.
@@ -457,14 +457,14 @@ s38 (8) + s39 (8) + s40 (9) + s41 (8) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 - ★ ★ ★ Prstli?/Grubli SKUPINI prevladujeta (skupaj ≥67 hišnih v seriji s50–s61) — KRITIČNO ZA identiteto obeh skupin.
 - ★ ★ Mlchk? 42 (R5 nevesta) = Mlchk? SKUPINA (s53/s54/s57/s60) — NOVA hišna?; ★ Obl? 4 (R3) = NOVA hišna za Obl? skupino; ★ ★ Grubli 24 (R7) = možna POTRDITEV s56 R3/R4 (druga pojava?); ★ ★ »Doly« SKUPINA (Grun? Doly 13/21 R4 — NOVI hišni + možna ZAMENjava istega priimka).
 - ★ ★ ★ starosti: R9 48/47 (skoraj enaki — stara starost?); R8 ženin 49 (druga najstarejša v seriji po s58 R8 49); R1 23/16 (7 let).
-- ★ ★ ★ ZAPIS SKENA: folio 117/118 — SKLADEN (korak 2 od s60 115/116); ★ ★ ★ **ZADNJI SKEN SERIJE s50–s61 (12 skenov, folio 95→118, leta 1851–1856, ~106 vrstic skupaj)**.
+- ★ ★ ★ ZAPIS SKENA: folio 117/118 — SKLADEN (korak 2 od s60 115/116); ★ ★ ★ **ZADNJI SKEN SERIJE s50–s61 (12 skenov, folio 95→118, leta 1851–1856, 109 vrstic skupaj)**.
 - Desna stran ni brana 1:1 — grobo, vse z [~].
 
 ## Nadaljevanje 38: katalog Del C za s50–s61 (2. 12. 2026) — ZAKLJUČEK SERIJE
 
-- **Del C dodan v `p267-houses-catalog.md`** (233 vrstice): 12 skenov (s50–s61), 106 vrstic, 198 parov (naselje, hišna); folio 95→118; leta 1851–1856.
+- **Del C dodan v `p267-houses-catalog.md`** (233 vrstice): 12 skenov (s50–s61), 109 vrstic, 198 parov (naselje, hišna); folio 95→118; leta 1851–1856.
 - **Glavne skupine Dela C:** Grubli? 27 hiš (združeno z Grubi? — ista skupina); **Prstli? 27 hiš** (1, 2, 3, 4, 5, 6, 7, 9, 10, 12, 13, 14, 19, 21, 23, 24, 26, 28, 29, 30, 32, 34, 39, 40, 43, 60, 64); Obl? 9; Prvn?l? 7; Dobrna 6; 9to 5; Grun? Doly 5; Prunfing? 5; Loopf?/Loonpf? 5 (združeno); Dobrau? 3; Fip?n? 3; Otbl? 3; Zablna? 3; Dmnk? 2; Loopf? 2; M?lling 2; Mlchk? 2; Zmnk? 2; Pfarr?…? 2.
 - **★ ★ ★ PRSTLI? 27 hiš = NAJVEČJA SKUPINA serije** (pred Grubli 27 — izenačeno!, a z X-OPEN možno zamenjavo Prstli?/Pristaj?); ★ Grubli?+Grubi? 27 hiš (skupaj z Delom B: Grubli 29 + Grubli 27 = ≥56).
 - **Manjše skupine (1 hišna):** Am?d?…?, Ble?j?n?, Bregun?, Brust? (NOVO), F?…?, Grun?, Grund?, Grunt?, Kljufec? (NOVO), Mal? L?…?, M?lln?, Mling?, P?r?…?, Primo?, Primošt?, Sabl?l?c? (NOVO), Savo? gupfn (NOVO), Stupnig?, Šva?j?, Švric? — skupaj 20.
 - **Nova X-OPEN naselja serije:** Zablna? (3 pojave — NOVO NASELJE), ZALAR? (≥6 pojav — NOVA DRUŽINA), Sabl?l?c?, Kljufec?, Savo? gupfn, Brust?, Hance?, Horyak?, Planiš?, Stupnig?; »+ ln« podnapis ×3+.
-- **Skupaj serija s50–s61: 12 skenov, 106 vrstic, folio 95→118, leta 1851–1856 (6 let!)** — odprtih X-OPEN: Prstli?/Pristaj? (KRITIČNO), ZALAR?, Prstli?/Prunfing? (možna zamenjava), 23./30. Jänner množična dneva, s60 R7 novo leto, s61 R8 30. februar nemogoč, mesec R8–R9 s59, s61 R2/R3 podnapisi.
+- **Skupaj serija s50–s61: 12 skenov, 109 vrstic, folio 95→118, leta 1851–1856 (6 let!)** — odprtih X-OPEN: Prstli?/Pristaj? (KRITIČNO), ZALAR?, Prstli?/Prunfing? (možna zamenjava), 23./30. Jänner množična dneva, s60 R7 novo leto, s61 R8 30. februar nemogoč, mesec R8–R9 s59, s61 R2/R3 podnapisi.

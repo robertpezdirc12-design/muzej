@@ -2,7 +2,7 @@
 
 Nastalo: 2. 12. 2026 · metoda: programska ekstrakcija iz `p267-pilot-facts.json` in `p267-s25…s37-facts.json` (polje `kraja` vsake vrstice).
 Obseg: 15 skenov, 125 vrstic, 238 parov (naselje, hišna). Hišne št. v tej matriki so **prebivališke, ne edinstvene** (ista št. se pojavi kot ženinova in nevestina; s35/s36/s37).
-**Dodano 2. 12. 2026: Del B (serija s38–s49, 12 skenov, 101 vrstica, 179 parov) in Del C (serija s50–s61, 12 skenov, 106 vrstic, 198 parov) — glej spodnja dela datoteke.** Skupaj: 39 skenov, 332 vrstice, 436 parov.
+**Dodano 2. 12. 2026: Del B (serija s38–s49, 12 skenov, 102 vrstici, 179 parov) in Del C (serija s50–s61, 12 skenov, 109 vrstic, 198 parov) — glej spodnja dela datoteke.** Skupaj: 39 skenov, 336 vrstic, 615 parov (238 + 179 + 198; v katalogu navedenih 488 unikatnih parov: 187 + 159 + 142).
 
 **Omejitve:** priimki so groba heuristika iz polj `zenin`/`nevesta` (zadnji bes pred krajškim priponkom); niso paleografsko potrjeni. Tokeni kot »Le«/»Dsja?«/»full« niso priimki, temveč ostanki krajših priponk — brati skupaj z virom (facts JSON). Naselja z manj kot 2 hišami so v spodnjem razdelku.
 **Združitve (X-OPEN):** Krafing?=Krajing?/Kranovig?/Granovige?/Krag[s]ovigh?; Dobršt?=Dobrau?/Dobran?/Draffigh?; Zinkofče?=Zarkofče?; Matingg?=Mottling?=Gass; Primošt?=Primojost?; Oberdo?=Obervl?.
@@ -344,7 +344,7 @@ Pilot v `src/data/atlas/houses.ts` šele po človeški paleografski potrditvi im
 ## Del B: serija s38–s49 — katalog hišnih številk (dodano 2. 12. 2026)
 
 Nastalo: 2. 12. 2026 · metoda: programska ekstrakcija iz `p267-s38…s49-facts.json` (polje `kraja` vsake vrstice).
-Obseg: 12 skenov, 101 vrstica, 179 parov (naselje, hišna) v Delu B.
+Obseg: 12 skenov, 102 vrstici, 179 parov (naselje, hišna) v Delu B.
 
 **Omejitve (Del B):** priimki v tabelah so groba heuristika (včasih imensko ime namesto priimka) in NISO paleografsko potrjeni — vir resnice so facts JSON (`p267-sNN-facts.json`, polji `zenin`/`nevesta`/`kraja`). Hišne št. z [?] v facts so negotove in tu brez oznake. Del B je indeks, ne nadomestek 1:1 branja.
 
@@ -654,7 +654,7 @@ Obseg: 12 skenov, 101 vrstica, 179 parov (naselje, hišna) v Delu B.
 ## Del C: serija s50–s61 — katalog hišnih številk (dodano 2. 12. 2026)
 
 Nastalo: 2. 12. 2026 · metoda: programska ekstrakcija iz `p267-s50…s61-facts.json` (polje `kraja` vsake vrstice).
-Obseg: 12 skenov (s50–s61), 106 vrstic, 198 parov (naselje, hišna) v Delu C; folio 95→118; leta 1851–1856.
+Obseg: 12 skenov (s50–s61), 109 vrstic, 198 parov (naselje, hišna) v Delu C; folio 95→118; leta 1851–1856.
 
 **Omejitve (Del C):** priimki v tabelah so groba heuristika (včasih imensko ime namesto priimka) in NISO paleografsko potrjeni — vir resnice so facts JSON (`p267-sNN-facts.json`, polji `zenin`/`nevesta`/`kraja`). Hišne št. z [?] v facts so negotove in tu brez oznake. Del C je indeks, ne nadomestek 1:1 branja.
 

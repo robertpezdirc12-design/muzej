@@ -1,13 +1,13 @@
 {
   "faza": "P272 — serija s50–s61 (nova serija; CI fetch-matricula run 46967176625; sken s61 = zadnji sken nove serije)",
-  "opseg": "s61 — 9 vrstic (št. 1–9); margini 117/118; ★ ★ ★ letnica 1856 (celica »1856« — TRETJE LETO v seriji!); meseci: Jänner (R1–R6), Februar (R7–R9)",
+  "opseg": "s61 — 9 vrstic (št. 1–9); margini 117/118; ★ ★ ★ letnica 1856 (celica »1856« — ŠESTO LETO v seriji!); meseci: Jänner (R1–R6), Februar (R7–R9)",
   "metoda": "AGENT-VIZIJA (Read-tool: s61.jpg celotni sken + 2× cropi z_dates_a/z_dates_b (datum+Wohnort+hišne+imena za vse vrstice) + dates_top 1:1; desna stran grobo, vse z [~])",
   "datum": "2026-12-02",
   "vir": "Matricula Online 01738, Podzemelj, Poročna knjiga 1828–1873; sken s61 (levo = Brautgam, desno = Eltern/Beystände/Urkunden/Unterschrift)",
-  "leto": "★ ★ ★ 1856 (celica »1856« — TRETJE LETO v seriji po 1851–1854 in 1855); ★ ★ ★ NOVO LETO POTRJENO (R7–R9 jänner 1856 nadaljuje s60 R7–R9); dnevi: 22. (R1), 23.×3 (R2–R4), 24. (R5), 30.×3 (R6–R8), 2. (R9); meseci: Jänner (R1–R6: 22./23./23./23./24./30.), Februar (R7–R9: 30.?/2./2.); ★ ★ ★ R8–R9 POPRAVKI: »Februar« (podčrtano); R8 »30. Februar 1856? [~]« — 30. februar NEMOGOČ (v nobenem letu ga ni) → 30. Jänner [~] ali drug mesec — ODPR",
+  "leto": "★ ★ ★ 1856 (celica »1856« — ŠESTO LETO v seriji po 1851–1855); ★ ★ ★ NOVO LETO POTRJENO (R7–R9 jänner 1856 nadaljuje s60 R7–R9); dnevi: 22. (R1), 23.×3 (R2–R4), 24. (R5), 30.×3 (R6–R8), 2. (R9); meseci: Jänner (R1–R6: 22./23./23./23./24./30.), Februar (R7–R9: 30.?/2./2.); ★ ★ ★ R8–R9 POPRAVKI: »Februar« (podčrtano); R8 »30. Februar 1856? [~]« — 30. februar NEMOGOČ (v nobenem letu ga ni) → 30. Jänner [~] ali drug mesec — ODPR",
   "folio": "margini berljivo: leva 117, desna 118 — korak s60→s61 = 2 (115→117) SKLADEN; glava »Trauungs= / Buch«",
   "x_open": [
-    "★★ ★ ★ LETO 1856 POTRJENO (celica »1856« — TRETJE LETO v seriji): ★ s60 R7–R9 (jänner 1856?) SEDAJ POTRJENO (s61 R1–R6 jänner 1856); ★ ★ NOVO LETO v seriji — 1851/1852 (s50–s52), 1853 (s53–s55), 1854 (s56–s58), 1855 (s58–s60), 1856 (s60–s61)",
+    "★★ ★ ★ LETO 1856 POTRJENO (celica »1856« — ŠESTO LETO v seriji): ★ s60 R7–R9 (jänner 1856?) SEDAJ POTRJENO (s61 R1–R6 jänner 1856); ★ ★ NOVO LETO v seriji — 1851/1852 (s50–s52), 1853 (s53–s55), 1854 (s56–s58), 1855 (s58–s60), 1856 (s60–s61)",
     "★★ ★ R8 POPRAVEK: »Februar« (podčrtano); R8 »30. Februar 1856? [~]« — 30. februar NEMOGOČ (v nobenem letu ga ni) → 30. Jänner [~] ali drug mesec — ODPR",
     "★★ ★ MNOŽIČNI DAN 23. Jänner 1856 ×3 (R2–R4) — DESETI v seriji (a v letu 1856!); ★ ★ MNOŽIČNI DAN 30. Jänner 1856 ×3 (R6–R8; R8 z popravki [~]) — enajsti v seriji",
     "★★ NOVA ONOMASTIKA: »Planiš? [~]« (R2 ženin — možno motno branje Prstli?/Planina?); »Mlchk? 2? [~]« (R5 nevesta — Mlchk? skupina NOVA hišna?); »Dobrna? 4? [~]« (R9 ženin — možna POTRDITEV s50–s55) — vsi EDINI pojava — ODPR",
@@ -15,7 +15,7 @@
     "★ Prstli? ≥23 hišnih (s61: R2 29, R2 nevesta 8, R3 nevesta 14?, R4 13?, R5 21?, R6 32?, R6 nevesta 6?, R7 12?, R9 19?); ★ ★ ★ PRSTLI?/PRISTAJ? X-OPEN ŠE BOLJ KRITIČEN",
     "★ Grubli ≥44 hišnih (s61: R2 8, R4 13, R5 15, R6 24, R6 nevesta 6, R7 12, R8 24?, R9 24 — ≥8 NOHIH); ★ Grubli SKUPINA prevladuje (kot v s60)",
     "★ Prstli?/Grubli SKUPINI prevladujeta (skupaj ≥67 hišnih v seriji s50–s61) — KRITIČNO ZA identiteto obeh skupin",
-    "★ ★ ★ ZAPIS SKENA: folio 117/118 — SKLADEN (korak 2 od s60 115/116); ★ ★ ★ ZADNJI SKEN SERIJE s50–s61 (12 skenov, folio 95→118, leta 1851–1856, ~106 vrstic skupaj)",
+    "★ ★ ★ ZAPIS SKENA: folio 117/118 — SKLADEN (korak 2 od s60 115/116); ★ ★ ★ ZADNJI SKEN SERIJE s50–s61 (12 skenov, folio 95→118, leta 1851–1856, 109 vrstic skupaj)",
     "★ Desna stran (starši/Urkunden) ni brana 1:1 — grobo, vse z [~]"
   ],
   "VPISI_s61": [
@@ -25,7 +25,7 @@
       "kraja": "Grubli? [~] 29? (ženin) / [~] 2 [~] (nevesta)",
       "zenin": "Nic?l?…? [~] (podnapis »Prstli? ln? [~]«?), 23 let",
       "nevesta": "Luc?ija? … [~], 16 let",
-      "opomba": "★ ★ ★ LETO 1856 (celica »1856«) — TRETJE LETO v seriji; ★ ★ ★ NOVO LETO v seriji (nadgradnja na s60 R7–R9); ★ ★ ★ Podnapis »Prstli? ln? [~]« — možna POTRDITEV X-OPEN — ODPR; ★ starosti 23/16 (7 let)"
+      "opomba": "★ ★ ★ LETO 1856 (celica »1856«) — ŠESTO LETO v seriji; ★ ★ ★ NOVO LETO v seriji (nadgradnja na s60 R7–R9); ★ ★ ★ Podnapis »Prstli? ln? [~]« — možna POTRDITEV X-OPEN — ODPR; ★ starosti 23/16 (7 let)"
     },
     {
       "st": 2,
