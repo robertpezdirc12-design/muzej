@@ -1,0 +1,42 @@
+{
+  "faza": "P267-nadaljevanje-5",
+  "opseg": "s29 — peti prirastek po pilotu (za s25–s28: p267-s2[5-8]-facts.json)",
+  "metoda": "AGENT-VIZIJA (Read-tool: s29.jpg celotni sken + L_r2..L_r7 1:1; brez VLM klicev)",
+  "datum": "2026-12-02",
+  "vir": "Matricula Online 01738, Podzemelj, Poročna knjiga 1828–1873; sken s29 (levo = Brautigham/Braut, desno = Eltern/Beystände)",
+  "leto": "1841 (isti letnik kot s27/s28)",
+  "folio": "margini beremo 53/54 [~] — X-OPEN-folio nadaljuje (s25 46/47? … s28 51/52?, s29 53/54?)",
+  "vrstice": "margini 15–21 → VPISI 1841, št. 15–21 (nadaljevanje s28, ki se konča s št. 14 = 17. 2. 1841)",
+
+  "MASNICNI_DNI": "★ 17. 2. 1841 = ×4 SKOZAJ čez mejno črto s28/s29 (s28 št. 13–14 + s29 št. 15–16) — množični dan se razteza čez dva skena; skupaj z 3. 1. ×6 in 10. 1. ×4 je leto 1841 doslej množično najbolj aktivno",
+
+  "VPISI_s29": [
+    { "st": 15, "datum": "17. februar 1841", "kraja": "Primojost? [~] 3 × Primojost? [~] 13", "zenin": "Georg Toraj? iz Gribelj? Dsja? (27 let)", "nevesta": "Anna Toraj? iz Gribelj? Le plum? (22 let)", "opomba": "Toraj? ×2 na istem danu; hiši 3 in 13 (Primojost?)" },
+    { "st": 16, "datum": "17. februar 1841", "kraja": "Primojost? [~] 13 × Primojost? [~] 3", "zenin": "Niclaus Toraj? iz Gribelj? Dsja? (19 let)", "nevesta": "Barbara Toraj? iz Gribelj? Le plum? (20 let)", "opomba": "★ ZRCALNI par s št. 15 (3×13 in 13×3) — kot pilotski Strunig?/Poschen (s24, 1./2. 2. 1840: h1×h21 / h21×h1); verjetno dve sestrski hiši, ki si izmenjata partnerja" },
+    { "st": 17, "datum": "22. februar 1841", "kraja": "Obran? [~] 10 × Gruble 63", "zenin": "Johann Sturigh? Krz? [full Gribelj?] Dsja? Wibling? (23 let)", "nevesta": "Catharina Krz? [~] iz Gribelj? Le plum? (18 let)", "opomba": "★ GRUBLE 63 — druga najvišja hišna št. doslej (po 74)" },
+    { "st": 18, "datum": "12. maj 1841", "kraja": "Gruble 17 × Granovige [~] 14", "zenin": "Johann Kral? full Gribelj? (20 let)", "nevesta": "Margaretha Lešlar? [~] full Gribelj? Le plum? (23 let)", "opomba": "Gruble 17 nova; Granovige 14 (consolidacija Krajing≈Granovige nadaljevana)" },
+    { "st": 19, "datum": "24. maj 1841", "kraja": "Semonigh? hof [~] × Obranik? [~] 17", "zenin": "Niclaus Strigar? [~] iz Gribelj? Dsja? (26 let)", "nevesta": "Dorothea Strigar?ghigh? [~] iz Gribelj? Le plum? (20 let)", "opomba": "novi naselji »Semonigh? hof« (brez št.) in »Obranik?« — sorodna »Obran?« (s28 št. 8)? [~]; Strigar? ×2" },
+    { "st": 20, "datum": "[~] 4. [~] 1841", "kraja": "Podbrd? [~] 11 × Draigh? [~] 12", "zenin": "Stanislav Kral? iz Gribelj? [~23/25] let", "nevesta": "Catharina Lešgar? [~] iz Gribelj? Le plum? [~41/21] let", "opomba": "datum [~] (mesec neberljiv 1:1); starost neveste 41 (1:1) vs 21 (celotni sken) — možno drugotna poroka [~]" },
+    { "st": 21, "datum": "3. junij 1841", "kraja": "Semel [~] 19 × Semel [~] 19", "zenin": "Niclaus Milhr? [~] iz Gribelj? (21 let)", "nevesta": "Maria Lešnar? [~] iz Gribelj? Le plum? [~24/29] let", "opomba": "★ OBE STRANKI z SEMEL 19 — ista hiša za oba! (piska? sorodstvena poroka? X-OPEN); pilot je Semel vodil kot ločen kraj (24/22/27) — tu »iz Gribelj« ob obeh → Semel morda delež Gribelj [~]" }
+  ],
+
+  "GRIBLJE_NOVO_s29": [
+    "hišne št. s29 (berljivo): 3 (Primojost?), 13 (Primojost?), 10 (Obran?), 63 (Gruble), 17 (Gruble), 14 (Granovige), 17 (Obranik?), 11 (Podbrd?), 12 (Draigh?), 19 (Semel), 19 (Semel)",
+    "★ Gruble 63 (št. 17) — druga najvišja doslej; Gruble 17 (št. 18) — nova",
+    "★ zrcalni par Primojost? 3×13 / 13×3 (št. 15/16, Toraj? ×4) — drugi zrcalni par v seriji po pilotu (Strunig?/Poschen h1×h21)",
+    "★ Semel 19 × Semel 19 (št. 21) — ista hiša za oba stranka",
+    "nove rodbine: Toraj? (×4!), Sturigh?, Krz?, Lešlar?, Strigar? (×2), Lešgar?, Milhr?, Lešnar?; Kral? znova (št. 18, 20)",
+    "naselja: Primojost? (3/13), Obran?/Obranik? (10/17?), Semonigh? hof, Semel (19), Granovige (14), Podbrd? (11), Draigh? (12) — konsolidacija nadaljevana"
+  ],
+
+  "X_OPEN_s29": [
+    "Semel 19 × 19 (št. 21): piska? sorodstvena poroka? Semel = delež Gribelj ali ločen kraj?",
+    "zrcalni par 15/16: potrjen kot pisarska konvencija? (pilot: h1×h21 / h21×h1 — isti vzorec)",
+    "starost neveste št. 20: 41 (1:1) vs 21 (celotni sken); datum št. 20 [~]",
+    "naselji [~]: Semonigh? hof, Obranik? vs Obran?, Semel",
+    "folio-premik: 53/54? — nadaljuje X-OPEN"
+  ],
+
+  "SHTETEVJE": "7 vrstic (št. 15–21, 1841); skupaj s pilotom, s25–s28: 53/120 vrstic serije P267",
+  "SKLEP": "recept potrjen petič; desna stran nepotrebna. Nadaljevanje: s30–s37."
+}

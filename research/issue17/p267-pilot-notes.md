@@ -51,3 +51,13 @@
 - Hišne št. s28: 24, 6, 32, 35, **44, 26**, 28, 32, 2, 15, 13, 15, 18, 13; nove rodbine Rez?, Lovringh?, Klazigh?, Brinz, Pekrafzigh?, Smerdaigh?, Toraj?, Bratovigh?, Krecgar?.
 - Naselja konsolidirajo: Krajing ≈ Krafing ≈ Kranovig ≈ Granovige; Draigh ≈ Draffigh; Podbrd ≈ Podbravi?; Primoj? ≈ Primojost?.
 - X-OPEN: datum št. 8 (3. 1.?); isti priimek obeh strank (Rez?); folio-premik.
+
+## Nadaljevanje 5: s29 (2. 12. 2026) — facts v `p267-s29-facts.json`
+
+- **7 vrstic (št. 15–21, 1841)** → skupaj **53/120**.
+- ★ **17. 2. 1841 = ×4 SKOZAJ čez mejno črto s28/s29** (s28 13–14 + s29 15–16) — množični dan čez dva skena.
+- ★ **Gruble 63** (št. 17) — druga najvišja hišna št. doslej (po 74); **Gruble 17** nova (št. 18).
+- ★ **zrcalni par Primojost? 3×13 / 13×3** (Toraj? ×4, št. 15/16) — drugi zrcalni par v seriji po pilotskem Strunig?/Poschen (h1×h21).
+- ★ **Semel 19 × Semel 19** (št. 21) — ista hiša za oba stranka (X-OPEN: piska/sorodstvena poroka? Semel = delež Gribelj?).
+- Hišne št. s29: 3, 13, 10, 63, 17, 14, 17, 11, 12, 19, 19; rodbine Toraj? (×4!), Sturigh?, Krz?, Lešlar?, Strigar? (×2), Lešgar?, Milhr?, Lešnar?; Kral? znova.
+- X-OPEN: starost neveste 20 (41 vs 21); datum 20 [~]; naselji Semonigh? hof / Obranik?; folio-premik (53/54?).
