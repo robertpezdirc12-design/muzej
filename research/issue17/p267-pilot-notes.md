@@ -179,3 +179,14 @@
 - ★ R2/R3 meja (»August 8« črtano? vs »20.« s prazno mesecno celico) **ni razrešena 1:1** (L_r2/L_r3 nista brana ta krog) — R3 facts so grobe; popravek v kasnejšem passu.
 - ★ Mesecne celice R6–R9 PRAZNE (nadaljevanje?) — meseci nedosledni (X-OPEN).
 - Desna stran ni brana 1:1 — grobo iz celotnega skena, vse z [~].
+
+## Nadaljevanje 17: s41 (2. 12. 2026) — facts v `p267-s41-facts.json`
+
+- **9 vrstic (3. februar → 19. maj 1847)**; margini **77/78** (Δ=2 potrjen); margina letnice razdeljena »18-|47.«; preskok februar→maj brez marec/april [~].
+- ★ **Dobrau 77 = ista kot s39 »Dobrn 77«** (nova hiša Dobršt skupine, potrjena v drugem zapisu); ★ **Dobrau 11 in 23?** novi za skupino (katalog max 34, ima 22/24).
+- ★ Nova X-OPEN naselja: **Otbl?** (R2/R3 ×3 pojavitve), **Zgrab? 6** (R5, s podnaseljem »Dobrau?« [~]).
+- ★ Množična dneva: **5. februar ×3** (R2–R4) in **10.? ×3** (R5–R7) — drugi najmočnejši po s37 (29. 6. 1845 ×7).
+- ★ Onomastika mejnega pasu: »Domanjns?« (R8) že v s37 (TOMAŽIČ) in s39; toponim **»Pristaja?« kot priimek** (R8 ženin) [~].
+- ★ R6: kraj v celici **PRAZEN**, hišna »34 2« [~] (podštevilka/objekt?) — X-OPEN.
+- »Mareding?«/»Hanig?«/»Steurer?«/»Schützig?«/»Viznin?«/»Pribec?«/»Primošt?« — ponovitve priimkov/krajev iz s39–s40 (konsolidacija za katalog na koncu serije).
+- Desna stran ni brana 1:1 — grobo iz celotnega skena, vse z [~].
