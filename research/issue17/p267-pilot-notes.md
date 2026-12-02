@@ -314,3 +314,15 @@ s38 (8) + s39 (8) + s40 (9) + s41 (8) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 - ★ Grubli 11? (R1 nevesta, možna potrditev s46 R1), **Grubli 1 (R4 nevesta) = POTRDITEV pilot 1840**, **Grubli 60 (R6 nevesta) = NOVA hišna**.
 - ★ Onomastika: Prunb?nf? ×3 (R1/R6/R7), Bregunj? ×2 (R3/R5 — možno ista oseba 42 let), Lovren?j? (R4/R8), Pavlin? (R1 nevesta).
 - Desna stran ni brana 1:1 — grobo, vse z [~].
+
+## Nadaljevanje 28: s52 (2. 12. 2026) — facts v `p267-s52-facts.json`
+
+- **8 vidnih vrstic (4., 8., 11.×6 februar 1852)**; 9. vrstica odrezana → s53; margini **99/100**; letnica »185D« (skribarjeva napaka za 1852).
+- ★ **MNOŽIČNI DAN 11. februar 1852 ×6 (R3–R8)** + 9. vrstica (s53) → možno ×7+ — šesti množični dan v seriji.
+- ★ ★ **REŠITEV s50 R2 DVOJNEGA BRANJA**: »Dobrna 11« (R5 ženin) = TRETJA pojava Dobrna skupine (s50: 36/77?, s52: 11) — a možno tudi ista hiša (36/77/11 trije zapisi?) — ODPR TO.
+- ★ **Obl? 19 (R3) in 2 (R7)** = enajsta/dvanajsta potrditev Obl?/Otbl? — hišni 19/2 Nova.
+- ★ NOVI X-OPEN: **Pr?n?…? 30 + »Pf…?Schnig?«** (R1 — možno Prunfing? 30 = s51 R6 ČETRRTA pojava?), **Bregun? 31** (R8 — možno Breginj?!), **Pfarr?…? 22** (R6), **M?lln? 34** (R2 — PETSA pojava M?lling/M?lln?/Mling?).
+- ★ **Fip?n? 9** (R4) = DRUGA pojava (s51: 20/14/2); **Prucating?** (R2 nevesta) = DRUGA pojava (s51 R4).
+- ★ Letnica »185D« + folio Δ=1 (99/100) — IZJEDA od Δ=2 vzorca → oba ODPR TA (1:1 pass).
+- ★ Nevesta 13 let (R1) — najmlajša doslej? (s48 R5: 13).
+- Desna stran ni brana 1:1 — grobo, vse z [~].

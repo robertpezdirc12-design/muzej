@@ -1,0 +1,90 @@
+{
+  "faza": "P271 — serija s50–s61 (nova serija; CI fetch-matricula run 46967176625; sken s52 = tretji sken nove serije)",
+  "opseg": "s52 — 8 vidnih vrstic (št. 1–8; 9. vrstica odrezana na dnu strani → s53); margini 99/100; letnica »185D« (skribarjeva napaka za 1852); mesec Februar; dnevi: 4. (R1), 8. (R2), 11.×6 (R3–R8)",
+  "metoda": "AGENT-VIZIJA (Read-tool: s52.jpg celotni sken + 2× cropi z_dates_a/z_dates_b (datum+Wohnort+hišne+imena za vse vrstice) + dates_top 1:1; desna stran grobo, vse z [~])",
+  "datum": "2026-12-02",
+  "vir": "Matricula Online 01738, Podzemelj, Poročna knjiga 1828–1873; sken s52 (levo = Brautgam, desno = Eltern/Beystände/Urkunden/Unterschrift)",
+  "leto": "1852 — ★ letnica v celici Berljivo »185D« (zadnji znak = napakano »2«; kontekst: s51 ločnica »1852« + februar 1852 → 1852 [~]); mesec: Februar (R1 naslov); dnevi: 4., 8., 11.×6 — ★ MNOŽIČNI DAN 11. februar 1852 ×6 (R3–R8) + 9. vrstica (s53) → možno ×7+ [~]",
+  "folio": "margini berljivo: leva 99, desna 100 — Δ=1 (★ IZJEDA od Δ=2 vzorca vserij 71→98! možno: desna marina 100 pripada s52 desni strani, leva 99 s52 levi — torej Δ=1 med obeh marginama iste razpostavitve; prej preveri v 1:1 passu); glava »Trauungs= / Buch«",
+  "x_open": [
+    "★ LETNICA »185D« — skribarjeva napaka (»2« kot »D«); kontekst 1852 [~] — ODPR TO (1:1 pass)",
+    "★ FOLIO Δ=1 (99/100) — IZJEDA od Δ=2 vzorca (s38–s51: 71/72 → 97/98) — možno drugačno štetje listov; ODPR TO",
+    "★ MNOŽIČNI DAN: 11. februar 1852 ×6 (R3–R8) + 9. vrstica na dnu (s53) → možno ×7+ — ŠESTI/MNOŽIČNI dan v seriji",
+    "»Dobrna 11 [~]« (R5 ženin) — ★ ★ REŠITEV s50 R2 DVOJNEGA BRANJA: s50 R2 »Dobrn?/Dobrna 36 [~] (možno 77)« → »Dobrna 11« = TRETJA pojava Dobrna skupine (s50: 36/77?, s52: 11) — hišna 11 Nova; ★ možno tudi »Dobrna 11« = ista hiša kot s50 (36/77/11 trije zapisi?) — ODPR TO",
+    "»Obl? 19 [~]« (R3 ženin) in »Obl? 2 [~]« (R7 ženin) — ★ enajsta/dvanajsta potrditev Obl?/Otbl? (s41–s50: 18/16/14/1/24/11/10/4?; tukaj 19/2) — hišni 19/2 Nova?",
+    "»Bregun? 31 [~]« (R8 ženin) — NOVO X-OPEN (možno »Breginj?«/»Bregunje«?! — edina pojava)",
+    "»Pr?n?…? 30 [~]« (R1 ženin, podnaslov »Pf…?Schnig?« [~]) — NOVO X-OPEN (možno »Prunfing? 30«? — s51 R6 »Pr?n?f? 30«! ČETRRTA pojava?; podnaslov X-OPEN)",
+    "»M?lln? 34 [~]« (R2 ženin) — ★ »M?lling/M?lln?« PETSA pojava (s45 R6: 19; s46 R3: 19; s50 R5: 20; s50 R6: 10; tukaj 34) — ★ možno »Mling?« (s38 R4: 43; s40: 38) [~]",
+    "»Fip?n? 9 [~]« (R4 ženin) — DRUGA pojava Fip?n? (s51: 20/14/2; tukaj 9) + podnaslov »9?« [~]",
+    "»Prucating? [~]« (R2 nevesta) — DRUGA pojava (s51 R4 »in Prucating?«; tukaj kot samostojno) [~]",
+    "★ R2 nevesta 32 let, R5 nevesta 42 let, R7 nevesta 22 let, R8 nevesta 23 let — vzorec [~]; R1 nevesta 13 let [~] (najmlajša doslej?: s48 R5 13 let)",
+    "desna stran (starši/Urkunden) ni brana 1:1 — grobo, vse z [~]",
+    "★ 9. vrstica (dno strani, odrezana): »Pfarr?…? [~] 31 | Jožef? …/Pfarr?…?« — nadaljevanje v s53 [~]"
+  ],
+  "VPISI_s52": [
+    {
+      "st": 1,
+      "datum": "4. februar 1852",
+      "kraja": "»Pr?n?…? 30 [~] + »Pf…?Schnig?« [~]« (ženin) / Dobrau? 23 [~] (nevesta)",
+      "zenin": "Jožef? Pr?n?…? [~] (½ gub?len), 25 let",
+      "nevesta": "Katharina? Pf…?…? [~], 13 let [~]",
+      "opomba": "★ »Pr?n?…? 30« NOVO X-OPEN (možno Prunfing? 30 = s51 R6 ČETRRTA pojava?); ★ nevesta 13 let [~] (najmlajša?); ★ februar 1852 (nadaljevanje s51)"
+    },
+    {
+      "st": 2,
+      "datum": "8. februar 1852",
+      "kraja": "»M?lln? 34 [~]« (ženin) / [~] (nevesta)",
+      "zenin": "Mat?ija? Pr?n?…?/Prucating? [~] (½ gublen?), 28 let",
+      "nevesta": "Katharina? …/Prucating? [~], 32 let [~]",
+      "opomba": "★ »M?lln? 34« PETSA pojava M?lling/M?lln?/Mling? (hišna 34 Nova); ★ »Prucating?« DRUGA pojava (s51 R4); ★ 8. = dan za množičnim dnom [~]"
+    },
+    {
+      "st": 3,
+      "datum": "11. februar 1852",
+      "kraja": "Obl? 19 [~] (ženin) / [~] (nevesta)",
+      "zenin": "Mat?ija? Pr?n?…?/Pf?r?…? [~] (½ gublen), 28 let",
+      "nevesta": "Marija? …/Pf…?…? [~] (½ gublen?kht?…), 18 let [~]",
+      "opomba": "★ Obl? 19 = Enajsta potrditev (hišna 19 Nova?); ★ 11. ×6 množični dan"
+    },
+    {
+      "st": 4,
+      "datum": "11. februar 1852",
+      "kraja": "»Fip?n? 9 [~] + »9?« [~]« (ženin) / Dobrau? 15 [~] (nevesta)",
+      "zenin": "Mat?ija? Gr…?…?/Grg…?…? [~] (½ gublen?kht?…), 20 let [~]",
+      "nevesta": "Katharina? Pf?l?…?/Pf…?…? [~], 17 let [~]",
+      "opomba": "★ Fip?n? 9 = DRUGA pojava (s51: 20/14/2); ★ Dobrau 15 = katalog Dobrau? (hišna 15 Nova?); ★ nevesta 17 let"
+    },
+    {
+      "st": 5,
+      "datum": "11. februar 1852",
+      "kraja": "Dobrna 11 [~] (ženin) / [~] (nevesta)",
+      "zenin": "Le…?/Lo…? Bregunj? [~] (½ gublen?), 26 let",
+      "nevesta": "Lucija? …/Bregunj? [~] (½ gublen?kht?…), 42 let [~]",
+      "opomba": "★ ★ »Dobrna 11« = REŠITEV s50 R2 (36/77) — TRETJA pojava Dobrna skupine, hišna 11 Nova; ★ nevesta 42 let; ★ »Bregunj?« = s48/s49/s51 ponovitev"
+    },
+    {
+      "st": 6,
+      "datum": "11. februar 1852",
+      "kraja": "»Pfarr?…? 22 [~]« (ženin) / [~] (nevesta)",
+      "zenin": "Mat?ija? …/Ml?nar? [~] (½ gublen?), 20 let [~]",
+      "nevesta": "Lucija? …/Pf?r?…? [~] (½ gublen?kht?…), 22 let [~]",
+      "opomba": "★ »Pfarr?…? 22« NOVO X-OPEN (možno »F?r?…?«/»Pfarr?« = župnija?); ★ 11. ×6"
+    },
+    {
+      "st": 7,
+      "datum": "11. februar 1852",
+      "kraja": "Obl? 2 [~] (ženin) / [~] (nevesta)",
+      "zenin": "Micha?l? Pf…?…?/Pf?r?…? [~] (½ gublen?), 22 let",
+      "nevesta": "Katharina? …/Breg…?…? [~], 16 let [~]",
+      "opomba": "★ Obl? 2 = Dvanajsta potrditev (hišna 2 Nova); ★ nevesta 16 let [~]; ★ 11. ×6"
+    },
+    {
+      "st": 8,
+      "datum": "11. februar 1852",
+      "kraja": "»Bregun? 31 [~]« (ženin) / [~] (nevesta)",
+      "zenin": "Jožef? …/Pfarr?…? [~] (½ gublen?), 25 let",
+      "nevesta": "Lucija? …/Pf…?…? [~] (½ gublen?kht?…), 23 let [~]",
+      "opomba": "★ »Bregun? 31« NOVO X-OPEN (možno Breginj?!); ★ ★ zapira vidne vrstice 99/100 — 9. vrstica (odrezana: »Pfarr?…? 31 | Jožef? …«) nadaljuje v s53"
+    }
+  ]
+}
