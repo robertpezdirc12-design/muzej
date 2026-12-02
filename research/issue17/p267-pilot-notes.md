@@ -459,3 +459,12 @@ s38 (8) + s39 (8) + s40 (9) + s41 (8) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 - ★ ★ ★ starosti: R9 48/47 (skoraj enaki — stara starost?); R8 ženin 49 (druga najstarejša v seriji po s58 R8 49); R1 23/16 (7 let).
 - ★ ★ ★ ZAPIS SKENA: folio 117/118 — SKLADEN (korak 2 od s60 115/116); ★ ★ ★ **ZADNJI SKEN SERIJE s50–s61 (12 skenov, folio 95→118, leta 1851–1856, ~106 vrstic skupaj)**.
 - Desna stran ni brana 1:1 — grobo, vse z [~].
+
+## Nadaljevanje 38: katalog Del C za s50–s61 (2. 12. 2026) — ZAKLJUČEK SERIJE
+
+- **Del C dodan v `p267-houses-catalog.md`** (233 vrstice): 12 skenov (s50–s61), 106 vrstic, 198 parov (naselje, hišna); folio 95→118; leta 1851–1856.
+- **Glavne skupine Dela C:** Grubli? 27 hiš (združeno z Grubi? — ista skupina); **Prstli? 27 hiš** (1, 2, 3, 4, 5, 6, 7, 9, 10, 12, 13, 14, 19, 21, 23, 24, 26, 28, 29, 30, 32, 34, 39, 40, 43, 60, 64); Obl? 9; Prvn?l? 7; Dobrna 6; 9to 5; Grun? Doly 5; Prunfing? 5; Loopf?/Loonpf? 5 (združeno); Dobrau? 3; Fip?n? 3; Otbl? 3; Zablna? 3; Dmnk? 2; Loopf? 2; M?lling 2; Mlchk? 2; Zmnk? 2; Pfarr?…? 2.
+- **★ ★ ★ PRSTLI? 27 hiš = NAJVEČJA SKUPINA serije** (pred Grubli 27 — izenačeno!, a z X-OPEN možno zamenjavo Prstli?/Pristaj?); ★ Grubli?+Grubi? 27 hiš (skupaj z Delom B: Grubli 29 + Grubli 27 = ≥56).
+- **Manjše skupine (1 hišna):** Am?d?…?, Ble?j?n?, Bregun?, Brust? (NOVO), F?…?, Grun?, Grund?, Grunt?, Kljufec? (NOVO), Mal? L?…?, M?lln?, Mling?, P?r?…?, Primo?, Primošt?, Sabl?l?c? (NOVO), Savo? gupfn (NOVO), Stupnig?, Šva?j?, Švric? — skupaj 20.
+- **Nova X-OPEN naselja serije:** Zablna? (3 pojave — NOVO NASELJE), ZALAR? (≥6 pojav — NOVA DRUŽINA), Sabl?l?c?, Kljufec?, Savo? gupfn, Brust?, Hance?, Horyak?, Planiš?, Stupnig?; »+ ln« podnapis ×3+.
+- **Skupaj serija s50–s61: 12 skenov, 106 vrstic, folio 95→118, leta 1851–1856 (6 let!)** — odprtih X-OPEN: Prstli?/Pristaj? (KRITIČNO), ZALAR?, Prstli?/Prunfing? (možna zamenjava), 23./30. Jänner množična dneva, s60 R7 novo leto, s61 R8 30. februar nemogoč, mesec R8–R9 s59, s61 R2/R3 podnapisi.
