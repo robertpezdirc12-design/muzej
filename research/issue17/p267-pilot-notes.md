@@ -326,3 +326,16 @@ s38 (8) + s39 (8) + s40 (9) + s41 (8) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 - ★ Letnica »185D« + folio Δ=1 (99/100) — IZJEDA od Δ=2 vzorca → oba ODPR TA (1:1 pass).
 - ★ Nevesta 13 let (R1) — najmlajša doslej? (s48 R5: 13).
 - Desna stran ni brana 1:1 — grobo, vse z [~].
+
+## Nadaljevanje 29: s53 (2. 12. 2026) — facts v `p267-s53-facts.json`
+
+- **9 vrstic (1852: Februar 11. → September 8.; 1853: Jäner 23. → 26. [~])**; margini **101/102** (korak 99→101 = 2 SKLADEN); letnici »1852«/»1853.«.
+- ★ ★ **POPRAVEK s52**: »Δ=1 IZJEDA (99/100)« = NAPAČNA DIAGNOZA — 99/100 je normalno (leva=liho/desna=sodo; korak med skeni = 2). Popravljeno v `p267-s52-facts.json`.
+- ★ ★ **Dobrna skupina EKSPLODIRA**: s50 R2 (36/77?), s52 R5 (11), s53 R7 (ženin 12 + nevesta 28) — 4+ hišne = največja skupina po Grubli?/Krafing?; možno Dobrna = Dobrau? (s52: 23/15) — ODPR TO.
+- ★ **R1 »11. februar 1852« = možno ista vrstica kot s52 R9 (odrezana)** — čez-folio nadaljevanje množičnega dne 11. 2. 1852 (podobno s46/s47 4. 11. 1849)!
+- ★ **Obl?/Otbl? 19 (R6) = POTRDITEV s52 R3 ( trinajsta); Otbl? 10 (R8 nevesta) = POTRDITEV s48 R5 (štirajsta, prvič kot nevesta)** — skupina ≥14.
+- ★ **Grubli 21 (R9 nevesta) = POTRDITEV pilot/s30 (tretja pojava)**.
+- ★ NOVI X-OPEN: **Prstli? 7/60?/21** (tri hišne + anotacija »1650?«), **Loopf? 16/20/23** (možna POTRDITEV Loonpf? s49: 17 — štiri hišne!), **Mlchk? 10** (možno Ml?nar?!), **Zmnk? 3?/18**, **Prvn?l? 20** (možno Prstli? 20?!), **Dmnk? 16** (možno Domanj?!).
+- ★ R2 mesec »Junny?/Junij?« X-OPEN (kronologija nakazuje Junij); R2 nevesta »Pr?n?t? 8« možna četrta pojava Prunfing?.
+- ★ Onomastika: Diß? (R7 NOVO), Lovren?j? (R5 ženin 48 let), J?bl?…? (R8).
+- Desna stran ni brana 1:1 — grobo, vse z [~].
