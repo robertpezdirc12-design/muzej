@@ -399,3 +399,16 @@ s38 (8) + s39 (8) + s40 (9) + s41 (8) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 - ★ ★ R5/R6 obe stranki = ista gospodinjstva (Grubli 26, Obl? 9) — poroke znotraj hišnih številk? — ODPR TO.
 - ★ ★ R9 mesec »Oktober 23« = NOVO obdobje (oktober 1854) — ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★
 - Desna stran ni brana 1:1 — grobo, vse z [~].
+
+## Nadaljevanje 34: s58 (2. 12. 2026) — facts v `p267-s58-facts.json`
+
+- **9 vrstic (15./15. november 1854; 28./31. jänner; 7.×3/14.×2 februar 1855)**; margini **111/112** (korak 109→111 = 2 SKLADEN); letnica »1854« + **LOČNICA »1855« po R2** (drugi ločnica v novi seriji: s51 »1852«, s53 »1853«).
+- ★ ★ kronologija SKLADNA s s57 (s57 R9 = 23. Oktober 1854 → s58 R1 = 15. November 1854) — potrjuje zaporedno branje s56→s57→s58.
+- ★ ★ **MNOŽIČNI DAN 7. februar 1855 ×3 (R5–R7)** — sedmi v novi seriji.
+- ★ ★ **PRSTLI? ≥20 hišnih** (s58 doda ≥4: R4 4? [~], R5 3, R6 nevesta 19?, R8 nevesta 40?) — ★ možna zamenjava Prstli?/Pristaj? (X-OPEN) — ODPR.
+- ★ ★ **NOVI X-OPEN onomastiki**: »Savo? gupfn [~]« (R2 Wohnort, edina pojava); »Kljufec? 36 [~]« (R5 nevesta, edina pojava); »Za…? [~]« (R6 ženin, edina pojava).
+- ★ Grubli ≥35 hišnih (s58 doda ≥6: R1 18, R3 nevesta 3, R7 nevesta 16?, R8 17, R9 6?/16?, R9 nevesta 20?); Prunfing? 2 NOVI (R3: 17, R7: 26); Obl? ≥4 (R1 nevesta 6?, R4 nevesta 18, R6 ženin 6?).
+- ★ M?lln?/M?lling skupina: R3 ženin (nova pojava).
+- ★ ★ R5 obe starosti 34 let (ženin + nevesta) — X-OPEN; ★ R8 ženin 49 let / R4 47 let = najstarejša v seriji [~].
+- ★ R1 ime ženin »Jožef?«/»Mat?ija?« ODPR; R4/R6/R7/R9 Wohnort-ambiguitete ODPR.
+- Desna stran ni brana 1:1 — grobo, vse z [~].
