@@ -339,3 +339,17 @@ s38 (8) + s39 (8) + s40 (9) + s41 (8) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 - ★ R2 mesec »Junny?/Junij?« X-OPEN (kronologija nakazuje Junij); R2 nevesta »Pr?n?t? 8« možna četrta pojava Prunfing?.
 - ★ Onomastika: Diß? (R7 NOVO), Lovren?j? (R5 ženin 48 let), J?bl?…? (R8).
 - Desna stran ni brana 1:1 — grobo, vse z [~].
+
+## Nadaljevanje 30: s54 (2. 12. 2026) — facts v `p267-s54-facts.json`
+
+- **9 vrstic, VSE »2.« (februar 1853)**; margini **103/104** (korak 101→103 = 2 SKLADEN); letnica »1853«.
+- ★ ★ **MNOŽIČNI DAN 2. februar 1853 ×9 (R1–R9)** — drugi največji v seriji (za 14. ×9?).
+- ★ ★ **ANOMALIJA R5**: »September« v mesečnem stolpcu (dan 2. med februarjem) — možno dopolnjen zapis/napaka/motno branje — ODPR TO.
+- ★ ★ **»9to« DEVETA pojava (R4)** — ★ OBE STRANKI »9to + uni« (ženin 19 + nevesta 10) — drugič v seriji (s48 R3).
+- ★ ★ **Anotacija »1650« ×3** (s53 R4; s54 R3; s54 R8/R9 nevesta) — ponavljajuča se marginalna markacija — ODPR TO.
+- ★ **Grubli 55 (R9 ženin) = POTRDITEV pilot hišne 55** (16. 2. 1839); **Grubli 1?/7? + 1650 (R8/R9 nevesta)** = možna pilot potrditev ali 7 — ODPR TO.
+- ★ **Obl? 18 (R1 ženin + R2 nevesta)** = petnajsta potrditev; hišna 18 = TRETJA pojava (s41/s50); obe stranki ista hiša.
+- ★ **Grun? Doly 54 (R8)** — »Doly« SEDEMA pojava + nova hišna; **Mling? 41 (R6 nevesta)** = nova hišna (skupina 34/38/41/43).
+- ★ **Dobrna 8 (R5 nevesta)** — Dobrna skupina 5+ hišnih (8/11/12/28/36/77?).
+- ★ Mlchk? 11 (R2) in Dmnk? 11 (R3) in Prvn?l? 8 (R6) = druge pojava (s53: 10/16/20); Prstli? 4 (R7) = četrta hišna.
+- Desna stran ni brana 1:1 — grobo, vse z [~].

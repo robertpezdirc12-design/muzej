@@ -1,0 +1,102 @@
+{
+  "faza": "P271 — serija s50–s61 (nova serija; CI fetch-matricula run 46967176625; sken s54 = peti sken nove serije)",
+  "opseg": "s54 — 9 vrstic (št. 1–9); margini 103/104; letnica 1853 (celica »1853«); mesec Februar (R1 naslov); dnevi: 2.×9 (R1–R9 — VSE vrstice istega dne!)",
+  "metoda": "AGENT-VIZIJA (Read-tool: s54.jpg celotni sken + 2× cropi z_dates_a/z_dates_b (datum+Wohnort+hišne+imena za vse vrstice) + dates_top 1:1; desna stran grobo, vse z [~])",
+  "datum": "2026-12-02",
+  "vir": "Matricula Online 01738, Podzemelj, Poročna knjiga 1828–1873; sken s54 (levo = Brautgam, desno = Eltern/Beystände/Urkunden/Unterschrift)",
+  "leto": "1853 (celica »1853«; vse vrstice); mesec: Februar (R1 naslov »Februar«); ★ ★ MNOŽIČNI DAN: 2. februar 1853 ×9 (R1–R9) — DRUGI NAJVEČJI v seriji (izena 14. ×9? s45/s46); ★ ★ ANOMALIJA R5: v mesečnem stolpcu »September« [~] (dan 2.) — možno (a) dopolnjen zapis pozneje, (b) napaka skribarja, (c) motno branje — ODPR TO (1:1 pass); če September → februar ×8 + september ×1",
+  "folio": "margini berljivo: leva 103, desna 104 — korak s53→s54 = 2 (101→103) SKLADEN; glava »Trauungs= / Buch«",
+  "x_open": [
+    "★★ MNOŽIČNI DAN 2. februar 1853 ×9 (R1–R9) — drugi največji v seriji (14. ×9? s45/s46; 4. ×7 s44/s45; 29. 6. 1845 ×7 s37)",
+    "★★ ANOMALIJA R5 »September« [~] v mesečnem stolpcu (dan 2. med februarjskimi vrsticami) — ODPR TO (dopolnjen zapis? napaka? motno branje?)",
+    "★ ★ »9to« DEVETA pojava (R4): ★ OBE STRANKI »9to« (ženin »9to 19 + uni« + nevesta »9to 10 + uni«) — DRUGIČ v seriji (s48 R3: »9to 18«/»9to 6«) — »uni« podnaslov obeh strank; rešiti v passu",
+    "★ ★ ANOTACIJA »1650« ×3 (s53 R4; s54 R3 ob »Dmnk? 11«; s54 R8/R9 nevesta ob »Grubli? 1?«) — PONAVLJAJČA SE marginalna markacija (knjižnica/folio referenca?) — ODPR TO",
+    "★ Mlchk? 11 (R2 ženin) = DRUGA pojava (s53 R2: 10) — hišni 10/11",
+    "★ Dmnk? 11 (R3 ženin) = DRUGA pojava (s53 R8: 16) — hišni 11/16",
+    "★ Prvn?l? 14 (R1 nevesta) + Prvn?l? 8 (R6 ženin) = DRUGA/TRETJA pojava (s53 R6: 20) — hišne 8/14/20",
+    "★ Mling? 41 (R6 nevesta) = NOVA hišna (s38 R4: 43; s40: 38; s50 R2: M?lln? 34) — Mling?/M?lln?/M?lling? skupina 34/38/41/43",
+    "★ ★ Grun? Doly 54 (R8 ženin) — »Doly« SEDEMA pojava (s41: 21; s42: 4; s45: 23; s48: 6/10; s49: 26; s51: 32; tukaj 54) + NOVA hišna",
+    "★ ★ Grubli 55 (R9 ženin) = POTRDITEV pilot hišne 55 (pilot R16: 16. februar 1839) — DRUGA pojava Grubli 55",
+    "★ Obl? 18 (R1 ženin + R2 nevesta) = PETNAJSTA potrditev Obl?/Otbl? — ★ hišna 18 = POTRDITEV s41 (18) in s50 R4 (18) — TRETJA pojava hišne 18; ★ obe stranki Obl? 18 (ista hiša — dvojna zasedba? sorodci?)",
+    "★ Dobrna 8 (R5 nevesta) — ★ DOBRNA skupina: s50 (36/77?), s52 (11), s53 (12/28), s54 (8) — 5+ hišnih (8/11/12/28/36/77?)",
+    "★ Prstli? 4 (R7 nevesta) — Prstli? skupina (s53: 7/60?/21; tukaj 4) — 4 hišne",
+    "★ Grubli? 1?/7? + 1650 (R8/R9 nevesta) — NOVA X-OPEN (možno Grubli 1 = pilot? ali 7?) — ODPR TO",
+    "★ Onomastika: Bregunj? (R5 ženin — s48/s49/s51/s53 ponovitev), Mling?/Mering? (R6/R8 — possible Mling?), David (R8 [~]), Pf?r?…? (R1–R4/R7/R9)",
+    "★ R6 nevesta 15 let, R9 nevesta 17 let, R5 nevesta 18 let — mlajši vzorec; ★ R3 ženin 40 let, R8 ženin 38 let",
+    "desna stran (starši/Urkunden) ni brana 1:1 — grobo, vse z [~]"
+  ],
+  "VPISI_s54": [
+    {
+      "st": 1,
+      "datum": "2. februar 1853",
+      "kraja": "Obl? 18 [~] (ženin) / Prvn?l? 14 [~] (nevesta)",
+      "zenin": "Micha?l?/Mat?ija? Pf?r?…? [~] (½ gub?len), 20 let",
+      "nevesta": "Katharina? … [~], 23 let",
+      "opomba": "★ Obl? 18 = PETNAJSTA potrditev + hišna 18 POTRDITEV (s41/s50); ★ ★ množični dan 2. 2. 1853 ×9"
+    },
+    {
+      "st": 2,
+      "datum": "2. februar 1853",
+      "kraja": "Mlchk? 11 [~] (ženin) / Obl? 18 [~] (nevesta)",
+      "zenin": "Nikola? Pf?r?…? [~] (½ gublen?kht?), 18 let",
+      "nevesta": "Marija? … [~], 18 let",
+      "opomba": "★ Mlchk? 11 = DRUGA pojava (s53: 10); ★ Obl? 18 NEVESTA (ista hiša kot R1 ženin — dvojna zasedba? sorodci?)"
+    },
+    {
+      "st": 3,
+      "datum": "2. februar 1853",
+      "kraja": "»Dmnk? 11 + 1650 [~]« (ženin) / [~] 27 [~] (nevesta)",
+      "zenin": "Jožef? Pf?r?…? [~] (½ gublen), 40 let",
+      "nevesta": "[~], 24 let [~]",
+      "opomba": "★ Dmnk? 11 = DRUGA pojava (s53: 16); ★ ★ anotacija »1650« (×3 v seriji); ★ ženin 40 let"
+    },
+    {
+      "st": 4,
+      "datum": "2. februar 1853",
+      "kraja": "»9to 19 + uni [~]« (ženin) / »9to 10 + uni [~]« (nevesta)",
+      "zenin": "Mat?ija?/Micha?l? Pf?r?…? [~] (½ gublen), 22 let",
+      "nevesta": "Jožef? … [~], 25 let [~]",
+      "opomba": "★ ★ »9to« DEVETA pojava; ★ OBE STRANKI »9to + uni« (drugič v seriji: s48 R3) — ODPR TO"
+    },
+    {
+      "st": 5,
+      "datum": "2. [September?? 1853] [★ ANOMALIJA]",
+      "kraja": "[~] 19 [~] (ženin) / Dobrna 8 [~] (nevesta)",
+      "zenin": "Jožef?/Nikola? Bregunj? [~] (½ gublen), 19 let",
+      "nevesta": "Lucija? … [~], 18 let",
+      "opomba": "★★ ANOMALIJA: »September« v mesečnem stolpcu (med februarjem) — ODPR TO; ★ Dobrna 8 = ŠESTA hišna Dobrna skupine; ★ »Bregunj?« = s48/s49/s51/s53 ponovitev"
+    },
+    {
+      "st": 6,
+      "datum": "2. februar 1853",
+      "kraja": "Prvn?l? 8 [~] (ženin) / Mling? 41 [~] (nevesta)",
+      "zenin": "Mat?ija? Mling? [~] (½ gublen?kht?), 21 let",
+      "nevesta": "Marija? … [~], 15 let [~]",
+      "opomba": "★ Prvn?l? 8 = DRUGA pojava (s53: 20); ★ Mling? 41 = NOVA hišna (skupina 34/38/41/43); ★ nevesta 15 let"
+    },
+    {
+      "st": 7,
+      "datum": "2. februar 1853",
+      "kraja": "[Prvn?l?/~/~] 9 [~] (ženin) / Prstli? 4 [~] (nevesta)",
+      "zenin": "Jožef? … [~] (½ gublen), 22 let",
+      "nevesta": "Lucija? … [~], 23 let",
+      "opomba": "★ Prstli? 4 = ČETRRTA hišna Prstli? skupine (s53: 7/60?/21); ★ ženin Wohnort [~]"
+    },
+    {
+      "st": 8,
+      "datum": "2. februar 1853",
+      "kraja": "Grun? Doly 54 [~] (ženin) / »Grubli? 1?/7? + 1650 [~]« (nevesta)",
+      "zenin": "Jožef? Mling?/Mering?… [~] (½ gublen?kht?), 38 let",
+      "nevesta": "Lucija? … [~], 19 let",
+      "opomba": "★ ★ »Doly« SEDEMA pojava (hišna 54 Nova); ★ ★ anotacija »1650« (nevesta); ★ »Mling?/Mering?« possible Mling?"
+    },
+    {
+      "st": 9,
+      "datum": "2. februar 1853",
+      "kraja": "Grubli? 55 [~] (ženin) / »Grubli? 1?/7? + 1650 [~]« (nevesta)",
+      "zenin": "Jožef? … [~] (½ gublen), 33 let",
+      "nevesta": "Lucija? … [~], 17 let",
+      "opomba": "★ ★ Grubli 55 = POTRDITEV pilot hišne 55 (16. 2. 1839) — DRUGA pojava; ★ ★ nevesta ista kot R8 (Grubli? 1?/7? + 1650) — možno ista oseba/hiša [~]; ★ ★ zapira stran 103/104 — množični dan 2. 2. 1853 ×9 zaključen"
+    }
+  ]
+}
