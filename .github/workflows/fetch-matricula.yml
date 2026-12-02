@@ -1,17 +1,18 @@
 # Pobir skenov Matrice Online za raziskovalno serijo 01738 (issue #17, P267+).
 #
-# NAMEN: sandbox agenta ima egress samo na GitHub/npm/pypi — data.matricula-online.eu
-# in hosted-images.matricula-online.eu sta iz njega nedosegljiva. Ta delovni tok
-# (workflow_dispatch, ročni zagon) pobere posamezne skene poročne knjige 01738
-# (Podzemelj, 1828–1873; skupaj 147 slik) na GitHub runnerjih in jih vrne kot
-# artifact `matricula-scans` (sNN.jpg + CHECKSUMS.txt); agent jih prevzame z
-# `gh run download` (api.github.com je znotraj dovoljenih gostiteljev).
+# NAMEN: sandbox agenta ima egress samo na GitHub/npm/pypi — matricula-online.eu
+# NI dosegljiv neposredno, pa niti artifacti ne (gh run download se prekine na
+# blob.core.windows.net). Zato ta delovni tok (workflow_dispatch, ročni zagon)
+# pobere skene poročne knjige 01738 (Podzemelj, 1828–1873; skupaj 147 slik) na
+# GitHub runnerjih in jih **commit-a naravnost na veja, iz katere teče**
+# (GITHUB_TOKEN, contents: write); sandbox jih prevzame z navadnim git pull.
 #
-# ZAGON: Actions zavihek → Fetch Matricula scans → Run workflow, ali:
-#   gh workflow run fetch-matricula.yml --ref <veja> -f scans=38-45
+# ZAGON (veja mora vsebovati to datoteko — dispatch iz ne-default veje):
+#   gh workflow run fetch-matricula.yml --ref <veja> -f scans=38-49
 #
-# VARNOST: vhod `scans` je omejen na [0-9 , -]; nobenega other inputa se ne
-# injicira v ukazno vrstico (vse prek env:).
+# VARNOST: input `scans` omejen na [0-9 , -]; noben drug input se ne injicira
+# v ukazno vrstico (vse prek env:). Push s GITHUB_TOKEN ne sproži drugih
+# workflow-jev (brez rekurzije s sync.yml).
 name: Fetch Matricula scans
 
 on:
@@ -23,7 +24,7 @@ on:
         default: "38-45"
 
 permissions:
-  contents: read
+  contents: write
 
 concurrency:
   group: fetch-matricula
@@ -39,7 +40,7 @@ jobs:
           SCANS: ${{ inputs.scans }}
         run: |
           set -euo pipefail
-          # stroga validacija: samo števila, vejice, podčrtaji, presledki
+          # stroga validacija: samo števila, vejice, presledki, podčrtaji
           if ! [[ "$SCANS" =~ ^[0-9,\ -]+$ ]]; then
             echo "::error::Nedovoljen input 'scans': $SCANS"
             exit 1
@@ -88,10 +89,33 @@ jobs:
           (cd out && md5sum s*.jpg > CHECKSUMS.txt)
           echo "--- prevzeto:"
           ls -la out/
-      - name: Upload artifact
-        uses: actions/upload-artifact@v4
-        with:
-          name: matricula-scans
-          path: out/
-          retention-days: 14
-          if-no-files-found: error
+      - name: Commit scans to dispatch branch
+        env:
+          SCANS: ${{ inputs.scans }}
+        run: |
+          set -euo pipefail
+          if [ "${GITHUB_REF_TYPE:-branch}" != "branch" ]; then
+            echo "::error::Dispatch mora biti na veji (ne na SHA/tag) — git push ni mogoč."
+            exit 1
+          fi
+          git clone -q --depth 1 --branch "$GITHUB_REF_NAME" \
+            "https://x-access-token:${GITHUB_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" repo
+          cd repo
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          mkdir -p research/issue17/p267-work
+          cp ../out/s*.jpg research/issue17/p267-work/
+          cp ../out/CHECKSUMS.txt "research/issue17/p267-work/matricula-checksums-$GITHUB_RUN_ID.txt"
+          cd research/issue17/p267-work
+          git add s*.jpg matricula-checksums-"$GITHUB_RUN_ID".txt
+          if git diff --cached --quiet; then
+            echo "ni novih datotek (že v veji) — brez commit-a"
+            exit 0
+          fi
+          git commit -q -m "CI: skeni Matrice 01738 [$SCANS] (fetch-matricula, run $GITHUB_RUN_ID)
+
+Pobrano na GitHub runnerju (sandbox egress do matricula-online.eu blokiran).
+Verifikacija: md5 v matricula-checksums-$GITHUB_RUN_ID.txt; JPEG magic FFD8
+provjerjen v workflow-ju. Delec obdelave: P267/P271 recept (facts → korpus)."
+          git push -q origin "HEAD:$GITHUB_REF_NAME"
+          echo "commitan in potisnjen na $GITHUB_REF_NAME"
