@@ -54,3 +54,21 @@
 - Križna omara z obstoječim korpusom: `franc-brinc` (»pouk beži v gasilski dom«
   — potrjeno z uradnim virom), `peter-kambic`/MVG-035 (prvi učitelj, pokopan v
   Gribljah — potrjeno), `zaseda-1941` (italijanska zasedba — potrjeno).
+
+## Dodano (2. 12.): Radio Odeon — »Ljudje ob Kolpi: Peter Kambič«
+
+- **URL:** https://www.radio-odeon.com/novice/ljudje-ob-kolpi-peter-kambic/
+  (Boris Grabrijan, 24. 5. 2026; fetch_page chunk 0 od 2)
+- **Vloga:** popravek napačnih Commons citatov pri postajah
+  `peter-kambic` [24. maj 1869] in [25. januar 1890] — novo sidro.
+- **Dejstva (1:1):** rojen **24. 5. 1869 na Krasincu**, umrl **25. 1. 1890 v
+  Gribljah**; kmečka družina — oče **Mirko Kambič**, mati **Mara (roj.
+  Gregorič)**; ljudska šola v **Podzemlju** → gimnazija **Novo mesto** →
+  učiteljišče **Ljubljana**; službo v Gribljah dobil **1889**; »Božič pri
+  Belokranjcih« pod psevdonimom **Pirc Krasinski** v Dolenjskih novicah,
+  **1. 1. 1889** (potrditev obstoječe postaje).
+- **Novo (po smrti):** v glasilu **Zvonček** objavljen zapis belokranjske
+  pravljice **»Zvit mladenič«**; **Engelbert Gangl** uporabil Petrov lik v
+  povesti **»Učitelji in kmetje«**.
+- **Skladnost:** datuma rojstva/smrti sta skladna z MVG-035 (zgoraj) —
+  kronika »isto leto« = šolsko leto 1889/90 velja.
