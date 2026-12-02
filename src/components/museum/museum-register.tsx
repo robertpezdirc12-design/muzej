@@ -13,6 +13,7 @@ import {
   filterExhibits,
   CATEGORY_LABELS,
   EVIDENCE_LABELS,
+  STATS,
   type CategoryCode,
   type EvidenceCode,
   type Exhibit,
@@ -51,8 +52,8 @@ export function MuseumRegister({ onOpen }: { onOpen: (slug: string) => void }) {
           </div>
           <p className="text-xs font-medium text-muted-foreground" role="status">
             {t(
-              `${results.length} od ${113} zapisov`,
-              `${results.length} of 113 records`,
+              `${results.length} od ${STATS.exhibits} zapisov`,
+              `${results.length} of ${STATS.exhibits} records`,
             )}
           </p>
         </div>

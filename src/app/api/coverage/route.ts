@@ -4,7 +4,7 @@ import { computeCoverage, compute3DPipeline, compute3DSummary } from "@/lib/cove
 export const dynamic = "force-static";
 
 /**
- * ISSUE #4 — strojno berljiv coverage pregled zbirke (113 zapisov)
+ * ISSUE #4 — strojno berljiv coverage pregled zbirke (vsi zapisi)
  * + sistematična 3D/AR priprava zgodovinskih objektov.
  * Vse številke so izračunane iz podatkov (exhibits.json, atlas).
  */

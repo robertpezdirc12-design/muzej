@@ -5,7 +5,7 @@
  *
  * Prikaz celotnega raziskovalnega stanja muzeja, izračunanega IZKLJUČNO
  * iz podatkov (research.ts, sources.ts, provenance.ts):
- *  - provenienčni audit vseh 113 zapisov (viri, licence, lokacije, statusi)
+ *  - provenienčni audit vseh zapisov zbirke (viri, licence, lokacije, statusi)
  *  - stanje prepisov Kurrent rokopisov (PT, PUA, PS, PZ, PR, PG, PV)
  *  - inventar javnih geodetskih virov za območje Griblje
  *  - šolski arhiv ZAL NME (4118864, 747512) + kronika (REVIEW)
@@ -40,6 +40,7 @@ import {
 import { Badge } from "@/components/ui/badge";
 import { Progress } from "@/components/ui/progress";
 import { useLang } from "./language-context";
+import { STATS } from "@/lib/museum";
 import { computeProvenanceAudit, countFlaggedRecords, DATA_VERSION } from "@/lib/provenance";
 import { buildReconciliation } from "@/lib/reconciliation";
 import {
@@ -138,7 +139,7 @@ function StatusBadge({ status }: { status: string }) {
 type Tab = "audit" | "kurrent" | "geodata" | "sola" | "posebno" | "negativni" | "arhiv" | "vrzeli";
 
 const TABS: { id: Tab; si: string; en: string; icon: React.ComponentType<{ className?: string }> }[] = [
-  { id: "audit", si: "Provinienca 113", en: "Provenance 113", icon: Microscope },
+  { id: "audit", si: `Provinienca ${STATS.exhibits}`, en: `Provenance ${STATS.exhibits}`, icon: Microscope },
   { id: "kurrent", si: "Prepisi Kurrent", en: "Kurrent transcriptions", icon: ScrollText },
   { id: "geodata", si: "Geodetski viri", en: "Geodetic sources", icon: MapIcon },
   { id: "sola", si: "Šolski arhiv", en: "School archive", icon: GraduationCap },
@@ -206,7 +207,7 @@ export function MuseumResearch() {
           })}
         </div>
 
-        {/* ——— 1. PROVIENENČNI AUDIT 113 ZAPISOV ——— */}
+        {/* ——— 1. PROVIENENČNI AUDIT ZAPISOV ZBIRKE ——— */}
         {tab === "audit" && (
           <motion.div initial={{ opacity: 0, y: 10 }} animate={{ opacity: 1, y: 0 }} className="mt-6 grid grid-cols-1 gap-4">
             <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
