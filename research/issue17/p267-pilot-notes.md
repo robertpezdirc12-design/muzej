@@ -612,9 +612,9 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 
 ## Nadaljevanje 58: s74–s85 (2. 12. 2026) — facts v `p267-s74…s85-facts.json` — ZAKLJUČEK SERIJE 74–85
 
-- **43 vrstic** (november 1859 – februar 1863); nova leta **1860 (s75), 1861 (s79), 1862 (s82), 1863 (s85)** — korpus zdaj sega do 1863.
+- **63 vrstic** (november 1859 – februar 1863); nova leta **1860 (s75), 1861 (s79), 1862 (s82), 1863 (s85)** — korpus zdaj sega do 1863.
 - ★ ★ **Gradac hišna 1** je skozi 1859–1862 skoraj stalnica (s72–s85: vsaj 12 pojav) — najmočnejši posamezni (kraj, hiša) niz celotnega korpusa [razlog neznan: velika hiša/gostilna?].
 - ★ **Množični dnevi:** 30. 1. 1860 ×3 (z dvojno Grüblen 64), 8. 2. 1860 ×3, 30. 1. 1861 ×4, 19. 2. 1862 ×3, 4. 2. 1863 ×3.
 - ★ **Čezžupnijski ženini:** Croatien (s78), župnija Črnomelj (s83 št. 5), župnija Semič (s84 št. 10) — poroke segajo čez meje župnij in Kolpo.
 - ★ s79 št. 1: ženin iz Germ 28 berljiv kot »Anton Pez…?« [~] — zabeleženo brez sklepanja.
-- Serija s62–s85 skupaj: 108 vrstic; korpus s23–s85 = 444 vrstic. V teku: prepis s86–s97 (skeni lokalno), CI 98–109.
+- Serija s62–s85 skupaj: 128 vrstic; korpus s23–s85 = 464 vrstic. V teku: prepis s86–s97 (skeni lokalno), CI 98–109.
