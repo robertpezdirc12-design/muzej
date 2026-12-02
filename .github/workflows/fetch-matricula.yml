@@ -93,25 +93,35 @@ jobs:
         env:
           SCANS: ${{ inputs.scans }}
         run: |
-          set -euo pipefail
-          if [ "${GITHUB_REF_TYPE:-branch}" != "branch" ]; then
-            echo "::error::Dispatch mora biti na veji (ne na SHA/tag) — git push ni mogoč."
-            exit 1
-          fi
-          git clone -q --depth 1 --branch "$GITHUB_REF_NAME" \
-            "https://x-access-token:${GITHUB_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" repo
-          cd repo
+          set -uo pipefail
+          # samodijagnostika: vsak korak javi lasten ::error:: (logi so na
+          # blob.core.windows.net in zandbox nedosegljivi — anotacije so edina pot).
+          # Token se v sporočilih vedno zamaskira (x-access-token:***@).
+          mask() { sed -e 's/x-access-token:[^@]*@/x-access-token:***@/g' -e 's/[A-Za-z0-9._-]\{36,\}/[ZAZNAMBA]/g'; }
+          DIE() { echo "::error::fetch-matricula/$1: $2"; exit 1; }
+          [ "${GITHUB_REF_TYPE:-branch}" = "branch" ] || DIE "ref" "dispatch ni na veji (GITHUB_REF_TYPE=${GITHUB_REF_TYPE:-?})"
+          [ -n "${GITHUB_TOKEN:-}" ] || echo "::warning::GITHUB_TOKEN je prazen"
+          ls out/ >/dev/null 2>&1 || DIE "out" "mapa out/ manjka — korak 1 ni pobral nič"
+          N=$(ls out/s*.jpg 2>/dev/null | wc -l); [ "$N" -gt 0 ] || DIE "out" "v out/ ni s*.jpg"
+          echo "::notice::out/ vsebuje $N skenov; GITHUB_REF_NAME=$GITHUB_REF_NAME"
+          rm -rf work
+          mkdir -p work || DIE "mkdir" "work/"
+          cd work || DIE "cd" "work/"
+          git init -q . 2>e1 || DIE "git-init" "$(mask <e1 | tail -c 300)"
+          git remote add origin "https://x-access-token:${GITHUB_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" 2>e2 || DIE "remote-add" "$(mask <e2 | tail -c 300)"
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          mkdir -p research/issue17/p267-work
-          cp ../out/s*.jpg research/issue17/p267-work/
-          cp ../out/CHECKSUMS.txt "research/issue17/p267-work/matricula-checksums-$GITHUB_RUN_ID.txt"
-          cd research/issue17/p267-work
-          git add s*.jpg matricula-checksums-"$GITHUB_RUN_ID".txt
+          git fetch -q --depth 1 origin "$GITHUB_REF_NAME" 2>e3 || DIE "fetch" "$(mask <e3 | tail -c 400)"
+          git checkout -q -b work FETCH_HEAD 2>e4 || DIE "checkout" "$(mask <e4 | tail -c 300)"
+          mkdir -p research/issue17/p267-work || DIE "mkdir2" "p267-work"
+          cp ../out/s*.jpg research/issue17/p267-work/ 2>e5 || DIE "cp-jpg" "$(mask <e5 | tail -c 300)"
+          cp ../out/CHECKSUMS.txt "research/issue17/p267-work/matricula-checksums-$GITHUB_RUN_ID.txt" 2>e6 || DIE "cp-md5" "$(mask <e6 | tail -c 300)"
+          cd research/issue17/p267-work || DIE "cd2" "p267-work"
+          git add s*.jpg "matricula-checksums-$GITHUB_RUN_ID.txt" 2>e7 || DIE "git-add" "$(mask <e7 | tail -c 300)"
           if git diff --cached --quiet; then
-            echo "ni novih datotek (že v veji) — brez commit-a"
+            echo "::notice::ni novih datotek (že v veji) — brez commit-a"
             exit 0
           fi
-          git commit -q -m "CI: skeni Matrice 01738 [$SCANS] (fetch-matricula run $GITHUB_RUN_ID) — md5 v matricula-checksums-$GITHUB_RUN_ID.txt; JPEG-magic FFD8 provjerjen"
-          git push -q origin "HEAD:$GITHUB_REF_NAME"
-          echo "commitan in potisnjen na $GITHUB_REF_NAME"
+          git commit -q -m "CI: skeni Matrice 01738 [$SCANS] (fetch-matricula run $GITHUB_RUN_ID) — md5 v matricula-checksums-$GITHUB_RUN_ID.txt; JPEG-magic FFD8 provjerjen" 2>e8 || DIE "commit" "$(mask <e8 | tail -c 400)"
+          git push -q origin "HEAD:$GITHUB_REF_NAME" 2>e9 || DIE "push" "$(mask <e9 | tail -c 400)"
+          echo "::notice::scani commitani in potisnjeni na $GITHUB_REF_NAME"
