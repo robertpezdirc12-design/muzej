@@ -1,0 +1,20 @@
+# P267 — PILOT ČLOVEŠKE PALEOGRAFSKE POTRDITVE (issue #12, 2. 12. 2026)
+
+**Obseg:** s23 (Pag 43/44) + s24 (Pag 45/46) — prva človeška potrditev dveh skenov serije 01738 (Podzemelj, poročna 1828–1873).
+
+**Metoda:** AGENT-VIZIJA (Read-tool na obstoječih cropih `p267-work/`), brez namenskih VLM klicev — enaka pot kot P259 (runbook: »agent-vizija edina neodvisna pot«).
+
+**Rezultat:** strukturirani facts v `p267-pilot-facts.json` (17 vrstic, 5 Griblje-zadetkov, 2 novi hiši: **1** in **21**, 2 potrditvi obstoječih: **55** (dvig 1860→1839) in **67**).
+
+## Ključne ugotovitve (proti osnutku `transcript.md`)
+
+1. **Številčenje osnutka je napačno:** osnutek je za s23/s24 domneval 21–28/29–36; dejansko je s23 = **št. 12–20** (zaporedni dnevi 12.–20. 2. 1839) in s24 = **št. 21–25** (21.–25. 2. 1839) + **skok na 1. 2. 1840**.
+2. **Protislovje s P266:** P266 (s22) je imel štev. 12–20 na EN dan (6. 2. 1839, »drugi množični dan«); s23 ima iste številke z zaporednimi dnevi → razčistiti (X-OPEN v facts).
+3. **Kraji osnutka popravljani:** »Semitsch/Semič« → **Semel**; »Dragasch« → **Dragosi** ( potrjeno iz L-cropov s23/s24).
+4. **Griblje v pilotu:** h55×h67 (št. 16, polni dvojni — ista hiša kot P266); h67 (št. 19, [~] h73); h67×h68 (s24 št. 24); **h1×h21 in h21×h1 (s24, 1./2. 2. 1840 — zrcalni par Strunig?/Poschen)**.
+5. **Novi hiši 1 in 21** v korpusu 01738 (do zdaj 54 hiš) — candidate za `houses.ts` po ročni potrditvi imen.
+
+## Stanje za issue #12
+
+- Pilot = **17 vrstic** (od ~120 v P267-seriji). To NI meritvena pot za merilo »≥10 % vrstic PT/PUA« (tista cilja ATLAS hiše, ne matrike), DOKAZUJE pa delujočo pot: agent-vizija bere Kurrent 1:1, brez VLM kvote.
+- Naslednji koraki: (a) s25–s37 po istem receptu; (b) ločen pilot na `houses.ts` (84 REVIEW vrstic) — tam je merilo #12.
