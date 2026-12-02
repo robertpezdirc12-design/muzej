@@ -91,3 +91,15 @@
 - Nova naselja: Podvrh?, Boršt?, Rafalajg?/Vestaloyg? »St. Matingg« (ponavljajoče ime s30/s31/s32), Zarkofje?; Gradac 8 (s30: Gradac 22).
 - Desni stolpec (Urkunden): razglasi ~22./23. 1. in 14. 2. 1843 — poroke ~4 tedne pozneje; duhovniška podpis »Jos. Mal...?« X-OPEN.
 - X-OPEN: Mur × Mur (dispensa?); »St. Matingg« identiteta; Primošt? = Primojost?; vzrok gostote 10 porok; folio-premik (59/60?).
+
+## Nadaljevanje 9: s33 (2. 12. 2026) — facts v `p267-s33-facts.json`
+
+- **10 vrstic (februar–avgust 1843, margini 13–22)** → skupaj **88/120**.
+- ★ **Klebuchar ČETRTIČ** (s25, s27, s30, s33) — najbogatejša rodbina serije; Gruble 48 drugič.
+- ★ **Šmig? (Semel 23) = korpus P259** (SCHIMIG h60, SHMIG) + s31 Šimič Gruble 29 — TRETJI Šimič/Šmig v seriji.
+- ★ **Lomig × Lomig (18 × 20)** — drugotna poroka z istim priimkom obeh stranki po s32 Mur × Mur; Lomig = s30 Gradac 22 drugič.
+- ★ Zinkofče?/Zarkofče? = isto naselje (Kokotschitsch oboje); Krugl?/Kugel? drugič (Dobrau?/Dobran? konsolidacija); Rosman? drugič; Tomi? četrtič.
+- ★ **DVA DUHOVNIKA** v podpisih: »Jos. Malézh?« (št. 13–16, 18–19, 21) in »Georg Kroghovig?« (št. 17, 20, 22) — X-OPEN.
+- ★ vrstni red datumov NI kronološki (23. 2. pred 22. 2.) — potrjuje s30-X-OPEN (vpis po registraciji).
+- Nova naselja: Lešnar? (naselje; s31 priimek), Dobran?, Otok?, Čiol? [~], Pristaja? [~]; nevesta 16 let (najmlajša v seriji).
+- X-OPEN: MOREBITNO DRUG Nicolaus Mur (s32 24×31 vs s33 22×26); starost 16; dva duhovnika; folio-premik (61/62?).
