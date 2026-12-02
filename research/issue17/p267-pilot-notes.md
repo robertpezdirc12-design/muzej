@@ -550,3 +550,11 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 - **Ugotovitev:** isto knjigo 01738 so pred P267 že obdelovale faze P258–P266 (veriga …–s10, s11–s13, s14–s16, s17, s18, s19–s23). P267 se na to verigo **nadaljuje** (s25–s61); edino prekrivanje je pilot s23 — namerna ponovna človeška 1:1 potrditev (issue #12), s kontinuiteto na P266 (dvigi hiš 55/67/1) že v pilot-facts.
 - **Skenov s62+ v repoju ni** (preverjeno: ni datotek s62…/slike 0062+; `parish-marriage-1873-*` = naslednja knjiga 04455, ne dvojnik). Nadaljevanje torej ne bi podvajalo ničesar — blokira ga le nedostopnost matricula (§48).
 - Razmejitvena tabela je dodana tudi v `p267-summary.md`.
+
+## Nadaljevanje 50: vsebinska primerjava prekrivanja s23 (P263 vs P267 pilot) (2. 12. 2026) — P291
+
+- **P263 (`p263-facts-s19s23.json`, »s23«):** 8 vnosov, marg. 11–17, datumi **december 1837** (3.–31. 10ber/Xber), kraji večinoma Grüble.
+- **P267 pilot (`p267-pilot-facts.json`, s23 = slika 0023, Pag 43/44):** 9 vnosov, št. 12–20, datumi **12.–20. februar 1839** (Krajing/Semel/Dragoši/Grible …).
+- **Sklep 1 — ni podvajanja vsebine:** noben vnos (datum + hiša + osebi) se ne ponovi v obeh; gre za **različni strani**.
+- **Sklep 2 — trk oznak, ne vsebine:** oznaka »s23« v starejši fazi P263 (interna foliacija Pag = 2·sken − 3 prek s19–s23) ne pomeni iste slike kot P267 »s23 = slika 0023«. Pri sklicevanju na stare faze je treba navesti fazo (P263-s23 ≠ P267-s23). Edina skupna točka: hiša Griblje 55 nastopa v obeh, a v različnih dogodkih (1837: nevesta 18; 1839: nevesta 67).
+- Posledica: revizija P290 stoji — P267 ne duplikira P263; dodano opozorilo o trku oznak.
