@@ -1,0 +1,71 @@
+{
+  "faza": "P297",
+  "opseg": "s64 — 7 vrstic (št. 11–17; februar–maj 1857)",
+  "metoda": "grobo branje iz izrezov p267-work/s64_L_r*.jpg + dates; desna stran ni brana 1:1 — vse z [~]",
+  "datum": "2. 12. 2026",
+  "vir": "Matricula Online 01738, Podzemelj, Poročna knjiga 1828–1873; sken s64 (0064); CI fetch-matricula run 46994888935",
+  "leto": "1857 (februar–maj)",
+  "folio": "margini niso berljivi v izrezih [~]",
+  "x_open": [
+    "kraji »Dobravce/Dobravice« in »Cerkovse?« so groba branja [~] — možno isto naselje v dveh oblikah",
+    "starost neveste št. 13 (49?) [~]"
+  ],
+  "VPISI_s64": [
+    {
+      "st": 11,
+      "datum": "18. februar 1857",
+      "kraja": "Dobravce 19 [~] (ženin) / Dobravce 11 (nevesta)",
+      "zenin": "Mathias Jurasič? [~] (½ Güblen [~]), 20 let",
+      "nevesta": "Margareta … [~] (unehelich? [~]; ½ Güblendorf [~]), 18 let",
+      "opomba": "★ isti kraj obeh; ★ množični dan 18. 2. (št. 11–12)"
+    },
+    {
+      "st": 12,
+      "datum": "18. februar 1857",
+      "kraja": "Grüblen 44 (ženin) / [~] (nevesta)",
+      "zenin": "… [~]",
+      "nevesta": "… [~]",
+      "opomba": "★ Griblje 44; ★ množični dan 18. 2. ×2; podrobnosti [~]"
+    },
+    {
+      "st": 13,
+      "datum": "22. februar 1857",
+      "kraja": "Dobravice 30 [~] (ženin) / Dobravce 21 (nevesta)",
+      "zenin": "Georg Kabavič? [~] (Möttling? podnapis [~]), 37 let",
+      "nevesta": "Anna Mersan…? [~], 49 let [~]",
+      "opomba": "★ ★ nevesta starejša (49? [~]); ★ obliki Dobravice/Dobravce v isti vrstici"
+    },
+    {
+      "st": 14,
+      "datum": "23. april 1857",
+      "kraja": "Cerkovse? 1 [~] (ženin) / Cerkov…? 23 [~] (nevesta)",
+      "zenin": "Mathias … [~], 31 let",
+      "nevesta": "Anna Rad…? [~], starost [~]",
+      "opomba": "★ kraj »Cerkovse?« [~] — nov v seriji"
+    },
+    {
+      "st": 15,
+      "datum": "6. maj 1857",
+      "kraja": "Krasine 25 (ženin) / [~] (nevesta)",
+      "zenin": "… [~] (½ Güblendorf? [~])",
+      "nevesta": "… [~]",
+      "opomba": "★ Krasinec (oblika »Krasine«) hišna 25; ★ množični dan 6. 5. (št. 15–16)"
+    },
+    {
+      "st": 16,
+      "datum": "6. maj 1857",
+      "kraja": "Boršt 16 (ženin) / Krasine? 33 [~] (nevesta)",
+      "zenin": "Jakob Klepec? [~] (½ Güblen [~]), 28 let",
+      "nevesta": "… Vipavec? [~], 26 let",
+      "opomba": "★ Boršt — kraj znan že iz Dela A; ★ množični dan 6. 5. ×2"
+    },
+    {
+      "st": 17,
+      "datum": "27. maj 1857",
+      "kraja": "Cerkovse? 1 [~] (ženin) / Grüblen 49 (nevesta)",
+      "zenin": "Georg … [~], 43 let",
+      "nevesta": "Katharina … [~], starost [~]",
+      "opomba": "★ Cerkovse 1 drugič (št. 14/17); ★ Griblje 49 nevesta"
+    }
+  ]
+}

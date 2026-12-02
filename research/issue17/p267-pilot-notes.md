@@ -580,3 +580,9 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 - ★ »Croatien« podnapis (R5) — čezmejni ženin (hrvaška stran Kolpe)?; ★ »Möttling« podnapis (R7) — skladno s P278.
 - ★ Preskok februar→september 1856 (kot v s57); marginalna št. 16 ob R3 [~]; folio ni berljiv (pričakovano 119/120 — preveri).
 - Nadaljevanje: s63 po istem receptu; po s73 nova CI serija (74–85).
+
+## Nadaljevanje 54: s63 + s64 (2. 12. 2026) — facts v `p267-s63-facts.json`, `p267-s64-facts.json`
+
+- **s63: 7 vrstic (št. 4–10, februar 1857)** — veriga iz s62 se nadaljuje brez vrzeli. ★ ★ **MNOŽIČNI DAN 11. 2. 1857 ×4** (št. 5–8); Krasinec v treh oblikah na enem skenu: »Krasinz« 37/38/2, »Krasine« 7, polno »**Krasinec**« 6 (št. 7) — pisarjeva polna oblika dokončno potrjuje P282. Par Krasinz 37 × Krasinz 38 (zaporedni hišni, ženin 17 let).
+- **s64: 7 vrstic (št. 11–17, februar–maj 1857)** — množična dneva 18. 2. ×2 in 6. 5. ×2; novi kraji: Dobravce/Dobravice [~], Cerkovse? 1 (×2), Boršt 16; nevesta št. 13 starejša (49? [~]).
+- Skupaj serija s62+ zdaj: 23 vrstic (1856–1857). Nadaljevanje: s65 (št. 18+).
