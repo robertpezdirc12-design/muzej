@@ -1,0 +1,96 @@
+{
+  "faza": "P271 — serija s38–s49 (CI fetch-matricula; sken s45 = osmi sken serije)",
+  "opseg": "s45 — 9 vrstic (št. 1–9; 9. vrstica na dnu strani); margini 85/86; letnica 1849 (celica »1849.«); dnevi: 4.×2 (R1–R2), 13.×1 (R3), 14.×6 (R4–R9); mesec »Februar [~]« (F/J negotovo)",
+  "metoda": "AGENT-VIZIJA (Read-tool: s45.jpg celotni sken + 3× cropi z_dates_a/z_dates_b (datum+Wohnort+hišne+imena za vse vrstice) + dates_top 1:1; desna stran grobo, vse z [~])",
+  "datum": "2026-12-02",
+  "vir": "Matricula Online 01738, Podzemelj, Poročna knjiga 1828–1873; sken s45 (levo = Brautgam, desno = Eltern/Beystände/Urkunden/Unterschrift)",
+  "leto": "1849 (celica »1849.«; vse vrstice); mesec »Februar [~]« (R1 naslov »Febru…« podčrtan; F/J negotovost kot s42–s44); KRIZNI PREGLED s44: če sta s44 R4–R8 in s45 R1–R2 ista mesec+dan (4. Februar 1849), skupaj **4. ×7 = največji množični dan v seriji** (izenačen s37 29. 6. 1845 ×7); sicer ločena dneva [~]",
+  "folio": "margini berljivo: leva 85, desna 86 — Δ=2 potrjen (s44 = 83/84); glava »Trauungs= / Buch«",
+  "x_open": [
+    "»9to?« — PONOVLJIV X-OPEN token: s42 R8 »9to? 48?«, s43 R5 »9to? 15«, s45 R2 »9to 10«, s45 R7 »9to 13« — okrajšava? kraj? (štiri pojavitve v štirih zaporednih skenov — rešiti v poznejšem passu)",
+    "»Gor?Liga?/Gr?Liga? 2 [~]« (R3 ženin) — X-OPEN naselje",
+    "»Brne?/Grne? Daly 23 [~]« (R4 ženin) — X-OPEN; »Daly« ponovitev (s41 »Doly?« 21, s42 R5 »Daly 4«)",
+    "»M?lling [~]« (R6 podnaslovna opomba pod Pristaj?) — MINGLING?! (katalog Mling: 56, 38, 43, 20) — podnaselje Pristaje ali novo?",
+    "»Croatio? [~]« (R7 podnaslovna opomba pod Pristaj? 13) — ponovitev s42 R3 »in Cro?ian?« — hrvaška/etnološka opomba? [~]",
+    "Obl? 1 (R3 nevesta) in Obl? 24 (R6 nevesta) — PETA/ŠESTA potrditev Obl?/Otbl? X-OPEN (s41: 18/16/16?; s42: 16; s44: 14) — hišna 1 = najnižja doslej",
+    "NOVE hišne: Pristaj? 29 (R5 nevesta), Grubli? 10 (R8 ženin), Grubli? 62 (R9 nevesta), Grun? 23 (R5 ženin; s41: Doly? 21, s42: 29)",
+    "»Gmajno? 3« (R9 ženin) — TRETJA pojava Gmajno (s44 R6: 26, R7: 30; s42 R5: Gmaj? [~])",
+    "Množična dneva: 4. ×2 (R1–R2; če isti mesec kot s44 R4–R8 → ×7) in 14. ×6 (R4–R9) — največja množična aktivnost doslej",
+    "9 vrstic na strani (ne 8) — 9. vrstica na dnu; L_r cropi serije pokrivajo le 8",
+    "desna stran (starši/Urkunden) ni brana 1:1 — grobo, vse z [~]"
+  ],
+  "VPISI_s45": [
+    {
+      "st": 1,
+      "datum": "4. [februar?] 1849 [~ mesec]",
+      "kraja": "Pristaj? 28 [~] (ženin) / [~] (nevesta)",
+      "zenin": "Jožef? P?r?har?/Pri?ger? [~] (½ gub?len), 21 let",
+      "nevesta": "Marija? Viznin? [~], 19 let [~]",
+      "opomba": "★ »Viznin?«=TRETJA pojava (s41 R1/R4/R9, s43 R1); ★ 4. — če isti mesec kot s44 R4–R8 → 4. ×7 množični dan (največji v seriji)"
+    },
+    {
+      "st": 2,
+      "datum": "4. [~] 1849",
+      "kraja": "»9to?« 10 [~] (ženin) / [~] (nevesta)",
+      "zenin": "Jožef? Mi?… [~], 21 let [~]",
+      "nevesta": "Lenard?/Leonard? [~], 16 let [~]",
+      "opomba": "★ »9to?« DRUGA pojava na strani (TREJA v seriji: s42 R8, s43 R5); ★ 16 let = najstnejša nevesta? [~]"
+    },
+    {
+      "st": 3,
+      "datum": "13. [~] 1849",
+      "kraja": "»Gor?Liga?/Gr?Liga? 2 [~]« (ženin) / Obl? 1 [~] (nevesta)",
+      "zenin": "Jožef? Malen?nj?/Malc?nj? [~] (½ gub?len), 35 let [~]",
+      "nevesta": "Marija? Gr?nar? [~], 30 let [~]",
+      "opomba": "★ X-OPEN naselje ženina; ★ Obl? 1 = PETA potrditev Obl?/Otbl? (hišna 1 = najnižja doslej)"
+    },
+    {
+      "st": 4,
+      "datum": "14. [~] 1849 (množični dan ×6)",
+      "kraja": "»Brne?/Grne? Daly 23 [~]« (ženin) / Gmaj? 6 [~] (nevesta)",
+      "zenin": "Mat?ija?/Mathias? Lovren?j?/Perg?nj? [~] (Pr?j?len [~]), 23 let [~]",
+      "nevesta": "Marija? [~], 25 let [~]",
+      "opomba": "★ »Daly« ponovitev (s41 »Doly?« 21, s42 R5 »Daly 4«); ★ Gmaj? 6 = DRUGA pojava (s42 R5: Gmaj? [~])"
+    },
+    {
+      "st": 5,
+      "datum": "14. [~] 1849 (množični dan ×6)",
+      "kraja": "Grun? 23 [~] (ženin) / Pristaj? 29 [~] (nevesta)",
+      "zenin": "Mat?ija? Šibej?/F?ler? [~] (½ gub?len), 20 let [~]",
+      "nevesta": "Marija? [~], 24 let [~]",
+      "opomba": "★ Pristaj? 29 = NOV hišni (katalog: 3, 22, 42, 28, 33, 23); ★ Grun? 23 (s41: Doly? 21; s42 R1: 29)"
+    },
+    {
+      "st": 6,
+      "datum": "14. [~] 1849 (množični dan ×6)",
+      "kraja": "Pristaj? 12/13 [~] + »M?lling [~]« (ženin) / Obl? 24 [~] (nevesta)",
+      "zenin": "Jožef? Gr?nar?/Gregor? [~] (½ gub?len), 35 let [~]",
+      "nevesta": "Lucija?/Marija? Pri?ger? [~], 26 let [~]",
+      "opomba": "★ »M?lling« = MINGLING?! (katalog Mling: 56, 38, 43, 20) — podnaselje Pristaje ali novo; ★ Obl? 24 = ŠESTA potrditev Obl?/Otbl?"
+    },
+    {
+      "st": 7,
+      "datum": "14. [~] 1849 (množični dan ×6)",
+      "kraja": "Pristaj? 13 [~] + »Croatio? [~]« (ženin) / »9to 13 [~]« (nevesta)",
+      "zenin": "Ml?nar? Lovren?j?/Murg?nj? [~] (½ gub?len), 38 let [~]",
+      "nevesta": "Lucija? [~], 22 let [~]",
+      "opomba": "★ »Croatio?« = PONOVITEV s42 R3 »in Cro?ian?« — hrvaška/etnološka opomba?; ★ »9to 13« — X-OPEN kraj + hišna (TRETA pojava »9to« na strani)"
+    },
+    {
+      "st": 8,
+      "datum": "14. [~] 1849 (množični dan ×6)",
+      "kraja": "Grubli?/Gr[m]bl? 10 [~] (ženin) / Grubli? 22 [~] (nevesta)",
+      "zenin": "Jožef? P?r?har?/Pre?har? [~] (½ gub?len), 23 let [~]",
+      "nevesta": "Marija? [~], 25 let [~]",
+      "opomba": "★ Grubli 10 = NOV hišni (katalog: 64, 13?, 44, 36, 12?, 22?, 23); ★ Grubli 22 = ponovitev s43 R7 »Grubli 22?« — potrjena"
+    },
+    {
+      "st": 9,
+      "datum": "14. [~] 1849 (množični dan ×6)",
+      "kraja": "Gmajno? 3 [~] (ženin) / Grubli? 62 [~] (nevesta)",
+      "zenin": "Ml?nar? Lovren?j?/Gr?nj? [~] (½ gub?len), 19 let [~]",
+      "nevesta": "Marija? F?r?/Fer? [~], 18 let [~]",
+      "opomba": "★ Gmajno? 3 = TRETJA pojava (s44 R6: 26, R7: 30); ★ Grubli 62 = NOV hišni; ★ 18/19 let = najmlajši par na strani [~]"
+    }
+  ]
+}

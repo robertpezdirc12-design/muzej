@@ -225,3 +225,15 @@
 - ★ Onomastika: »Per?har?« (R2/R3 ponovitev), »Ml?nar?« (mizar? kot priimek? R1/R6/R7), »Šibej?« (R1/R5 — s39/s42 ponovitev).
 - Metoda: 3× cropi datum+Wohnort+hišne za vse vrstice (z_dates_a/b) — hitrejši pregled kot parni 4×; uporabljati naprej za datumske stolpce.
 - Desna stran ni brana 1:1 — grobo, vse z [~].
+
+## Nadaljevanje 21: s45 (2. 12. 2026) — facts v `p267-s45-facts.json`
+
+- **9 vrstic (4.×2, 13., 14.×6 1849)**; margini **85/86** (Δ=2 potrjen); letnica »1849.«; mesec »Februar [~]« (F/J negotovo).
+- ★ **4. ×7?** — če sta s44 R4–R8 in s45 R1–R2 isti mesec+dan (4. Februar 1849), največji množični dan v seriji (izenačen s37 ×7); ★ **14. ×6 (R4–R9)** — drugi množični dan na isti strani.
+- ★ **»9to?« PONAVLJIV token**: s42 R8, s43 R5, s45 R2 (»9to 10«), s45 R7 (»9to 13«) — štiri pojavitve v štirih skenedh; okrajšava ali kraj? — rešiti v passu.
+- ★ Nove X-OPEN lokacije: **»Gor?Liga?/Gr?Liga? 2«** (R3), **»Brne?/Grne? Daly 23«** (R4 — »Daly« ponovitev), **»M?lling [~]«** (R6 podnaslov — Mling?! katalog: 56, 38, 43, 20), **»Croatio? [~]«** (R7 — ponovitev s42 R3 »in Cro?ian?«).
+- ★ **Obl? 1 in 24** — peta/šesta potrditev Obl?/Otbl? (s41: 18/16/16?; s42: 16; s44: 14); hišna 1 = najnižja doslej.
+- ★ Nove hišne: **Pristaj? 29** (R5), **Grubli? 10** (R8), **Grubli? 62** (R9), **Grun? 23** (R5); ★ **Grubli 22** potrjen (s43 R7).
+- ★ Onomastika: **»Viznin?«** (R1 — tretja pojava: s41, s43), »Lovren?j?« (R4/R7/R9), »Ml?nar?« (R7/R9 — mizar? kot priimek?).
+- ★ **9 vrstic na strani** (ne 8) — L_r cropi serije pokrivajo le 8; 9. vrstica samo s celotnega skena.
+- Desna stran ni brana 1:1 — grobo, vse z [~].
