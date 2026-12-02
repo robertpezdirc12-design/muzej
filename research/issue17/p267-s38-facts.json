@@ -1,0 +1,85 @@
+{
+  "faza": "P271 — nova serija s38–s49 (pobrana prek GitHub Actions fetch-matricula; run 46959441090, md5 v matricula-checksums-46959441090.txt)",
+  "opseg": "s38 — prvi sken nove serije; 8 vrstic (št. 1–8); letnica 1845 → 1846 na sredini strani",
+  "metoda": "AGENT-VIZIJA (Read-tool: s38.jpg celotni sken + L_r1..L_r7 + dates_top 1:1; R_r7 za starše vrstice 7; brez VLM klicev)",
+  "datum": "2026-12-02",
+  "vir": "Matricula Online 01738, Podzemelj, Poročna knjiga 1828–1873; sken s38 (levo = Brautgam, desno = Eltern/Beystände/Urkunden/Unterschrift)",
+  "leto": "1845 (margina pod Lettic: 15. julij, 21. julij, 10. avgust, 9. september, 23. november, 24. [mesec prazna celica]) → velika glava »1 8 4 6.« med vrsticama 6 in 7 → 1846 (25. januar, 18. februar)",
+  "folio": "zgornji desni kot: »42« [~] ali »72« (prečni 7); leva stran brez berljive folio-številke; serijska Δ=2 iz s37 (margini 69/70) napoveduje 71/72 — X-OPEN",
+  "x_open": [
+    "Ottning? (št. 1 in 5) — naselje NI v katalogu hiš; hiši 20 in 36 obstajata v obeh seznamih (Gruble in Krafing)",
+    "Mling?/Mlinotec? (št. 4 in 6) — naselje NI v katalogu; hiša 43 obstaja v Krafing seznamu",
+    "Srutog?/Strulog? (št. 7, ženin) + gradac? v istem vrsticu — katalog Gradac = hiše 8, 16, 22; hiša 3? [~] (nevesta) in/ali 20? [~] (ženin) bi bili NOVI za Gradac",
+    "4par? (št. 8, ženin) — X-OPEN (morda varianta Dobrov?/Ottpar?)",
+    "Gruble hiša 64 (št. 2) — NOVA hiša za Gruble (katalog Gruble: 33 hiš do 75, ampak 64 manjka)",
+    "folio: 42 [~] vs 72 (serijska Δ=2 iz s37 napoveduje 71/72)",
+    "desna stran (starši/Beystände/Urkunden) razen R_r7 ni brana 1:1 — spodaj groba berjava iz celotnega skena, vse z [~]",
+    "št. vrstic desne strani = 8 (ujema se z levo stranjo)"
+  ],
+  "VPISI_s38": [
+    {
+      "st": 1,
+      "datum": "15. julij 1845",
+      "kraja": "Ottning? 20 [~] (ženin) / Ottning? 36 [~] (nevesta)",
+      "zenin": "Michel Mauring? [~] (junggesell), 30 let",
+      "nevesta": "Marian? Romarig? [~] (jungfrau?), 23 let",
+      "opomba": "★ »Ottning?« X-OPEN (dva zaporedna vrstica istega naselja); starši (desno, grobo): Marinko? Marinko? / Marinko? [~]; Urkunden/Unterschrift: neberljivo [~]"
+    },
+    {
+      "st": 2,
+      "datum": "21. julij 1845",
+      "kraja": "Gruble 64 (ženin) / Gruble? 5? [~] (nevesta)",
+      "zenin": "Gzonig?/Grgonig? Dragou? [~] (morda Gregor?), 47 let [~]",
+      "nevesta": "Marian? Osawalt? [~] (morda Oswald?), 22 let",
+      "opomba": "★ Gruble hiša 64 = NOVA hiša za Gruble (katalog ima 33 hiš, 64 manjka); dates_top bere »Gruble 64« jasneje kot L_r2; starši (desno, grobo): Jacob. G. Urban? [~]"
+    },
+    {
+      "st": 3,
+      "datum": "10. avgust 1845",
+      "kraja": "Grub? 34? [~] (ženin) / Grub? 3? [~] (nevesta)",
+      "zenin": "Michal? Ziger?/Zigler? [~] (Stand: Untertan? [~]), 27 let",
+      "nevesta": "Marian? Nager?/Wager? [~] (»Vollständige«? [~]), 20 let",
+      "opomba": "hiša 34 = Gruble (katalog); hiša 3? [~] pri nevesti X-OPEN (Gruble hiše 3 nima; Krafing jo ima); dates_top: »Grub. 34« z »77 Gr?« pod [~]"
+    },
+    {
+      "st": 4,
+      "datum": "9. september 1845",
+      "kraja": "Mling? 43 (ženin) / Mling? 43? ii [~] (nevesta)",
+      "zenin": "Lunart?/Leonart? Nagomig?/Nagode? [~] (Stand: »Handels-Gilke«? [~] — morda Handels-Gesell?), 51 let",
+      "nevesta": "Marian? Piberger? [~] (v. W.? [~] — morda »von Weiland«/vdova po?), 47 let",
+      "opomba": "★ »Mling?« X-OPEN (ni v katalogu); hiša 43 obstaja v Krafing seznamu; starši (desno, grobo): Marcina? / Viznin? [~]"
+    },
+    {
+      "st": 5,
+      "datum": "23. november 1845",
+      "kraja": "Ottning? 2? [~] (ženin) / Ottning? 77? 20 [~] (nevesta)",
+      "zenin": "Jakob Zangl? [~], 46 let",
+      "nevesta": "Marian? Zangl? [~] (jungfrau?), 57 let [~] (morda 37?)",
+      "opomba": "»Ottning?« drugič (X-OPEN); ist priimek Zangl? obeh strank — možna sorodstvena zveza [~]; starši (desno, grobo): Marjane? / Gregor? [~]"
+    },
+    {
+      "st": 6,
+      "datum": "24. [december?] 1845 — mesecna celica PRAZNA; sklep iz vrstnega reda med novembrom in letnico 1846",
+      "kraja": "Mlinotec? 20 (ženin) / Ott? 19 [~] (nevesta)",
+      "zenin": "Marien? Piberger? [?] (»vold. 10«? [~]), 49 let",
+      "nevesta": "V. Marian? Zangl? [~] (»V.« = weiland/vdova po? [~]), 29 let",
+      "opomba": "★ mesec NI vpisan (celica prazna) — vpisan je samo »24.«; ★ Mlinotec? X-OPEN (vez na št. 4 »Mling?«); starši (desno, grobo): Mardis? / Gregor? [~]"
+    },
+    {
+      "st": 7,
+      "datum": "25. januar 1846",
+      "kraja": "ženin: »Srutog?«/»Strulog?« 2? [~] ali »gradac?« 20 [~] (celica zamegljena, two readings); nevesta: Gradac? 3? [~]",
+      "zenin": "Martins? [?] (junggesell), 41 let",
+      "nevesta": "Leuuard? Galovč?/Galović? [~] (jungfrau?), 34 let",
+      "opomba": "★ KLJUČNA VRSTICA za Griblje/Gradac: katalog Gradac = hiše 8, 16, 22 → hiša 3? [~] in/ali 20? [~] bi bili NOVI; »Srutog?« X-OPEN; starši (R_r7 1:1): Marinko? Marinko? / Marinko? [~] — naselje staršev ni berljivo; Urkunden: neberljivo [~]; Unterschrift: neberljivo [~]"
+    },
+    {
+      "st": 8,
+      "datum": "18. februar 1846",
+      "kraja": "4par? 10 [~] (ženin) / Dobrov? 3? [~] (nevesta)",
+      "zenin": "Martins? Viznin? [~], 24 let",
+      "nevesta": "Leuuard? Viznin? [~] (jungfrau?), 20 let",
+      "opomba": "»4par?« X-OPEN; »Dobrov?« ≈ katalog Dobršt/Dobrau/Dobran (hiša 3 ✓ obstaja); ist priimek Viznin? obeh strank [~]; starši (R_r7 1:1): Marian? Martin? / Gregor? ... Viznin? [~] — delno berljivo"
+    }
+  ]
+}

@@ -146,3 +146,15 @@
 - ★ Zafajz? konsolidira (4, 9, 25, 29, 30, 41); Oberdo.? (19, 20, 21, 24, 25); Boršt? (2, 18, 28); **29. junij 1845 = 7 porok na isti dan** (druga gostota po 14. 2. 1844).
 - ★ novo naselje »Lisinc? Gass« [~] 13; nevesta 15 let (najmlajša); podpis »Jos. Malézh?« + Idem.
 - X-OPEN: Tomažič/Domanjns? berila; »Gass« element; leto zadnje vrstice (1845/1846?); starost 15; Gruble 60 vs 50?.
+
+## Nadaljevanje 14: s38 — NOVA SERJA s38–s49 (CI fetch) (2. 12. 2026) — facts v `p267-s38-facts.json`
+
+- **CI pipeline ŽIV**: `.github/workflows/fetch-matricula.yml` (workflow_dispatch, input `scans`) pobere skene na GitHub runnerjih in jih commit-a naravnost na veja dispatch refa. Dva kritična spoznanja: (1) artifacti v tem sandboxu NE delujejo (gh run download se prekine na blob.core.windows.net — zunaj egress allowlist-e); (2) **GITHUB_TOKEN ni samodejna env. spremenljivka** — mapira se šele prek `env: GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}` (brez tega prazen → push 401/explicit fail). Run 46959441090 → commit `d10dfc3`: 12 skenov s38–s49, md5 verifikacija (`matricula-checksums-46959441090.txt`), JPEG-magic FFD8.
+- **Cropi vseh 12 skenov** generirani z `make_scan_rows.py` (PIL-port `make_scan_rows.ps1`; geometrija 1:1 preverjena na s37: enake dimenzije, povprečna px-razlika ~3/255 = šum JPEG kodiranja).
+- **s38: 8 vrstic** (15. julij 1845 → 18. februar 1846); velika glava »1 8 4 6.« med vrsticama 6 in 7; folio »42« [~] ali »72« (prečni 7) — X-OPEN glede serijske Δ=2 iz s37 (69/70).
+- ★★ **Gruble 64 = NOVA hiša** za Gruble (katalog: 33 hiš do 75, 64 manjka); **Gradac 3? [~] / 20? [~] = NOVI za Gradac** (katalog Gradac: 8, 16, 22) — vrstica 7 (25. 1. 1846) je ključna za Griblje/Gradac: ženin »Srutog?«/»gradac?« [~].
+- ★ Nova naselja X-OPEN: **Ottning?** (vrstici 1 in 5; hiši 20/36 obstajata v obeh seznamih Gruble in Krafing), **Mling?/Mlinotec?** (vrstici 4 in 6; hiša 43 v Krafing seznamu), **4par?** (vrstica 8); Dobrov? 3? ≈ katalog Dobršt/Dobrau/Dobran (hiša 3 ✓).
+- ★ Vrstica 6: mesecna celica PRAZNA (vpisan samo »24.«) — sklep december iz vrstnega reda.
+- Desna stran (starši/Beystände/Urkunden) razen R_r7 ni brana 1:1 — groba berjava iz celotnega skena, vse z [~].
+- **Katalog hiš (p267-houses-catalog.md) posodobiti po zaključku s38–s49** (nove hiše: Gruble 64; Gradac 3?/20?; nova naselja Ottning?/Mling?/4par?).
+- s39–s49 v vrsti za naslednje ture (isti recept: cel sken → L_r1..L_r8 → dates_top → R kjer potrebno).
