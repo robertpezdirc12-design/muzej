@@ -237,3 +237,16 @@
 - ★ Onomastika: **»Viznin?«** (R1 — tretja pojava: s41, s43), »Lovren?j?« (R4/R7/R9), »Ml?nar?« (R7/R9 — mizar? kot priimek?).
 - ★ **9 vrstic na strani** (ne 8) — L_r cropi serije pokrivajo le 8; 9. vrstica samo s celotnega skena.
 - Desna stran ni brana 1:1 — grobo, vse z [~].
+
+## Nadaljevanje 22: s46 (2. 12. 2026) — facts v `p267-s46-facts.json`
+
+- **10 vrstic (14.×3, 2./17. Maj, 19./20. Junij, 28. Julij?, 12. Avgust, 4. November 1849)**; margini **87/88** (Δ=2 potrjen); letnica »1849«.
+- ★ **14. ×9?** — če sta s45 R4–R9 (×6) in s46 R1–R3 (×3) isti mesec+dan, **največji množični dan v seriji** (prekači s37 ×7) [~].
+- ★ **Grubli 64 = CROSS-LINK s38/s39** (R2 nevesta + R6 ženin 63/64) — TRETJA in ČETRTA pojava hišne 64 → Grubli/Gruble 64 dokončno utrjena.
+- ★ **»9to 24« (R2)** = peta pojava »9to« v seriji (s42 R8, s43 R5, s45 R2/R7) — rešiti v passu.
+- ★ Nove X-OPEN lokacije: **»L?d?nig?/M?lling 19«** (R3 — »M?lling« druga pojava), **»Osvit?/Dvan?e 19«** (R4) in **»Osvit?/Dvan? 13«** (R8) — druga pojava istega imena.
+- ★ Nove hišne: **Pristaj? 30/40/2/11** (R5/R8/R9/R10), **Grubli? 19/13** (R7/R1 — 13 potrjuje s41 R8), Grubli? 11?/4/49?/25?/35? [~].
+- ★ Onomastika: **»Domanj?«** (R6 nevesta) = onomastika mejnega pasu (s37/s39/s41) PONOVITEV; **»Pavlin?«** (R8) = s44 R7 ponovitev.
+- ★ R10 nevesta **46 let = najstarejša nevesta v seriji**; R7 nevesta 17 let [~].
+- ★ **10 vrstic na strani** (nad standardnih 8–9).
+- Desna stran ni brana 1:1 — grobo, vse z [~].

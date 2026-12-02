@@ -1,0 +1,105 @@
+{
+  "faza": "P271 — serija s38–s49 (CI fetch-matricula; sken s46 = deveti sken serije)",
+  "opseg": "s46 — 10 vrstic (št. 1–10); margini 87/88; letnica 1849 (celica »1849«); dnevi: 14.×3 (R1–R3), 2. Maj (R4), 17. [Maj? ~] (R5), 19./20. Junij (R6–R7), 28. [Julij ~] (R8), 12. Avgust (R9), 4. November (R10); meseci: Febr. [~], Maj, Junij, Julij [~], Avgust, November",
+  "metoda": "AGENT-VIZIJA (Read-tool: s46.jpg celotni sken + 3× cropi z_dates_a/z_dates_b (datum+Wohnort+hišne+imena za vse vrstice) + dates_top 1:1; desna stran grobo, vse z [~])",
+  "datum": "2026-12-02",
+  "vir": "Matricula Online 01738, Podzemelj, Poročna knjiga 1828–1873; sken s46 (levo = Brautgam, desno = Eltern/Beystände/Urkunden/Unterschrift)",
+  "leto": "1849 (celica »1849«; vse vrstice); meseci: Febr. [~] (R1–R3: 14.×3), Maj (R4: 2.; R5: 17. [~]), Junij (R6: 19.; R7: 20. [~]), Julij [~] (R8: 28.), Avgust (R9: 12.), November (R10: 4.); KRIZNI PREGLED s45: če sta s45 R4–R9 (14. ×6) in s46 R1–R3 (14. ×3) ista mesec+dan (14. Februar 1849), skupaj **14. ×9 = NAJVEČJI množični dan v seriji** (prekači s37 29. 6. 1845 ×7); preskok marec+april in september+oktober 1849 brez zapisov [~]",
+  "folio": "margini berljivo: leva 87, desna 88 — Δ=2 potrjen (s45 = 85/86); glava »Trauungs= / Buch«",
+  "x_open": [
+    "»9to 24 [~]« (R2 ženin) — PETAJ pojava »9to« (s42 R8, s43 R5, s45 R2/R7, s46 R2) — okrajšava ali kraj? — rešiti v passu",
+    "»L?d?nig?/M?lling 19 [~]« (R3 ženin) — X-OPEN naselje + »M?lling« DRUGA pojava (s45 R6) — Mling?! (katalog: 56, 38, 43, 20)",
+    "»Osvit?/Dvan?e 19 [~]« (R4 ženin) in »Osvit?/Dvan? 13 [~]« (R8 ženin) — X-OPEN naselje, DRUGA pojava (hišni 19/13)",
+    "»Grubli? 63/64 [~]« (R6 ženin) — 64 = CROSS-LINK s38/s39 (Gruble 64 ✓ potrjena); 63 [~] nova; ★ R2 nevesta »Grubli 64 [~]« = TRETJA pojava 64",
+    "NOVE hišne: Pristaj? 30 (R5 ženin), Pristaj? 40 (R8 nevesta), Pristaj? 2 (R9 ženin), Pristaj? 11 (R10 ženin), Grubli? 19 (R7 ženin), Grubli? 13 (R1 ženin — potrditev s41 R8 »13?«)",
+    "»Grubli? 11? [~]« (R1 nevesta), »Grubli? 4 [~]« (R3 nevesta), »Grubli? 49? [~]« (R6 nevesta), »Grubli? 25? [~]« (R7 nevesta), »Grubli? 35? [~]« (R4 nevesta) — nove/možno nove hišne skupine Grubli",
+    "★ Onomastika mejnega pasu: »Domanj?« (R6 nevesta) = s37 (TOMAŽIČ/Domanjns), s39, s41 R8 — PONOVITEV",
+    "★ »Pavlin?« (R8 nevesta) = s44 R7 »Pavin?« — ponovitev",
+    "★ R10 nevesta 46 let = NAJSTAREJŠA nevesta v seriji; R7 nevesta 17 let = mlada [~]",
+    "Množični dan: 14. ×9? (s45 ×6 + s46 ×3, če isti mesec) — največji v seriji [~]",
+    "10 vrstic na strani (nad standardnih 8–9) — 10. vrstica na dnu",
+    "desna stran (starši/Urkunden) ni brana 1:1 — grobo, vse z [~]"
+  ],
+  "VPISI_s46": [
+    {
+      "st": 1,
+      "datum": "14. [februar?] 1849 [~ mesec]",
+      "kraja": "Grubli?/Gr[m]bl? 13 [~] (ženin) / Grubli? 11? [~] (nevesta)",
+      "zenin": "Jožef? [~] (½ gub?len), 42 let [~]",
+      "nevesta": "Marija? [~], 30 let [~]",
+      "opomba": "★ Grubli 13 = potrditev s41 R8 »13?«; ★ 14. ×9? = največji množični dan v seriji [~]"
+    },
+    {
+      "st": 2,
+      "datum": "14. [~] 1849",
+      "kraja": "»9to?« 24 [~] (ženin) / Grubli 64 [~] (nevesta)",
+      "zenin": "Mat?ija?/Mathias? [~] (½ gub?len), 46 let",
+      "nevesta": "Marija? Gr?nar? [~], 30 let [~]",
+      "opomba": "★ »9to« = PETA pojava v seriji; ★ Grubli 64 = CROSS-LINK s38/s39 (Gruble 64 ✓) — TRETJA pojava"
+    },
+    {
+      "st": 3,
+      "datum": "14. [~] 1849",
+      "kraja": "»L?d?nig?/M?lling 19 [~]« (ženin) / Grubli? 4 [~] (nevesta)",
+      "zenin": "Jožef? D?bra?/D?br… [~] (½ gub?len), 20 let",
+      "nevesta": "Ana? [~], 20 let [~]",
+      "opomba": "★ »M?lling« DRUGA pojava (s45 R6) — Mling?! (katalog: 56, 38, 43, 20); ★ X-OPEN »L?d?nig?«"
+    },
+    {
+      "st": 4,
+      "datum": "2. maj 1849",
+      "kraja": "»Osvit?/Dvan?e 19 [~]« (ženin) / Grubli? 35? [~] (nevesta)",
+      "zenin": "Ml?nar? [~] (½ gub?len), 28 let",
+      "nevesta": "Lovra?/Lavzin? [~], 24 let [~]",
+      "opomba": "★ »Osvit?/Dvan?e« X-OPEN (hišna 19); ★ prvi Maj v 1849 (februar→maj preskok [~])"
+    },
+    {
+      "st": 5,
+      "datum": "17. [maj?] 1849 [~ mesec]",
+      "kraja": "Pristaj? 30 [~] (ženin) / Pristaj? [~] (nevesta)",
+      "zenin": "Jožef? [~] (½ gub?len), 28 let",
+      "nevesta": "Marija? Lovren?j? [~], 36 let [~]",
+      "opomba": "★ Pristaj? 30 = NOV hišni (katalog: 3, 22, 42, 28, 33, 23, 29); ★ poroka znotraj Pristaje? [~]"
+    },
+    {
+      "st": 6,
+      "datum": "19. junij 1849",
+      "kraja": "Grubli? 63/64 [~] (ženin) / Grubli? 49? [~] (nevesta)",
+      "zenin": "Jožef? Pri?ger? [~] (½ gub?len), 29 let",
+      "nevesta": "Marija? Domanj?/Domanin? [~], 28 let [~]",
+      "opomba": "★ Grubli 63/64 = CROSS-LINK s38/s39 (64 ✓); ★ »Domanj?« = PONOVITEV onomastike mejnega pasu (s37 TOMAŽIČ/Domanjns, s39, s41 R8)"
+    },
+    {
+      "st": 7,
+      "datum": "20. [junij?] 1849 [~ mesec]",
+      "kraja": "Grubli? 19 [~] (ženin) / Grubli? 25? [~] (nevesta)",
+      "zenin": "Ml?nar? [~] (½ gublen?kht?), 19 let",
+      "nevesta": "Ana? [~], 17 let [~]",
+      "opomba": "★ Grubli 19 = NOV hišni; ★ 17 let = mlada nevesta [~]; ★ 19/20. junij = zaporedna dneva"
+    },
+    {
+      "st": 8,
+      "datum": "28. [julij?] 1849 [~ mesec]",
+      "kraja": "»Osvit?/Dvan? 13 [~]« (ženin) / Pristaj? 40 [~] (nevesta)",
+      "zenin": "Ml?nar? F?bler?/F?… [~] (½ gub?len), 32 let [~]",
+      "nevesta": "Marija? Pavlin? [~], 19 let [~]",
+      "opomba": "★ »Osvit?/Dvan?« DRUGA pojava (R4: 19; tukaj 13); ★ Pristaj? 40 = NOV hišni; ★ »Pavlin?« = s44 R7 »Pavin?« ponovitev"
+    },
+    {
+      "st": 9,
+      "datum": "12. avgust 1849",
+      "kraja": "Pristaj? 2 [~] (ženin) / Pristaj? [~] (nevesta)",
+      "zenin": "Ml?nar? P?r?har? [~] (½ gub?len), 42 let [~]",
+      "nevesta": "Ev?/Eva? [~], 23 let [~]",
+      "opomba": "★ Pristaj? 2 = NOV hišni (katalog: 3, 22, 42, 28, 33, 23, 29, 30, 40); ★ avgust = prvi avgust v 1849"
+    },
+    {
+      "st": 10,
+      "datum": "4. november 1849",
+      "kraja": "Pristaj? 11 [~] (ženin) / Pristaj? 18 [~] (nevesta)",
+      "zenin": "Ml?nar? Pre?knar? [~] (½ gub?len), 50 let",
+      "nevesta": "Marija? O?vi?/Dobar? [~], 46 let [~]",
+      "opomba": "★ 46 let = NAJSTAREJŠA nevesta v seriji; ★ Pristaj? 11/18 = NOVI hišni; ★ november = prvi v 1849; ★ zapira stran 87/88"
+    }
+  ]
+}
