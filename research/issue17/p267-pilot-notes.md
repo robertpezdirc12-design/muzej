@@ -287,5 +287,5 @@
 - ★ Ženin 48 let (R4) — star; nevesta 16 let (R6) — mlajša.
 - Desna stran ni brana 1:1 — grobo, vse z [~].
 
-### Serija s38–s49 — ZAKLJUČENA (12 skenov, 103 vrstice)
-s38 (8) + s39 (8) + s40 (9) + s41 (8) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + s46 (10) + s47 (8) + s48 (9) + s49 (8) = **103 vrstice**; folio 71→94 (Δ=2 vsi); leto 1845→1850; množični dnevi: 29. 6. 1845 ×7 (s37, pred-serija), 4. ×7 (s44/s45), 14. ×9? (s45/s46), 6. 2. ×5 (s48); X-OPEN rešitve v ločenem passu (Obl? 8+, 9to 7+, Osvit?/Dvan? 6+, Grubli/Pristaj/Dobrn?/Grun? skupine).
+### Serija s38–s49 — ZAKLJUČENA (12 skenov, 101 vrstica)
+s38 (8) + s39 (8) + s40 (9) + s41 (8) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + s46 (10) + s47 (8) + s48 (9) + s49 (8) = **101 vrstica**; folio 71→94 (Δ=2 vsi); leto 1845→1850; množični dnevi: 29. 6. 1845 ×7 (s37, pred-serija), 4. ×7 (s44/s45), 14. ×9? (s45/s46), 6. 2. ×5 (s48); X-OPEN rešitve v ločenem passu (Obl? 8+, 9to 7+, Osvit?/Dvan? 6+, Grubli/Pristaj/Dobrn?/Grun? skupine).

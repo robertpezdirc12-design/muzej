@@ -1,7 +1,8 @@
-# P267 — katalog hišnih številk serije (pilot + s25–s37)
+# P267 — katalog hišnih številk serije (pilot + s25–s37 + s38–s49)
 
 Nastalo: 2. 12. 2026 · metoda: programska ekstrakcija iz `p267-pilot-facts.json` in `p267-s25…s37-facts.json` (polje `kraja` vsake vrstice).
 Obseg: 15 skenov, 125 vrstic, 238 parov (naselje, hišna). Hišne št. v tej matriki so **prebivališke, ne edinstvene** (ista št. se pojavi kot ženinova in nevestina; s35/s36/s37).
+**Dodano 2. 12. 2026: Del B (serija s38–s49, 12 skenov, 101 vrstica, 179 parov) — glej spodnji del datoteke.** Skupaj: 27 skenov, 226 vrstic.
 
 **Omejitve:** priimki so groba heuristika iz polj `zenin`/`nevesta` (zadnji bes pred krajškim priponkom); niso paleografsko potrjeni. Tokeni kot »Le«/»Dsja?«/»full« niso priimki, temveč ostanki krajših priponk — brati skupaj z virom (facts JSON). Naselja z manj kot 2 hišami so v spodnjem razdelku.
 **Združitve (X-OPEN):** Krafing?=Krajing?/Kranovig?/Granovige?/Krag[s]ovigh?; Dobršt?=Dobrau?/Dobran?/Draffigh?; Zinkofče?=Zarkofče?; Matingg?=Mottling?=Gass; Primošt?=Primojost?; Oberdo?=Obervl?.
@@ -339,3 +340,313 @@ Obseg: 15 skenov, 125 vrstic, 238 parov (naselje, hišna). Hišne št. v tej mat
 | Gruble | 51 | 1 | 1 |
 
 Pilot v `src/data/atlas/houses.ts` šele po človeški paleografski potrditvi imen (merilo issue #12: ≥10 % vrstic PT/PUA; trenutno 0 človeških potrditev).
+
+## Del B: serija s38–s49 — katalog hišnih številk (dodano 2. 12. 2026)
+
+Nastalo: 2. 12. 2026 · metoda: programska ekstrakcija iz `p267-s38…s49-facts.json` (polje `kraja` vsake vrstice).
+Obseg: 12 skenov, 101 vrstica, 179 parov (naselje, hišna) v Delu B.
+
+**Omejitve (Del B):** priimki v tabelah so groba heuristika (včasih imensko ime namesto priimka) in NISO paleografsko potrjeni — vir resnice so facts JSON (`p267-sNN-facts.json`, polji `zenin`/`nevesta`/`kraja`). Hišne št. z [?] v facts so negotove in tu brez oznake. Del B je indeks, ne nadomestek 1:1 branja.
+
+**Združitve (X-OPEN, potrjene v seriji):** Grubli? 64 = Gruble 64 (s38 R2/s39/s46 R2+R6 — štirikrat); Grubli? 13 (s41 R8/s46 R1/s48 R4); Grubli? 24 (s47 R5/s48 R8); »9to« ×7 (s42/s43/s45/s46/s47/s48); Osvit?/Dvan?/Otvit? ×6 (s46/s47/s48/s49); Obl?/Otbl? ×8+ (s41–s48); Doly/Daly ×6 (s41/s42/s45/s48/s49); Dobršt/Dobrn?/Osvit? (s48/s49); Grun?/Grunt? (s42/s48/s49); Pristaj?/Pristaja (s45–s49).
+**Nova X-OPEN naselja (edina pojava):** Ottning? (s38), Mling? (s38), R?lnj?/B?lnj? (s47), Prima/Pr?mo? (s47/s48 — možno Primošt?!), Loonpf? (s49), P?rn?/Pr? (s49), Dolina? (s49 — možno Dolenja vas?!), Grgar? (s49), Pod?menj? (s48 — možno Podzemelj).
+
+### Glavne skupine Dela B (≥2 hišne številke)
+
+#### Grubli — 29 hiš: 2, 3, 4, 6, 8, 9, 10, 11, 12, 13, 15, 19, 20, 22, 23, 24, 25, 26, 28, 33, 35, 36, 44, 47, 49, 56, 62, 63, 64
+
+| hiša | pojavitve (sken, št. vrstice, datum; priimek?) |
+|---|---|
+| 2 | s39 (št. 1, 22. februar 1846; Schützig?) |
+| 3 | s39 (št. 4, 26. marec 1846; Zinic?) |
+| 4 | s46 (št. 3, 14. [~] 1849; Ana?) |
+| 6 | s47 (št. 3, 28. [november?] 1849 [~ mesec]; Ja?…) |
+| 8 | s40 (št. 4, 23. november 1846; Schützig?) |
+| 9 | s49 (št. 5, 15. september 1850; Fa?ler?) |
+| 10 | s45 (št. 8, 14. [~] 1849 (množični dan ×6); P?r?har?) |
+| 11 | s46 (št. 1, 14. [februar?] 1849 [~ mesec]; Marija?) |
+| 12 | s43 (št. 1, 9. [februar?] 1848 [~ mesec]; Viznin?) |
+| 13 | s41 (št. 8, 12. maj 1847; Pristaja?) · s41 (št. 8, 12. maj 1847; Domanjns?) · s46 (št. 1, 14. [februar?] 1849 [~ mesec]; Jožef?) · s48 (št. 4, 6. [~] 1850; Ja?…) |
+| 15 | s39 (št. 5, 3. maj 1846; Zunic?) |
+| 19 | s46 (št. 7, 20. [junij?] 1849 [~ mesec]; Ml?nar?) |
+| 20 | s44 (št. 3, 13. november 1848; Per?har?) |
+| 22 | s40 (št. 2, 8. avgust 1846 [8. morda črtano → 20.? X-OPEN]; Galovč?) · s43 (št. 7, 16. [mesec ~] 1848; O?vi?) · s45 (št. 8, 14. [~] 1849 (množični dan ×6); Marija?) |
+| 23 | s39 (št. 3, 20. marec 1846; Piberger?) · s44 (št. 1, 5. [marec?] 1848 [~ mesec]; Šib?) · s44 (št. 3, 13. november 1848; Gr?nar?) · s47 (št. 1, 4. november 1849; Pl?…) |
+| 24 | s47 (št. 5, 20. [~] 1850 [~ mesec]; Lov…) · s48 (št. 8, 12. maj 1850; Lov…) |
+| 25 | s46 (št. 7, 20. [junij?] 1849 [~ mesec]; Ana?) |
+| 26 | s43 (št. 2, 9. [februar?] 1848 [~ mesec]; Anna?) |
+| 28 | s47 (št. 8, 6. [februar?] 1850 [~ mesec]; Mat?ija?) |
+| 33 | s49 (št. 7, 3. november 1850; Bregunj?) |
+| 35 | s46 (št. 4, 2. maj 1849; Lavzin?) |
+| 36 | s42 (št. 7, 9. [februar?] 1848 (množični dan ×3) [~ mesec]; Miklav?) |
+| 44 | s42 (št. 4, 6. oktober 1847; Hru?pel?) |
+| 47 | s47 (št. 3, 28. [november?] 1849 [~ mesec]; Pl?men?j?) |
+| 49 | s39 (št. 6, 27. maj 1846 [~ — lahko tudi junij]; Schling?) · s46 (št. 6, 19. junij 1849; Domanj?) |
+| 56 | s39 (št. 1, 22. februar 1846; Zinic?) |
+| 62 | s45 (št. 9, 14. [~] 1849 (množični dan ×6); F?r?) |
+| 63 | s46 (št. 6, 19. junij 1849; Pri?ger?) |
+| 64 | s39 (št. 3, 20. marec 1846; Zvagrer?) · s39 (št. 5, 3. maj 1846; Mareding?) · s46 (št. 2, 14. [~] 1849; Gr?nar?) |
+
+#### Pristaj — 18 hiš: 2, 4, 5, 6, 11, 12, 13, 18, 21, 23, 27, 28, 29, 30, 31, 33, 39, 40
+
+| hiša | pojavitve (sken, št. vrstice, datum; priimek?) |
+|---|---|
+| 2 | s46 (št. 9, 12. avgust 1849; P?r?har?) |
+| 4 | s49 (št. 3, 1. julij 1850; Lucija?) |
+| 5 | s48 (št. 5, 6. [~] 1850; Katharina?) |
+| 6 | s47 (št. 2, 4. [november?] 1849 [~ mesec]; Per?har?) |
+| 11 | s46 (št. 10, 4. november 1849; Pre?knar?) |
+| 12 | s45 (št. 6, 14. [~] 1849 (množični dan ×6); Gr?nar?) |
+| 13 | s45 (št. 7, 14. [~] 1849 (množični dan ×6); Lovren?j?) |
+| 18 | s46 (št. 10, 4. november 1849; O?vi?) |
+| 21 | s47 (št. 8, 6. [februar?] 1850 [~ mesec]; Lavzin?) |
+| 23 | s44 (št. 8, 4. [~] 1849 (množični dan ×5); Pri?ger?) |
+| 27 | s47 (št. 5, 20. [~] 1850 [~ mesec]; Marija?) |
+| 28 | s45 (št. 1, 4. [februar?] 1849 [~ mesec]; P?r?har?) |
+| 29 | s45 (št. 5, 14. [~] 1849 (množični dan ×6); Marija?) |
+| 30 | s46 (št. 5, 17. [maj?] 1849 [~ mesec]; Jožef?) |
+| 31 | s47 (št. 4, 24. [jano?/januar?] 1850 [~ mesec]; Pri?ger?) |
+| 33 | s44 (št. 7, 4. [~] 1849 (množični dan ×5); Pavin?) |
+| 39 | s47 (št. 1, 4. november 1849; Pri?ger?) |
+| 40 | s46 (št. 8, 28. [julij?] 1849 [~ mesec]; Pavlin?) |
+
+#### Grun — 13 hiš: 2, 3, 4, 14, 16, 17, 21, 23, 27, 28, 29, 35, 40
+
+| hiša | pojavitve (sken, št. vrstice, datum; priimek?) |
+|---|---|
+| 2 | s41 (št. 2, 5. februar 1847 (množični dan ×3); Steurer?) |
+| 3 | s47 (št. 7, 3. februar 1850; Škar?…) |
+| 4 | s42 (št. 5, 25. november 1847; Dioniz?) |
+| 14 | s39 (št. 8, 14. junij 1846 [~]; Mramnik?) |
+| 16 | s39 (št. 2, 23. februar 1846; Dobršt?) |
+| 17 | s41 (št. 5, 10. [februar? mesec prazen] 1847 [~] (množični dan ×3); Schützig?) |
+| 21 | s41 (št. 1, 3. februar 1847; Mareding?) |
+| 23 | s40 (št. 5, 2. februar [~] 1847 (letnica 1847 nad vrstico; lahko tudi 6.?); Steurer?) · s45 (št. 5, 14. [~] 1849 (množični dan ×6); Šibej?) |
+| 27 | s40 (št. 1, 28. junij 1846; Pisker?) |
+| 28 | s40 (št. 5, 2. februar [~] 1847 (letnica 1847 nad vrstico; lahko tudi 6.?); Steurer?) · s49 (št. 1, 29. maj 1850; P?r?har?) |
+| 29 | s42 (št. 1, 30. maj 1847; Reuser?) |
+| 35 | s41 (št. 4, 5. februar 1847 (množični dan ×3); Viznin?) |
+| 40 | s48 (št. 4, 6. [~] 1850; Pre?knar?) |
+
+#### 9to — 7 hiš: 6, 10, 13, 15, 18, 24, 48
+
+| hiša | pojavitve (sken, št. vrstice, datum; priimek?) |
+|---|---|
+| 6 | s48 (št. 3, 6. [~] 1850; Ana?) |
+| 10 | s45 (št. 2, 4. [~] 1849; Mi?…) |
+| 13 | s45 (št. 7, 14. [~] 1849 (množični dan ×6); Lucija?) |
+| 15 | s43 (št. 5, 16. [mesec ~] 1848; Lovren?j?) |
+| 18 | s48 (št. 3, 6. [~] 1850; Mi?…) |
+| 24 | s46 (št. 2, 14. [~] 1849; Mathias?) |
+| 48 | s42 (št. 8, 9. [februar?] 1848 (množični dan ×3) [~ mesec]; M?r?vi?) |
+
+#### Obl — 6 hiš: 1, 10, 11, 14, 16, 24
+
+| hiša | pojavitve (sken, št. vrstice, datum; priimek?) |
+|---|---|
+| 1 | s45 (št. 3, 13. [~] 1849; Gr?nar?) |
+| 10 | s48 (št. 5, 6. [~] 1850; Fa?ler?) |
+| 11 | s47 (št. 6, 20. [~] 1850 [~ mesec]; Jan?…) |
+| 14 | s44 (št. 8, 4. [~] 1849 (množični dan ×5); F?n?j?) |
+| 16 | s42 (št. 1, 30. maj 1847; Pri?gera?) |
+| 24 | s45 (št. 6, 14. [~] 1849 (množični dan ×6); Marija?) |
+
+#### Dobrn — 5 hiš: 4, 28, 29, 32, 77
+
+| hiša | pojavitve (sken, št. vrstice, datum; priimek?) |
+|---|---|
+| 4 | s39 (št. 2, 23. februar 1846; Pribec?) |
+| 28 | s48 (št. 7, 21. april 1850; Bregunj?) |
+| 29 | s49 (št. 2, 29. junij 1850; Per?har?) |
+| 32 | s48 (št. 6, 10. [februar?] 1850 [~ mesec]; Bregunj?) |
+| 77 | s39 (št. 7, 13. maj 1846 [~] ali 13. junij 1846 [~] — vrstni red nedosleden; Pribec?) · s39 (št. 7, 13. maj 1846 [~] ali 13. junij 1846 [~] — vrstni red nedosleden; Šützig?) |
+
+#### Primošt — 5 hiš: 2, 6, 13, 14, 28
+
+| hiša | pojavitve (sken, št. vrstice, datum; priimek?) |
+|---|---|
+| 2 | s41 (št. 4, 5. februar 1847 (množični dan ×3); Hanig?) |
+| 6 | s40 (št. 6, 6. [februar? mesec prazen] 1847 [~]; Plut?) |
+| 13 | s40 (št. 6, 6. [februar? mesec prazen] 1847 [~]; Hanig?) · s40 (št. 8, 14. [mesec prazen] 1847 [~]; Steurer?) |
+| 14 | s40 (št. 8, 14. [mesec prazen] 1847 [~]; Marts?) · s41 (št. 7, 10. [~] 1847 (množični dan ×3); Ljuberman?) |
+| 28 | s41 (št. 6, 10. [~] 1847 (množični dan ×3); Pribec?) |
+
+#### Grunt — 5 hiš: 3, 9, 26, 29, 45
+
+| hiša | pojavitve (sken, št. vrstice, datum; priimek?) |
+|---|---|
+| 3 | s49 (št. 1, 29. maj 1850; Matrijana?) |
+| 9 | s49 (št. 6, 23. october 1850; Ml?nar?) |
+| 26 | s49 (št. 4, 15. avgust 1850; Katharina?) |
+| 29 | s49 (št. 2, 29. junij 1850; Pavlin?) |
+| 45 | s49 (št. 5, 15. september 1850; Pre?knar?) |
+
+#### Ottning — 4 hiš: 2, 20, 36, 77
+
+| hiša | pojavitve (sken, št. vrstice, datum; priimek?) |
+|---|---|
+| 2 | s38 (št. 5, 23. november 1845; Zangl?) |
+| 20 | s38 (št. 1, 15. julij 1845; Mauring?) |
+| 36 | s38 (št. 1, 15. julij 1845; Romarig?) |
+| 77 | s38 (št. 5, 23. november 1845; Zangl?) |
+
+#### Pristaja — 4 hiš: 3, 22, 28, 42
+
+| hiša | pojavitve (sken, št. vrstice, datum; priimek?) |
+|---|---|
+| 3 | s39 (št. 6, 27. maj 1846 [~ — lahko tudi junij]; Zunic?) |
+| 22 | s42 (št. 6, 9. [februar?] 1848 (množični dan ×3) [~ mesec]; Šibej?) |
+| 28 | s43 (št. 2, 9. [februar?] 1848 [~ mesec]; Bizunj?) |
+| 42 | s42 (št. 8, 9. [februar?] 1848 (množični dan ×3) [~ mesec]; Laura?) |
+
+#### Dobrau — 4 hiš: 8, 11, 23, 77
+
+| hiša | pojavitve (sken, št. vrstice, datum; priimek?) |
+|---|---|
+| 8 | s48 (št. 1, 6. februar 1850; Lavzin?) |
+| 11 | s41 (št. 7, 10. [~] 1847 (množični dan ×3); Pribec?) |
+| 23 | s41 (št. 9, 19. maj 1847; Schützig?) |
+| 77 | s41 (št. 9, 19. maj 1847; Viznin?) |
+
+#### Gmajno — 4 hiš: 3, 22, 26, 30
+
+| hiša | pojavitve (sken, št. vrstice, datum; priimek?) |
+|---|---|
+| 3 | s45 (št. 9, 14. [~] 1849 (množični dan ×6); Lovren?j?) |
+| 22 | s44 (št. 2, 8. oktober 1848; ?) · s44 (št. 4, 4. [februar?/januar?] 1849 (množični dan ×5) [~ mesec]; Ren?) |
+| 26 | s44 (št. 6, 4. [~] 1849 (množični dan ×5); L?h?ler?) |
+| 30 | s44 (št. 7, 4. [~] 1849 (množični dan ×5); [Ml?nar?]) |
+
+#### Osvit — 4 hiš: 6, 13, 19, 20
+
+| hiša | pojavitve (sken, št. vrstice, datum; priimek?) |
+|---|---|
+| 6 | s48 (št. 9, 15. [maj?] 1850 [~ mesec]; Pavlin?) |
+| 13 | s46 (št. 8, 28. [julij?] 1849 [~ mesec]; F?bler?) |
+| 19 | s46 (št. 4, 2. maj 1849; Ml?nar?) |
+| 20 | s47 (št. 7, 3. februar 1850; Lovren?j?) |
+
+#### Grub — 3 hiš: 3, 34, 53
+
+| hiša | pojavitve (sken, št. vrstice, datum; priimek?) |
+|---|---|
+| 3 | s38 (št. 3, 10. avgust 1845; Nager?) |
+| 34 | s38 (št. 3, 10. avgust 1845; Ziger?) |
+| 53 | s40 (št. 1, 28. junij 1846; Viznin?) |
+
+#### Mling — 3 hiš: 38, 43, 56
+
+| hiša | pojavitve (sken, št. vrstice, datum; priimek?) |
+|---|---|
+| 38 | s40 (št. 7, 22. [mesec prazen] 1847 [~]; Ložar?) |
+| 43 | s38 (št. 4, 9. september 1845; Leonart?) · s38 (št. 4, 9. september 1845; Piberger?) |
+| 56 | s39 (št. 4, 26. marec 1846; Pribec?) |
+
+#### Podmenj — 3 hiš: 1, 10, 12
+
+| hiša | pojavitve (sken, št. vrstice, datum; priimek?) |
+|---|---|
+| 1 | s48 (št. 1, 6. februar 1850; Ml?nar?) |
+| 10 | s44 (št. 2, 8. oktober 1848; Per?har?) |
+| 12 | s44 (št. 1, 5. [marec?] 1848 [~ mesec]; [Ml?nar?) |
+
+#### Dobrna — 3 hiš: 11, 18, 28
+
+| hiša | pojavitve (sken, št. vrstice, datum; priimek?) |
+|---|---|
+| 11 | s44 (št. 5, 4. [~] 1849 (množični dan ×5); Mr?) |
+| 18 | s44 (št. 6, 4. [~] 1849 (množični dan ×5); Lamb?rg?) |
+| 28 | s44 (št. 5, 4. [~] 1849 (množični dan ×5); Šibej?) |
+
+#### Grun Doly — 3 hiš: 6, 10, 26
+
+| hiša | pojavitve (sken, št. vrstice, datum; priimek?) |
+|---|---|
+| 6 | s48 (št. 2, 6. [februar?] 1850; Jožef?) |
+| 10 | s48 (št. 9, 15. [maj?] 1850 [~ mesec]; Pavlin?) |
+| 26 | s49 (št. 8, 26. december [1850?] [~ mesec/leto]; Mat?ija?) |
+
+#### Gruble — 2 hiš: 5, 64
+
+| hiša | pojavitve (sken, št. vrstice, datum; priimek?) |
+|---|---|
+| 5 | s38 (št. 2, 21. julij 1845; Osawalt?) |
+| 64 | s38 (št. 2, 21. julij 1845; Grgonig?) |
+
+#### Matingg — 2 hiš: 3, 12
+
+| hiša | pojavitve (sken, št. vrstice, datum; priimek?) |
+|---|---|
+| 3 | s40 (št. 9, 12. [mesec prazen] 1847 [~]; Zunic?) |
+| 12 | s40 (št. 9, 12. [mesec prazen] 1847 [~]; Mareding?) |
+
+#### Otbl — 2 hiš: 16, 18
+
+| hiša | pojavitve (sken, št. vrstice, datum; priimek?) |
+|---|---|
+| 16 | s41 (št. 3, 5. februar 1847 (množični dan ×3); Viznin?) · s41 (št. 3, 5. februar 1847 (množični dan ×3); Leonhards?) |
+| 18 | s41 (št. 2, 5. februar 1847 (množični dan ×3); Pringer?) |
+
+#### Gmaj — 2 hiš: 6, 10
+
+| hiša | pojavitve (sken, št. vrstice, datum; priimek?) |
+|---|---|
+| 6 | s45 (št. 4, 14. [~] 1849 (množični dan ×6); Marija?) |
+| 10 | s42 (št. 3, 2. [~] oktober 1847; Mišelj?) |
+
+### Manjše skupine Dela B (1 hišna številka)
+
+- **4par** hiša 10: s38 (št. 8, 18. februar 1846; Viznin?)
+- **Boginja** hiša 13: s44 (št. 4, 4. [februar?/januar?] 1849 (množični dan ×5) [~ mesec]; Ob?mnj?)
+- **Brne** hiša 23: s45 (št. 4, 14. [~] 1849 (množični dan ×6); Mathias?)
+- **Dara** hiša 5: s43 (št. 1, 9. [februar?] 1848 [~ mesec]; Viznin?)
+- **Dlen** hiša 27: s39 (št. 8, 14. junij 1846 [~]; Plut?)
+- **Dobrov** hiša 3: s38 (št. 8, 18. februar 1846; Viznin?)
+- **Dolina** hiša 42: s49 (št. 7, 3. november 1850; Bregunj?)
+- **Doppling** hiša 6: s40 (št. 4, 23. november 1846; Jakopsigh?)
+- **GorLiga** hiša 2: s45 (št. 3, 13. [~] 1849; Malen?nj?)
+- **Grgar** hiša 31: s49 (št. 8, 26. december [1850?] [~ mesec/leto]; Pre?knar?)
+- **Grud** hiša 13: s48 (št. 2, 6. [februar?] 1850; Mi?…)
+- **J** hiša 22: s40 (št. 7, 22. [mesec prazen] 1847 [~]; Malgrmajr?)
+- **Ldnig** hiša 19: s46 (št. 3, 14. [~] 1849; D?bra?)
+- **Loonpf** hiša 17: s49 (št. 4, 15. avgust 1850; P?r?har?)
+- **Mlak** hiša 10: s43 (št. 6, 16. [mesec ~] 1848; Ren?)
+- **Mlinotec** hiša 20: s38 (št. 6, 24. [december?] 1845 — mesecna celica PRAZNA; sklep iz vrstnega reda med novembrom in letnico 1846; Piberger?)
+- **Ott** hiša 19: s38 (št. 6, 24. [december?] 1845 — mesecna celica PRAZNA; sklep iz vrstnega reda med novembrom in letnico 1846; Marian?)
+- **Otvit** hiša 33: s49 (št. 3, 1. julij 1850; Šikeri?)
+- **Prima** hiša 9: s47 (št. 4, 24. [jano?/januar?] 1850 [~ mesec]; F?…)
+- **Prmo** hiša 16: s48 (št. 7, 21. april 1850; Pre?knar?)
+- **Prn** hiša 11: s49 (št. 6, 23. october 1850; Pavlin?)
+- **Rlnj** hiša 9: s47 (št. 2, 4. [november?] 1849 [~ mesec]; P?r?har?)
+- **Spodnji** hiša 3: s42 (št. 2, 8. september 1847; Nikola?)
+- **Zagorje** hiša 8: s40 (št. 2, 8. avgust 1846 [8. morda črtano → 20.? X-OPEN]; Golomer?)
+- **Zgrab** hiša 6: s41 (št. 5, 10. [februar? mesec prazen] 1847 [~] (množični dan ×3); Gruber?)
+- **]odrnjc** hiša 3: s42 (št. 6, 9. [februar?] 1848 (množični dan ×3) [~ mesec]; Mr?[ak?)
+- **]tru** hiša 28: s42 (št. 7, 9. [februar?] 1848 (množični dan ×3) [~ mesec]; Marija?)
+- **kraj prazen** hiša 34: s41 (št. 6, 10. [~] 1847 (množični dan ×3); Schützig?)
+
+### Nerazrešeni zapisi (kraja brez para)
+
+- s40 št. 3 (zenin): Grubli? [~]
+- s40 št. 3 (nevesta): [nevesta ~] [~]
+- s41 št. 1 (zenin): Primošt? [hišna ~]
+- s42 št. 2 (nevesta): [~]
+- s42 št. 3 (zenin): [Jano?…] / Sha?vic? [~] / in Cro?ian? [~]
+- s42 št. 4 (nevesta): [~]
+- s42 št. 5 (nevesta): [Gmaj? ~]
+- s43 št. 3 (zenin): [kraj ~] 28 [~]
+- s43 št. 3 (nevesta): [~]
+- s43 št. 4 (zenin): [~] 22 [~]
+- s43 št. 4 (nevesta): [~]
+- s43 št. 5 (nevesta): [~]
+- s43 št. 6 (zenin): [~] 1? [~]
+- s43 št. 7 (zenin): [~] 2? [~]
+- s43 št. 8 (zenin): [~] 11? [~]
+- s43 št. 8 (nevesta): [~] 43? [~]
+- s45 št. 1 (nevesta): [~]
+- s45 št. 2 (nevesta): [~]
+- s46 št. 5 (nevesta): Pristaj? [~]
+- s46 št. 9 (nevesta): Pristaj? [~]
+- s47 št. 6 (nevesta): »9to? [~]«
+- s48 št. 6 (nevesta): [~]
+- s48 št. 8 (nevesta): Prstaj? [~]
