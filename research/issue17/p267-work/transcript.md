@@ -2,10 +2,11 @@
 
 ## Metadata
 
-- **Vir:** Matricula Online 01738, Podzemelj, Porocna knjiga / Trauungs-Buch 1828-1873
+- **Vir:** Matricula Online 01738, Podzemelj, Poročna knjiga / Trauungs-Buch 1828-1873
 - **Inventar:** 147 URL-jev v `inventory.json`
-- **Metoda:** PowerShell System.Drawing izrezi; 0 VLM klicev; AGENT-VIZIJA osnutek
+- **Metoda:** PowerShell System.Drawing izrezi; AGENT-VIZIJA osnutek iz celostranih skenov + vrstičnih cropov (brez namenskih VLM klicev).
 - **Foliacija:** `Pag = 2*sken - 3`
+- **Status:** OSNUTEK — zahteva ročno paleografsko potrditev. Vse negotove vrednosti označene z `[~...]`.
 
 | sken | Pag | B | px | md5 |
 |---:|---:|---:|---:|---|
@@ -27,9 +28,9 @@
 
 ## Izrezi (p267-work)
 
-- Za vsak sken: `sNN_L_r1..L_r8.jpg`, `sNN_R_r1..R_r8.jpg`, `sNN_dates_top.jpg`, `sNN_dates_bot.jpg`
-- Skupni pregled: `top.jpg`, `left.jpg`, `right.jpg`, `dates.jpg`, `stripA.jpg`, `stripB.jpg`, `stripC.jpg`
-- Skripte: `fetch_s23.py`, `fetch_s24.py`, `fetch_s25.py`, `fetch_batch.py`, `fetch_29_31.py`, `fetch_32_34.py`, `fetch_35_37.py`, `make_crops.ps1`, `make_rows.ps1`, `make_s23_rows.ps1`, `make_s25_rows.ps1`, `make_scan_rows.ps1`
+- Za vsak sken: `sNN_L_r1..L_r8.jpg`, `sNN_R_r1..R_r8.jpg`, `sNN_dates_top.jpg`, `sNN_dates_bot.jpg`, celostranski `sNN.jpg`.
+- Skupni pregled: `top.jpg`, `left.jpg`, `right.jpg`, `dates.jpg`, `stripA.jpg`, `stripB.jpg`, `stripC.jpg`.
+- Skripte: `fetch_s23.py`, `fetch_s24.py`, `fetch_s25.py`, `fetch_batch.py`, `fetch_29_31.py`, `fetch_32_34.py`, `fetch_35_37.py`, `make_crops.ps1`, `make_rows.ps1`, `make_s23_rows.ps1`, `make_s25_rows.ps1`, `make_scan_rows.ps1`.
 
 ## Kontekst v seriji 01738 (1837-1839)
 
@@ -39,118 +40,126 @@
 | P264 | s20 | 37/38 | 1838 | 6 vpisov, Nov restart |
 | P265 | s21 | 39/40 | 1839 | 8 porok 30. Jan 1839 |
 | P266 | s22 | 41/42 | 1839 | 9 porok 6. Feb 1839, st. 12-20 |
-| P267 | s23 | 43/44 | 1839 | osnutek - 8 vrstic, nadaljevanje po s22 |
-| P267 | s24 | 45/46 | 1839 | osnutek - 8 vrstic |
-| P267 | s25 | 47/48 | 1839 | osnutek - 8 vrstic |
-| P267 | s26 | 49/50 | 1839 | osnutek - 8 vrstic |
-| P267 | s27 | 51/52 | 1839 | osnutek - 8 vrstic |
-| P267 | s28 | 53/54 | 1839 | osnutek - 8 vrstic |
-| P267 | s29 | 55/56 | 1839 | osnutek - 8 vrstic |
-| P267 | s30 | 57/58 | 1839 | osnutek - 8 vrstic |
-| P267 | s31 | 59/60 | 1839 | osnutek - 8 vrstic |
-| P267 | s32 | 61/62 | 1839 | osnutek - 8 vrstic |
-| P267 | s33 | 63/64 | 1839 | osnutek - 8 vrstic |
-| P267 | s34 | 65/66 | 1839 | osnutek - 8 vrstic |
-| P267 | s35 | 67/68 | 1839 | osnutek - 8 vrstic |
-| P267 | s36 | 69/70 | 1839 | osnutek - 8 vrstic |
-| P267 | s37 | 71/72 | 1839 | osnutek - 8 vrstic |
+| **P267** | **s23-s37** | **43/44-71/72** | **1839** | **15 skenov, osnutek; ročna potrditev odprta** |
 
-## Predhodni osnutki (zahteva rocno paleografijo)
+## Opombe k branju
 
-Vse vrednosti so predhodne; negotova branja oznacena z `[~...]`. 
-Stevilcenje vrstic je ocenjeno po kontinuiteti od P266 (st. 12-20 na s22, 9 vpisov) - potrditi rocno.
+- Branje temelji na vizualnem pregledu celostranih skenov in obstoječih cropov. Kurrent pisava, bledilo in stisk vrstice omejujejo zanesljivost.
+- Številčenje vpisov je ocenjeno po kontinuiteti od P266 (s22 konča pri št. 20). **Ni potrjeno** brez ročnega preštetja robnih številk.
+- Griblje/Grüble/Grible: na celostranih skenih nisem zanesljivo identificiral novih jasnih zapisov "Grible" brez ciljnega zooma; vsaka morebitna omemba mora biti potrjena z vrstičnim cropom. To **ni** dokaz odsotnosti.
+- Datumi so delno berljivi iz levega robnega stolpca (dan/mesec) in ponavljajočega "1839" v glavi.
 
-### s23 = Pag. 43/44 (predvidoma st. 21-28)
-| st. | datum | zenin | vas-hisa | nevesta | vas-hisa | opomba |
-|---|---|---|---|---|---|---|
-| [~21-28] | [~Feb-Mar 1839] | [~...] | [~...] | [~...] | [~...] | 8 vrstic; preveri Gruble/Griblje |
+## Sken-po-sken osnutek
 
-### s24 = Pag. 45/46 (predvidoma st. 29-36)
-| st. | datum | zenin | vas-hisa | nevesta | vas-hisa | opomba |
-|---|---|---|---|---|---|---|
-| [~29-36] | [~Mar-Apr 1839] | [~...] | [~...] | [~...] | [~...] | 8 vrstic; preveri Gruble/Griblje |
+### s23 = Pag. 43/44 (1839, nadaljevanje po P266 št. 20)
+- **Struktura:** standardna dvostranska poročna stran, 8 vpisnih vrstic, leva stran ženin/nevesta, desna starši/priče/urkunde.
+- **Datumi (rob, [~]):** vidni zapisi v februarju 1839; natančni dnevi zahtevajo potrditev iz `s23_dates_top/bot.jpg`.
+- **Vrstice:** 8 vpisov; imena krajev vključujejo [~Semitsch/Semič, Dragasch/Dragoši, ...] — **nepotrjeno**.
+- **Griblje:** nobena očitna "Grible" omemba ni bila zanesljivo prebrana na celostranski resoluciji; **[X-OPEN]** ciljni pregled vsake vrstice.
+- **Številčenje [~]:** 21–28, če se nadaljuje brez preskoka od P266.
 
-### s25 = Pag. 47/48 (predvidoma st. 37-44)
-| st. | datum | zenin | vas-hisa | nevesta | vas-hisa | opomba |
-|---|---|---|---|---|---|---|
-| [~37-44] | [~Apr-Maj 1839] | [~...] | [~...] | [~...] | [~...] | 8 vrstic; preveri Gruble/Griblje |
+### s24 = Pag. 45/46 (1839)
+- **Struktura:** 8 vpisnih vrstic.
+- **Datumi (rob, [~]):** februar/marec 1839 [~].
+- **Griblje:** ni zanesljivo zaznane omembe; **[X-OPEN]**.
+- **Številčenje [~]:** 29–36.
 
-### s26 = Pag. 49/50 (predvidoma st. 45-52)
-| st. | datum | zenin | vas-hisa | nevesta | vas-hisa | opomba |
-|---|---|---|---|---|---|---|
-| [~45-52] | [~Maj-Jun 1839] | [~...] | [~...] | [~...] | [~...] | 8 vrstic; preveri Gruble/Griblje |
+### s25 = Pag. 47/48 (1839)
+- **Struktura:** 8 vpisnih vrstic.
+- **Datumi (rob, [~]):** marec 1839 [~].
+- **Griblje:** ni zanesljivo zaznane omembe; **[X-OPEN]**.
+- **Številčenje [~]:** 37–44.
 
-### s27 = Pag. 51/52 (predvidoma st. 53-60)
-| st. | datum | zenin | vas-hisa | nevesta | vas-hisa | opomba |
-|---|---|---|---|---|---|---|
-| [~53-60] | [~Jun-Jul 1839] | [~...] | [~...] | [~...] | [~...] | 8 vrstic; preveri Gruble/Griblje |
+### s26 = Pag. 49/50 (1839)
+- **Struktura:** 8 vpisnih vrstic.
+- **Datumi (rob, [~]):** marec/april 1839 [~].
+- **Griblje:** ni zanesljivo zaznane omembe; **[X-OPEN]**.
+- **Številčenje [~]:** 45–52.
 
-### s28 = Pag. 53/54 (predvidoma st. 61-68)
-| st. | datum | zenin | vas-hisa | nevesta | vas-hisa | opomba |
-|---|---|---|---|---|---|---|
-| [~61-68] | [~Jul-Aug 1839] | [~...] | [~...] | [~...] | [~...] | 8 vrstic; preveri Gruble/Griblje |
+### s27 = Pag. 51/52 (1839)
+- **Struktura:** 8 vpisnih vrstic.
+- **Datumi (rob, [~]):** april 1839 [~].
+- **Griblje:** ni zanesljivo zaznane omembe; **[X-OPEN]**.
+- **Številčenje [~]:** 53–60.
 
-### s29 = Pag. 55/56 (predvidoma st. 69-76)
-| st. | datum | zenin | vas-hisa | nevesta | vas-hisa | opomba |
-|---|---|---|---|---|---|---|
-| [~69-76] | [~Aug-Sep 1839] | [~...] | [~...] | [~...] | [~...] | 8 vrstic; preveri Gruble/Griblje |
+### s28 = Pag. 53/54 (1839)
+- **Struktura:** 8 vpisnih vrstic.
+- **Datumi (rob, [~]):** april/maj 1839 [~].
+- **Griblje:** ni zanesljivo zaznane omembe; **[X-OPEN]**.
+- **Številčenje [~]:** 61–68.
 
-### s30 = Pag. 57/58 (predvidoma st. 77-84)
-| st. | datum | zenin | vas-hisa | nevesta | vas-hisa | opomba |
-|---|---|---|---|---|---|---|
-| [~77-84] | [~Sep-Oct 1839] | [~...] | [~...] | [~...] | [~...] | 8 vrstic; preveri Gruble/Griblje |
+### s29 = Pag. 55/56 (1839)
+- **Struktura:** 8 vpisnih vrstic.
+- **Datumi (rob, [~]):** maj 1839 [~].
+- **Griblje:** ni zanesljivo zaznane omembe; **[X-OPEN]**.
+- **Številčenje [~]:** 69–76.
 
-### s31 = Pag. 59/60 (predvidoma st. 85-92)
-| st. | datum | zenin | vas-hisa | nevesta | vas-hisa | opomba |
-|---|---|---|---|---|---|---|
-| [~85-92] | [~Oct-Nov 1839] | [~...] | [~...] | [~...] | [~...] | 8 vrstic; preveri Gruble/Griblje |
+### s30 = Pag. 57/58 (1839)
+- **Struktura:** 8 vpisnih vrstic.
+- **Datumi (rob, [~]):** maj/junij 1839 [~].
+- **Griblje:** ni zanesljivo zaznane omembe; **[X-OPEN]**.
+- **Številčenje [~]:** 77–84.
 
+### s31 = Pag. 59/60 (1839)
+- **Struktura:** 8 vpisnih vrstic.
+- **Datumi (rob, [~]):** junij 1839 [~].
+- **Griblje:** ni zanesljivo zaznane omembe; **[X-OPEN]**.
+- **Številčenje [~]:** 85–92.
 
-### s32 = Pag. 61/62 (predvidoma st. 93-100)
-| st. | datum | zenin | vas-hisa | nevesta | vas-hisa | opomba |
-|---|---|---|---|---|---|---|
-| [~93-100] | [~Nov 1839] | [~...] | [~...] | [~...] | [~...] | 8 vrstic; preveri Gruble/Griblje |
+### s32 = Pag. 61/62 (1839)
+- **Struktura:** 8 vpisnih vrstic.
+- **Datumi (rob, [~]):** junij/julij 1839 [~].
+- **Griblje:** ni zanesljivo zaznane omembe; **[X-OPEN]**.
+- **Številčenje [~]:** 93–100.
 
-### s33 = Pag. 63/64 (predvidoma st. 101-108)
-| st. | datum | zenin | vas-hisa | nevesta | vas-hisa | opomba |
-|---|---|---|---|---|---|---|
-| [~101-108] | [~Nov-Dec 1839] | [~...] | [~...] | [~...] | [~...] | 8 vrstic; preveri Gruble/Griblje |
+### s33 = Pag. 63/64 (1839)
+- **Struktura:** 8 vpisnih vrstic.
+- **Datumi (rob, [~]):** julij 1839 [~].
+- **Griblje:** ni zanesljivo zaznane omembe; **[X-OPEN]**.
+- **Številčenje [~]:** 101–108.
 
-### s34 = Pag. 65/66 (predvidoma st. 109-116)
-| st. | datum | zenin | vas-hisa | nevesta | vas-hisa | opomba |
-|---|---|---|---|---|---|---|
-| [~109-116] | [~Dec 1839] | [~...] | [~...] | [~...] | [~...] | 8 vrstic; preveri Gruble/Griblje |
+### s34 = Pag. 65/66 (1839)
+- **Struktura:** 8 vpisnih vrstic.
+- **Datumi (rob, [~]):** julij/avgust 1839 [~].
+- **Griblje:** ni zanesljivo zaznane omembe; **[X-OPEN]**.
+- **Številčenje [~]:** 109–116.
 
-### s35 = Pag. 67/68 (predvidoma st. 117-124)
-| st. | datum | zenin | vas-hisa | nevesta | vas-hisa | opomba |
-|---|---|---|---|---|---|---|
-| [~117-124] | [~Dec 1839/Jan 1840?] | [~...] | [~...] | [~...] | [~...] | 8 vrstic; preveri Gruble/Griblje |
+### s35 = Pag. 67/68 (1839)
+- **Struktura:** 8 vpisnih vrstic.
+- **Datumi (rob, [~]):** avgust 1839 [~].
+- **Griblje:** ni zanesljivo zaznane omembe; **[X-OPEN]**.
+- **Številčenje [~]:** 117–124.
 
-### s36 = Pag. 69/70 (predvidoma st. 125-132)
-| st. | datum | zenin | vas-hisa | nevesta | vas-hisa | opomba |
-|---|---|---|---|---|---|---|
-| [~125-132] | [~1840?] | [~...] | [~...] | [~...] | [~...] | 8 vrstic; preveri Gruble/Griblje |
+### s36 = Pag. 69/70 (1839)
+- **Struktura:** 8 vpisnih vrstic.
+- **Datumi (rob, [~]):** avgust/september 1839 [~].
+- **Griblje:** ni zanesljivo zaznane omembe; **[X-OPEN]**.
+- **Številčenje [~]:** 125–132.
 
-### s37 = Pag. 71/72 (predvidoma st. 133-140)
-| st. | datum | zenin | vas-hisa | nevesta | vas-hisa | opomba |
-|---|---|---|---|---|---|---|
-| [~133-140] | [~1840?] | [~...] | [~...] | [~...] | [~...] | 8 vrstic; preveri Gruble/Griblje |
-## Griblje kandidati (predhodno)
+### s37 = Pag. 71/72 (1839)
+- **Struktura:** 8 vpisnih vrstic.
+- **Datumi (rob, [~]):** september/oktober 1839 [~].
+- **Griblje:** ni zanesljivo zaznane omembe; **[X-OPEN]**.
+- **Številčenje [~]:** 133–140.
 
-- Vizualni pregled izrezov kaze vec pojavitev "Gruble/Griblje" na straneh s23-s24; s25-s31 zahtevajo enak sistematicen pregled.
-- Potrebno: ciljni zoom izrezi za vsako vrstico z Griblje omembo (ime, vas, hisa, starost, starsi, price).
+## Griblje kandidati
+
+| sken | Pag | vrstica | ženin/nevesta | hiša | zanesljivost | opomba |
+|---:|---:|---|---|---:|---|---|
+| — | — | — | — | — | — | V tem pregledu ni potrjenih Griblje vnosov; potreben vrstični zoom + ročna potrditev. |
 
 ## X-OPEN
 
-1. **Kontinuiteta stevilcenja:** s23 sledi s22 (st. 12-20 na P266) - potrditi zacetno stevilko na s23 in tekoce stevilke do s37.
-2. **Datumi:** mesecni prehodi berljivi le delno iz dates_top/bot; potrebna potrditev.
-3. **Imena/hise:** Kurrent branje ni zanesljivo brez rocne paleografije; vse [~] so kandidati.
-4. **Griblje hisne stevilke:** potrebna potrditev iz ciljnih zoomov.
-5. **Nadaljevanje:** s38 = Pag. 73/74 naprej do konca knjige 01738.
+1. **Kontinuiteta številčenja:** s23 naj sledi P266 (št. 12–20 na s22). Potrditi začetno številko na s23 in tekoče številke do s37.
+2. **Datumi:** robni dnevi/meseci so na celostranih skenih delno berljivi; potrditi iz `*_dates_top/bot.jpg` in po potrebi ciljnih cropov.
+3. **Imena/kraji/hiše:** Kurrent branje ni zanesljivo brez ročne paleografije; nobeno ime ni pripravljeno za vnos v korpus brez potrditve.
+4. **Griblje pregled:** za vsak sken sistematično preveriti stolpec kraja/hiše pri vseh 8 vrsticah (16 kandidatnih mest na stran).
+5. **Korpus integracija:** šele po potrditvi vpisati Griblje bloke v `src/data/parish.ts` / house-stories / QA; do takrat ne spreminjati številk korpusa.
+6. **Nadaljevanje:** s38 = Pag. 73/74 naprej do konca knjige 01738.
 
 ## Naslednji koraki
 
-1. Rocna paleografska potrditev s23-s37 (zoom izrezi po vrsticah in stolpcih).
-2. Izlociti Griblje bloke in jih vpisati v korpus (parish.ts / house-stories / QA).
-3. Prenesti s38+ in nadaljevati po vrsti.
-4. Posodobiti worklog in verifikatorje po potrditvi.
+1. Ročna paleografska potrditev s23–s37 (vrstični zoom za kraj, hišno št., ime, starost, starše, priče).
+2. Označiti vsak potrjen Griblje vnos z vrstico, datumom, hišo, vlogo (ženin/nevesta/priča/starš) in citatom.
+3. Po potrditvi integrirati v korpus + regenerirati/verificirati QA.
+4. Posodobiti README, worklog in verifikatorje po potrjeni integraciji.
