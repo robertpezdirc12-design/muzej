@@ -1,0 +1,40 @@
+{
+  "faza": "P267-nadaljevanje-4",
+  "opseg": "s28 — četrti prirastek po pilotu (za s25/s26/s27: p267-s2[5-7]-facts.json)",
+  "metoda": "AGENT-VIZIJA (Read-tool: s28.jpg celotni sken + L_r2..L_r7 1:1; brez VLM klicev)",
+  "datum": "2026-12-02",
+  "vir": "Matricula Online 01738, Podzemelj, Poročna knjiga 1828–1873; sken s28 (levo = Brautigham/Braut, desno = Eltern/Beystände)",
+  "leto": "1841 (isti letnik kot s27; glava strani »1841«)",
+  "folio": "margini beremo 51/52 [~] — serija marginov ostaja X-OPEN (s25 46/47?, s26 48/49?, s27 49/50?, s28 51/52?)",
+  "vrstice": "margini 8–14 → VPISI 1841, št. 8–14 (nadaljevanje s27, ki se konča s št. 7 = 3. 1. 1841)",
+
+  "MASNICNI_DNI": "★ 10. 1. 1841 ×4 (št. 9–12); ★ 17. 2. 1841 ×2 (št. 13–14); št. 8 verjetno 3. 1. 1841 [~] — nadaljnja potrditev vzorca množičnih dni (3. 1. 1841 ×6 + 10. 1. 1841 ×4 v istem letniku!)",
+
+  "VPISI_s28": [
+    { "st": 8, "datum": "[~] 3. januar 1841", "kraja": "[~] Obran=/Lograj? 24 × Primoj? [~] 6", "zenin": "Martin Rez? [full Gribelj?] Dsja? (31 let)", "nevesta": "Barbara Rez? [full Gribelj?] Le plum? (27 let)", "opomba": "isti priimek obeh strank [~] (brata/sestri? ali tipkarska napaka?); naselji »Obran=/Lograj?« in »Primoj?« [~]" },
+    { "st": 9, "datum": "10. januar 1841", "kraja": "Dobrau? [~] 32 × Grajffeld? [~] 35", "zenin": "Martin Krugel? full Gribelj Dsja? (20 let)", "nevesta": "Anna Lovringh? iz Gribelj? Le plum? (21 let)", "opomba": "★ Dobrau? 32 = hiša Krugel? — ista hiša kot št. 11 nevesta, isti dan!" },
+    { "st": 10, "datum": "10. januar 1841", "kraja": "Gruble 44 × Gruble 26", "zenin": "Martin Klazigh? iz Gribelj Dsja? (19 let)", "nevesta": "Catharina Brinz iz Gribelj Le plum? (26 let)", "opomba": "prva poroka obeh strank z Gruble v istem skenu (po pilotskih 55×67, 67×68)" },
+    { "st": 11, "datum": "10. januar 1841", "kraja": "Draffigh? [~] 28 × Dobrau? [~] 32", "zenin": "Martin Pekrafzigh? iz Gribelj? Dsja? Wibling? (23 let)", "nevesta": "Anna Krugel? full Gribelj? Le plum? (23 let)", "opomba": "★ Dobrau? 32 (Krugel?) drugič na istem množičnem danu — verjetno dve poroki iz iste hiše (brata Martin Krugel? in sestra Anna Krugel?)" },
+    { "st": 12, "datum": "10. januar 1841", "kraja": "Štermil? [~] 2 × Primojost? [~] 15", "zenin": "Georg Smerdaigh? [iz Gribelj?] Dsja? Wibling? (23 let)", "nevesta": "Catharina Toraj? iz Gribelj Le plum? (21 let)", "opomba": "naselji »Štermil?«/»Primojost?« [~]; »Primoj?« (št. 8) in »Primojost?« (št. 12) — ista naselja? [~]" },
+    { "st": 13, "datum": "17. februar 1841", "kraja": "Krajing 13 × Krajing 15", "zenin": "Niclaus Laktzigh? iz Gribelj? Dsja? (27 let)", "nevesta": "Anna Bratovigh? iz Gribelj? Le plum? (24 let)", "opomba": "Laktzigh? se pojavi znova (s26 št. 14 Georg Laktzigh? Krajing 42)" },
+    { "st": 14, "datum": "17. februar 1841", "kraja": "Granovige [~] 18 × Granovige [~] 13", "zenin": "Georg Kral? [Kral?] full Gribelj? Dsja? (20 let)", "nevesta": "Maria Krecgar? [~] full Gribelj? Le plum? (22 let)", "opomba": "★ »Granovige« v istem skenu kot »Krajing« (št. 13) → verjetno ISTO naselje v dveh zapisih (pilot: Kranovig 13/14, Krajing 6; Krafing 29) — X-OPEN naselij" }
+  ],
+
+  "GRIBLJE_NOVO_s28": [
+    "hišne št. s28 (berljivo): 24 (Obran=/Lograj?), 6 (Primoj?), 32 (Dobrau?), 35 (Grajffeld?), 44 (Gruble), 26 (Gruble), 28 (Draffigh?), 32 (Dobrau?), 2 (Štermil?), 15 (Primojost?), 13 (Krajing), 15 (Krajing), 18 (Granovige), 13 (Granovige)",
+    "★ Gruble 44 in 26 (št. 10) — novi; Gruble 32? ne — 32 je Dobrau?",
+    "★ Dobrau? 32 = hiša Krugel? — dve poroki na istem množičnem danu (št. 9 ženin + št. 11 nevesta)",
+    "nove rodbine: Rez?, Lovringh?, Klazigh?, Brinz, Pekrafzigh?, Smerdaigh?, Toraj?, Bratovigh?, Krecgar?; nadaljnje: Krugel? (×2 + s27), Laktzigh? (s26), Kral? (večkrat)",
+    "naselja konsolidirajo: Krajing ≈ Krafing ≈ Kranovig ≈ Granovige [~]; Draigh ≈ Draffigh [~]; Podbrd ≈ Podbravi? [~]; Dobrau? (s27 18 + s28 32); Primoj? ≈ Primojost? [~]"
+  ],
+
+  "X_OPEN_s28": [
+    "datum št. 8: »3ten?« (1:1) — 3. 1. 1841? (množični dan ×7?) ali drug dan",
+    "isti priimek obeh strank v št. 8 (Rez?) — preveriti desno stran (starši)",
+    "naselja [~]: Obran=/Lograj?, Primoj?/Primojost?, Grajffeld?, Štermil?, Granovige vs Krajing (ista naselja?)",
+    "folio-premik: serija marginov ostaja negotova (46/47? → 48/49? → 49/50? → 51/52?)"
+  ],
+
+  "SHTETEVJE": "7 vrstic (št. 8–14, 1841); skupaj s pilotom, s25, s26, s27: 46/120 vrstic serije P267",
+  "SKLEP": "recept potrjen že četrtič; desna stran tokrat nepotrebna (razen morebitne preveritve št. 8). Nadaljevanje: s29–s37."
+}
