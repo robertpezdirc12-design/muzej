@@ -1,0 +1,67 @@
+{
+  "faza": "P267-pilot",
+  "opseg": "s23 + s24 (od 15 skenov P267) — pilot človeške paleografske potrditve za issue #12",
+  "metoda": "AGENT-VIZIJA (Read-tool na obstoječih cropih, brez VLM klicev)",
+  "datum": "2026-12-02",
+  "vir": "Matricula Online 01738, Podzemelj, Poročna knjiga 1828–1873; skena s23 (0023, Pag 43/44) + s24 (0024, Pag 45/46)",
+  "md5": { "s23": "8c64fd37e33e666669e1e87835c21022", "s24": "96c5fc5293f456edd2aedd693a23bc3e" },
+  "foliacija": "Pag = 2*sken − 3 → s23 = 43/44, s24 = 45/46",
+
+  "VPISI_s23": [
+    { "st": 12, "datum": "12. februar 1839", "kraja": "Krajing 6 / [~?] Semel", "opomba": "ženin/dekleto [~]; vrstica delno prekrita s priloženim listom" },
+    { "st": 13, "datum": "13. februar 1839", "kraja": "Semel 24", "opomba": "—" },
+    { "st": 14, "datum": "14. februar 1839", "kraja": "Dragoši 5", "opomba": "—" },
+    { "st": 15, "datum": "15. februar 1839", "kraja": "Semel 22", "opomba": "—" },
+    { "st": 16, "datum": "16. februar 1839", "kraja": "Grible 55 × Grible 67", "griblje": { "hisaZ": "55", "hisaM": "67" }, "zenin": "Georg Dragose [~] (s. Gregorja in Kath. Sattlweisl/Šattvajsl, h. 55 Grüblen)", "nevesta": "Katharina Mathias Behoning (s. Mathias in Kath. Sattlweisl/Šattvajsl, h. 55 Grüblen)", "dvojni": "polni dvojni (obe strani zapisani, R2/R3)" },
+    { "st": 17, "datum": "17. februar 1839", "kraja": "Kranovig 13", "opomba": "—" },
+    { "st": 18, "datum": "18. februar 1839", "kraja": "Koplje 9", "opomba": "—" },
+    { "st": 19, "datum": "19. februar 1839", "kraja": "Grible 67", "griblje": { "hisa": "67" }, "zenin": "[~] Mirc h73? [~] (s. … Grüble 73?) [~]", "opomba": "[~] negotovo — zahteva širši crop" },
+    { "st": 20, "datum": "20. februar 1839", "kraja": "Koplje 9", "opomba": "—" }
+  ],
+  "VPISI_s24": [
+    { "st": 21, "datum": "21. februar 1839", "kraja": "Kranovig 14 × Koplje 9", "zenin": "Joseph Sattlwiesl full Grüblen", "nevesta": "Maria Kral full Grüblen adopted?" },
+    { "st": 22, "datum": "22. februar 1839", "kraja": "Semel 27 × Grible 37", "zenin": "Nicolaus Sattlwiesl full … Grüblen?", "nevesta": "Maria Wredan? [~] h. 37" },
+    { "st": 23, "datum": "23. februar 1839", "kraja": "Krafing 29 × [~] Grüblen?", "zenin": "Mathias Mirtsh? full Grüblen?" },
+    { "st": 24, "datum": "24. februar 1839", "kraja": "Grible 67 × Grible 68", "griblje": { "hisaZ": "67", "hisaM": "68" }, "zenin": "Pezdel [~] h. 67 Grüblen", "nevesta": "Katharina Dimzig? [~] h. 67 [~] Grüblen", "opomba": "L 68? v nasprotju z desno (h. 68)" },
+    { "st": 25, "datum": "25. februar 1839", "kraja": "Dobrlje? [~] 28 × [~] Grüblen? 24", "opomba": "težko berljivo" },
+    { "st": 1, "datum": "1. februar 1840", "kraja": "Grible 1 × Grible 21", "griblje": { "hisaZ": "1", "hisaM": "21" }, "zenin": "Georg Strunig? [~] h. 1 Grüblen (?)", "nevesta": "Katharina Poschek [~] h. 21 Grüblen?" },
+    { "st": 2, "datum": "2. februar 1840", "kraja": "Grible 21 × Grible 1", "griblje": { "hisaZ": "21", "hisaM": "1" }, "zenin": "Johann Poschen h. 21 Grüblen", "nevesta": "Maria Strunig? [~] h. 1 Grüblen?" },
+    { "st": 3, "datum": "12. februar 1840", "kraja": "Otal? 11 × [~] 1/2 Grüblen?", "opomba": "[~] " }
+  ],
+  "SHTETJEVJE": {
+    "s23": "št. 12–20 (9 vrstic); kontinuiteta od P266 (s22,št. 12–20, 6. 2. 1839) — NOVO: P266 je imel štev. 12–20 na en dan (6. 2.); s23 nadaljuje 12–20 z zaporednimi dnevi 12.–20. 2. 1839 → P267 s23 NI nadaljevanje štev. 21+ (kot je domneval osnutek), temveč nov začetek 12–20 z dnevi. MOŽNA RAZLOŽITEV: v P266 so bile št. 12–20 na istem datumu (množični dan); s23 ima isto številske vrste a druge datume → ali (a) P266 napačno priredil številčenje, ali (b) s23 ima svoje številke od 12. [~] NE ODLOČENO — X-OPEN.",
+    "s24": "št. 21–25 (21.–25. 2. 1839) + NATANČEN SKOK: po 25. 2. 1839 sledi »1. februar 1840« → LETNI SKOK (december/januar manjka — knjiga ima verjetno ločene sezname; [~] odprtost).",
+    "sklep": "foliacija + številčenje delno razvidna; polno preštevanje robnih številk za vseh 15 skenov P267 ostaja odprto."
+  },
+  "GRIBLJE_NOVO": [
+    "s23 št. 16: Grible 55 × Grible 67 (polni dvojni) — ista hiši kot P266 (dvig h55: 1860→1839, 21 let; P266) — KONTINUITETA",
+    "s23 št. 19: Grible 67 [~] (možen h73) — [~]",
+    "s24 št. 24: Grible 67 × Grible 68 [~]",
+    "s24 št. 1/1840: Grible 1 × Grible 21 (Strunig?/Poschek?)",
+    "s24 št. 2/1840: Grible 21 × Grible 1 (Poschen/Strunig?) — ZRCALNI par s št. 1!",
+    "SKUPAJ novih Griblje-hiš v pilotu: 1, 21, 37, 55, 67, 68 (+ [~] 73) — hiša 1 in 21 NOVI v korpusu 01738 (do zdaj znanih 54 hiš)."
+  ],
+  "DVIGOVI": [
+    { "hisa": "55", "od": 1860, "na": 1839, "let": 21, "potrditev": "P266 + P267 pilot (s23 št. 16) — DRUGA knjiga/letnik, ista hiša" },
+    { "hisa": "67", "od": 1860, "na": 1839, "let": 21, "potrditev": "P266 brezDviga + P267 pilot (s23 št. 16/19, s24 št. 24)" },
+    { "hisa": "1", "na": 1840, "opomba": "NOVA hiša (s24, 1. 2. 1840) — prvi letnik? [~]" }
+  ],
+  "KOREKCIJE_osnutka": [
+    "transcript.md (P267 osnutek) je za s23/s24 domneval številčenje 21–28/29–36 — PRAVILNO je 12–20 (s23) in 21–25+skok (s24). Osnutek NI uporabljen kot dokaz.",
+    "Osnutek je za s23 navedel [~Semitsch/Semič, Dragasch/Dragoši] — potrjeno: Semel (ne Semič!), Dragosi."
+  ],
+  "X_OPEN": [
+    "s23 številčenje (12–20 z dnevi 12.–20. 2.) v nasprotju z P266 (12–20 na 6. 2.) — razčistiti z P266-facts + širšim cropom",
+    "s24 po 25. 2. 1839: 1. 2. 1840 — kje manjkajodecember/januar 1839/40? (ločen seznam? zvezek?)",
+    "imena: Strunig?, Wredan?, Dimzig?, Mirtsh? — zahtevajo širše cropove",
+    "duhovniški podpisi (»Idem«/»Demffir?«) — identiteta šafirjev ni potrjena"
+  ],
+  "MERILA_12": {
+    "vrstice_s23": 9,
+    "vrstice_s24": 8,
+    "potrjeneGriblje": 5,
+    "noviHiši": ["1", "21"],
+    "potrditev_obstojecih": ["55 (dvig iz P266)", "67 (P266 + s24)"],
+    "status": "PILOT — 17 vrstic pregledanih od ~120 (15 skenov × 8); napredek proti merilu ≥10 % PT/PUA: ATLAS hiše (84 REVIEW) še niso bile tarča tega pilot-a (tarča je bila matrika 01738)."
+  }
+}
