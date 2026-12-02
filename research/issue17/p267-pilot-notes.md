@@ -514,3 +514,10 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 - **Zoomi (izrez + izvirni sken s59, spodnje vrstice):** vse tri pojave (št. 3 hišna 31; št. 8 hišna 9 nad prečrtano 30; št. 9 hišna 30) kažejo ISTI dvovrstični zapis Wohnorta: prva vrstica »Duben,« / »Debna,« [~], druga vrstica »…zij« [~]. Skelet je torej **D-b-n + …zij**, kar se s prejšnjim branjem »Zablna?« NE ujema dobro — »Zablna?« se umika kot manj verjetno, dokončna oblika pa ostaja X-OPEN (kandidata tipa »Duben…zij« / deljeni zapis dveh besed; naselja s takim imenom v okolici Metlika/Črnomelj v tem passu ni najdeno).
 - **Potrjeno mimogrede:** št. 3 nevesta »Prilo-/sje 28« (deljeni zapis, kot s57) — dodatna potrditev P276; št. 8 hišna ima popravek številke (9 nad 30) — facts »9/30?« s tem pojasnjeno kot pisarjev popravek, ne dve hiši.
 - Status: kraj ostaja X-OPEN z zabeleženim skeletom; facts se ne spreminjajo (oblika v facts je že označena z ? in [~]).
+
+## Nadaljevanje 45: 1:1 pass — Prvn?l? (skelet »Prunf-«, še ODPR) (2. 12. 2026) — P284
+
+- **Zoom s54 št. 1 (nevesta, hišna 14; vrstica potrjena po nevesti Katharina, 23 let):** kraj se bere »Prunf« [~] s kratko zaključno potezo — skelet **P-r-u-n-f-**, torej verjetno okrajšava iste besede kot »Prunfing« (s51, latinica, polna oblika). Oblika »Prvn?l?« iz grobih branj se umika; delovna oblika: **»Prunf…?«**.
+- **Posledica (previdno):** »Prvn?l?« (hišne 2, 8, 9, 14, 20, 22, 23, 38) in »Prunfing?« (13, 17, 22, 26, 30) sta **verjetno isto naselje** (prekrivanje hišne 22 + isti skelet), a združitev v katalogu NI uporabljena — dokler naselja ne identificiramo, ostajata dve oznaki z zabeleženo verjetno istovetnostjo.
+- **Identifikacija naselja:** še vedno odprta. »Prunfing« je videti kot nemška (katastrska?) oblika; ujemanja z današnjim naseljem v tem passu ni potrjeno. Kandidatni vir za naslednjič: seznam nemških oblik v franciscejskem katastru za okraj Metlika (»Möttling«) — zunanji vir, v tem okolju nedostopen.
+- Status: Prunfing?/Prvn?l? = ena X-OPEN postavka odslej (»Prunf…?«), naselje neznano.
