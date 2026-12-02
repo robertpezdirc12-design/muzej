@@ -157,7 +157,7 @@ Obseg: 15 skenov, 125 vrstic, 238 parov (naselje, hišna). Hišne št. v tej mat
 | 28 | s25 (št. 7, 18. februar 1840; Stanzlmigh?)) |
 | 41 | s27 (št. 2, 3. januar 1841; Dsja?) · s27 (št. 3, 3. januar 1841; Dsja?) |
 
-### Prilosje (Priložje) [prej brano »Pristaja«] — 6 hiš: 10, 25, 26, 28, 30, 32
+### Prilosje (Priložje) [prej brano »Pristaja«] — 7 hiš: 10, 26, 27, 28, 30, 32, 35
 
 | hiša | pojavitve (sken, št. vrstice, datum; ženin · nevesta) |
 |---|---|
@@ -696,6 +696,7 @@ Obseg: 12 skenov (s50–s61), 109 vrstic, 198 parov (naselje, hišna) v Delu C; 
 | 64 | s55 (št. 6, nevesta; 2. maj 1853) |
 
 #### Prilosje (Priložje) [prej brano »Prstli?«] — 27 hiš: 1, 2, 3, 4, 5, 6, 7, 9, 10, 12, 13, 14, 19, 21, 23, 24, 26, 28, 29, 30, 32, 34, 39, 40, 43, 60, 64
+**Priložje čez vse dele (P281):** unija 33 hišnih: 1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12, 13, 14, 18, 19, 21, 23, 24, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 39, 40, 43, 60, 64; v vseh treh delih: 28, 30; Del A∩C: 10, 26, 28, 30, 32; Del B∩C: 2, 4, 5, 6, 12, 13, 21, 23, 28, 29, 30, 39, 40.
 
 | hiša | pojavitve (sken, št. vrstice, vloga; datum) |
 |---|---|

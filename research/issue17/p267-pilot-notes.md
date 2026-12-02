@@ -494,3 +494,10 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 - **Preverba navzkrižno:** v poznejših matičnih datotekah repoja (`parish-*-04104/04455`) priimka »Zalar« ni — ni potrditve ne ovržbe (druga župnija/obdobje).
 - **Potrditev metodne opombe §40:** zoom `s59_L_r7` kaže ženina »Martin [~], 30 let«, facts pa za št. 7 pravijo »Jožef? Zalar?, 34 let« — izrezi so torej res zamaknjeni; tudi imena/starosti ob ZALAR? pojavih so do novega branja iz izvirnih skenov [~].
 - Status: ZALAR? ostaja X-OPEN. Za razrešitev je potreben bodisi večji sken (matricula višja ločljivost — nedostopno, TRAJNO blokirano) bodisi vzporedni vir (krstne knjige iste župnije) — zabeleženo kot zunanja odvisnost, ne kot napaka branja.
+
+## Nadaljevanje 42: 1:1 pass hišnih s37 + Priložje čez dele (2. 12. 2026) — P281
+
+- ★ ★ **s37 št. 6 POPRAVEK:** zoom (2×/4×) kaže ženina »Prilosje 27« (Math. Shegina [~], 23 let) in nevesto »Prilosje 35« (Catharina Nemanizh, 24 let) — facts sta prej pravila 28/25. Popravljeno v `p267-s37-facts.json` (kraja, opomba, povzetek). Posledica: trditev »Pristaja? 28 dvakrat istega dne« (št. 6+7) NE drži več — št. 7 ženin je 28, št. 6 pa 27.
+- **s37 št. 7 POTRJENO:** »Prilosje 28« (Johan Shegina [~]) × »Krafing? 2« (Catharina Pesdirz, 17 let). Mimogrede: nevestin kraj se v zoomu bere blizu »Krasin…« — namig za Krasinec (preveri se ob naslednjem passu, ne spreminjaj še).
+- **Priložje čez vse dele (povezava):** Del A 7 hiš (10, 26, 27, 28, 30, 32, 35 — po popravku: brez 25, z 27 in 35), Del B 18, Del C 27; **unija 33 hišnih številk**; hiši **28 in 30 sta v vseh treh delih** (1845 → 1856, kandidatki za najdaljšo kontinuiteto vasi); zapisano tudi v katalog ob skupini Dela C.
+- Odprto za Priložje: povezovanje posameznih hiš (priimki ob hišnih 28/30 čez obdobje) — rodbinski pass, še ni narejen.
