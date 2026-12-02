@@ -70,3 +70,13 @@
 - ★ Klebuchar? tretjič; Dobsny?, Krz? drugič; Mikheligh?, Selony znova.
 - Števila marginov se med leti ponastavijo (22–24 = 1841, 1–4 = 1842) — letno številčenje potrjeno.
 - X-OPEN: vrstni red bloka 1842 zmedi (7. 11. → 26. 10. → 2./31. 2. → 31. 1.); »31ten Februar« nemogoč; naselja Jacl?/Obrn?/Semel vs Sem?; folio-premik (55/56?).
+
+## Nadaljevanje 7: s31 (2. 12. 2026) — facts v `p267-s31-facts.json`
+
+- **8 vrstic (konec 1842, margini 5–10 + začetek 1843, margini 1–2)** → skupaj **68/120**.
+- ★ **Peter ŠIMIČ (Gruble 29)** = rodbina iz korpusa P259 (Schimid/Šmig h60/h56/h49) — matrika in ceneni cenz se stikata.
+- ★ **Gruble: 5 novih hiš naenkrat** (8, 28, 29, 41, 35) — najbogatejši sken po hišnih številih.
+- ★ Dragoffe 8 (rodbina iz pilota/s25/s26); Toraj? (Primojost? 14); Brinz? (Gruble 28/35); Klopoy? (Gruble 41/Dobrau? 24) — niti čez ≥3 skene.
+- Hišne št. s31: 8, 8, 28, 1, 28, 29, 26, 41, 21, 9, 24, 14, 6, 35; nove rodbine Mičič, Kropajzigh?, Koral?, Merz?, Tomek?.
+- Naselja konsolidirajo: Dobrau? (18/24/32), Primojost? (1/3/13/14), Granovige (6/14/18/21), Semel (26/28), Draffigh? (9/14/28), Dragoffe (3/5/8).
+- X-OPEN: moško naselje št. 7 (večplastno); »Štvaria? Stara Matingg«; Gruble 8 vs Dragoffe 8; folio-premik (57/58?).
