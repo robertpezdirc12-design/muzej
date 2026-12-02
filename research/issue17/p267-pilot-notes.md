@@ -275,3 +275,17 @@
 - ★ R6+R7 ženin enak »Mat?ija? Bregunj?« — ista oseba dva dneva zapored? [~].
 - ★ Nove hišne: Grun? 40 (R4), Pristaj? 5 (R5), Grun? Doly? 6/10 (R2/R9); ★ nevesta 13 let (R5) = najmlajša doslej? [~].
 - Desna stran ni brana 1:1 — grobo, vse z [~].
+
+## Nadaljevanje 25: s49 (2. 12. 2026) — facts v `p267-s49-facts.json` (SERIJA ZAKLJUČENA)
+
+- **8 vrstic (29. Maj → 26. December 1850)**; margini **93/94** (Δ=2 potrjen); letnica »1850«; meseci Maj/Junij/Julij/Avgust/September/October/November/December; **april 1850 preskočen** [~].
+- ★ **December = prvi mesec december v seriji** (R8) — »26. December 1850« = zadnji zapis skena.
+- ★ Nove X-OPEN lokacije: **»Loonpf? 17«** (R4 — možno Lenart?), **»Otvit? 33«** (R3 — nova oblika Osvit?/Dvan?), **»P?rn?/Pr? 11 + uni«** (R6), **»Dolina? 42«** (R7 — možno Dolenja vas?!), **»Grgar? 31«** (R8).
+- ★ **Dobrn? 29** (R2) = druga pojava (s48: 32/28); ★ »Doly« peta pojava (R8: Grun? Doly 26; s48: 6/10).
+- ★ Nove hišne: Grubli? **28/9/33** (R1/R5/R7), Grunt? **3/29/26/45/9** (R1–R6/R8), Pristaj? **4?/19?** (R2/R3).
+- ★ Onomastika: **Bregunj? ×2 v isti vrstici** (R7 — s48 R6/R7 ponovitev), Pavlin? (R6 nevesta 16 let — mlajša).
+- ★ Ženin 48 let (R4) — star; nevesta 16 let (R6) — mlajša.
+- Desna stran ni brana 1:1 — grobo, vse z [~].
+
+### Serija s38–s49 — ZAKLJUČENA (12 skenov, 103 vrstice)
+s38 (8) + s39 (8) + s40 (9) + s41 (8) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + s46 (10) + s47 (8) + s48 (9) + s49 (8) = **103 vrstice**; folio 71→94 (Δ=2 vsi); leto 1845→1850; množični dnevi: 29. 6. 1845 ×7 (s37, pred-serija), 4. ×7 (s44/s45), 14. ×9? (s45/s46), 6. 2. ×5 (s48); X-OPEN rešitve v ločenem passu (Obl? 8+, 9to 7+, Osvit?/Dvan? 6+, Grubli/Pristaj/Dobrn?/Grun? skupine).
