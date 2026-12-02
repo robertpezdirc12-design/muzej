@@ -250,3 +250,15 @@
 - ★ R10 nevesta **46 let = najstarejša nevesta v seriji**; R7 nevesta 17 let [~].
 - ★ **10 vrstic na strani** (nad standardnih 8–9).
 - Desna stran ni brana 1:1 — grobo, vse z [~].
+
+## Nadaljevanje 23: s47 (2. 12. 2026) — facts v `p267-s47-facts.json`
+
+- **8 vrstic (4./4./28. November 1849 → 24./20./20./3./6. [~] 1850)**; margini **89/90** (Δ=2 potrjen); letnici »1849.« in »1850.«.
+- ★ **MESECNA KORESPONDENCA R4–R8 V PROTISLOVJU**: »Jano? 24. → 20. → 20. → Februar 3. → 6.« — 24 > 20 (obrat?), Februar 3. pred/za 20.? — ODPR TO, rešiti v passu.
+- ★ **4. november 1849 ×2 čez folio** (s46 R10 + s47 R1) — isti dan na dveh straneh.
+- ★ Nove X-OPEN lokacije: **»R?lnj?/B?lnj? 9«** (R2, edina pojava), **»Prima 9/Pr? 8«** (R4 — možno **»Primošt«**?! hišna 9 bi potrjevala katalog Primošt 9).
+- ★ **Obl? 11** (R6) = SEDMA potrditev Obl?/Otbl? (s41: 18/16/16?; s42: 16; s44: 14; s45: 1/24); ★ **»9to?«** (R6 nevesta) = ŠESTA pojava.
+- ★ **»Osvit? 20«** (R7 nevesta) = TRETJA pojava Osvit?/Dvan? (s46: 19, 13).
+- ★ Nove hišne: Grubli? **47/24/28** (R3/R5/R8), Grun? **3** (R7), Pristaj? **39/6/31/27?/21?** (R1/R2/R4/R5/R8).
+- ★ R2 nevesta **53 let = najstarejša nevesta v seriji** (prekači s46 R10 46); ★ »Per?har?« (R2 —ženin in nevesta isti priimek?).
+- Desna stran ni brana 1:1 — grobo, vse z [~].
