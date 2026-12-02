@@ -429,3 +429,18 @@ s38 (8) + s39 (8) + s40 (9) + s41 (8) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 - ★ Ingliš? + podnapis »Mll?gl?jško? [~]«; Klain?…? (R8 nevesta) — EDINI pojava.
 - ★ ★ R10 »Junij? [~]« = NOVO OBDOBJE (preskok marec–maj [~]); zapira stran 113/114.
 - Desna stran ni brana 1:1 — grobo, vse z [~].
+
+## Nadaljevanje 36: s60 (2. 12. 2026) — facts v `p267-s60-facts.json`
+
+- **9 vrstic (26. avgšt – 23. jänner 1855/1856?)**; margini **115/116** (korak 113→115 = 2 SKLADEN); letnica »1855«; meseci: Avgšt (R1), Oktober (R2–R3), November (R4–R6), Jänner [?] (R7–R9); dnevi 26./21./30/11./14./23./13.-15./23.×2.
+- ★ ★ ★ **ZALAR? EKSPLODIRA: s60 doda ≥2 (R3 ženin + R7 nevesta; možno tudi R3 nevesta) — SKUPAJ S s59 (×4) ≥6 POJAV = ZALAR? prevladuje**; ★ ★ R3 možna ZAMENjava istega priimka (ženin Zalar? × nevesta Zalar?) — ODPR.
+- ★ ★ ★ **R7 NOVO LETO (AMBIGVALNO)**: »Jänner« (črtano/podčrtano?) + »1856? [~]« (glif 1836?/1856?) + »13./15.? [~]« — kontekstualno 1856 (po November 1855); R8–R9 = 23. Jänner 1856? — ★ ★ ODPR.
+- ★ ★ ★ **NOVA ONOMASTIKA ×3**: »Brust? [~]« (R1 Wohnort — možno motno branje Prstli?), »Hance? [~]« (R5 ženin), »Horyak? [~]« (R8 ženin — madžarsko/hrvaški?) — vsi EDINI pojava — ODPR.
+- ★ Podnapisi: »Prist?n? [~]« (R2 — možna Pristaj?/Prstli? povezanost z X-OPEN), »Baig?n? [~]« (R4), »R. R. Zalar? [~]« (R3 — naslov/kratica?), »Laif?kn? [~]« (R1) — NOVO.
+- ★ ★ **Loopf? 22 (R5 ženin) = nova hišna za Loopf?/Loonpf? skupino; Mlchk? (R6 ženin) = nova pojava skupine; »Doly« 33 (R9 nevesta) = nova hišna za Doly skupino (s41–s58)**.
+- ★ Prunfing? 13 (R1 nevesta) = **TRETJA pojava hišne 13** (s51 + s59 R7) — POTRDITEV.
+- ★ Prstli? ≥22 hišnih; Grubli ≥40 hišnih (≥6 NOHIH); M?lling 66 (R3 Wohnort) NOVA hišna za M?lling; Obl? 1? (R7 nevesta) NOVA hišna.
+- ★ ★ R4 nevesta 49 > ženin 39 (nevesta starejša — kot s55 R5/R6); ★ R7 starosti 24/24 (enake).
+- ★ 23. ×3 v skenu (R6 November, R8–R9 Jänner?) — 23. Jänner ×2 (R8–R9) možen množični dan.
+- ★ Millei? (R7 ženin) = Millei?/M?lling družina (s56/s57).
+- Desna stran ni brana 1:1 — grobo, vse z [~].
