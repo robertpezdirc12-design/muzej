@@ -12,6 +12,7 @@ import { buildReconciliation } from "./reconciliation";
 import { NEGATIVE_RESULTS } from "@/data/atlas/sources";
 import { HOUSE_VITALS, PARISH_BOOKS } from "@/data/atlas/parish";
 import { parishChecks } from "./qa-parish";
+import { parishP269Checks } from "./qa-parish-p269";
 import { parishStats, getCoverage, getArchiveInventory, checkIntegrity } from "./atlas";
 import { PANORAMAS } from "@/data/atlas/panoramas";
 import { TIME_SPOTS } from "@/data/atlas/timespots";
@@ -2027,6 +2028,10 @@ export function runQA(opts: QAOptions = {}): QAReport {
       ? `${integrity.checks.length} preverb zelenih; vpisi: ${vitalsCheck?.detail.slice(0, 180)}`
       : `neuspeli: ${integrityFails.join(", ") || "vpisna klasifikacija (NAPAKE ≠ 0)"}`,
   );
+
+  // 12c. P269: notranjost-01738-serija-s25–s37 = 1840–1845 (23 blokov/19 hiš;
+  //      korpus 2128/116/60; SIX-klub-49; integrity-zelen).
+  parishP269Checks(push);
 
   // 13. HISTORICAL PANORAMA (issue #13): vsaka panorama ima veljavno vez na
   //     TimeSpot, heading, trditve s statusi, vire in FIZIČNI asset na disku
