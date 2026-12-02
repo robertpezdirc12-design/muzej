@@ -262,3 +262,16 @@
 - ★ Nove hišne: Grubli? **47/24/28** (R3/R5/R8), Grun? **3** (R7), Pristaj? **39/6/31/27?/21?** (R1/R2/R4/R5/R8).
 - ★ R2 nevesta **53 let = najstarejša nevesta v seriji** (prekači s46 R10 46); ★ »Per?har?« (R2 —ženin in nevesta isti priimek?).
 - Desna stran ni brana 1:1 — grobo, vse z [~].
+
+## Nadaljevanje 24: s48 (2. 12. 2026) — facts v `p267-s48-facts.json`
+
+- **9 vrstic (6.×5, 10., 21. April, 12./15. Maj 1850)**; margini **91/92** (Δ=2 potrjen); letnica »1850.«; meseci Februar/April/Maj; marec preskočen [~].
+- ★ **Množični dan 6. februar ×5 (R1–R5)** — četrti v seriji (s37 ×7; s44/s45 4. ×5–7; s45/s46 14. ×9?).
+- ★ **»9to« sedma pojava — PRVIČ OBE STRANKI iste vrstice** (R3: ženin »9to 18« + nevesta »9to 6«) — okrajšava ali kraj? [~].
+- ★ **Obl? 10** (R5) = OSPMA potrditev Obl?/Otbl? (s41: 18/16/16?; s42: 16; s44: 14; s45: 1/24; s47: 11).
+- ★ **Grubli 13 in 24 = POTRDITVI** (s41 R8/s46 R1 in s47 R5) — cross-links delujejo.
+- ★ Nove/možno nove X-OPEN lokacije: **»Pod?menj?/Pod?m? 1 + unO«** (R1 — možno Podzemelj), **»Grud? 13?«** (R2), **»Dobrn?/Osvit? 32«** in **»Dobrn? 28«** (R6/R7 — Dobršt skupina?), **»Pr?mo? 16«** (R7 — možno Primošt?! primerjaj s47 R4 »Prima 9«).
+- ★ **»Doly/Daly« peta pojava** (R2: Grun? Doly 6; R9: Grun? Doly 10) — s41: 21, s42: 4, s45: 23.
+- ★ R6+R7 ženin enak »Mat?ija? Bregunj?« — ista oseba dva dneva zapored? [~].
+- ★ Nove hišne: Grun? 40 (R4), Pristaj? 5 (R5), Grun? Doly? 6/10 (R2/R9); ★ nevesta 13 let (R5) = najmlajša doslej? [~].
+- Desna stran ni brana 1:1 — grobo, vse z [~].
