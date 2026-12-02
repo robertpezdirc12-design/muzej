@@ -558,3 +558,11 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 - **Sklep 1 — ni podvajanja vsebine:** noben vnos (datum + hiša + osebi) se ne ponovi v obeh; gre za **različni strani**.
 - **Sklep 2 — trk oznak, ne vsebine:** oznaka »s23« v starejši fazi P263 (interna foliacija Pag = 2·sken − 3 prek s19–s23) ne pomeni iste slike kot P267 »s23 = slika 0023«. Pri sklicevanju na stare faze je treba navesti fazo (P263-s23 ≠ P267-s23). Edina skupna točka: hiša Griblje 55 nastopa v obeh, a v različnih dogodkih (1837: nevesta 18; 1839: nevesta 67).
 - Posledica: revizija P290 stoji — P267 ne duplikira P263; dodano opozorilo o trku oznak.
+
+## Nadaljevanje 51: zaključna QA revizija serije P267 (2. 12. 2026) — P292
+
+- **Validacija facts:** vseh 38 datotek (`p267-pilot-facts.json` + s25–s61) se nalaga z `json.loads` brez napak; štetje `VPISI_*` = **336 vrstic** (ujema katalog/summary).
+- **Artefakti:** v vseh `p267-*.md/json` ni kirilice (0) in ni zvezdnih nizov ≥4 (0) — artefaktna klasa iz zgodnjih osnutkov je izkoreninjena.
+- **Navzkrija številk:** katalog (336 vrstic, 615 parov, 488 unikatnih) = summary = dejansko štetje.
+- **CI PR #63:** `build` PASS, `sync` PASS; Vercel »fail« = build-rate-limit računa (ni napaka kode); Cubic skipping.
+- Sklep: serija P267 je tehnično in vsebinsko zaključena; odprto ostaja le zunanje (skeni s62+, merge PR).
