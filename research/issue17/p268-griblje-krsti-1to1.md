@@ -1336,3 +1336,15 @@ Slika b001 je platnica, b002 naslovni list (»Podzemelj R 1848–1870«). Nova k
 | b020 | 23. 7. 1872 | Maria | Griblje 64 | Mathias Verbiščar [~] | Anna Pezdirec | Michael Pezdirec, Maria Jakoščič |
 
 **Opažanja dela 4 (04104):** 7 vpisov; v tej knjigi skupaj 26, v vseh knjigah 803.
+
+## Knjiga 04104, del 5: slike b021–b024 (september–december 1872)
+
+| Slika | Datum | Otrok | Hiša | Oče | Mati | Botra / boter |
+|---|---|---|---|---|---|---|
+| b021 | 3./4. 9. 1872 | Katharina | Griblje 40 | Johann Pezdirec | Anna Jakoščič | Mitko Tomec, Mare Klobučar |
+| b023 | 14. 10. 1872 | Georg | Griblje 68 | Johann Urh | Maria Peček | Miklo Muc, Maria Jakoščič |
+| b023 | 9./10. 11. 1872 | Barbara | Griblje 69 | Johann [~] | Katharina Adlesič [~] | Miho Pezdirec, Katharina Kambič |
+| b023 | 13. 11. 1872 | Katharina | Griblje 7 | Janez Totter | Maria Brinc | Mathias Stubler, Anna Pezdirec |
+| b024 | 22. 11. 1872 | Katharina | Griblje 39 | Nicolaus Šimić | Katharina Jakoščič | Peter Klobučar, Barbara Brodarič |
+
+**Opažanja dela 5 (04104):** 5 vpisov; v tej knjigi skupaj 31, v vseh knjigah 808. Slika b022 brez gribljskih vpisov. Na b024 je isti vpis (Šimić, h.39) pod št. 106 ponovljen in prečrtan — štet samo enkrat. Johann Pezdirec × Anna Jakoščič (h.40) nadaljujeta serijo iz 01731.

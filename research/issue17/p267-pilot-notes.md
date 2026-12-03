@@ -1096,3 +1096,7 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 ## Nadaljevanje 163: Krsti 04104 del 4 (b017–b020) — P507
 
 - 7 vpisov (mar–jul 1872); knjiga 04104: 26, skupaj **803**.
+
+## Nadaljevanje 164: Krsti 04104 del 5 (b021–b024) — P508
+
+- 5 vpisov (sep–nov 1872); knjiga 04104: 31, skupaj **808**. Prečrtan duplikat na b024.
