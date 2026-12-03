@@ -1663,3 +1663,17 @@ Opomba: na b114 ni gribljskih vpisov.
 | b116 | 9. 10. 1879 | Anna | Griblje 57 | Mihael Lozar | Barbara Starašinič | Anton Brodarič, Barbara Klobučar |
 
 **Opažanja dela 28 (04104):** 6 vpisov; v tej knjigi skupaj 159, v vseh knjigah 936.
+
+## Knjiga 04104, del 29: slike b117–b120 (oktober 1879–februar 1880)
+
+Opomba: na b120 ni gribljskih vpisov (začetek leta 1880).
+
+| Slika | Datum | Otrok | Hiša | Oče | Mati | Botra / boter |
+|---|---|---|---|---|---|---|
+| b117 | 19. 10. 1879 | Katharina | Griblje 63 | Mathias Milek | Katharina, roj. Starašinič | Peter Pezdirec, Anna Kuhar |
+| b118 | 3. 11. 1879 | Margaretha | Griblje 11 | Mathias Žunič | Katharina Dragoš | Mathias Jakoščič, Anna Šimec |
+| b118 | 23. 11. 1879 | Johann | Griblje 31 | Miko Županič | Katharina Perdirec | Johann Županič, Maria Starašinič |
+| b119 | 17. 12. 1879 | Anna | Griblje 28 | Georg Pijek [~] | Margaretha Kuhar | Mathias Milek, Barbara Kure |
+| b119 | 28. 12. 1879 | Josef | Griblje 40 | Johann Pezdirec | Anna, roj. Jakoščič | Mathias Pehlić, Barbara Klobučar |
+
+**Opažanja dela 29 (04104):** 5 vpisov; v tej knjigi skupaj 164, v vseh knjigah 941. Na b119 se leto 1879 zaključi (št. 96), na b120 se začne 1880.
