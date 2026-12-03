@@ -885,3 +885,17 @@ Slika b001 je platnica, b002 naslovni list (»Podzemelj R 1848–1870«). Nova k
 | b074 | 5. 4. 1858 | Anna | Griblje 12 | Mathias [~] | Helena Tome | Nikola [~], Anna [~] |
 
 **Opažanja dela 18 (01731):** 9 vpisov; v tej knjigi skupaj 224, v obeh knjigah 576. Mati Maria Padirec h. 67; boter Markus Padirec dvakrat. Dvojčici (?) Anna in Maria, h. 19, 19. 2. 1858.
+
+## Knjiga 01731, del 19: slike b075–b078 (april 1858 – november 1858)
+
+| Slika | Datum | Otrok | Hiša | Oče | Mati | Botra / boter |
+|---|---|---|---|---|---|---|
+| b075 | 23. 5. 1858 | Joannes | Griblje 42 | **Georg Perdirec** | Katharina [~] | **Markus Perdirec**, **Anna Perdirec** |
+| b075 | 24. 5. 1858 | Matthias | Griblje 30 | Mathias [~] | Maria Gabrijan | Josip [~], Barbara Brinc |
+| b076 | 9. 7. 1858 | N. N. | Griblje 3 | Johann Krizan | Anna Filak | — |
+| b076 | 14. 8. 1858 | Catharina | Griblje 50 | **Markus Perdirec** | Margaretha Klepec | **Georg Perdirec**, Ana [~] |
+| b076 | 18. 8. 1858 | Michael | Griblje 21 | Johann [~] | Barbara Dragos | Michael [~], Katharina [~] |
+| b077 | 23. 8. 1858 | Joannes | Griblje 26 | Johann Brinc | Maria Simić | Mathias [~], **Anna Padirec** |
+| b078 | 19. 9. 1858 | Anna | Griblje 44 | [~] | Anna [~] | Anton Klobučar, Agnes Klobučar |
+
+**Opažanja dela 19 (01731):** 7 vpisov; v tej knjigi skupaj 231, v obeh knjigah 583. Oblika priimka zdaj večkrat »Perdirec«: oče Georg (h. 42) in Markus (h. 50), botri Markus/Anna/Georg Perdirec.
