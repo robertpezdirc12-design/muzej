@@ -896,3 +896,9 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 
 - Knjiga 01731 (1848–1870): b001 platnica, b002 naslovnica. Del 1: 25 vpisov (jan–okt 1848); knjiga 01731: 25, skupaj s 01730: **377**.
 - Prenos 04104: zadnji uspešni run ob 11:06 UTC na disku še ni dal novih datotek (144) — preveriti ob naslednjem koraku (morda CI commit še ni bil združen lokalno).
+
+## Nadaljevanje 115: Krsti 01731 del 2 (b007–b010) + prenosa — P459
+
+- 20 vpisov (nov 1848–maj 1849); knjiga 01731: 45, skupaj **397**.
+- 04104 kompletna (200/200): CI commit je pristal na `main` (dispatch brez --ref), datoteke 145–200 prenešene na vejo (P458).
+- Poslan prenos 01729 slik 1–48 z `--ref arena/a9760a4b-muzej` (nadaljevati 49–96, 97–144, 145–189 ob naslednjih korakih).

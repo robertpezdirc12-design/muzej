@@ -567,3 +567,30 @@ Slika b001 je platnica, b002 naslovni list (»Podzemelj R 1848–1870«). Nova k
 | b006 | 16. 10. 1848 | Maria | Griblje 58 | Markus [~] | Katharina [~] | Mathias Milch, [~] Klobučar |
 
 **Opažanja dela 1 (01731):** 25 vpisov; v tej knjigi skupaj 25, v obeh knjigah 377. Pisava 1848 je spet preglednejša od pozne kurzive 1845–1847, a posamezna imena ostajajo negotova [~].
+
+## Knjiga 01731, del 2: slike b007–b010 (november 1848 – maj 1849)
+
+| Slika | Datum | Otrok | Hiša | Oče | Mati | Botra / boter |
+|---|---|---|---|---|---|---|
+| b007 | 1. 11. 1848 | Johann | Griblje 17 | Anton Jakoščič | Anna [~] | Georg Jakoščič, Anna Jakoščič |
+| b007 | 12. 11. 1848 | Katharina | Griblje 78/9 [~] | Markus Jakoščič | Katharina [~] | Johann [~], Katharina [~] |
+| b007 | 20. 11. 1848 | Nikolaus | Griblje 20 | **Markus Pedirz** | Anna Jakoščič | Nikolaus Milch, Katharina Klobučar |
+| b007 | 24. 11. 1848 | Agnes | Griblje 43 | Hieronymus von Thianich | Anna Strauss | Joseph [~], Maria [~] |
+| b007 | 25. 11. 1848 | Nikolaus | Griblje 7 | Georg Jakoščič [~] | Anna [~] | Anton Jakoščič, Anna [~] |
+| b008 | 4. 1. 1849 | Katharina | Griblje 1 | Georg [~] | Katharina [~] | Anton Jakoščič, Katharina Jakoščič |
+| b008 | 5. 1. 1849 | Dorothea | Griblje 24 | Mathias [~] | Anna [~] | Michael [~], Barbara [~] |
+| b008 | 25. 1. 1849 | Gregor | Griblje 51 | Anton [~] | Maria Filak | **Markus Pedirz**, Maria [~] |
+| b008 | 26. 1. 1849 | Anna | Griblje 37 | Michael Husič | Katharina [~] | **Markus Pedirz**, Eva Milch |
+| b008 | 27. 1. 1849 | Joseph | Griblje 14 | Mathias [~] | Maria Gregorič | Jakob Klobučar, Anna [~] |
+| b008 | 5. 2. 1849 | Mathias (nezakonski) | Griblje 6 | — (nezakonski) | Maria [~] | Martin [~], Anna Novak |
+| b009 | 13. 3. 1849 | Katharina | Griblje 43 | Nikolaus [~] | Katharina Milch | Peter [~], Katharina Filak |
+| b009 | 27. 3. 1849 | Georg | Griblje 17 | Johann Paul | Margaretha Jakoščič | Mathias [~], Eva Milch |
+| b009 | 2. 4. 1849 | Anna (nezakonska) | Griblje 26 | — (nezakonski) | Barbara [~] | Georg [~], Barbara [~] |
+| b009 | 14. 4. 1849 | Anna | Griblje 2 | Anton Jakoščič | Katharina Jakoščič | Anton [~], Margaretha [~] |
+| b009 | 14. 4. 1849 | Markus in Georg (dvojčka) | Griblje 74 | Martin [~] | [~] Ludwig [~] | Georg [~], Eva [~] |
+| b009 | 18. 4. 1849 | Anna | Griblje 43 | Markus [~] | Barbara [~] | Mathias [~], Katharina **Padirz** [~] |
+| b010 | 24. 4. 1849 | Johann | Griblje 63 | Johann Krischan | Anna Filak | **Markus Padirz**, Eva [~] |
+| b010 | 7. 5. 1849 | Johann | Griblje 6 | Johann Jakoščič | Anna Dragoš | Michael Jakoščič, Anna Dragoš |
+| b010 | 16. 5. 1849 | Katharina | Griblje 11 | Mathias [~] | Katharina [~] | Markus Jakoščič, Maria Jakoščič |
+
+**Opažanja dela 2 (01731):** 20 vpisov; v tej knjigi skupaj 45, v obeh knjigah 397. Oblika priimka zdaj tudi »Padirz« (b009, b010).
