@@ -1106,3 +1106,15 @@ Slika b001 je platnica, b002 naslovni list (»Podzemelj R 1848–1870«). Nova k
 | b134 | 26. 12. 1865 | Stefan | Griblje 5 | Johann Krucelj | Maria [~] | Mathias Krucel, Margaretha Totter |
 
 **Opažanja dela 33 (01731):** 11 vpisov; v tej knjigi skupaj 340, v obeh knjigah 692. Hiša 40: oče Joan Pezdirec; hiša 54 in 64 z materjo Anna Pezdirec.
+
+## Knjiga 01731, del 34: slike b135–b138 (januar 1866 – maj 1866)
+
+| Slika | Datum | Otrok | Hiša | Oče | Mati | Botra / boter |
+|---|---|---|---|---|---|---|
+| b135 | 20. 1. 1866 | Margarita | Griblje 50 | **Marko Pezdirec** | Margareta Klepec | **Jure Pezdirec**, Maria [~] |
+| b136 | 21. 2. 1866 | Maria | Griblje 1 | Nikola Želko | Anna Jakoščič | Janez Jakoščič, Katarina Jakoščič |
+| b136 | 28. 2. 1866 | Jožef | Griblje 12 | Joan Dragos | Anna Dragos | Joan Jakoščič, Maria Jakoščič |
+| b138 | 25. 4. 1866 | Anna | Griblje 8 | Michael Jakoščič | Katarina [~] | Marko Klobučar, Anna Dragos |
+| b138 | 27. 4. 1866 | Maria | Griblje 68 | Ivan [~] | Maria Peček | Miko Muc, Mara Jakoščič |
+
+**Opažanja dela 34 (01731):** 5 vpisov; v tej knjigi skupaj 345, v obeh knjigah 697. Slika b137 brez gribljskega vpisa. Hiša 50: tretji otrok Marka Pezdirca (Margarita, 1866).
