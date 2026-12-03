@@ -850,3 +850,7 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 
 - 22 vpisov (jul 1840–apr 1841); skupaj **209**.
 - 04104: po failure prvega poskusa (47089543256) je ponovitev uspela — 96 slik; serija 97–144 v teku.
+
+## Nadaljevanje 104: Krsti 01730, del 15 (b081–b092) — P447
+
+- 29 vpisov (maj 1841–nov 1842); skupaj **238**. Daljši koraki po navodilu uporabnika.

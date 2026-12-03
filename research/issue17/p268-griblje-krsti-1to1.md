@@ -314,3 +314,39 @@ Na b025 ni gribljskih vpisov.
 | b080 | 25. 4. 1841 | Anna | Griblje 48 | Johann Klobučar | Anna Klepec | Mathias Strucelj, **Katharina Pedirz** |
 
 **Opažanja dela 14 (samo prepis):** hiša 49 (Johann Pedirz × Maria Jakoščič) zdaj 1834, 1837, 1838, 1840; hiša 73 (Hijeronimus von Thianich × Anna Strauss) 1836, 1838, 1840. Skupaj: **209 vpisov**.
+
+## Knjiga 01730, del 15: slike b081–b092 (maj 1841 – november 1842)
+
+| Slika | Datum | Otrok | Hiša | Oče | Mati | Botra / boter |
+|---|---|---|---|---|---|---|
+| b081 | 19. 5. 1841 | Anna | Griblje 10 | Mathias Mrasing | Catharina Jakoščič [~] | **Mathias Pedirz**, Anna Jakoščič |
+| b081 | 25. 5. 1841 | Margareth | Griblje 18 | Peter Šimic | Maria Sterbenc | **Johann Pedirz**, Barbara Jakoščič |
+| b081 | 26. 6. 1841 | Margareth | Griblje 74 | Marcus Brinc | Dorothea Bukovec [~] | Mathias Šimonig [~], **Anna Pedirz** |
+| b082 | 13. 8. 1841 | Michael | Griblje 12 | Marcus Dragoš | Katharina Dragoš | Peter Jakoščič, Barbara Jakoščič |
+| b083 | 30. 8. 1841 | Anna | Griblje 34 | Mathias Filak | Anna Strauss | Peter Vuk, Barbara Strucelj |
+| b084 | 9. 10. 1841 | Nicolaus | Griblje 24 | Mathias Brinc | Maria Deklič | Georg Krischan, Maria [~] |
+| b084 | 3. 11. 1841 | Nicolaus | Griblje 58 | Marcus Pošek | Katharina Brodarec | Mathias Milch, Katharina Klobučar |
+| b084 | 12. 11. 1841 | Johann | Griblje 5 | Johann Strucelj | Katharina [~] | Mathias Strucelj, Anna Klepec |
+| b085 | 14. 11. 1841 | Maria | Griblje 30 | Mathias Kubleš | Anna Malešič | Georg Krischan, Anna Šimic |
+| b085 | 29. 11. 1841 | Nicolaus | Griblje 25 | Nicolaus Krischan | Katharina Filak | Mathias Strucelj, Margaretha Milch |
+| b085 | 10. 12. 1841 | Nicolaus | Griblje 9 | Peter Jakoščič | Maria Krischan | Georg Šimonig [~], Anna Dragoš |
+| b086 | 19. 12. 1841 | Johann | Griblje 40 | **Mathias Pedirz** | Maria Filak | Johann Klobučar, Dorothea Krischan |
+| b086 | 20. 12. 1841 | Mathias | Griblje 65 | Nicolaus Milch | Margaretha Brodarec | **Marcus Pedirz**, Katharina Malešič |
+| b087 | 23. 1. 1842 | Michael (nezakonski) | Griblje 60 | (oče ni vpisan) | Katharina Kralj [~] | Peter Vuk, Dorothea Pošek |
+| b087 | 25. 2. 1842 | Maria | Griblje 22 | Johann Milch | Anna Šimic | Michael Husič, Barbara Pošek |
+| b087 | 4. 3. 1842 | Peter | Griblje 39 | Peter Šimic | Anna Jakoščič | Mathias Klobučar, Maria Strauss |
+| b088 | 4. 3. 1842 | Johann | Griblje 50 | **Mathias Pedirz** | Katharina Muz | Mathias Strucelj, Maria Klobučar |
+| b088 | 28. 3. 1842 | Georg | Griblje 19 | Mathias Šimic | Anna Jakoščič | Mathias Milch, Barbara Jakoščič |
+| b088 | 7./8. 4. 1842 | Anna | Griblje 17 | Johann Kralj | Margaretha [~] | Johann Milch, Katharina Pošek |
+| b089 | 28. 4. 1842 | Maria | Griblje 41 | Marcus Musič [~] | Katharina Brinc | Johann Klobučar, Anna Strauss |
+| b089 | 28. 5. 1842 | Johann | Griblje 68 | Marcus Vuk | Maria Starošinič | **Mathias Pedirz**, Anna Pošek |
+| b089 | 4. 6. 1842 | Johann | Griblje 8 | Michael Jakoščič | Barbara Šimic | Marcus Dragoš, Katharina Jakoščič |
+| b090 | 7. 7. 1842 | Anna | Griblje 1 | Georg Šimonig | Katharina Pošek | Peter Jakoščič, Dorothea Jakoščič |
+| b090 | 16. 7. 1842 | Georg | Griblje 43 | Nicolaus Bula | Katharina Milch | Peter Šimic, Maria Filak |
+| b091 | 29. 8. 1842 | Mathias | Griblje 2 | Johann [~] | **Anna Pedirz** | Peter Jakoščič, Katharina [~] |
+| b091 | 17. 9. 1842 | Nicolaus | Griblje 37 | Michael Husič | Katharina Krischan | **Mathias Pedirz**, Maria Deklič |
+| b092 | 20. 10. 1842 | Johann | Griblje 48 | Johann Klobučar | **Maria Pedirz** | Mathias Strucelj, **Katharina Pedirz** |
+| b092 | 26. 10. 1842 | Mathias | Griblje 11 | Mathias [~] | **Katharina Pedirz** | Marcus Dragoš, **Anna Pedirz** |
+| b092 | 2. 11. 1842 | Martin | Griblje 65 | Marcus Brinc | Dorothea Šimic | Marcus Pošek, Maria Šimic |
+
+**Opažanja dela 15 (samo prepis):** hiša 40 (Mathias Pedirz × Maria Filak) zdaj šestič (1831–1841); hiša 50 z Mathias Pedirz dvakrat z različnima ženama v zapisu (Katharina Muz 1837 in 1842; vmes Johann Peddirz × Maria Brinc 1838) — brez sklepov. Pri vpisu b092 (26. 10. 1842) je v knjigi poznejši pripis smrti (†23. 10. 1922). Skupaj: **238 vpisov**.
