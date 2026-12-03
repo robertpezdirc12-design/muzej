@@ -469,3 +469,18 @@ Na b025 ni gribljskih vpisov.
 | b128 | 8. 12. 1846 | Anna | Griblje 34 | Martin Filak | Anna [~] | **Mathias Pedirz** [~], [~] |
 
 **Opažanja dela 20:** isti opombi o težki berljivosti kot v delu 19. Skupaj: **322 vpisov**.
+
+## Knjiga 01730, del 21: slike b129–b132 (december 1846 – marec 1847)
+
+| Slika | Datum | Otrok | Hiša | Oče | Mati | Botra / boter |
+|---|---|---|---|---|---|---|
+| b129 | 8. 12. 1846 | Maria | Griblje 28 | Mathias [~] | Margaretha [~] | **Michael Pedirz**, Maria [~] |
+| b129 | 24. 12. 1846 | Johann | Griblje 1 | Georg [~] | Katharina [~] | Johann [~], Katharina [~] |
+| b130 | 28. 12. 1846 | Kaspar (nezakonski) [~] | Griblje 24 | — (nezakonski) | Anna Leljak | Jakob [~], Anna [~] |
+| b131 | 25. 1. 1847 | Mathias | Griblje 61 | Anton Pštirč [~] | Maria Filak | **Marcus Pedirz**, Maria Krischan |
+| b131 | 7. 2. 1847 | Katharina | Griblje 45 | **Marcus Pedirz** | Katharina [~] | Johann [~], Katharina [~] |
+| b132 | 10. 2. 1847 | Katharina | Griblje 9 | Andreas Jakoščič | Maria Krischan | Georg [~], Barbara [~] |
+| b132 | 15. 2. 1847 | Markus | Griblje 41 | Martin Husič | Maria [~] | Mathias [~], Anna [~] |
+| b132 | 2. 3. 1847 | Maria (nezakonska) | Griblje 3 | — (nezakonski) | Antonia Novak | Mathias [~], Maria [~] |
+
+**Opažanja dela 21:** Skupaj: **330 vpisov**.
