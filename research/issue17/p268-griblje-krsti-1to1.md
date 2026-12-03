@@ -1228,3 +1228,16 @@ Slika b001 je platnica, b002 naslovni list (»Podzemelj R 1848–1870«). Nova k
 | b169 | 25./26. 3. 1869 | Georg | Griblje 5 | Janez Štrucelj | Maria Starašinić [~] | Andreas Totter, Agnes Štrucelj |
 
 **Opažanja dela 42 (01731):** 11 vpisov; v tej knjigi skupaj 399, v obeh knjigah 751. Nova družina Joanes Pezdirec × Maria Novak (h.52); hiša 50 z dvema vpisoma (Marko × Marjeta Klepec ter Georg × Margareta Pezdirec) — obliki imen kot zapisano.
+
+## Knjiga 01731, del 43: slike b170–b173 (april–september 1869)
+
+| Slika | Datum | Otrok | Hiša | Oče | Mati | Botra / boter |
+|---|---|---|---|---|---|---|
+| b171 | 8. 5. 1869 | Georgius | Griblje 51 | Peter Urh | Maria Filak [~] | Mathe Štrucelj, Mare Križan |
+| b171 | 19. 5. 1869 | Anna | Griblje 28 | Jure Peček | Anna Kukar [~] | Mathe Melih, Anna Križan |
+| b171 | 20. 5. 1869 | Janez | Griblje 68 | Ivan Urh | Mare Peček | Miklo Muc, Mare Jakoščič |
+| b173 | 12. 8. 1869 | Joanes | Griblje 48 | Janez Klobučar | Bara Pezdirec | Anton Brodarič, Neža Štrucelj |
+| b173 | 12. 9. 1869 | Dora († 24. 7. 1940) | Griblje 34 | Janez Filak | Anna Pehlič | Jure Želko, Ana Štrans [~] |
+| b173 | 16. 9. 1869 | Maria | Griblje 20 | Peter Pezdirec | Katarina Pehlič | Mathe Millik [~], Katarina Klobučar |
+
+**Opažanja dela 43 (01731):** 6 vpisov; v tej knjigi skupaj 405, v obeh knjigah 757. Sliki b170 in b172 brez gribljskih vpisov. Peter Pezdirec × Katarina Pehlič (h.20, prim. Peter 1866 h.20 »Perdirec«); Janez Klobučar × Bara Pezdirec (h.48).
