@@ -1144,3 +1144,16 @@ Slika b001 je platnica, b002 naslovni list (»Podzemelj R 1848–1870«). Nova k
 | b145 | 20. 1. 1867 | Agnes | Griblje 13 | Mathias Jakoščič | Maria Pezdirec | Mih. Pezdirec, Mara Jakoščič |
 
 **Opažanja dela 36 (01731):** 8 vpisov; v tej knjigi skupaj 357, v obeh knjigah 709. Slika b146 brez gribljskih vpisov. Družini: Jure Pezdirec × Katarina (h.42) in Janez Perdirec × Ana Jakoščič (h.40, prim. Anna 1865); Mathias Jakoščič × Maria Pezdirec (h.13) nadaljujeta.
+
+## Knjiga 01731, del 37: slike b147–b150 (marec–september 1867)
+
+| Slika | Datum | Otrok | Hiša | Oče | Mati | Botra / boter |
+|---|---|---|---|---|---|---|
+| b147 | 22. 4. 1867 | Jure | Griblje 1 | Nicol Želko | Anna Jakoščič [~] | Mih. Jakoščič, Mara Jakoščič |
+| b148 | 16./17. 5. 1867 | Maria (nezakonska [~]) | Griblje 70 | — | Maria Rom [~] | Anton Brodarič [~], Dora Pezdirec |
+| b148 | 3. 6. 1867 | Maria | Griblje 14 | Mich. Pezdirec | Anna Brinc | Mathe Jakoščič, Mara Jakoščič |
+| b149 | 20. 7. 1867 | Margarita | Griblje 34 | Janez Filak | Ana Pehlič | Jure Želko, Ana Kraus [~] |
+| b150 | 7./8. 8. 1867 | Maria | Griblje 6 | Janez Štrucelj | Maria Karašinič [~] | Matija Štrucelj, Margarita [~] |
+| b150 | 2. 9. 1867 | Janez | Griblje 9 | Janez Jakoščič | Maria Jakoščič | Miko Želko, Ana Dragos |
+
+**Opažanja dela 37 (01731):** 6 vpisov; v tej knjigi skupaj 363, v obeh knjigah 715. Michael Pezdirec × Anna Brinc (h.14) nadaljujeta serijo otrok (1860, 1863, 1865, 1867).
