@@ -1776,3 +1776,16 @@ Opomba: na b147 ni gribljskih vpisov; na tej strani se leto 1881 zaključi (»Fi
 | b148 | 21. 1. 1882 | Maria | Griblje 15 | Johann Krasovec [~] | Maria Butala | Mathias Žunič, Anna Kralj |
 
 **Opažanja dela 36 (04104):** 6 vpisov; v tej knjigi skupaj 206, v vseh knjigah 983.
+
+## Knjiga 04104, del 37: slike b149–b152 (januar–maj 1882)
+
+| Slika | Datum | Otrok | Hiša | Oče | Mati | Botra / boter |
+|---|---|---|---|---|---|---|
+| b149 | 29. 1. 1882 | Johann | Griblje 27 | Johann Kuhar | Catharina Klobučar | Johann Požek, Maria Pinc |
+| b150 | 27./28. 2. 1882 | Agnes | Griblje 11 | Mathias Žunič | Katharina, roj. Dragoš | Georg Šimec, Anna Jakoščič |
+| b150 | 28. 2. 1882 | Mathias | Griblje 73 | Nikolaus Županič | Katharina, roj. Pezdirec | Johann Županič, Maria Starašinič |
+| b151 | 15./16. 3. 1882 | Katharina | Griblje 1 | Nikolaus Željko | Maria Križan | Jure Željko, Katharina Željko |
+| b151 | 23. 3. 1882 | Josef | Griblje 78 | Michael Lozar | Barbara, roj. Starašinič | Anton Brodarič, Barbara Klobučar |
+| b152 | 22. 4. 1882 | Barbara | Griblje 46 | Marko Klobučar | Katarina Milek | Janez Jakoščič, Agnes Strucelj |
+
+**Opažanja dela 37 (04104):** 6 vpisov; v tej knjigi skupaj 212, v vseh knjigah 989.
