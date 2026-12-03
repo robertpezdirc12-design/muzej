@@ -1484,3 +1484,16 @@ Opomba: b061 in b062 sta ponovitvi strani z b060 (z vloženima listkoma 1937/193
 | b064 | 26. 12. 1875 | Anna | Griblje 11 | Mathias Žunić | Katarina Dragoš | Jure Šimec, Anna Jakoščič |
 
 **Opažanja dela 15 (04104):** 2 vpisa; v tej knjigi skupaj 89, v vseh knjigah 866. Na b064 zaključek leta 1875 (»finis anni 1875«).
+
+## Knjiga 04104, del 16: slike b065–b068 (januar–maj 1876)
+
+Opomba: na b065 in b067 ni vpisov z rojstnim krajem Griblje (na b065 je le opomba o botrih iz Gribelj h.69 pri vpisu iz Lipnika).
+
+| Slika | Datum | Otrok | Hiša | Oče | Mati | Botra / boter |
+|---|---|---|---|---|---|---|
+| b066 | 27./28. 1. 1876 | Michael | Griblje 67 | Mathias Jakoščič | Maria Pezdirec | Georg Perdirec, Catharina Novak |
+| b068 | 25. 3. 1876 | Maria | Griblje 40 | Joannes Padirec | Anna Jakoščič | Mathias Pehlič, Barbara Klobučar |
+| b068 | 12./13. 4. 1876 | Georg | Griblje 39 | Nicolaus Šimic | Katarina Jakoščič | Anton Brodarič, Maria Klobučar |
+| b068 | 1./2. 5. 1876 | Mathias | Griblje 20 | Peter Perdirec | Katarina Pehlič | Mathias Milek, Barbara Brodarič |
+
+**Opažanja dela 16 (04104):** 4 vpisi; v tej knjigi skupaj 93, v vseh knjigah 870. V teh vpisih se spet pojavita obliki Padirec in Perdirec (h.40, h.20).

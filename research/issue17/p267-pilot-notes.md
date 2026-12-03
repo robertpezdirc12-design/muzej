@@ -1140,3 +1140,7 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 ## Nadaljevanje 174: Krsti 04104 del 15 (b061–b064) — P518
 
 - 2 vpisa (nov–dec 1875); b061–b062 duplikata b060 z listkoma. Knjiga 04104: 89, skupaj **866**. Konec leta 1875 na b064.
+
+## Nadaljevanje 175: Krsti 04104 del 16 (b065–b068) — P519
+
+- 4 vpisi (jan–maj 1876); knjiga 04104: 93, skupaj **870**.
