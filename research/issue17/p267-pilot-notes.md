@@ -1264,3 +1264,7 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 ## Nadaljevanje 205: Krsti 04104 del 46 (b185–b188) — P549
 
 - 9 vpisov (dec 1884–mar 1885); dvojčka h.31, prehod v 1885 na b186. Knjiga 04104: 275, skupaj **1052**.
+
+## Nadaljevanje 206: Krsti 04104 del 47 (b189–b192) — P550
+
+- 7 vpisov (apr–jun 1885); b191 brez Gribelj. Knjiga 04104: 282, skupaj **1059**.
