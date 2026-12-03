@@ -1450,3 +1450,15 @@ Opomba: na b041 ni gribljskih vpisov.
 | b052 | 22./23. 5. 1875 | Catharina | Griblje 64 | Mathias Verbžar [~] | Anna Pezdirec | Markus Požek, Maria Jakoščič |
 
 **Opažanja dela 12 (04104):** 6 vpisov; v tej knjigi skupaj 82, v vseh knjigah 859.
+
+## Knjiga 04104, del 13: slike b053–b056 (junij–september 1875)
+
+Opomba: na b055 in b056 ni gribljskih vpisov.
+
+| Slika | Datum | Otrok | Hiša | Oče | Mati | Botra / boter |
+|---|---|---|---|---|---|---|
+| b053 | 14./15. 6. 1875 | Johann | Griblje 72 | Marcus Strand | Katharina Dragoš | Georg Straus, Agnes Strucelj |
+| b054 | 22./23. 7. 1875 | Margaretha | Griblje 38 | Georg Šimec | Anna Križan | Jakob Tobler [~], Anna Dragoš |
+| b054 | 28. 7. 1875 | Johann | Griblje 57 | Michael Lozar | Barbara Starašinič | Johann Klobučar, Barbara Brodarič |
+
+**Opažanja dela 13 (04104):** 3 vpisi; v tej knjigi skupaj 85, v vseh knjigah 862.
