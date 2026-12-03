@@ -1052,3 +1052,7 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 ## Nadaljevanje 152: Krsti 01731 del 39 (b155–b157) — P496
 
 - 2 vpisa (feb–mar 1868); knjiga 01731: 374, skupaj **726**. b157 = duplikat b156 z vstavljenim listkom.
+
+## Nadaljevanje 153: Krsti 01731 del 40 (b158–b161) — P497
+
+- 4 vpisi (maj–jun 1868); knjiga 01731: 378, skupaj **730**. b158 = duplikat b157.

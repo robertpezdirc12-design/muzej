@@ -1182,3 +1182,14 @@ Slika b001 je platnica, b002 naslovni list (»Podzemelj R 1848–1870«). Nova k
 | b155 | 6./7. 3. 1868 | Margaritha († 27. 11. 1938) | Griblje 12 | Johann Dragos | Anna Dragos | Johann Jakoščič [~], Katarina Jakoščič |
 
 **Opažanja dela 39 (01731):** 2 vpisa; v tej knjigi skupaj 374, v obeh knjigah 726. Slika b156 brez gribljskih vpisov; b157 je ponovni posnetek iste strani kot b156 z vstavljenim listkom župnijskega urada (1941).
+
+## Knjiga 01731, del 40: slike b158–b161 (april–julij 1868)
+
+| Slika | Datum | Otrok | Hiša | Oče | Mati | Botra / boter |
+|---|---|---|---|---|---|---|
+| b160 | 12. 5. 1868 | Anna | Griblje 33 | Mathias [~] | Maria Husić | Mathe Stubler, Meta Brodarič |
+| b160 | 4. 6. 1868 | Peter | Griblje 69 | Janez Husić | Bara Prijanović | Janez Brinc, Ana Pezdirec |
+| b161 | 12. 6. 1868 | Joanes | Griblje 44 | Mathias Štrucelj | Agnes Klobučar | Peter Klobučar, Bara Kraus |
+| b161 | 16. 6. 1868 | Margareta | Griblje 40 | Joanes Pezdirec | Anna Jakoščič | Janez Klobučar, Maria Šimić |
+
+**Opažanja dela 40 (01731):** 4 vpisi; v tej knjigi skupaj 378, v obeh knjigah 730. Slika b158 je ponovni posnetek strani b157 (vstavljen listek župnijskega urada, 1941: smrt Marije Oberman roj. Urh, roj. 24. 3. 1868); b159 brez gribljskih vpisov. Janez Pezdirec × Anna Jakoščič (h.40) nadaljujeta (1865, 1867, 1868).
