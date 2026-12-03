@@ -1088,3 +1088,21 @@ Slika b001 je platnica, b002 naslovni list (»Podzemelj R 1848–1870«). Nova k
 | b130 | 28. 6. 1865 | Margareta | Griblje 7 | Andreas Totter | Margaretha Krucelj | Josip [~], [~] |
 
 **Opažanja dela 32 (01731):** 7 vpisov; v tej knjigi skupaj 329, v obeh knjigah 681. Slika b129 brez gribljskega vpisa. Hiša 53: zdaj oče Joanes Pezdirec (pred tem Josip/Johann Perdirec–Padirec); hiša 14: tretji otrok Michaela Pezdirca in Anne Brinc.
+
+## Knjiga 01731, del 33: slike b131–b134 (julij 1865 – januar 1866)
+
+| Slika | Datum | Otrok | Hiša | Oče | Mati | Botra / boter |
+|---|---|---|---|---|---|---|
+| b131 | 15. 8. 1865 | Anna | Griblje 54 | Georg Simić | **Anna Pezdirec** | **Georg Pezdirec**, Katarina Novak |
+| b131 | 28. 8. 1865 | Johann | Griblje 34 | Johann Filak | Anna Dehlić | Franz [~], Anna Kraus |
+| b131 | 5. 9. 1865 | Katarina | Griblje 67 | Mathias Peček | **Maria Pezdirec** | **Jure Pezdirec**, Katarina Novak |
+| b132 | 12. 9. 1865 | Michael | Griblje 72 | Markus Kraus | Katarina Dragos | Mathias Krucel, Maria Dragos |
+| b132 | 18. 9. 1865 | Nicolaus | Griblje 49 | **Anton Pezdirec** [~] | Barbara Pezdirec | **Peter Pezdirec**, Mara Dehlić |
+| b133 | 27. 10. 1865 | Mathias | Griblje 44 | Mathias Krucel | Agnes Klobučar | Marko Kraus, Maria Klobučar |
+| b133 | 10. 11. 1865 | Nicolaus | Griblje 19 | Joanes [~] | Katarina [~] | Josef Krucelj, Margaretha Muc |
+| b133 | 17. 11. 1865 | Anna | Griblje 40 | **Joan Pezdirec** | Anna Jakoščič | Johann Klobučar, Anna Simić |
+| b133 | 23. 11. 1865 | Katarina | Griblje 6 | Mathias Jakoščič | Anna Želko | Mathias Žunič, Anna Dragos |
+| b134 | 22. 12. 1865 | Nicolaus | Griblje 64 | Mathias [~] | **Anna Pezdirec** | **Michael Pezdirec**, Maria Peček |
+| b134 | 26. 12. 1865 | Stefan | Griblje 5 | Johann Krucelj | Maria [~] | Mathias Krucel, Margaretha Totter |
+
+**Opažanja dela 33 (01731):** 11 vpisov; v tej knjigi skupaj 340, v obeh knjigah 692. Hiša 40: oče Joan Pezdirec; hiša 54 in 64 z materjo Anna Pezdirec.
