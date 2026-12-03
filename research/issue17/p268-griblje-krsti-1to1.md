@@ -1862,3 +1862,16 @@ Opomba: na b161 se leto 1882 zaključi (št. 104–106, »Incipit Annus Domini 1
 | b172 | 26./27. 12. 1883 | Barbara | Griblje 29 | Peter Milek | Anna Križan | Ivan Adlešič, Maria Križan |
 
 **Opažanja dela 42 (04104):** 7 vpisov; v tej knjigi skupaj 248, v vseh knjigah 1025.
+
+## Knjiga 04104, del 43: slike b173–b176 (december 1883–april 1884)
+
+Opomba: na b174 ni gribljskih vpisov. Na b173 se leto 1883 zaključi (št. 99) in začne 1884.
+
+| Slika | Datum | Otrok | Hiša | Oče | Mati | Botra / boter |
+|---|---|---|---|---|---|---|
+| b173 | 1. 1. 1884 | Johann | Griblje 37 | Michael Hušič | Katharina, roj. Rambič | Johann Perdirec, Maria Urh |
+| b175 | 2. 3. 1884 | Katharina | Griblje 13 | Georg Badanovič [~] | Katharina, roj. Milkovič [~] | Johann Jakoščič, Katharina Željko |
+| b175 | 7. 3. 1884 | Peter | Griblje 5 | Peter Brinc | Maria, roj. Starašinič | Peter Križan, Margaretha Totar |
+| b176 | 24./25. 3. 1884 | Anna | Griblje 58 | Johann Požek | Anna, roj. Dragoš | Johann Pezdirec, Katharina Straus |
+
+**Opažanja dela 43 (04104):** 4 vpisi; v tej knjigi skupaj 252, v vseh knjigah 1029.
