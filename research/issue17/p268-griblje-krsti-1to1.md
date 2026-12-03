@@ -2649,3 +2649,35 @@ Opomba: slika b161 brez gribljskih vpisov.
 | b168 | 17. 5. 1822 | Peter | Griblje 49 | Michael Šimec | Dorothea Lukinič | Joannes Pesdirz, Dorothea Pesdirz |
 
 **Opažanja dela 30 (01729):** 15 vpisov; v tej knjigi skupaj 413, v vseh knjigah 1483.
+
+## Knjiga 01729, del 31: slike b169–b176 (maj 1822–oktober 1823)
+
+Opomba: priimki mater zdaj pogosto z »nata«; oblika priimka »Pesdirz/Pesderz/Pederz«.
+
+| Slika | Datum | Otrok | Hiša | Oče | Mati | Botra / boter |
+|---|---|---|---|---|---|---|
+| b169 | 24. 5. 1822 | Dorothea | Griblje 26 | Joannes Brinc | Maria Strauss | Nicolaus Križan, Catharina Kambič |
+| b169 | 31. 5. 1822 | Petrus | Griblje 48 | Georgius Klobučar | Katarina Urik | Joannes Pesterz, Barbara Hufič |
+| b170 | 3. 7. 1822 | Hellena | Griblje 70 | Franz Pichler [~] | Hellena Jankiel | Josephus Kromajer [~], Hellena ... [~] |
+| b170 | 19. 7. 1822 | Marcus in Joannes (dvojčka) | Griblje 71 | Nicolaus Strauss | Anna Brinc | Nicolaus Hufič, Dorothea Vurič |
+| b170 | 8. 8. 1822 | Anna | Griblje 37 | Petrus Križan | Maria Millek | Mathias Pesdirz, Catharina ... [~] |
+| b171 | 17. 9. 1822 | Maria | Griblje 32 | Georgius Ureith [~] | Anna Jakovčič | Joannes Pederz, Catharina Pederz |
+| b171 | 20. 9. 1822 | Maria | Griblje 45 | Georgius Strauss | Anna Dragoš | Joannes Pesdirz, Maria Russ |
+| b171 | 14. 10. 1822 | Maria | Griblje 60 | Josephus Šelko | Maria ... [~] | Petrus Pesdirz, Dorothea Pesdirz |
+| b172 | 2. 11. 1822 | Maria | Griblje 1 | Mathias Šunič | Barbara Gerdešič | Matheus Jakovčič, Catharina Vurič |
+| b172 | 19. 11. 1822 | Nicolaus | Griblje 24 | Michael Brinc | Barbara Steuer | Georgius Križan, Catharina Pesderz |
+| b172 | 5. 12. 1822 | Nicolaus | Griblje 55 | Joannes Šimec | Anna Pesderz | Nicolaus Vurič, Maria Križan |
+| b173 | 27. 12. 1822 | Catharina | Griblje 63 | Georgius Križan | Dorothea Križan | Nicolaus Šimec, Dorothea Pesdirz |
+| b173 | 17. 1. 1823 | Georgius | Griblje 10 | Michael Kurre [~] | Barbara Jankovič | Michael Jakovčič, Catharina Malešič |
+| b173 | 9. 2. 1823 | Dorothea | Griblje 36 | Mathias Križan | Dorothea Urik | Joannes Pesderz, Catharina Klobučar |
+| b174 | 2. 3. 1823 | Petrus | Griblje 57 | Petrus Vurič | Dorothea Pesderz | Mathias Filak, Maria Russ |
+| b175 | 2. 6. 1823 | Matheus | Griblje 30 | Matheus Stubler | Anna Malešič | Nicolaus Šimec, Dorothea Križan |
+| b175 | 17. 8. 1823 | Dorothea | Griblje 54 | Nicolaus Loparz | Maria Brinc | Joannes Pesdirz, Maria Pesdirz |
+| b175 | 18. 8. 1823 | Marcus | Griblje 66 | Georgius Križan | Maria Jaklič | Marcus Klobučar, Anna Stipanič |
+| b176 | 6. 9. 1823 | Anna | Griblje 52 | Petrus Pesdirz | Anna Starešinič | Nicolaus Hufič, Anna Vurič |
+| b176 | 24. 9. 1823 | Maria | Griblje 34 | Matheus Filak | Catharina Pesdirz | Petrus Vurič, Maria Russ |
+| b176 | 20. 10. 1823 | Barbara | Griblje 35 | Petrus Filak | Maria Šimec | Nicolaus Hufič, Dorothea Vurič |
+| b176 | 21. 10. 1823 | Marcus | Griblje 50 | Mathias Pesdirz | Catharina Muc [~] | Matheus Pesdirz, Barbara Hufič |
+| b176 | 28. 10. 1823 | Barbara | Griblje 8 | Matheus Jakovčič | Dorothea Dragoš | Maria Dragoš, Anna Jakovčič |
+
+**Opažanja dela 31 (01729):** 23 vpisov (dvojčka h.71 19. 7. 1822 v enem vpisu); v tej knjigi skupaj 436, v vseh knjigah 1506.
