@@ -2099,14 +2099,14 @@ Opomba: na b029 ni gribljskih vpisov. Branje je pogosto negotovo [~].
 
 | Slika | Datum | Otrok | Hiša | Oče | Mati | Botra / boter |
 |---|---|---|---|---|---|---|
-| b030 | 27. 5. 1800 | Peter | Griblje 11 | Joan Šimec | Anna Delibič [~] | Nicolaus Jalov... [~], Anna Šimec |
-| b030 | 10. 6. 1800 | Maria | Griblje 29 | Nicolaus Feliak | Anna Kambič | Joan Vu... [~], Ana Jakovčič |
+| b030 | 27. 5. 1800 | Peter | Griblje 11 | Joan Simez | Anna Delebitsch | Nicolaus Jalovchich [~], Anna Simez |
+| b030 | 10. 6. 1800 | Maria | Griblje 9 | Nicolaus Feliak | Anna Kambitsch | Joan Vuteri [~], Ana Jakovchich |
 | b030 | 4. 8. 1800 | Anna | Griblje 28 | Georgius Šimec | Anna Šimec | Marko Pederz, Anna Pederz |
-| b031 | 2. 9. 1800 | Anna | Griblje 18 | Thomas Pederz [~] | Maria Post... [~] | Gregorius Pederz, Anna ... [~] |
-| b031 | 11. 9. 1800 | Catharina | Griblje 6 | Michael Jastkovič [~] | Anna Galovec | Joan Millek, Anna Šimič |
-| b031 | 28. 9. 1800 | Michael | Griblje 28 | Mathias Pehlić | Catharina Malle... [~] | Mathias Križan, Anna ... [~] |
-| b032 | 7. 10. 1800 [~] | Nicolaus | Griblje 1 | Michael Jurič [~] | Maria Horvat | Nicolaus Jakovčič, Dorothea Jakovčič |
-| b032 | 27. 11. 1800 | Joannes | Griblje 8 | Nicolaus Jakovčič | Ana Brinc | Joannes Feliak, Ana St... [~] |
+| b031 | 2. 9. 1800 | Anna | Griblje 18 | Thomas Pederz | Maria Boshek | Gregorius Pederz, Ana Pederz |
+| b031 | 11. 9. 1800 | Catharina | Griblje 6 | Michael Jakovchich | Anna Galovez | Joan Millek, Anna Simich |
+| b031 | 28. 9. 1800 | Michael | Griblje 28 | Mathias Dehlich | Catharina Malleshich [~] | Mathias Krishan, Anna ... [~] |
+| b032 | 7. 10. 1800 [~] | Nicolaus | Griblje 1 | Michael Juritsch | Maria Horvat | Nicolaus Jakovčič, Dorothea Jakovčič |
+| b032 | 27. 11. 1800 | Joannes | Griblje 8 | Nicolaus Jakovčič | Ana Brinc | Joannes Feliak, Ana Shimich [~] |
 
 **Opažanja dela 8 (01729):** 8 vpisov; v tej knjigi skupaj 69, v vseh knjigah 1139.
 
@@ -2116,21 +2116,21 @@ Opomba: branje stare kurzive je pogosto negotovo [~].
 
 | Slika | Datum | Otrok | Hiša | Oče | Mati | Botra / boter |
 |---|---|---|---|---|---|---|
-| b033 | 9. 1. 1801 | Dorothea | Griblje 36 | Joan Lukemič [~] | Anna Bah... [~] | Jure Šimec, Anna Pejbert [~] |
-| b034 | 22. 2. 1801 | Catharina | Griblje 42 | Marcus Pederz | Dorothea ... [~] | Mathias Križan, Margaretha Urh |
-| b034 | 28. 2. 1801 | Anna | Griblje 35 | Joan Straus | Barbara Pederz | Joan Pederz, Maria ... [~] |
-| b034 | 7. 3. 1801 | Maria | Griblje 19 | Nicolaus Valešič [~] | Catharina Križan | Marcus Pederz, Catharina Križan |
-| b034 | 23. 3. 1801 | Joannes | Griblje 14 | Joan Brinc | Anna Jur... [~] | Mathe Križan, Maria ... [~] |
-| b034 | 2. 4. 1801 | Barbara | Griblje 27 | Nicolaus Šimec | Maria Klepec | Stanislaus ... [~] |
-| b035 | 7. 5. 1801 | Dorothea | Griblje 6 | Joannes Urh | Maria Klepec | ... Filak [~], Catharina Pederz |
-| b035 | 21. 5. 1801 | Anna | Griblje 29 | Nicolaus Urh | Maria Pederz | Marcus Pederz, Maria ... [~] |
-| b035 | 31. 5. 1801 | Joannes | Griblje 10 | Joannes K... [~] | Catharina Klepec | Mathe Šimec, Catharina ... [~] |
-| b035 | 25. 6. 1801 | Catharina | Griblje 12 | Michael P... [~] | Maria ... [~] | Joan Millek, Anna Šimec |
-| b035 | 5. 7. 1801 | Michael | Griblje 23 | Georgius Križan | Catharina Bus... [~] | Nicolaus Brinc, Maria ... [~] |
-| b035 | 20. 7. 1801 | Peter | Griblje 12 | Johan Millek | Barbara ... [~] | [~] |
-| b036 | 1. 8. 1801 | Nicolaus | Griblje 21 | Nicolaus Feliak | Catharina Bahor | Peter Šimec, Ana Theresia ... [~] |
-| b036 | 2. 8. 1801 | Catharina | Griblje 37 | Stanislaus Per... [~] | Barbara Peteg [~] | Marko ... [~], Maria Pederz |
-| b036 | 15. 8. 1801 | Mathias | Griblje 9 | Mathias ... [~] | Ana Jakovčič | Joannes Urh, Ana Jakovčič |
+| b033 | 9. 1. 1801 | Dorothea | Griblje 36 | Joan Lukemitch | Anna Bahenitsch | Jure Simez, Anna Pederz |
+| b034 | 22. 2. 1801 | Catharina | Griblje 42 | Marcus Pederz | Dorothea Zhernich | Mathias Krishan, Margaretha Urich |
+| b034 | 28. 2. 1801 | Anna | Griblje 35 | Joan Straus | Barbara Pederz | Joan Pederz, Maria Krisan |
+| b034 | 7. 3. 1801 | Maria | Griblje 19 | Nicolaus Waleschich | Catharina Krisan | Marcus Pederz, Catharina Krisan |
+| b034 | 23. 3. 1801 | Joannes | Griblje 14 | Joan Brinz | Anna Juraseschich | Mathe Krisan, Maria Ruus |
+| b034 | 2. 4. 1801 | Barbara | Griblje 27 | Nicolaus Šimec | Maria Klepec | Stanislaus Kersnik [~] |
+| b035 | 7. 5. 1801 | Dorothea | Griblje 6 | Joannes Urh | Maria Klepec | Joanes Feliak, Catharina Pederz |
+| b035 | 21. 5. 1801 | Anna | Griblje 29 | Nicolaus Urh | Maria Pederz | Marcus Pederz, Maria Pederez |
+| b035 | 31. 5. 1801 | Joannes | Griblje 10 | Joanis Kraal [~] | Chatharina Klepez | Mathe Simetz, Catharina Hlebez |
+| b035 | 25. 6. 1801 | Catharina | Griblje 12 | Micael Pereg | Maria Vranovich | Joan Millek, Anne Simetz |
+| b035 | 5. 7. 1801 | Michael | Griblje 23 | Georgius Krisan | Catharina Busalia | Nicolaus Brinz, Maria Urih |
+| b035 | 20. 7. 1801 | Peter | Griblje 12 | Johan Milek | Barbara ... [~] | Michael Poseg, Anna ... [~] |
+| b036 | 1. 8. 1801 | Nicolaus | Griblje 21 | Nicolaus Feliak | Catharina Bahor | Peter Simez, Ana Theresia Bahor |
+| b036 | 2. 8. 1801 | Catharina | Griblje 37 | Stanislaus Pederz | Barbar Peteg | Marko Ruus, Maria Pederz |
+| b036 | 15. 8. 1801 | Mathias | Griblje 9 | Mathias Filjak [~] | Ana Jakovchich | Joanes Urih, Ane Jakovchich |
 
 **Opažanja dela 9 (01729):** 15 vpisov; v tej knjigi skupaj 84, v vseh knjigah 1154.
 

@@ -1448,3 +1448,8 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 - Preverjenih 8 slik (1799–1800); popravki v p268 in izpeljanih datotekah. Kontrolni seznam: 748 → 738 vpisov.
 - Večji popravki: b021 hiša Georgius-a Griblje 25→21, mati Mare Bosheg (prej Post...); b023 oče Peter-ja Michael Bosheg (prej Post...), mati Mare Priyanovich; b026 oče Mathias-a je Mathias Brinz (prej Grinc), mati Catharina Bosheg (prej Pas...); b027 pri Mathias-u mati Dorothea Bushovez.
 - Dvojčka h.29 (b027): botra potrjena Nicolaus Jasovchich, Maria Vasej [~].
+
+## Nadaljevanje 249: Preverba negotovih branj 01729, slike b030–b036 (P593)
+
+- Preverjenih 7 slik (1800–1801; b029 brez gribljskih vpisov, b032 potrjen datum 7. 10.); popravki v p268 in izpeljanih datotekah. Kontrolni seznam: 738 → 727.
+- Večji popravki: b030 hiša Maria-e Griblje 29→9; b031 mati Anna-e (h.18) je Maria Boshek (prej Post...), oče Catharina-e Michael Jakovchich (prej Jastkovič), oče Michael-a Mathias Dehlich (prej Pehlić); b034 mati Catharina-e Dorothea Zhernich, mati Maria-e Nicolaus Waleschich; b036 oče Catharina-e Stanislaus Pederz (prej Per...).
