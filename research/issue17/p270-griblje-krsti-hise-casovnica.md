@@ -65,7 +65,7 @@ Skupaj 1586 vpisov; 81 različnih hišnih številk (1–88, ne vse so zasedene);
 | 28. 5. 1830 | Anna | Georgius Cvitkovič | Katharina Rosmann | 01730 / b013 |
 | 29. 8. 1842 | Mathias | Johann Klebec | **Anna Pedirz** | 01730 / b091 |
 | 2. 7. 1844 | Johann | Johann Klepec | **Anna Pedirz** | 01730 / b104 |
-| 15. 5. 1847 | Anton | Johann [~] | Anna [~] | 01730 / b134 |
+| 15. 5. 1847 | Anton | Johann [~] | Anna Pedirz | 01730 / b134 |
 | 9. 3. 1848 | Katharina | Mathias [~] | Katharina [~] | 01731 / b004 |
 | 14. 4. 1849 | Anna | Anton Jakoščič | Katharina Jakoščič | 01731 / b009 |
 | 28. 9. 1849 | Barbara | Martin [~] | Katharina [~] | 01731 / b014 |
@@ -122,7 +122,7 @@ Skupaj 1586 vpisov; 81 različnih hišnih številk (1–88, ne vse so zasedene);
 | 17. 2. 1815 | Barbara | Matheus Hudič | Dora Klepec | 01729 / b127 |
 | 16. 11. 1820 | Georgius | Martin Novak | Anna Stubler | 01729 / b160 |
 | 9. 3. 1834 | Maria | — | Hellena [~] | 01730 / b029 |
-| 21. 4. 1847 | Georg (pripis: †14. 8. 1925) | Georg [~] | Katharina Puja [~] | 01730 / b134 |
+| 21. 4. 1847 | Georg (pripis: †14. 8. 1925) | Georg [~] | Katharina Puja | 01730 / b134 |
 | 7. 7. 1847 | Anna | Mathias [~] | Katharina [~] | 01730 / b135 |
 | 10. 3. 1850 | Joseph | Georg [~] | Katharina Puja | 01731 / b018 |
 | 26. 7. 1853 | Jakob | Georg [~] | Katharina Puja | 01731 / b041 |
@@ -571,7 +571,7 @@ Skupaj 1586 vpisov; 81 različnih hišnih številk (1–88, ne vse so zasedene);
 | 3. 10. 1838 | Michael | Mathias Šimic | Anna Jakoščič | 01730 / b060 |
 | 22. 2. 1841 | Dorothea | Mathias Jakoščič | Barbara Šimic | 01730 / b078 |
 | 28. 3. 1842 | Georg | Mathias Šimic | Anna Jakoščič | 01730 / b088 |
-| 7. 11. 1846 | Anna | Mathias **Šimic** | Anna [~] | 01730 / b127 |
+| 7. 11. 1846 | Anna | Mathias **Šimic** | Anna Jaklevič | 01730 / b127 |
 | 1. 5. 1851 | Joseph | Mathias [~] | Maria Novak | 01731 / b029 |
 | 30. 8. 1853 | Rosalia (nezakonska) | — (nezakonski) | Anna [~] | 01731 / b042 |
 | 24. 2. 1854 | Maria | Johann [~] | Katharina [~] | 01731 / b045 |
@@ -1678,7 +1678,7 @@ Skupaj 1586 vpisov; 81 različnih hišnih številk (1–88, ne vse so zasedene);
 | 14. 11. 1836 | Nicolaus in Bartholoma (dvojčka) | Nicolaus Filak | Catharina Milch | 01730 / b046 |
 | 25. 1. 1841 | Paulus | Nicolaus Filak | Catharina Milch | 01730 / b078 |
 | 8. 8. 1844 | Nicolaus | Nicolaus Filak | Catharina Milch | 01730 / b105 |
-| 25. 1. 1847 | Mathias | Anton Pštirč [~] | Maria Filak | 01730 / b131 |
+| 25. 1. 1847 | Mathias | Anton Pštirč | Maria Filak | 01730 / b131 |
 | 28. 2. 1885 | Marija | Nikolaus Požek | Barbara, roj. Filak | 04104 / b188 |
 
 ## Griblje 62 — 20 krstov

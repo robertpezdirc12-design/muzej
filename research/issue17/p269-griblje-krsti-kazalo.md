@@ -128,12 +128,12 @@ Izpeljano programsko iz imenskega prepisa `p268-griblje-krsti-1to1.md` (skripta 
 
 | Priimek (kot zapisan) | Omemb |
 |---|---:|
-| Jakoščič | 312 |
+| Jakoščič | 313 |
 | Križan | 266 |
 | Klobučar | 241 |
 | Pezdirec | 197 |
 | Brinc | 195 |
-| Pedirz | 186 |
+| Pedirz | 187 |
 | Filak | 181 |
 | Šimec | 170 |
 | Pezdirc | 130 |
@@ -161,7 +161,7 @@ Izpeljano programsko iz imenskega prepisa `p268-griblje-krsti-1to1.md` (skripta 
 | Oblika | 01729 | 01730 | 01731 | 04104 | Skupaj |
 |---|---:|---:|---:|---:|---:|
 | Pezdirec | 0 | 0 | 92 | 105 | 197 |
-| Pedirz | 0 | 121 | 65 | 0 | 186 |
+| Pedirz | 0 | 122 | 65 | 0 | 187 |
 | Pezdirc | 130 | 0 | 0 | 0 | 130 |
 | Pesdirz | 77 | 31 | 0 | 0 | 108 |
 | Pederz | 47 | 0 | 0 | 0 | 47 |
@@ -185,7 +185,7 @@ Izpeljano programsko iz imenskega prepisa `p268-griblje-krsti-1to1.md` (skripta 
 | Padrica | 0 | 0 | 1 | 0 | 1 |
 | Pedice | 0 | 0 | 1 | 0 | 1 |
 | Perdič | 0 | 0 | 0 | 1 | 1 |
-| **Skupaj** | **298** | **188** | **194** | **127** | **807** |
+| **Skupaj** | **298** | **189** | **194** | **127** | **808** |
 
 ## Opombe
 

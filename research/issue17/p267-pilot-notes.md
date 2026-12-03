@@ -1695,3 +1695,9 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 - Preverjene slike 1845–1846 (del 19, težka kurziva novega pisarja; preverjena tudi leva stran b124); popravki v p268 in izpeljanih datotekah.
 - Popravki: b117 starša Antona (h. 7) Johann **Tošer** in Helena **Strauss** (ista hiša 7 kot 1837/1840); b121 boter Ana-e (h. 68) Mathias Pedirz potrjen; b123 starša Ana-e (h. 5) Johann Strucelj in Katharina Agnič potrjena; b124 otrok pri h. 43 je **Josepha**, oče Hijeronimus von Thianich (leva stran: 31. 8. 1846, Griblje 43).
 - Negotovo ostaja: več botrov in posamezna imena v delu 19 (b118–b123) — kurziva je zelo težka; označeno za poznejšo detajlno preverbo.
+
+## Nadaljevanje 291: Preverba negotovih branj 01730, slike b125–b136 (P635)
+
+- Preverjene slike 1846–1847 (dela 20–22, težka kurziva); popravki v p268 in izpeljanih datotekah.
+- Popravki: b127 mati Ana-e (h. 19) Anna **Jaklevič**; b131 oče Mathias-a (h. 61) Anton Pštirč potrjen; b134 mati Georg-a (h. 4) Katharina Puja potrjena, botra Joseph Švab in Katharina Novak; pri Antonu (h. 2) mati Anna Pedirz, botra Mathias Šunič in Maria Jakoščič.
+- Negotovo ostaja: večina posameznih botrov/staršev v delih 20–22 — zelo težka kurziva; za poznejšo detajlno preverbo.
