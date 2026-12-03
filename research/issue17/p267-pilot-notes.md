@@ -1400,3 +1400,7 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 ## Nadaljevanje 239: Krsti 01729 del 31 (b169–b176) — P583
 
 - 23 vpisov (maj 1822–okt 1823); dvojčka h.71 (19. 7. 1822). Knjiga 01729: 436, skupaj **1506**.
+
+## Nadaljevanje 240: Krsti 01729 del 32 (b177–b184) — P584
+
+- 20 vpisov (nov 1823–feb 1825). Knjiga 01729: 456, skupaj **1526**.
