@@ -6,12 +6,12 @@ Pregled je izpeljan iz registra `p269-griblje-krsti-register.csv` (prepis p268, 
 
 | Knjiga | Vpisov | Vpisov z vsaj enim [~] | [~] pri očetu | [~] pri materi | [~] pri botrih | [~] pri otroku/datumu |
 |---|---:|---:|---:|---:|---:|---:|
-| 01729 | 516 | 177 | 47 | 73 | 107 | 8 |
+| 01729 | 516 | 167 | 44 | 68 | 102 | 8 |
 | 01730 | 352 | 219 | 92 | 110 | 156 | 5 |
 | 01731 | 425 | 336 | 189 | 207 | 256 | 3 |
 | 04104 | 293 | 78 | 34 | 28 | 36 | 0 |
 
-Kontrolni seznam (očetov ali materin priimek negotov/manjka): **623 vpisov**. Pri preverbi ima prednost očetov priimek, ker nosi družinsko pripadnost otroka v poznejših virih.
+Kontrolni seznam (očetov ali materin priimek negotov/manjka): **616 vpisov**. Pri preverbi ima prednost očetov priimek, ker nosi družinsko pripadnost otroka v poznejših virih.
 
 ## Kontrolni seznam
 
@@ -79,13 +79,6 @@ Kontrolni seznam (očetov ali materin priimek negotov/manjka): **623 vpisov**. P
 | 01729 / b108 | 27. 1. 1812 | Marcus | 22 | ... Brinc | Dorothea Jurajevčič | očetov priimek |
 | 01729 / b109 | 23. 2. 1812 | Marcus | 10 | ... Filak | Anna Kambič | očetov priimek |
 | 01729 / b109 | 27. 2. 1812 | Catharina | 18 | ... Millek | Maria Šimec | očetov priimek |
-| 01729 / b125 | 9. 10. 1814 | Antonius | 59 | Blasius ... [~] | Maria ... [~] | očetov priimek, materin priimek |
-| 01729 / b126 | 25. 10. 1814 | Maria | 22 | Marcus Brinc | Dora ... [~] | materin priimek |
-| 01729 / b127 | 17. 2. 1815 | Barbara | 4 | Matheus ... [~] | Dora Klepec | očetov priimek |
-| 01729 / b130 | 29. 10. 1815 | Nicolaus | 22 | Georgius Križan | Catharina ... [~] | materin priimek |
-| 01729 / b130 | 5. 12. 1815 | Anna | 45 | Joannes Brinc | Maria ... [~] | materin priimek |
-| 01729 / b132 | 12. 6. 1816 | Maria | 54 | Nicolaus ... [~] | Maria Brinc | očetov priimek |
-| 01729 / b132 | 7. 7. 1816 | Anna | 28 | Georgius Šimec | Margaretha ... [~] | materin priimek |
 | 01729 / b135 | 31. 10. 1816 | Petrus | 9 | Joannes ... [~] | Dorothea ... [~] | očetov priimek, materin priimek |
 | 01729 / b136 | 7. 12. 1816 | Joannes | 39 | Petrus Pezdirc | Anna ... [~] | materin priimek |
 | 01729 / b137 | 20. 1. 1817 | Mathias | 10 | Michael Kur... [~] | Barbara Jankovitsch | očetov priimek |

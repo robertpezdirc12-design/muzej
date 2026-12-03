@@ -119,7 +119,7 @@ Skupaj 1586 vpisov; 81 različnih hišnih številk (1–88, ne vse so zasedene);
 | 21. 1. 1803 | Maria | Mathias Jakovčič | Dorothea Dukovec | 01729 / b045 |
 | 9. 4. 1806 | Georgius | Joannes Lukinitsch | Anna Bahoritsch | 01729 / b069 |
 | 17. 5. 1809 | Catharina | Joannes Lukenitsch | Anna Bauritsch | 01729 / b090 |
-| 17. 2. 1815 | Barbara | Matheus ... [~] | Dora Klepec | 01729 / b127 |
+| 17. 2. 1815 | Barbara | Matheus Hudič | Dora Klepec | 01729 / b127 |
 | 16. 11. 1820 | Georgius | Martin Novak | Anna Stubler | 01729 / b160 |
 | 9. 3. 1834 | Maria | — | Hellena [~] | 01730 / b029 |
 | 21. 4. 1847 | Georg (pripis: †14. 8. 1925) | Georg [~] | Katharina Puja [~] | 01730 / b134 |
@@ -667,8 +667,8 @@ Skupaj 1586 vpisov; 81 različnih hišnih številk (1–88, ne vse so zasedene);
 | 16. 8. 1810 | Mathias | Nicolaus Brinc | Catharina Križan | 01729 / b098 |
 | 15. 10. 1810 | Catharina | Martinus Brinc | Dorothea Jurajevčič | 01729 / b099 |
 | 27. 1. 1812 | Marcus | ... Brinc | Dorothea Jurajevčič | 01729 / b108 |
-| 25. 10. 1814 | Maria | Marcus Brinc | Dora ... [~] | 01729 / b126 |
-| 29. 10. 1815 | Nicolaus | Georgius Križan | Catharina ... [~] | 01729 / b130 |
+| 25. 10. 1814 | Maria | Marcus Brinc | Dora Cvitkovič | 01729 / b126 |
+| 29. 10. 1815 | Nicolaus | Georgius Križan | Catharina Jaklič | 01729 / b130 |
 | 14. 6. 1818 | Petrus | Joannes Millek | Anna Malešič | 01729 / b144 |
 | 17. 6. 1829 | (brez imena — mrtvorojen [~]) | — | — | 01730 / b005 |
 | 7. 9. 1834 | Johann | Johann Milič | Anna Šinic [~] | 01730 / b031 |
@@ -864,7 +864,7 @@ Skupaj 1586 vpisov; 81 različnih hišnih številk (1–88, ne vse so zasedene);
 | 30. 5. 1804 | Catharina | Nicolaus Šimec | Maria Klepec | 01729 / b055 |
 | 26. 10. 1807 | Matheus | Georgius Križan | Dorothea Križan | 01729 / b076 |
 | 30. 3. 1811 | Catharina | Nicolaus Urik | Maria Pezdirc | 01729 / b103 |
-| 7. 7. 1816 | Anna | Georgius Šimec | Margaretha ... [~] | 01729 / b132 |
+| 7. 7. 1816 | Anna | Georgius Šimec | Margaretha Marentič | 01729 / b132 |
 | 28. 6. 1817 | Anna | Marcus Križan | Catharina Brinc | 01729 / b139 |
 | 14. 10. 1826 | Georg | Georg Brinc | Maria Pesdirz | 01729 / b195 |
 | 14. 3. 1831 | (krst v sili) | Georg Brinc | **Maria Pesdirz** | 01730 / b016 |
@@ -1329,7 +1329,7 @@ Skupaj 1586 vpisov; 81 različnih hišnih številk (1–88, ne vse so zasedene);
 
 | Datum | Otrok | Oče | Mati | Knjiga / slika |
 |---|---|---|---|---|
-| 5. 12. 1815 | Anna | Joannes Brinc | Maria ... [~] | 01729 / b130 |
+| 5. 12. 1815 | Anna | Joannes Brinc | Maria Straus | 01729 / b130 |
 | 5. 6. 1817 | Petrus | Joannes Šimec | Anna Pesdirz | 01729 / b138 |
 | 24. 9. 1817 | Georgius | Georgius Strauss | Anna Dragoš | 01729 / b140 |
 | 26. 11. 1819 | Catharina | Georgius Strauss | Anna Dragoš | 01729 / b153 |
@@ -1549,7 +1549,7 @@ Skupaj 1586 vpisov; 81 različnih hišnih številk (1–88, ne vse so zasedene);
 | 25. 7. 1806 | Georgius | Nicolaus Malešič | Catharina Križan | 01729 / b070 |
 | 15. 10. 1809 | Anna | Nicolaus Malešič | Maria Filak | 01729 / b093 |
 | 28. 12. 1810 | Mathias | Martinus ... [~] | Maria Ott | 01729 / b101 |
-| 12. 6. 1816 | Maria | Nicolaus ... [~] | Maria Brinc | 01729 / b132 |
+| 12. 6. 1816 | Maria | Nicolaus Leparec | Maria Brinc | 01729 / b132 |
 | 29. 2. 1820 | Catharina | Nicolaus Lopanz [~] | Maria Brinc | 01729 / b155 |
 | 17. 8. 1823 | Dorothea | Nicolaus Loparz | Maria Brinc | 01729 / b175 |
 | 18. 9. 1826 | Bara | Miko Loparz | Maria Brinc | 01729 / b195 |
@@ -1637,7 +1637,7 @@ Skupaj 1586 vpisov; 81 različnih hišnih številk (1–88, ne vse so zasedene);
 | 27. 4. 1811 | Maria | Marcus Šimec | Anna Filak | 01729 / b104 |
 | 16. 11. 1812 | Maria | Matheus Pezdirc | Dorothea Dragoš | 01729 / b114 |
 | 6. 11. 1813 | Catharina | Marcus Šimec | Anna Filak | 01729 / b120 |
-| 9. 10. 1814 | Antonius | Blasius ... [~] | Maria ... [~] | 01729 / b125 |
+| 9. 10. 1814 | Antonius | Blasius Rezar | Maria Požek | 01729 / b125 |
 | 7. 5. 1819 | Franciscus | Franz Pichler | Hellena Janklin | 01729 / b151 |
 | 22. 12. 1827 | Agnes | Mathias Standler [~] | Theresia Pesher | 01729 / b201 |
 | 2. 3. 1883 | Anna | Nikolaus Šimec | Katharina, roj. Jakoščič | 04104 / b163 |

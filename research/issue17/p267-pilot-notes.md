@@ -1522,3 +1522,9 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 - Preverjenih 8 slik (1813–1814; konec dela 24 in začetek dela 25); popravki v p268 in izpeljanih datotekah. Kontrolni seznam: 632 → 623 vpisov.
 - Večji popravki: b117 mati Hellena-e Lucia Rusec; Catharina (h. 58) — mati Catharina Urik, botra Marcus Rus in Dora Urik. b118: Barbara (h. 2) — oče Georgius Cvitkovič, mati Maria Šunič, boter Matheus Jurajevčič; botra Nicolaus-a (h. 44) Maria Rus. b119 mati Mathias-a Dorothea Urik. b120 botra Catharina-e (brez hiše) Maria Urik. b121: Nicolaus (h. 46) — oče Marcus Lukinič, boter Nicolaus Šunič; mati Maria-e (h. 3) Anna Tašič. b122: Georgius (h. 1) — oče Matheus Šunič, mati Dora Gerdešič; »Maria Rus...« pri dveh vpisih potrjena kot Maria Rus; oče Georgius-a (h. 48) Georgius Straus. b123 boter Petrus-a (h. 47) Marcus Rus. b124: mati Maria-e (h. 20) Barbara Steier (prej »Dora Steier«).
 - Negotovo ostaja: Antonius h. 59 in Maria h. 22 (b125, naslednja serija), oče/mati več vpisov ob robovih na b121–b124 brez [~]-oznake v obliki »...«.
+
+## Nadaljevanje 261: Preverba negotovih branj 01729, slike b125–b132 (P605)
+
+- Preverjenih 8 slik (1814–1816; konec dela 25 in večina dela 26); popravki v p268 in izpeljanih datotekah. Kontrolni seznam: 623 → 614 vpisov.
+- Večji popravki: b125 Antonius (h. 59) — oče Blasius Rezar, mati Maria Požek, botra Joannes in Maria Hočevar (prej vse »...«); boter Catharina-e (h. 49) Marcus Rus. b126: mati Maria-e (h. 22) Dora Cvitkovič, boter Michael Požek. b127 oče Barbara-e (h. 4) Matheus Hudič. b128 boter Maria-e (h. 63) Matheus Dehlič. b130: mati Nicolaus-a (h. 22) Catharina Jaklič; mati Ana-e (h. 45) Maria Straus. b131: botra Ana-e (h. 48) Petrus Urik in Maria Rus. b132: oče Maria-e (h. 54) Nicolaus Leparec (zapis »Loparz«); mati Ana-e (h. 28) Margaretha Marentič.
+- Negotovo ostaja: Petrus h. 9 in Joannes h. 39 (b135–b136, naslednja serija).
