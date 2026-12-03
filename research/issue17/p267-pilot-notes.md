@@ -673,3 +673,9 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 - ★ ★ Interna poroka Prilozje × Prilozje: 1845, 1868 (28×32), 1870 (35×32); vzajemni poroki 15. 2. 1865 (Prilozje 29 × Krasinec 24 v obe smeri).
 - ★ Priimek **Pezdirc** v viru: prica Jure Pezdirc (1868) in Anna Pezdirc, mati zenina Mika Nemanica (1870) — samo prepis, brez istovetenja z druzino uporabnika.
 - Popravka grobih branj: Prilozje 25 (1858) je nevestina hisa (Katharina Klepec); hisna 1835 je 35, ne 25.
+
+## Nadaljevanje 66: Gradac 1 RAZRESEN + Krasinec 1:1 (3. 12. 2026) — P408/P409
+
+- ★ ★ ★ **Gradac hisa 1 = GRAD GRADAC** ('Schloss Gradac No. 1'): zenini so menjajoce se grascinsko osebje — Tischlermeister, kovac, zidar Valentin Miotti iz Conegliana (Italija), Schlossergeselle iz Lemberga, obrtniki s Ceske/Koroske — zato 38+ porok brez ponavljanja priimkov. Dokument: `p267-gradac1-1to1.md`.
+- **Krasinec 1:1** (s63–s97): priimki Klepec, Starasinic, Kambic, Brodaric; priimek **Pezdirc** kot zenin v Krasincu 1857 (Georg, h. 2) in 1864 (Miha, h. 3) ter nevesta Barbara iz Gribeljske 19 — samo prepisi. Dokument: `p267-krasinec-1to1.md`, popravki v facts.
+- Genealoska previdnost: nic od navedenega samo po sebi ne dokazuje sorodstva s kaksno danasnjo druzino; gre za prepise matrik.
