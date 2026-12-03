@@ -926,3 +926,8 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 ## Nadaljevanje 121: Krsti 01731 del 8 (b031–b034) — P465
 
 - 10 vpisov (sep 1851–mar 1852); knjiga 01731: 121, skupaj **473**.
+
+## Nadaljevanje 122: Krsti 01731 del 9 (b035–b038) — P466
+
+- 16 vpisov (maj 1852–feb 1853); knjiga 01731: 137, skupaj **489**.
+- Prenos 01729: dva spodletela poskusa 1–48; poslan manjši test 1–12.

@@ -712,3 +712,26 @@ Slika b001 je platnica, b002 naslovni list (»Podzemelj R 1848–1870«). Nova k
 | b034 | 16. 3. 1852 | Anna | Griblje 20 | **Markus Pedirz** | Anna [~] | Nikolaus Milch, Katharina Klobučar |
 
 **Opažanja dela 8 (01731):** 10 vpisov; v tej knjigi skupaj 121, v obeh knjigah 473.
+
+## Knjiga 01731, del 9: slike b035–b038 (maj 1852 – februar 1853)
+
+| Slika | Datum | Otrok | Hiša | Oče | Mati | Botra / boter |
+|---|---|---|---|---|---|---|
+| b035 | 19. 5. 1852 | Peter | Griblje 1 | Georg [~] | Katharina [~] | Anton Jakoščič, Katharina Jakoščič |
+| b035 | 6. 6. 1852 | Peter | Griblje 21 | Johann [~] | Barbara [~] | Mathias Milch, Maria [~] |
+| b035 | 25. 6. 1852 | Katharina | Griblje 9 | Jakob Klobučar | [~] | Joseph Kovač, Eva [~] |
+| b035 | 29. 7. 1852 | Anna | Griblje 26 | Johann [~] | Maria [~] | Anton Weiß, Katharina [~] |
+| b035 | 1. 8. 1852 | Anna | Griblje 28 | Georg [~] | Maria [~] | Nikolaus Milch, Eva Milch |
+| b036 | 15. 8. 1852 | Anna | Griblje 24 | Jakob [~] | Maria [~] | Jakob Klobučar, Anna [~] |
+| b036 | 16. 9. 1852 | Maria | Griblje 25 | Michael [~] | Maria [~] | Mathias Milch, Anna [~] |
+| b036 | 21. 10. 1852 | Johann | Griblje 9 | Johann [~] | Katharina [~] | Georg [~], Barbara [~] |
+| b036 | 24. 10. 1852 | Barbara | Griblje 40 | Hieronymus von Thianich | Anna [~] | Jakob [~], Katharina [~] |
+| b037 | 28. 10. 1852 | Maria | Griblje 41 | Johann [~] | Anna [~] | Johann [~], Maria [~] |
+| b037 | 22. 11. 1852 | Katharina | Griblje 10 | Markus [~] | Anna [~] | Johann Paul, Katharina [~] |
+| b037 | 5. 1. 1853 | Markus | Griblje 68 | Markus [~] | Maria [~] | Johann [~], Maria [~] |
+| b038 | 7. 1. 1853 | Nikolaus | Griblje 15 | Nikolaus Milch | Maria [~] | Johann [~], Maria [~] |
+| b038 | 25. 1. 1853 | Katharina | Griblje 31 | Anton Weiß | Maria Filak | Mathias [~], Maria [~] |
+| b038 | 5. 2. 1853 | Anna | Griblje 42 | **Georg Pedirz** | Katharina [~] | **Markus Pedirz**, **Maria Pedirz** |
+| b038 | 19. 2. 1853 | Mathias | Griblje 30 | **Markus Pedirz** | Anna [~] | **Georg Pedirz**, Katharina [~] |
+
+**Opažanja dela 9 (01731):** 16 vpisov; v tej knjigi skupaj 137, v obeh knjigah 489.
