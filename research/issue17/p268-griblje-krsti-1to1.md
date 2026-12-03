@@ -1074,3 +1074,17 @@ Slika b001 je platnica, b002 naslovni list (»Podzemelj R 1848–1870«). Nova k
 | b126 | 16. 12. 1864 | Nicolaus | Griblje 24 | Peter Brinc | Anna Štraus | Josip [~], Anna Peček |
 
 **Opažanja dela 31 (01731):** 8 vpisov; v tej knjigi skupaj 322, v obeh knjigah 674. Dvojčka (?) Mathias in Barbara, h. 21, 10. 8. 1864.
+
+## Knjiga 01731, del 32: slike b127–b130 (januar 1865 – julij 1865)
+
+| Slika | Datum | Otrok | Hiša | Oče | Mati | Botra / boter |
+|---|---|---|---|---|---|---|
+| b127 | 13. 1. 1865 | Mathias | Griblje 32 | Mathias [~] | Maria Dehlić | Michael [~], Maria Stabler |
+| b127 | 13. 1. 1865 | Anna | Griblje 37 | Michael [~] | Anna Filak | Mathias [~], Maria Dehlić |
+| b127 | 12. 2. 1865 | Anna | Griblje 26 | Johann Brinc | Maria Simić | Mathias Stabler, **Anna Pezdirec** |
+| b127 | 3. 3. 1865 | Mathias | Griblje 14 | **Michael Pezdirec** | Anna Brinc | Mathias Jakoščič, Maria Peček |
+| b128 | 26. 3. 1865 | Anna | Griblje 53 | **Joanes Pezdirec** | Anna [~] | **Jure Pezdirec**, Maria Klobučar |
+| b128 | 27. 3. 1865 | Nicolaus | Griblje 18 | Georg Simić | Theresia Klepec | Mathias Žunič, Maria Peček |
+| b130 | 28. 6. 1865 | Margareta | Griblje 7 | Andreas Totter | Margaretha Krucelj | Josip [~], [~] |
+
+**Opažanja dela 32 (01731):** 7 vpisov; v tej knjigi skupaj 329, v obeh knjigah 681. Slika b129 brez gribljskega vpisa. Hiša 53: zdaj oče Joanes Pezdirec (pred tem Josip/Johann Perdirec–Padirec); hiša 14: tretji otrok Michaela Pezdirca in Anne Brinc.
