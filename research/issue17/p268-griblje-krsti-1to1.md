@@ -1835,3 +1835,16 @@ Opomba: na b161 se leto 1882 zaključi (št. 104–106, »Incipit Annus Domini 1
 | b164 | 21. 3. 1883 | Peter | Griblje 57 | Peter Perdirec | Maria Županič | Jure Brodarič, Maria Kucelj [~] |
 
 **Opažanja dela 40 (04104):** 8 vpisov (med njimi dvojčka h.68); v tej knjigi skupaj 235, v vseh knjigah 1012.
+
+## Knjiga 04104, del 41: slike b165–b168 (april–julij 1883)
+
+| Slika | Datum | Otrok | Hiša | Oče | Mati | Botra / boter |
+|---|---|---|---|---|---|---|
+| b165 | 11. 4. 1883 | Maria | Griblje 73 | Miko Županič | Catharina Perdirec | Janez Županič, Katharina Cajner [~] |
+| b166 | 6./7. 5. 1883 | Georg | Griblje 77 | Georg Požek | Katharina, roj. Križan | Georg Šimec, Barbara Kure |
+| b167 | 13. 6. 1883 | Anton | Griblje 55 | Nikolaus Šimec | Maria Perdirec | Marko Straus, Katarina Kuhar |
+| b167 | 7. 7. 1883 | Barbara | Griblje 19 | Johann Križe [~] | Maria Šodec | Anton Kure, Anna Hlebec |
+| b168 | 13./16. 7. 1883 | Mathias | Griblje 24 | Mathias Brinc | Barbara, roj. Jakoščič | Mathias Milek, Maria Milek |
+| b168 | 21. 7. 1883 | Maria | Griblje 70 | Martin Papič | Maria Totar | Jakob Totar, Katharina Požek |
+
+**Opažanja dela 41 (04104):** 6 vpisov; v tej knjigi skupaj 241, v vseh knjigah 1018.
