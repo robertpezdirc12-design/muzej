@@ -1260,3 +1260,7 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 ## Nadaljevanje 204: Krsti 04104 del 45 (b181–b184) — P548
 
 - 9 vpisov (avg–nov 1884); en v sili krščen brez imena (b184, h.78). Knjiga 04104: 266, skupaj **1043**.
+
+## Nadaljevanje 205: Krsti 04104 del 46 (b185–b188) — P549
+
+- 9 vpisov (dec 1884–mar 1885); dvojčka h.31, prehod v 1885 na b186. Knjiga 04104: 275, skupaj **1052**.
