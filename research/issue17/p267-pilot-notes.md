@@ -679,3 +679,10 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 - ★ ★ ★ **Gradac hisa 1 = GRAD GRADAC** ('Schloss Gradac No. 1'): zenini so menjajoce se grascinsko osebje — Tischlermeister, kovac, zidar Valentin Miotti iz Conegliana (Italija), Schlossergeselle iz Lemberga, obrtniki s Ceske/Koroske — zato 38+ porok brez ponavljanja priimkov. Dokument: `p267-gradac1-1to1.md`.
 - **Krasinec 1:1** (s63–s97): priimki Klepec, Starasinic, Kambic, Brodaric; priimek **Pezdirc** kot zenin v Krasincu 1857 (Georg, h. 2) in 1864 (Miha, h. 3) ter nevesta Barbara iz Gribeljske 19 — samo prepisi. Dokument: `p267-krasinec-1to1.md`, popravki v facts.
 - Genealoska previdnost: nic od navedenega samo po sebi ne dokazuje sorodstva s kaksno danasnjo druzino; gre za prepise matrik.
+
+## Nadaljevanje 67: Krasinec 1:1 DOKONČAN (3. 12. 2026) — P410
+
+- Prebranih vseh 42 indeksnih trakov `kr/k{n}.jpg` (skeni s02–s22, s64–s145 z groom/nevesta Krasinec): dokument `p267-krasinec-1to1.md` zdaj pokriva Krasinec imensko skozi celo knjigo 1828–1873.
+- Prevladujejo Starašinič, Klepec, Kambič, Jurajščič; stevilne poroke znotraj Krasinca (tudi enak priimek obeh, npr. 1868 Starašinič×Starašinič dvakrat isti dan) in Krasinec × Priložje (1835, 1836, 1870, 1872).
+- Priimek viru zapisan Pesdirz/Pezdirz: 1829 Georg h.2 × Anna Pesdirz (Boršt 13); 1870 Peter h.2 (urar) × Maria Mihelič; 1872 nevesti Maria h.3 in Katharina h.2; 1873 vdovec Peter h.28 — samo prepisi, brez rodoslovnih sklepov.
+- Popravki v facts: s02, s05, s127, s139, s145 (oznaka 1:1 P410).
