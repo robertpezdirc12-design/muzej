@@ -2476,16 +2476,16 @@ Opomba: branje je pogosto negotovo [~]; oblika vasi zdaj večinoma »Grüble«. 
 | b116 | 2. 3. 1813 | Anna | Griblje 26 | Joannes Brinc | Maria Straus | Nicolaus Križan, Maria Križan |
 | b116 | 17. 3. 1813 | Maria | Griblje 34 | Jakobus Stipanič | Anna Kambiž | Marcus Rus, Anna Pezdirc |
 | b116 | 22. 3. 1813 | Anna | Griblje 57 | Joannes Malešič | Catharina Jakovčič | Matheus Križan, Anna Straus |
-| b117 | 24. 3. 1813 | Hellena | Griblje 29 | Thomas Oswald | Lucia ... [~] | Matheus Filak, Maria Urik |
+| b117 | 24. 3. 1813 | Hellena | Griblje 29 | Thomas Oswald | Lucia Rusec | Matheus Filak, Maria Urik |
 | b117 | 11. 4. 1813 | Catharina | Griblje 6 | Matheus Jakovčič | Dora Dragoš | Stanislaus Millek, Anna Šimec |
-| b117 | 14. 4. 1813 | Catharina | Griblje 58 | Georgius Klobučar | Catharina ... [~] | Marcus ... [~], Dora ... [~] |
+| b117 | 14. 4. 1813 | Catharina | Griblje 58 | Georgius Klobučar | Catharina Urik | Marcus Rus, Dora Urik |
 | b117 | 9. 5. 1813 | Anna | Griblje 31 | Georgius Križan | Dorothea Križan | Nicolaus Šimec, Dorothea Pezdirc |
 | b117 | 11. 5. 1813 | Michael | Griblje 17 | Michael Požek | Maria Pezdirc | Stanislaus Millek, Maria Millek |
-| b118 | 30. 5. 1813 | Barbara | Griblje 2 | Georgius ... [~] | Maria ... [~] | Matheus ... [~], Maria Tomas |
-| b118 | 19. 7. 1813 | Nicolaus | Griblje 44 | Matheus Filak | Anna Jakovčič | Joannes Pezdirc, Maria ... [~] |
-| b119 | 7. 9. 1813 | Mathias | Griblje 30 | Matheus Križan | Dorothea ... [~] | Marcus Pezdirc, Maria Pezdirc |
+| b118 | 30. 5. 1813 | Barbara | Griblje 2 | Georgius Cvitkovič | Maria Šunič | Matheus Jurajevčič, Maria Tomas |
+| b118 | 19. 7. 1813 | Nicolaus | Griblje 44 | Matheus Filak | Anna Jakovčič | Joannes Pezdirc, Maria Rus |
+| b119 | 7. 9. 1813 | Mathias | Griblje 30 | Matheus Križan | Dorothea Urik | Marcus Pezdirc, Maria Pezdirc |
 | b120 | 6. 11. 1813 | Catharina | Griblje 59 | Marcus Šimec | Anna Filak | Marcus Klobučar, Dora Pezdirc |
-| b120 | 10. 11. 1813 | Catharina | Griblje – | Nicolaus Požek | Catharina Šimec | Stanislaus Millek, Maria ... [~] |
+| b120 | 10. 11. 1813 | Catharina | Griblje – | Nicolaus Požek | Catharina Šimec | Stanislaus Millek, Maria Urik |
 
 **Opažanja dela 24 (01729):** 23 vpisov; v tej knjigi skupaj 304, v vseh knjigah 1374.
 
@@ -2495,15 +2495,15 @@ Opomba: branje je pogosto negotovo [~]; oblika vasi večinoma »Grüble«, priim
 
 | Slika | Datum | Otrok | Hiša | Oče | Mati | Botra / boter |
 |---|---|---|---|---|---|---|
-| b121 | 16. 11. 1813 | Nicolaus | Griblje 46 | Marcus ... [~] | Dora Horvat | Nicolaus ... [~], Anna Šimec |
-| b121 | 26. 11. 1813 | Maria | Griblje 3 | Joannes Križan | Anna ... [~] | Petrus Filak, Catharina Šimec |
-| b122 | 7. 1. 1814 | Georgius | Griblje 1 | Matheus ... [~] | Dora ... [~] | Michael Jakovčič, Catharina Klobučar |
-| b122 | 6. 2. 1814 | Joannes | Griblje 36 | Joannes Šimec | Anna Pezdirc | Petrus Pezdirc, Maria Rus... [~] |
+| b121 | 16. 11. 1813 | Nicolaus | Griblje 46 | Marcus Lukinič | Dora Horvat | Nicolaus Šunič, Anna Šimec |
+| b121 | 26. 11. 1813 | Maria | Griblje 3 | Joannes Križan | Anna Tašič | Petrus Filak, Catharina Šimec |
+| b122 | 7. 1. 1814 | Georgius | Griblje 1 | Matheus Šunič | Dora Gerdešič | Michael Jakovčič, Catharina Klobučar |
+| b122 | 6. 2. 1814 | Joannes | Griblje 36 | Joannes Šimec | Anna Pezdirc | Petrus Pezdirc, Maria Rus |
 | b122 | 17. 2. 1814 | Maria | Griblje 2 | Joannes Klebec | Maria Brinc | Georgius Pezdirc, Dora Jakovčič |
-| b122 | 27. 2. 1814 | Georgius | Griblje 48 | Georgius ... [~] | Anna Dragoš | Petrus Pezdirc, Maria Rus... [~] |
+| b122 | 27. 2. 1814 | Georgius | Griblje 48 | Georgius Straus | Anna Dragoš | Petrus Pezdirc, Maria Rus |
 | b123 | 2. 4. 1814 | Marcus | Griblje 24 | Nicolaus Urik | Maria Pezdirc | Petrus Urik, Dora Pezdirc |
-| b123 | 20. 5. 1814 | Petrus | Griblje 47 | Marcus Klobučar | Dora Križan | Marcus ... [~], Anna Pezdirc |
-| b124 | 11. 8. 1814 | Maria | Griblje 20 | Michael Brinc | Dora Steier [~] | Nicolaus Brinc, Dora Pezdirc |
+| b123 | 20. 5. 1814 | Petrus | Griblje 47 | Marcus Klobučar | Dora Križan | Marcus Rus, Anna Pezdirc |
+| b124 | 11. 8. 1814 | Maria | Griblje 20 | Michael Brinc | Barbara Steier | Nicolaus Brinc, Dora Pezdirc |
 | b125 | 26. 9. 1814 | Catharina | Griblje 49 | Petrus Filak | Maria Šimec | Marcus ... [~], Dorothea Urik |
 | b125 | 5. 10. 1814 | Michael | Griblje 24 | Georgius Križan | Anna Križan | Nicolaus Križan, Maria Kraill |
 | b125 | 9. 10. 1814 | Antonius | Griblje 59 | Blasius ... [~] | Maria ... [~] | Joannes ... [~], Maria ... [~] |

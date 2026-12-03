@@ -8,11 +8,11 @@ Izpeljano programsko iz imenskega prepisa `p268-griblje-krsti-1to1.md` (skripta 
 
 | Knjiga | Obdobje | Vpisov | Vpisov brez berljivega očetovega priimka | Različnih hišnih številk |
 |---|---|---:|---:|---:|
-| 01729 | 1797–1828 | 516 | 27 | 70 |
+| 01729 | 1797–1828 | 516 | 23 | 70 |
 | 01730 | 1829–1847 | 352 | 51 | 71 |
 | 01731 | 1848–1870 | 425 | 183 | 75 |
 | 04104 | 1871–1885 | 293 | 15 | 74 |
-| **Skupaj** | **1797–1885** | **1586** | **276** | — |
+| **Skupaj** | **1797–1885** | **1586** | **272** | — |
 
 ## Najpogostejši priimki očetov (v vseh knjigah, oblike ločeno)
 
@@ -61,8 +61,8 @@ Izpeljano programsko iz imenskega prepisa `p268-griblje-krsti-1to1.md` (skripta 
 | Pederz | 10 |
 | Pesdirz | 9 |
 | Pefsdiertz | 7 |
+| Šunič | 7 |
 | Pošeg | 7 |
-| Šunič | 6 |
 
 ### Knjiga 01730 (1829–1847) — očetje
 
@@ -148,7 +148,7 @@ Izpeljano programsko iz imenskega prepisa `p268-griblje-krsti-1to1.md` (skripta 
 | Malešič | 68 |
 | Milek | 64 |
 | Krischan | 63 |
-| Urik | 52 |
+| Urik | 56 |
 | Peček | 52 |
 | Strauss | 50 |
 | Millek | 48 |

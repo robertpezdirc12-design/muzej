@@ -6,12 +6,12 @@ Pregled je izpeljan iz registra `p269-griblje-krsti-register.csv` (prepis p268, 
 
 | Knjiga | Vpisov | Vpisov z vsaj enim [~] | [~] pri očetu | [~] pri materi | [~] pri botrih | [~] pri otroku/datumu |
 |---|---:|---:|---:|---:|---:|---:|
-| 01729 | 516 | 190 | 51 | 80 | 115 | 8 |
+| 01729 | 516 | 177 | 47 | 73 | 107 | 8 |
 | 01730 | 352 | 219 | 92 | 110 | 156 | 5 |
 | 01731 | 425 | 336 | 189 | 207 | 256 | 3 |
 | 04104 | 293 | 78 | 34 | 28 | 36 | 0 |
 
-Kontrolni seznam (očetov ali materin priimek negotov/manjka): **632 vpisov**. Pri preverbi ima prednost očetov priimek, ker nosi družinsko pripadnost otroka v poznejših virih.
+Kontrolni seznam (očetov ali materin priimek negotov/manjka): **623 vpisov**. Pri preverbi ima prednost očetov priimek, ker nosi družinsko pripadnost otroka v poznejših virih.
 
 ## Kontrolni seznam
 
@@ -79,15 +79,6 @@ Kontrolni seznam (očetov ali materin priimek negotov/manjka): **632 vpisov**. P
 | 01729 / b108 | 27. 1. 1812 | Marcus | 22 | ... Brinc | Dorothea Jurajevčič | očetov priimek |
 | 01729 / b109 | 23. 2. 1812 | Marcus | 10 | ... Filak | Anna Kambič | očetov priimek |
 | 01729 / b109 | 27. 2. 1812 | Catharina | 18 | ... Millek | Maria Šimec | očetov priimek |
-| 01729 / b117 | 24. 3. 1813 | Hellena | 29 | Thomas Oswald | Lucia ... [~] | materin priimek |
-| 01729 / b117 | 14. 4. 1813 | Catharina | 58 | Georgius Klobučar | Catharina ... [~] | materin priimek |
-| 01729 / b118 | 30. 5. 1813 | Barbara | 2 | Georgius ... [~] | Maria ... [~] | očetov priimek, materin priimek |
-| 01729 / b119 | 7. 9. 1813 | Mathias | 30 | Matheus Križan | Dorothea ... [~] | materin priimek |
-| 01729 / b121 | 16. 11. 1813 | Nicolaus | 46 | Marcus ... [~] | Dora Horvat | očetov priimek |
-| 01729 / b121 | 26. 11. 1813 | Maria | 3 | Joannes Križan | Anna ... [~] | materin priimek |
-| 01729 / b122 | 7. 1. 1814 | Georgius | 1 | Matheus ... [~] | Dora ... [~] | očetov priimek, materin priimek |
-| 01729 / b122 | 27. 2. 1814 | Georgius | 48 | Georgius ... [~] | Anna Dragoš | očetov priimek |
-| 01729 / b124 | 11. 8. 1814 | Maria | 20 | Michael Brinc | Dora Steier [~] | materin priimek |
 | 01729 / b125 | 9. 10. 1814 | Antonius | 59 | Blasius ... [~] | Maria ... [~] | očetov priimek, materin priimek |
 | 01729 / b126 | 25. 10. 1814 | Maria | 22 | Marcus Brinc | Dora ... [~] | materin priimek |
 | 01729 / b127 | 17. 2. 1815 | Barbara | 4 | Matheus ... [~] | Dora Klepec | očetov priimek |

@@ -20,7 +20,7 @@ Skupaj 1586 vpisov; 81 različnih hišnih številk (1–88, ne vse so zasedene);
 | 28. 11. 1810 | Catharina | Nicolaus Šimec | Maria Horvath | 01729 / b100 |
 | 26. 12. 1810 | Mathias | Matheus ... [~] | Barbara ... [~] | 01729 / b101 |
 | 9. 5. 1812 | Petrus | Nicolaus Šunič | Maria Horvat | 01729 / b110 |
-| 7. 1. 1814 | Georgius | Matheus ... [~] | Dora ... [~] | 01729 / b122 |
+| 7. 1. 1814 | Georgius | Matheus Šunič | Dora Gerdešič | 01729 / b122 |
 | 19. 2. 1818 | Maria | Matheus ... [~] | Barbara ... [~] | 01729 / b142 |
 | 27. 1. 1820 | Anna | Matheus Šunič | Barbara Gerdešič | 01729 / b154 |
 | 2. 11. 1822 | Maria | Mathias Šunič | Barbara Gerdešič | 01729 / b172 |
@@ -59,7 +59,7 @@ Skupaj 1586 vpisov; 81 različnih hišnih številk (1–88, ne vse so zasedene);
 | 2. 5. 1807 | Anna | Joannes Klebez | Maria Brinc | 01729 / b074 |
 | 22. 6. 1810 | Joannes | Joannes Millek | Maria Brinc | 01729 / b097 |
 | 5. 10. 1810 | Catharina | Georgius ... [~] | Maria ... [~] | 01729 / b099 |
-| 30. 5. 1813 | Barbara | Georgius ... [~] | Maria ... [~] | 01729 / b118 |
+| 30. 5. 1813 | Barbara | Georgius Cvitkovič | Maria Šunič | 01729 / b118 |
 | 17. 2. 1814 | Maria | Joannes Klebec | Maria Brinc | 01729 / b122 |
 | 11. 2. 1829 | Georgius | Pere [~] | Catharina Rosmann [~] | 01730 / b002 |
 | 28. 5. 1830 | Anna | Georgius Zoitkovič [~] | Katharina Rosmann | 01730 / b013 |
@@ -88,7 +88,7 @@ Skupaj 1586 vpisov; 81 različnih hišnih številk (1–88, ne vse so zasedene);
 | 7. 9. 1805 | Catharina | Matheus Križan | Maria Dragoš | 01729 / b064 |
 | 8. 11. 1809 | Peter | Matheus Križan | Maria Fragosch | 01729 / b093 |
 | 26. 9. 1810 | Catharina | Mathaeus Jakovčič | Dorothea Bukovez | 01729 / b099 |
-| 26. 11. 1813 | Maria | Joannes Križan | Anna ... [~] | 01729 / b121 |
+| 26. 11. 1813 | Maria | Joannes Križan | Anna Tašič | 01729 / b121 |
 | 30. 11. 1833 | Maria | Peter Kišan [Krišan] | Nona Deklič | 01730 / b028 |
 | 5. 1. 1836 | Mathias | Peter Krišan | Anna Deklič | 01730 / b040 |
 | 18. 9. 1837 | Matthaeus | Peter Krischan | Anna Deklič | 01730 / b052 |
@@ -598,7 +598,7 @@ Skupaj 1586 vpisov; 81 različnih hišnih številk (1–88, ne vse so zasedene);
 | 2. 12. 1810 | Joannes | Nicolaus Brinc | Maria Klebec | 01729 / b101 |
 | 24. 12. 1810 | Joannes | Nicolaus Kambiž | Catharina Požek | 01729 / b101 |
 | 17. 6. 1812 | Petrus | Nicolaus Brinc | Maria Klebec | 01729 / b110 |
-| 11. 8. 1814 | Maria | Michael Brinc | Dora Steier [~] | 01729 / b124 |
+| 11. 8. 1814 | Maria | Michael Brinc | Barbara Steier | 01729 / b124 |
 | 20. 8. 1817 | Maria | Michael Posseg [~] | Maria Pesdirz | 01729 / b139 |
 | 11. 6. 1818 | Anna | Michael Pouscheg [~] | Catharina Šimec | 01729 / b143 |
 | 13. 2. 1820 | Catharina | Michael Pošeg | Maria Pesdirz | 01729 / b155 |
@@ -903,7 +903,7 @@ Skupaj 1586 vpisov; 81 različnih hišnih številk (1–88, ne vse so zasedene);
 | 22. 10. 1803 | Maria | Georgius Šimec | Dorothea Berkopez | 01729 / b051 |
 | 5. 2. 1808 | Matheus | Nicolaus Hurich | Maria Pezdirc | 01729 / b079 |
 | 19. 4. 1812 | Georgius | Joannes Križan | Anna Tašič | 01729 / b110 |
-| 24. 3. 1813 | Hellena | Thomas Oswald | Lucia ... [~] | 01729 / b117 |
+| 24. 3. 1813 | Hellena | Thomas Oswald | Lucia Rusec | 01729 / b117 |
 | 6. 9. 1816 | Anna | Stanislaus Millek | Maria Jakovčič | 01729 / b134 |
 | 19. 12. 1818 | Joannes | Stanislaus Millek | Anna Urbas | 01729 / b148 |
 | 17. 2. 1820 | Maria | Stanislaus Millek | Anna Urbas | 01729 / b155 |
@@ -935,7 +935,7 @@ Skupaj 1586 vpisov; 81 različnih hišnih številk (1–88, ne vse so zasedene);
 | 11. 6. 1798 | Petrus | Michael Jasovchich [~] | Anna, roj. Horvatchich | 01729 / b014 |
 | 26. 11. 1805 | Mathias | Nicolaus Križan | Dorothea Felak | 01729 / b066 |
 | 18. 3. 1811 | Georgius | Nicolaus Križan | Dorothea Filak | 01729 / b103 |
-| 7. 9. 1813 | Mathias | Matheus Križan | Dorothea ... [~] | 01729 / b119 |
+| 7. 9. 1813 | Mathias | Matheus Križan | Dorothea Urik | 01729 / b119 |
 | 2. 6. 1823 | Matheus | Matheus Stubler | Anna Malešič | 01729 / b175 |
 | 1. 7. 1826 | Johann | Mathe Stubler | Anna Malešič | 01729 / b193 |
 | 26. 2. 1827 | Mathe | Mathe Pesdirz | Catharina Muc [~] | 01729 / b197 |
@@ -1351,7 +1351,7 @@ Skupaj 1586 vpisov; 81 različnih hišnih številk (1–88, ne vse so zasedene);
 |---|---|---|---|---|
 | 23. 12. 1805 | Georgius | Georgius Klobučar | Catharina Jalecka [~] | 01729 / b068 |
 | 25. 1. 1809 | Mathias | Marcus Sunenitsch | Barbara Horvath | 01729 / b088 |
-| 16. 11. 1813 | Nicolaus | Marcus ... [~] | Dora Horvat | 01729 / b121 |
+| 16. 11. 1813 | Nicolaus | Marcus Lukinič | Dora Horvat | 01729 / b121 |
 | 13. 9. 1830 | Maria | Mathias Klobučar | Anna Horvat | 01730 / b014 |
 | 4. 10. 1832 | Mathias | Mathias Klobučar | Catharina [~] | 01730 / b023 |
 | 26. 11. 1834 | Catharina | Mathias Klobučar | Catharina [~] | 01730 / b033 |
@@ -1392,7 +1392,7 @@ Skupaj 1586 vpisov; 81 različnih hišnih številk (1–88, ne vse so zasedene);
 |---|---|---|---|---|
 | 1. 4. 1809 | Johann | Joannes Straus | Maria Pezdirc | 01729 / b089 |
 | 22. 3. 1811 | Maria | Georgius Klobučar | Catharina Fald | 01729 / b103 |
-| 27. 2. 1814 | Georgius | Georgius ... [~] | Anna Dragoš | 01729 / b122 |
+| 27. 2. 1814 | Georgius | Georgius Straus | Anna Dragoš | 01729 / b122 |
 | 21. 5. 1816 | Anna | Georgius Klobučar | Catharina Urik | 01729 / b131 |
 | 22. 9. 1818 | Mathaeus | Georgius Klobučar | Catharina Urik | 01729 / b146 |
 | 31. 5. 1822 | Petrus | Georgius Klobučar | Katarina Urik | 01729 / b169 |
@@ -1614,7 +1614,7 @@ Skupaj 1586 vpisov; 81 različnih hišnih številk (1–88, ne vse so zasedene);
 | Datum | Otrok | Oče | Mati | Knjiga / slika |
 |---|---|---|---|---|
 | 14. 6. 1812 | Anna | Georgius Klobučar | Catharina Urik | 01729 / b110 |
-| 14. 4. 1813 | Catharina | Georgius Klobučar | Catharina ... [~] | 01729 / b117 |
+| 14. 4. 1813 | Catharina | Georgius Klobučar | Catharina Urik | 01729 / b117 |
 | 9. 9. 1818 | Georgius | Georgius Požeg | Dorothea Brinc | 01729 / b146 |
 | 3. 11. 1841 | Nicolaus | Marcus Pošek | Katharina Brodarec | 01730 / b084 |
 | 1. 8. 1843 | Marcus | Marcus Pošek | Katharina Brodarec | 01730 / b097 |
