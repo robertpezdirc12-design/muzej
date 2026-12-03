@@ -31,3 +31,18 @@ Gradac kot vas (hišne številke 2–75) je po številu vpisov največji še neo
 | 10. 2. 1836 | Georg Leophill [~] (4, 26) | Katharina Lodge [~] (Priložje 26, 22) — Gradac × Priložje |
 
 **Opažanja dela 1:** Gradac (vas) se že 1829–1836 poroča navzven (Otok, Podzemelj, Vranovice, Krasinec, Griblje, Priložje, Cerkovice, župniji Semič/Črnomelj), a tudi znotraj vasi (hiše 24×25, 5×17, 48×46, 32×23 in celo ista hiša 35). Pogosti priimki: Malešič, Stepanič, Marentič, Butala, Kovačič. Vrstice Gradac 1 (grad) so v `p267-gradac1-1to1.md`. Nadaljevanje: skeni s17+.
+
+## Del 2: 1836–1840 (skeni s17–s25)
+
+| Datum | Ženin (Gradac hiša, starost) | Nevesta (hiša, starost) |
+|---|---|---|
+| 26. 10. 1836 | Mathias Marentič (15, 27, vdovec) | Anna Jurajščič (Otok 18, 18) |
+| 1. 2. 1837 | Mathias Diličič [~] (31, 20) | Maria Jakša (Vranovice 14, 22) |
+| 6. 2. 1837 | Martin Simonič (20, 24, vdovec) | Agnes Jakša (Vranovice 6, 28) |
+| 31. 8. 1837 | Jakob Kroboščič [~] (9, 44, vdovec) | Aloisia Frančič (Metlika 59, 24) |
+| 7. 2. 1838 | Anton Marentič (15, 25) | Maria Jurajščič (Otok 18, 17) |
+| 14. 2. 1838 | Mathias Stichel [~] (17, 21) | Anna Muc (Boršt 20, 19) |
+| 30. 1. 1839 | Mathias Leustek [~] (26, 42) | Maria Gogel [~] (Gradac 44, 28) — znotraj Gradca |
+| 12. 2. 1840 | Martin Niklič [~] (18, 44) | Anna Salovo [~], roj. Jedl… [~] (Gradac 5, 26, vdova) — znotraj Gradca |
+
+**Opažanja dela 2:** hiša Gradac 15 se v treh letih dvakrat poroči z Otokom 18 (Marentič × Jurajščič 1836 in 1838 — samo prepis, brez sklepov o sorodstvu). Vrstica s25 (12. 2. 1840) razrešuje grobo negotovost »Gradac?/Grible?«: obe strani sta Gradac (hiši 18 × 5). Nadaljevanje: pozni skeni s26+ (1840–1873).

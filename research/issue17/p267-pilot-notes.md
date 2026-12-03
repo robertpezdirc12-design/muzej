@@ -721,3 +721,7 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 ## Nadaljevanje 75: Gradac (vas) 1:1 — del 1 (5. 12. 2026) — P418
 
 - Nova serija po zakljuceni Griblje: Gradac kot vas (Gradac 1/grad ze v p267-gradac1-1to1.md). Generiranih 71 trakov `ga/g{n}.jpg` (118 vrstic z omembo Gradca), prebrani s04–s16 → `p267-gradac-1to1.md` del 1 (1829–1836, 23 vpisov). Gradac se poroca navzven in znotraj vasi; nevesta stara 15 (1835). Nadaljevanje: s17–s146.
+
+## Nadaljevanje 76: Gradac (vas) 1:1 — del 2 (5. 12. 2026) — P419
+
+- Prebrani trakovi s17–s25 → del 2 (1836–1840, 8 vpisov). Razresena groba negotovost s25: obe strani Gradac (18 × 5). Nadaljevanje: s26–s146 (71 trakov generiranih).
