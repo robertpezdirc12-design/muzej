@@ -1236,3 +1236,7 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 ## Nadaljevanje 198: Krsti 04104 del 39 (b157–b160) — P542
 
 - 11 vpisov (okt–dec 1882). Knjiga 04104: 227, skupaj **1004** (tisočiti vpis korpusa).
+
+## Nadaljevanje 199: Krsti 04104 del 40 (b161–b164) — P543
+
+- 8 vpisov (dec 1882–apr 1883); dvojčka h.68, prehod v 1883 na b161. Knjiga 04104: 235, skupaj **1012**.
