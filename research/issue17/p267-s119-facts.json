@@ -1,0 +1,44 @@
+{
+  "faza": "P355",
+  "opseg": "s119 — 4 vrstice (st. 30–33; julij–avgust 1868)",
+  "metoda": "grobo branje iz izrezov p267-work (dates + L vrstice); desna stran ni brana 1:1 — vse z [~]",
+  "datum": "3. 12. 2026",
+  "vir": "Matricula Online 01738, Podzemelj, Porocna knjiga 1828–1873; CI fetch-matricula",
+  "leto": "1868",
+  "folio": "margini niso berljivi v izrezih [~]",
+  "x_open": [],
+  "VPISI_s119": [
+    {
+      "st": 30,
+      "datum": "27. julij 1868",
+      "kraja": "Gacen? 3 [~] (zupnija Cermosnice?; zenin) / [~] (nevesta)",
+      "zenin": "… [~]",
+      "nevesta": "… [~]",
+      "opomba": "branje zupnije negotovo [~]"
+    },
+    {
+      "st": 31,
+      "datum": "2. avgust 1868",
+      "kraja": "Gradac 1 (zenin) / [~] (nevesta)",
+      "zenin": "… [~]",
+      "nevesta": "… [~]",
+      "opomba": "★ Gradac 1"
+    },
+    {
+      "st": 32,
+      "datum": "3. avgust 1868",
+      "kraja": "Girile? 13 [~] (zupnija Metlika; zenin) / [~] (nevesta)",
+      "zenin": "… [~]",
+      "nevesta": "… [~]",
+      "opomba": "★ Pfarr Möttling"
+    },
+    {
+      "st": 33,
+      "datum": "23. avgust 1868",
+      "kraja": "Gradac 48 (zenin) / [~] (nevesta)",
+      "zenin": "… [~]",
+      "nevesta": "… [~]",
+      "opomba": ""
+    }
+  ]
+}

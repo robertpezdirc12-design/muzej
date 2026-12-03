@@ -1,0 +1,28 @@
+{
+  "faza": "P353",
+  "opseg": "s117 — 2 vrstici (st. 23–24; februar 1868)",
+  "metoda": "grobo branje iz izrezov p267-work (dates + L vrstice); desna stran ni brana 1:1 — vse z [~]",
+  "datum": "3. 12. 2026",
+  "vir": "Matricula Online 01738, Podzemelj, Porocna knjiga 1828–1873; CI fetch-matricula",
+  "leto": "1868",
+  "folio": "margini niso berljivi v izrezih [~]",
+  "x_open": [],
+  "VPISI_s117": [
+    {
+      "st": 23,
+      "datum": "19. februar 1868",
+      "kraja": "Boršt 23 (zenin) / [~] (nevesta)",
+      "zenin": "… [~]",
+      "nevesta": "… [~]",
+      "opomba": "★ dan 19. 2. 1868 = ×8 skupaj; stran nato prazna"
+    },
+    {
+      "st": 24,
+      "datum": "23. februar 1868",
+      "kraja": "Kapluše? 7 [~] (zenin) / [~] (nevesta)",
+      "zenin": "… [~]",
+      "nevesta": "… [~]",
+      "opomba": ""
+    }
+  ]
+}

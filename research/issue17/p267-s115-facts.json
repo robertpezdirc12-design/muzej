@@ -1,0 +1,52 @@
+{
+  "faza": "P351",
+  "opseg": "s115 — 5 vrstic (st. 14–18; februar 1868)",
+  "metoda": "grobo branje iz izrezov p267-work (dates + L vrstice); desna stran ni brana 1:1 — vse z [~]",
+  "datum": "3. 12. 2026",
+  "vir": "Matricula Online 01738, Podzemelj, Porocna knjiga 1828–1873; CI fetch-matricula",
+  "leto": "1868",
+  "folio": "margini niso berljivi v izrezih [~]",
+  "x_open": [],
+  "VPISI_s115": [
+    {
+      "st": 14,
+      "datum": "16. februar 1868",
+      "kraja": "Boršt 16 (zenin) / [~] (nevesta)",
+      "zenin": "… [~]",
+      "nevesta": "… [~]",
+      "opomba": ""
+    },
+    {
+      "st": 15,
+      "datum": "16. februar 1868",
+      "kraja": "Grüblen 28 (zenin) / [~] (nevesta)",
+      "zenin": "… [~]",
+      "nevesta": "… [~]",
+      "opomba": ""
+    },
+    {
+      "st": 16,
+      "datum": "19. februar 1868",
+      "kraja": "Vranovic? 19 [~] (zenin) / [~] (nevesta)",
+      "zenin": "… [~]",
+      "nevesta": "… [~]",
+      "opomba": "★ ★ MNOZICNI DAN 19. 2. 1868 (st. 16–23)"
+    },
+    {
+      "st": 17,
+      "datum": "19. februar 1868",
+      "kraja": "Kapluše? 5 [~] (zenin) / [~] (nevesta)",
+      "zenin": "… [~]",
+      "nevesta": "… [~]",
+      "opomba": "×2"
+    },
+    {
+      "st": 18,
+      "datum": "19. februar 1868",
+      "kraja": "Tribuce 2 (zupnija Adlesici; zenin) / [~] (nevesta)",
+      "zenin": "… [~]",
+      "nevesta": "… [~]",
+      "opomba": "★ Pfarr Adlesic; ×3"
+    }
+  ]
+}

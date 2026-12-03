@@ -633,3 +633,10 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 - ★ Čezžupnijski/čezmejni ženini se gostijo: Adlešiči ×3, Semič ×2, Črnomelj ×2, Podlipnik (Hrvaška) ×2, Metlika 38.
 - ★ s104 št. 4 (Griblje 50): v izrezu delno berljiv ženin »Mar… Pezd…?« [~] — samo zabeleženo, brez sklepanja.
 - Serija s62–s109 skupaj: 235 vrstic; **korpus s23–s109 = 571 vrstic** (1839–1867). Naprej: s110–s133 (skeni tu), CI 134–147 v teku — zadnji del knjige.
+
+## Nadaljevanje 61: s110–s121 (3. 12. 2026) — facts v `p267-s110…s121-facts.json`
+
+- **50 vrstic** (februar 1867 – februar 1869); nova leta **1868 (s112), 1869 (s121)**.
+- ★ ★ **Prilosje 27 in Prilosje 28** (s118, feb/maj 1868) — klasični hišni številki Priložja spet v knjigi po 1865.
+- ★ ★ Dva množična dneva februarja 1868: **12. 2. ×8** in **19. 2. ×8**; Črnomelj hišna 173 (s111) — rekord korpusa; Klošter 43.
+- Serija s62–s121 skupaj: 285 vrstic; **korpus s23–s121 = 621 vrstic** (1839–1869). Naprej: s122–s147 (vsi skeni ze tu) — do konca knjige (1873).

@@ -1,0 +1,52 @@
+{
+  "faza": "P350",
+  "opseg": "s114 — 5 vrstic (st. 9–13; februar 1868)",
+  "metoda": "grobo branje iz izrezov p267-work (dates + L vrstice); desna stran ni brana 1:1 — vse z [~]",
+  "datum": "3. 12. 2026",
+  "vir": "Matricula Online 01738, Podzemelj, Porocna knjiga 1828–1873; CI fetch-matricula",
+  "leto": "1868",
+  "folio": "margini niso berljivi v izrezih [~]",
+  "x_open": [],
+  "VPISI_s114": [
+    {
+      "st": 9,
+      "datum": "12. februar 1868",
+      "kraja": "Krasinec 20 (zenin) / [~] (nevesta)",
+      "zenin": "… [~]",
+      "nevesta": "… [~]",
+      "opomba": "×5"
+    },
+    {
+      "st": 10,
+      "datum": "12. februar 1868",
+      "kraja": "Krasinec 23 (zenin) / [~] (nevesta)",
+      "zenin": "… [~]",
+      "nevesta": "… [~]",
+      "opomba": "×6"
+    },
+    {
+      "st": 11,
+      "datum": "12. februar 1868",
+      "kraja": "Krasinec 38 (zenin) / [~] (nevesta)",
+      "zenin": "… [~]",
+      "nevesta": "… [~]",
+      "opomba": "×7 — Krasinec trojcek istega dne"
+    },
+    {
+      "st": 12,
+      "datum": "12. februar 1868",
+      "kraja": "Draga…? Gavas 11 [~] (zupnija Suhor; zenin) / [~] (nevesta)",
+      "zenin": "… [~]",
+      "nevesta": "… [~]",
+      "opomba": "★ Pfarr Suhor; ×8 — dan 12. 2. 1868 = ×8"
+    },
+    {
+      "st": 13,
+      "datum": "16. februar 1868",
+      "kraja": "Gradac 59 (zenin) / [~] (nevesta)",
+      "zenin": "… [~]",
+      "nevesta": "… [~]",
+      "opomba": ""
+    }
+  ]
+}

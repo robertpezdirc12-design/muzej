@@ -1,0 +1,36 @@
+{
+  "faza": "P356",
+  "opseg": "s120 — 3 vrstice (st. 34–36; avgust–november 1868)",
+  "metoda": "grobo branje iz izrezov p267-work (dates + L vrstice); desna stran ni brana 1:1 — vse z [~]",
+  "datum": "3. 12. 2026",
+  "vir": "Matricula Online 01738, Podzemelj, Porocna knjiga 1828–1873; CI fetch-matricula",
+  "leto": "1868",
+  "folio": "margini niso berljivi v izrezih [~]",
+  "x_open": [],
+  "VPISI_s120": [
+    {
+      "st": 34,
+      "datum": "27. avgust 1868",
+      "kraja": "Gradac (hisna ni berljiva) (zenin) / [~] (nevesta)",
+      "zenin": "… [~]",
+      "nevesta": "… [~]",
+      "opomba": ""
+    },
+    {
+      "st": 35,
+      "datum": "25. oktober 1868",
+      "kraja": "Dobravice 23 (zenin) / [~] (nevesta)",
+      "zenin": "… [~]",
+      "nevesta": "… [~]",
+      "opomba": ""
+    },
+    {
+      "st": 36,
+      "datum": "18. november 1868",
+      "kraja": "Grüblen 38 (zenin) / [~] (nevesta)",
+      "zenin": "… [~]",
+      "nevesta": "… [~]",
+      "opomba": "konec leta 1868"
+    }
+  ]
+}

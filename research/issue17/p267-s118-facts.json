@@ -1,0 +1,52 @@
+{
+  "faza": "P354",
+  "opseg": "s118 — 5 vrstic (st. 25–29; februar–maj 1868)",
+  "metoda": "grobo branje iz izrezov p267-work (dates + L vrstice); desna stran ni brana 1:1 — vse z [~]",
+  "datum": "3. 12. 2026",
+  "vir": "Matricula Online 01738, Podzemelj, Porocna knjiga 1828–1873; CI fetch-matricula",
+  "leto": "1868",
+  "folio": "margini niso berljivi v izrezih [~]",
+  "x_open": [],
+  "VPISI_s118": [
+    {
+      "st": 25,
+      "datum": "23. februar 1868",
+      "kraja": "Prilosje 27 (zenin) / [~] (nevesta)",
+      "zenin": "… [~]",
+      "nevesta": "… [~]",
+      "opomba": "★ ★ Prilosje 27 — klasicna hisna spet v 1868"
+    },
+    {
+      "st": 26,
+      "datum": "6. maj 1868",
+      "kraja": "Prilosje 28 (zenin) / [~] (nevesta)",
+      "zenin": "… [~]",
+      "nevesta": "… [~]",
+      "opomba": "★ ★ Prilosje 28 — druga klasicna hisna zapored"
+    },
+    {
+      "st": 27,
+      "datum": "10. maj 1868",
+      "kraja": "Krasinec 27 (zenin) / [~] (nevesta)",
+      "zenin": "… [~]",
+      "nevesta": "… [~]",
+      "opomba": ""
+    },
+    {
+      "st": 28,
+      "datum": "10. maj 1868",
+      "kraja": "Krasinec 40 (zenin) / [~] (nevesta)",
+      "zenin": "… [~]",
+      "nevesta": "… [~]",
+      "opomba": ""
+    },
+    {
+      "st": 29,
+      "datum": "27. maj 1868",
+      "kraja": "Zastava? 7 [~] (zupnija Crnomelj; zenin) / [~] (nevesta)",
+      "zenin": "… [~]",
+      "nevesta": "… [~]",
+      "opomba": "★ Pfarr Cernemel"
+    }
+  ]
+}

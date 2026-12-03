@@ -1,0 +1,44 @@
+{
+  "faza": "P347",
+  "opseg": "s111 — 4 vrstice (st. 15–18; avgust–november 1867)",
+  "metoda": "grobo branje iz izrezov p267-work (dates + L vrstice); desna stran ni brana 1:1 — vse z [~]",
+  "datum": "3. 12. 2026",
+  "vir": "Matricula Online 01738, Podzemelj, Porocna knjiga 1828–1873; CI fetch-matricula",
+  "leto": "1867",
+  "folio": "margini niso berljivi v izrezih [~]",
+  "x_open": [],
+  "VPISI_s111": [
+    {
+      "st": 15,
+      "datum": "25. avgust 1867",
+      "kraja": "Lemes? 14 [~] (zenin) / [~] (nevesta)",
+      "zenin": "… [~]",
+      "nevesta": "… [~]",
+      "opomba": ""
+    },
+    {
+      "st": 16,
+      "datum": "1. september 1867",
+      "kraja": "Krasinec 21 (zenin) / [~] (nevesta)",
+      "zenin": "… [~]",
+      "nevesta": "… [~]",
+      "opomba": ""
+    },
+    {
+      "st": 17,
+      "datum": "29. september 1867",
+      "kraja": "Dobravice 34 (zenin) / [~] (nevesta)",
+      "zenin": "… [~]",
+      "nevesta": "… [~]",
+      "opomba": ""
+    },
+    {
+      "st": 18,
+      "datum": "27. november 1867",
+      "kraja": "Crnomelj 173 (zenin) / [~] (nevesta)",
+      "zenin": "… [~]",
+      "nevesta": "… [~]",
+      "opomba": "★ Crnomelj hisna 173 — najvisja v korpusu"
+    }
+  ]
+}

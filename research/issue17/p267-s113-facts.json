@@ -1,0 +1,44 @@
+{
+  "faza": "P349",
+  "opseg": "s113 — 4 vrstice (st. 5–8; 12. februar 1868)",
+  "metoda": "grobo branje iz izrezov p267-work (dates + L vrstice); desna stran ni brana 1:1 — vse z [~]",
+  "datum": "3. 12. 2026",
+  "vir": "Matricula Online 01738, Podzemelj, Porocna knjiga 1828–1873; CI fetch-matricula",
+  "leto": "1868",
+  "folio": "margini niso berljivi v izrezih [~]",
+  "x_open": [],
+  "VPISI_s113": [
+    {
+      "st": 5,
+      "datum": "12. februar 1868",
+      "kraja": "Boršt 18 (zenin) / [~] (nevesta)",
+      "zenin": "… [~]",
+      "nevesta": "… [~]",
+      "opomba": "★ ★ MNOZICNI DAN 12. 2. 1868 (st. 5–12)"
+    },
+    {
+      "st": 6,
+      "datum": "12. februar 1868",
+      "kraja": "Cerkovice 18 (zenin) / [~] (nevesta)",
+      "zenin": "… [~]",
+      "nevesta": "… [~]",
+      "opomba": "×2"
+    },
+    {
+      "st": 7,
+      "datum": "12. februar 1868",
+      "kraja": "Dobravice 36 (zenin) / [~] (nevesta)",
+      "zenin": "… [~]",
+      "nevesta": "… [~]",
+      "opomba": "×3"
+    },
+    {
+      "st": 8,
+      "datum": "12. februar 1868",
+      "kraja": "Grüblen 48 (zenin) / [~] (nevesta)",
+      "zenin": "… [~]",
+      "nevesta": "… [~]",
+      "opomba": "×4"
+    }
+  ]
+}
