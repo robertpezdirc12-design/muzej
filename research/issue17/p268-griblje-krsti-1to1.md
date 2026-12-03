@@ -2002,3 +2002,21 @@ Opomba: branje stare kurzive je pogosto negotovo [~].
 | b008 | 5. 10. 1797 [~] | Marcus | Griblje 4 | Mathias Jast... [~] | ..., roj. Luz... [~] | Mathias Jako... [~], Catharina Felič [~] |
 
 **Opažanja dela 2 (01729):** 9 vpisov; v tej knjigi skupaj 16, v vseh knjigah 1086.
+
+## Knjiga 01729, del 3: slike b009–b012 (oktober 1797–marec 1798)
+
+Opomba: branje stare kurzive je pogosto negotovo [~].
+
+| Slika | Datum | Otrok | Hiša | Oče | Mati | Botra / boter |
+|---|---|---|---|---|---|---|
+| b009 | 14. 10. 1797 [~] | Anna | Griblje 29 [~] | Andre Brinc [~] | Dorothea, roj. ... [~] | [~], Dorothea ... [~] |
+| b009 | 2. 11. 1797 | Martinus | Griblje [~] | Nicolaus ... [~] | Maria Kaiser... [~] | ... [~] |
+| b009 | 11. 11. 1797 | Maria | Griblje 20 | Nicolaus Križan | ... Felič [~] | Georgius Poderz, ... Brinc [~] |
+| b010 | 14. 12. 1797 | Joannes Evangelista | Griblje 14 | Joannes Brinc | Anna Križan | Georgius Šimec, Marina ... [~] |
+| b010 | 29. 12. 1797 | Anna | Griblje 9 | Nicolaus Filak | Anna ... [~] | [~] |
+| b010 | 13. 1. 1798 | Marcus | Griblje 18 [~] | Mathias Filak | Anna Post... [~] | Georgius Post [~], Anna ... [~] |
+| b011 | 12. 2. 1798 | Marcus | Griblje 24 | Joannes Šimec | Maria Potez [~] | Joannes Poderz, Anna Poderz |
+| b012 | 22. 3. 1798 | Dorothea | Griblje 31 | Joannes Poderz | Maria Šimonič | Marcus Rust [~], Margaretha ... [~] |
+| b012 | 30. 3. 1798 | Catharina | Griblje 19 | Paulus Mal... [~] | Catharina Križan | Marcus Poderz, Catharina Križan |
+
+**Opažanja dela 3 (01729):** 9 vpisov; v tej knjigi skupaj 25, v vseh knjigah 1095.
