@@ -6,12 +6,12 @@ Pregled je izpeljan iz registra `p269-griblje-krsti-register.csv` (prepis p268, 
 
 | Knjiga | Vpisov | Vpisov z vsaj enim [~] | [~] pri očetu | [~] pri materi | [~] pri botrih | [~] pri otroku/datumu |
 |---|---:|---:|---:|---:|---:|---:|
-| 01729 | 516 | 324 | 115 | 163 | 201 | 14 |
+| 01729 | 516 | 315 | 110 | 155 | 192 | 14 |
 | 01730 | 352 | 219 | 92 | 110 | 156 | 5 |
 | 01731 | 425 | 336 | 189 | 207 | 256 | 3 |
 | 04104 | 293 | 78 | 34 | 28 | 36 | 0 |
 
-Kontrolni seznam (očetov ali materin priimek negotov/manjka): **748 vpisov**. Pri preverbi ima prednost očetov priimek, ker nosi družinsko pripadnost otroka v poznejših virih.
+Kontrolni seznam (očetov ali materin priimek negotov/manjka): **738 vpisov**. Pri preverbi ima prednost očetov priimek, ker nosi družinsko pripadnost otroka v poznejših virih.
 
 ## Kontrolni seznam
 
@@ -41,18 +41,8 @@ Kontrolni seznam (očetov ali materin priimek negotov/manjka): **748 vpisov**. P
 | 01729 / b020 | 15. 1. 1799 | Maria | 42 | Marco Pederz | Dora Chomitsch [~] | materin priimek |
 | 01729 / b020 | 29. 1. 1799 | Mathe | 4 | Mathe Josefchich | Dora Burlovich [~] | materin priimek |
 | 01729 / b020 | 24. 2. 1799 | Anna | 6 | Joannes Vith [~] | Maria, roj. ... [~] | očetov priimek, materin priimek |
-| 01729 / b021 | 22. 3. 1799 | Georgius | 9 | Ivan Šimec | Maria Post... [~] | materin priimek |
-| 01729 / b022 | 18. 5. 1799 | Maria | 11 | Martin Šimec [~] | Ana Kambič | očetov priimek |
-| 01729 / b023 | 22. 5. 1799 | Catharina | 38 | Ivan ... Pederz [~] | ... [~] | očetov priimek, materin priimek |
-| 01729 / b023 | 23. 5. 1799 | Maria | 29 | Mathe Filak | Ana Josef... [~] | materin priimek |
-| 01729 / b023 | 10. 6. 1799 | Maria | 17 | Mathe Šimec | Catharina ... [~] | materin priimek |
-| 01729 / b023 | 16. 6. 1799 | Peter | 12 | Michael Post... [~] | Maria Prijan... [~] | očetov priimek, materin priimek |
-| 01729 / b024 | 5. 8. 1799 | Maria | 1 | Nico ... [~] | Maria Horvath | očetov priimek |
-| 01729 / b024 | 20. 8. 1799 | Anna | 12 | Nico Post... [~] | Catharina ... Križan [~] | očetov priimek, materin priimek |
-| 01729 / b026 | 27. 11. 1799 | Maria | 38 | Ivan Cučinič [~] | Ana Zachorič [~] | očetov priimek, materin priimek |
-| 01729 / b026 | 9. 12. 1799 | Mathias | 19 | Mathias Grinc | Catharina Pas... [~] | materin priimek |
-| 01729 / b027 | 20. 2. 1800 | Mathias | 13 | Mathias Jakovčič | Dorothea Bus... [~] | materin priimek |
-| 01729 / b028 | 10. 3. 1800 | Georgius | 27 | Georgius Leparec | Catharina Zamar [~] | materin priimek |
+| 01729 / b023 | 22. 5. 1799 | Catharina | 38 | Ivan Bonda Pederz [~] | Marinna ... [~] | očetov priimek, materin priimek |
+| 01729 / b024 | 20. 8. 1799 | Anna | 12 | Mico Postheg | Catharina ... [~] | materin priimek |
 | 01729 / b030 | 27. 5. 1800 | Peter | 11 | Joan Šimec | Anna Delibič [~] | materin priimek |
 | 01729 / b031 | 2. 9. 1800 | Anna | 18 | Thomas Pederz [~] | Maria Post... [~] | očetov priimek, materin priimek |
 | 01729 / b031 | 11. 9. 1800 | Catharina | 6 | Michael Jastkovič [~] | Anna Galovec | očetov priimek |

@@ -1442,3 +1442,9 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 - Preverjenih 8 slik (1798–1799); popravki v p268 in izpeljanih datotekah prek `p270_build_derived.py`. Kontrolni seznam: 751 → 748 vpisov.
 - Večji popravki: b013 oče Petrus-a je Joannes Krishan (prej nebran); b014 datum Petrus-a 31. 5. → 11. 6. 1798, oče Michael Jasovchich; b017 oče Mathe Dehlich (prej Pehlić), mati Catharina Maletich; b019 materi Catharina Strube namesto Š..., oče Nicolaus Shimaz.
 - Obliki Pederz/Pederez potrjeni tudi v tej seriji; več priimkov zdaj v izvirni obliki zapisa (Krishan, Krijchan, Fillak, Klepez, Shimez).
+
+## Nadaljevanje 248: Preverba negotovih branj 01729, slike b021–b028 (P592)
+
+- Preverjenih 8 slik (1799–1800); popravki v p268 in izpeljanih datotekah. Kontrolni seznam: 748 → 738 vpisov.
+- Večji popravki: b021 hiša Georgius-a Griblje 25→21, mati Mare Bosheg (prej Post...); b023 oče Peter-ja Michael Bosheg (prej Post...), mati Mare Priyanovich; b026 oče Mathias-a je Mathias Brinz (prej Grinc), mati Catharina Bosheg (prej Pas...); b027 pri Mathias-u mati Dorothea Bushovez.
+- Dvojčka h.29 (b027): botra potrjena Nicolaus Jasovchich, Maria Vasej [~].
