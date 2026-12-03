@@ -7,11 +7,11 @@ Pregled je izpeljan iz registra `p269-griblje-krsti-register.csv` (prepis p268, 
 | Knjiga | Vpisov | Vpisov z vsaj enim [~] | [~] pri očetu | [~] pri materi | [~] pri botrih | [~] pri otroku/datumu |
 |---|---:|---:|---:|---:|---:|---:|
 | 01729 | 516 | 115 | 26 | 43 | 86 | 8 |
-| 01730 | 352 | 136 | 60 | 72 | 102 | 5 |
+| 01730 | 352 | 133 | 58 | 72 | 100 | 5 |
 | 01731 | 425 | 336 | 189 | 207 | 256 | 3 |
 | 04104 | 293 | 78 | 34 | 28 | 36 | 0 |
 
-Kontrolni seznam (očetov ali materin priimek negotov/manjka): **517 vpisov**. Pri preverbi ima prednost očetov priimek, ker nosi družinsko pripadnost otroka v poznejših virih.
+Kontrolni seznam (očetov ali materin priimek negotov/manjka): **515 vpisov**. Pri preverbi ima prednost očetov priimek, ker nosi družinsko pripadnost otroka v poznejših virih.
 
 ## Kontrolni seznam
 
@@ -94,8 +94,6 @@ Kontrolni seznam (očetov ali materin priimek negotov/manjka): **517 vpisov**. P
 | 01730 / b029 | 9. 3. 1834 | Maria | 4 | — | Hellena [~] | očetov priimek, materin priimek |
 | 01730 / b042 | 15. 3. 1836 | Margaretha | 20 | Mathias Kubleš [~] | Anna Malešič | očetov priimek |
 | 01730 / b044 | 5. 7. 1836 | Anna | 19 | (oče ni vpisan) | Anna Šimič | očetov priimek |
-| 01730 / b046 | 6. 12. 1836 | Maria | 73 | Hijeronimus von Thianich [~] | Anna Strauss | očetov priimek |
-| 01730 / b048 | 4. 3. 1837 | Joseph | 20 | Mathias Krišan [~] | Anna Jakoščič | očetov priimek |
 | 01730 / b049 | 15. 4. 1837 | Johann | 5 | Johann Strucelj | Katharina [~] | materin priimek |
 | 01730 / b049 | 19. 4. 1837 | Johann | 7 | Johann Toš [~] | Hellena Strauss | očetov priimek |
 | 01730 / b052 | 28. 9. 1837 | Michael | 65 | Nicolaus Milch | Margaretha Prodarič [~] | materin priimek |

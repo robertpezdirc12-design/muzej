@@ -608,7 +608,7 @@ Skupaj 1586 vpisov; 81 različnih hišnih številk (1–88, ne vse so zasedene);
 | 20./21. 3. 1830 | Marcus | **Marcus Pidirz** | Anna Pinko | 01730 / b012 |
 | 14./15. 10. 1835 | Maria | **Marcus Pesdirz** | Anna Malešič | 01730 / b039 |
 | 15. 3. 1836 | Margaretha | Mathias Kubleš [~] | Anna Malešič | 01730 / b042 |
-| 4. 3. 1837 | Joseph | Mathias Krišan [~] | Anna Jakoščič | 01730 / b048 |
+| 4. 3. 1837 | Joseph | Mathias Krišan | Anna Jakoščič | 01730 / b048 |
 | 30. 6. 1838 | Peter | **Marcus Pedirz** | Anna Jakoščič | 01730 / b058 |
 | 15. 3. 1840 | Maria | **Marcus Pedirz** | Anna Krischan | 01730 / b071 |
 | 4. 9. 1843 | Maria | **Marcus Pedirz** | Anna Krischan | 01730 / b098 |
@@ -1914,7 +1914,7 @@ Skupaj 1586 vpisov; 81 različnih hišnih številk (1–88, ne vse so zasedene);
 
 | Datum | Otrok | Oče | Mati | Knjiga / slika |
 |---|---|---|---|---|
-| 6. 12. 1836 | Maria | Hijeronimus von Thianich [~] | Anna Strauss | 01730 / b046 |
+| 6. 12. 1836 | Maria | Hijeronimus von Thianich | Anna Strauss | 01730 / b046 |
 | 12./13. 4. 1838 | Hyeronimus | Hyeronimus von Thianich | Anna Strauss | 01730 / b057 |
 | 5. 8. 1840 | Anna | Hijeronimus von Thianich | Anna Strauss | 01730 / b074 |
 | 18. 5. 1843 | Johann | Hijeronimus von Thianich | Anna Strauss | 01730 / b096 |

@@ -1635,3 +1635,9 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 - Preverjene slike 1836 (del 10, delno); popravki v p268 in izpeljanih datotekah.
 - Popravki: b041 starša Ana-e (h. 54) Georg Pedirz in Anna Loparz, boter Mathias Pedirz potrjen; b043 botri Anna Milich in Maria Šelko, mati Ana-e (h. 62) Maria Milich, oče Margaretha-e (h. 64) Mathias Verbičar potrjen; b044 mati Ana-e (h. 19) Anna Šimič (prej »Šimonič«); mati Margareth (h. 26) Maria Franz potrjena; b045 oče Theresia-e (h. 67) Georg Pošek potrjen, boter Johann Staudacher (prej »Stamnkar«); oče Michaela (h. 6) Johann **Jakoščič** (prej »Salopek«), botra Marcus Dragoš in Dorothea Jakoščič.
 - Negotovo ostaja: družina Margaretha-e (b042, h. 20) — vrstico je treba še natančno uskladiti z levo stranjo.
+
+## Nadaljevanje 281: Preverba negotovih branj 01730, slike b046–b048 (P625)
+
+- Preverjene slike 1836–1837 (konec dela 10); popravki v p268 in izpeljanih datotekah.
+- Popravki: b046 oče Maria-e (h. 73) Hijeronimus von Thianich potrjen, boter Georg Gerdešič (prej »Sedlič«); b047 botra Agnes (h. 46) Barbara Kruzel (prej »Krišan«); b048 oče Joseph-a (h. 20) Mathias Krišan potrjen.
+- Negotovo ostaja: družina Margaretha-e (b042, h. 20).

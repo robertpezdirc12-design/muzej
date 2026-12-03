@@ -199,10 +199,10 @@ Na b025 ni gribljskih vpisov.
 | b045 | 26. 9. 1836 | Theresia | Griblje 67 | Georg Pošek | Dorothea Brinc | Johann Staudacher, **Catharina Pedirz** |
 | b045 | 26. 9. 1836 | Michael | Griblje 6 | Johann Jakoščič | Catharina Šimic | Marcus Dragoš, Dorothea Jakoščič |
 | b046 | 14. 11. 1836 | Nicolaus in Bartholoma (dvojčka) | Griblje 61 | Nicolaus Filak | Catharina Milch | Marcus Krišan, Anna Šimic |
-| b046 | 6. 12. 1836 | Maria | Griblje 73 | Hijeronimus von Thianich [~] | Anna Strauss | Georg Sedlič [~], Maria von Thianich |
-| b047 | 7. 1. 1837 | Agnes | Griblje 46 | Mathias Klobučar | Katharina Jakoščič | **Mathias Pedirz**, Barbara Krišan [~] |
+| b046 | 6. 12. 1836 | Maria | Griblje 73 | Hijeronimus von Thianich | Anna Strauss | Georg Gerdešič, Maria von Thianich |
+| b047 | 7. 1. 1837 | Agnes | Griblje 46 | Mathias Klobučar | Katharina Jakoščič | **Mathias Pedirz**, Barbara Kruzel |
 | b048 | 9. 2. 1837 | Mathias | Griblje 49 | **Johann Peddirz** | Maria Jakoščič | Joseph Kelko, Katharina Filak |
-| b048 | 4. 3. 1837 | Joseph | Griblje 20 | Mathias Krišan [~] | Anna Jakoščič | Nicolaus Milch, Katharina Klobučar |
+| b048 | 4. 3. 1837 | Joseph | Griblje 20 | Mathias Krišan | Anna Jakoščič | Nicolaus Milch, Katharina Klobučar |
 
 **Opažanja dela 10 (samo prepis, brez sklepov):** hiša 40 (Mathias Pedirz × Maria Filak) se po 1831, 1833 in 1834 pojavi tudi 4. 8. 1836; hiša 49 (Johann Peddirz) po 30. 10. 1834 tudi 9. 2. 1837. Izven Gribelj (ne prepisano, samo zabeleženo): 21. 3. 1836 v Borštu oče Georg Peddirz in mati Anna Peddirz (otrok Katharina, h. 23); 10. 5. 1837 v Otoku botra Anna Pedirz. Skupaj: **128 vpisov**.
 
