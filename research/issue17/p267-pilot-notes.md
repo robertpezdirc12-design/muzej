@@ -701,3 +701,7 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 ## Nadaljevanje 70: Griblje 1:1 — del 3 (3. 12. 2026) — P413
 
 - Prebrani trakovi s36, s62–s73 → del 3 (1844–1859). ★ Pezdirc v Gribljah se nadaljuje v 1850-ih: Katharina Pesdirc Simic h. 49 (1857), Misael Pezdirc h. 14 (1858). Nadaljevanje: s74–s146.
+
+## Nadaljevanje 71: Griblje 1:1 — del 4 (4. 12. 2026) — P414
+
+- Prebrani trakovi s74–s96 → del 4 (1859–1865). ★ Pezdirc v Gribljah tudi v 1860-ih: Janez h. 40 (1863), Janez h. 33 (1864), Barbara h. 19 (1864). Nadaljevanje: s98–s146.

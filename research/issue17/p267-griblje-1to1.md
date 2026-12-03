@@ -79,3 +79,25 @@ Griblje (v viru Grüblen/Grible) so najpogostejši kraj poročne knjige Podzemel
 | 9. 11. 1859 | Johann Križa (14, 27, vdovec) | Katarina Jaklič (Lemeš 16, 21) |
 
 **Opažanja dela 3:** priimek Pezdirc je v Gribljah prisoten tudi v 1850-ih (Katharina Pesdirc Šimič, h. 49, 1857; Misael Pezdirc, h. 14, 1858). Nadaljevanje: skeni s74+.
+## Del 4: 1859–1865 (skeni s74–s96)
+
+| Datum | Ženin (Griblje hiša, starost) | Nevesta (hiša, starost) |
+|---|---|---|
+| 20. 11. 1859 | Johann Peček (21, 38, vdovec) | Barbara Verbičan (Griblje 64, 28) — znotraj Gribelj |
+| 30. 1. 1860 | Mathias Verbičan (64, 20) | **Anna Posdirc (Griblje 53, 24)** — znotraj Gribelj |
+| 15. 2. 1860 | Mathias Strucelj (44, 21, vdovec) | Agnes Klobučar (Griblje 56, 22) — znotraj Gribelj |
+| 30. 1. 1861 | Nicolaus Želko (60, 29) | Anna Žunič (Griblje 7, 19) — znotraj Gribelj |
+| 30. 1. 1861 | Markus Straus (72, 26) | Katharina Dragoš (Dragoše 5, 24) |
+| 6. 2. 1861 | Peter Brinc (24, 27, vdovec) | Anna Straus (Griblje 71, 22) — znotraj Gribelj |
+| 26. 11. 1862 | Johan Hubler (30, 36) | Maria Starašinić, vdova Požek (Griblje 28, 35) — znotraj Gribelj |
+| 4. 2. 1863 | Johan Strucelj (5, 21) | Maria Starašinić (Krasinec 32, 18) |
+| 4. 2. 1863 | Ivan Urh (68, 20) | Maria Požek (Griblje 67, 22) — znotraj Gribelj |
+| 11. 2. 1863 | **Janez Pezdirc (40, 21)** | Anna Jakoščič (Cerkovice 10, 21) |
+| 3. 2. 1864 | Anton Brodarič (Krasinec 7, 23) | **Barbara Pezdirc (Griblje 19, 23)** |
+| 7. 2. 1864 | Mathia Žunić (11, 21) | Katharina Dragoš (Griblje 12, 17) — znotraj Gribelj |
+| 27. 4. 1864 | **Janez Pezdirc (33, 25)** | Anna Ferdič (Desinec, župnija Črnomelj 13, 22) |
+| 8. 2. 1865 | Jure Požek (28, 19) | Anna Kuhar (Griblje 27, 19) — znotraj Gribelj |
+| 15. 2. 1865 | Miho Želko (1, 32, vdovec) | Anna Jakoščič (Griblje 60, 25) — znotraj Gribelj |
+| 15. 2. 1865 | Mathias Jakoščič (6, 33) | Anna Želko (Griblje 60, 26) — znotraj Gribelj; isti dan, hiši 1/6 × 60 |
+
+**Opažanja dela 4:** Pezdirc se v Gribljah nadaljuje tudi v 1860-ih (Janez h. 40 leta 1863, Janez h. 33 leta 1864, Barbara h. 19 leta 1864, Anna Posdirc h. 53 leta 1860; na s79 tudi Anton Pezdirc iz Germa 28). Samo prepis. Nadaljevanje: skeni s98+.
