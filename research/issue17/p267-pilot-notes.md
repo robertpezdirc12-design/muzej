@@ -788,3 +788,9 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 
 - Inventory dispatchi (fetch-baptism): **01729 = 209 slik (1797–1828), 01730 = 143 slik (1829–1847), 01731 = 186 slik (1848–1870), 04104 = 200 slik (1871–1885)**; URL-vzorec potrjen (`Krstne knjige/R Podzemelj <leta>-NNNN.jpg`). Inventory JSON v `baptism-work/<book>/`.
 - Za gribljske krste 1828–1873 potrebujemo: rep 01729 (1828), celo 01730 + 01731, začetek 04104 (1871–1873). Prenosi v serijah po ~48 slik (concurrency workflow-a = 1 run hkrati).
+
+## Nadaljevanje 90: Prenos 01730 končan + pilot prepisa krstov (P433)
+
+- Prenesena celotna knjiga **01730: 143 slik** (`baptism-work/01730/b001–b143`, 3 CI serije). b001 platnica potrjuje »Liber Baptismalis 1829–1847«.
+- Format: leva stran datum/kraj (»Grüble«)/hiša/otrok/spol, desna stran oče/mati/botri/krstitelj. Pilot v novem dokumentu `p268-griblje-krsti-1to1.md` (b002–b004): 5 gribljskih krstov 1829; med botri že 1829 zapisi Pesdirz (Catharina, Mathias, Mare).
+- Naslednje: prepis 01730 naprej po slikah; vzporedno prenos 01731 (186 slik) in začetka 04104 ter repa 01729.
