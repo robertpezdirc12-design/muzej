@@ -1761,3 +1761,18 @@ Opomba: na b137 ni gribljskih vpisov.
 | b144 | 17./18. 10. 1881 | Nikolaus | Griblje 57 | Peter Pezdirec | Maria, roj. Županič | Georg Brodarič, Maria Pinc [~] |
 
 **Opažanja dela 35 (04104):** 9 vpisov; v tej knjigi skupaj 200, v vseh knjigah 977.
+
+## Knjiga 04104, del 36: slike b145–b148 (oktober 1881–januar 1882)
+
+Opomba: na b147 ni gribljskih vpisov; na tej strani se leto 1881 zaključi (»Finis anni 1881«, št. 89).
+
+| Slika | Datum | Otrok | Hiša | Oče | Mati | Botra / boter |
+|---|---|---|---|---|---|---|
+| b145 | 30. 10. 1881 | Catharina | Griblje 24 | Mathias Brinc | Barbara Jakoščič | Johann Kralj, Maria Milek |
+| b146 | 6./7. 11. 1881 | Johann | Griblje 6 | Mathias Jakoščič | Anna, roj. Željko | Georg Željko, Katharina Žunič |
+| b146 | 15. 11. 1881 | Anna | Griblje 22 | Johann Milek | Maria Perdirec | Johann Lubler [~], Barbara Brodarič |
+| b146 | 29. 11. 1881 | Maria | Griblje 42 | Georg Pezdirec | Dorothea, roj. Križan | Mathias Urh, Katharina Križan |
+| b148 | 8. 1. 1882 | Anna | Griblje 45 | — (oče ni vpisan) | Anna Straus | Miha Hušič, Anna Milek [~] |
+| b148 | 21. 1. 1882 | Maria | Griblje 15 | Johann Krasovec [~] | Maria Butala | Mathias Žunič, Anna Kralj |
+
+**Opažanja dela 36 (04104):** 6 vpisov; v tej knjigi skupaj 206, v vseh knjigah 983.

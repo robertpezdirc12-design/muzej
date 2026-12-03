@@ -1220,3 +1220,7 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 ## Nadaljevanje 194: Krsti 04104 del 35 (b141–b144) — P538
 
 - 9 vpisov (jul–okt 1881); en mrtvorojeni (b142, h.62). Knjiga 04104: 200, skupaj **977**.
+
+## Nadaljevanje 195: Krsti 04104 del 36 (b145–b148) — P539
+
+- 6 vpisov (okt 1881–jan 1882); b147 brez Gribelj, konec 1881 (Finis anni 1881). Knjiga 04104: 206, skupaj **983**.
