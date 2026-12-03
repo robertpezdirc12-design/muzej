@@ -1015,3 +1015,16 @@ Slika b001 je platnica, b002 naslovni list (»Podzemelj R 1848–1870«). Nova k
 | b110 | 24. 12. 1862 | Barbara | Griblje 29 | Mathias Milch | Katarina Simić | Michael [~], Barbara Peček |
 
 **Opažanja dela 27 (01731):** 8 vpisov; v tej knjigi skupaj 291, v obeh knjigah 643. Slika b107 brez gribljskega vpisa. Oblika priimka zdaj dosledno »Pezdirec«.
+
+## Knjiga 01731, del 28: slike b111–b114 (januar 1863 – avgust 1863)
+
+| Slika | Datum | Otrok | Hiša | Oče | Mati | Botra / boter |
+|---|---|---|---|---|---|---|
+| b112 | 18. 3. 1863 | Maria | Griblje 49 | — | Maria [~] | **Georg Pezdirec**, Maria Peček |
+| b112 | 10. 4. 1863 | Anna | Griblje 71 | Johann Štraus | Anna Stubler | Mathias [~], Maria [~] |
+| b114 | 15. 6. 1863 | Maria | Griblje 47 | Peter Klobučar | Maria Jakoščič | **Johann Pezdirec**, Agnes [~] |
+| b114 | 18. 6. 1863 | Anna | Griblje 39 | — | Anna [~] | **Johann Pezdirec**, Anna [~] |
+| b114 | 29. 6. 1863 | Peter | Griblje 1 | Nikola [~] | Anna Žunič | Peter Jakoščič, Katarina Jakoščič |
+| b114 | 29. 7. 1863 | Anna | Griblje 19 | Johann [~] | Katarina [~] | Nikolaus Muc, Maria Krucel |
+
+**Opažanja dela 28 (01731):** 6 vpisov; v tej knjigi skupaj 297, v obeh knjigah 649. Sliki b111 in b113 brez gribljskih vpisov.

@@ -1004,3 +1004,7 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 ## Nadaljevanje 140: Krsti 01731 del 27 (b107–b110) — P484
 
 - 8 vpisov (maj–dec 1862); knjiga 01731: 291, skupaj **643**.
+
+## Nadaljevanje 141: Krsti 01731 del 28 (b111–b114) — P485
+
+- 6 vpisov (jan–avg 1863); knjiga 01731: 297, skupaj **649**.
