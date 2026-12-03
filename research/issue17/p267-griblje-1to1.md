@@ -188,6 +188,131 @@ V prvem prehodu je bil del 3 le izbor; tu so imensko prebrane vse gribljske vrst
 
 **Opažanja dopolnitve A:** obdobjo 1840–1844 je enako endogamno; priimek Peddirz/Pesdirz se nadaljuje (Anna h. 52 kot nevesta 1841; Maria h. 42; Johann h. 52; Georg h. 42; Marcus h. 50) — samo prepis.
 
+## Del 3 (dopolnitev B): 1844–1850 (skeni s36–s49) — dodano P424
+
+Imensko prebrane vse vrstice, v katerih je vsaj en od zakoncev iz Gribelj (v viru »Grüble«; hišna številka ob kraju). Datumi so sidrani na grobi prepis (facts s36–s49); negotova branja [~]. Vrstica z dne 13. 6. 1845 (Vranešič × Ferdič) je že v delu 3 in tu ni podvojena.
+
+| Datum | Ženin (Griblje hiša, starost) | Nevesta (hiša, starost) |
+|---|---|---|
+| 14. 2. 1844 | Johann Brodarih [~] (7, 19) | Anna Tomšič [~] (Primostek 3, 18) |
+| 14. 2. 1844 | Mathias Starostinih [~] (32, 20) | Anna [~] (Semelj [~] 24, 19) |
+| 14. 2. 1844 | Mathias Tramarih [~] (10, 18) | Katharina Tomšič [~] (Primostek 19, 25) |
+| 22. 2. 1844 | Marcus Krišan (35, 23) | Maria [~] (Bošt [~] 18, 26) |
+| 2. 11. 1844 [~] | Georg Krišan (34, 27) | Anna Plut [~] (Prvoglave [~] 29, 31) |
+| 27. 2. 1845 [~] | Miko Brodarih [~] (7, 27) | Anna Starošinič (Krasinec 12, 18) |
+| 27. 2. 1845 [~] | Peter Tašič [~] (12, 21) | Maria Starošinič (Krasinec 12, 21) |
+| 16. 6. 1845 | Martin Šutl [~] (14, 24) | Anna Bajuk [~] (Primostek 2, 25) |
+| 29. 6. 1845 | Mathias Stegina [~] (27, 23) | Katharina Nemanich (Priložje 25, 24) |
+| 29. 6. 1845 | Johann Stegina [~] (28, 25) | **Katharina Pesdirz (Krasinec 2, 17)** |
+| 29. 6. 1845 | Joh. Zhernik [~] (Krasinec 11, 19) | **Dorothea Filak (Griblje 35, 19)** — nevesta iz Gribelj |
+| 29. 6. 1845 | Jakob Tomašinčič [~] (60, 48) | Katharina Zhernich [~] (Krasinec 11, 36) |
+| 21. 7. 1845 | Georg [~] (64, 47, vdovec) | Maria Oswald [~] (Griblje 3, 22) — znotraj Gribelj |
+| 25. 1. 1846 | Martin [~] (41) | Anna Galovič [~] (Gradac [~] 13, 34) |
+| 22. 2. 1846 | Johann Zinich [~] (Griblje 36, 29) | Maria [~] (Gradac [~] 2, 19) |
+| 23. 2. 1846 | Mathias Škubec [~] (16, 17) | Maria Pribec [~] (Dolenja vas [~] 42, 31) |
+| 20. 3. 1846 | Johann Kraševec [~] (61, 44) | Maria [~] (Griblje 73, 25) — znotraj Gribelj |
+| 26. 3. 1846 | Mathias Vunderl [~] (56, 47, vdovec) | Margareta [~] (Gradac 3, 40) |
+| 3. 5. 1846 | [~] (75, 30) | Agnes Martinčič [~] (Griblje 67, 27) — znotraj Gribelj |
+| 27. 5. 1846 | Georg Lužan [~] (30, vdovec) | Katharina [~] (Krasinec 12, 24) |
+| 14. 6. 1846 | Mathias Plut (37, 26) | Anna Marentič (Gradac [~] 14, 23) |
+| 8. 8. 1846 | Mathias [~] (52, 39) | **Katharina Pesdirz [~] (Gradac [~] 27, 20)** |
+| 20. 8. 1846 | Markus [~] (8, 29) | Anna Galovič [~] (13, 20) — znotraj Gribelj [~] |
+| 23. 11. 1846 | Misael [~] (8, 26) | Katharina [~] (Perlicha [~] 6, 21) |
+| 2. 2. 1847 | Mathias Tomaž [~] (28, 28) | Margaretha Steurer [~] (Gradac [~] 25, 24) |
+| 6. 2. 1847 | Georg Plut [~] (37) | Anna Hanig [~] (Primostek [~] 19, 30) |
+| 14. 2. 1847 | Jusip Valenta [~] (32, 20) | Maria Luštig [~] (Aloster [~] 38, 19) |
+| 14. 2. 1847 | Niklas Milč [~] (4, 26) | Barbara Horvay [~] (Primostek 19, 24) |
+| 3. 2. 1847 | Mathias [~] (21, 18) | Anna Mallešič [~] (Gradac 21, 21) |
+| 5. 2. 1847 | Mathias Novak (2, 20) | Katharina [~] (Otok 18, 20) |
+| 5. 2. 1847 | Misael Novak (16, 35) | Barbara [~] (Oblok [~] 17, 23) |
+| 5. 2. 1847 | Martin Vojinč [~] (35, 20) | Katharina Horvay [~] (Bošt [~] 3, 19) |
+| 10. 2. 1847 | Peter Gzubni [~] (6, 21) | Maria [~] (Gradac [~] 17, 19) — znotraj Gribelj [~] |
+| 10. 2. 1847 | Johann [~] (2, 39) | **Katharina Pesdirz (Krasinec 28, 24, vdova)** |
+| 19. 5. 1847 | Johann [~] (21, 28) | Barbara Dervy [~] (Griblje 75, 19) — znotraj Gribelj |
+| 6. 10. 1847 | Joseph [~] (34, 30) | **Maria Moltinger [~] (Griblje 31, 23)** — znotraj Gribelj |
+| 9. 2. 1848 | Georg [~] (3, 21) | Maria [~] (Pobrežje [~] 22, 22) |
+| 9. 2. 1848 | Markus Krišan (36, 29, vdovec) | Anna [~] (Priložje 28, 24) |
+| 9. 2. 1848 | Markus [~] (43, 23) | Barbara [~] (Krasinec 42, 27) |
+| 5. 3. 1848 [~] | Martin [~] (12, 45, vdovec) | Maria Filak (Griblje 23, 29) — znotraj Gribelj |
+| 13. 11. 1848 | Joseph Predrig [~] (10, 39) | Theresia [~] (Gradac [~] 33, 24) |
+| 13. 11. 1848 | Georg [~] (29, 27) | **Anna Pridrig (Griblje 20, 20)** — znotraj Gribelj |
+| 14. 2. 1849 | Markus [~] (13, 42) | Anna [~] (Gradac [~] 1, 33, vdova) |
+| 14. 2. 1849 | Mathias Lužan [~] (24, 46, vdovec) | Katharina [~] (Griblje 64, 30) — znotraj Gribelj |
+| 14. 2. 1849 | Georg [~] (19, 20) | Katharina [~] (Krasinec 4, 20) |
+| 14. 2. 1849 | Niklas Milč (19, 28, vdovec) | Barbara Vojinč [~] (Krasinec 35, 24) |
+| 14. 2. 1849 | Georg [~] (30, 28) | Maria [~] (Krasinec 6, 36) |
+| 14. 2. 1849 | Johann Krišan (63, 29, vdovec) | Maria [~] (Griblje 49, 22) — znotraj Gribelj |
+| 14. 2. 1849 | Misael [~] (19) | Katharina [~] (Gradac [~] 25, 17) |
+| 14. 2. 1849 | Niklas [~] (37) | Maria [~] (Krasinec 40, 19) |
+| 2. 5. 1849 | Mathias [~] (42) | Margaretha [~] (Krasinec 18, 46) |
+| 19. 6. 1849 | Mathias Plut [~] (22, 38) | Maria [~] (Priložje 29, 21) |
+| 4. 11. 1849 | Mathias [~] (29, 53, vdovec) | Anna Krišan (Oblok [~] 16, 27) |
+| 4. 11. 1849 | Niklas Lužan [~] (3, 23) | Anna [~] (Gradac [~] 13, 26) |
+| 4. 11. 1849 | Johann Novak [~] (23) | Anna Mihelič (Gradac 10, 23) |
+| 4. 11. 1849 | Joseph [~] (34, 30) | Maria [~] (Griblje 31, 23) — znotraj Gribelj |
+| 28. 11. 1849 | Georg [~] (7, 34) | Anna [~] (Gradac 29, 35) |
+| 20. 1. 1850 [~] | Georg [~] (3, 21) | Maria [~] (Pobrežje [~] 22, 22) |
+| 6. 2. 1850 [~] | Markus Krišan (36, 29, vdovec) | Anna [~] (Priložje 28, 24) |
+| 6. 2. 1850 [~] | Markus [~] (43, 22) | Barbara Stanberg [~] (Krasinec 42, 27) |
+| 12. 5. 1850 | Mathias [~] (13, 19) | **Maria Pesdirz (Otok 40, 19)** |
+| 15. 9. 1850 | Joseph Falix [~] (8, 26) | **Katharina Pesdirz (Gradac [~] 6, 25)** |
+| 15. 9. 1850 | Mathias Filak (29, 20) | Katharina [~] (Križevska vas [~] 29, 24) |
+| 3. 11. 1850 | Mathias [~] (52, 43, vdovec) | Maria [~] (Gradac 31, 24) |
+
+**Opažanja dopolnitve B:** gribljska endogamija se nadaljuje tudi 1844–1850 (številne poroke znotraj vasi, množični dan 14. 2. 1849). Priimek v oblikah Pesdirz/Pesdirz se v tem obdobju pojavlja pri nevestah iz Krasinca in Gradaca ter pri nevesti z Otoka (12. 5. 1850) — samo prepis, brez sklepov.
+
+## Del 3 (dopolnitev C): 1851–1856 (skeni s50–s61) — dodano P424
+
+| Datum | Ženin (Griblje hiša, starost) | Nevesta (hiša, starost) |
+|---|---|---|
+| 12. 2. 1851 | Markus [~] (10, 20) | Anna Balio [~] (Podzemelj [~] 1, 21) |
+| 19. 2. 1851 | Markus Jozipuar [~] (36, 35, vdovec) | Anna Horvay [~] (Primostek [~] 18, 20) |
+| 19. 2. 1851 | Mathias Vošeninč [~] (20, 29, vdovec) | Katharina Horvay [~] (Gradac [~] 38, 29) |
+| 19. 2. 1851 | Jakob Plut (41, 23) | Anna [~] (Otok 18, 20) |
+| 19. 2. 1851 | Markus Grišec [~] (30, 18) | **Maria Pesdirz (Otok 1, 19)** |
+| 19. 2. 1851 | Joseph Oberman [~] (10, 24) | Barbara Malešič (Otok 4, 17) |
+| 19. 2. 1851 | Mathias Horvay [~] (17, 22) | Margaretha Horvay [~] (Križevska vas [~] 3, 19) |
+| 19. 2. 1851 | Johann [~] (47, 21) | **Anna Kublev [~] (Griblje 20, 20)** — znotraj Gribelj |
+| 19. 2. 1851 | Georg Krišan (23, 24) | **Anna Pesdirz (Lovrin [~] 23, 20)** |
+| 19. 2. 1851 | Mathias Filak (34, 49, vdovec) | Katharina [~] (Male Loke [~] (Hrvaška) 1, 49) |
+| 7. 1. 1851 [~] | Mathias [~] (29) | Helena [~] (8, 21) |
+| 23. 1. 1853 | Joseph Mlakar [~] (Gradac [~] 66, 45) | Maria [~] (Gradac [~] 1, 28) |
+| 2. 2. 1853 | Mathias [~] (28, 29) | Gertrud [~] (Gradac 7, 49) |
+| 2. 2. 1853 | Georg [~] (22, 36, vdovec) | **Katharina Malovrhain [~] (Griblje 46, 21)** — znotraj Gribelj |
+| 2. 2. 1853 | Mathias Milah [~] (29, 32, vdovec) | **Katharina [~] (Griblje 38, 34)** — znotraj Gribelj |
+| 2. 2. 1853 | Mathias Mutz [~] (21, 24) | Maria Grišec [~] (Otok 1, 24, vdova) |
+| 2. 2. 1853 | Georg Novak (6, 24) | Helena Horvay [~] (Dragatuš [~] 3, 18) |
+| 6. 2. 1853 [~] | Mathias [~] (34, 30) | Anna [~] (Krasinec 33, 22) |
+| 1. 2. 1854 | Michl [~] (18, 20) | Katharina [~] (Pobrežje [~] 14, 23) |
+| 8. 2. 1854 | Niklas [~] (11, 18) | Maria [~] (Oblok [~] 18, 18) |
+| 8. 2. 1854 | Peter [~] (11, 40, vdovec) | Maria [~] (Dragatuš [~] 19, 24) |
+| 15. 2. 1854 | Misael [~] (19, 22, vdovec) | **Katharina Pesdirz (Podzemelj [~] 10, 25)** |
+| 22. 2. 1854 | Joseph [~] (19, 19) | Anna [~] (Dolenja vas [~] 3, 18) |
+| 26. 2. 1854 | Mathias Minz [~] (8, 31) | Maria Plut (Krasinec 41, 15) |
+| 26. 2. 1854 | Johann [~] (9, 22) | **Anna Pesdirz (Aichel [~] 4, 23)** |
+| 26. 2. 1854 | Joseph [~] (34, 35) | **Anna [~] (Griblje 44, 19)** — znotraj Gribelj |
+| 26. 2. 1854 | Georg [~] (35, 20) | **Anna Pesdirz (Griblje 34, 17)** — znotraj Gribelj |
+| 14. 2. 1855 | Georg [~] (18, 23) | Theresia [~] (Krasinec 2, 18) |
+| 14. 2. 1855 | Mathias [~] (2, 41, vdovec) | **Anna [~] (Griblje 18, 26)** — znotraj Gribelj |
+| 14. 2. 1855 [~ leto 1855] | Mathias Mulz [~] (17, 41, vdovec) | Maria Filak (Gradac [~] 3, 34) |
+| 14. 2. 1855 | Georg [~] (4, 47, vdovec) | Barbara [~] (Oblok [~] 18, 40, vdova Pesdirz [~]) |
+| 14. 2. 1855 | Markus Mihatelič [~] (3, 34) | Maria Plut (Krasinec 36, 34) |
+| 14. 2. 1855 | Mathias Podana [~] (6, 29) | Barbara [~] (Krasinec 19, 30) |
+| 14. 2. 1855 | Mathias Millik [~] (26, 20) | Helena Horvay [~] (Primostek [~] 16, 18) |
+| 14. 2. 1855 | Georg [~] (17, 19) | Barbara [~] (Krasinec 40, 19) |
+| 14. 2. 1855 | Georg [~] (6, 26) | Maria [~] (Gradac [~] 23, 24) |
+| 14. 11. 1855 | Niklas [~] (29, 23) | Barbara [~] (Primostek [~] 2, 16) |
+| 23. 11. 1855 | Georg [~] (8, 19) | **Anna [~] (Griblje 12, 19)** — znotraj Gribelj |
+| 23. 11. 1855 | Mathias [~] (4, 24) | Maria [~] (Krasinec 28, 16) |
+| 23. 11. 1855 | Johann [~] (43, 32) | **Maria [~] (Griblje 1, 42)** — znotraj Gribelj |
+| 23. 11. 1855 | Andreas [~] (10, 30) | **Anna [~] (Griblje 23, 26)** — nevesta hči iz Gribelj [~] |
+| 22. 1. 1856 | Mathias [~] (18, 23) | Katharina [~] (Krasinec 32, 17) |
+| 23. 1. 1856 | Peter [~] (24, 21) | **Barbara Gzuberin [~] (Griblje 6, 19)** — znotraj Gribelj |
+| 30. 1. 1856 | Mathias Plut (42, 49) | Maria [~] (Gradac 19, 36) |
+| 30. 1. 1856 | Mathias [~] (8, 48, vdovec) | Maria [~] (Dragatuš [~] 3, 47, vdova) |
+
+**Opažanja dopolnitve C:** obdobje 1851–1856 ohranja vzorec (množični februarski dnevi, poroke znotraj Gribelj); priimek Pesdirz/Pesdirz se pojavlja pri nevestah z Otoka, iz Podzemlja in iz Gribelj (h. 34, 1854). S tem je imenski prepis Gribelj 1828–1873 brez vrzeli.
+
 ## Skupni povzetek serije Griblje 1:1 (1828–1873)
 
 Griblje so skozi celotno obdobje izrazito endogamna vas: velik delež porok znotraj vasi, pogoste vzajemne poroke dveh hiš isti dan (npr. 1836 hiši 9 × 63; 1868 hiši 46 × 65) in poroke z enakim priimkom obeh zakoncev. Vodilni priimki: Križan, Klobučar, Šimič, Filak, Milik/Millik, Brinc, Jakoščič, Kambič. Priimek **Pesdirz/Pesdirc/Pezdirc** se v Gribljah pojavlja skozi vsa desetletja (1831–1833 zgoščeno; 1867 celo poroka Pezdirc × Pezdirc) — vzporedno s Krasincem, Priložjem (samo posredno) in Podzemljem; dokumentirani so izključno prepisi iz vira, brez sklepov o sorodstvu med nosilci priimka.

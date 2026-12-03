@@ -743,3 +743,10 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 - **Uporabnikova usmeritev: odslej samo Griblje** (muzej Gribelj); druge krajevne serije zakljucene in zdruzene.
 - Iz prepisa izpeljan `p267-griblje-register.md` + `.csv` (107 vpisov, kazalo po 67 hisnih stevilkah, statistika; 62 % porok znotraj Gribelj).
 - Register je pokazal vrzel 1840–1856 (del 3 je bil izbor). Generiranih 35 trakov `gr2/` za s26–s61 (125 kandidatnih vrstic, v viru »Grüble«). Prebrani s26–s35 → **dopolnitev A (1840–1844, 26 vpisov)** v gribljski dokument; Peddirz se nadaljuje (h. 52 nevesta 1841, h. 42, h. 52 zenin, h. 50). Nadaljevanje: dopolnitvi B (1845–1850, s36–s49) in C (1851–1856, s50–s61), nato register regenerirati.
+
+## Nadaljevanje 81: Griblje dopolnitvi B+C (1844–1856) — P424 (5. 12. 2026)
+
+- Prebrani trakovi gr2/g36–g61 (s36–s61; g52 ne obstaja — s52 brez kandidatov). Vpisani **dopolnitev B (1844–1850, 65 vpisov)** in **dopolnitev C (1851–1856, 45 vpisov)** v `p267-griblje-1to1.md`. S tem je imenski prepis Gribelj 1828–1873 **brez vrzeli**.
+- Register regeneriran: skupaj vpisi z vsaj enim gribljskim zakoncem; vrzel 1840–1856 zapolnjena.
+- Pesdirz/Pesdirc v dopolnitvah: neveste iz Krasinca (1845, 1847), Gradaca (1846, 1850), Otoka (1850, 1851), Podzemlja (1854) in Gribelj h. 34 (1854) — samo prepis.
+- Trakovi `gr2/` po vpisu odstranjeni (skeni ostanejo v `p267-work/`).
