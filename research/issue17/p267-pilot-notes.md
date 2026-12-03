@@ -840,3 +840,8 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 ## Nadaljevanje 101: Krsti 01730, del 12 (b057–b064) — P444
 
 - 22 vpisov (feb 1838–apr 1839); skupaj **167**.
+
+## Nadaljevanje 102: Krsti 01730, del 13 (b065–b072) — P445
+
+- 20 vpisov (jun 1839–jun 1840); skupaj **187**.
+- Run 04104 49–96 (47089543256) je dolgo `in_progress` — preveriti/preklicati ob naslednjem koraku; prepis 01730 ni odvisen od njega.
