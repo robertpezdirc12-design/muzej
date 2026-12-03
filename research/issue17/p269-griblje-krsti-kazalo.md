@@ -156,7 +156,7 @@ Izpeljano programsko iz imenskega prepisa `p268-griblje-krsti-1to1.md`. Strojno 
 
 ## Oblike zapisa priimka Pezdir* — omembe oseb po knjigah
 
-Šteje vse izrecno imenovane osebe (očete, matere, botre), katerih zapisani priimek se začne s Pe-/Pa-/Per-/Be- in vsebuje -dir-/-der-/-dic-. Oblike so navedene ločeno, brez združevanja.
+Šteje vse izrecno imenovane osebe (očete, matere, botre), katerih zapisani priimek se začne s P-/B- in vsebuje -dir-/-der-/-dic-/-dri-. Oblike so navedene ločeno, brez združevanja.
 
 | Oblika | 01729 | 01730 | 01731 | 04104 | Skupaj |
 |---|---:|---:|---:|---:|---:|
@@ -166,18 +166,23 @@ Izpeljano programsko iz imenskega prepisa `p268-griblje-krsti-1to1.md`. Strojno 
 | Pesdirz | 77 | 29 | 0 | 0 | 106 |
 | Perdirec | 0 | 0 | 24 | 20 | 44 |
 | Pederz | 36 | 0 | 0 | 0 | 36 |
+| Pidirz | 0 | 33 | 0 | 0 | 33 |
 | Peddirz | 14 | 3 | 0 | 0 | 17 |
+| Poderz | 12 | 0 | 0 | 0 | 12 |
 | Pesderz | 11 | 0 | 0 | 0 | 11 |
 | Padirec | 0 | 0 | 7 | 1 | 8 |
 | Paderz | 2 | 0 | 0 | 0 | 2 |
 | Padirz | 0 | 0 | 2 | 0 | 2 |
 | Pedirec | 0 | 0 | 2 | 0 | 2 |
+| Piderz | 1 | 0 | 0 | 0 | 1 |
 | Pezderka | 1 | 0 | 0 | 0 | 1 |
 | Pasdirz | 0 | 1 | 0 | 0 | 1 |
 | Pedirc | 0 | 1 | 0 | 0 | 1 |
+| Pszdirz | 0 | 1 | 0 | 0 | 1 |
+| Padrica | 0 | 0 | 1 | 0 | 1 |
 | Pedice | 0 | 0 | 1 | 0 | 1 |
 | Perdič | 0 | 0 | 0 | 1 | 1 |
-| **Skupaj** | **301** | **147** | **193** | **127** | **768** |
+| **Skupaj** | **314** | **181** | **194** | **127** | **816** |
 
 ## Opombe
 

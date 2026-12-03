@@ -1421,4 +1421,4 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 ## Nadaljevanje 244: Register in kazalo krstov (P588)
 
 - Iz p268 programsko izpeljan register `p269-griblje-krsti-register.csv` (1586 vrstic; po knjigah 516/352/425/293 — ujema se s prepisom).
-- Kazalo `p269-griblje-krsti-kazalo.md`: priimki očetov in omembe oseb po knjigah, oblike zapisane ločeno (brez združevanja); Pezdir*-oblike skupaj 777 omemb (največ Pezdirec 197, Pedirz 178, Pezdirc 160, Pesdirz 105, Perdirec 44, Pidirz 33).
+- Kazalo `p269-griblje-krsti-kazalo.md`: priimki očetov in omembe oseb po knjigah, oblike zapisane ločeno (brez združevanja); Pezdir*-oblike skupaj 816 omemb (največ Pezdirec 197, Pedirz 178, Pezdirc 160, Pesdirz 106, Perdirec 44, Pederz 36, Pidirz 33).
