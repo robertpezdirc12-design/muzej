@@ -2035,3 +2035,22 @@ Opomba: branje stare kurzive je pogosto negotovo [~].
 | b016 | 28. 8. 1798 | Mathias | Griblje 1 | Ivan Hlebec | Catharina Križan | Jure Šimec, ... Kralj... [~] |
 
 **Opažanja dela 4 (01729):** 6 vpisov; v tej knjigi skupaj 31, v vseh knjigah 1101.
+
+## Knjiga 01729, del 5: slike b017–b020 (september 1798–februar 1799)
+
+Opomba: branje stare kurzive je pogosto negotovo [~].
+
+| Slika | Datum | Otrok | Hiša | Oče | Mati | Botra / boter |
+|---|---|---|---|---|---|---|
+| b017 | 22. 9. 1798 | Catharina | Griblje 28 | Mathe Pehlić | Catharina Mak... [~] | Mathe Križan, Maria ... [~] |
+| b017 | 27. 9. 1798 | Jure [~] | Griblje 3 | Mathe Jastlevič [~] | Ana Pederz | ... Klepec [~], Maria ... [~] |
+| b018 | 7. 11. 1798 | Georgius | Griblje 9 | Joannes Filič | Maria, roj. Križan | Joannes Vi... [~], ... Jast... [~] |
+| b019 | 20. 11. 1798 | Georgius | Griblje [~] | Stane Pederz | Barbara Post... [~] | Ivan Klepec, Maria Post... [~] |
+| b019 | 30. 11. 1798 | Nicolaus | Griblje 16 | Michael Križan | Catharina Š... [~] | Nicolaus Filak, Catharina Pederz |
+| b019 | 4. 12. 1798 | Mathias | Griblje 24 | Nicolaus Šimec [~] | Maria Klepec | Gregorius Pederz, Anna Križan |
+| b019 | 26./27. 12. 1798 | Catharina | Griblje 26/9 [~] | Nicolaus Jurjevčič [~] | Catharina Križan | Mathias Jast... [~], Dora Kralj |
+| b020 | 15. 1. 1799 | Maria | Griblje 42 | Marko Pederz | Dora ... [~] | Jure Križan, Ana Urh |
+| b020 | 29. 1. 1799 | Mathe | Griblje 4 | Mathe Josefčič [~] | Dora Dus... [~] | Michael Josef... [~], Ana Filak |
+| b020 | 24. 2. 1799 | Anna | Griblje 6 | Joannes ... [~] | Maria, roj. ... [~] | Martinus ... [~], Maria ... [~] |
+
+**Opažanja dela 5 (01729):** 10 vpisov; v tej knjigi skupaj 41, v vseh knjigah 1111.
