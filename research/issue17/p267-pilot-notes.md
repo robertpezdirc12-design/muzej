@@ -649,3 +649,11 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 - ★ ★ **Prilosje 35** (1870) in **Prilosje 30** (8. 2. 1871) — klasična hišna številka 30 potrjena še v 1871.
 - ★ s132 št. 7: ženin iz izreza »Geo… Pez…?« [~] — samo zabeleženo.
 - Serija s62–s133 skupaj: 339 vrstic; **korpus s23–s133 = 675 vrstic** (1839–1871). Ostane: s134–s147 (1871–1873) — zakljucek knjige.
+
+## Nadaljevanje 63: s134–s147 (3. 12. 2026) — facts v `p267-s134…s147-facts.json` — ★ ★ ★ KNJIGA ZAKLJUCENA
+
+- **62 vrstic** (februar 1871 – junij 1873); nova leta **1872 (s138), 1873 (s143)**; s140 = prazna stran, s147 = platnica.
+- ★ ★ Dan **15. 2. 1871 = ×10** — izenačen rekord knjige (3. 2. 1864); 19. 2. 1873 ×8; februar 1872 v kratki obliki datumov.
+- ★ ★ **Prilosje 32 in Prilosje 26 (1872)** ter **Prilosje 25 (avgust 1873)** — Priložje je prisotno do zadnjega leta knjige; zadnji vpis: 11. 6. 1873 (s146).
+- ★ Ženin »in Steiermark« (s143) — geografsko najdaljši vpis; 1873 vijolično črnilo/nova roka.
+- **KONCNO STANJE: serija s62–s147 = 401 vrstic; KORPUS s23–s147 = 737 vrstic (1839–1873)** — celotna porocna knjiga Podzemelj 1828–1873 je zdaj grobo prepisana od s23 do konca (s1–s22 = zacetek 1828–1838 ostaja zunaj serije P267).

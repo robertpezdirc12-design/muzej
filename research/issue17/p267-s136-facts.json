@@ -1,0 +1,36 @@
+{
+  "faza": "P372",
+  "opseg": "s136 — 3 vrstice (st. 20–22; junij–julij 1871)",
+  "metoda": "grobo branje iz izrezov p267-work (dates + L vrstice); desna stran ni brana 1:1 — vse z [~]",
+  "datum": "3. 12. 2026",
+  "vir": "Matricula Online 01738, Podzemelj, Porocna knjiga 1828–1873; CI fetch-matricula",
+  "leto": "1871",
+  "folio": "margini niso berljivi v izrezih [~]",
+  "x_open": [],
+  "VPISI_s136": [
+    {
+      "st": 20,
+      "datum": "12. junij 1871",
+      "kraja": "Gradac 46 (zenin) / [~] (nevesta)",
+      "zenin": "… [~]",
+      "nevesta": "… [~]",
+      "opomba": ""
+    },
+    {
+      "st": 21,
+      "datum": "25. junij 1871",
+      "kraja": "Krasinec 37 (zenin) / [~] (nevesta)",
+      "zenin": "… [~]",
+      "nevesta": "… [~]",
+      "opomba": ""
+    },
+    {
+      "st": 22,
+      "datum": "9. julij 1871",
+      "kraja": "Primostek 10 (zenin) / [~] (nevesta)",
+      "zenin": "… [~]",
+      "nevesta": "… [~]",
+      "opomba": ""
+    }
+  ]
+}

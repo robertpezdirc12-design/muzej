@@ -1,0 +1,68 @@
+{
+  "faza": "P379",
+  "opseg": "s143 — 7 vrstic (st. 26–29 iz 1872 + st. 1–3 iz 1873)",
+  "metoda": "grobo branje iz izrezov p267-work (dates + L vrstice); desna stran ni brana 1:1 — vse z [~]",
+  "datum": "3. 12. 2026",
+  "vir": "Matricula Online 01738, Podzemelj, Porocna knjiga 1828–1873; CI fetch-matricula",
+  "leto": "1872–1873",
+  "folio": "margini niso berljivi v izrezih [~]",
+  "x_open": [],
+  "VPISI_s143": [
+    {
+      "st": 26,
+      "datum": "8. november 1872",
+      "kraja": "Gono…? (na Stajerskem) [~] (zenin) / [~] (nevesta)",
+      "zenin": "… [~]",
+      "nevesta": "… [~]",
+      "opomba": "★ 'in Steiermark' — najdaljsa razdalja v korpusu [~]"
+    },
+    {
+      "st": 27,
+      "datum": "17. november 1872 [~]",
+      "kraja": "Dobravice 16 (zenin) / [~] (nevesta)",
+      "zenin": "… [~]",
+      "nevesta": "… [~]",
+      "opomba": ""
+    },
+    {
+      "st": 28,
+      "datum": "17. november 1872 [~]",
+      "kraja": "Zerbit…? 12 [~] (zupnija Lipnik na Hrvaskem; zenin) / [~] (nevesta)",
+      "zenin": "… [~]",
+      "nevesta": "… [~]",
+      "opomba": "★ in Croatien"
+    },
+    {
+      "st": 29,
+      "datum": "24. november 1872 [~]",
+      "kraja": "Grüblen 57 (zupnija Crnomelj; zenin) / [~] (nevesta)",
+      "zenin": "… [~]",
+      "nevesta": "… [~]",
+      "opomba": "★ Pfarr Cernemel; konec 1872"
+    },
+    {
+      "st": 1,
+      "datum": "29. januar 1873",
+      "kraja": "Grüblen 62 (zenin) / [~] (nevesta)",
+      "zenin": "… [~]",
+      "nevesta": "… [~]",
+      "opomba": "★ ★ NOVO LETO 1873 (brez izrecne letnice ob prvem vpisu [~])"
+    },
+    {
+      "st": 2,
+      "datum": "5. februar 1873",
+      "kraja": "Cerkovice 18 (zenin) / [~] (nevesta)",
+      "zenin": "… [~]",
+      "nevesta": "… [~]",
+      "opomba": ""
+    },
+    {
+      "st": 3,
+      "datum": "5. februar 1873",
+      "kraja": "Grüblen 28 (zenin) / [~] (nevesta)",
+      "zenin": "… [~]",
+      "nevesta": "… [~]",
+      "opomba": ""
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "faza": "P382",
+  "opseg": "s146 — 1 vrstica (st. 18?; 11. junij 1873)",
+  "metoda": "grobo branje iz izrezov p267-work (dates + L vrstice); desna stran ni brana 1:1 — vse z [~]",
+  "datum": "3. 12. 2026",
+  "vir": "Matricula Online 01738, Podzemelj, Porocna knjiga 1828–1873; CI fetch-matricula",
+  "leto": "1873",
+  "folio": "margini niso berljivi v izrezih [~]",
+  "x_open": [],
+  "VPISI_s146": [
+    {
+      "st": 18,
+      "datum": "11. junij 1873 [~]",
+      "kraja": "Grüblen (hisna precrtana/ni berljiva) (zenin) / [~] (nevesta)",
+      "zenin": "… [~]",
+      "nevesta": "… [~]",
+      "opomba": "★ ZADNJI VPIS KNJIGE [~]; stevilka vpisa negotova"
+    }
+  ]
+}

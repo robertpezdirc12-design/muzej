@@ -1,0 +1,36 @@
+{
+  "faza": "P373",
+  "opseg": "s137 — 3 vrstice (st. 23–25; avgust–november 1871)",
+  "metoda": "grobo branje iz izrezov p267-work (dates + L vrstice); desna stran ni brana 1:1 — vse z [~]",
+  "datum": "3. 12. 2026",
+  "vir": "Matricula Online 01738, Podzemelj, Porocna knjiga 1828–1873; CI fetch-matricula",
+  "leto": "1871",
+  "folio": "margini niso berljivi v izrezih [~]",
+  "x_open": [],
+  "VPISI_s137": [
+    {
+      "st": 23,
+      "datum": "6. avgust 1871",
+      "kraja": "Grüblen 30? [~] (zenin) / [~] (nevesta)",
+      "zenin": "… [~]",
+      "nevesta": "… [~]",
+      "opomba": ""
+    },
+    {
+      "st": 24,
+      "datum": "25. oktober 1871",
+      "kraja": "Grüblen 13 (zenin) / [~] (nevesta)",
+      "zenin": "… [~]",
+      "nevesta": "… [~]",
+      "opomba": ""
+    },
+    {
+      "st": 25,
+      "datum": "29. november 1871",
+      "kraja": "Cerkovice 14 (zenin) / [~] (nevesta)",
+      "zenin": "… [~]",
+      "nevesta": "… [~]",
+      "opomba": "konec leta 1871"
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "faza": "P370",
+  "opseg": "s134 — 4 vrstice (st. 11–14; 15. februar 1871)",
+  "metoda": "grobo branje iz izrezov p267-work (dates + L vrstice); desna stran ni brana 1:1 — vse z [~]",
+  "datum": "3. 12. 2026",
+  "vir": "Matricula Online 01738, Podzemelj, Porocna knjiga 1828–1873; CI fetch-matricula",
+  "leto": "1871",
+  "folio": "margini niso berljivi v izrezih [~]",
+  "x_open": [],
+  "VPISI_s134": [
+    {
+      "st": 11,
+      "datum": "15. februar 1871",
+      "kraja": "Gradac 75 (zenin) / [~] (nevesta)",
+      "zenin": "… [~]",
+      "nevesta": "… [~]",
+      "opomba": "★ mnozicni dan 15. 2. 1871 se nadaljuje s s133 (zdaj ×4); Gradac hisna 75"
+    },
+    {
+      "st": 12,
+      "datum": "15. februar 1871",
+      "kraja": "Drasic? 5 [~] (zupnija Metlika; zenin) / [~] (nevesta)",
+      "zenin": "… [~]",
+      "nevesta": "… [~]",
+      "opomba": "×5"
+    },
+    {
+      "st": 13,
+      "datum": "15. februar 1871",
+      "kraja": "Cerkovice 25 (zenin) / [~] (nevesta)",
+      "zenin": "… [~]",
+      "nevesta": "… [~]",
+      "opomba": "×6"
+    },
+    {
+      "st": 14,
+      "datum": "15. februar 1871",
+      "kraja": "Grüblen 8 (zenin) / [~] (nevesta)",
+      "zenin": "… [~]",
+      "nevesta": "… [~]",
+      "opomba": "×7"
+    }
+  ]
+}

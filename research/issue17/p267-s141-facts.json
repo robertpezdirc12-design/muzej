@@ -1,0 +1,60 @@
+{
+  "faza": "P377",
+  "opseg": "s141 — 6 vrstic (st. 13–18; februar–maj 1872)",
+  "metoda": "grobo branje iz izrezov p267-work (dates + L vrstice); desna stran ni brana 1:1 — vse z [~]",
+  "datum": "3. 12. 2026",
+  "vir": "Matricula Online 01738, Podzemelj, Porocna knjiga 1828–1873; CI fetch-matricula",
+  "leto": "1872",
+  "folio": "margini niso berljivi v izrezih [~]",
+  "x_open": [],
+  "VPISI_s141": [
+    {
+      "st": 13,
+      "datum": "7. februar 1872 [~]",
+      "kraja": "Otok 8 (zenin) / [~] (nevesta)",
+      "zenin": "… [~]",
+      "nevesta": "… [~]",
+      "opomba": "dan 7. 2. = ×8 skupaj cez prazno stran s140"
+    },
+    {
+      "st": 14,
+      "datum": "7. februar 1872 [~]",
+      "kraja": "Prilosje 32 (zenin) / [~] (nevesta)",
+      "zenin": "… [~]",
+      "nevesta": "… [~]",
+      "opomba": "★ ★ Prilosje 32 — Prilozje v 1872!"
+    },
+    {
+      "st": 15,
+      "datum": "7. februar 1872 [~]",
+      "kraja": "Gradac 15 (zenin) / [~] (nevesta)",
+      "zenin": "… [~]",
+      "nevesta": "… [~]",
+      "opomba": ""
+    },
+    {
+      "st": 16,
+      "datum": "11. februar 1872 [~]",
+      "kraja": "Drenovica? 7 [~] (zupnija Lipnik?; zenin) / [~] (nevesta)",
+      "zenin": "… [~]",
+      "nevesta": "… [~]",
+      "opomba": "cezmejno [~]"
+    },
+    {
+      "st": 17,
+      "datum": "11. februar 1872 [~]",
+      "kraja": "Zast…vice? 6 [~] (zupnija Crnomelj; zenin) / [~] (nevesta)",
+      "zenin": "… [~]",
+      "nevesta": "… [~]",
+      "opomba": "★ Pfarr Cernemel"
+    },
+    {
+      "st": 18,
+      "datum": "5. maj 1872",
+      "kraja": "Cerkovice 3 (zenin) / [~] (nevesta)",
+      "zenin": "… [~]",
+      "nevesta": "… [~]",
+      "opomba": ""
+    }
+  ]
+}
