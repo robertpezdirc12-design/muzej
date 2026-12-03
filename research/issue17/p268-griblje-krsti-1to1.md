@@ -1392,3 +1392,17 @@ Slika b001 je platnica, b002 naslovni list (»Podzemelj R 1848–1870«). Nova k
 | b036 | 25./26. 12. 1873 | Katharina | Griblje 11 | Mathias Žunič | Katharina Dragoš | Georg Šimić, Katharina Jakoščič |
 
 **Opažanja dela 8 (04104):** 7 vpisov; v tej knjigi skupaj 54, v vseh knjigah 831. Konec leta 1873. Johann Pezdirec × Anna Perdirec (h.53) nadaljujeta.
+
+## Knjiga 04104, del 9: slike b037–b040 (januar–marec 1874)
+
+| Slika | Datum | Otrok | Hiša | Oče | Mati | Botra / boter |
+|---|---|---|---|---|---|---|
+| b037 | 14. 1. 1874 | Anton | Griblje 12 | Johann Dragoš | Anna Dragoš | Johann Jakoščič, Anna Jakoščič |
+| b038 | 7./8. 2. 1874 | Anna | Griblje 46 | Marcus Klobučar | Katharina Milek | Mathias Šulić, Anna Milek |
+| b038 | 17. 2. 1874 | Anna | Griblje 25 | Mathias Brinc | Maria Muvrin | Peter Milek, Anna Hustar |
+| b039 | 13. 3. 1874 | Katharina | Griblje 44 | Mathias Strucelj | Agnes Klobučar | Markus Strucelj, Maria Klobučar |
+| b039 | 15./16. 3. 1874 | Mathias | Griblje 18 | Georg Šimić | Theresia Klepec | Mathias Žunič, Anna Jakoščič |
+| b039 | 19. 3. 1874 | Maria | Griblje 48 | Johann Klobučar | Barbara Pezdirec | Mathias Strucelj, Barbara Brodarič |
+| b040 | 21. 3. 1874 | Mathias | Griblje 39 | Miha Šimić | Katharina Jakoščič | Anton Brodarič, Maria Klobučar |
+
+**Opažanja dela 9 (04104):** 7 vpisov; v tej knjigi skupaj 61, v vseh knjigah 838. Na b037 prehod v leto 1874 (»Joseph annus Domini 1874«). Johann Klobučar × Barbara Pezdirec (h.48) nadaljujeta kot v 1872.

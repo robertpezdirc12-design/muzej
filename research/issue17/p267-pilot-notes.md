@@ -1112,3 +1112,7 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 ## Nadaljevanje 167: Krsti 04104 del 8 (b033–b036) — P511
 
 - 7 vpisov (sep–dec 1873); knjiga 04104: 54, skupaj **831**.
+
+## Nadaljevanje 168: Krsti 04104 del 9 (b037–b040) — P512
+
+- 7 vpisov (jan–mar 1874); knjiga 04104: 61, skupaj **838**. Prehod v 1874 na b037.
