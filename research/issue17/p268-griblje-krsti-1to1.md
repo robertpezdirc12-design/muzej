@@ -1210,3 +1210,21 @@ Slika b001 je platnica, b002 naslovni list (»Podzemelj R 1848–1870«). Nova k
 | b165 | 29. 11. 1868 | Joanes | Griblje 19 | Janez Križan | Katharina Jaklić | Peter Klebec [~], Marjeta Muc [~] |
 
 **Opažanja dela 41 (01731):** 10 vpisov; v tej knjigi skupaj 388, v obeh knjigah 740. Hiša 64: Mathias × Anna Pezdirec (prim. mati Anna Pezdirec h.64 1864–1865); Anton Brodarič × Bara Pezdirec (h.49).
+
+## Knjiga 01731, del 42: slike b166–b169 (december 1868 – marec 1869)
+
+| Slika | Datum | Otrok | Hiša | Oče | Mati | Botra / boter |
+|---|---|---|---|---|---|---|
+| b166 | 25. 12. 1868 | Maria | Griblje 11 | Mathe Žunić | Katharina Dragoš | Jure Šimić, Maria Jakoščič |
+| b166 | 27. 12. 1868 | Joanes | Griblje 22 | Janez Milich | Anna Papič | Miha Husić, Mare Malešič |
+| b166 | 27. 12. 1868 | Joanes | Griblje 46 | Marko Klobučar | Katharina Melih | Peter Pezdirec, Neža Štrucelj |
+| b166 | 27. 12. 1868 | Barbara | Griblje 18 | Jure Šimić | Theresia Klepec | Jure Žunić, Maria Jakoščič |
+| b166 | 10. 1. 1869 | Anna (dvojčica) | Griblje 62 | Anton Kure [~] | Anna Križan | Mathias Millik [~], Maria Stubler |
+| b166 | 10. 1. 1869 | Maria (dvojčica, † 13. 9. 1938) | Griblje 62 | Anton Kure [~] | Anna Križan | — (»do.«) |
+| b167 | 2. 2. 1869 | Mathias († 21. 2. 1939) | Griblje 52 | Joanes Pezdirec | Maria Novak | Marko Klobučar, Mara Križan |
+| b168 | 9. 2. 1869 | Barbara | Griblje 50 | Marko Pezdirec | Marjeta Klepec | Jure Pezdirec, Ana [~] |
+| b169 | 12. 3. 1869 | Maria | Griblje 50 | Georg Pezdirec | Margareta Pezdirec | Mathias Urh, Mare Kralj |
+| b169 | 15. 3. 1869 | Nicolaus | Griblje 1 | Mirko Želko | Anna Jakoščič | Janez Jakoščič, Katharina Jakoščič |
+| b169 | 25./26. 3. 1869 | Georg | Griblje 5 | Janez Štrucelj | Maria Starašinić [~] | Andreas Totter, Agnes Štrucelj |
+
+**Opažanja dela 42 (01731):** 11 vpisov; v tej knjigi skupaj 399, v obeh knjigah 751. Nova družina Joanes Pezdirec × Maria Novak (h.52); hiša 50 z dvema vpisoma (Marko × Marjeta Klepec ter Georg × Margareta Pezdirec) — obliki imen kot zapisano.

@@ -1060,3 +1060,7 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 ## Nadaljevanje 154: Krsti 01731 del 41 (b162–b165) — P498
 
 - 10 vpisov (jul–nov 1868); knjiga 01731: 388, skupaj **740**.
+
+## Nadaljevanje 155: Krsti 01731 del 42 (b166–b169) — P499
+
+- 11 vpisov (dec 1868–mar 1869); knjiga 01731: 399, skupaj **751**.
