@@ -957,3 +957,20 @@ Slika b001 je platnica, b002 naslovni list (»Podzemelj R 1848–1870«). Nova k
 | b094 | 18. 10. 1860 | Georg | Griblje 60 | Georg [~] | Katharina Krizan | Johann Filak, **Margaretha Pedirec** |
 
 **Opažanja dela 23 (01731):** 8 vpisov; v tej knjigi skupaj 261, v obeh knjigah 613. Oče Michael Perdirec h. 14.
+
+## Knjiga 01731, del 24: slike b095–b098 (oktober 1860 – maj 1861)
+
+| Slika | Datum | Otrok | Hiša | Oče | Mati | Botra / boter |
+|---|---|---|---|---|---|---|
+| b095 | 4. 11. 1860 | Catharina | Griblje 53 | **Josip Perdirec** | Maria Brinc | Peter Klobučar, **Urša Perdirec** |
+| b095 | 4. 12. 1860 | Catharina | Griblje 57 | Mathias [~] | Katharina Klobučar | Jakob Simić, Anna Simić |
+| b096 | 11. 1. 1861 | Johann | Griblje 36 | Markus Krizan | Anna [~] | Michael Klobučar, Marina [~] |
+| b097 | 25. 2. 1861 | Maria | Griblje 44 | [~] Krucel | Agnes Klobučar | Peter Klobučar, Katarina Kralj |
+| b097 | 14. 3. 1861 | Mathias | Griblje 64 | Mathias [~] | **Anna Pezdirec** | **Peter Pezdirec**, Maria [~] |
+| b097 | 17. 3. 1861 | Barbara | Griblje 12 | Johann Dragos | Anna Dragos | Anton Jakoščič, Katarina Jakoščič |
+| b098 | 18. 4. 1861 | Marcus | Griblje 42 | **Georg Pezdirec** | **Katarina Pezdirec** [~] | **Markus Pezdirec**, **Maria Pezdirec** |
+| b098 | 18. 4. 1861 | Michael | Griblje 42 | **Georg Pezdirec** | **Katarina Pezdirec** [~] | **Markus Pezdirec**, **Maria Pezdirec** |
+| b098 | 16. 5. 1861 | Nicolaus | Griblje 58 | Markus Peček | Anna Brinc | Anton Žilko, Marina [~] |
+| b098 | 19. 5. 1861 | Markus | Griblje 50 | **Markus Pezdirec** | Margaretha Klepec | **Georg Pezdirec**, Anna [~] |
+
+**Opažanja dela 24 (01731):** 10 vpisov; v tej knjigi skupaj 271, v obeh knjigah 623. Kraj zdaj zapisan »Grublje«. Prvič oblika s črko z: **Pezdirec** (mati Anna h. 64, boter Peter; dvojčka Marcus in Michael, h. 42, oče Georg Pezdirec).

@@ -988,3 +988,7 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 ## Nadaljevanje 136: Krsti 01731 del 23 (b091–b094) — P480
 
 - 8 vpisov (maj–okt 1860); knjiga 01731: 261, skupaj **613**.
+
+## Nadaljevanje 137: Krsti 01731 del 24 (b095–b098) — P481
+
+- 10 vpisov (okt 1860–maj 1861); knjiga 01731: 271, skupaj **623**. Prva oblika »Pezdirec« (1861).
