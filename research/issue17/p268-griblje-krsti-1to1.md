@@ -1578,3 +1578,15 @@ Opomba: na b087 ni gribljskih vpisov.
 | b092 | 18. 12. 1877 | Nicolaus | Griblje 33 | Mathias Pehlič | Maria Hušič | Anton Brodarič, Anna Pezdirec |
 
 **Opažanja dela 22 (04104):** 8 vpisov; v tej knjigi skupaj 126, v vseh knjigah 903.
+
+## Knjiga 04104, del 23: slike b093–b096 (januar–april 1878)
+
+Opomba: na b093–b095 ni gribljskih vpisov (začetek leta 1878).
+
+| Slika | Datum | Otrok | Hiša | Oče | Mati | Botra / boter |
+|---|---|---|---|---|---|---|
+| b096 | 4. 4. 1878 | Georg | Griblje 73 | Nicolaus Županić | Catharina, roj. Pezdirec | Nicolaus Starašinić, Margaretha Županić |
+| b096 | 4./5. 4. 1878 | Anton | Griblje 19 | Johann Križ [~] | Maria Sotec [~] | Peter Klebec, Catharina Jakoščič |
+| b096 | 25. 4. 1878 | Johann | Griblje 29 | Peter Milek | Anna Križan | Johann Požek, Barbara Adlešič |
+
+**Opažanja dela 23 (04104):** 3 vpisi; v tej knjigi skupaj 129, v vseh knjigah 906.
