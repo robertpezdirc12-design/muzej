@@ -1,0 +1,44 @@
+{
+  "faza": "P340",
+  "opseg": "s104 — 4 vrstice (st. 3–6; januar–februar 1866)",
+  "metoda": "grobo branje iz izrezov p267-work (dates + L vrstice); desna stran ni brana 1:1 — vse z [~]",
+  "datum": "3. 12. 2026",
+  "vir": "Matricula Online 01738, Podzemelj, Porocna knjiga 1828–1873; CI fetch-matricula",
+  "leto": "1866",
+  "folio": "margini niso berljivi v izrezih [~]",
+  "x_open": [],
+  "VPISI_s104": [
+    {
+      "st": 3,
+      "datum": "31. januar 1866",
+      "kraja": "Cerkovice 7 (zenin) / [~] (nevesta)",
+      "zenin": "… [~]",
+      "nevesta": "… [~]",
+      "opomba": ""
+    },
+    {
+      "st": 4,
+      "datum": "7. februar 1866",
+      "kraja": "Grüblen 50 (zenin: Mar… Pezd…? [~]) / [~] (nevesta)",
+      "zenin": "… [~]",
+      "nevesta": "… [~]",
+      "opomba": "★ v izrezu delno berljiv priimek zenina 'Pezd…' [~] — brez sklepanja o istovetnosti; mnozicni dan 7. 2. (st. 4–6 + s105)"
+    },
+    {
+      "st": 5,
+      "datum": "7. februar 1866",
+      "kraja": "Krasinec 27 (zenin) / [~] (nevesta)",
+      "zenin": "… [~]",
+      "nevesta": "… [~]",
+      "opomba": "dvojna vrstica [~]; ×2"
+    },
+    {
+      "st": 6,
+      "datum": "7. februar 1866",
+      "kraja": "Otok 2 (zenin) / [~] (nevesta)",
+      "zenin": "… [~]",
+      "nevesta": "… [~]",
+      "opomba": "×3"
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "faza": "P338",
+  "opseg": "s102 — 5 vrstic (st. 33–37; november 1865)",
+  "metoda": "grobo branje iz izrezov p267-work (dates + L vrstice); desna stran ni brana 1:1 — vse z [~]",
+  "datum": "3. 12. 2026",
+  "vir": "Matricula Online 01738, Podzemelj, Porocna knjiga 1828–1873; CI fetch-matricula",
+  "leto": "1865",
+  "folio": "margini niso berljivi v izrezih [~]",
+  "x_open": [],
+  "VPISI_s102": [
+    {
+      "st": 33,
+      "datum": "12. november 1865",
+      "kraja": "Dobravice 17 (zenin) / [~] (nevesta)",
+      "zenin": "… [~]",
+      "nevesta": "… [~]",
+      "opomba": ""
+    },
+    {
+      "st": 34,
+      "datum": "15. november 1865",
+      "kraja": "Dolenci 3 (zupnija Adlesici; zenin) / [~] (nevesta)",
+      "zenin": "… [~]",
+      "nevesta": "… [~]",
+      "opomba": "★ cezmejno: Pfarr Adlesic"
+    },
+    {
+      "st": 35,
+      "datum": "15. november 1865",
+      "kraja": "Grüblen 8 (zenin) / [~] (nevesta)",
+      "zenin": "… [~]",
+      "nevesta": "… [~]",
+      "opomba": ""
+    },
+    {
+      "st": 36,
+      "datum": "22. november 1865",
+      "kraja": "Grüblen 37 (zenin) / [~] (nevesta)",
+      "zenin": "… [~]",
+      "nevesta": "… [~]",
+      "opomba": ""
+    },
+    {
+      "st": 37,
+      "datum": "22. november 1865",
+      "kraja": "Podreber? 4 [~] (zupnija Semic; zenin) / [~] (nevesta)",
+      "zenin": "… [~]",
+      "nevesta": "… [~]",
+      "opomba": "★ cezmejno: Pfarr Semic"
+    }
+  ]
+}

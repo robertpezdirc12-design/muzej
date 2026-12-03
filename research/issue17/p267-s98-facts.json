@@ -1,0 +1,44 @@
+{
+  "faza": "P334",
+  "opseg": "s98 — 4 vrstice (st. 17–20; februar 1865)",
+  "metoda": "grobo branje iz izrezov p267-work (dates + L vrstice); desna stran ni brana 1:1 — vse z [~]",
+  "datum": "3. 12. 2026",
+  "vir": "Matricula Online 01738, Podzemelj, Porocna knjiga 1828–1873; CI fetch-matricula",
+  "leto": "1865",
+  "folio": "margini niso berljivi v izrezih [~]",
+  "x_open": [],
+  "VPISI_s98": [
+    {
+      "st": 17,
+      "datum": "18. februar 1865",
+      "kraja": "Grüblen 20 (zenin) / [~] (nevesta)",
+      "zenin": "… [~]",
+      "nevesta": "… [~]",
+      "opomba": "★ mnozicni dan 15. 2. se je raztegnil; nadaljevanje verige 1865"
+    },
+    {
+      "st": 18,
+      "datum": "22. februar 1865",
+      "kraja": "Cerkovice 19 (zenin) / [~] (nevesta)",
+      "zenin": "… [~]",
+      "nevesta": "… [~]",
+      "opomba": ""
+    },
+    {
+      "st": 19,
+      "datum": "22. februar 1865",
+      "kraja": "Lemes? 23 [~] (zenin) / [~] (nevesta)",
+      "zenin": "… [~]",
+      "nevesta": "… [~]",
+      "opomba": ""
+    },
+    {
+      "st": 20,
+      "datum": "22. februar 1865",
+      "kraja": "Germ 29 (zenin) / [~] (nevesta)",
+      "zenin": "… [~]",
+      "nevesta": "… [~]",
+      "opomba": "★ Germ zdaj do hisne 29"
+    }
+  ]
+}

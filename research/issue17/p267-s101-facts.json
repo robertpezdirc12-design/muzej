@@ -1,0 +1,44 @@
+{
+  "faza": "P337",
+  "opseg": "s101 — 4 vrstice (st. 29–32; julij–november 1865)",
+  "metoda": "grobo branje iz izrezov p267-work (dates + L vrstice); desna stran ni brana 1:1 — vse z [~]",
+  "datum": "3. 12. 2026",
+  "vir": "Matricula Online 01738, Podzemelj, Porocna knjiga 1828–1873; CI fetch-matricula",
+  "leto": "1865",
+  "folio": "margini niso berljivi v izrezih [~]",
+  "x_open": [],
+  "VPISI_s101": [
+    {
+      "st": 29,
+      "datum": "23. julij 1865",
+      "kraja": "Grüblen 52 (zenin) / [~] (nevesta)",
+      "zenin": "… [~]",
+      "nevesta": "… [~]",
+      "opomba": ""
+    },
+    {
+      "st": 30,
+      "datum": "27. september 1865",
+      "kraja": "Podlip…? 12 [~] (zenin) / [~] (nevesta)",
+      "zenin": "… [~]",
+      "nevesta": "… [~]",
+      "opomba": "v Croatien? [~]"
+    },
+    {
+      "st": 31,
+      "datum": "27. september 1865",
+      "kraja": "Primostek 18 (zenin) / [~] (nevesta)",
+      "zenin": "… [~]",
+      "nevesta": "… [~]",
+      "opomba": "dvojni vpis leta [~]"
+    },
+    {
+      "st": 32,
+      "datum": "5. november 1865",
+      "kraja": "Gradac 24 (zenin) / [~] (nevesta)",
+      "zenin": "… [~]",
+      "nevesta": "… [~]",
+      "opomba": ""
+    }
+  ]
+}

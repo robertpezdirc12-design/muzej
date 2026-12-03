@@ -625,3 +625,11 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 - ★ ★ ★ **REKORD: množični dan 3. 2. 1864 = ×10** (s88 št. 6 + s89 št. 7–11 + s90 št. 12–15); nato 8. 2. 1865 ×7 in 15. 2. 1865 ×9.
 - ★ **Prilosje 41** (s90) in **Prilosje 29** (s97) — Priložje sega v 1864/65; ★ Črnomelj 135? (s86), Vojna vas/Črnomelj (s89), Fučkovci (s90).
 - Serija s62–s97 skupaj: 186 vrstic; **korpus s23–s97 = 522 vrstic** (1839–1865). Naprej: s98–s109 (skeni tu), CI 110–121 v teku; knjiga se konča pri sliki 147 (1873).
+
+## Nadaljevanje 60: s98–s109 (3. 12. 2026) — facts v `p267-s98…s109-facts.json`
+
+- **49 vrstic** (februar 1865 – februar 1867); nova leta **1866 (s103), 1867 (s108)**.
+- ★ **Prilosje 38 in 55** (s107, 28. 11. 1866) — Priložje zdaj sega do hišne 55; ★ Griblje 70 (s99), Gradac 66 (s103).
+- ★ Čezžupnijski/čezmejni ženini se gostijo: Adlešiči ×3, Semič ×2, Črnomelj ×2, Podlipnik (Hrvaška) ×2, Metlika 38.
+- ★ s104 št. 4 (Griblje 50): v izrezu delno berljiv ženin »Mar… Pezd…?« [~] — samo zabeleženo, brez sklepanja.
+- Serija s62–s109 skupaj: 235 vrstic; **korpus s23–s109 = 571 vrstic** (1839–1867). Naprej: s110–s133 (skeni tu), CI 134–147 v teku — zadnji del knjige.

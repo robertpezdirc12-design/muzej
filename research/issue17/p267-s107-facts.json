@@ -1,0 +1,52 @@
+{
+  "faza": "P343",
+  "opseg": "s107 — 5 vrstic (st. 15–19; avgust–november 1866)",
+  "metoda": "grobo branje iz izrezov p267-work (dates + L vrstice); desna stran ni brana 1:1 — vse z [~]",
+  "datum": "3. 12. 2026",
+  "vir": "Matricula Online 01738, Podzemelj, Porocna knjiga 1828–1873; CI fetch-matricula",
+  "leto": "1866",
+  "folio": "margini niso berljivi v izrezih [~]",
+  "x_open": [],
+  "VPISI_s107": [
+    {
+      "st": 15,
+      "datum": "13. avgust 1866",
+      "kraja": "Prank…na 65? [~] (Podlipnik v Croatien; zenin) / [~] (nevesta)",
+      "zenin": "… [~]",
+      "nevesta": "… [~]",
+      "opomba": "★ cezmejno Hrvaska [~]"
+    },
+    {
+      "st": 16,
+      "datum": "24. oktober 1866",
+      "kraja": "Vojna vas 20 (zupnija Crnomelj; zenin) / [~] (nevesta)",
+      "zenin": "… [~]",
+      "nevesta": "… [~]",
+      "opomba": "★ Pfarr Cernemel"
+    },
+    {
+      "st": 17,
+      "datum": "28. november 1866",
+      "kraja": "Prilosje 38 / Prilosje 55 [~] (zenin) / [~] (nevesta)",
+      "zenin": "… [~]",
+      "nevesta": "… [~]",
+      "opomba": "★ ★ Prilosje 38 in 55 — nova najvisja hisna; dvojna navedba [~]"
+    },
+    {
+      "st": 18,
+      "datum": "28. november 1866",
+      "kraja": "Giric…? 3 [~] (zenin) / [~] (nevesta)",
+      "zenin": "… [~]",
+      "nevesta": "… [~]",
+      "opomba": ""
+    },
+    {
+      "st": 19,
+      "datum": "28. november 1866",
+      "kraja": "Otok 31 (zenin) / [~] (nevesta)",
+      "zenin": "… [~]",
+      "nevesta": "… [~]",
+      "opomba": ""
+    }
+  ]
+}

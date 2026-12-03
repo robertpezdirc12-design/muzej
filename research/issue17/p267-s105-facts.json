@@ -1,0 +1,44 @@
+{
+  "faza": "P341",
+  "opseg": "s105 — 4 vrstice (st. 7–10; februar–maj 1866)",
+  "metoda": "grobo branje iz izrezov p267-work (dates + L vrstice); desna stran ni brana 1:1 — vse z [~]",
+  "datum": "3. 12. 2026",
+  "vir": "Matricula Online 01738, Podzemelj, Porocna knjiga 1828–1873; CI fetch-matricula",
+  "leto": "1866",
+  "folio": "margini niso berljivi v izrezih [~]",
+  "x_open": [],
+  "VPISI_s105": [
+    {
+      "st": 7,
+      "datum": "7. februar 1866",
+      "kraja": "Grüblen 23 (zenin) / [~] (nevesta)",
+      "zenin": "… [~]",
+      "nevesta": "… [~]",
+      "opomba": "★ mnozicni dan 7. 2. 1866 = ×4 skupaj"
+    },
+    {
+      "st": 8,
+      "datum": "11. februar 1866",
+      "kraja": "Bedenj 23 (zupnija Adlesici; zenin) / [~] (nevesta)",
+      "zenin": "… [~]",
+      "nevesta": "… [~]",
+      "opomba": "★ Pfarr Adlesic"
+    },
+    {
+      "st": 9,
+      "datum": "6. maj 1866",
+      "kraja": "Cerkovice 8 (zenin) / [~] (nevesta)",
+      "zenin": "… [~]",
+      "nevesta": "… [~]",
+      "opomba": ""
+    },
+    {
+      "st": 10,
+      "datum": "28. maj 1866",
+      "kraja": "Cesnovec? 18 [~] (zupnija Semic; zenin) / [~] (nevesta)",
+      "zenin": "… [~]",
+      "nevesta": "… [~]",
+      "opomba": "★ Pfarr Semic"
+    }
+  ]
+}

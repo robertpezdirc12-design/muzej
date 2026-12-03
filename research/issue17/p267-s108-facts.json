@@ -1,0 +1,44 @@
+{
+  "faza": "P344",
+  "opseg": "s108 — 4 vrstice (st. 1–4; februar 1867)",
+  "metoda": "grobo branje iz izrezov p267-work (dates + L vrstice); desna stran ni brana 1:1 — vse z [~]",
+  "datum": "3. 12. 2026",
+  "vir": "Matricula Online 01738, Podzemelj, Porocna knjiga 1828–1873; CI fetch-matricula",
+  "leto": "1867",
+  "folio": "margini niso berljivi v izrezih [~]",
+  "x_open": [],
+  "VPISI_s108": [
+    {
+      "st": 1,
+      "datum": "6. februar 1867",
+      "kraja": "Gradac 59 (zenin) / [~] (nevesta)",
+      "zenin": "… [~]",
+      "nevesta": "… [~]",
+      "opomba": "★ ★ NOVO LETO 1867"
+    },
+    {
+      "st": 2,
+      "datum": "6. februar 1867",
+      "kraja": "Dolnja Paka 11 (zupnija Crnomelj; zenin) / [~] (nevesta)",
+      "zenin": "… [~]",
+      "nevesta": "… [~]",
+      "opomba": "★ Pfarr Cernemel"
+    },
+    {
+      "st": 3,
+      "datum": "10. februar 1867",
+      "kraja": "Lemes? 15 [~] (zenin) / [~] (nevesta)",
+      "zenin": "… [~]",
+      "nevesta": "… [~]",
+      "opomba": ""
+    },
+    {
+      "st": 4,
+      "datum": "13. februar 1867",
+      "kraja": "Cerkovice 10 (zenin) / [~] (nevesta)",
+      "zenin": "… [~]",
+      "nevesta": "… [~]",
+      "opomba": ""
+    }
+  ]
+}
