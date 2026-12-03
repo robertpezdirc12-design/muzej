@@ -982,3 +982,21 @@ Slika b001 je platnica, b002 naslovni list (»Podzemelj R 1848–1870«). Nova k
 | b102 | 30. 10. 1861 | Maria | Griblje 34 | Ivan Filak | Anna [~] | Georg Želko, Anna Kraus [~] |
 
 **Opažanja dela 25 (01731):** le 1 gribljski vpis; v tej knjigi skupaj 272, v obeh knjigah 624. Slika b099 je duplikat b098 z vloženo sodno razglasitvijo smrti (Gradac, 1941); sliki b100 in b101 brez gribljskih vpisov (v Podzemlju 3. 8. 1861 oče Andreas Pezdirec).
+
+## Knjiga 01731, del 26: slike b103–b106 (november 1861 – april 1862)
+
+| Slika | Datum | Otrok | Hiša | Oče | Mati | Botra / boter |
+|---|---|---|---|---|---|---|
+| b103 | 5. 12. 1861 | Katharina | Griblje 18 | Georg Simić | Theresia Klepec | Mathias Peček, **Anna Pezdirec** |
+| b103 | 11. 12. 1861 | Georg | Griblje 67 | Mathias Peček | **Maria Pezdirec** | **Georg Pezdirec**, Katarina Novak |
+| b103 | 28. 12. 1861 | Maria | Griblje 23 | Mathias Brinc | Maria Milch | Mathias Peček, Maria Stabler |
+| b104 | 1. 1. 1862 | Mathias | Griblje 72 | Marko Kraus | Katarina Dragos | Mathias [~], Maria Dragos |
+| b104 | 6. 1. 1862 | Katharina | Griblje 33 | Peter Simić | Maria Peček | Mathias [~], Maria Stabler |
+| b104 | 27. 1. 1862 | Joanes | Griblje 56 | Johann Simić | Maria Jakoščič | Johann Krizan, Maria Huber |
+| b104 | 27. 1. 1862 | Agnes | Griblje 8 | Michael Jakoščič | Katarina [~] | Ivan Dragos, Katarina Klobučar |
+| b104 | 29. 1. 1862 | Maria | Griblje 21 | Johann Peček | Barbara [~] | Ivan Kralj, Katarina Milch |
+| b105 | 13. 2. 1862 | Maria | Griblje 1 | Miko [~] | Anna Žunič | Peter Jakoščič, [~] |
+| b105 | 20. 2. 1862 | Mathias | Griblje 54 | Georg Simić | **Anna Pezdirec** | **Georg Pezdirec**, Katarina Novak |
+| b105 | 20. 3. 1862 | Johann | Griblje 24 | Peter Brinc | Anna Kraus | Josip Krucel, Anna Peček |
+
+**Opažanja dela 26 (01731):** 11 vpisov; v tej knjigi skupaj 283, v obeh knjigah 635. Slika b106 brez gribljskega vpisa. Hiša 54: Georg Simić × Anna Pezdirec (Johann 1859, Mathias 1862).

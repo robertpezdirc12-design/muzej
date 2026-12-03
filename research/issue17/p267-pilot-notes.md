@@ -996,3 +996,7 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 ## Nadaljevanje 138: Krsti 01731 del 25 (b099–b102) — P482
 
 - 1 vpis (maj–nov 1861); knjiga 01731: 272, skupaj **624**. b099 duplikat z listino 1941.
+
+## Nadaljevanje 139: Krsti 01731 del 26 (b103–b106) — P483
+
+- 11 vpisov (nov 1861–apr 1862); knjiga 01731: 283, skupaj **635**.
