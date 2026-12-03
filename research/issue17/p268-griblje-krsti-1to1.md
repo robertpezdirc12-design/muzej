@@ -2242,3 +2242,22 @@ Opomba: na b057 ni gribljskih vpisov. Branje je pogosto negotovo [~].
 | b060 | 26. 12. 1804 | Joannes | Griblje 9 | Nicolaus Feliak | Ana Starešinič | Joannes ... [~], Ana Jakov... [~] |
 
 **Opažanja dela 15 (01729):** 11 vpisov; v tej knjigi skupaj 139, v vseh knjigah 1209.
+
+## Knjiga 01729, del 16: slike b061–b064 (januar–september 1805)
+
+Opomba: branje je pogosto negotovo [~].
+
+| Slika | Datum | Otrok | Hiša | Oče | Mati | Botra / boter |
+|---|---|---|---|---|---|---|
+| b061 | 25. 1. 1805 | Anna | Griblje 19 | Mathias Georgius Malešič | Catharina Verk... [~] | Mathias Križan, Maria Šimec |
+| b061 | 8. 2. 1805 | Catharina | Griblje 15 | Joannes Millek | Ana Malešič | Michael Po... [~], Ana Jakovčič |
+| b061 | 12. 2. 1805 | Maria | Griblje 25 | Mathias Pehlić | Catharina Malešič | Marcus Rus, Dorothea Križan |
+| b062 | 11. 3. 1805 | Joannes | Griblje 5 | Joannes Jakovčič | Anna Kambič | Joannes Filak, Dorothea Jakovčič |
+| b062 | 6. 4. 1805 | Georgius | Griblje 21 | Georgius Križan | Anna Križan | Mathias Klobučar, Dorothea Križan |
+| b063 | 22. 4. 1805 | Anna | Griblje 8 | Matheus Križan | Catharina Cuerich [~] | Joannes Tom... [~], Maria Feliak |
+| b063 | 11. 5. 1805 | Anna | Griblje 26 | Nicolaus Princ [~] | Catharina Križan | Georgius Križan, Maria Post... [~] |
+| b063 | 26. 7. 1805 | Michael | Griblje 6 | Michael Jakovčič | Anna Kovačič | Joannes Millek, Mathias ... [~] |
+| b064 | 10. 8. 1805 | Matheus | Griblje 20 | Peter Pezdirc | Anna Starešinič | Michael Vurič, Anna Križan |
+| b064 | 7. 9. 1805 | Catharina | Griblje 3 | Matheus Križan | Maria Dragoš | Joannes Felak, Anna Šimec |
+
+**Opažanja dela 16 (01729):** 10 vpisov; v tej knjigi skupaj 149, v vseh knjigah 1219.
