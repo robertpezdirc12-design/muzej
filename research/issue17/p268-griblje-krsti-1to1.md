@@ -1118,3 +1118,14 @@ Slika b001 je platnica, b002 naslovni list (»Podzemelj R 1848–1870«). Nova k
 | b138 | 27. 4. 1866 | Maria | Griblje 68 | Ivan [~] | Maria Peček | Miko Muc, Mara Jakoščič |
 
 **Opažanja dela 34 (01731):** 5 vpisov; v tej knjigi skupaj 345, v obeh knjigah 697. Slika b137 brez gribljskega vpisa. Hiša 50: tretji otrok Marka Pezdirca (Margarita, 1866).
+
+## Knjiga 01731, del 35: slike b139–b142 (maj 1866 – september 1866)
+
+| Slika | Datum | Otrok | Hiša | Oče | Mati | Botra / boter |
+|---|---|---|---|---|---|---|
+| b139 | 4. 5. 1866 | Marko | Griblje 51 | Peter [~] | Maria Filak | Mathias Krucel, Anna Krizan |
+| b139 | 15. 6. 1866 | Joanes | Griblje 18 | Nikolaus Muc | Margareta Jaklić | Johann Kralj, Mara Peček |
+| b141 | 26. 7. 1866 | Ana | Griblje 69 | Janez [~] | Barbara [~] | Janez Brinc, **Ana Pezdirec** |
+| b141 | 12. 8. 1866 | Georg | Griblje 28 | Georg Peček | Ana [~] | Nikolaus Milch, Katarina Novak |
+
+**Opažanja dela 35 (01731):** 4 vpisi; v tej knjigi skupaj 349, v obeh knjigah 701. Sliki b140 in b142 brez gribljskih vpisov.
