@@ -1152,3 +1152,7 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 ## Nadaljevanje 177: Krsti 04104 del 18 (b073–b076) — P521
 
 - 6 vpisov (sep–nov 1876); knjiga 04104: 104, skupaj **881**.
+
+## Nadaljevanje 178: Krsti 04104 del 19 (b077–b080) — P522
+
+- 4 vpisi (dec 1876–mar 1877); knjiga 04104: 108, skupaj **885**. Prehod v 1877 na b078.

@@ -1522,3 +1522,16 @@ Opomba: na b065 in b067 ni vpisov z rojstnim krajem Griblje (na b065 je le opomb
 | b076 | 23. 11. 1876 | Barbara | Griblje 44 | Mathias Strucelj | Agnes Klobučar | Marcus Straus, Maria Klobučar |
 
 **Opažanja dela 18 (04104):** 6 vpisov; v tej knjigi skupaj 104, v vseh knjigah 881.
+
+## Knjiga 04104, del 19: slike b077–b080 (december 1876–marec 1877)
+
+Opomba: na b078 ni gribljskih vpisov; tam je prehod v leto 1877.
+
+| Slika | Datum | Otrok | Hiša | Oče | Mati | Botra / boter |
+|---|---|---|---|---|---|---|
+| b077 | 1. 12. 1876 | Nikolaus | Griblje 31 | Nikolaus Županić | Katharina, roj. Pezdirec | Johann Županič, Maria Starašinić |
+| b079 | 30./31. 1. 1877 | Maria | Griblje 70 | Mathias Pezdirec | Dorothea, roj. Jakoščič | Johann Milek, Anna Pezdirec |
+| b080 | 24. 2. 1877 | Maria | Griblje 6 | Mathias Jakoščič | Anna, roj. Željko | Georg Željko, Katharina Žunič |
+| b080 | 28. 2./1. 3. 1877 | Josef | Griblje 13 | Mathias Jakoščič | Maria, roj. Križan | Mathias Kambič, Anna Pezdirec |
+
+**Opažanja dela 19 (04104):** 4 vpisi; v tej knjigi skupaj 108, v vseh knjigah 885.
