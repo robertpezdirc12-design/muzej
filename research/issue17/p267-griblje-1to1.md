@@ -116,3 +116,20 @@ Griblje (v viru Grüblen/Grible) so najpogostejši kraj poročne knjige Podzemel
 | 28. 11. 1866 | Johan Nemanič (Priložje 35, 28) | Maria Malešič (Griblje 27, 28) — Priložje × Griblje |
 
 **Opažanja dela 5:** ★ vpis s104 (7. 2. 1866) razresuje grobo branje »Mar… Pezd…?« iz zapiska §60: z zaporednim branjem je to **Mathias Pezdirc, Griblje 50**. Na s99 tudi Anna Pezdirc (Krasinec 2, 18) kot nevesta Martina Krasoviča. Nadaljevanje: skeni s109+.
+## Del 6: 1867–1869 (skeni s109–s122)
+
+| Datum | Ženin (Griblje hiša, starost) | Nevesta (hiša, starost) |
+|---|---|---|
+| 20. 2. 1867 | Janez Milik (22, 32) | Anna Papic (Dobravice 33, 20) |
+| 24. 2. 1867 | **Jure Pezdirc (50, 32)** | **Margareta Pezdirc (Podzemelj 10, 34)** — enak priimek obeh |
+| 21. 7. 1867 | Mathias Strucelj (44, 39, vdovec) | Mara Klobučar, vdova Kralj (Kapluše/Priložje 9, 36) |
+| 9. 2. 1868 | Peter Šimič (36, 71, vdovec) | Katarina Brina (Griblje 26, 34) — znotraj Gribelj; ženin star 71 |
+| 12. 2. 1868 | Ivan Klobučar (48, 25) | **Bara Pesdirč (Krasinec 2, 18)** |
+| 16. 2. 1868 | Marko Brina (28, 33) | Katarina Jakša (Vranovice 8, 43) |
+| 19. 2. 1868 | Marko Klobučar (46, 29) | Katharina Milik (Griblje 65, 23) — znotraj Gribelj |
+| 19. 2. 1868 | Mathia Milik (65, 26) | Margareta Klobučar (Griblje 46, 26) — vzajemno hiši 46 × 65, isti dan |
+| 18. 11. 1868 | Jure Šimič (38, 26) | Anna Križan (Griblje 35, 29) — znotraj Gribelj |
+| 3. 2. 1869 | Miklo Šimič (39, 22) | Katharina Jakoščič (Griblje 8, 19) — znotraj Gribelj |
+| 3. 2. 1869 | Janez Millik (22, 34, vdovec) | Maria Križan (Griblje 63, 28) — znotraj Gribelj |
+
+**Opažanja dela 6:** ★ 24. 2. 1867 poroka Pezdirc × Pezdirc (Jure, Griblje 50 × Margareta, Podzemelj 10); na s122 tudi Joži Pezdirc (Kloster 52). Nadaljevanje: skeni s127+.
