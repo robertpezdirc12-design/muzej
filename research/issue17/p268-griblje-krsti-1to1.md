@@ -677,3 +677,21 @@ Slika b001 je platnica, b002 naslovni list (»Podzemelj R 1848–1870«). Nova k
 | b026 | 24. 12. 1850 | Dorothea | Griblje 72 | Markus Dragoš | Katharina Dragoš | Michael [~], Maria Jakoščič |
 
 **Opažanja dela 6 (01731):** 18 vpisov; v tej knjigi skupaj 100, v obeh knjigah 452.
+
+## Knjiga 01731, del 7: slike b027–b030 (december 1850 – september 1851)
+
+| Slika | Datum | Otrok | Hiša | Oče | Mati | Botra / boter |
+|---|---|---|---|---|---|---|
+| b027 | 27. 12. 1850 | Georg | Griblje 45 | Markus [~] | Barbara [~] | **Georg Pedirz**, Barbara [~] |
+| b027 | 6. 2. 1851 | Anna | Griblje 41 | Markus [~] | Maria [~] | Johann Klobučar, Eva [~] |
+| b028 | 12. 2. 1851 | Johann | Griblje 48 | Anton Klobučar | Maria [~] | **Johann Pedirz**, Eva [~] |
+| b028 | 3. 3. 1851 | Katharina | Griblje 28 | Georg [~] | Maria [~] | Mathias Milch, Maria [~] |
+| b028 | 20. 3. 1851 | Anna | Griblje 17 | Johann Paul | Margaretha [~] | Anton [~], Anna Milch |
+| b029 | 20. 4. 1851 | Georg | Griblje 24 | Jakob [~] | Anna [~] | Mathias [~], Margaretha Milch |
+| b029 | 1. 5. 1851 | Joseph | Griblje 19 | Mathias [~] | Maria Novak | Mathias Plat, Anna [~] |
+| b029 | 2. 6. 1851 | Maria | Griblje 10 | Georg Jakoščič | Katharina [~] | Georg [~], Katharina [~] |
+| b030 | 21. 6. 1851 | Margaretha | Griblje 21 | Mathias [~] | Maria [~] | Markus [~], Maria [~] |
+| b030 | 12. 7. 1851 | Anna | Griblje 11 | [~] | Maria [~] | Joseph [~], Eva [~] |
+| b030 | 3. 8. 1851 | Anna | Griblje 1 | Peter [~] | Anna Klobučar | Mathias Jakoščič, Maria [~] |
+
+**Opažanja dela 7 (01731):** 11 vpisov; v tej knjigi skupaj 111, v obeh knjigah 463.
