@@ -1706,3 +1706,18 @@ Opomba: na b120 ni gribljskih vpisov (začetek leta 1880).
 | b128 | 9. 7. 1880 | Anna | Griblje 42 | Georg Pezdirec | Dorothea Križan | Miko Križan, Maria Pezdirec |
 
 **Opažanja dela 31 (04104):** 7 vpisov; v tej knjigi skupaj 179, v vseh knjigah 956.
+
+## Knjiga 04104, del 32: slike b129–b132 (julij–oktober 1880)
+
+Opomba: na b130 ni gribljskih vpisov.
+
+| Slika | Datum | Otrok | Hiša | Oče | Mati | Botra / boter |
+|---|---|---|---|---|---|---|
+| b129 | 20. 7. 1880 | Anna | Griblje 27 | Jakob Kuhar | Anna, roj. Križan | Johann Požek, Katharina Milek |
+| b131 | 12./13. 9. 1880 | Nicolaus | Griblje 10 | Nicolaus Kure | Catharina Hušič | Markus Škala [~], Margaretha Kralj |
+| b131 | 24. 9. 1880 | Anna | Griblje 43 | Johann Lasič | Maria, roj. Brula | Markus Straus, Katharina Klobučar |
+| b132 | 15./16. 10. 1880 | Johann | Griblje 18 | Georg Šimec | Anna Milek | Mathias Žunič, Maria Jakoščič |
+| b132 | 23./24. 10. 1880 | Katharina | Griblje 33 | Mathias Pehlić | Maria, roj. Hušič | Johann Pezdirec, Barbara Pezdirec |
+| b132 | 29. 10. 1880 | Katharina | Griblje 29 | Peter Milek | Anna Križan | Ivan Adlešič, Barbara Požek |
+
+**Opažanja dela 32 (04104):** 6 vpisov; v tej knjigi skupaj 185, v vseh knjigah 962.
