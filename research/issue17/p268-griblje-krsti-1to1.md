@@ -291,9 +291,9 @@ Na b025 ni gribljskih vpisov.
 | Slika | Datum | Otrok | Hiša | Oče | Mati | Botra / boter |
 |---|---|---|---|---|---|---|
 | b073 | 21. 7. 1840 | Anna | Griblje 14 | **Mathias Pedirz** | Maria Husič | Georg Vuk, Barbara Strucelj |
-| b073 | 26. 7. 1840 | Anna | Griblje 43 | Nicolaus Bula [~] | Katharina Milch | Peter Šimic, Katharina Filak |
+| b073 | 26. 7. 1840 | Anna | Griblje 43 | Nicolaus Bula | Katharina Milch | Peter Šimic, Katharina Filak |
 | b074 | 5. 8. 1840 | Anna | Griblje 73 | Hijeronimus von Thianich | Anna Strauss | Joseph [~], Maria [~] |
-| b074 | 6. 8. 1840 | Maria | Griblje 9 | Peter Jakoščič | Maria Krischan | Marcus Dragoš, Barbara [~] |
+| b074 | 6. 8. 1840 | Maria | Griblje 9 | Peter Jakoščič | Maria Krischan | Marcus Dragoš, Barbara Šunič |
 | b074 | 9. 8. 1840 | Peter | Griblje 25 | Peter Brinc | Maria Jakoščič | **Marcus Pedirz**, Maria Milch |
 | b074 | 9. 8. 1840 | Maria | Griblje 62 | Mathias Krischan | Maria Milch | Peter Vuk, Maria Brinc |
 | b075 | 10. 10. 1840 | Katharina | Griblje 51 | Peter Krischan | Anna Šimic | **Johann Pedirz**, Katharina Krischan |
@@ -301,9 +301,9 @@ Na b025 ni gribljskih vpisov.
 | b076 | 15. 11. 1840 | Martin | Griblje 32 | Georg Vuk | Anna Jakoščič | Mathias Šimic, **Maria Pedirz** |
 | b076 | 16. 11. 1840 | Maria | Griblje 63 | Johann Krischan | Anna Filak | **Mathias Pedirz**, Anna Šimic |
 | b076 | 23. 11. 1840 | Barbara | Griblje 49 | **Johann Pedirz** | Maria Jakoščič | Johann Klobučar, Maria Kelko |
-| b076 | 27. 11. 1840 | Maria | Griblje 67 | Georg Pošek | Maria Šmajgl [~] | Mathias Klobučar, Margaretha Milch |
-| b077 | 7. 12. 1840 | Maria | Griblje 11 | Mathias Šimonig [~] | Catharina Jakoščič | Marcus Dragoš, **Catharina Pedirz** |
-| b077 | 18. 1. 1841 | Mathias | Griblje 16 | Mathias Filak | Anna Gregorič [~] | **Mathias Pedirz**, Katharina Starošinič |
+| b076 | 27. 11. 1840 | Maria | Griblje 67 | Georg Pošek | Maria Šmajgl | Mathias Klobučar, Margaretha Milch |
+| b077 | 7. 12. 1840 | Maria | Griblje 11 | Mathias Šunič | Catharina Jakoščič | Marcus Dragoš, **Catharina Pedirz** |
+| b077 | 18. 1. 1841 | Mathias | Griblje 16 | Mathias Filak | Anna Gregorič | **Mathias Pedirz**, Katharina Starošinič |
 | b078 | 25. 1. 1841 | Paulus | Griblje 61 | Nicolaus Filak | Catharina Milch | Marcus Krischan, Anna Šimic |
 | b078 | 18. 2. 1841 | Maria | Griblje 53 | **Johann Pedirz** | Maria Brinc | Peter Klobučar, Anna Klepec |
 | b078 | 22. 2. 1841 | Dorothea | Griblje 19 | Mathias Jakoščič | Barbara Šimic | **Mathias Pedirz**, Anna Šimic |

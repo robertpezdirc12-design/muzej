@@ -7,11 +7,11 @@ Pregled je izpeljan iz registra `p269-griblje-krsti-register.csv` (prepis p268, 
 | Knjiga | Vpisov | Vpisov z vsaj enim [~] | [~] pri očetu | [~] pri materi | [~] pri botrih | [~] pri otroku/datumu |
 |---|---:|---:|---:|---:|---:|---:|
 | 01729 | 516 | 115 | 26 | 43 | 86 | 8 |
-| 01730 | 352 | 115 | 50 | 65 | 90 | 5 |
+| 01730 | 352 | 110 | 48 | 63 | 89 | 5 |
 | 01731 | 425 | 336 | 189 | 207 | 256 | 3 |
 | 04104 | 293 | 78 | 34 | 28 | 36 | 0 |
 
-Kontrolni seznam (očetov ali materin priimek negotov/manjka): **502 vpisov**. Pri preverbi ima prednost očetov priimek, ker nosi družinsko pripadnost otroka v poznejših virih.
+Kontrolni seznam (očetov ali materin priimek negotov/manjka): **498 vpisov**. Pri preverbi ima prednost očetov priimek, ker nosi družinsko pripadnost otroka v poznejših virih.
 
 ## Kontrolni seznam
 
@@ -96,11 +96,7 @@ Kontrolni seznam (očetov ali materin priimek negotov/manjka): **502 vpisov**. P
 | 01730 / b044 | 5. 7. 1836 | Anna | 19 | (oče ni vpisan) | Anna Šimič | očetov priimek |
 | 01730 / b063 | 7. 4. 1839 | Georg (nezakonski) | 67 | (oče ni vpisan) | Anna [~] | očetov priimek, materin priimek |
 | 01730 / b064 | 20. 4. 1839 | Anna | 24 | Marcus Brinc | Dorothea [~] | materin priimek |
-| 01730 / b073 | 26. 7. 1840 | Anna | 43 | Nicolaus Bula [~] | Katharina Milch | očetov priimek |
 | 01730 / b076 | 9. 11. 1840 | Josepha (nezakonska) | 64 | Christian [~] | Theresia Ziegler | očetov priimek |
-| 01730 / b076 | 27. 11. 1840 | Maria | 67 | Georg Pošek | Maria Šmajgl [~] | materin priimek |
-| 01730 / b077 | 7. 12. 1840 | Maria | 11 | Mathias Šimonig [~] | Catharina Jakoščič | očetov priimek |
-| 01730 / b077 | 18. 1. 1841 | Mathias | 16 | Mathias Filak | Anna Gregorič [~] | materin priimek |
 | 01730 / b079 | 7. 4. 1841 | Maria | 27 | Johann Malešič | Anna Štefan [~] | materin priimek |
 | 01730 / b081 | 19. 5. 1841 | Anna | 10 | Mathias Mrasing | Catharina Jakoščič [~] | materin priimek |
 | 01730 / b081 | 26. 6. 1841 | Margareth | 74 | Marcus Brinc | Dorothea Bukovec [~] | materin priimek |

@@ -348,7 +348,7 @@ Skupaj 1586 vpisov; 81 različnih hišnih številk (1–88, ne vse so zasedene);
 | 19. 10. 1828 | Nikola | Miko Peddirz | Catharina Jakovčič | 01729 / b207 |
 | 7. 12. 1834 | Peter | Mathias Šunič | Catharina Jakoščič | 01730 / b033 |
 | 31. 10. 1838 | Nicolaus | Mathias Munič | Catharina Jakoščič | 01730 / b060 |
-| 7. 12. 1840 | Maria | Mathias Šimonig [~] | Catharina Jakoščič | 01730 / b077 |
+| 7. 12. 1840 | Maria | Mathias Šunič | Catharina Jakoščič | 01730 / b077 |
 | 26. 10. 1842 | Mathias | Mathias [~] | **Katharina Pedirz** | 01730 / b092 |
 | 16. 5. 1849 | Katharina | Mathias [~] | Katharina [~] | 01731 / b010 |
 | 16. 12. 1849 | Georg | Mathias [~] | **Katharina Pedirz** | 01731 / b016 |
@@ -475,7 +475,7 @@ Skupaj 1586 vpisov; 81 različnih hišnih številk (1–88, ne vse so zasedene);
 | 30. 11. 1798 | Nicolaus | Michael Krijchan | Catharina Strube [~] | 01729 / b019 |
 | 22. 11. 1806 | Anna | Michael Požek | Maria Pezdirc | 01729 / b072 |
 | 22. 12. 1809 | Catharina | Joannes Millek | Maria Šimec | 01729 / b094 |
-| 18. 1. 1841 | Mathias | Mathias Filak | Anna Gregorič [~] | 01730 / b077 |
+| 18. 1. 1841 | Mathias | Mathias Filak | Anna Gregorič | 01730 / b077 |
 | 6. 1. 1846 | Maria | Mathias Filak | Anna Gregorič | 01730 / b118 |
 | 3. 2. 1846 | Dorothea | Mathias Klobučar | Katharina Jakoščič | 01730 / b119 |
 | 24. 1. 1848 | Maria | Mathias Klobučar | Maria [~] | 01731 / b003 |
@@ -1282,7 +1282,7 @@ Skupaj 1586 vpisov; 81 različnih hišnih številk (1–88, ne vse so zasedene);
 | 3. 11. 1807 | Catharina | Matheus Jaklitsch | Catharina Malešič | 01729 / b076 |
 | 6. 7. 1820 | Nicolaus | Georgius Klobučar | Catharina Urik | 01729 / b157 |
 | 31. 10. 1820 | Anna | Nicolaus Brula | Anna Jurajevčič | 01729 / b159 |
-| 26. 7. 1840 | Anna | Nicolaus Bula [~] | Katharina Milch | 01730 / b073 |
+| 26. 7. 1840 | Anna | Nicolaus Bula | Katharina Milch | 01730 / b073 |
 | 16. 7. 1842 | Georg | Nicolaus Bula | Katharina Milch | 01730 / b090 |
 | 12. 1. 1845 | Maria | Nicolaus Bula | Catharina Milch | 01730 / b108 |
 | 31. 8. 1846 | [~] | [~] von Thianich [~] | Anna Strauss | 01730 / b124 |
@@ -1801,7 +1801,7 @@ Skupaj 1586 vpisov; 81 različnih hišnih številk (1–88, ne vse so zasedene);
 | 13. 11. 1831 | Johann | Georg Pošek | Dorothea Brinc | 01730 / b020 |
 | 26. 9. 1836 | Theresia | Georg Pošek | Dorothea Brinc | 01730 / b045 |
 | 7. 4. 1839 | Georg (nezakonski) | (oče ni vpisan) | Anna [~] | 01730 / b063 |
-| 27. 11. 1840 | Maria | Georg Pošek | Maria Šmajgl [~] | 01730 / b076 |
+| 27. 11. 1840 | Maria | Georg Pošek | Maria Šmajgl | 01730 / b076 |
 | 15. 3. 1844 | Maria | [~] Prajs [~] | Barbara Batinick [~] | 01730 / b102 |
 | 31. 1. 1845 | Mathias (nezakonski) | N. N. (neznan) | Maria [~] | 01730 / b109 |
 | 27. 4. 1845 | Georg | Georg Pošek | Maria Šmajgl | 01730 / b111 |

@@ -1659,3 +1659,9 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 - Preverjene slike 1839–1840 (del 13); popravki v p268 in izpeljanih datotekah.
 - Popravki: b068 mati Nicolaus-a (h. 65) Margaretha Brodarec potrjena; b070 oče Hellena-e (h. 7) Johann **Tošer** (prej »Toš«; enako b049).
 - Negotovo ostaja: boter Anton … pri Katharina-i (b067, h. 10) in botri Hellena-e (b070, h. 7).
+
+## Nadaljevanje 285: Preverba negotovih branj 01730, slike b073–b080 (P629)
+
+- Preverjene slike 1840–1841 (del 14); popravki v p268 in izpeljanih datotekah.
+- Popravki: b073 oče Ana-e (h. 43) Nicolaus Bula potrjen; b074 botra Maria-e (h. 9) Barbara **Šunič**; b076 mati Maria-e (h. 67) Maria Šmajgl potrjena; b077 oče Maria-e (h. 11) Mathias **Šunič** (prej »Šimonig«), mati Mathias-a (h. 16) Anna Gregorič potrjena.
+- Negotovo ostaja: botri Ana-e (b074, h. 73), oče/botri Josepha-e nezak. (b076, h. 64) in mati Maria-e (b079, h. 27) Anna …
