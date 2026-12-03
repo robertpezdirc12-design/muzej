@@ -529,3 +529,41 @@ Na b025 ni gribljskih vpisov.
 Slika b143 je zadnja platnica knjige (»Podzemelj R VII. 1829–1847«) — **knjiga 01730 je s tem prepisana v celoti**. Skupaj: **352 vpisov** (1829–1847).
 
 > Opomba o zanesljivosti: vpisi 1845–1847 (deli 18–24) so zaradi težko berljive pozne kurzive večkrat označeni [~]; predvidena je poznejša preverba z izrezi, ko bo izdelan register krstov.
+
+---
+
+# Knjiga 01731 (1848–1870)
+
+Slika b001 je platnica, b002 naslovni list (»Podzemelj R 1848–1870«). Nova knjiga ima enotno oštevilčenje vpisov po letih; oblika tabele: rojstvo/krst, kraj, hiša, otrok, vera, spol, zakonskost; starši, botri, babica, krstitelj.
+
+## Knjiga 01731, del 1: slike b003–b006 (januar 1848 – oktober 1848)
+
+| Slika | Datum | Otrok | Hiša | Oče | Mati | Botra / boter |
+|---|---|---|---|---|---|---|
+| b003 | 3. 1. 1848 | Katharina | Griblje 18 | Georg [~] | Maria [~] | Markus Jakoščič, Maria [~] |
+| b003 | 3. 1. 1848 | Mathias | Griblje 47 | Peter Klobučar [~] | Dorothea [~] | Joseph [~], Katharina [~] |
+| b003 | 10. 1. 1848 | Maria | Griblje 36 | Joseph Šimic [~] | Maria Jakoščič | Johann Krischan, Maria [~] |
+| b003 | 11. 1. 1848 | Maria | Griblje 24 | Jakob Starc [~] | Maria Leljak [~] | Jakob Klobučar, Anna [~] |
+| b003 | 24. 1. 1848 | Maria | Griblje 16 | Mathias Klobučar | Maria [~] | Georg [~], Katharina [~] |
+| b003 | 28. 1. 1848 | Katharina | Griblje 24 | Jakob [~] | Anna [~] | Johann Krischan, Margaretha Milch |
+| b003 | 9. 2. 1848 | Mathias | Griblje 23 | Peter Novak | Anna [~] | Mathias [~], Maria [~] |
+| b003 | 13. 2. 1848 | Katharina | Griblje 14 | **Mathias Pedirz** [~] | Maria [~] | Mathias [~], Barbara [~] |
+| b003 | 17. 2. 1848 | Mathias | Griblje 34 | Markus [~] | Katharina [~] | Georg [~], Maria [~] |
+| b004 | 9. 3. 1848 | Katharina | Griblje 2 | Mathias [~] | Katharina [~] | Mathias [~], Maria [~] |
+| b004 | 3. 4. 1848 | Georg | Griblje 39 | Anton Šimic | Anna Milch | Mathias Klobučar, Maria [~] |
+| b004 | 9. 4. 1848 | Markus | Griblje 6 | Georg [~] | Anna [~] | Michael [~], Eva Milch |
+| b004 | 9. 4. 1848 | Georg in Markus (dvojčka) | Griblje 49 | **Johann Pedirz** | Maria Jakoščič | Johann Klobučar, Maria [~] |
+| b004 | 5. 5. 1848 | Dorothea | Griblje 23 | Nikolaus [~] | Katharina Filak | Mathias [~], Maria Milch |
+| b004 | 9. 5. 1848 | Johann | Griblje 21 | Mathias [~] | Maria Jakoščič | Nikolaus [~], Katharina [~] |
+| b005 | 21. 5. 1848 | Georg | Griblje 32 | **Johann Pedirz** | Maria [~] | **Georg Pedirz**, [~] Klobučar |
+| b005 | 28. 5. 1848 | Maria | Griblje 21 | Johann [~] | Barbara [~] | Mathias Milch, Eva [~] |
+| b005 | 8. 6. 1848 | Anna | Griblje 46 | Mathias Klobučar | Katharina Jakoščič | Mathias [~], **Anna Pedirz** [~] |
+| b005 | 9. 6. 1848 | Anna | Griblje 52 | **Johann Pedirz** | Anna [~] | Mathias [~], Maria [~] |
+| b005 | 24. 6. 1848 | Mathias | Griblje 26 | Johann [~] | Maria Klobučar | Mathias [~], Maria [~] |
+| b006 | 5. 9. 1848 | Katharina | Griblje 12 | Georg [~] | Helena [~] | Anton [~], Anna [~] |
+| b006 | 9. 9. 1848 | Michael | Griblje 23 | Georg [~] | Barbara Jakoščič | Markus Jakoščič, Anna [~] |
+| b006 | 11. 9. 1848 | Michael | Griblje 9 | Anton Jakoščič | Maria Krischan | Georg [~], Katharina [~] |
+| b006 | 1. 10. 1848 | Michael | Griblje 9 | Jakob Klobučar | [~] Kovač [~] | Joseph Kovač, Regina [~] |
+| b006 | 16. 10. 1848 | Maria | Griblje 58 | Markus [~] | Katharina [~] | Mathias Milch, [~] Klobučar |
+
+**Opažanja dela 1 (01731):** 25 vpisov; v tej knjigi skupaj 25, v obeh knjigah 377. Pisava 1848 je spet preglednejša od pozne kurzive 1845–1847, a posamezna imena ostajajo negotova [~].

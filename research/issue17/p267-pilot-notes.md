@@ -891,3 +891,8 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 
 - 5 vpisov (nov–dec 1847); skupaj **352 vpisov (1829–1847), knjiga 01730 kompletna**.
 - Naslednji korak: knjiga 01731 (1848–1870, 186 slik že prenesenih), vzporedno prenos 04104 145–200 in 01729 1–189.
+
+## Nadaljevanje 114: Začetek knjige 01731, del 1 (b003–b006) — P457
+
+- Knjiga 01731 (1848–1870): b001 platnica, b002 naslovnica. Del 1: 25 vpisov (jan–okt 1848); knjiga 01731: 25, skupaj s 01730: **377**.
+- Prenos 04104: zadnji uspešni run ob 11:06 UTC na disku še ni dal novih datotek (144) — preveriti ob naslednjem koraku (morda CI commit še ni bil združen lokalno).
