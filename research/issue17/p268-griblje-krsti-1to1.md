@@ -1939,3 +1939,22 @@ Opomba: na b191 ni gribljskih vpisov.
 | b192 | 24. 6. 1885 | Mathias | Griblje 35 | Mathias Križan | Anna, roj. Požek | Mathias Urh, Maria Željko |
 
 **Opažanja dela 47 (04104):** 7 vpisov; v tej knjigi skupaj 282, v vseh knjigah 1059.
+
+## Knjiga 04104, del 48: slike b193–b196 (julij–november 1885)
+
+Opomba: na b195 ni gribljskih vpisov.
+
+| Slika | Datum | Otrok | Hiša | Oče | Mati | Botra / boter |
+|---|---|---|---|---|---|---|
+| b193 | 28. 7. 1885 | Mathias | Griblje 16 | Mathias Filak | Anna, roj. Nemanič | Peter Križan, Dorothea Križan |
+| b193 | 2. 8. 1885 | Michael | Griblje 24 | Mathias Brinec | Barbara, roj. Jaklevič [~] | Johann Požek, Maria Hubler [~] |
+| b193 | 3./4. 8. 1885 | Marko | Griblje 71 | Markus Križan | Maria Straus | Janez Brinec, Maria Urh |
+| b193 | 10./11. 8. 1885 | Georg | Griblje 17 | Janez Kralj | Anna, roj. Jaklevič | Ivan Pezdirec, Maria Jaklevič |
+| b194 | 15. 8. 1885 | Janez | Griblje 58 | Janez Pešk [~] | Anna, roj. Dragoš | Marko Straus, Anna Pezdirec |
+| b194 | 17./18. 8. 1885 | Janez | Griblje 9 | Janez Jaklevič | Maria, roj. Jaklevič | Ivan Dragoš, Katharina Kure |
+| b194 | 2./3. 9. 1885 | Mathias | Griblje 55 | Miko Šimič | Maria Pezdirec | Marko Straus, Katharina Kuhar |
+| b196 | 7. 10. 1885 | Katharina | Griblje 77 | Georg Požek | Katharina, roj. Križan | Georg Šimec, Barbara Kure |
+| b196 | 26. 10. 1885 | Katharina | Griblje 2 | Peter Hlebec | Anna, roj. Jakoševič [~] | Mathias Kunec [~], Barbara Klobučar |
+| b196 | 17./18. 11. 1885 | Mathias | Griblje 73 | Nikolaus Županič | Katharina, roj. Pezdirec | Anton Cajnar, Maria Starašinič |
+
+**Opažanja dela 48 (04104):** 10 vpisov; v tej knjigi skupaj 292, v vseh knjigah 1069.
