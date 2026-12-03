@@ -2249,15 +2249,15 @@ Opomba: branje je pogosto negotovo [~].
 
 | Slika | Datum | Otrok | Hiša | Oče | Mati | Botra / boter |
 |---|---|---|---|---|---|---|
-| b061 | 25. 1. 1805 | Anna | Griblje 19 | Mathias Georgius Malešič | Catharina Verk... [~] | Mathias Križan, Maria Šimec |
-| b061 | 8. 2. 1805 | Catharina | Griblje 15 | Joannes Millek | Ana Malešič | Michael Po... [~], Ana Jakovčič |
-| b061 | 12. 2. 1805 | Maria | Griblje 25 | Mathias Pehlić | Catharina Malešič | Marcus Rus, Dorothea Križan |
+| b061 | 21. 1. 1805 | Anna | Griblje 19 | Mathias Georgius Malešič | Catharina Berkopez | Mathias Križan, Maria Šimec |
+| b061 | 8. 2. 1805 | Catharina | Griblje 15 | Joannes Millek | Ana Malešič | Michael Poshek, Ana Jakovčič |
+| b061 | 12. 2. 1805 | Maria | Griblje 38 | Mathias Dehlich | Catharina Malešič | Marcus Rus, Dorothea Križan |
 | b062 | 11. 3. 1805 | Joannes | Griblje 5 | Joannes Jakovčič | Anna Kambič | Joannes Filak, Dorothea Jakovčič |
 | b062 | 6. 4. 1805 | Georgius | Griblje 21 | Georgius Križan | Anna Križan | Mathias Klobučar, Dorothea Križan |
-| b063 | 22. 4. 1805 | Anna | Griblje 8 | Matheus Križan | Catharina Cuerich [~] | Joannes Tom... [~], Maria Feliak |
-| b063 | 11. 5. 1805 | Anna | Griblje 26 | Nicolaus Princ [~] | Catharina Križan | Georgius Križan, Maria Post... [~] |
+| b063 | 22. 4. 1805 | Anna | Griblje 3 | Matheus Križan | Catharina Cuerich | Joannes Tomej [~], Maria Feliak |
+| b063 | 11. 5. 1805 | Anna | Griblje 26 | Nicolaus Brinz | Catharina Križan | Georgius Križan, Maria Poshek |
 | b063 | 26. 7. 1805 | Michael | Griblje 6 | Michael Jakovčič | Anna Kovačič | Joannes Millek, Mathias ... [~] |
-| b064 | 10. 8. 1805 | Matheus | Griblje 20 | Peter Pezdirc | Anna Starešinič | Michael Vurič, Anna Križan |
+| b064 | 19. 8. 1805 | Matheus | Griblje 20 | Peter Pezdirc | Anna Starešinič | Michael Vurič, Anna Križan |
 | b064 | 7. 9. 1805 | Catharina | Griblje 3 | Matheus Križan | Maria Dragoš | Joannes Felak, Anna Šimec |
 
 **Opažanja dela 16 (01729):** 10 vpisov; v tej knjigi skupaj 149, v vseh knjigah 1219.
@@ -2268,18 +2268,18 @@ Opomba: branje je pogosto negotovo [~]; vrstni red datumov v knjigi ni povsem kr
 
 | Slika | Datum | Otrok | Hiša | Oče | Mati | Botra / boter |
 |---|---|---|---|---|---|---|
-| b065 | 14. 11. 1805 | Nicolaus | Griblje 17 | Michael Požek [~] | Margaritha G... [~] | Joannes Mil... [~], Anna Šimec |
+| b065 | 14. 11. 1805 | Nicolaus | Griblje 17 | Michael Poseg | Margaritha G... [~] | Joannes Milek, Anna Šimec |
 | b065 | 4. 12. 1805 | Marcus | Griblje 1 | Joannes Vov... [~] | Margaritha Klepec | Joannes Felak, Barbara ... [~] |
 | b065 | 8. 12. 1805 | Nicolaus | Griblje 9 | Nicolaus Jakovčič | Anna Brinc | Nicolaus Felak, Catharina Šimec |
-| b066 | 25. 11. 1805 | Anna | Griblje 42 | Joannes Brula | Margaritha Pehe... [~] | Joannes Pederz [~], Dorothea Smoz [~] |
+| b066 | 25. 11. 1805 | Anna | Griblje 42 | Joannes Brula | Margaritha Pekeroch [~] | Joannes Pederz, Dorothea Simouz [~] |
 | b066 | 26. 11. 1805 | Mathias | Griblje 30 | Nicolaus Križan | Dorothea Felak | Nicolaus Brinc, Anna Pezdirc |
-| b067 | 12. 12. 1805 | Nicolaus | Griblje 15 | ... Millek [~] | Maria Jakovčič | Michael Jakovčič, Maria Požek |
-| b067 | 22. 2. 1806 [~] | Mathias | Griblje 31 | Matthias Pezdirc | Dorothea Dragoš | Matheus Dragoš, Margaritha Pezdirc |
-| b067 | 28. 2. 1806 [~] | Catharina | Griblje 23 | Marcus Pehlić | Margaritha Zain... [~] | Stanislaus Krischan, Margaritha Križan |
-| b067 | 30. [~] | Nicolaus | Griblje 7 | Georgius Pezdirc | Anna Križan | Joannes Pezdirc, Anna Šimec |
-| b068 | 23. 12. 1805 | Joannes | Griblje 35 | Martin Hosar [~] | Barbara Peris [~] | Mathias ... [~], Elisabeth ... [~] |
-| b068 | 23. 12. 1805 | Georgius | Griblje 46 | Georgius Klobučar | Catharina Jal... [~] | Joannes Pezdirc, Margaritha Rus... [~] |
-| b068 | 26. 1. 1806 | Anna | Griblje 5 | Mathaeus Jakovčič | Dorothea Bukov... [~] | Michael Jakovčič, Anna Filak |
+| b067 | 12. 11. 1805 | Nicolaus | Griblje 18 | Stanislaus Millek | Maria Jakovčič | Michael Jakovčič, Maria Požek |
+| b067 | 22. 11. 1805 | Mathias | Griblje 31 | Matthias Poderzau | Dorothea Dragoš | Matheus Dragoš, Margaritha Pezdirc |
+| b067 | 28. 11. 1805 | Catharina | Griblje 43 | Marcus Dehlich | Margaritha Zainer | Stanislaus Krischan, Margaritha Križan |
+| b067 | 30. 11. 1805 | Nicolaus | Griblje 1 | Georgius Poderz | Anna Križan | Joannes Poderz, Anna Šimec |
+| b068 | 23. 12. 1805 | Joannes | Griblje 35 | Martin Hespar [~] | Barbara Peris [~] | Mathias ... [~], Elisabeth ... [~] |
+| b068 | 23. 12. 1805 | Georgius | Griblje 46 | Georgius Klobučar | Catharina Jalecka [~] | Joannes Pedersou, Margaritha Rus... [~] |
+| b068 | 26. 1. 1806 | Anna | Griblje 5 | Mathaeus Jakovčič | Dorothea Bukoverz [~] | Michael Jakovčič, Anna Filak |
 
 **Opažanja dela 17 (01729):** 12 vpisov; v tej knjigi skupaj 161, v vseh knjigah 1231.
 

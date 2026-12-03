@@ -1471,3 +1471,10 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 - Preverjenih 7 slik z gribljskimi vpisi (1804; b057 brez gribljskih vpisov — potrjeno); popravki v p268 in izpeljanih datotekah. Kontrolni seznam: 711 → 702 vpisov.
 - Oblika »Pefsdiertz/Pefsdierz« potrjena tudi v 1804 (npr. Stanislaus Pefsdiertz, oče dvojčic h. 37; Marcus Pefsdiertz h. 35; Joannes Pefsdiertz h. 27). Večji popravki: b054 oče Maria-e (h. 24) je Nicolaus Vurich (prej Varič), boter Petrus Pefsdiertz (prej Georgius); oče Ana-e (h. 21) Joannes Fillak (prej Falak); b058 botra Michaela (25. 9. 1804) Marcus Jaglitsch [~] in Maria Jurajefschitsch (prej Juraj... / ...); b059 mati Marcusa (h. 35) Anna Tvitkovitsch [~] (prej Toit...), botra Nicolaus-a (h. 32) Petrus in Dora Pefsdiertz.
 - Negotovo ostaja: Ana Teresia Lohner [~] (b054), Marcus Jaglitsch [~] in Anna Tvitkovitsch [~] (priimek berljiv le delno), botra na b060 (Joannes ... [~]).
+
+## Nadaljevanje 253: Preverba negotovih branj 01729, slike b061–b068 (P597)
+
+- Preverjenih 8 slik z gribljskimi vpisi (1805–1806); popravki v p268 in izpeljanih datotekah. Kontrolni seznam: 702 → 697 vpisov.
+- Večji popravki: b061 mati Ana-e (h. 19) Catharina Berkopez (prej Verk...), datum 25. 1. → 21. 1. 1805; Maria (12. 2. 1805): hiša 25 → 38, oče Mathias Dehlich (prej Pehlić — ista sistematična zamenjava kot v P593–P594). b063: Ana (h. 8 → 3) mati Catharina Cuerich potrjena; oče Ana-e (h. 26) Nicolaus Brinz (prej Princ), botra Maria Poshek (prej Post...). b064: datum Matheus-a 10. 8. → 19. 8. 1805.
+- b067 — vrstni red v knjigi: vpisi so iz novembra 1805 (9bris), ne februarja 1806: Nicolaus (12. 11., h. 18, oče Stanislaus Millek — prej »... Millek«, h. 15); Mathias (22. 11., oče Matthias Poderzau); Catharina (28. 11., h. 43, oče Marcus Dehlich, mati Margaritha Zainer); Nicolaus (30. 11., h. 1, oče Georgius Poderz).
+- Negotovo ostaja: Margaritha G... (b065), Margaritha Pekeroch in Dorothea Simouz (b066), Mathias/Elisabeth ... (b068), Catharina Jalecka in Dorothea Bukoverz (b068; branji izboljšani, a nepotrjeni).
