@@ -1256,3 +1256,7 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 ## Nadaljevanje 203: Krsti 04104 del 44 (b177–b180) — P547
 
 - 5 vpisov (maj–avg 1884); b177 brez Gribelj. Knjiga 04104: 257, skupaj **1034**.
+
+## Nadaljevanje 204: Krsti 04104 del 45 (b181–b184) — P548
+
+- 9 vpisov (avg–nov 1884); en v sili krščen brez imena (b184, h.78). Knjiga 04104: 266, skupaj **1043**.
