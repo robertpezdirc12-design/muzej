@@ -86,3 +86,41 @@ Gradac kot vas (hišne številke 2–75) je po številu vpisov največji še neo
 | 8. 2. 1865 | Martin Butala (24, 31) | Anna Jakša (Vranovice 2, 23) |
 
 **Opažanja dela 4:** poroke znotraj Gradca ostajajo pogoste (14×5, 2×51, 34×27, 29×12, 7×3, 9×10); vpis 2. 2. 1863 povezuje vas z gradom (Stepanič × Snoj, Gradac 1). Priimka Dotter iz dela 3 se nadaljuje (Andreas, h. 29, 1864) — samo prepis. Nadaljevanje: skeni s99+.
+
+## Del 5 (zadnji): 1865–1873 (skeni s101–s142)
+
+| Datum | Ženin (Gradac hiša, starost) | Nevesta (hiša, starost) |
+|---|---|---|
+| 5. 11. 1865 | **Miko Pezdirc (24, 36; po zapisu rojen Krasinec 28)** | Maria Škala (Vrtača, župnija Semič 24, 20) |
+| 14. 1. 1866 | Janez Nerman [~] (66, 53) | Maria Dolter (Gradac 29, 43) — znotraj Gradca; starostni par |
+| 6. 2. 1867 | Josef Kovačič (59, 26) | Anna Sobčič [~] (Gradac 9, 21) — znotraj Gradca |
+| 16. 2. 1868 | Martin Kovačič (59, 25) | Bara, roj. Lončarič, vdova Borkovič [~] (Kamanje 10, 37, vdova) |
+| 23. 8. 1868 | Johann Brunskole [~] (48, 28) | Katharina Novak (Gradac 2, 42) — znotraj Gradca |
+| 10. 1. 1869 | Blaž Tillak [~] (17, 28) | Bara Stubler (Podzemelj 11, 27) |
+| 3. 2. 1869 | Mathias Marentič (15, 26) | Maria Novak (Gradac 2, 18) — znotraj Gradca |
+| 23. 5. 1869 | Mathias Rauch (4, 29) | Maria Novak (Gradac 3, 26) — znotraj Gradca |
+| 6. 6. 1869 | Janez Kambič (30, 34) | Anna Starašinič (Krasinec 25, 26) — Gradac × Krasinec |
+| 10. 11. 1869 | Janez Simonič (20, 24) | Ana Biličič (Gradac 31, 26) — znotraj Gradca |
+| 9. 2. 1870 | Anton Novak (3, 26) | Margaretha Lamuth [~] (Gradac 40, 19) — znotraj Gradca |
+| 23. 2. 1870 | Jakob Sobčič (49, 46, vdovec) | Anna Gregorič (Gradac 8, 25) — znotraj Gradca |
+| 27. 2. 1870 | Jakob Fučnić [~] (54, 38, vdovec) | Dorothea Kohanič (Boršt 17, 20) |
+| 5. 6. 1870 | Vincenz Sobčič (16, 33) | Ursula Kambič (Gradac 51, 25) — znotraj Gradca |
+| 24. 7. 1870 | Andreas Polda [~] (12, 36) | Maria Švajger (Gradac 60, 29) — znotraj Gradca |
+| 21. 8. 1870 | Martin Novak (3, 30) | Anna Prijatel (Gradac 1 — grad, 24) |
+| 29. 1. 1871 | Mathias Kerbavc [~] (40, 39) | Gertrud, roj. Poč, vdova Kambič (Gradac 30, 38, vdova) — znotraj Gradca |
+| 12. 2. 1871 | **Georg Pezdirc (4, 28)** | Theresia Šeritar [~] (Podzemelj 11, 20) |
+| 15. 2. 1871 | Mathias Biličič (31, 25) | Francisca Puhek (Črnomelj 71, 16) |
+| 15. 2. 1871 | Jakob Župec (75, 24) | Katarina Novak (Gradac 2, 22) — znotraj Gradca |
+| 12. 6. 1871 | Mathias Macelle [~] (46, 25) | Katarina Marentič (Gradac 14, 16) — znotraj Gradca |
+| 4. 2. 1872 | Josef Blas… [~] (3, 27) | Maria Sobčič (Gradac 16, 24) — znotraj Gradca |
+| 7. 2. 1872 | Johann Marentič (15, 27) | Maria Jerman (Črnomelj 83, 26) |
+| oktober 1872 | Josef Županič (45, 48, vdovec) | Katharina Pluk [~] (Dolenci 42, 45, vdova) |
+| 3. 11. 1872 | Michael Mihelič (18, 42, strojnik — »Machinist«) | Maria Kovačič (Gradac 64, 23) — znotraj Gradca |
+
+**Opažanja dela 5:** razrešeno grobo branje facts pri s132: ženin je **Georg Pezdirc, Gradac 4** (12. 2. 1871). Pezdirc se v Gradcu pojavi tudi 1865 (Miko, h. 24, po zapisu iz Krasinca 28). Znotrajgradčanske poroke prevladujejo do konca knjige; hišne številke segajo do 75. Gradac 1 (grad) vrstice tega obdobja so v grajskem dokumentu.
+
+## Skupni povzetek serije Gradac (vas) 1:1 (1829–1873)
+
+Gradac kot vas je skozi knjigo močno endogamen (številne poroke znotraj vasi, tudi ista hiša 35 leta 1831), hkrati pa povezan z Otokom, Vranovicami, Krasincem, Gribljami, Priložjem in župnijama Semič/Črnomelj. Vodilni priimki: Malešič, Marentič, Novak, Kovačič, Butala, Stepanič, Sobčič, Mihelič. Priimek **Pezdirc** je zabeležen tudi v Gradcu (Miko, h. 24, 1865; Georg, h. 4, 1871) — dokumentirani so izključno prepisi iz vira, brez sklepov o sorodstvu med nosilci priimka.
+
+*— KONEC serije Gradac (vas).*

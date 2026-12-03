@@ -733,3 +733,7 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 ## Nadaljevanje 78: Gradac (vas) 1:1 — del 4 (5. 12. 2026) — P421
 
 - Prebrani trakovi s77–s94 → del 4 (1860–1865, 16 vpisov). Poroke znotraj vasi pogoste; 1863 povezava vas × grad (Gradac 1). Nadaljevanje: s99–s146.
+
+## Nadaljevanje 79: Gradac (vas) 1:1 DOKONCANO + zdruzitev PR #67 (5. 12. 2026) — P422
+
+- Prebrani trakovi s101–s142 → del 5 (1865–1873) + skupni povzetek. **Serija Gradac (vas) 1:1 je zakljucena** (5 delov, dokument p267-gradac-1to1.md; 1829–1873). Razresen Georg Pezdirc (Gradac 4, 1871). Naslednja moznost: 1:1 za manjse kraje (Otok, Dobravice, Primostek ...) ali primerjava z rojstnimi/mrliskimi knjigami.
