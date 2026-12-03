@@ -1252,3 +1252,7 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 ## Nadaljevanje 202: Krsti 04104 del 43 (b173–b176) — P546
 
 - 4 vpisi (jan–mar 1884); b174 brez Gribelj, prehod v 1884 na b173. Knjiga 04104: 252, skupaj **1029**.
+
+## Nadaljevanje 203: Krsti 04104 del 44 (b177–b180) — P547
+
+- 5 vpisov (maj–avg 1884); b177 brez Gribelj. Knjiga 04104: 257, skupaj **1034**.

@@ -1875,3 +1875,17 @@ Opomba: na b174 ni gribljskih vpisov. Na b173 se leto 1883 zaključi (št. 99) i
 | b176 | 24./25. 3. 1884 | Anna | Griblje 58 | Johann Požek | Anna, roj. Dragoš | Johann Pezdirec, Katharina Straus |
 
 **Opažanja dela 43 (04104):** 4 vpisi; v tej knjigi skupaj 252, v vseh knjigah 1029.
+
+## Knjiga 04104, del 44: slike b177–b180 (april–avgust 1884)
+
+Opomba: na b177 ni gribljskih vpisov.
+
+| Slika | Datum | Otrok | Hiša | Oče | Mati | Botra / boter |
+|---|---|---|---|---|---|---|
+| b178 | 24./25. 5. 1884 | Anna | Griblje 2 | Peter Hlebec | Anna Jakoščič | Mathias Žunič [~], Barbara Klobučar |
+| b179 | 1./2. 7. 1884 | Anna | Griblje 56 | — (oče ni vpisan) | Anna Šimec | Mathias Urh, Maria Strucelj |
+| b180 | 15. 7. 1884 | Anna | Griblje 36 | Mathias Križan | Anna, roj. Milavec [~] | Mathias Križan, Barbara Straus |
+| b180 | 18. 7. 1884 | Barbara Margaretha | Griblje 68 | Johann Urh | Maria, roj. Požek | Mathias Križan, Maria Jakoščič [~] |
+| b180 | 1. 8. 1884 | Maria | Griblje 69 | — (oče ni vpisan) | Maria Brinc | Johann Požek, Anna Dragoš |
+
+**Opažanja dela 44 (04104):** 5 vpisov; v tej knjigi skupaj 257, v vseh knjigah 1034.
