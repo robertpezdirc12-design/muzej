@@ -757,3 +757,20 @@ Slika b001 je platnica, b002 naslovni list (»Podzemelj R 1848–1870«). Nova k
 | b042 | 23. 9. 1853 | Johann | Griblje 24 | Johann [~] | Anna [~] | Georg Jakoščič, Katharina [~] |
 
 **Opažanja dela 10 (01731):** 15 vpisov; v tej knjigi skupaj 152, v obeh knjigah 504.
+
+## Knjiga 01731, del 11: slike b043–b046 (november 1853 – april 1854)
+
+| Slika | Datum | Otrok | Hiša | Oče | Mati | Botra / boter |
+|---|---|---|---|---|---|---|
+| b043 | 4. 11. 1853 | Mathias | Griblje 35 | Nikolaus [~] | Katharina Filak | Nikolaus [~], Barbara [~] |
+| b043 | 25. 11. 1853 | Barbara | Griblje 9 | Anton Jakoščič | Maria [~] | Johann Dragoš, Katharina [~] |
+| b043 | 21. 12. 1853 | Anna | Griblje 43 | Mathias [~] | Anna [~] | [~], Margaretha [~] |
+| b044 | 23. 1. 1854 | Margaretha | Griblje 11 | Anton [~] | Maria [~] | Michael [~], Eva [~] |
+| b045 | 19. 2. 1854 | Maria | Griblje 48 | Markus [~] | Barbara [~] | Michael [~], **Katharina Pedirz** |
+| b045 | 24. 2. 1854 | Maria | Griblje 19 | Johann [~] | Katharina [~] | Anton [~], Maria Milch |
+| b045 | 3. 3. 1854 | Markus | Griblje 28 | Georg [~] | Maria [~] | Nikolaus Milch, Maria Milch |
+| b046 | 30. 3. 1854 | Joseph | Griblje 37 | Joseph [~] | Anna [~] | Mathias [~], Anna [~] |
+| b046 | 12. 4. 1854 | Anna | Griblje 1 | [~] | Maria Klobučar [~] | Joseph [~], Anna [~] |
+| b046 | 18. 4. 1854 | Maria | Griblje 29 | Mathias Milch | Maria [~] | Johann [~], Maria [~] |
+
+**Opažanja dela 11 (01731):** 10 vpisov; v tej knjigi skupaj 162, v obeh knjigah 514.

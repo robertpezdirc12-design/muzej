@@ -935,3 +935,7 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 ## Nadaljevanje 123: Krsti 01731 del 10 (b039–b042) — P467
 
 - 15 vpisov (mar–okt 1853); knjiga 01731: 152, skupaj **504** (mejnik 500 presežen).
+
+## Nadaljevanje 124: Krsti 01731 del 11 (b043–b046) — P468
+
+- 10 vpisov (nov 1853–apr 1854); knjiga 01731: 162, skupaj **514**.
