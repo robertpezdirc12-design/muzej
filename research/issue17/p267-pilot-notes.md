@@ -1597,3 +1597,9 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 - Preverjene slike 1830–1831 (del 4); popravki v p268 in izpeljanih datotekah.
 - Popravki: b013 oče Ana-e (h. 2) Georgius Cvitkovič (»Ziotkovich«); starša Johanna Baptista (h. 60) Johann Wittrich in Josepha Vetahnik (prej »Wituš«); b014 mati Catharina-e (h. 24) Barbara Stojer potrjena, botra Anna Milk; botra Mathias-a (h. 23) Anna Loparz (prej »Lapan«), mati Maria Veselič potrjena; boter Maria-e (h. 46) Mathias Pedirz; botra Mathias-a (h. 32) Maria Pedirz; b015 očeta Mathias Struber in Marcus Strac potrjena; b016 oče Barbare (h. 64) Mathias Verbičar potrjen, botra Joseph Šelko in Barbara Strucelj; mati Maria-e (h. 31) Anna Adlešič potrjena; oče Dorothea-e (h. 68) Nicolaus Veith potrjen, botra Dorothea Pesdirz; boter Maria-e (h. 40) Joseph Šelko; mati Georgius-a (h. 18) Maria Šterbenc.
 - Negotovo ostaja: starša Catharina-e (b013, h. 1).
+
+## Nadaljevanje 274: Preverba negotovih branj 01730, slike b017–b021 (P618)
+
+- Preverjene slike 1831–1832 (dela 5–6); popravki v p268 in izpeljanih datotekah.
+- Popravki: b017 oče Johanna Baptista (h. 54) Nicolaus Loparz (prej »Lopan«), botra Johann in Maria Pidirz potrjena; oče Michaela (h. 51) Peter Vrik (prej »Vuk«), boter Mathias Filak potrjen, botra Maria Rus; b019 oče Catharina-e (h. 5) Josue Munzal potrjen, mati Anna Jakoščič; oče Marcus-a (h. 24) Mathias **Skala** (prej »Mala«), botra Catharina Palčič; b020 mati Catharina-e (h. 19) Anna Jaklevič, botra Maria Milek; botra Johanna (h. 67) Anna Stubler; oče Ana-e (h. 34) Michael Husič potrjen; b021 oče Mathias-a (h. 6) Joseph Jakoščič potrjen; boter Georgius-a (h. 56) Mathias Stubler; mati Marcus-a (h. 42) Maria Jaklevič.
+- Negotovo ostaja: mati in botri Mathias-a (b021, h. 6).

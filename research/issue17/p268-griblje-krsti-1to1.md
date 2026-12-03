@@ -78,14 +78,14 @@ b001 = platnica (»Liber Baptismalis … 1829–1847«). b002 = str. 1 (januar�
 
 | Slika | Datum | Otrok | Hiša | Oče | Mati | Botra / boter |
 |---|---|---|---|---|---|---|
-| b017 | 10. 6. 1831 | Johann Baptist | Griblje 54 | Nicolaus Lopan [~] | Maria Brinc | **Johann Pidirz** [~], **Maria Pidirz** [~] |
-| b017 | 6. 8. 1831 | Michael | Griblje 51 | Peter Vuk [~] | **Dorothea Pidirz** | Mathias Filak [~], Maria [~] |
-| b019 | 17. 10. 1831 | Catharina | Griblje 5 | Josue Munzal [~] | Anna Jakoščič [~] | Mathe Filak, Anna Klobučar |
-| b019 | 29. 10. 1831 | Marcus | Griblje 24 | Mathias Mala [~] | Catharina Muc | **Mathias Pidirz** (boter), Catharina [~] |
-| b020 | 4. 11. 1831 | Catharina | Griblje 19 | Mathias Šimic | Anna [~] | Mathias Jakoščič, Maria Milak [~] |
-| b020 | 13. 11. 1831 | Johann | Griblje 67 | Georg Pošek | Dorothea Brinc | **Maria Pidirz** (botra), Anna [~] |
+| b017 | 10. 6. 1831 | Johann Baptist | Griblje 54 | Nicolaus Loparz | Maria Brinc | **Johann Pidirz**, **Maria Pidirz** |
+| b017 | 6. 8. 1831 | Michael | Griblje 51 | Peter Vrik | **Dorothea Pidirz** | Mathias Filak, Maria Rus |
+| b019 | 17. 10. 1831 | Catharina | Griblje 5 | Josue Munzal | Anna Jakoščič | Mathe Filak, Anna Klobučar |
+| b019 | 29. 10. 1831 | Marcus | Griblje 24 | Mathias Skala | Catharina Muc | **Mathias Pidirz** (boter), Catharina Palčič |
+| b020 | 4. 11. 1831 | Catharina | Griblje 19 | Mathias Šimic | Anna Jaklevič | Mathias Jakoščič, Maria Milek |
+| b020 | 13. 11. 1831 | Johann | Griblje 67 | Georg Pošek | Dorothea Brinc | **Maria Pidirz** (botra), Anna Stubler |
 | b020 | 7. 1. 1832 | (mrtvorojen) | Griblje 28 | Georg Brinc | **Maria Pesdirz** | — |
-| b020 | 31. 1. 1832 | Anna | Griblje 34 | Michael Husič [~] | Catharina Krišan | **Johann Pidirz** (boter), Maria Deklič |
+| b020 | 31. 1. 1832 | Anna | Griblje 34 | Michael Husič | Catharina Krišan | **Johann Pidirz** (boter), Maria Deklič |
 
 **Opažanja dela 5:** na b018 ni gribljskih vpisov. Skupaj krstni prepis: 48 vpisov (1829–1832).
 
@@ -93,9 +93,9 @@ b001 = platnica (»Liber Baptismalis … 1829–1847«). b002 = str. 1 (januar�
 
 | Slika | Datum | Otrok | Hiša | Oče | Mati | Botra / boter |
 |---|---|---|---|---|---|---|
-| b021 | 17. 2. 1832 | Mathias | Griblje 6 | Joseph Jakoščič [~] | Katharina [~] | Johann [~], [~] |
-| b021 | 6. 4. 1832 | Georgius | Griblje 56 | Mathias Šimic | **Maria Pesdirz** | Mathias [~], Dorothea Krišan |
-| b021 | 7./8. 4. 1832 | Marcus | Griblje 42 | **Mathias Pidirz** | Maria [~] | **Marco Pidirz**, Maria Brinc |
+| b021 | 17. 2. 1832 | Mathias | Griblje 6 | Joseph Jakoščič | Katharina [~] | Johann [~], [~] |
+| b021 | 6. 4. 1832 | Georgius | Griblje 56 | Mathias Šimic | **Maria Pesdirz** | Mathias Stubler, Dorothea Krišan |
+| b021 | 7./8. 4. 1832 | Marcus | Griblje 42 | **Mathias Pidirz** | Maria Jaklevič | **Marco Pidirz**, Maria Brinc |
 | b022 | 18. 8. 1832 | Peter | Griblje 56 | Peter Šimic | Maria Butala | Mathias [~], Dorothea Krišan |
 | b022 | 30. 9. 1832 | Johann | Griblje 48 | Johann Klobučar | Anna Klobučar [~] | Mathias [~], Dorothea [~] |
 | b023 | 4. 10. 1832 | Mathias | Griblje 46 | Mathias Klobučar | Catharina [~] | **Peter Pidirz** (boter), Barbara [~] |

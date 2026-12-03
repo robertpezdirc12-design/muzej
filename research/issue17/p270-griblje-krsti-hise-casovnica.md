@@ -140,7 +140,7 @@ Skupaj 1586 vpisov; 81 različnih hišnih številk (1–88, ne vse so zasedene);
 | 5. 12. 1812 | Anna | Joannes Jakovčič | Anna Kambiž | 01729 / b114 |
 | 13. 10. 1824 | Maria | Joannes Strucelj | Anna Jakovčič | 01729 / b182 |
 | 20. 12. 1828 | Anna | Ivan Strucelj | Anna Jakovčič | 01729 / b208 |
-| 17. 10. 1831 | Catharina | Josue Munzal [~] | Anna Jakoščič [~] | 01730 / b019 |
+| 17. 10. 1831 | Catharina | Josue Munzal | Anna Jakoščič | 01730 / b019 |
 | 24. 8. 1834 | Matarias [~] | Johann Strucelj | Anna Jakoščič | 01730 / b031 |
 | 15. 4. 1837 | Johann | Johann Strucelj | Katharina [~] | 01730 / b049 |
 | 16. 4. 1839 | Margareth | Johann Strucelj | Katharina [~] | 01730 / b063 |
@@ -176,7 +176,7 @@ Skupaj 1586 vpisov; 81 različnih hišnih številk (1–88, ne vse so zasedene);
 | 15. 7. 1816 | Mathaeus | Joannes Jakovčič | Anna Kambiž | 01729 / b133 |
 | 19. 3. 1820 | Georgius | Joannes Jakovčič | Anna Kambič | 01729 / b156 |
 | 12. 3. 1828 | Maria | Joannes Janovčič | Catharina Šimec | 01729 / b203 |
-| 17. 2. 1832 | Mathias | Joseph Jakoščič [~] | Katharina [~] | 01730 / b021 |
+| 17. 2. 1832 | Mathias | Joseph Jakoščič | Katharina [~] | 01730 / b021 |
 | 6. 1. 1835 | Catharina | Johann Jakoščič | Catharina Šinic | 01730 / b034 |
 | 26. 9. 1836 | Michael | Johann Salopek [~] | Catharina Šimic | 01730 / b045 |
 | 5. 9. 1839 | Anna | Johann Jakoščič | Katharina Šimic | 01730 / b067 |
@@ -564,7 +564,7 @@ Skupaj 1586 vpisov; 81 različnih hišnih številk (1–88, ne vse so zasedene);
 | 14. 9. 1809 | Matheus | Georgius Križan | Anna Križan | 01729 / b092 |
 | 10. 11. 1812 | Maria | Stanislaus Kraill | Catharina Lukinič | 01729 / b114 |
 | 22. 3. 1817 | Anna | Stanislaus Kral | Catharina Luksnitsch [~] | 01729 / b137 |
-| 4. 11. 1831 | Catharina | Mathias Šimic | Anna [~] | 01730 / b020 |
+| 4. 11. 1831 | Catharina | Mathias Šimic | Anna Jaklevič | 01730 / b020 |
 | 27. 1. 1835 | Mathias | Mathias Šimic | Anna [~] | 01730 / b034 |
 | 5. 7. 1836 | Anna | (oče ni vpisan) | Anna Šimonič [~] | 01730 / b044 |
 | 25. 10. 1837 | Catharina | Mathias Jakoščič | Barbara Šimic | 01730 / b053 |
@@ -745,7 +745,7 @@ Skupaj 1586 vpisov; 81 različnih hišnih številk (1–88, ne vse so zasedene);
 | 17. 11. 1827 | Jure | Michal Brinc | Barbara Štajer | 01729 / b200 |
 | 26. 1. 1829 | Mathe | Mathe Brinz | Maria Dehlič | 01730 / b002 |
 | 30. 7./1. 8. 1830 | Catharina | Michael Brinc | Barbara Stojer | 01730 / b014 |
-| 29. 10. 1831 | Marcus | Mathias Mala [~] | Catharina Muc | 01730 / b019 |
+| 29. 10. 1831 | Marcus | Mathias Skala | Catharina Muc | 01730 / b019 |
 | 27. 7. 1833 | Michael | Mathe Brinc | Mare Voglič [~] | 01730 / b026 |
 | 4. 5. 1834 | Peter | Mathias Brinc | Maria Deklič | 01730 / b030 |
 | 20. 12. 1835 | Maria | Mathias Brinc | Maria Deklič | 01730 / b040 |
@@ -1035,7 +1035,7 @@ Skupaj 1586 vpisov; 81 različnih hišnih številk (1–88, ne vse so zasedene);
 | 18. 9. 1818 | Barbara | Marcus Šimec | Anna Filak | 01729 / b146 |
 | 31. 10. 1818 | Anna | Joannes Pezdirc | Maria Požeg | 01729 / b147 |
 | 24. 9. 1823 | Maria | Matheus Filak | Catharina Pesdirz | 01729 / b176 |
-| 31. 1. 1832 | Anna | Michael Husič [~] | Catharina Krišan | 01730 / b020 |
+| 31. 1. 1832 | Anna | Michael Husič | Catharina Krišan | 01730 / b020 |
 | 19. 10. 1832 | Johann | Mathias [~] | **Catharina Pesdirz** | 01730 / b023 |
 | 19. 10. 1835 | Barbara | Mathias Filak | **Katharina Pesdirz** | 01730 / b039 |
 | 30. 8. 1841 | Anna | Mathias Filak | Anna Strauss | 01730 / b083 |
@@ -1260,7 +1260,7 @@ Skupaj 1586 vpisov; 81 različnih hišnih številk (1–88, ne vse so zasedene);
 | 13. 12. 1818 | Maria | Matheus Pezdirc | Maria Jaklovič | 01729 / b148 |
 | 11. 11. 1824 | Georgius | Mathaeus Pesdirz | Maria Jaklevič | 01729 / b183 |
 | 15. 10. 1828 | Ivan | Mathe Pesdirz | Maria Jaklevič | 01729 / b207 |
-| 7./8. 4. 1832 | Marcus | **Mathias Pidirz** | Maria [~] | 01730 / b021 |
+| 7./8. 4. 1832 | Marcus | **Mathias Pidirz** | Maria Jaklevič | 01730 / b021 |
 | 31. 1. 1845 | Georg | **Georg Pedirz** | Catharina Starošinič | 01730 / b109 |
 | 14. 10. 1847 | Mathias | Georg [~] | Katharina [~] | 01730 / b138 |
 | 22. 3. 1850 | Maria | **Georg Pedirz** | Katharina [~] | 01731 / b018 |
@@ -1487,7 +1487,7 @@ Skupaj 1586 vpisov; 81 različnih hišnih številk (1–88, ne vse so zasedene);
 | 9. 10. 1826 | Carl | Johann Jamnik | Maria ... [~] | 01729 / b195 |
 | 30. 7. 1828 | Mathias | Peter Urik | Dora Peddirz | 01729 / b205 |
 | 7. 12. 1828 | Maria | Joannes ... [~] | Johanna Šunič | 01729 / b207 |
-| 6. 8. 1831 | Michael | Peter Vuk [~] | **Dorothea Pidirz** | 01730 / b017 |
+| 6. 8. 1831 | Michael | Peter Vrik | **Dorothea Pidirz** | 01730 / b017 |
 | 3. 7. 1835 | Anna | Peter [~] | **Dorothea Pesdirz** | 01730 / b037 |
 | 17. 11. 1839 | Nicolaus | Peter Vuk | **Dorothea Pedirz** | 01730 / b069 |
 | 10. 10. 1840 | Katharina | Peter Krischan | Anna Šimic | 01730 / b075 |
@@ -1553,7 +1553,7 @@ Skupaj 1586 vpisov; 81 različnih hišnih številk (1–88, ne vse so zasedene);
 | 29. 2. 1820 | Catharina | Nicolaus Leparec | Maria Brinc | 01729 / b155 |
 | 17. 8. 1823 | Dorothea | Nicolaus Loparz | Maria Brinc | 01729 / b175 |
 | 18. 9. 1826 | Bara | Miko Loparz | Maria Brinc | 01729 / b195 |
-| 10. 6. 1831 | Johann Baptist | Nicolaus Lopan [~] | Maria Brinc | 01730 / b017 |
+| 10. 6. 1831 | Johann Baptist | Nicolaus Loparz | Maria Brinc | 01730 / b017 |
 | 24. 8. 1833 | Mathias | **Georg Pidirz** | Anna Lopan | 01730 / b026 |
 | 16. 3. 1835 | Johann | Peter Kišan [~] | Anna Ablašič [~] | 01730 / b035 |
 | 23. 1. 1836 | Anna | **Georg Peddirz** [~] | Anna Lopary [~] | 01730 / b041 |

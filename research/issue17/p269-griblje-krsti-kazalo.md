@@ -81,8 +81,8 @@ Izpeljano programsko iz imenskega prepisa `p268-griblje-krsti-1to1.md` (skripta 
 | Pesdirz | 10 |
 | Strauss | 8 |
 | Deklič | 8 |
-| Vuk | 8 |
 | Husič | 7 |
+| Vuk | 7 |
 
 ### Knjiga 01731 (1848–1870) — očetje
 
@@ -146,7 +146,7 @@ Izpeljano programsko iz imenskega prepisa `p268-griblje-krsti-1to1.md` (skripta 
 | Šimic | 75 |
 | Malešič | 69 |
 | Brodarič | 69 |
-| Milek | 64 |
+| Milek | 65 |
 | Krischan | 63 |
 | Urik | 58 |
 | Peček | 52 |

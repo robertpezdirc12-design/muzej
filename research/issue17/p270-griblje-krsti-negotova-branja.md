@@ -7,11 +7,11 @@ Pregled je izpeljan iz registra `p269-griblje-krsti-register.csv` (prepis p268, 
 | Knjiga | Vpisov | Vpisov z vsaj enim [~] | [~] pri očetu | [~] pri materi | [~] pri botrih | [~] pri otroku/datumu |
 |---|---:|---:|---:|---:|---:|---:|
 | 01729 | 516 | 115 | 26 | 43 | 86 | 8 |
-| 01730 | 352 | 190 | 81 | 93 | 135 | 5 |
+| 01730 | 352 | 181 | 75 | 90 | 129 | 5 |
 | 01731 | 425 | 336 | 189 | 207 | 256 | 3 |
 | 04104 | 293 | 78 | 34 | 28 | 36 | 0 |
 
-Kontrolni seznam (očetov ali materin priimek negotov/manjka): **553 vpisov**. Pri preverbi ima prednost očetov priimek, ker nosi družinsko pripadnost otroka v poznejših virih.
+Kontrolni seznam (očetov ali materin priimek negotov/manjka): **546 vpisov**. Pri preverbi ima prednost očetov priimek, ker nosi družinsko pripadnost otroka v poznejših virih.
 
 ## Kontrolni seznam
 
@@ -90,14 +90,7 @@ Kontrolni seznam (očetov ali materin priimek negotov/manjka): **553 vpisov**. P
 | 01729 / b207 | 7. 12. 1828 | Maria | 51 | Joannes ... [~] | Johanna Šunič | očetov priimek |
 | 01730 / b005 | 17. 6. 1829 | (brez imena — mrtvorojen [~]) | 22 | — | — | očetov priimek, materin priimek |
 | 01730 / b013 | 25. 6. 1830 | Catharina | 1 | [~] | Margaretha Jurajščič [~] | očetov priimek, materin priimek |
-| 01730 / b017 | 10. 6. 1831 | Johann Baptist | 54 | Nicolaus Lopan [~] | Maria Brinc | očetov priimek |
-| 01730 / b017 | 6. 8. 1831 | Michael | 51 | Peter Vuk [~] | **Dorothea Pidirz** | očetov priimek |
-| 01730 / b019 | 17. 10. 1831 | Catharina | 5 | Josue Munzal [~] | Anna Jakoščič [~] | očetov priimek, materin priimek |
-| 01730 / b019 | 29. 10. 1831 | Marcus | 24 | Mathias Mala [~] | Catharina Muc | očetov priimek |
-| 01730 / b020 | 4. 11. 1831 | Catharina | 19 | Mathias Šimic | Anna [~] | materin priimek |
-| 01730 / b020 | 31. 1. 1832 | Anna | 34 | Michael Husič [~] | Catharina Krišan | očetov priimek |
-| 01730 / b021 | 17. 2. 1832 | Mathias | 6 | Joseph Jakoščič [~] | Katharina [~] | očetov priimek, materin priimek |
-| 01730 / b021 | 7./8. 4. 1832 | Marcus | 42 | **Mathias Pidirz** | Maria [~] | materin priimek |
+| 01730 / b021 | 17. 2. 1832 | Mathias | 6 | Joseph Jakoščič | Katharina [~] | materin priimek |
 | 01730 / b022 | 30. 9. 1832 | Johann | 48 | Johann Klobučar | Anna Klobučar [~] | materin priimek |
 | 01730 / b023 | 4. 10. 1832 | Mathias | 46 | Mathias Klobučar | Catharina [~] | materin priimek |
 | 01730 / b023 | 5. 10. 1832 | Catharina | 49 | Nicolaus Šimic | Maria [~] | materin priimek |
