@@ -1241,3 +1241,18 @@ Slika b001 je platnica, b002 naslovni list (»Podzemelj R 1848–1870«). Nova k
 | b173 | 16. 9. 1869 | Maria | Griblje 20 | Peter Pezdirec | Katarina Pehlič | Mathe Millik [~], Katarina Klobučar |
 
 **Opažanja dela 43 (01731):** 6 vpisov; v tej knjigi skupaj 405, v obeh knjigah 757. Sliki b170 in b172 brez gribljskih vpisov. Peter Pezdirec × Katarina Pehlič (h.20, prim. Peter 1866 h.20 »Perdirec«); Janez Klobučar × Bara Pezdirec (h.48).
+
+## Knjiga 01731, del 44: slike b174–b177 (oktober 1869 – marec 1870)
+
+| Slika | Datum | Otrok | Hiša | Oče | Mati | Botra / boter |
+|---|---|---|---|---|---|---|
+| b174 | 2. 10. 1869 | Katharina | Griblje 70 | Mathe Pezdirec | Dora Jakoščič | Anton Brodarič, Mare Stubler |
+| b175 | 13. 11. 1869 | Nicolaus | Griblje 22 | Janez Millik | Mare Križan | Mathe Stubler, Bara Brodarič |
+| b175 | 21. 12. 1869 | otrok, krščen v sili (Nothgetauft) | Griblje 65 | Martin Millik | Marjeta Klobučar | — |
+| b175 | 30. 12. 1869 | Maria | Griblje 38 | Jure Šimić | Anna Križan | Andreas Totter, Anna Dragoš |
+| b176 | 20. 1. 1870 | Mathias | Griblje 40 | Johan Pezdirec | Anna Jakoščič | Miko Šimić, Barbara Klobučar |
+| b177 | 15. 2. 1870 | Margareth | Griblje 15 | Nikolaus Muc | Margareta Jaklić | Jure Kralj [~], Mare Peček |
+| b177 | 6. 3. 1870 | Maria | Griblje 24 | Peter Brinc | Anna Štrans [~] | Marko Peček, Maria Štrucelj |
+| b177 | 7. 3. 1870 | Mathias | Griblje 67 | Mathias Jakoščič | Mare Pezdirec | Jure Pezdirec, Katharina Novak |
+
+**Opažanja dela 44 (01731):** 8 vpisov; v tej knjigi skupaj 413, v obeh knjigah 765. Začetek leta 1870 (b176). Mathias Pezdirec × Dora Jakoščič (h.70, 1867→1869) in Johan Pezdirec × Anna Jakoščič (h.40, serija 1865–1870) nadaljujeta.
