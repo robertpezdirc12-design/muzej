@@ -9,10 +9,10 @@ Izpeljano programsko iz imenskega prepisa `p268-griblje-krsti-1to1.md` (skripta 
 | Knjiga | Obdobje | Vpisov | Vpisov brez berljivega očetovega priimka | Različnih hišnih številk |
 |---|---|---:|---:|---:|
 | 01729 | 1797–1828 | 516 | 15 | 70 |
-| 01730 | 1829–1847 | 352 | 42 | 71 |
+| 01730 | 1829–1847 | 352 | 41 | 71 |
 | 01731 | 1848–1870 | 425 | 183 | 75 |
 | 04104 | 1871–1885 | 293 | 15 | 74 |
-| **Skupaj** | **1797–1885** | **1586** | **255** | — |
+| **Skupaj** | **1797–1885** | **1586** | **254** | — |
 
 ## Najpogostejši priimki očetov (v vseh knjigah, oblike ločeno)
 
@@ -25,7 +25,7 @@ Izpeljano programsko iz imenskega prepisa `p268-griblje-krsti-1to1.md` (skripta 
 | Filak | 56 |
 | Šimec | 54 |
 | Pezdirec | 52 |
-| Pedirz | 49 |
+| Pedirz | 50 |
 | Jakovčič | 28 |
 | Požek | 24 |
 | Šimic | 23 |
@@ -69,7 +69,7 @@ Izpeljano programsko iz imenskega prepisa `p268-griblje-krsti-1to1.md` (skripta 
 | Priimek (kot zapisan) | Vpisov |
 |---|---:|
 | Brinc | 32 |
-| Pedirz | 31 |
+| Pedirz | 32 |
 | Jakoščič | 20 |
 | Šimic | 19 |
 | Filak | 17 |
@@ -133,7 +133,7 @@ Izpeljano programsko iz imenskega prepisa `p268-griblje-krsti-1to1.md` (skripta 
 | Klobučar | 241 |
 | Pezdirec | 197 |
 | Brinc | 195 |
-| Pedirz | 187 |
+| Pedirz | 189 |
 | Filak | 181 |
 | Šimec | 170 |
 | Pezdirc | 130 |
@@ -161,7 +161,7 @@ Izpeljano programsko iz imenskega prepisa `p268-griblje-krsti-1to1.md` (skripta 
 | Oblika | 01729 | 01730 | 01731 | 04104 | Skupaj |
 |---|---:|---:|---:|---:|---:|
 | Pezdirec | 0 | 0 | 92 | 105 | 197 |
-| Pedirz | 0 | 122 | 65 | 0 | 187 |
+| Pedirz | 0 | 124 | 65 | 0 | 189 |
 | Pezdirc | 130 | 0 | 0 | 0 | 130 |
 | Pesdirz | 77 | 31 | 0 | 0 | 108 |
 | Pederz | 47 | 0 | 0 | 0 | 47 |
@@ -181,11 +181,10 @@ Izpeljano programsko iz imenskega prepisa `p268-griblje-krsti-1to1.md` (skripta 
 | Pedersou | 1 | 0 | 0 | 0 | 1 |
 | Pasdirz | 1 | 0 | 0 | 0 | 1 |
 | Pezderka | 1 | 0 | 0 | 0 | 1 |
-| Pszdirz | 0 | 1 | 0 | 0 | 1 |
 | Padrica | 0 | 0 | 1 | 0 | 1 |
 | Pedice | 0 | 0 | 1 | 0 | 1 |
 | Perdič | 0 | 0 | 0 | 1 | 1 |
-| **Skupaj** | **298** | **189** | **194** | **127** | **808** |
+| **Skupaj** | **298** | **190** | **194** | **127** | **809** |
 
 ## Opombe
 

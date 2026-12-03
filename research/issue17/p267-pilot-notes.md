@@ -1701,3 +1701,9 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 - Preverjene slike 1846–1847 (dela 20–22, težka kurziva); popravki v p268 in izpeljanih datotekah.
 - Popravki: b127 mati Ana-e (h. 19) Anna **Jaklevič**; b131 oče Mathias-a (h. 61) Anton Pštirč potrjen; b134 mati Georg-a (h. 4) Katharina Puja potrjena, botra Joseph Švab in Katharina Novak; pri Antonu (h. 2) mati Anna Pedirz, botra Mathias Šunič in Maria Jakoščič.
 - Negotovo ostaja: večina posameznih botrov/staršev v delih 20–22 — zelo težka kurziva; za poznejšo detajlno preverbo.
+
+## Nadaljevanje 292: Preverba negotovih branj 01730, slike b137–b143 (P636)
+
+- Preverjene slike 1847 (dela 23–24, konec knjige 01730); popravki v p268 in izpeljanih datotekah.
+- Popravki: b137 botra Mathias-a (h. 56) Katharina Pošek; b138 oče Mathias-a (h. 42) Georg **Pedirz**, botra Maria Pedirz (prej zapisano »Pszdirz«); b141 druga botra Johanna (h. 52) Aloysia …; b142 boter Mathias Novak potrjen.
+- S tem je knjiga 01730 preverjena do konca (b143); odprta negotova branja v težki kurzivi 1845–1847 ostajajo zbrana v kontrolnem seznamu.

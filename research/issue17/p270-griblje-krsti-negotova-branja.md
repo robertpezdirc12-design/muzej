@@ -7,7 +7,7 @@ Pregled je izpeljan iz registra `p269-griblje-krsti-register.csv` (prepis p268, 
 | Knjiga | Vpisov | Vpisov z vsaj enim [~] | [~] pri očetu | [~] pri materi | [~] pri botrih | [~] pri otroku/datumu |
 |---|---:|---:|---:|---:|---:|---:|
 | 01729 | 516 | 115 | 26 | 43 | 86 | 8 |
-| 01730 | 352 | 83 | 34 | 44 | 75 | 4 |
+| 01730 | 352 | 83 | 33 | 44 | 74 | 4 |
 | 01731 | 425 | 336 | 189 | 207 | 256 | 3 |
 | 04104 | 293 | 78 | 34 | 28 | 36 | 0 |
 
@@ -139,7 +139,7 @@ Kontrolni seznam (očetov ali materin priimek negotov/manjka): **477 vpisov**. P
 | 01730 / b137 | 16. 8. 1847 | Johann |  | Georg [~] | Anna [~] | očetov priimek, materin priimek |
 | 01730 / b137 | 27. 8. 1847 | Mathias | 56 | Markus Krischan | Maria [~] | materin priimek |
 | 01730 / b138 | 12. 10. 1847 | Thomas | 26 | Jakob [~] | Maria [~] | očetov priimek, materin priimek |
-| 01730 / b138 | 14. 10. 1847 | Mathias | 42 | Georg [~] | Katharina [~] | očetov priimek, materin priimek |
+| 01730 / b138 | 14. 10. 1847 | Mathias | 42 | Georg Pedirz | Katharina [~] | materin priimek |
 | 01730 / b138 | 19. 10. 1847 | Johann | 31 | Joseph [~] | Anna [~] | očetov priimek, materin priimek |
 | 01730 / b138 | 21. 10. 1847 | Nikolaus | 18 | Nicolaus Milch | Katharina [~] | materin priimek |
 | 01730 / b138 | 29. 10. 1847 | Katharina | 6 | Johann [~] | Anna Dragoš | očetov priimek |

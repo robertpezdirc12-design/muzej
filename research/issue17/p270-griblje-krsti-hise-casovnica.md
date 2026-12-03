@@ -1262,7 +1262,7 @@ Skupaj 1586 vpisov; 81 različnih hišnih številk (1–88, ne vse so zasedene);
 | 15. 10. 1828 | Ivan | Mathe Pesdirz | Maria Jaklevič | 01729 / b207 |
 | 7./8. 4. 1832 | Marcus | **Mathias Pidirz** | Maria Jaklevič | 01730 / b021 |
 | 31. 1. 1845 | Georg | **Georg Pedirz** | Catharina Starošinič | 01730 / b109 |
-| 14. 10. 1847 | Mathias | Georg [~] | Katharina [~] | 01730 / b138 |
+| 14. 10. 1847 | Mathias | Georg Pedirz | Katharina [~] | 01730 / b138 |
 | 22. 3. 1850 | Maria | **Georg Pedirz** | Katharina [~] | 01731 / b018 |
 | 5. 2. 1853 | Anna | **Georg Pedirz** | Katharina [~] | 01731 / b038 |
 | 23. 5. 1858 | Joannes | **Georg Perdirec** | Katharina [~] | 01731 / b075 |

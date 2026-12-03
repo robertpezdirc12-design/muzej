@@ -506,9 +506,9 @@ Na b025 ni gribljskih vpisov.
 | Slika | Datum | Otrok | Hiša | Oče | Mati | Botra / boter |
 |---|---|---|---|---|---|---|
 | b137 | 16. 8. 1847 | Johann | Griblje [~] | Georg [~] | Anna [~] | Johann [~], Katharina [~] |
-| b137 | 27. 8. 1847 | Mathias | Griblje 56 | Markus Krischan | Maria [~] | Mathias Klobučar, Katharina [~] |
+| b137 | 27. 8. 1847 | Mathias | Griblje 56 | Markus Krischan | Maria [~] | Mathias Klobučar, Katharina Pošek |
 | b138 | 12. 10. 1847 | Thomas | Griblje 26 | Jakob [~] | Maria [~] | Georg [~], Maria [~] |
-| b138 | 14. 10. 1847 | Mathias | Griblje 42 | Georg [~] | Katharina [~] | Mathias [~], Maria **Pszdirz** [~] |
+| b138 | 14. 10. 1847 | Mathias | Griblje 42 | Georg Pedirz | Katharina [~] | Mathias [~], Maria Pedirz |
 | b138 | 19. 10. 1847 | Johann | Griblje 31 [~] | Joseph [~] | Anna [~] | Jakob [~], Katharina [~] |
 | b138 | 21. 10. 1847 | Nikolaus | Griblje 18 | Nicolaus Milch | Katharina [~] | Anton [~], Katharina [~] |
 | b138 | 29. 10. 1847 | Katharina | Griblje 6 | Johann [~] | Anna Dragoš | Johann [~], Katharina [~] |
@@ -520,11 +520,11 @@ Na b025 ni gribljskih vpisov.
 
 | Slika | Datum | Otrok | Hiša | Oče | Mati | Botra / boter |
 |---|---|---|---|---|---|---|
-| b141 | 27. 11. 1847 | Johann | Griblje 52 | Mathias **Šimic** | Katharina **Pedirz** | Johann **Plat**, [~] |
+| b141 | 27. 11. 1847 | Johann | Griblje 52 | Mathias **Šimic** | Katharina **Pedirz** | Johann **Plat**, Aloysia [~] |
 | b141 | 8. 12. 1847 | Agnes | Griblje 20 | Markus [~] | Maria [~] | Jakob [~], Maria [~] |
 | b141 | 15. 12. 1847 | Katharina | Griblje 62 | Johann Krischan | Anna Filak | Johann [~], Katharina [~] |
 | b142 | 25. 12. 1847 | Johann | Griblje 33 | Michael [~] | Maria [~] | Johann [~], Katharina [~] |
-| b142 | 28. 12. 1847 | Maria | Griblje 8 | Nicolaus [~] | Maria [~] | Mathias Novak [~], Maria [~] |
+| b142 | 28. 12. 1847 | Maria | Griblje 8 | Nicolaus [~] | Maria [~] | Mathias Novak, Maria [~] |
 
 Slika b143 je zadnja platnica knjige (»Podzemelj R VII. 1829–1847«) — **knjiga 01730 je s tem prepisana v celoti**. Skupaj: **352 vpisov** (1829–1847).
 
