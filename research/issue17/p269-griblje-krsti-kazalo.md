@@ -62,7 +62,7 @@ Izpeljano programsko iz imenskega prepisa `p268-griblje-krsti-1to1.md` (skripta 
 | Pesdirz | 9 |
 | Šunič | 8 |
 | Pefsdiertz | 7 |
-| Pošeg | 7 |
+| Urik | 7 |
 
 ### Knjiga 01730 (1829–1847) — očetje
 
@@ -138,7 +138,7 @@ Izpeljano programsko iz imenskega prepisa `p268-griblje-krsti-1to1.md` (skripta 
 | Šimec | 170 |
 | Pezdirc | 130 |
 | Dragoš | 118 |
-| Jakovčič | 113 |
+| Jakovčič | 114 |
 | Pesdirz | 106 |
 | Milch | 105 |
 | Strucelj | 89 |
@@ -148,7 +148,7 @@ Izpeljano programsko iz imenskega prepisa `p268-griblje-krsti-1to1.md` (skripta 
 | Malešič | 68 |
 | Milek | 64 |
 | Krischan | 63 |
-| Urik | 57 |
+| Urik | 58 |
 | Peček | 52 |
 | Strauss | 50 |
 | Millek | 48 |

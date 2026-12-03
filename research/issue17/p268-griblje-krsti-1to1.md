@@ -2720,17 +2720,17 @@ Opomba: pisava se spremeni (imena pogosto »Jure, Mihael, Mathe«); berljivost s
 | b187 | 7. 9. 1825 | Joannes | Griblje 10 | Mihael Kure | Barbara Jankovič | Ivan ... [~], Anna Malešič |
 | b187 | 18. 9. 1825 | (ime neberljivo) | Griblje 1 | Mathe Šunič | Barbara Križan | — |
 | b187 | 24. 9. 1825 | Ivan | Griblje 51 | Peter Urik | Dorothea Pesdirz | Mathe Filak, Maria Krišan |
-| b188 | 18. 10. 1825 | Joannes | Griblje 44 | Mihael Hufič | Barbara Pelch [~] | Peter Urik, Dorothea Pesdirz |
-| b188 | 23. 10. 1825 | Dorothea | Griblje 8 | Mathias Jakovčič | Dorothea Dragoš | ... [~], Anna Dragoš |
+| b188 | 18. 10. 1825 | Joannes | Griblje 44 | Mihael Hufič | Barbara Peleh | Peter Urik, Dorothea Pesdirz |
+| b188 | 23. 10. 1825 | Dorothea | Griblje 8 | Mathias Jakovčič | Dorothea Dragoš | Joannes Jakovčič, Anna Dragoš |
 | b188 | 31. 10. 1825 | Georgius | Griblje 60 | Georgius Križan | Dorothea Križan | Nicolaus Šimec, Dorothea Pesdirz |
-| b189 | 19. 11. 1825 | Georgius | Griblje 32 | Georgius Verich [~] | Anna Jakovčič | Mathe Pesdirz, Anna Šimec |
-| b189 | 12. 12. 1825 | Anna | Griblje 68 | Nicolaus Ureith [~] | Maria Pesdirz | Mathias Pesdirz, Catharina Pesdirz |
+| b189 | 19. 11. 1825 | Georgius | Griblje 32 | Georgius Verih | Anna Jakovčič | Mathe Pesdirz, Anna Šimec |
+| b189 | 12. 12. 1825 | Anna | Griblje 68 | Nicolaus Urik | Maria Pesdirz | Mathias Pesdirz, Catharina Pesdirz |
 | b190 | 24. 12. 1825 | Catharina | Griblje 23 | Mathe Brinc | Maria Veselič | Nicolaus Loparz, Barbara Hufič |
 | b190 | 27. 12. 1825 | Marko in Michael (dvojčka) | Griblje 48 | Jure Klobučar | Catharina Urik | Peter Urik, Maria Russ |
 | b190 | 1. 1. 1826 | Mathias | Griblje 13 | Mathias Jakovčič | Barbara Šimec | Mathias Pesdirz, Anna Šimec |
 | b191 | 17. 2. 1826 | Dora | Griblje 24 | Peter Filak | Maria Šimec | Joannes Pesdirz, Maria Šugel |
 | b191 | 12. 3. 1826 | Marko | Griblje 52 | Peter Pesdirz | Anna Starešinič | Jure Urik, Barbara ... [~] |
-| b192 | 11. 5. 1826 | Anna | Griblje 31 | Peter Krišan | Anna Adlešič [~] | Mathias Šimec, Maria Filak |
+| b192 | 11. 5. 1826 | Anna | Griblje 31 | Peter Krišan | Anna Adlešič | Mathias Šimec, Maria Filak |
 
 **Opažanja dela 33 (01729):** 16 vpisov (dvojčka h.48 27. 12. 1825 v enem vpisu); v tej knjigi skupaj 472, v vseh knjigah 1542.
 

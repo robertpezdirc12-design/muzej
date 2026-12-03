@@ -1562,3 +1562,9 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 - Preverjene slike 1823–1825 (del 32); popravki v p268 in izpeljanih datotekah.
 - Popravki: b179 boter Georgius-a (h. 37) Michael Dehlič (prej napačno »Šelko«); b180 botra Peter-a (h. 17) Dorothea Jurajevčič; b182 botra Joannes-a (h. 26) Catharina Obernak in oče Maria-e (h. 5) Joannes Strucelj; b183 mati Georgius-a (h. 65) Dorothea Jurajevčič.
 - Negotovo ostaja: boter Maria-e (h. 21) Stanislaus … (b182).
+
+## Nadaljevanje 268: Preverba negotovih branj 01729, slike b185–b192 (P612)
+
+- Preverjene slike 1825–1826 (del 33, slabša pisava); popravki v p268 in izpeljanih datotekah.
+- Popravki: b188 mati Joannes-a (h. 44) Barbara Peleh (prej »Pelch«) in boter Dorothea-e (h. 8) Joannes Jakovčič; b189 oče Georgius-a (h. 32) Georgius Verih in oče Ana-e (h. 68) Nicolaus Urik (prej »Ureith«); b192 mati Ana-e (h. 31) Anna Adlešič potrjena.
+- Negotovo ostaja: boter pri b185 (Marcus/Marius Pesdirz), boter pri b187 in botra Marko-a (b191, h. 52).

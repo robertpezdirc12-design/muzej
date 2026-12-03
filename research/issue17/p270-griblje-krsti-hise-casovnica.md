@@ -959,7 +959,7 @@ Skupaj 1586 vpisov; 81 različnih hišnih številk (1–88, ne vse so zasedene);
 | 22. 11. 1805 | Mathias | Matthias Poderzau | Dorothea Dragoš | 01729 / b067 |
 | 19. 11. 1806 | Anna | Mathias Stepanich | Maria Kond... [~] | 01729 / b072 |
 | 9. 5. 1813 | Anna | Georgius Križan | Dorothea Križan | 01729 / b117 |
-| 11. 5. 1826 | Anna | Peter Krišan | Anna Adlešič [~] | 01729 / b192 |
+| 11. 5. 1826 | Anna | Peter Krišan | Anna Adlešič | 01729 / b192 |
 | 21. 11. 1827 | Bara | Miko Pošeg | Catharina Kotojz [~] | 01729 / b201 |
 | 23. 1. 1829 | Peter | Peter Krišan | Anna [~] | 01730 / b002 |
 | 27./28. 2. 1830 | Mathias | Nicolaus Pošek | Catharina Hotuj [~] | 01730 / b012 |
@@ -984,7 +984,7 @@ Skupaj 1586 vpisov; 81 različnih hišnih številk (1–88, ne vse so zasedene);
 | 28. 11. 1804 | Nicolaus | Michael Šimec | Dorothea Luzanič | 01729 / b059 |
 | 23. 2. 1810 | Anna | Georgius Milach | Catharina | 01729 / b095 |
 | 17. 9. 1822 | Maria | Georgius Vurič | Anna Jakovčič | 01729 / b171 |
-| 19. 11. 1825 | Georgius | Georgius Verich [~] | Anna Jakovčič | 01729 / b189 |
+| 19. 11. 1825 | Georgius | Georgius Verih | Anna Jakovčič | 01729 / b189 |
 | 30. 9. 1826 | Cathe | Mathe Filak | Catharina Pesdirz | 01729 / b195 |
 | 28. 9. 1830 | Mathias | Georg Vuk | Anna Jakoščič | 01730 / b014 |
 | 15. 11. 1840 | Martin | Georg Vuk | Anna Jakoščič | 01730 / b076 |
@@ -1308,7 +1308,7 @@ Skupaj 1586 vpisov; 81 različnih hišnih številk (1–88, ne vse so zasedene);
 | 15. 1. 1813 | Mathias | Georgius Šimec | Maria Marentič | 01729 / b115 |
 | 19. 7. 1813 | Nicolaus | Matheus Filak | Anna Jakovčič | 01729 / b118 |
 | 9. 4. 1822 | Marcus | Nicolaus Hušič | Barbara Petech | 01729 / b168 |
-| 18. 10. 1825 | Joannes | Mihael Hufič | Barbara Pelch [~] | 01729 / b188 |
+| 18. 10. 1825 | Joannes | Mihael Hufič | Barbara Peleh | 01729 / b188 |
 | 22. 5. 1833 | Anna | Mathias Strucelj | Bara Petek [~] | 01730 / b026 |
 | 21. 12. 1835 | Maria | **Georg Pesdirz** | Katharina Starošinič | 01730 / b040 |
 | 24. 2. 1838 | Mathias | Mathias Strucelj | Barbara Peteh [~] | 01730 / b057 |
@@ -1823,7 +1823,7 @@ Skupaj 1586 vpisov; 81 različnih hišnih številk (1–88, ne vse so zasedene);
 | Datum | Otrok | Oče | Mati | Knjiga / slika |
 |---|---|---|---|---|
 | 5. 7. 1819 | Nicolaus | Nicolaus Vurič | Maria Pezdirc | 01729 / b151 |
-| 12. 12. 1825 | Anna | Nicolaus Ureith [~] | Maria Pesdirz | 01729 / b189 |
+| 12. 12. 1825 | Anna | Nicolaus Urik | Maria Pesdirz | 01729 / b189 |
 | 16. 9. 1827 | Maria | Mathe Verbič | Anna ... [~] | 01729 / b199 |
 | 2. 1. 1828 | Mathe in Joan (dvojčka) | Nikola Vrek | Maria Peddirz | 01729 / b202 |
 | 9. 1. 1831 | Dorothea | Nicolaus Veith [~] | **Maria Pesdirz** | 01730 / b016 |
