@@ -1509,3 +1509,16 @@ Opomba: na b065 in b067 ni vpisov z rojstnim krajem Griblje (na b065 je le opomb
 | b072 | 25. 8. 1876 | (brez imena, »Nothgetauft« ni vpisan — vpis brez krsta) | Griblje 55 | — (oče ni vpisan) | Agnes Marin [~] | — |
 
 **Opažanja dela 17 (04104):** 5 vpisov; v tej knjigi skupaj 98, v vseh knjigah 875. Zadnji vpis (b072) je brez imena otroka in brez botrov.
+
+## Knjiga 04104, del 18: slike b073–b076 (september–november 1876)
+
+| Slika | Datum | Otrok | Hiša | Oče | Mati | Botra / boter |
+|---|---|---|---|---|---|---|
+| b073 | 15. 9. 1876 | Maria | Griblje 53 | Joannes Pezdirec | Anna Terdič | Georg Pezdirec, Anna Dragoš |
+| b073 | 16. 9. 1876 | Nicolaus | Griblje 62 | Anton Kure | Barbara Križan | Mathias Milek, Barbara Brodarič |
+| b074 | 18./19. 9. 1876 | Mathias | Griblje 25 | Mathias Brinc | Maria Mavrin | Johann Požek, Anna Hustar |
+| b075 | 19. 10. 1876 | Catharina | Griblje 8 | Joannes Jakoščič | Anna Brodarič | Marcus Klobučar, Anna Dragoš |
+| b076 | 21. 11. 1876 | Maria | Griblje 55 | Nikolaus Šimec | Maria, roj. Pezdirec | Markus Straus, Anna Pezdirec |
+| b076 | 23. 11. 1876 | Barbara | Griblje 44 | Mathias Strucelj | Agnes Klobučar | Marcus Straus, Maria Klobučar |
+
+**Opažanja dela 18 (04104):** 6 vpisov; v tej knjigi skupaj 104, v vseh knjigah 881.

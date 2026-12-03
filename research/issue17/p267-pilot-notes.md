@@ -1148,3 +1148,7 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 ## Nadaljevanje 176: Krsti 04104 del 17 (b069–b072) — P520
 
 - 5 vpisov (maj–avg 1876); knjiga 04104: 98, skupaj **875**.
+
+## Nadaljevanje 177: Krsti 04104 del 18 (b073–b076) — P521
+
+- 6 vpisov (sep–nov 1876); knjiga 04104: 104, skupaj **881**.
