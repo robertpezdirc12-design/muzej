@@ -1548,3 +1548,18 @@ Opomba: na b084 ni gribljskih vpisov.
 | b083 | 8. 5. 1877 | Markus | Griblje 28 | Georg Požek | Margaretha, roj. Kuthar [~] | Mathias Milek, Barbara Kure |
 
 **Opažanja dela 20 (04104):** 4 vpisi; v tej knjigi skupaj 112, v vseh knjigah 889.
+
+## Knjiga 04104, del 21: slike b085–b088 (julij–oktober 1877)
+
+Opomba: na b087 ni gribljskih vpisov.
+
+| Slika | Datum | Otrok | Hiša | Oče | Mati | Botra / boter |
+|---|---|---|---|---|---|---|
+| b085 | 23./24. 7. 1877 | Katharina | Griblje 46 | Markus Klobučar | Katharina, roj. Milek | Johann Jakoščič, Agnes Strucelj |
+| b086 | 15. 8. 1877 | Johann | Griblje 7 | Andreas Totter | Margaretha Strucelj | Georg Šimec, Maria Strucelj |
+| b086 | 31. 8./1. 9. 1877 | Barbara (dvojčica) | Griblje 14 | Michael Pezdirec | Anna Brinc | Mathias Jakoščič, Catharina Kambič |
+| b086 | 31. 8./1. 9. 1877 | Margaretha (dvojčica) | Griblje 14 | Michael Pezdirec | Anna Brinc | Mathias Jakoščič, Catharina Kambič |
+| b088 | 5./6. 10. 1877 | Johann | Griblje 2 | Peter Klebec | Maria Jakoščič | Mathias Žunič, Barbara Klobučar |
+| b088 | 11. 10. 1877 | Maria | Griblje 35 | Mathias Križan | Anna Požek | Mathias Urh, Maria Željko |
+
+**Opažanja dela 21 (04104):** 6 vpisov; v tej knjigi skupaj 118, v vseh knjigah 895. Dvojčici Barbara in Margaretha (h.14, Michael Pezdirec × Anna Brinc) 31. 8. 1877.

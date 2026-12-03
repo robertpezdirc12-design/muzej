@@ -1160,3 +1160,7 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 ## Nadaljevanje 179: Krsti 04104 del 20 (b081–b084) — P523
 
 - 4 vpisi (mar–maj 1877); b084 brez Gribelj. Knjiga 04104: 112, skupaj **889**.
+
+## Nadaljevanje 180: Krsti 04104 del 21 (b085–b088) — P524
+
+- 6 vpisov (jul–okt 1877); b087 brez Gribelj. Knjiga 04104: 118, skupaj **895**. Dvojčici h.14 (1877).
