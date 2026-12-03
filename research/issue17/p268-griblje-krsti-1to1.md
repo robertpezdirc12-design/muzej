@@ -1733,3 +1733,15 @@ Opomba: na b135 ni gribljskih vpisov; na tej strani se leto 1880 zaključi (»Fi
 | b136 | 1. 1. 1881 | Agnes | Griblje 55 | Nikolaus Šimec | Maria, roj. Pezdirec | Markus Straus, Anna Kuhar |
 
 **Opažanja dela 33 (04104):** 3 vpisi; v tej knjigi skupaj 188, v vseh knjigah 965.
+
+## Knjiga 04104, del 34: slike b137–b140 (februar–julij 1881)
+
+Opomba: na b137 ni gribljskih vpisov.
+
+| Slika | Datum | Otrok | Hiša | Oče | Mati | Botra / boter |
+|---|---|---|---|---|---|---|
+| b138 | 17. 4. 1881 | Mathias | Griblje 27 | — (oče ni vpisan) | Anna Hušič | Mathias Pehlić, Anna Šimec |
+| b139 | 4. 6. 1881 | Dorothea | Griblje 3 | Peter Križan | Dorothea, roj. Križan | Georg Šimec, Katharina Strucelj |
+| b140 | 10. 6. 1881 | Georg | Griblje 38 | Georg Šimec | Anna Križan | Jakob Totter [~], Anna Dragoš |
+
+**Opažanja dela 34 (04104):** 3 vpisi; v tej knjigi skupaj 191, v vseh knjigah 968.

@@ -1212,3 +1212,7 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 ## Nadaljevanje 192: Krsti 04104 del 33 (b133–b136) — P536
 
 - 3 vpisi (nov 1880–jan 1881); b135 brez Gribelj, konec 1880 (Finis). Knjiga 04104: 188, skupaj **965**.
+
+## Nadaljevanje 193: Krsti 04104 del 34 (b137–b140) — P537
+
+- 3 vpisi (apr–jun 1881); b137 brez Gribelj. Knjiga 04104: 191, skupaj **968**.
