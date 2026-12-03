@@ -8,11 +8,11 @@ Izpeljano programsko iz imenskega prepisa `p268-griblje-krsti-1to1.md` (skripta 
 
 | Knjiga | Obdobje | Vpisov | Vpisov brez berljivega očetovega priimka | Različnih hišnih številk |
 |---|---|---:|---:|---:|
-| 01729 | 1797–1828 | 516 | 31 | 70 |
+| 01729 | 1797–1828 | 516 | 27 | 70 |
 | 01730 | 1829–1847 | 352 | 51 | 71 |
 | 01731 | 1848–1870 | 425 | 183 | 75 |
 | 04104 | 1871–1885 | 293 | 15 | 74 |
-| **Skupaj** | **1797–1885** | **1586** | **280** | — |
+| **Skupaj** | **1797–1885** | **1586** | **276** | — |
 
 ## Najpogostejši priimki očetov (v vseh knjigah, oblike ločeno)
 
@@ -62,7 +62,7 @@ Izpeljano programsko iz imenskega prepisa `p268-griblje-krsti-1to1.md` (skripta 
 | Pesdirz | 9 |
 | Pefsdiertz | 7 |
 | Pošeg | 7 |
-| Malešič | 6 |
+| Šunič | 6 |
 
 ### Knjiga 01730 (1829–1847) — očetje
 
@@ -136,13 +136,13 @@ Izpeljano programsko iz imenskega prepisa `p268-griblje-krsti-1to1.md` (skripta 
 | Filak | 179 |
 | Pedirz | 178 |
 | Šimec | 170 |
-| Pezdirc | 131 |
+| Pezdirc | 130 |
 | Dragoš | 118 |
-| Jakovčič | 107 |
+| Jakovčič | 111 |
 | Pesdirz | 106 |
 | Milch | 105 |
 | Strucelj | 88 |
-| Požek | 76 |
+| Požek | 77 |
 | Šimic | 75 |
 | Brodarič | 69 |
 | Malešič | 68 |
@@ -162,7 +162,7 @@ Izpeljano programsko iz imenskega prepisa `p268-griblje-krsti-1to1.md` (skripta 
 |---|---:|---:|---:|---:|---:|
 | Pezdirec | 0 | 0 | 92 | 105 | 197 |
 | Pedirz | 0 | 113 | 65 | 0 | 178 |
-| Pezdirc | 131 | 0 | 0 | 0 | 131 |
+| Pezdirc | 130 | 0 | 0 | 0 | 130 |
 | Pesdirz | 77 | 29 | 0 | 0 | 106 |
 | Pederz | 47 | 0 | 0 | 0 | 47 |
 | Perdirec | 0 | 0 | 24 | 20 | 44 |
@@ -170,8 +170,8 @@ Izpeljano programsko iz imenskega prepisa `p268-griblje-krsti-1to1.md` (skripta 
 | Peddirz | 14 | 3 | 0 | 0 | 17 |
 | Pesderz | 11 | 0 | 0 | 0 | 11 |
 | Padirec | 0 | 0 | 7 | 1 | 8 |
-| Besdirz | 6 | 0 | 0 | 0 | 6 |
 | Pederez | 5 | 0 | 0 | 0 | 5 |
+| Besdirz | 4 | 0 | 0 | 0 | 4 |
 | Poderz | 3 | 0 | 0 | 0 | 3 |
 | Paderz | 2 | 0 | 0 | 0 | 2 |
 | Pasdirz | 1 | 1 | 0 | 0 | 2 |
@@ -186,7 +186,7 @@ Izpeljano programsko iz imenskega prepisa `p268-griblje-krsti-1to1.md` (skripta 
 | Padrica | 0 | 0 | 1 | 0 | 1 |
 | Pedice | 0 | 0 | 1 | 0 | 1 |
 | Perdič | 0 | 0 | 0 | 1 | 1 |
-| **Skupaj** | **301** | **181** | **194** | **127** | **803** |
+| **Skupaj** | **298** | **181** | **194** | **127** | **800** |
 
 ## Opombe
 

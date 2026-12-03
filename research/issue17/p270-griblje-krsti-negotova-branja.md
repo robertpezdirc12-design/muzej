@@ -6,12 +6,12 @@ Pregled je izpeljan iz registra `p269-griblje-krsti-register.csv` (prepis p268, 
 
 | Knjiga | Vpisov | Vpisov z vsaj enim [~] | [~] pri očetu | [~] pri materi | [~] pri botrih | [~] pri otroku/datumu |
 |---|---:|---:|---:|---:|---:|---:|
-| 01729 | 516 | 207 | 55 | 93 | 121 | 8 |
+| 01729 | 516 | 190 | 51 | 80 | 115 | 8 |
 | 01730 | 352 | 219 | 92 | 110 | 156 | 5 |
 | 01731 | 425 | 336 | 189 | 207 | 256 | 3 |
 | 04104 | 293 | 78 | 34 | 28 | 36 | 0 |
 
-Kontrolni seznam (očetov ali materin priimek negotov/manjka): **645 vpisov**. Pri preverbi ima prednost očetov priimek, ker nosi družinsko pripadnost otroka v poznejših virih.
+Kontrolni seznam (očetov ali materin priimek negotov/manjka): **632 vpisov**. Pri preverbi ima prednost očetov priimek, ker nosi družinsko pripadnost otroka v poznejših virih.
 
 ## Kontrolni seznam
 
@@ -77,21 +77,8 @@ Kontrolni seznam (očetov ali materin priimek negotov/manjka): **645 vpisov**. P
 | 01729 / b108 | 1. 12. 1811 | Joannes | 21 | ... Križan | Anna Križan | očetov priimek |
 | 01729 / b108 | 28. 12. 1811 | Anna | 6 | ... Jakovčič | Dora Dragoš | očetov priimek |
 | 01729 / b108 | 27. 1. 1812 | Marcus | 22 | ... Brinc | Dorothea Jurajevčič | očetov priimek |
-| 01729 / b109 | 23. 2. 1812 | Marcus | 10 | ... Filak | Anna ... [~] | očetov priimek, materin priimek |
+| 01729 / b109 | 23. 2. 1812 | Marcus | 10 | ... Filak | Anna Kambič | očetov priimek |
 | 01729 / b109 | 27. 2. 1812 | Catharina | 18 | ... Millek | Maria Šimec | očetov priimek |
-| 01729 / b110 | 19. 4. 1812 | Georgius | 29 | Joannes Križan | Anna ... [~] | materin priimek |
-| 01729 / b110 | 9. 5. 1812 | Petrus | 1 | Nicolaus ... [~] | Maria Horvat | očetov priimek |
-| 01729 / b110 | 9. 6. 1812 | Petrus | 9 | Matheus Križan | Catharina ... [~] | materin priimek |
-| 01729 / b110 | junij 1812 | Joannes |  | ... [~] | Gertrud ... [~] | očetov priimek, materin priimek |
-| 01729 / b111 | 18. 6. 1812 | Petrus | 38 | Petrus Pezdirc | Anna ... [~] | materin priimek |
-| 01729 / b111 | 6. 7. 1812 | Anna | 6 | Joannes ... [~] | Dorothea ... [~] | očetov priimek, materin priimek |
-| 01729 / b114 | 21. 10. 1812 | Joannes | 41 | Michael Šimec | Dorothea ... [~] | materin priimek |
-| 01729 / b114 | 10. 11. 1812 | Maria | 19 | ... Kraill [~] | Catharina ... [~] | očetov priimek, materin priimek |
-| 01729 / b114 | 29. 11. 1812 | Mathaeus | 51 | Matheus Pezdirc | Maria ... [~] | materin priimek |
-| 01729 / b115 | 8. 1. 1813 | Mathias | 8 | Michael Brinc | Barbara Ste... [~] | materin priimek |
-| 01729 / b115 | 15. 1. 1813 | Mathias | 44 | Georgius Šimec | Maria ... [~] | materin priimek |
-| 01729 / b116 | 2. 3. 1813 | Anna | 26 | Joannes Brinc | Maria ... [~] | materin priimek |
-| 01729 / b116 | 22. 3. 1813 | Anna | 57 | Joannes Malešič | Catharina ... [~] | materin priimek |
 | 01729 / b117 | 24. 3. 1813 | Hellena | 29 | Thomas Oswald | Lucia ... [~] | materin priimek |
 | 01729 / b117 | 14. 4. 1813 | Catharina | 58 | Georgius Klobučar | Catharina ... [~] | materin priimek |
 | 01729 / b118 | 30. 5. 1813 | Barbara | 2 | Georgius ... [~] | Maria ... [~] | očetov priimek, materin priimek |
