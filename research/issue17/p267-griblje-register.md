@@ -1,6 +1,6 @@
 # Griblje — register porok 1828–1873 (muzej Gribelj)
 
-Register je izpeljan iz imenskega prepisa `p267-griblje-1to1.md` (poročna knjiga Podzemelj 1828–1873, Matricula 01738), vključno z dopolnitvami A (1840–1844), B (1844–1850) in C (1851–1856). Vključuje vse vpise, pri katerih je vsaj en od zakoncev iz Gribelj. Imena so prepisana, kot so zapisana v viru (Pesdirz/Peddirz ipd.); negotova branja [~]. **Samo prepis vira — brez rodoslovnih sklepov.** Strojno berljiva oblika: `p267-griblje-register.csv`.
+Register je izpeljan iz imenskega prepisa `p267-griblje-1to1.md` (poročna knjiga Podzemelj 1828–1873, Matricula 01738), vključno z dopolnitvami A (1840–1844), B (1844–1850) in C (1851–1856) ter preverbo P427. Vključuje vse vpise, pri katerih je vsaj en od zakoncev iz Gribelj. Imena so prepisana, kot so zapisana v viru (Pesdirz/Peddirz ipd.); negotova branja [~]. **Samo prepis vira — brez rodoslovnih sklepov.** Strojno berljiva oblika: `p267-griblje-register.csv`.
 
 ## Statistika (iz prepisa)
 
@@ -8,11 +8,11 @@ Register je izpeljan iz imenskega prepisa `p267-griblje-1to1.md` (poročna knjig
 |---|---|---|
 | 1820–1829 | 4 | 4 |
 | 1830–1839 | 42 | 29 |
-| 1840–1849 | 85 | 18 |
+| 1840–1849 | 85 | 19 |
 | 1850–1859 | 63 | 16 |
 | 1860–1869 | 35 | 20 |
 | 1870–1879 | 13 | 8 |
-| **Skupaj** | **242** | **95** |
+| **Skupaj** | **242** | **96** |
 
 ## Kazalo po hišnih številkah
 
@@ -66,11 +66,12 @@ Za vsako gribljsko hišo so navedeni vpisi, v katerih nastopa ženin ali nevesta
 - 23. 1. 1856: Barbara Gzuberin [~] (nevesta)
 - 15. 2. 1865: Mathias Jakoščič (ženin)
 
-### Griblje 7 (7 omemb)
+### Griblje 7 (8 omemb)
 
 - 16. 5. 1836: Anna Stravs [~] (nevesta)
 - 14. 2. 1844: Johann Brodarih [~] (ženin)
 - 27. 2. 1845 [~]: Miko Brodarih [~] (ženin)
+- 14. 2. 1849: Anna Jakoščič [~] (nevesta)
 - 28. 11. 1849: Georg [~] (ženin)
 - 1. 2. 1857: Franc Totter [~] (ženin)
 - 30. 1. 1861: Anna Žunič (nevesta)
@@ -126,7 +127,7 @@ Za vsako gribljsko hišo so navedeni vpisi, v katerih nastopa ženin ali nevesta
 
 ### Griblje 13 (4 omemb)
 
-- 14. 2. 1849: Markus [~] (ženin)
+- 14. 2. 1849: Georg Jakoščič (ženin)
 - 12. 5. 1850: Mathias [~] (ženin)
 - 25. 10. 1871: Mathe Jakoščič (ženin)
 - 6. 1873 (datum nepopoln): Mathias Jakoščič (ženin)
@@ -422,7 +423,7 @@ Za vsako gribljsko hišo so navedeni vpisi, v katerih nastopa ženin ali nevesta
 ### Griblje 49 (3 omemb)
 
 - 6. 2. 1833: Maria Šimic (nevesta)
-- 14. 2. 1849: Maria [~] (nevesta)
+- 14. 2. 1849: Maria Šinič [~] (nevesta)
 - 27. 5. 1857: Katharina Pesdirc Šimič (nevesta)
 
 ### Griblje 50 (5 omemb)

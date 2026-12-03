@@ -2,13 +2,13 @@
 
 Kazalo je izpeljano iz registra `p267-griblje-register.csv` (poročna knjiga Podzemelj 1828–1873, Matricula 01738). Vključuje samo osebe z gribljsko hišno številko. Priimki so razvrščeni **tako, kot so zapisani v viru** — različne oblike istega zapisa (npr. Pesdirz / Peddirz / Pezdirc / Pesdirc) so zato navedene ločeno, brez združevanja in brez rodoslovnih sklepov. Negotova branja [~].
 
-Skupaj 329 omemb oseb iz Gribelj pod 137 zapisi priimkov.
+Skupaj 330 omemb oseb iz Gribelj pod 139 zapisi priimkov.
 
 ## (brez priimka [~]) (1)
 
 - 3. 5. 1846 — [~], Griblje 75 (ženin); zakonec: Agnes Martinčič [~] (Griblje 67, 27) — znotraj Gribelj
 
-## (priimek v viru nečitljiv [~]) (58)
+## (priimek v viru nečitljiv [~]) (56)
 
 - 21. 7. 1845 — Georg [~], Griblje 64 (ženin); zakonec: Maria Oswald [~] (Griblje 3, 22) — znotraj Gribelj
 - 20. 3. 1846 — Maria [~], Griblje 73 (nevesta); zakonec: Johann Kraševec [~] (61, 44)
@@ -23,11 +23,9 @@ Skupaj 329 omemb oseb iz Gribelj pod 137 zapisi priimkov.
 - 5. 3. 1848 [~] — Martin [~], Griblje 12 (ženin); zakonec: Maria Filak (Griblje 23, 29) — znotraj Gribelj
 - 9. 2. 1848 — Georg [~], Griblje 3 (ženin); zakonec: Maria [~] (Pobrežje [~] 22, 22)
 - 9. 2. 1848 — Markus [~], Griblje 43 (ženin); zakonec: Barbara [~] (Krasinec 42, 27)
-- 14. 2. 1849 — Markus [~], Griblje 13 (ženin); zakonec: Anna [~] (Gradac [~] 1, 33, vdova)
 - 14. 2. 1849 — Katharina [~], Griblje 64 (nevesta); zakonec: Mathias Lužan [~] (24, 46, vdovec)
 - 14. 2. 1849 — Georg [~], Griblje 19 (ženin); zakonec: Katharina [~] (Krasinec 4, 20)
 - 14. 2. 1849 — Georg [~], Griblje 30 (ženin); zakonec: Maria [~] (Krasinec 6, 36)
-- 14. 2. 1849 — Maria [~], Griblje 49 (nevesta); zakonec: Johann Krišan (63, 29, vdovec)
 - 28. 11. 1849 — Georg [~], Griblje 7 (ženin); zakonec: Anna [~] (Gradac 29, 35)
 - 4. 11. 1849 — Mathias [~], Griblje 29 (ženin); zakonec: Anna Krišan (Oblok [~] 16, 27)
 - 4. 11. 1849 — Joseph [~], Griblje 34 (ženin); zakonec: Maria [~] (Griblje 31, 23) — znotraj Gribelj
@@ -175,7 +173,7 @@ Skupaj 329 omemb oseb iz Gribelj pod 137 zapisi priimkov.
 
 - 22. 11. 1865 — Miha Hušič, Griblje 37 (ženin); zakonec: Katarina Kambič (Krasinec 40, 23)
 
-## Jakoščič (13)
+## Jakoščič (14)
 
 - 10. 2. 1836 — Peter Jakoščič, Griblje 9 (ženin); zakonec: Maria Krišan (Griblje 63, 19) — znotraj Gribelj
 - 10. 2. 1836 — Anna Jakoščič, Griblje 9 (nevesta); zakonec: Mathias Krišan (63, 28)
@@ -183,6 +181,7 @@ Skupaj 329 omemb oseb iz Gribelj pod 137 zapisi priimkov.
 - 30. 1. 1839 — Michael Jakoščič, Griblje 8 (ženin); zakonec: Barbara Šimic (Griblje 39, 20) — vzajemno hiši 39 × 8, isti dan
 - 22. 11. 1843 — Johann Jakoščič, Griblje 6 (ženin); zakonec: Anna Dragoš (Griblje 75, 25) — znotraj Gribelj
 - 14. 2. 1844 — Dorothea Jakoščič, Griblje 8 (nevesta); zakonec: Peter Klepec (Boršt 16, 21)
+- 14. 2. 1849 — Georg Jakoščič, Griblje 13 (ženin); zakonec: Anna Jakoščič [~] (Griblje 7, 33, vdova) — znotraj Gribelj (preverjeno ob povečanem izrezu s46, P427)
 - 15. 11. 1865 — Mathias Jakoščič, Griblje 8 (ženin); zakonec: Maria, roz. Pezdirc, vdova Požek (Griblje 67, 32) — znotraj Gribelj
 - 15. 2. 1865 — Anna Jakoščič, Griblje 60 (nevesta); zakonec: Miho Želko (1, 32, vdovec)
 - 15. 2. 1865 — Mathias Jakoščič, Griblje 6 (ženin); zakonec: Anna Želko (Griblje 60, 26) — znotraj Gribelj; isti dan, hiši 1/6 × 60
@@ -190,6 +189,10 @@ Skupaj 329 omemb oseb iz Gribelj pod 137 zapisi priimkov.
 - 15. 2. 1871 — Janez Jakoščič, Griblje 8 (ženin); zakonec: Anna Brodarič (Krasinec 7, 21)
 - 25. 10. 1871 — Mathe Jakoščič, Griblje 13 (ženin); zakonec: Maria Filak (Griblje 31, 27) — znotraj Gribelj
 - 6. 1873 (datum nepopoln) — Mathias Jakoščič, Griblje 13 (ženin); zakonec: Maria Križan (Griblje 62) — znotraj Gribelj
+
+## Jakoščič [~] (1)
+
+- 14. 2. 1849 — Anna Jakoščič [~], Griblje 7 (nevesta); zakonec: Georg Jakoščič (13, 42)
 
 ## Jozipuar [~] (1)
 
@@ -262,7 +265,7 @@ Skupaj 329 omemb oseb iz Gribelj pod 137 zapisi priimkov.
 - 2. 11. 1844 [~] — Georg Krišan, Griblje 34 (ženin); zakonec: Anna Plut [~] (Prvoglave [~] 29, 31)
 - 22. 2. 1844 — Marcus Krišan, Griblje 35 (ženin); zakonec: Maria [~] (Bošt [~] 18, 26)
 - 9. 2. 1848 — Markus Krišan, Griblje 36 (ženin); zakonec: Anna [~] (Priložje 28, 24)
-- 14. 2. 1849 — Johann Krišan, Griblje 63 (ženin); zakonec: Maria [~] (Griblje 49, 22) — znotraj Gribelj
+- 14. 2. 1849 — Johann Krišan, Griblje 63 (ženin); zakonec: Maria Šinič [~] (Griblje 49, 22) — znotraj Gribelj (preverjeno ob povečanem izrezu s46, P427)
 - 6. 2. 1850 [~] — Markus Krišan, Griblje 36 (ženin); zakonec: Anna [~] (Priložje 28, 24)
 - 19. 2. 1851 — Georg Krišan, Griblje 23 (ženin); zakonec: Anna Pesdirz (Lovrin [~] 23, 20)
 
@@ -703,6 +706,10 @@ Skupaj 329 omemb oseb iz Gribelj pod 137 zapisi priimkov.
 - 18. 11. 1868 — Jure Šimič, Griblje 38 (ženin); zakonec: Anna Križan (Griblje 35, 29) — znotraj Gribelj
 - 9. 2. 1868 — Peter Šimič, Griblje 36 (ženin); zakonec: Katarina Brina (Griblje 26, 34) — znotraj Gribelj; ženin star 71
 - 3. 2. 1869 — Miklo Šimič, Griblje 39 (ženin); zakonec: Katharina Jakoščič (Griblje 8, 19) — znotraj Gribelj
+
+## Šinič [~] (1)
+
+- 14. 2. 1849 — Maria Šinič [~], Griblje 49 (nevesta); zakonec: Johann Krišan (63, 29, vdovec)
 
 ## Škubec [~] (1)
 
