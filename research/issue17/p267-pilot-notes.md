@@ -803,3 +803,7 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 ## Nadaljevanje 92: Krsti 01730, del 3 (b009–b012) — P435
 
 - 9 vpisov (okt 1829–apr 1830). Prva očeta iz Gribelj z zapisom Pidirz: Mathias (h. 50) in Marcus (h. 20), marca 1830; botri Pesdirz se ponavljajo. Skupaj v krstnem prepisu zdaj 20 vpisov.
+
+## Nadaljevanje 93: Krsti 01730, del 4 (b013–b016) — P436
+
+- 20 vpisov (maj 1830–apr 1831); skupaj 40. Pesdirz/Pidirz kot oce (h. 40), materi (h. 68, h. 28) in botri — samo prepis.
