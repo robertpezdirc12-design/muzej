@@ -2171,15 +2171,15 @@ Opomba: na b047 in b048 ni gribljskih vpisov. Branje je pogosto negotovo [~].
 
 | Slika | Datum | Otrok | Hiša | Oče | Mati | Botra / boter |
 |---|---|---|---|---|---|---|
-| b045 | 28. 11. 1802 | Maria | Griblje 28 | Joannes Pezdirc [~] (»Pfsdiertz«) | Maria Požek | Joannes Pederz, Anna ... [~] |
-| b045 | 1. 1. 1803 | Ana (dvojčica) | Griblje 12 | Nicolaus Požek | Catharina Klobučar | Stanislaus Milek, Ana Zorilleg [~] |
-| b045 | 1. 1. 1803 | Maria (dvojčica) | Griblje 12 | Nicolaus Požek | Catharina Klobučar | Stanislaus Milek, Ana Zorilleg [~] |
-| b045 | 11. 1. 1803 | Dorothea | Griblje 8 | Nicolaus Feljak | Ana Kambič | Joannes Urh, Joana ... [~] |
-| b045 | 14. 1. 1803 | Mathias | Griblje 40 | Marcus Lakinič [~] | Barbara Horvath | Georgius Šimec, Dorothea ... [~] |
+| b045 | 28. 11. 1802 | Maria | Griblje 28 | Joannes Pefsdiertz | Maria Poscheg | Joanes Pefsdierz, Anna Pefsdierz |
+| b045 | 1. 1. 1803 | Ana (dvojčica) | Griblje 12 | Nicolaus Požek | Catharina Klobučar | Stanislaus Mileg, Ana Zwilleg |
+| b045 | 1. 1. 1803 | Maria (dvojčica) | Griblje 12 | Nicolaus Požek | Catharina Klobučar | Stanislaus Mileg, Ana Zwilleg |
+| b045 | 11. 1. 1803 | Dorothea | Griblje 8 | Nicolaus Feljak | Ana Kambič | Joannes Urih, Joana Schovchich [~] |
+| b045 | 14. 1. 1803 | Mathias | Griblje 40 | Marcus Kukinich | Barbara Horvath | Georgius Shimez, Dorothea Shimez |
 | b045 | 21. 1. 1803 | Maria | Griblje 4 | Mathias Jakovčič | Dorothea Dukovec | Joannes Filak, Ana Jakovčič |
 | b046 | 18. 2. 1803 | Mathias | Griblje 13 | Stanislaus Millek | Maria Jakovčič | Michael Jakovčič, Maria Požek |
-| b046 | 18. 2. 1803 | Mathias | Griblje 15 | Michael Brinc | Anna Juraj... [~] | Nicolaus Brinc, Barbara Pezdirc [~] (»Pfsdiertz«) |
-| b046 | 20. 2. 1803 | Joannes | Griblje 1 | Nicolaus Šunič [~] | Maria Hervath | Michael Jakovčič, Anna ... [~] |
+| b046 | 18. 2. 1803 | Mathias | Griblje 15 | Michael Brinc | Anna Jurajefschich | Nicolag Brintz, Barbara Pefsdierz |
+| b046 | 20. 2. 1803 | Joannes | Griblje 1 | Nicolaus Schunitsch | Maria Hervath | Michael Jakofschich, Anna Jakofschich |
 
 **Opažanja dela 12 (01729):** 9 vpisov (od tega dvojčici h.12); v tej knjigi skupaj 106, v vseh knjigah 1176. Oblika »Pfsdiertz« je verjetno zapis za Pezdirc.
 
@@ -2189,18 +2189,18 @@ Opomba: branje je pogosto negotovo [~]; priimek je tu večkrat zapisan »Pefsdie
 
 | Slika | Datum | Otrok | Hiša | Oče | Mati | Botra / boter |
 |---|---|---|---|---|---|---|
-| b049 | 3. 8. 1803 | Michael | Griblje [~] | Marcus Šimec | Anna Pezdirc [~] | Nicolaus Jakovčič, Ana Filak |
-| b049 | 4. 8. 1803 | Catharina | Griblje 25 | Georgius Šimec | Anna Pezdirc [~] | Georgius Pezdirc [~], Dorothea Peh... [~] |
-| b050 | 17. 10. 1803 | Mathias | Griblje 35 | Joannes Straus | Barbara Pezdirc [~] | Martin ... [~], Maria Pezdirc [~] |
-| b051 | 18. 10. 1803 | Joannes | Griblje 40 | Joannes Luzanič [~] | Anna Bahor... [~] | Michael ... [~], Maria Rus... [~] |
-| b051 | 22. 10. 1803 | Maria | Griblje 29 | Georgius Šimec | Dorothea Verk... [~] | Georgius Šimec, Maria Klobučar |
-| b051 | 11. 11. 1803 | Mathias | Griblje 19 | Nicolaus Malešič [~] | Catharina Križan | Joannes Straus, Dora Križan |
+| b049 | 3. 8. 1803 | Michael | Griblje [~] | Marcus Schimetz | Anna Pefsdierz | Nicolaus Jakovčič, Ana Filak |
+| b049 | 4. 8. 1803 | Catharina | Griblje 25 | Georgius Šimec | Anna Pefsdierz | Georgius Pefsdierz, Dorothea Pefsdierz |
+| b050 | 17. 10. 1803 | Mathias | Griblje 35 | Joannes Straus | Barbara Pefsdierz | Martin Rufs, Maria Pefsdierz |
+| b051 | 18. 10. 1803 | Joannes | Griblje 40 | Joannes Luxanitsch | Anna Bahoritsch | Michael Janofschich, Maria Rufs |
+| b051 | 22. 10. 1803 | Maria | Griblje 29 | Georgius Šimec | Dorothea Berkopez | Georgius Šimec, Maria Klobučar |
+| b051 | 11. 11. 1803 | Mathias | Griblje 19 | Nicolaus Mallefitsch | Catharina Križan | Joannes Straus, Dora Križan |
 | b051 | 18. 11. 1803 | Anna | Griblje 9 | Joannes Filak | Maria Križan | Nicolaus Jakovčič, Maria Urh |
-| b051 | 25. 11. 1803 | Anna | Griblje 34 | Mathias Pezdirc [~] | Dorothea Dragoš | Peter Dragoš, Maria Pezdirc [~] |
+| b051 | 25. 11. 1803 | Anna | Griblje 34 | Mathias Pefsdiertz | Dorothea Dragosch | Petru Dragosch, Maria Pefsdiertz |
 | b052 | 6. 12. 1803 | Maria | Griblje 14 | Mathias Brinc | Catharina Požek | Georgius Križan, Maria Križan |
-| b052 | 9. 12. 1803 | Joannes | Griblje 11 | Georgius Pezdirc [~] | Catharina Filak | Nicolaus Jakovčič, Ana Filak |
+| b052 | 9. 12. 1803 | Joannes | Griblje 11 | Georgius Pefsdiertz | Catharina Filak | Nicolaus Jakovčič, Ana Filak |
 | b052 | 29. 12. 1803 | Marcus | Griblje 9 | Mathias Filak | Ana Jakovčič | Joannes Urh, Ana Jakovčič |
-| b052 | 30. 12. 1803 | Johann | Griblje 15 | Juri Šimec | Katharina Filak | Nicolaus Jakov... [~], ... Filak [~] |
+| b052 | 30. 12. 1803 | Johann | Griblje 15 | Juri Šimec | Katharina Filak | Miho Jakofschich, Anne Fillak |
 
 **Opažanja dela 13 (01729):** 12 vpisov; v tej knjigi skupaj 118, v vseh knjigah 1188.
 

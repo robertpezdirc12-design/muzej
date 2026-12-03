@@ -6,12 +6,12 @@ Pregled je izpeljan iz registra `p269-griblje-krsti-register.csv` (prepis p268, 
 
 | Knjiga | Vpisov | Vpisov z vsaj enim [~] | [~] pri očetu | [~] pri materi | [~] pri botrih | [~] pri otroku/datumu |
 |---|---:|---:|---:|---:|---:|---:|
-| 01729 | 516 | 297 | 103 | 142 | 177 | 14 |
+| 01729 | 516 | 282 | 96 | 136 | 166 | 14 |
 | 01730 | 352 | 219 | 92 | 110 | 156 | 5 |
 | 01731 | 425 | 336 | 189 | 207 | 256 | 3 |
 | 04104 | 293 | 78 | 34 | 28 | 36 | 0 |
 
-Kontrolni seznam (očetov ali materin priimek negotov/manjka): **723 vpisov**. Pri preverbi ima prednost očetov priimek, ker nosi družinsko pripadnost otroka v poznejših virih.
+Kontrolni seznam (očetov ali materin priimek negotov/manjka): **711 vpisov**. Pri preverbi ima prednost očetov priimek, ker nosi družinsko pripadnost otroka v poznejših virih.
 
 ## Kontrolni seznam
 
@@ -51,18 +51,6 @@ Kontrolni seznam (očetov ali materin priimek negotov/manjka): **723 vpisov**. P
 | 01729 / b043 | 16. 10. 1802 | Joannes | 24 | Georgius Klobučar | Catharina | materin priimek |
 | 01729 / b044 | 9. 11. 1802 | Mathias | 10 | Petrus Kralj | Helena | materin priimek |
 | 01729 / b044 | 18. 11. 1802 | Joannes | 24 | Joanes Urih | Maria ... [~] | materin priimek |
-| 01729 / b045 | 28. 11. 1802 | Maria | 28 | Joannes Pezdirc [~] (»Pfsdiertz«) | Maria Požek | očetov priimek |
-| 01729 / b045 | 14. 1. 1803 | Mathias | 40 | Marcus Lakinič [~] | Barbara Horvath | očetov priimek |
-| 01729 / b046 | 18. 2. 1803 | Mathias | 15 | Michael Brinc | Anna Juraj... [~] | materin priimek |
-| 01729 / b046 | 20. 2. 1803 | Joannes | 1 | Nicolaus Šunič [~] | Maria Hervath | očetov priimek |
-| 01729 / b049 | 3. 8. 1803 | Michael |  | Marcus Šimec | Anna Pezdirc [~] | materin priimek |
-| 01729 / b049 | 4. 8. 1803 | Catharina | 25 | Georgius Šimec | Anna Pezdirc [~] | materin priimek |
-| 01729 / b050 | 17. 10. 1803 | Mathias | 35 | Joannes Straus | Barbara Pezdirc [~] | materin priimek |
-| 01729 / b051 | 18. 10. 1803 | Joannes | 40 | Joannes Luzanič [~] | Anna Bahor... [~] | očetov priimek, materin priimek |
-| 01729 / b051 | 22. 10. 1803 | Maria | 29 | Georgius Šimec | Dorothea Verk... [~] | materin priimek |
-| 01729 / b051 | 11. 11. 1803 | Mathias | 19 | Nicolaus Malešič [~] | Catharina Križan | očetov priimek |
-| 01729 / b051 | 25. 11. 1803 | Anna | 34 | Mathias Pezdirc [~] | Dorothea Dragoš | očetov priimek |
-| 01729 / b052 | 9. 12. 1803 | Joannes | 11 | Georgius Pezdirc [~] | Catharina Filak | očetov priimek |
 | 01729 / b053 | 23. 1. 1804 | Mathias | 24 | Marcus Lobučar [~] | Dorothea Križan | očetov priimek |
 | 01729 / b054 | 5. 3. 1804 | Maria | 24 | Nicolaus Varič | Maria Pezdirc [~] | materin priimek |
 | 01729 / b054 | 2. 4. 1804 | Anna | 21 | Joannes Falak [~] | Dorothea Šimec | očetov priimek |

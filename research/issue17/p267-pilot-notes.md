@@ -1459,3 +1459,9 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 - Preverjenih 8 slik (1801–1802; b039 brez gribljskih vpisov); popravki v p268 in izpeljanih datotekah. Kontrolni seznam: 727 → 723 vpisov.
 - Večji popravki: b038 mati Maria-e (h.3) je Chatharina Dehlich (prej Pehlić), botra Anna Simetz (prej Pederz); b040 oče Anna-e Mathias Dehlich (prej Pehlić — ista zamenjava že tretjič), mati Catharina Malleshirk; b037 mati Dorothea Vunich; b043 oče Joannes Milleg, mati Ana Malefitsch.
 - Pri b043 hišna številka Joannes-a (zap. 24, na sliki videti kot 32/34) ostaja odprta — ni spremenjena.
+
+## Nadaljevanje 251: Preverba negotovih branj 01729, slike b045–b052 (P595)
+
+- Preverjenih 6 slik z gribljskimi vpisi (1802–1803; b047/b048 brez vpisov); popravki v p268 in izpeljanih datotekah. Kontrolni seznam: 723 → 711 vpisov.
+- Ključna ugotovitev: oblika priimka 1802–1803 je v izvirniku dosledno zapisana »Pefsdierz/Pefsdiertz« (dolgi s), ne Pezdirc — vnosi zdaj nosijo dejansko zapisano obliko (Joannes/Mathias/Georgius Pefsdiertz, Anna/Barbara/Maria Pefsdierz).
+- Večji popravki: b045 oče Mathias-a Marcus Kukinich (prej Lakinič); b051 oče Joannes-a Joannes Luxanitsch, mati Anna Bahoritsch; mati Maria-e Dorothea Berkopez (prej Verk...); oče Mathias-a Nicolaus Mallefitsch.
