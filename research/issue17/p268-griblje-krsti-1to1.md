@@ -2302,3 +2302,27 @@ Opomba: branje je pogosto negotovo [~]; datumi med stranmi niso povsem kronološ
 | b072 | 19. 11. 1806 | Anna | Griblje 31 | Marcus ... [~] | Maria Kom... [~] | Antonius ... [~], Margaritha ... [~] |
 
 **Opažanja dela 18 (01729):** 11 vpisov (dvojčka h.20, 24. 7. 1806); v tej knjigi skupaj 172, v vseh knjigah 1242.
+
+## Knjiga 01729, del 19: slike b073–b080 (februar 1807–marec 1808)
+
+Opomba: branje je pogosto negotovo [~]. Sliki b075 in b080 brez jasno berljivih gribljskih vpisov.
+
+| Slika | Datum | Otrok | Hiša | Oče | Mati | Botra / boter |
+|---|---|---|---|---|---|---|
+| b073 | 23. 2. 1807 [~] | Georgius | Griblje 8 | Nicolaus Jakoščič [~] | Anna Brinc | Joannes Filak, Anna Šimec |
+| b073 | februar 1807 | Georgius | Griblje 50 | Matheus Križan | Dorothea Urik [~] | Marcus Pezdirc, Anna Pezdirc |
+| b073 | 31. 3. 1807 | Dorothea | Griblje 52 | Stanislaus Pezdirc | Barbara Požek | Marcus ... [~], Maria Pezdirc |
+| b073 | 17. 4. 1807 | Georgius | Griblje 14 | Joannes Vulkanič [~] | Anna Bohonič [~] | Michael Jakovčič, Maria Križan |
+| b074 | 29. 4. 1807 | Joannes | Griblje 35 | Jakobus Stipanič [~] | Anna | Petrus Pezdirc, Maria ... [~] |
+| b074 | 2. 5. 1807 | Anna | Griblje 2 | Joannes Klebec [~] | Maria Brinc | Matheus Jakoščič, Gertrud Kral [~] |
+| b074 | 24. 5. 1807 | Anna | Griblje 18 | Joannes Millek | Maria Šimec | Michael Jakovčič |
+| b076 | 26. 10. 1807 [~] | Matheus | Griblje 28 | Georgius Križan | Dorothea Križan | Joannes Šimec, Dorothea Pezdirc |
+| b076 | 5. 11. 1807 | Catharina | Griblje 13 | Matheus ... [~] | Catharina Malešič | Stanislaus Križan, Dorothea Križan |
+| b077 | 17. 10. 1807 | Dorothea | Griblje 33 | ... Križan [~] | Catharina Mihelič | Georgius Tomas, Maria Filak |
+| b077 | 29. 10. 1807 | Mathaeus | Griblje 37 | ... Pederz | Maria Perley [~] | Petrus Pedierz, Anna Gri... [~] |
+| b078 | 12. 12. 1807 | Matheus | Griblje 10 | Nicolaus Filak | Anna Staro... [~] | Joannes Tomas, Anna Jakovčič |
+| b078 | 16. 12. 1807 | Peter | Griblje 38 | Georgius Klebušar [~] | Catharina Horvath | Joannes Pedierz, Maria Rus... [~] |
+| b079 | 5. 2. 1808 | Matheus | Griblje 29 | Nicolaus H... [~] | Maria Pezdirc | Petrus Pezdirc, Dorothea Pezdirc |
+| b079 | 17. 2. 1808 | Dorothea | Griblje 35 | Nicolaus Šimec | Maria Klepec | Stanislaus ... [~], Maria Pez... [~] |
+
+**Opažanja dela 19 (01729):** 15 vpisov; v tej knjigi skupaj 187, v vseh knjigah 1257.
