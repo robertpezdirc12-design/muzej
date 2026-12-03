@@ -931,3 +931,7 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 
 - 16 vpisov (maj 1852–feb 1853); knjiga 01731: 137, skupaj **489**.
 - Prenos 01729: dva spodletela poskusa 1–48; poslan manjši test 1–12.
+
+## Nadaljevanje 123: Krsti 01731 del 10 (b039–b042) — P467
+
+- 15 vpisov (mar–okt 1853); knjiga 01731: 152, skupaj **504** (mejnik 500 presežen).
