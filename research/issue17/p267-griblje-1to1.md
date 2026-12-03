@@ -101,3 +101,18 @@ Griblje (v viru Grüblen/Grible) so najpogostejši kraj poročne knjige Podzemel
 | 15. 2. 1865 | Mathias Jakoščič (6, 33) | Anna Želko (Griblje 60, 26) — znotraj Gribelj; isti dan, hiši 1/6 × 60 |
 
 **Opažanja dela 4:** Pezdirc se v Gribljah nadaljuje tudi v 1860-ih (Janez h. 40 leta 1863, Janez h. 33 leta 1864, Barbara h. 19 leta 1864, Anna Posdirc h. 53 leta 1860; na s79 tudi Anton Pezdirc iz Germa 28). Samo prepis. Nadaljevanje: skeni s98+.
+## Del 5: 1865–1866 (skeni s98–s107)
+
+| Datum | Ženin (Griblje hiša, starost) | Nevesta (hiša, starost) |
+|---|---|---|
+| 18. 2. 1865 | **Peter Pezdirc (20, 26)** | Katarina Dehlič (Griblje 33, 20) — znotraj Gribelj |
+| 26. 2. 1865 | Miho Urih (70, 45) | Dora Jakoščič (Cerkovice 10, 26) |
+| 28. 5. 1865 | Miho Muc (15, 44, vdovec) | Margareta Jaklič (Lemeš 15, 28) |
+| 23. 7. 1865 | Josip Pesdič [~ zapis »Pesdich«] (52, 20) | Monika Novak (Otok 14, 27) |
+| 15. 11. 1865 | Mathias Jakoščič (8, 37) | **Maria, roz. Pezdirc, vdova Požek (Griblje 67, 32)** — znotraj Gribelj |
+| 22. 11. 1865 | Miha Hušič (37, 30, vdovec) | Katarina Kambič (Krasinec 40, 23) |
+| 7. 2. 1866 | **Mathias Pezdirc (50, 38)** | Dorothea, roz. Jakoščič, vdova Urh (Griblje 70, 27) — znotraj Gribelj |
+| 7. 2. 1866 | Peter Brinc (23, 26) | Bara, roz. Brinc, vdova Malešič (Griblje 26, 45) — znotraj Gribelj |
+| 28. 11. 1866 | Johan Nemanič (Priložje 35, 28) | Maria Malešič (Griblje 27, 28) — Priložje × Griblje |
+
+**Opažanja dela 5:** ★ vpis s104 (7. 2. 1866) razresuje grobo branje »Mar… Pezd…?« iz zapiska §60: z zaporednim branjem je to **Mathias Pezdirc, Griblje 50**. Na s99 tudi Anna Pezdirc (Krasinec 2, 18) kot nevesta Martina Krasoviča. Nadaljevanje: skeni s109+.

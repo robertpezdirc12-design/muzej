@@ -705,3 +705,7 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 ## Nadaljevanje 71: Griblje 1:1 — del 4 (4. 12. 2026) — P414
 
 - Prebrani trakovi s74–s96 → del 4 (1859–1865). ★ Pezdirc v Gribljah tudi v 1860-ih: Janez h. 40 (1863), Janez h. 33 (1864), Barbara h. 19 (1864). Nadaljevanje: s98–s146.
+
+## Nadaljevanje 72: Griblje 1:1 — del 5 (4. 12. 2026) — P415
+
+- Prebrani trakovi s98–s107 → del 5 (1865–1866). ★★ Razreseno grobo branje iz §60: s104 zenin je **Mathias Pezdirc, Griblje 50** (× Dorothea roz. Jakoscic, vdova Urh, Griblje 70). Nadaljevanje: s109–s146.
