@@ -1,84 +1,84 @@
 {
-  "faza": "P401",
-  "opseg": "s17 — 9 vrstic",
-  "metoda": "grobo branje iz izrezov p267-work (dates + L vrstice); desna stran ni brana 1:1 — vse z [~]; stevilcenje v zacetku knjige mestoma nedosledno [~]",
-  "datum": "3. 12. 2026",
-  "vir": "Matricula Online 01738, Podzemelj, Porocna knjiga 1828–1873; CI fetch-matricula",
-  "leto": "1836–1837",
-  "folio": "[~]",
-  "x_open": [],
-  "VPISI": [
-    {
-      "st": 14,
-      "datum": "12. april 1836",
-      "kraja": "Grüblen 29 (zenin) / [~] (nevesta)",
-      "zenin": "… [~]",
-      "nevesta": "… [~]",
-      "opomba": ""
-    },
-    {
-      "st": 15,
-      "datum": "16. maj 1836",
-      "kraja": "Grüblen 67 (zenin) / [~] (nevesta)",
-      "zenin": "… [~]",
-      "nevesta": "… [~]",
-      "opomba": "opomba ob kraju [~]"
-    },
-    {
-      "st": 16,
-      "datum": "8. junij 1836",
-      "kraja": "Krupp…? 1 / Krasinec 30 [~] (zenin) / [~] (nevesta)",
-      "zenin": "… [~]",
-      "nevesta": "… [~]",
-      "opomba": "dvojna navedba [~]"
-    },
-    {
-      "st": 17,
-      "datum": "26. oktober 1836",
-      "kraja": "Gradac 15 (zenin) / [~] (nevesta)",
-      "zenin": "… [~]",
-      "nevesta": "… [~]",
-      "opomba": ""
-    },
-    {
-      "st": 1,
-      "datum": "3. november 1836 (v knjigi '1826' — pisna napaka)",
-      "kraja": "Otok 24 (zenin) / [~] (nevesta)",
-      "zenin": "… [~]",
-      "nevesta": "… [~]",
-      "opomba": "★ NOVO STEVILCENJE; letnica v knjigi napacna [~]"
-    },
-    {
-      "st": 2,
-      "datum": "3. november 1836",
-      "kraja": "Grüblen 41 (zenin) / [~] (nevesta)",
-      "zenin": "… [~]",
-      "nevesta": "… [~]",
-      "opomba": "dvojna vrstica 41 [~]"
-    },
-    {
-      "st": 3,
-      "datum": "23. november 1836",
-      "kraja": "Grüblen 20 (zenin) / [~] (nevesta)",
-      "zenin": "… [~]",
-      "nevesta": "… [~]",
-      "opomba": ""
-    },
-    {
-      "st": 4,
-      "datum": "februar 1837",
-      "kraja": "Krasinec 9 (zenin) / [~] (nevesta)",
-      "zenin": "… [~]",
-      "nevesta": "… [~]",
-      "opomba": ""
-    },
-    {
-      "st": 5,
-      "datum": "februar 1837",
-      "kraja": "Podzemelj 28 (zenin) / [~] (nevesta)",
-      "zenin": "… [~]",
-      "nevesta": "… [~]",
-      "opomba": ""
-    }
-  ]
+ "faza": "P401",
+ "opseg": "s17 — 9 vrstic",
+ "metoda": "grobo branje iz izrezov p267-work (dates + L vrstice); desna stran ni brana 1:1 — vse z [~]; stevilcenje v zacetku knjige mestoma nedosledno [~]",
+ "datum": "3. 12. 2026",
+ "vir": "Matricula Online 01738, Podzemelj, Porocna knjiga 1828–1873; CI fetch-matricula",
+ "leto": "1836–1837",
+ "folio": "[~]",
+ "x_open": [],
+ "VPISI": [
+  {
+   "st": 14,
+   "datum": "12. april 1836",
+   "kraja": "Grüblen 29 (zenin) / [~] (nevesta)",
+   "zenin": "… [~]",
+   "nevesta": "… [~]",
+   "opomba": ""
+  },
+  {
+   "st": 15,
+   "datum": "16. maj 1836",
+   "kraja": "Grüblen 67 (zenin) / [~] (nevesta)",
+   "zenin": "… [~]",
+   "nevesta": "… [~]",
+   "opomba": "opomba ob kraju [~]"
+  },
+  {
+   "st": 16,
+   "datum": "8. junij 1836",
+   "kraja": "Krupp…? 1 / Krasinec 30 [~] (zenin) / [~] (nevesta)",
+   "zenin": "… [~]",
+   "nevesta": "… [~]",
+   "opomba": "dvojna navedba [~]"
+  },
+  {
+   "st": 17,
+   "datum": "26. oktober 1836",
+   "kraja": "Gradac 15 (zenin) / [~] (nevesta)",
+   "zenin": "… [~]",
+   "nevesta": "… [~]",
+   "opomba": ""
+  },
+  {
+   "st": 1,
+   "datum": "3. november 1836 (v knjigi '1826' — pisna napaka)",
+   "kraja": "Otok 24 (zenin) / [~] (nevesta)",
+   "zenin": "… [~]",
+   "nevesta": "… [~]",
+   "opomba": "★ NOVO STEVILCENJE; letnica v knjigi napacna [~]"
+  },
+  {
+   "st": 2,
+   "datum": "3. november 1836",
+   "kraja": "Grüblen 41 (zenin) / [~] (nevesta)",
+   "zenin": "Georg Peddirz, 38 let, vdovec (1:1)",
+   "nevesta": "Anna Brinc (Griblje 26), 20 let (1:1)",
+   "opomba": "dvojna vrstica 41 [~] | 1:1 P412 Griblje"
+  },
+  {
+   "st": 3,
+   "datum": "23. november 1836",
+   "kraja": "Grüblen 20 (zenin) / [~] (nevesta)",
+   "zenin": "… [~]",
+   "nevesta": "… [~]",
+   "opomba": ""
+  },
+  {
+   "st": 4,
+   "datum": "februar 1837",
+   "kraja": "Krasinec 9 (zenin) / [~] (nevesta)",
+   "zenin": "… [~]",
+   "nevesta": "… [~]",
+   "opomba": ""
+  },
+  {
+   "st": 5,
+   "datum": "februar 1837",
+   "kraja": "Podzemelj 28 (zenin) / [~] (nevesta)",
+   "zenin": "… [~]",
+   "nevesta": "… [~]",
+   "opomba": ""
+  }
+ ]
 }

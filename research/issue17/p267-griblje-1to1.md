@@ -1,0 +1,160 @@
+# Griblje — imenski prepis (1:1, v delu, P411)
+
+Griblje (v viru Grüblen/Grible) so najpogostejši kraj poročne knjige Podzemelj 1828–1873. Prepis iz povečanih trakov `p267-work/gr/g{n}.jpg` (stolpca ženin + nevesta); hišna številka je sidro za ujemanje z groom vrsticami, datumi iz facts JSON-ov, negotova branja [~]. Priimki prepisani, kot so zapisani (Pesdirz/Pezdirz ipd.). **Samo prepis vira — brez rodoslovnih sklepov o istovetenju s sodobnimi družinami.**
+
+## Del 1: 1828–1836 (skeni s03–s16)
+
+| Datum | Ženin (Griblje hiša, starost) | Nevesta (hiša, starost) |
+|---|---|---|
+| 27. 5. 1828 | Miko Tillak [~] (61, 27, vdovec) | Catra Miller (Griblje 22, 26) — znotraj Gribelj |
+| 4. 2. 1829 | Michael Schlich (37, 28) | Maria Maleščič [~] (Griblje 20, 18) — znotraj Gribelj |
+| 17. 2. 1829 | Mathe Millox [~] (5, 26) | Maria Šimek (Griblje 19, 21) — znotraj Gribelj |
+| 1. 3. 1829 | Mathe Krišan (62, 25) | Mare Milek (Griblje 22, 20) — znotraj Gribelj |
+| 17. 2. 1830 | Georg Movrin [~] (15, 19) | Anna Milek (Griblje 22, 22) |
+| 26. 1. 1831 | Peter Krišan (3, 21) | Anna Schlich (Griblje 33, 21) — znotraj Gribelj |
+| 1. 2. 1831 | **Georg Pesdirz (50, 21)** | Anna Lopar (Griblje 34, 19) — znotraj Gribelj |
+| 9. 2. 1831 | Math. Šimic (56, 32) | **Maria Pesdirz (Podzemelj 3, 25)** |
+| 9. 2. 1831 | **Marco Pesdirz (20, 26, vdovec)** | Anna Male… [~] (Griblje 27, 18) — znotraj Gribelj |
+| 9. 2. 1831 | Nicol Milčik [~] (65, 25) | Margaretha Brodarič (Podzemelj 2, 19) |
+| 9. 2. 1831 | Anton Galovz [~] (22, 29) | Cath. Mušič (Krasinec 14, 20) — Griblje × Krasinec |
+| 9. 2. 1831 | Math. Šunig (1, 20) | **Catharina Pesdirz (Griblje 11, 24, vdova)** — znotraj Gribelj |
+| 14. 2. 1831 | Marco Jurajščič (Škrilje 1, 19) | Maria Klobučar (Griblje 47, 20) |
+| 24. 8. 1831 | Mathias Klobučar (46, 27, vdovec) | Catharina Klobučar [~] (Griblje 8, 18) — znotraj Gribelj |
+| 24. 8. 1831 | Johann Klobučar (48, 29) | Anna Klepec (Griblje 2, 24) — znotraj Gribelj |
+| 15. 2. 1832 | Johann Milčik (22, 18) | Anna Šimic (Griblje 35, 21) — znotraj Gribelj |
+| 29. 2. 1832 | Johann Klepec (2, 21) | **Anna Pesdirz (Griblje 42, 17)** — znotraj Gribelj |
+| 29. 2. 1832 | Nicol Krišan (36, 20) | Catharina Filak (Griblje 25, 17) — znotraj Gribelj |
+| 20. 6. 1832 | Peter Šimic (56, 36, vdovec) | Anna Filak (Griblje 61, 22) — znotraj Gribelj |
+| 6. 2. 1833 | **Johann Pesdirz (50, 21)** *(stolpec Griblje)* | Maria Šimic (Griblje 49, 25, vdova) — znotraj Gribelj |
+| 6. 2. 1833 | Joh. Pesdirz (53, 19) | Maria Brinc (Griblje 24, 19) — znotraj Gribelj |
+| 12. 2. 1833 | Mathias Mravinc [~] (Otok 18, 20) | **Catharina Kurre, roz. Pesdirz (Griblje 10, 31, vdova)** |
+| 12. 10. 1833 | Georg Šimic (60, 59, vdovec) | Katarina Jurajščič (Krasinec 21, 58, vdova) — starostni par [prepis] |
+| 27. 11. 1833 | Georg Brinc (28, 31, vdovec) | Anna Filak (Krasinec 22, 30) |
+| 5. 2. 1834 | Marcus Vork [~] (68, 19) | Maria Starašinič (Griblje 51, 19) — znotraj Gribelj |
+| 10. 2. 1836 | Peter Jakoščič (9, 19) | Maria Krišan (Griblje 63, 19) — znotraj Gribelj |
+| 10. 2. 1836 | Mathias Krišan (63, 28) | Anna Jakoščič (Griblje 9, 23) — vzajemno hiši 9 × 63, isti dan |
+| 10. 2. 1836 | Peter Brinc (25, 29) | Maria Jaklevič (Priložje 31, 22) — Griblje × Priložje |
+
+**Opažanja dela 1:** Griblje so že v 1828–1836 izrazito endogamna vas (velik delež porok znotraj Gribelj); pogosti priimki: Krišan, Klobučar, Šimic, Filak, Milek, Brinc, Jakoščič. Priimek viru zapisan **Pesdirz** je v Gribljah v 1831–1833 zgoščen (Georg h. 50, Marco h. 20, Catharina h. 11, Maria iz Podzemlja 3, Anna h. 42, Catharina roz. Pesdirz h. 10, Joh. h. 53) — vzporedno s pojavom v Krasincu (1829). Samo prepis; nadaljevanje: skeni s17+.
+
+## Del 2: 1836–1840 (skeni s17–s25)
+
+| Datum | Ženin (Griblje hiša, starost) | Nevesta (hiša, starost) |
+|---|---|---|
+| 12. 4. 1836 | Mathias Brinc (29, 36, vdovec) | Anna Šimic (Griblje 39, 27) — znotraj Gribelj |
+| 16. 5. 1836 | Hyeronimus von Trianich [~] (67, 25) — plemiški/podčastniški zapis [~] | Anna Stravs [~] (Griblje 7, 20) |
+| 3. 11. 1836 | **Georg Peddirz (41, 38, vdovec)** | Anna Brinc (Griblje 26, 20) — znotraj Gribelj |
+| 23. 11. 1836 | Marcus Devig [~] (20, 22) | Anna Krišan, roz. Jakoščič (Griblje 63, 24, vdova) |
+| 1. 2. 1837 | Georg Krišan (Krasinec 25, 35, vdovec) | Anna Krišan (Griblje 36, 27) |
+| 1. 2. 1837 | Johann Krišan (63, 20) | Anna Filak (Griblje 34, 18) — znotraj Gribelj |
+| 6. 2. 1837 | Martin Papič (Cerkovice 33, 33, vdovec) | Maria Kralj (Griblje 17, 24) |
+| 8. 5. 1837 | Georg Šimic (60, 62, vdovec) | Anna Milič, roz. Brodarič [~] (Griblje 29, 45, vdova) — znotraj Gribelj |
+| 11. 9. 1837 | Georg Perdoščič [~] (11, 30) | Maria Kaas [~] (Griblje 11, 25; opomba o Möttlingu št. 132) |
+| 14. 2. 1838 | Marius Brinc (67, 30, vdovec) | Dorothea Šimic (Griblje 64, 35, vdova) — znotraj Gribelj |
+| 21. 11. 1838 | Marcus Brinc (24, 27) | Dorothea Bukovc (Cerkovice 4, 25) |
+| 30. 1. 1839 | Peter Šimic (39, 34) | Anna Jakoščič (Griblje 8, 21) — znotraj Gribelj |
+| 30. 1. 1839 | Michael Jakoščič (8, 18) | Barbara Šimic (Griblje 39, 20) — vzajemno hiši 39 × 8, isti dan |
+| 30. 1. 1839 | Johann Malešič [~] (27, 20) | Anna Šegina (Priložje 27, 19) — Griblje × Priložje |
+| 30. 1. 1839 | **Johann Peddirz (32, 20)** | Katharina Milič (Griblje 29, 27) — znotraj Gribelj |
+| 30. 1. 1839 | Nicolaus Kralav [~] (45, 27) | Katharina Milič (Griblje 22, 26) — znotraj Gribelj |
+| 6. 2. 1839 | Peter Šimic (55, 21) | Maria Pošek (Griblje 67, 15) — znotraj Gribelj |
+| 6. 2. 1839 | Georg Pošek (67, 20) | Maria Šmajce [~] (Otok 23, 19) |
+| 14. 2. 1840 | Peter Klobučar (47, 26) | Dorothea Dragoš (Dragoše 3, 16) |
+
+**Opažanja dela 2:** vzajemni poroki hiš sta ponavljajoč vzorec Gribelj (1836: 9 × 63; 1839: 39 × 8). Priimek Peddirz se nadaljuje (1836 h. 41 vdovec; 1839 h. 32). Nadaljevanje: skeni s36+.
+## Del 3: 1844–1859 (skeni s36, s62–s73, izbor)
+
+| Datum | Ženin (Griblje hiša, starost) | Nevesta (hiša, starost) |
+|---|---|---|
+| 13. 6. 1845 | Nicolaus Peter Vranešič [~] (11, 35) | Anna Ferdič (Sastava [~] 10, 26, vdova) |
+| 1. 2. 1857 | Franc Totter [~] (7, 24) | Margaretha … [~] (Griblje 3, 17) — znotraj Gribelj |
+| 18. 2. 1857 | Johann Filak (34, 24) | Ana Diklić (Mala … na Hrvaškem 2, 19) |
+| 18. 2. 1857 | Mathias Kuncel (44, 19) | Anna Križan (Otok 34, 16) |
+| 27. 5. 1857 | Georg Stubler (Cerkovice 1, 43, vdovec) | **Katharina Pesdirc Šimič (Griblje 49, 24)** |
+| 27. 5. 1857 | Mathias Urik [~] (32, 26) | Maria Dohleč (Griblje 53, 21) — znotraj Gribelj |
+| 10. 2. 1858 | Mihael Stevič (37, 22) | Anna Filak (Lemeš 20, 20) |
+| 10. 2. 1858 | Mathias Dohlič (35, 20) | Maria Stevič (Griblje 34, 18) |
+| 19. 5. 1858 | **Misael Pezdirc (14, 20)** | Anna Brina (Griblje 74, 19) — znotraj Gribelj |
+| 4. 8. 1858 | Mathias Malešič (27, 65) | Barbara Brina (Griblje 26, 38) — znotraj Gribelj |
+| 9. 11. 1859 | Johann Križa (14, 27, vdovec) | Katarina Jaklič (Lemeš 16, 21) |
+
+**Opažanja dela 3:** priimek Pezdirc je v Gribljah prisoten tudi v 1850-ih (Katharina Pesdirc Šimič, h. 49, 1857; Misael Pezdirc, h. 14, 1858). Nadaljevanje: skeni s74+.
+## Del 4: 1859–1865 (skeni s74–s96)
+
+| Datum | Ženin (Griblje hiša, starost) | Nevesta (hiša, starost) |
+|---|---|---|
+| 20. 11. 1859 | Johann Peček (21, 38, vdovec) | Barbara Verbičan (Griblje 64, 28) — znotraj Gribelj |
+| 30. 1. 1860 | Mathias Verbičan (64, 20) | **Anna Posdirc (Griblje 53, 24)** — znotraj Gribelj |
+| 15. 2. 1860 | Mathias Strucelj (44, 21, vdovec) | Agnes Klobučar (Griblje 56, 22) — znotraj Gribelj |
+| 30. 1. 1861 | Nicolaus Želko (60, 29) | Anna Žunič (Griblje 7, 19) — znotraj Gribelj |
+| 30. 1. 1861 | Markus Straus (72, 26) | Katharina Dragoš (Dragoše 5, 24) |
+| 6. 2. 1861 | Peter Brinc (24, 27, vdovec) | Anna Straus (Griblje 71, 22) — znotraj Gribelj |
+| 26. 11. 1862 | Johan Hubler (30, 36) | Maria Starašinić, vdova Požek (Griblje 28, 35) — znotraj Gribelj |
+| 4. 2. 1863 | Johan Strucelj (5, 21) | Maria Starašinić (Krasinec 32, 18) |
+| 4. 2. 1863 | Ivan Urh (68, 20) | Maria Požek (Griblje 67, 22) — znotraj Gribelj |
+| 11. 2. 1863 | **Janez Pezdirc (40, 21)** | Anna Jakoščič (Cerkovice 10, 21) |
+| 3. 2. 1864 | Anton Brodarič (Krasinec 7, 23) | **Barbara Pezdirc (Griblje 19, 23)** |
+| 7. 2. 1864 | Mathia Žunić (11, 21) | Katharina Dragoš (Griblje 12, 17) — znotraj Gribelj |
+| 27. 4. 1864 | **Janez Pezdirc (33, 25)** | Anna Ferdič (Desinec, župnija Črnomelj 13, 22) |
+| 8. 2. 1865 | Jure Požek (28, 19) | Anna Kuhar (Griblje 27, 19) — znotraj Gribelj |
+| 15. 2. 1865 | Miho Želko (1, 32, vdovec) | Anna Jakoščič (Griblje 60, 25) — znotraj Gribelj |
+| 15. 2. 1865 | Mathias Jakoščič (6, 33) | Anna Želko (Griblje 60, 26) — znotraj Gribelj; isti dan, hiši 1/6 × 60 |
+
+**Opažanja dela 4:** Pezdirc se v Gribljah nadaljuje tudi v 1860-ih (Janez h. 40 leta 1863, Janez h. 33 leta 1864, Barbara h. 19 leta 1864, Anna Posdirc h. 53 leta 1860; na s79 tudi Anton Pezdirc iz Germa 28). Samo prepis. Nadaljevanje: skeni s98+.
+## Del 5: 1865–1866 (skeni s98–s107)
+
+| Datum | Ženin (Griblje hiša, starost) | Nevesta (hiša, starost) |
+|---|---|---|
+| 18. 2. 1865 | **Peter Pezdirc (20, 26)** | Katarina Dehlič (Griblje 33, 20) — znotraj Gribelj |
+| 26. 2. 1865 | Miho Urih (70, 45) | Dora Jakoščič (Cerkovice 10, 26) |
+| 28. 5. 1865 | Miho Muc (15, 44, vdovec) | Margareta Jaklič (Lemeš 15, 28) |
+| 23. 7. 1865 | Josip Pesdič [~ zapis »Pesdich«] (52, 20) | Monika Novak (Otok 14, 27) |
+| 15. 11. 1865 | Mathias Jakoščič (8, 37) | **Maria, roz. Pezdirc, vdova Požek (Griblje 67, 32)** — znotraj Gribelj |
+| 22. 11. 1865 | Miha Hušič (37, 30, vdovec) | Katarina Kambič (Krasinec 40, 23) |
+| 7. 2. 1866 | **Mathias Pezdirc (50, 38)** | Dorothea, roz. Jakoščič, vdova Urh (Griblje 70, 27) — znotraj Gribelj |
+| 7. 2. 1866 | Peter Brinc (23, 26) | Bara, roz. Brinc, vdova Malešič (Griblje 26, 45) — znotraj Gribelj |
+| 28. 11. 1866 | Johan Nemanič (Priložje 35, 28) | Maria Malešič (Griblje 27, 28) — Priložje × Griblje |
+
+**Opažanja dela 5:** ★ vpis s104 (7. 2. 1866) razresuje grobo branje »Mar… Pezd…?« iz zapiska §60: z zaporednim branjem je to **Mathias Pezdirc, Griblje 50**. Na s99 tudi Anna Pezdirc (Krasinec 2, 18) kot nevesta Martina Krasoviča. Nadaljevanje: skeni s109+.
+## Del 6: 1867–1869 (skeni s109–s122)
+
+| Datum | Ženin (Griblje hiša, starost) | Nevesta (hiša, starost) |
+|---|---|---|
+| 20. 2. 1867 | Janez Milik (22, 32) | Anna Papic (Dobravice 33, 20) |
+| 24. 2. 1867 | **Jure Pezdirc (50, 32)** | **Margareta Pezdirc (Podzemelj 10, 34)** — enak priimek obeh |
+| 21. 7. 1867 | Mathias Strucelj (44, 39, vdovec) | Mara Klobučar, vdova Kralj (Kapluše/Priložje 9, 36) |
+| 9. 2. 1868 | Peter Šimič (36, 71, vdovec) | Katarina Brina (Griblje 26, 34) — znotraj Gribelj; ženin star 71 |
+| 12. 2. 1868 | Ivan Klobučar (48, 25) | **Bara Pesdirč (Krasinec 2, 18)** |
+| 16. 2. 1868 | Marko Brina (28, 33) | Katarina Jakša (Vranovice 8, 43) |
+| 19. 2. 1868 | Marko Klobučar (46, 29) | Katharina Milik (Griblje 65, 23) — znotraj Gribelj |
+| 19. 2. 1868 | Mathia Milik (65, 26) | Margareta Klobučar (Griblje 46, 26) — vzajemno hiši 46 × 65, isti dan |
+| 18. 11. 1868 | Jure Šimič (38, 26) | Anna Križan (Griblje 35, 29) — znotraj Gribelj |
+| 3. 2. 1869 | Miklo Šimič (39, 22) | Katharina Jakoščič (Griblje 8, 19) — znotraj Gribelj |
+| 3. 2. 1869 | Janez Millik (22, 34, vdovec) | Maria Križan (Griblje 63, 28) — znotraj Gribelj |
+
+**Opažanja dela 6:** ★ 24. 2. 1867 poroka Pezdirc × Pezdirc (Jure, Griblje 50 × Margareta, Podzemelj 10); na s122 tudi Joži Pezdirc (Kloster 52). Nadaljevanje: skeni s127+.
+## Del 7 (zadnji): 1870–1873 (skeni s127–s146)
+
+| Datum | Ženin (Griblje hiša, starost) | Nevesta (hiša, starost) |
+|---|---|---|
+| 16. 2. 1870 | Janez Totter (Griblje 7, 32) | Maria Brinc (Griblje 74, 25) — znotraj Gribelj |
+| 23. 2. 1870 | Peter Millik (Griblje 29, 25) | Anna Križan (Griblje 66, 23) — znotraj Gribelj |
+| 8. 2. 1871 | Peter Križan (Griblje 3, 23) | Dora Križan (Griblje 35, 22) — enak priimek, znotraj Gribelj |
+| 15. 2. 1871 | Janez Jakoščič (Griblje 8, 28) | Anna Brodarič (Krasinec 7, 21) |
+| 25. 10. 1871 | Mathe Jakoščič (Griblje 13, 41, vdovec) | Maria Filak (Griblje 31, 27) — znotraj Gribelj |
+| 29. 11. 1871 | Jure Starašinič (Cerkovice 14, 37, vdovec) | Maria Kralj (Griblje 17, 25) |
+| 31. 1. 1872 | Johann Križan (Griblje 66, 28) | Katharina Milik (Griblje 22, 28) — znotraj Gribelj |
+| 24. 11. 1872 | Michael Ložar (Griblje 57, župnija Črnomelj, 27) | Barbara Starašinič (Krasinec 24, 22) |
+| 29. 1. 1873 | Anton Kure (Griblje 62, 35, vdovec) | Barbara Križan (Griblje 63, 19) — znotraj Gribelj |
+| 5. 2. 1873 | Mathias Brinc (Griblje 28, 35) | Maria Mavrin (Črnovice 15, 28) |
+| 19. 2. 1873 | Peter Klebec (Griblje 2, 24) | Maria Jakoščič (Cerkovice 7, 18) |
+| 19. 2. 1873 | Miklo Županič (Griblje 28/31, 31) | **Maria Kambič (Griblje 73, 23)** — znotraj Gribelj |
+| 6. 1873 (datum nepopoln) | Mathias Jakoščič (Griblje 13) | Maria Križan (Griblje 62) — znotraj Gribelj |
+
+**Opažanja dela 7:** na s132 Georg Pezdirc (Gradac 4) × Theresia Šeritar (Podzemelj 11); na s145 **Peter Pezdirc (Krasinec 28, 46, vdovec)** × Anna Kralj (Metlika 10, 21) in Georg Kralj × **Anna Pezdirc (Podzemelj 28, 23)** — samo prepisi.
+
+## Skupni povzetek serije Griblje 1:1 (1828–1873)
+
+Griblje so skozi celotno obdobje izrazito endogamna vas: velik delež porok znotraj vasi, pogoste vzajemne poroke dveh hiš isti dan (npr. 1836 hiši 9 × 63; 1868 hiši 46 × 65) in poroke z enakim priimkom obeh zakoncev. Vodilni priimki: Križan, Klobučar, Šimič, Filak, Milik/Millik, Brinc, Jakoščič, Kambič. Priimek **Pesdirz/Pesdirc/Pezdirc** se v Gribljah pojavlja skozi vsa desetletja (1831–1833 zgoščeno; 1867 celo poroka Pezdirc × Pezdirc) — vzporedno s Krasincem, Priložjem (samo posredno) in Podzemljem; dokumentirani so izključno prepisi iz vira, brez sklepov o sorodstvu med nosilci priimka.
+
+*— KONEC serije Griblje.*

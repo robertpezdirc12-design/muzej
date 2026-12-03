@@ -686,3 +686,34 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 - Prevladujejo Starašinič, Klepec, Kambič, Jurajščič; stevilne poroke znotraj Krasinca (tudi enak priimek obeh, npr. 1868 Starašinič×Starašinič dvakrat isti dan) in Krasinec × Priložje (1835, 1836, 1870, 1872).
 - Priimek viru zapisan Pesdirz/Pezdirz: 1829 Georg h.2 × Anna Pesdirz (Boršt 13); 1870 Peter h.2 (urar) × Maria Mihelič; 1872 nevesti Maria h.3 in Katharina h.2; 1873 vdovec Peter h.28 — samo prepisi, brez rodoslovnih sklepov.
 - Popravki v facts: s02, s05, s127, s139, s145 (oznaka 1:1 P410).
+
+## Nadaljevanje 68: Griblje 1:1 — del 1 (3. 12. 2026) — P411
+
+- PR #65 (Krasinec) zdruzen v main. Nova serija: Griblje 1:1; generiranih 63 trakov `gr/g{n}.jpg`, prebranih s03–s16 → `p267-griblje-1to1.md` (del 1, 1828–1836).
+- Griblje so mocno endogamne (poroke znotraj vasi); priimki Krisan, Klobucar, Simic, Filak, Brinc.
+- ★ Priimek Pesdirz je 1831–1833 zgoscen tudi v Gribljah (h. 50, 20, 11, 42, 53 + roz. Pesdirz h. 10) — vzporedno s Krasincem; samo prepis.
+- Nadaljevanje: trakovi s17–s146 (v delovni mapi, necommitani).
+
+## Nadaljevanje 69: Griblje 1:1 — del 2 (3. 12. 2026) — P412
+
+- Prebrani trakovi s17–s25 → del 2 (1836–1840) v `p267-griblje-1to1.md`; vzajemni poroki his (9×63, 39×8), Peddirz h. 41 (1836) in h. 32 (1839). Nadaljevanje: s36–s62.
+
+## Nadaljevanje 70: Griblje 1:1 — del 3 (3. 12. 2026) — P413
+
+- Prebrani trakovi s36, s62–s73 → del 3 (1844–1859). ★ Pezdirc v Gribljah se nadaljuje v 1850-ih: Katharina Pesdirc Simic h. 49 (1857), Misael Pezdirc h. 14 (1858). Nadaljevanje: s74–s146.
+
+## Nadaljevanje 71: Griblje 1:1 — del 4 (4. 12. 2026) — P414
+
+- Prebrani trakovi s74–s96 → del 4 (1859–1865). ★ Pezdirc v Gribljah tudi v 1860-ih: Janez h. 40 (1863), Janez h. 33 (1864), Barbara h. 19 (1864). Nadaljevanje: s98–s146.
+
+## Nadaljevanje 72: Griblje 1:1 — del 5 (4. 12. 2026) — P415
+
+- Prebrani trakovi s98–s107 → del 5 (1865–1866). ★★ Razreseno grobo branje iz §60: s104 zenin je **Mathias Pezdirc, Griblje 50** (× Dorothea roz. Jakoscic, vdova Urh, Griblje 70). Nadaljevanje: s109–s146.
+
+## Nadaljevanje 73: Griblje 1:1 — del 6 (4. 12. 2026) — P416
+
+- Prebrani trakovi s109–s122 → del 6 (1867–1869). ★ Poroka Pezdirc × Pezdirc (24. 2. 1867, Griblje 50 × Podzemelj 10); zenin star 71 (1868). Nadaljevanje: s127–s146.
+
+## Nadaljevanje 74: Griblje 1:1 DOKONCANO + zdruzitev PR #66 (4. 12. 2026) — P417
+
+- Prebrani trakovi s127–s146 → del 7 (1870–1873) + skupni povzetek. **Serija Griblje 1:1 je s tem skozi vso knjigo 1828–1873 zakljucena** (7 delov, dokument p267-griblje-1to1.md). Naslednja moznost: 1:1 za preostale kraje ali primerjava z rojstnimi/mrliskimi knjigami.

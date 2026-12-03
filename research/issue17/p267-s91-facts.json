@@ -1,52 +1,52 @@
 {
-  "faza": "P326",
-  "opseg": "s91 — 5 vrstic (št. 18–22; april–maj 1864)",
-  "metoda": "grobo branje iz izrezov p267-work (dates + L vrstice); desna stran ni brana 1:1 — vse z [~]",
-  "datum": "2. 12. 2026",
-  "vir": "Matricula Online 01738, Podzemelj, Poročna knjiga 1828–1873; CI fetch-matricula",
-  "leto": "1864",
-  "folio": "margini niso berljivi v izrezih [~]",
-  "x_open": [],
-  "VPISI_s91": [
-    {
-      "st": 18,
-      "datum": "4. april 1864",
-      "kraja": "Gradac 1 (ženin) / [~] (nevesta)",
-      "zenin": "… [~]",
-      "nevesta": "… [~]",
-      "opomba": "★ par 4. 4. (št. 18–19) — Gradac 1 dvakrat"
-    },
-    {
-      "st": 19,
-      "datum": "4. april 1864",
-      "kraja": "Gradac 1 (ženin) / [~] (nevesta)",
-      "zenin": "… [~]",
-      "nevesta": "… [~]",
-      "opomba": "★ par ×2"
-    },
-    {
-      "st": 20,
-      "datum": "24. april 1864",
-      "kraja": "Gradac 6 (ženin) / [~] (nevesta)",
-      "zenin": "… [~]",
-      "nevesta": "… [~]",
-      "opomba": "★ Gradac 6"
-    },
-    {
-      "st": 21,
-      "datum": "27. april 1864",
-      "kraja": "Grüblen 33 (ženin) / [~] (nevesta)",
-      "zenin": "… [~]",
-      "nevesta": "… [~]",
-      "opomba": "★ Griblje 33"
-    },
-    {
-      "st": 22,
-      "datum": "4. maj 1864",
-      "kraja": "Boršt 19 (ženin) / [~] (nevesta)",
-      "zenin": "… [~]",
-      "nevesta": "… [~]",
-      "opomba": "★ Boršt 19 (prim. s78)"
-    }
-  ]
+ "faza": "P326",
+ "opseg": "s91 — 5 vrstic (št. 18–22; april–maj 1864)",
+ "metoda": "grobo branje iz izrezov p267-work (dates + L vrstice); desna stran ni brana 1:1 — vse z [~]",
+ "datum": "2. 12. 2026",
+ "vir": "Matricula Online 01738, Podzemelj, Poročna knjiga 1828–1873; CI fetch-matricula",
+ "leto": "1864",
+ "folio": "margini niso berljivi v izrezih [~]",
+ "x_open": [],
+ "VPISI_s91": [
+  {
+   "st": 18,
+   "datum": "4. april 1864",
+   "kraja": "Gradac 1 (ženin) / [~] (nevesta)",
+   "zenin": "… [~]",
+   "nevesta": "… [~]",
+   "opomba": "★ par 4. 4. (št. 18–19) — Gradac 1 dvakrat"
+  },
+  {
+   "st": 19,
+   "datum": "4. april 1864",
+   "kraja": "Gradac 1 (ženin) / [~] (nevesta)",
+   "zenin": "… [~]",
+   "nevesta": "… [~]",
+   "opomba": "★ par ×2"
+  },
+  {
+   "st": 20,
+   "datum": "24. april 1864",
+   "kraja": "Gradac 6 (ženin) / [~] (nevesta)",
+   "zenin": "… [~]",
+   "nevesta": "… [~]",
+   "opomba": "★ Gradac 6"
+  },
+  {
+   "st": 21,
+   "datum": "27. april 1864",
+   "kraja": "Grüblen 33 (ženin) / [~] (nevesta)",
+   "zenin": "Janez Pezdirc, 25 let (1:1)",
+   "nevesta": "Anna Ferdic (Desinec/Crnomelj 13), 22 let (1:1)",
+   "opomba": "★ Griblje 33 | 1:1 P414 Griblje"
+  },
+  {
+   "st": 22,
+   "datum": "4. maj 1864",
+   "kraja": "Boršt 19 (ženin) / [~] (nevesta)",
+   "zenin": "… [~]",
+   "nevesta": "… [~]",
+   "opomba": "★ Boršt 19 (prim. s78)"
+  }
+ ]
 }

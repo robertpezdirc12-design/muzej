@@ -1,20 +1,55 @@
 {
-  "faza": "P302",
-  "opseg": "s69 — 5 vrstic (št. 18–22; junij–november 1858)",
-  "metoda": "grobo branje iz izrezov p267-work/s69_L_r*.jpg + dates; desna stran ni brana 1:1 — vse z [~]",
-  "datum": "2. 12. 2026",
-  "vir": "Matricula Online 01738, Podzemelj, Poročna knjiga 1828–1873; sken s69 (0069); CI fetch-matricula run 46994888935",
-  "leto": "1858 (junij–november)",
-  "folio": "margini niso berljivi v izrezih [~]",
-  "x_open": [
-    "vrstni red datumov (majska vrstica za junijsko) [~] — zapisano, kot je v knjigi",
-    "kraj št. 21 »Podzemelj?/Suhor?« [~]"
-  ],
-  "VPISI_s69": [
-    {"st": 18, "datum": "20. junij 1858", "kraja": "Otok 24 (ženin) / [~] (nevesta)", "zenin": "… Jor…? [~]", "nevesta": "… [~]", "opomba": "★ Otok 24"},
-    {"st": 19, "datum": "19. maj 1858 [~]", "kraja": "Grüblen 14 (ženin) / [~] (nevesta)", "zenin": "Mi… Poz…? [~] (½ Güblen [~])", "nevesta": "… [~]", "opomba": "★ datum pred prejšnjo vrstico [~] — pisarjev vrstni red"},
-    {"st": 20, "datum": "4. avgust 1858", "kraja": "Grüblen 27 (ženin) / [~] (nevesta)", "zenin": "Mat… Ma…? [~]", "nevesta": "… [~]", "opomba": "★ Griblje 27"},
-    {"st": 21, "datum": "4. november 1858 [~]", "kraja": "Podzemelj? 9 [~] (ženin; podnapis »Pf. Suhor« [~]) / [~] (nevesta)", "zenin": "… Pla…? [~] (½ Güblen [~])", "nevesta": "… [~]", "opomba": "★ kraj [~] — možna župnijska oznaka"},
-    {"st": 22, "datum": "22. november 1858 [~]", "kraja": "Gradac 1 (ženin) / [~] (nevesta)", "zenin": "… Bre…? [~]", "nevesta": "… [~]", "opomba": "★ Gradac hišna 1"}
-  ]
+ "faza": "P302",
+ "opseg": "s69 — 5 vrstic (št. 18–22; junij–november 1858)",
+ "metoda": "grobo branje iz izrezov p267-work/s69_L_r*.jpg + dates; desna stran ni brana 1:1 — vse z [~]",
+ "datum": "2. 12. 2026",
+ "vir": "Matricula Online 01738, Podzemelj, Poročna knjiga 1828–1873; sken s69 (0069); CI fetch-matricula run 46994888935",
+ "leto": "1858 (junij–november)",
+ "folio": "margini niso berljivi v izrezih [~]",
+ "x_open": [
+  "vrstni red datumov (majska vrstica za junijsko) [~] — zapisano, kot je v knjigi",
+  "kraj št. 21 »Podzemelj?/Suhor?« [~]"
+ ],
+ "VPISI_s69": [
+  {
+   "st": 18,
+   "datum": "20. junij 1858",
+   "kraja": "Otok 24 (ženin) / [~] (nevesta)",
+   "zenin": "… Jor…? [~]",
+   "nevesta": "… [~]",
+   "opomba": "★ Otok 24"
+  },
+  {
+   "st": 19,
+   "datum": "19. maj 1858 [~]",
+   "kraja": "Grüblen 14 (ženin) / [~] (nevesta)",
+   "zenin": "Misael Pezdirc, 20 let (1:1)",
+   "nevesta": "Anna Brina (Griblje 74), 19 let (1:1)",
+   "opomba": "★ datum pred prejšnjo vrstico [~] — pisarjev vrstni red | 1:1 P413 Griblje"
+  },
+  {
+   "st": 20,
+   "datum": "4. avgust 1858",
+   "kraja": "Grüblen 27 (ženin) / [~] (nevesta)",
+   "zenin": "Mat… Ma…? [~]",
+   "nevesta": "… [~]",
+   "opomba": "★ Griblje 27"
+  },
+  {
+   "st": 21,
+   "datum": "4. november 1858 [~]",
+   "kraja": "Podzemelj? 9 [~] (ženin; podnapis »Pf. Suhor« [~]) / [~] (nevesta)",
+   "zenin": "… Pla…? [~] (½ Güblen [~])",
+   "nevesta": "… [~]",
+   "opomba": "★ kraj [~] — možna župnijska oznaka"
+  },
+  {
+   "st": 22,
+   "datum": "22. november 1858 [~]",
+   "kraja": "Gradac 1 (ženin) / [~] (nevesta)",
+   "zenin": "… Bre…? [~]",
+   "nevesta": "… [~]",
+   "opomba": "★ Gradac hišna 1"
+  }
+ ]
 }
