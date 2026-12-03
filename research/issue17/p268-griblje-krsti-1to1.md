@@ -1677,3 +1677,18 @@ Opomba: na b120 ni gribljskih vpisov (začetek leta 1880).
 | b119 | 28. 12. 1879 | Josef | Griblje 40 | Johann Pezdirec | Anna, roj. Jakoščič | Mathias Pehlić, Barbara Klobučar |
 
 **Opažanja dela 29 (04104):** 5 vpisov; v tej knjigi skupaj 164, v vseh knjigah 941. Na b119 se leto 1879 zaključi (št. 96), na b120 se začne 1880.
+
+## Knjiga 04104, del 30: slike b121–b124 (februar–april 1880)
+
+| Slika | Datum | Otrok | Hiša | Oče | Mati | Botra / boter |
+|---|---|---|---|---|---|---|
+| b121 | 6./7. 2. 1880 | Anna | Griblje 2 | Peter Hlebec [~] | Maria Jakoščič | Georg Klobučar, Katharina Žunič |
+| b121 | 9. 2. 1880 | Maria | Griblje 9 | Johann Jakoščič | Maria, roj. Jakoščič [~] | Jure Dragoš, Maria Željko |
+| b121 | 23. 2. 1880 | Maria | Griblje 34 | Miko Šimec | Katharina Jakoščič | Anton Brodarič, Katharina Klobučar |
+| b122 | 10. 3. 1880 | Anna | Griblje 13 | Mathias Jakoščič | Maria, roj. Križan | Mathias Rambič [~], Anna Pezdirec |
+| b123 | 19. 3. 1880 | Barbara | Griblje 60 | Georg Željko | Katharina Križan | Mathias Križan, Maria Željko |
+| b123 | 29. 3. 1880 | Katharina | Griblje 1 | Johann Jalšič [~] | Barbara, roj. Milek | Mathias Milek, Katharina Klobučar |
+| b124 | 29. 3. 1880 | Georg | Griblje 53 | Joannes Pezdirec | Anna, roj. Terdič | Anton Brodarič, Anna Dragoš |
+| b124 | 31. 3. 1880 | Anna | Griblje 35 | Mathias Križan | Anna, roj. Požek | Georg Koško [~], Maria Urh |
+
+**Opažanja dela 30 (04104):** 8 vpisov; v tej knjigi skupaj 172, v vseh knjigah 949.
