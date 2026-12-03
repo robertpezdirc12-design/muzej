@@ -61,7 +61,7 @@ Skupaj 1586 vpisov; 81 različnih hišnih številk (1–88, ne vse so zasedene);
 | 5. 10. 1810 | Catharina | Georgius ... [~] | Maria ... [~] | 01729 / b099 |
 | 30. 5. 1813 | Barbara | Georgius Cvitkovič | Maria Šunič | 01729 / b118 |
 | 17. 2. 1814 | Maria | Joannes Klebec | Maria Brinc | 01729 / b122 |
-| 11. 2. 1829 | Georgius | Pere [~] | Catharina Rosmann [~] | 01730 / b002 |
+| 11. 2. 1829 | Georgius | Jure Cvitkovič | Catharina Rosmann | 01730 / b002 |
 | 28. 5. 1830 | Anna | Georgius Zoitkovič [~] | Katharina Rosmann | 01730 / b013 |
 | 29. 8. 1842 | Mathias | Johann [~] | **Anna Pedirz** | 01730 / b091 |
 | 2. 7. 1844 | Johann | Johann Klepec | **Anna Pedirz** | 01730 / b104 |
@@ -315,7 +315,7 @@ Skupaj 1586 vpisov; 81 različnih hišnih številk (1–88, ne vse so zasedene);
 | 17. 1. 1823 | Georgius | Michael Kurre | Barbara Jankovič | 01729 / b173 |
 | 7. 9. 1825 | Joannes | Mihael Kure | Barbara Jankovič | 01729 / b187 |
 | 26. 4. 1828 | Ivan | Michael Kurre | Barbara Pesderz | 01729 / b204 |
-| 4. 10. 1829 | Miko | Michael Kurre | Catharina Pidirz [~] | 01730 / b008 |
+| 4. 10. 1829 | Miko | Michael Kurre | Catharina Pidirz | 01730 / b008 |
 | 7. 9. 1830 | Mathias | Mathias Jakoščič | Barbara Šimic | 01730 / b014 |
 | 11./12. 4. 1831 | Marcus | Michael Kurre | **Catharina Pidirz** | 01730 / b016 |
 | 19. 7. 1834 | Nicolaus | Mathias Mrasing [~] | **Catharina Pidirz** | 01730 / b031 |
@@ -404,7 +404,7 @@ Skupaj 1586 vpisov; 81 različnih hišnih številk (1–88, ne vse so zasedene);
 | 18. 12. 1806 | Anna | Nicolaus Požek | Catharina Klobučar | 01729 / b072 |
 | 10. 7. 1808 | Maria | Georgius Simacz | Catharina Filak | 01729 / b083 |
 | 1. 1. 1826 | Mathias | Mathias Jakovčič | Barbara Šimec | 01729 / b190 |
-| 28. 4. 1829 | Mare | Mathe Jakoščič [~] | Bara Šimic | 01730 / b004 |
+| 28. 4. 1829 | Mare | Mathe Jakoščič | Bara Šimic | 01730 / b004 |
 | 29. 10. 1834 | Catharina | Mathias Jakoščič | Barbara Šimic | 01730 / b032 |
 | 9. 5. 1844 | Anna | Mathias Jakoščič | Barbara Šimic | 01730 / b103 |
 | 3. 6. 1847 | Maria | Markus [~] | Anna [~] | 01730 / b135 |
@@ -743,7 +743,7 @@ Skupaj 1586 vpisov; 81 različnih hišnih številk (1–88, ne vse so zasedene);
 | 11. 7. 1825 | Anna | Mihael Brinc | Barbara Štajer | 01729 / b186 |
 | 17. 2. 1826 | Dora | Peter Filak | Maria Šimec | 01729 / b191 |
 | 17. 11. 1827 | Jure | Michal Brinc | Barbara Štajer | 01729 / b200 |
-| 26. 1. 1829 | Mathe | Mathe Brinz | Mare Deklič [~] | 01730 / b002 |
+| 26. 1. 1829 | Mathe | Mathe Brinz | Maria Dehlič | 01730 / b002 |
 | 30. 7./1. 8. 1830 | Catharina | Michael Brinc | Barbara Stojer [~] | 01730 / b014 |
 | 29. 10. 1831 | Marcus | Mathias Mala [~] | Catharina Muc | 01730 / b019 |
 | 27. 7. 1833 | Michael | Mathe Brinc | Mare Voglič [~] | 01730 / b026 |
@@ -961,7 +961,7 @@ Skupaj 1586 vpisov; 81 različnih hišnih številk (1–88, ne vse so zasedene);
 | 9. 5. 1813 | Anna | Georgius Križan | Dorothea Križan | 01729 / b117 |
 | 11. 5. 1826 | Anna | Peter Krišan | Anna Adlešič | 01729 / b192 |
 | 21. 11. 1827 | Bara | Miko Pošeg | Catharina Kotojc | 01729 / b201 |
-| 23. 1. 1829 | Peter | Peter Krišan | Anna [~] | 01730 / b002 |
+| 23. 1. 1829 | Peter | Peter Krišan | Anna Adlešič | 01730 / b002 |
 | 27./28. 2. 1830 | Mathias | Nicolaus Pošek | Catharina Hotuj [~] | 01730 / b012 |
 | 7. 1. 1831 | Maria | Peter Krišan | Anna Adlešič [~] | 01730 / b016 |
 | 19. 10. 1847 | Johann | Joseph [~] | Anna [~] | 01730 / b138 |
@@ -1796,8 +1796,8 @@ Skupaj 1586 vpisov; 81 različnih hišnih številk (1–88, ne vse so zasedene);
 | 25. 5. 1824 | Maria | Georgius Pošeg | Dorothea Brinc | 01729 / b180 |
 | 20. 11. 1826 | Anna | Jure Pošeg | Dora Brinc | 01729 / b196 |
 | 18. 3. 1827 | Maria | Marko Strauss | Maria Malešič | 01729 / b198 |
-| 2. 4. 1829 | Mathe | Jure Pošek [~] | Dora Brinc | 01730 / b003 |
-| 20. 9. 1829 | Mathe | Jure Krišan | Margaretha Jaklič [~] | 01730 / b007 |
+| 2. 4. 1829 | Mathe | Jure Pošek | Dora Brinc | 01730 / b003 |
+| 20. 9. 1829 | Mathe | Jure Krišan | Margaretha Jaklič | 01730 / b007 |
 | 13. 11. 1831 | Johann | Georg Pošek | Dorothea Brinc | 01730 / b020 |
 | 26. 9. 1836 | Theresia | Georg Pošek [~] | Dorothea Brinc | 01730 / b045 |
 | 7. 4. 1839 | Georg (nezakonski) | (oče ni vpisan) | Anna [~] | 01730 / b063 |

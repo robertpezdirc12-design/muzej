@@ -9,10 +9,10 @@ Izpeljano programsko iz imenskega prepisa `p268-griblje-krsti-1to1.md` (skripta 
 | Knjiga | Obdobje | Vpisov | Vpisov brez berljivega očetovega priimka | Različnih hišnih številk |
 |---|---|---:|---:|---:|
 | 01729 | 1797–1828 | 516 | 15 | 70 |
-| 01730 | 1829–1847 | 352 | 51 | 71 |
+| 01730 | 1829–1847 | 352 | 50 | 71 |
 | 01731 | 1848–1870 | 425 | 183 | 75 |
 | 04104 | 1871–1885 | 293 | 15 | 74 |
-| **Skupaj** | **1797–1885** | **1586** | **264** | — |
+| **Skupaj** | **1797–1885** | **1586** | **263** | — |
 
 ## Najpogostejši priimki očetov (v vseh knjigah, oblike ločeno)
 
@@ -144,8 +144,8 @@ Izpeljano programsko iz imenskega prepisa `p268-griblje-krsti-1to1.md` (skripta 
 | Strucelj | 92 |
 | Požek | 79 |
 | Šimic | 75 |
+| Malešič | 69 |
 | Brodarič | 69 |
-| Malešič | 68 |
 | Milek | 64 |
 | Krischan | 63 |
 | Urik | 58 |
@@ -166,7 +166,7 @@ Izpeljano programsko iz imenskega prepisa `p268-griblje-krsti-1to1.md` (skripta 
 | Pesdirz | 77 | 29 | 0 | 0 | 106 |
 | Pederz | 47 | 0 | 0 | 0 | 47 |
 | Perdirec | 0 | 0 | 24 | 20 | 44 |
-| Pidirz | 0 | 33 | 0 | 0 | 33 |
+| Pidirz | 0 | 34 | 0 | 0 | 34 |
 | Peddirz | 14 | 3 | 0 | 0 | 17 |
 | Pesderz | 11 | 0 | 0 | 0 | 11 |
 | Padirec | 0 | 0 | 7 | 1 | 8 |
@@ -186,7 +186,7 @@ Izpeljano programsko iz imenskega prepisa `p268-griblje-krsti-1to1.md` (skripta 
 | Padrica | 0 | 0 | 1 | 0 | 1 |
 | Pedice | 0 | 0 | 1 | 0 | 1 |
 | Perdič | 0 | 0 | 0 | 1 | 1 |
-| **Skupaj** | **298** | **181** | **194** | **127** | **800** |
+| **Skupaj** | **298** | **182** | **194** | **127** | **801** |
 
 ## Opombe
 

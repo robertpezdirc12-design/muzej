@@ -10,11 +10,11 @@ b001 = platnica (»Liber Baptismalis … 1829–1847«). b002 = str. 1 (januar�
 
 | Slika | Datum | Otrok | Hiša | Oče | Mati | Botra / boter |
 |---|---|---|---|---|---|---|
-| b002 | 23. 1. 1829 | Peter | Griblje 31 | Peter Krišan | Anna [~] | Michael Šimic [~], Mare Filak [~] |
-| b002 | 26. 1. 1829 | Mathe | Griblje 24 | Mathe Brinz | Mare Deklič [~] | [~] Krišan [~], **Catharina Pesdirz** (botra) |
-| b002 | 11. 2. 1829 | Georgius | Griblje 2 | Pere [~] | Catharina Rosmann [~] | Andreas [~], Mare Tomz [~] |
-| b003 | 2. 4. 1829 | Mathe | Griblje 67 | Jure Pošek [~] | Dora Brinc | **Mathias Pesdirz** (boter), Anne [~] |
-| b004 | 28. 4. 1829 | Mare | Griblje 13 | Mathe Jakoščič [~] | Bara Šimic | Mathe Šimic, **Mare Pesdirz** (botra) |
+| b002 | 23. 1. 1829 | Peter | Griblje 31 | Peter Krišan | Anna Adlešič | Michael Šimic, Maria Filak |
+| b002 | 26. 1. 1829 | Mathe | Griblje 24 | Mathe Brinz | Maria Dehlič | Georgius Krišan, **Catharina Pesdirz** (botra) |
+| b002 | 11. 2. 1829 | Georgius | Griblje 2 | Jure Cvitkovič | Catharina Rosmann | Andreas Pidirz, Maria Tomc |
+| b003 | 2. 4. 1829 | Mathe | Griblje 67 | Jure Pošek | Dora Brinc | **Mathias Pesdirz** (boter), Anna Malešič |
+| b004 | 28. 4. 1829 | Mare | Griblje 13 | Mathe Jakoščič | Bara Šimic | Mathe Šimic, **Mare Pesdirz** (botra) |
 
 **Opomba k pilotu:** med botri gribljskih otrok se že na prvih straneh pojavlja priimek v obliki Pesdirz (botra 1829, boter 1829, botra 1829) — samo prepis, brez sklepov. Nadaljevanje: b005 naprej (1829–1830 …), po slikah v serijah.
 
@@ -24,10 +24,10 @@ b001 = platnica (»Liber Baptismalis … 1829–1847«). b002 = str. 1 (januar�
 |---|---|---|---|---|---|---|
 | b005 | 17. 6. 1829 | (brez imena — mrtvorojen [~]) | Griblje 22 | — | — | — |
 | b007 | 10. 9. 1829 | Miko | Griblje 61 | Nikola Fillak | Catharina Millik | Marko Krišan, Anne Šimic |
-| b007 | 20. 9. 1829 | Mathe | Griblje 67 | Jure Krišan | Margaretha Jaklič [~] | Joseph Miklo [~], Anne Klobučar |
-| b008 | 4. 10. 1829 | Miko | Griblje 10 | Michael Kurre | Catharina Pidirz [~] | Georg Malešič [~], Dora Jakoščič |
-| b008 | 10. 10. 1829 | Mathe | Griblje 33 | Mathe Filak | **Catharina Pesdirz** | Peter Ulich [~], Mare Russ [~] |
-| b008 | 19. 10. 1829 | Joannes | Griblje 71 | Nicolaus Strauss | Anna Milič | **Joannes Pesdirz** (boter), Barbara Kruzel [~] |
+| b007 | 20. 9. 1829 | Mathe | Griblje 67 | Jure Krišan | Margaretha Jaklič | Joseph Šelko, Anne Klobučar |
+| b008 | 4. 10. 1829 | Miko | Griblje 10 | Michael Kurre | Catharina Pidirz | Ivan Malešič, Dora Jakoščič |
+| b008 | 10. 10. 1829 | Mathe | Griblje 33 | Mathe Filak | **Catharina Pesdirz** | Peter Ulich, Maria Rus |
+| b008 | 19. 10. 1829 | Joannes | Griblje 71 | Nicolaus Strauss | Anna Milič | **Joannes Pesdirz** (boter), Barbara Kruzel |
 
 **Opažanja dela 2:** na b006 ni gribljskih vpisov. Priimek v oblikah Pesdirz/Pidirz se pojavlja kot priimek matere (Griblje 33, 1829; prim. Griblje 10) in botra (Griblje 71) — samo prepis.
 

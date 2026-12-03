@@ -7,11 +7,11 @@ Pregled je izpeljan iz registra `p269-griblje-krsti-register.csv` (prepis p268, 
 | Knjiga | Vpisov | Vpisov z vsaj enim [~] | [~] pri očetu | [~] pri materi | [~] pri botrih | [~] pri otroku/datumu |
 |---|---:|---:|---:|---:|---:|---:|
 | 01729 | 516 | 115 | 26 | 43 | 86 | 8 |
-| 01730 | 352 | 219 | 92 | 110 | 156 | 5 |
+| 01730 | 352 | 210 | 89 | 105 | 148 | 5 |
 | 01731 | 425 | 336 | 189 | 207 | 256 | 3 |
 | 04104 | 293 | 78 | 34 | 28 | 36 | 0 |
 
-Kontrolni seznam (očetov ali materin priimek negotov/manjka): **577 vpisov**. Pri preverbi ima prednost očetov priimek, ker nosi družinsko pripadnost otroka v poznejših virih.
+Kontrolni seznam (očetov ali materin priimek negotov/manjka): **570 vpisov**. Pri preverbi ima prednost očetov priimek, ker nosi družinsko pripadnost otroka v poznejših virih.
 
 ## Kontrolni seznam
 
@@ -88,14 +88,7 @@ Kontrolni seznam (očetov ali materin priimek negotov/manjka): **577 vpisov**. P
 | 01729 / b198 | 19. 5. 1827 | Anna | 60 | Johann Ziegler | Ursula ... [~] | materin priimek |
 | 01729 / b206 | 11. 9. 1828 | Mathe | 8 | Mathe Jakovčič | Dora ... [~] | materin priimek |
 | 01729 / b207 | 7. 12. 1828 | Maria | 51 | Joannes ... [~] | Johanna Šunič | očetov priimek |
-| 01730 / b002 | 23. 1. 1829 | Peter | 31 | Peter Krišan | Anna [~] | materin priimek |
-| 01730 / b002 | 26. 1. 1829 | Mathe | 24 | Mathe Brinz | Mare Deklič [~] | materin priimek |
-| 01730 / b002 | 11. 2. 1829 | Georgius | 2 | Pere [~] | Catharina Rosmann [~] | očetov priimek, materin priimek |
-| 01730 / b003 | 2. 4. 1829 | Mathe | 67 | Jure Pošek [~] | Dora Brinc | očetov priimek |
-| 01730 / b004 | 28. 4. 1829 | Mare | 13 | Mathe Jakoščič [~] | Bara Šimic | očetov priimek |
 | 01730 / b005 | 17. 6. 1829 | (brez imena — mrtvorojen [~]) | 22 | — | — | očetov priimek, materin priimek |
-| 01730 / b007 | 20. 9. 1829 | Mathe | 67 | Jure Krišan | Margaretha Jaklič [~] | materin priimek |
-| 01730 / b008 | 4. 10. 1829 | Miko | 10 | Michael Kurre | Catharina Pidirz [~] | materin priimek |
 | 01730 / b009 | 20. 10. 1829 | Georgius | 57 | Joseph Šelko [~] | Maria Jurajščič [~] | očetov priimek, materin priimek |
 | 01730 / b009 | 12. 11. 1829 | Joannes | 29 | Laurentius Millek | Anna Urbaš [~] | materin priimek |
 | 01730 / b012 | 27./28. 2. 1830 | Mathias | 31 | Nicolaus Pošek | Catharina Hotuj [~] | materin priimek |

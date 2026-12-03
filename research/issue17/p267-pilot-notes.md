@@ -1580,3 +1580,8 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 - Preverjene slike 1827–1828 (del 35, zadnji del knjige 01729); popravki v p268 in izpeljanih datotekah. S tem je preverba negotovih branj knjige 01729 (b003–b208) zaključena.
 - Popravki: b201 mati Bara-e (h. 31) Catharina Kotojc, mati Ana-e (h. 60) Maria Jurajevčič potrjena, oče Agnes (h. 59) Mathias Handler (prej »Standler«); b203 oče Maria-e (h. 6) Joannes Janovčič potrjen; b206 mati Catharina-e (h. 60) Maria Jaklevič; b208 oče Ana-e (h. 5) Ivan Strucelj (»Strutzel«).
 - Negotovo ostaja: priimek matere in botre pri Mathe-ju (b206, h. 8; videti »Klajde«), boter Ana-e (b208) in družina pri Maria-i (b207, h. 51).
+
+## Nadaljevanje 271: Preverba negotovih branj 01730, slike b002–b008 (P615)
+
+- Začetek preverbe knjige 01730 (1829); povečani izrezi v `/tmp/crops30/`. Popravki v p268 in izpeljanih datotekah.
+- Popravki: b002 mati Peter-a (h. 31) Anna Adlešič, botra Michael Šimic in Maria Filak; mati Mathe-ja (h. 24) Maria Dehlič (prej »Deklič«), boter Georgius Krišan; oče Georgius-a (h. 2) Jure Cvitkovič (prej »Pere«), boter Andreas Pidirz; b003 oče Mathe-ja (h. 67) Jure Pošek potrjen, botra Anna Malešič; b004 oče Mare (h. 13) Mathe Jakoščič potrjen; b007 mati Mathe-ja (h. 67) Margaretha Jaklič potrjena, boter Joseph Šelko (prej »Miklo«); b008 mati Miko-ja (h. 10) Catharina Pidirz potrjena, boter Ivan Malešič (prej Georg); botra Mathe-ja (h. 33) Peter Ulich in Maria Rus; botra Joannes-a (h. 71) Barbara Kruzel.
