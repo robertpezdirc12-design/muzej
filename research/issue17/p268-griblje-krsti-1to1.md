@@ -2164,3 +2164,21 @@ Opomba: branje je pogosto negotovo [~].
 | b044 | 18. 11. 1802 | Joannes | Griblje 24 | Joannes Urh | Maria ... [~] | Joannes ... [~], Ana Filak |
 
 **Opažanja dela 11 (01729):** 8 vpisov; v tej knjigi skupaj 97, v vseh knjigah 1167.
+
+## Knjiga 01729, del 12: slike b045–b048 (november 1802–julij 1803)
+
+Opomba: na b047 in b048 ni gribljskih vpisov. Branje je pogosto negotovo [~].
+
+| Slika | Datum | Otrok | Hiša | Oče | Mati | Botra / boter |
+|---|---|---|---|---|---|---|
+| b045 | 28. 11. 1802 | Maria | Griblje 28 | Joannes Pezdirc [~] (»Pfsdiertz«) | Maria Požek | Joannes Pederz, Anna ... [~] |
+| b045 | 1. 1. 1803 | Ana (dvojčica) | Griblje 12 | Nicolaus Požek | Catharina Klobučar | Stanislaus Milek, Ana Zorilleg [~] |
+| b045 | 1. 1. 1803 | Maria (dvojčica) | Griblje 12 | Nicolaus Požek | Catharina Klobučar | Stanislaus Milek, Ana Zorilleg [~] |
+| b045 | 11. 1. 1803 | Dorothea | Griblje 8 | Nicolaus Feljak | Ana Kambič | Joannes Urh, Joana ... [~] |
+| b045 | 14. 1. 1803 | Mathias | Griblje 40 | Marcus Lakinič [~] | Barbara Horvath | Georgius Šimec, Dorothea ... [~] |
+| b045 | 21. 1. 1803 | Maria | Griblje 4 | Mathias Jakovčič | Dorothea Dukovec | Joannes Filak, Ana Jakovčič |
+| b046 | 18. 2. 1803 | Mathias | Griblje 13 | Stanislaus Millek | Maria Jakovčič | Michael Jakovčič, Maria Požek |
+| b046 | 18. 2. 1803 | Mathias | Griblje 15 | Michael Brinc | Anna Juraj... [~] | Nicolaus Brinc, Barbara Pezdirc [~] (»Pfsdiertz«) |
+| b046 | 20. 2. 1803 | Joannes | Griblje 1 | Nicolaus Šunič [~] | Maria Hervath | Michael Jakovčič, Anna ... [~] |
+
+**Opažanja dela 12 (01729):** 9 vpisov (od tega dvojčici h.12); v tej knjigi skupaj 106, v vseh knjigah 1176. Oblika »Pfsdiertz« je verjetno zapis za Pezdirc.
