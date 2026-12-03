@@ -1046,3 +1046,16 @@ Slika b001 je platnica, b002 naslovni list (»Podzemelj R 1848–1870«). Nova k
 | b118 | 7. 1. 1864 | Mathias | Griblje 23 | Mathias Brinc | Maria Milch | Mathias Stabler, Maria Peček |
 
 **Opažanja dela 29 (01731):** 11 vpisov; v tej knjigi skupaj 308, v obeh knjigah 660. Hiša 14: Michael Pezdirec × Anna Brinc (Anna 1860, Michael 1863); hiša 67 zdaj z obliko Perdirec.
+
+## Knjiga 01731, del 30: slike b119–b122 (januar 1864 – junij 1864)
+
+| Slika | Datum | Otrok | Hiša | Oče | Mati | Botra / boter |
+|---|---|---|---|---|---|---|
+| b119 | 16. 2. 1864 | Johann | Griblje 64 | Mathias [~] | **Anna Pezdirec** | **Michael Pezdirec**, Maria Peček |
+| b119 | 20. 2. 1864 | Katharina | Griblje 68 | Johann [~] | Maria Peček | Nikolaus Muc, Maria Peček |
+| b119 | 24. 2. 1864 | N. (mrtvorojen) | Griblje 63 | Johann [~] | Maria Simić | — |
+| b119 | 26. 2. 1864 | Peter | Griblje 36 | Markus Krizan | Anna [~] | Peter [~], Margaretha Klobučar |
+| b119 | 26. 2. 1864 | Barbara | Griblje 50 | **Markus Pezdirec** | Margaretha Klepec | **Jure Pezdirec**, Maria [~] |
+| b121 | 23. 4. 1864 | Georg | Griblje 13 | Mathias Jakoščič | **Maria Pezdirec** | **Michael Pezdirec**, Maria Peček |
+
+**Opažanja dela 30 (01731):** 6 vpisov; v tej knjigi skupaj 314, v obeh knjigah 666. Sliki b120 in b122 brez gribljskih vpisov. Hiša 50: Markus Pezdirec × Margaretha Klepec (Markus 1861, Barbara 1864); hiša 13: Mathias Jakoščič × Maria Pezdirec (Michael 1862, Georg 1864).
