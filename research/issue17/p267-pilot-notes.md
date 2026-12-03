@@ -1092,3 +1092,7 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 ## Nadaljevanje 162: Krsti 04104 del 3 (b013–b016) — P506
 
 - 5 vpisov (nov 1871–mar 1872); knjiga 04104: 19, skupaj **796**.
+
+## Nadaljevanje 163: Krsti 04104 del 4 (b017–b020) — P507
+
+- 7 vpisov (mar–jul 1872); knjiga 04104: 26, skupaj **803**.

@@ -1322,3 +1322,17 @@ Slika b001 je platnica, b002 naslovni list (»Podzemelj R 1848–1870«). Nova k
 | b016 | 11. 3. 1872 | Maria | Griblje 3 | Peter Križan | Dora Križan | Jure Šimić [~], Maria [~] |
 
 **Opažanja dela 3 (04104):** 5 vpisov; v tej knjigi skupaj 19, v vseh knjigah 796. Mathias Pezdirec × Dora Jakoščič (h.70): tretji otrok (1867, 1869, 1872).
+
+## Knjiga 04104, del 4: slike b017–b020 (marec–julij 1872)
+
+| Slika | Datum | Otrok | Hiša | Oče | Mati | Botra / boter |
+|---|---|---|---|---|---|---|
+| b017 | 27./28. 3. 1872 | Margareth | Griblje 44 | Mathias Štrucelj | Agnes Klobučar | Marko Štraus, Maria Klobučar |
+| b017 | 17. 4. 1872 | Georg | Griblje 9 | Johan Jakoščič [~] | Maria Jakoščič | Johan Dragoš, Anna Želko |
+| b017 | 2. 5. 1872 | Anna († 16. 3. 1935) | Griblje 38 | Georg Šimić [~] | Anna Križan | Andreas Totter, Anna Dragoš |
+| b018 | 29. 5. 1872 | Barbara | Griblje 24 | Peter Brinc | Anna Štrans | Marcus Peček, Maria Štrucelj |
+| b019 | 11. 7. 1872 | Johann | Griblje 52 | Johann Pezdirec | Maria Novak | Marko Klobučar, Maria Križan |
+| b020 | 14. 7. 1872 | Mathias | Griblje 33 | Mathias Pehlič [~] | Maria Husić | Anton Brodarič, Maria [~] |
+| b020 | 23. 7. 1872 | Maria | Griblje 64 | Mathias Verbiščar [~] | Anna Pezdirec | Michael Pezdirec, Maria Jakoščič |
+
+**Opažanja dela 4 (04104):** 7 vpisov; v tej knjigi skupaj 26, v vseh knjigah 803.
