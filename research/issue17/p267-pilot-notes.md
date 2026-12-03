@@ -807,3 +807,7 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 ## Nadaljevanje 93: Krsti 01730, del 4 (b013–b016) — P436
 
 - 20 vpisov (maj 1830–apr 1831); skupaj 40. Pesdirz/Pidirz kot oce (h. 40), materi (h. 68, h. 28) in botri — samo prepis.
+
+## Nadaljevanje 94: Krsti 01730, del 5 (b017–b020) — P437
+
+- 8 vpisov (jun 1831–jan 1832); skupaj 48. Nadaljevanje: b021 naprej.

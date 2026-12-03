@@ -73,3 +73,18 @@ b001 = platnica (»Liber Baptismalis … 1829–1847«). b002 = str. 1 (januar�
 | b016 | 24. 4. 1831 | Georgius | Griblje 18 | Peter Šimic | Maria Sterbenc [~] | **Mathias Pidirz** (boter), Barbara Jakoščič |
 
 **Opažanja dela 4:** zapisi Pesdirz/Pidirz so zdaj pogosti kot starši (oče h. 40, materi h. 68 in h. 28) in botri — samo prepis. Skupaj krstni prepis: 40 vpisov (1829–1831).
+
+## Knjiga 01730, del 5: slike b017–b020 (junij 1831 – januar 1832)
+
+| Slika | Datum | Otrok | Hiša | Oče | Mati | Botra / boter |
+|---|---|---|---|---|---|---|
+| b017 | 10. 6. 1831 | Johann Baptist | Griblje 54 | Nicolaus Lopan [~] | Maria Brinc | **Johann Pidirz** [~], **Maria Pidirz** [~] |
+| b017 | 6. 8. 1831 | Michael | Griblje 51 | Peter Vuk [~] | **Dorothea Pidirz** | Mathias Filak [~], Maria [~] |
+| b019 | 17. 10. 1831 | Catharina | Griblje 5 | Josue Munzal [~] | Anna Jakoščič [~] | Mathe Filak, Anna Klobučar |
+| b019 | 29. 10. 1831 | Marcus | Griblje 24 | Mathias Mala [~] | Catharina Muc | **Mathias Pidirz** (boter), Catharina [~] |
+| b020 | 4. 11. 1831 | Catharina | Griblje 19 | Mathias Šimic | Anna [~] | Mathias Jakoščič, Maria Milak [~] |
+| b020 | 13. 11. 1831 | Johann | Griblje 67 | Georg Pošek | Dorothea Brinc | **Maria Pidirz** (botra), Anna [~] |
+| b020 | 7. 1. 1832 | (mrtvorojen) | Griblje 28 | Georg Brinc | **Maria Pesdirz** | — |
+| b020 | 31. 1. 1832 | Anna | Griblje 34 | Michael Husič [~] | Catharina Krišan | **Johann Pidirz** (boter), Maria Deklič |
+
+**Opažanja dela 5:** na b018 ni gribljskih vpisov. Skupaj krstni prepis: 48 vpisov (1829–1832).
