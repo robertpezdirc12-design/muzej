@@ -41,8 +41,8 @@ Izpeljano programsko iz imenskega prepisa `p268-griblje-krsti-1to1.md` (skripta 
 | Urh | 13 |
 | Kure | 13 |
 | Krišan | 13 |
+| Husič | 12 |
 | Šunič | 11 |
-| Pošek | 11 |
 
 ### Knjiga 01729 (1797–1828) — očetje
 
@@ -79,8 +79,8 @@ Izpeljano programsko iz imenskega prepisa `p268-griblje-krsti-1to1.md` (skripta 
 | Milch | 12 |
 | Pošek | 11 |
 | Pesdirz | 11 |
+| Husič | 10 |
 | Strauss | 9 |
-| Husič | 9 |
 | Deklič | 8 |
 | Vuk | 7 |
 

@@ -643,7 +643,7 @@ Skupaj 1586 vpisov; 81 različnih hišnih številk (1–88, ne vse so zasedene);
 | 1. 12. 1811 | Joannes | ... Križan | Anna Križan | 01729 / b108 |
 | 8. 7. 1821 | Joannes | Nicolaus Pošeg | Catharina Šimec | 01729 / b164 |
 | 17. 10. 1824 | Maria | Nicolaus Pošeg | Catharina Šimec | 01729 / b182 |
-| 31. 10. 1843 | Anna | Johann Pošek | Anna Šimonig [~] | 01730 / b099 |
+| 31. 10. 1843 | Anna | Johann Pošek | Anna Šunič | 01730 / b099 |
 | 9. 5. 1848 | Johann | Mathias [~] | Maria Jakoščič | 01731 / b004 |
 | 28. 5. 1848 | Maria | Johann [~] | Barbara [~] | 01731 / b005 |
 | 18. 6. 1849 | Anna | Johann [~] | Anna Paul | 01731 / b011 |
@@ -1184,7 +1184,7 @@ Skupaj 1586 vpisov; 81 različnih hišnih številk (1–88, ne vse so zasedene);
 | 25. 3. 1821 | Marcus | Marcus Šimec | Anna Filak | 01729 / b162 |
 | 22. 12. 1839 | Johann | Peter Šimic | Anna Jakoščič | 01730 / b069 |
 | 4. 3. 1842 | Peter | Peter Šimic | Anna Jakoščič | 01730 / b087 |
-| 27. 9. 1843 | Michael | Peter Šimic | Anna Milch [~] | 01730 / b099 |
+| 27. 9. 1843 | Michael | Peter Šimic | Anna Milch | 01730 / b099 |
 | 3. 4. 1848 | Georg | Anton Šimic | Anna Milch | 01731 / b004 |
 | 20. 11. 1849 | Maria | Anton Šimic | Anna Milch | 01731 / b016 |
 | 24. 8. 1850 | Maria | Joseph [~] | Maria Krischan | 01731 / b024 |
@@ -1233,7 +1233,7 @@ Skupaj 1586 vpisov; 81 različnih hišnih številk (1–88, ne vse so zasedene);
 | 8. 10. 1837 | Nicolaus | **Georg Pedirz** | Anna Brinc | 01730 / b053 |
 | 22. 4. 1841 | Anna | **Georg Pedirz** | Anna Brinc | 01730 / b080 |
 | 28. 4. 1842 | Maria | Marcus Husič | Katharina Brinc | 01730 / b089 |
-| 4. 1. 1844 | Maria | Marcus Hušek [~] | Maria Strubler [~] | 01730 / b100 |
+| 4. 1. 1844 | Maria | Marcus Husič | Maria Stubler | 01730 / b100 |
 | 30. 1. 1844 | Georg | **Georg Pedirz** | Anna Brinc | 01730 / b101 |
 | 15. 2. 1847 | Markus | Martin Husič | Maria [~] | 01730 / b132 |
 | 24. 5. 1850 | Johann | **Georg Pedirz** | Anna [~] | 01731 / b020 |

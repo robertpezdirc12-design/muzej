@@ -7,11 +7,11 @@ Pregled je izpeljan iz registra `p269-griblje-krsti-register.csv` (prepis p268, 
 | Knjiga | Vpisov | Vpisov z vsaj enim [~] | [~] pri očetu | [~] pri materi | [~] pri botrih | [~] pri otroku/datumu |
 |---|---:|---:|---:|---:|---:|---:|
 | 01729 | 516 | 115 | 26 | 43 | 86 | 8 |
-| 01730 | 352 | 101 | 45 | 59 | 85 | 5 |
+| 01730 | 352 | 96 | 44 | 56 | 82 | 5 |
 | 01731 | 425 | 336 | 189 | 207 | 256 | 3 |
 | 04104 | 293 | 78 | 34 | 28 | 36 | 0 |
 
-Kontrolni seznam (očetov ali materin priimek negotov/manjka): **492 vpisov**. Pri preverbi ima prednost očetov priimek, ker nosi družinsko pripadnost otroka v poznejših virih.
+Kontrolni seznam (očetov ali materin priimek negotov/manjka): **489 vpisov**. Pri preverbi ima prednost očetov priimek, ker nosi družinsko pripadnost otroka v poznejših virih.
 
 ## Kontrolni seznam
 
@@ -100,9 +100,6 @@ Kontrolni seznam (očetov ali materin priimek negotov/manjka): **492 vpisov**. P
 | 01730 / b079 | 7. 4. 1841 | Maria | 27 | Johann Malešič | Anna Štefan [~] | materin priimek |
 | 01730 / b087 | 23. 1. 1842 | Michael (nezakonski) | 60 | (oče ni vpisan) | Katharina Kralj | očetov priimek |
 | 01730 / b088 | 7./8. 4. 1842 | Anna | 17 | Johann Kralj | Margaretha [~] | materin priimek |
-| 01730 / b099 | 27. 9. 1843 | Michael | 39 | Peter Šimic | Anna Milch [~] | materin priimek |
-| 01730 / b099 | 31. 10. 1843 | Anna | 21 | Johann Pošek | Anna Šimonig [~] | materin priimek |
-| 01730 / b100 | 4. 1. 1844 | Maria | 41 | Marcus Hušek [~] | Maria Strubler [~] | očetov priimek, materin priimek |
 | 01730 / b102 | 15. 3. 1844 | Maria | 67 | [~] Prajs [~] | Barbara Batinick [~] | očetov priimek, materin priimek |
 | 01730 / b103 | 2. 5. 1844 | Maria (nezakonska) | 60 | (oče ni vpisan) | Katharina [~] | očetov priimek, materin priimek |
 | 01730 / b103 | 28. 5. 1844 | Johann | 17 | Johann Kralj | Margaretha [~] | materin priimek |
