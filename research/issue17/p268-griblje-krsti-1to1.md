@@ -2020,3 +2020,18 @@ Opomba: branje stare kurzive je pogosto negotovo [~].
 | b012 | 30. 3. 1798 | Catharina | Griblje 19 | Paulus Mal... [~] | Catharina Križan | Marcus Poderz, Catharina Križan |
 
 **Opažanja dela 3 (01729):** 9 vpisov; v tej knjigi skupaj 25, v vseh knjigah 1095.
+
+## Knjiga 01729, del 4: slike b013–b016 (april–avgust 1798)
+
+Opomba: branje stare kurzive je pogosto negotovo [~].
+
+| Slika | Datum | Otrok | Hiša | Oče | Mati | Botra / boter |
+|---|---|---|---|---|---|---|
+| b013 | 24. 4. 1798 | Petrus | Griblje 23 | Joannes ... [~] | Catharina, roj. Mu... [~] | Nicolaus Brinc, Margaretha ... [~] |
+| b014 | 31. 5. 1798 | Petrus | Griblje 30 | Michael Jas... [~] | Anna, roj. Horvat... [~] | Joannes ... [~], Anna ... [~] |
+| b014 | 17. 7. 1798 | Mathias | Griblje 18 | Nicolaus Brinc | Dorothea Klepec | Michael ... [~], Catharina ... [~] |
+| b014 | 17. 7. 1798 | Peter | Griblje 38 | Jure Pederz | Ana Šimec | Mathias Filak, Catharina ... [~] |
+| b015 | 29. 7. 1798 | Anna | Griblje 5 | Michael Jong... [~] | Barbara, roj. Brinc | Mathias ... [~], Barbara ... [~] |
+| b016 | 28. 8. 1798 | Mathias | Griblje 1 | Ivan Hlebec | Catharina Križan | Jure Šimec, ... Kralj... [~] |
+
+**Opažanja dela 4 (01729):** 6 vpisov; v tej knjigi skupaj 31, v vseh knjigah 1101.
