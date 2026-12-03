@@ -6,12 +6,12 @@ Pregled je izpeljan iz registra `p269-griblje-krsti-register.csv` (prepis p268, 
 
 | Knjiga | Vpisov | Vpisov z vsaj enim [~] | [~] pri očetu | [~] pri materi | [~] pri botrih | [~] pri otroku/datumu |
 |---|---:|---:|---:|---:|---:|---:|
-| 01729 | 516 | 242 | 72 | 120 | 142 | 9 |
+| 01729 | 516 | 234 | 66 | 112 | 134 | 9 |
 | 01730 | 352 | 219 | 92 | 110 | 156 | 5 |
 | 01731 | 425 | 336 | 189 | 207 | 256 | 3 |
 | 04104 | 293 | 78 | 34 | 28 | 36 | 0 |
 
-Kontrolni seznam (očetov ali materin priimek negotov/manjka): **680 vpisov**. Pri preverbi ima prednost očetov priimek, ker nosi družinsko pripadnost otroka v poznejših virih.
+Kontrolni seznam (očetov ali materin priimek negotov/manjka): **670 vpisov**. Pri preverbi ima prednost očetov priimek, ker nosi družinsko pripadnost otroka v poznejših virih.
 
 ## Kontrolni seznam
 
@@ -64,18 +64,9 @@ Kontrolni seznam (očetov ali materin priimek negotov/manjka): **680 vpisov**. P
 | 01729 / b077 | 17. 10. 1807 | Dorothea | 33 | ... Križan [~] | Catharina Mihelič | očetov priimek |
 | 01729 / b077 | 29. 10. 1807 | Mathaeus | 37 | ... Pederz | Maria Perley [~] | očetov priimek, materin priimek |
 | 01729 / b084 | 20. 8. 1808 | Michael | 1 | Nicolaus Sunich | Maria Jameinich [~] | materin priimek |
-| 01729 / b085 | 11. 10. 1808 | Franciscus | 24 | Mathaeus Pez... [~] | Maria Mas... [~] | očetov priimek, materin priimek |
-| 01729 / b085 | 15. 10. 1808 | Nicolaus | 44 | Matheus Filak | Anna Panc [~] | materin priimek |
 | 01729 / b086 | 17. 10. 1808 | Mathias | 14 | ... Šimec [~] | Anna Pezdirc | očetov priimek |
-| 01729 / b086 | 29. 11. 1808 | Joannes | 37 | ... Pezdirc | Maria Požek | očetov priimek |
-| 01729 / b087 | 22. 11. 1808 | Nicolaus | 40 | Petrus ... [~] | Anna ... [~] | očetov priimek, materin priimek |
-| 01729 / b088 | 25. 1. 1809 | Mathias | 46 | Marcus ... [~] | Barbara ... [~] | očetov priimek, materin priimek |
-| 01729 / b088 | 28. 1. 1809 | Mathias | 44 | Michael Šimec [~] | Dorothea ... [~] | očetov priimek, materin priimek |
-| 01729 / b088 | februar 1809 | Anna | 18 | Daniel Millek [~] | Maria Jakovčič | očetov priimek |
-| 01729 / b089 | 22. 2. 1809 | Georgius | 10 | Marcus Pezdirc | Dorothea Tscherni... [~] | materin priimek |
-| 01729 / b089 | 1. 4. 1809 | Johann | 48 | Joannes Straus [~] | Maria Pezdirc | očetov priimek |
-| 01729 / b089 | 25. 4. 1809 | Anna | 40 | Marcus Filak [~] | Dora Križan | očetov priimek |
-| 01729 / b090 | 17. 5. 1809 | Catharina | 4 | Joannes ... [~] | Anna ... [~] | očetov priimek, materin priimek |
+| 01729 / b087 | 22. 11. 1808 | Nicolaus | 40 | Petrus Seselirz [~] | Anna Staresinič | očetov priimek |
+| 01729 / b089 | 25. 4. 1809 | Anna | 40 | Marcus Felesk [~] | Dora Križan | očetov priimek |
 | 01729 / b093 | 13. 10. 1809 | Anna | 54 | Nicolaus Malešič | Maria ... [~] | materin priimek |
 | 01729 / b093 | 8. 11. 1809 | Peter | 3 | Matheus Križan | Maria ... [~] | materin priimek |
 | 01729 / b095 | 21. 2. 1810 | Mathias | 6 | Matheus ... [~] | Dora Dragoš | očetov priimek |
@@ -107,7 +98,6 @@ Kontrolni seznam (očetov ali materin priimek negotov/manjka): **680 vpisov**. P
 | 01729 / b106 | 16. 9. 1811 | Catharina | 15 | Josephus ... [~] | Maria ... [~] | očetov priimek, materin priimek |
 | 01729 / b106 | 19. 9. 1811 | Michael | 36 | Marcus ... [~] | Dora Horvat | očetov priimek |
 | 01729 / b106 | 27. 10. 1811 | Maria | 34 | Marcus Šimec | Anna ... [~] | materin priimek |
-| 01729 / b107 | 24. 11. 1811 | Joannes | 39 | Marcus Pezdirc | Dorothea Tscherni... [~] | materin priimek |
 | 01729 / b107 | 24. 11. 1811 | Nicolaus | 49 | Matheus Križan | Dora ... [~] | materin priimek |
 | 01729 / b108 | 1. 12. 1811 | Joannes | 21 | ... Križan | Anna Križan | očetov priimek |
 | 01729 / b108 | 28. 12. 1811 | Anna | 6 | ... Jakovčič | Dora Dragoš | očetov priimek |

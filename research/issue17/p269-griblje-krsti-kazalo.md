@@ -8,11 +8,11 @@ Izpeljano programsko iz imenskega prepisa `p268-griblje-krsti-1to1.md` (skripta 
 
 | Knjiga | Obdobje | Vpisov | Vpisov brez berljivega očetovega priimka | Različnih hišnih številk |
 |---|---|---:|---:|---:|
-| 01729 | 1797–1828 | 516 | 44 | 70 |
+| 01729 | 1797–1828 | 516 | 40 | 70 |
 | 01730 | 1829–1847 | 352 | 51 | 71 |
 | 01731 | 1848–1870 | 425 | 183 | 75 |
 | 04104 | 1871–1885 | 293 | 15 | 74 |
-| **Skupaj** | **1797–1885** | **1586** | **293** | — |
+| **Skupaj** | **1797–1885** | **1586** | **289** | — |
 
 ## Najpogostejši priimki očetov (v vseh knjigah, oblike ločeno)
 
@@ -22,8 +22,8 @@ Izpeljano programsko iz imenskega prepisa `p268-griblje-krsti-1to1.md` (skripta 
 | Jakoščič | 74 |
 | Križan | 67 |
 | Klobučar | 58 |
-| Filak | 56 |
-| Šimec | 54 |
+| Filak | 55 |
+| Šimec | 53 |
 | Pezdirec | 52 |
 | Pedirz | 47 |
 | Jakovčič | 23 |
@@ -49,10 +49,10 @@ Izpeljano programsko iz imenskega prepisa `p268-griblje-krsti-1to1.md` (skripta 
 | Priimek (kot zapisan) | Vpisov |
 |---|---:|
 | Križan | 51 |
-| Šimec | 43 |
 | Brinc | 43 |
-| Filak | 23 |
+| Šimec | 42 |
 | Jakovčič | 23 |
+| Filak | 22 |
 | Millek | 19 |
 | Pezdirc | 19 |
 | Klobučar | 13 |
@@ -130,12 +130,12 @@ Izpeljano programsko iz imenskega prepisa `p268-griblje-krsti-1to1.md` (skripta 
 |---|---:|
 | Jakoščič | 308 |
 | Križan | 263 |
-| Klobučar | 243 |
+| Klobučar | 244 |
 | Pezdirec | 197 |
 | Brinc | 194 |
-| Filak | 178 |
 | Pedirz | 178 |
-| Šimec | 170 |
+| Filak | 177 |
+| Šimec | 169 |
 | Pezdirc | 130 |
 | Dragoš | 118 |
 | Pesdirz | 106 |
@@ -145,7 +145,7 @@ Izpeljano programsko iz imenskega prepisa `p268-griblje-krsti-1to1.md` (skripta 
 | Požek | 76 |
 | Šimic | 75 |
 | Brodarič | 69 |
-| Malešič | 67 |
+| Malešič | 68 |
 | Milek | 63 |
 | Krischan | 63 |
 | Peček | 52 |
@@ -171,21 +171,22 @@ Izpeljano programsko iz imenskega prepisa `p268-griblje-krsti-1to1.md` (skripta 
 | Pesderz | 11 | 0 | 0 | 0 | 11 |
 | Padirec | 0 | 0 | 7 | 1 | 8 |
 | Pederez | 5 | 0 | 0 | 0 | 5 |
+| Besdirz | 5 | 0 | 0 | 0 | 5 |
 | Poderz | 3 | 0 | 0 | 0 | 3 |
 | Paderz | 2 | 0 | 0 | 0 | 2 |
+| Pasdirz | 1 | 1 | 0 | 0 | 2 |
 | Padirz | 0 | 0 | 2 | 0 | 2 |
 | Pedirec | 0 | 0 | 2 | 0 | 2 |
 | Pederer | 1 | 0 | 0 | 0 | 1 |
 | Poderzau | 1 | 0 | 0 | 0 | 1 |
 | Pedersou | 1 | 0 | 0 | 0 | 1 |
 | Pezderka | 1 | 0 | 0 | 0 | 1 |
-| Pasdirz | 0 | 1 | 0 | 0 | 1 |
 | Pedirc | 0 | 1 | 0 | 0 | 1 |
 | Pszdirz | 0 | 1 | 0 | 0 | 1 |
 | Padrica | 0 | 0 | 1 | 0 | 1 |
 | Pedice | 0 | 0 | 1 | 0 | 1 |
 | Perdič | 0 | 0 | 0 | 1 | 1 |
-| **Skupaj** | **293** | **181** | **194** | **127** | **795** |
+| **Skupaj** | **299** | **181** | **194** | **127** | **801** |
 
 ## Opombe
 
