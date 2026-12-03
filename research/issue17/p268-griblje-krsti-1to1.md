@@ -2147,3 +2147,20 @@ Opomba: na b039 ni gribljskih vpisov. Branje je pogosto negotovo [~].
 | b040 | 19. 6. 1802 | Anna | Griblje 33 | Mathias Pehlić | Catharina Mall... [~] | Stanislaus ... [~], Catharina Križan |
 
 **Opažanja dela 10 (01729):** 5 vpisov; v tej knjigi skupaj 89, v vseh knjigah 1159.
+
+## Knjiga 01729, del 11: slike b041–b044 (julij–november 1802)
+
+Opomba: branje je pogosto negotovo [~].
+
+| Slika | Datum | Otrok | Hiša | Oče | Mati | Botra / boter |
+|---|---|---|---|---|---|---|
+| b041 | 4. 8. 1802 | Georgius | Griblje 18 | Nicolaus Brinc | Catharina Križan | Michael ... [~], Catharina Križan |
+| b042 | 24. 9. 1802 | Anna | Griblje 15 | Mathias Brinc | Catharina Požek | Mathias Križan, Ana Križan |
+| b042 | 24. 9. 1802 | Dorothea | Griblje 17 | Mathias Šimec | Catharina Juraje... [~] | Georgius Šimec, Ana Križan |
+| b043 | 28. 9. 1802 | Anna | Griblje 13 | ... Millek [~] | Ana Male... [~] | Michael ... [~], Ana Jakovčič |
+| b043 | 16. 10. 1802 | Joannes | Griblje 24 | Georgius Klobučar | Catharina | Joannes Pederz, Maria Križan |
+| b044 | 25. 10. 1802 | Mathias | Griblje 8 | Nicolaus Jakovčič | Anna Brinc | Joannes Filak, Catharina Šimec |
+| b044 | 9. 11. 1802 | Mathias | Griblje 10 | Petrus Kralj | Helena | Mathias Šimec, Catharina Hebec [~] |
+| b044 | 18. 11. 1802 | Joannes | Griblje 24 | Joannes Urh | Maria ... [~] | Joannes ... [~], Ana Filak |
+
+**Opažanja dela 11 (01729):** 8 vpisov; v tej knjigi skupaj 97, v vseh knjigah 1167.
