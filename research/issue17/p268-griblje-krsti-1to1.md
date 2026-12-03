@@ -2075,3 +2075,20 @@ Opomba: branje stare kurzive je pogosto negotovo [~].
 | b024 | 25. 8. 1799 | Mathias | Griblje 11 | Jure Šimec | Catharina Filak | Mathe Filak, Ana Jako... [~] |
 
 **Opažanja dela 6 (01729):** 12 vpisov; v tej knjigi skupaj 53, v vseh knjigah 1123.
+
+## Knjiga 01729, del 7: slike b025–b028 (september 1799–marec 1800)
+
+Opomba: na b025 ni gribljskih vpisov. Branje je pogosto negotovo [~].
+
+| Slika | Datum | Otrok | Hiša | Oče | Mati | Botra / boter |
+|---|---|---|---|---|---|---|
+| b026 | 27. 11. 1799 | Maria | Griblje 38 | Ivan Cučinič [~] | Ana Zachorič [~] | Jure Gercin [~], Ana ... [~] |
+| b026 | 9. 12. 1799 | Mathias | Griblje 19 | Mathias Grinc | Catharina Pas... [~] | Mathe Križan, Maria ... [~] |
+| b027 | 18. 1. 1800 | Maria | Griblje 13 | Stanislaus Millek | Maria, roj. Jakovčič | Michael Per... [~], Anna Jakovčič |
+| b027 | 16. 2. 1800 | Georgius (dvojček) | Griblje 29 | Joannes Filak | Maria Križan | Nicolaus Jas... [~], Maria ... [~] |
+| b027 | 16. 2. 1800 | Dorothea (dvojčica) | Griblje 29 | Joannes Filak | Maria Križan | Nicolaus Jas... [~], Maria ... [~] |
+| b027 | 20. 2. 1800 | Mathias | Griblje 13 | Mathias Jakovčič | Dorothea Bus... [~] | Nicolaus Bus... [~], Maria Pel... [~] |
+| b028 | 25. 2. 1800 | Georgius | Griblje 3 | Mathe Križan | Catharina Mihelič | Marko Šimec, Anna Feliak [~] |
+| b028 | 10. 3. 1800 | Georgius | Griblje 27 | Georgius Leparec | Catharina Zamar [~] | Joan B... [~], Maria Pederz |
+
+**Opažanja dela 7 (01729):** 8 vpisov (od tega dvojčka h.29); v tej knjigi skupaj 61, v vseh knjigah 1131.
