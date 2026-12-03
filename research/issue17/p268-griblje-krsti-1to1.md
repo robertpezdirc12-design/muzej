@@ -2326,3 +2326,34 @@ Opomba: branje je pogosto negotovo [~]. Sliki b075 in b080 brez jasno berljivih 
 | b079 | 17. 2. 1808 | Dorothea | Griblje 35 | Nicolaus Šimec | Maria Klepec | Stanislaus ... [~], Maria Pez... [~] |
 
 **Opažanja dela 19 (01729):** 15 vpisov; v tej knjigi skupaj 187, v vseh knjigah 1257.
+
+## Knjiga 01729, del 20: slike b081–b088 (marec 1808–februar 1809)
+
+Opomba: branje je pogosto negotovo [~]; od b086 se pisava spremeni in je še težje berljiva.
+
+| Slika | Datum | Otrok | Hiša | Oče | Mati | Botra / boter |
+|---|---|---|---|---|---|---|
+| b081 | 25. 3. 1808 | Anna | Griblje 38 | Marcus Pezdirc | Anna Cetko... [~] | Marcus Ros... [~], ... Pezdirc |
+| b081 | 10. 4. 1808 | Marcus | Griblje 36 | Mathaeus Pezdirc | Dorothea Dragoš | Petrus Dragoš, Anna Pezdirc |
+| b081 | 28. 4. 1808 | Joannes | Griblje 19 | Nicolaus Kambiž | Catharina Požek | Matheus Križan, Maria Rus... [~] |
+| b081 | 3. 5. 1808 | Maria | Griblje 8 | Matheus Jakovčič | Dorothea Dragoš [~] | Joannes Millek, Dorothea Jakovčič |
+| b082 | 23. 5. 1808 | Georgius in Mattheus (dvojčka) | Griblje 26 | Michael Brinc | Anna Jur... [~] | Nicolaus Brinc, Barbara Pezdirc |
+| b082 | 25. 5. 1808 | Matheus | Griblje 23 | Georgius Križan | Anna Križan | Nicolaus Križan, Dorothea Klobučar |
+| b082 | 12. 7. 1808 | Petrus | Griblje 7 | Joannes Urik [~] | Maria Klepec | Joannes ... [~], Maria Filak |
+| b083 | 10. 7. 1808 | Maria | Griblje 13 | Georgius Tomas [~] | Catharina Filak | Nicolaus Jakovčič, Anna Filak |
+| b084 | 20. 8. 1808 | Michael | Griblje 1 | Nicolaus Šimič [~] | Maria Jasnevič [~] | Michael Jakovčič, Maria Filak |
+| b085 | 14. 9. 1808 | Maria | Griblje 5 | Joannes Jakovčič | Anna Kambiž | Michael Jakovčič, Anna Filak |
+| b085 | 11. 10. 1808 | Franciscus | Griblje 24 | Mathaeus Pez... [~] | Maria Mas... [~] | Martinus ... [~], Anna ... [~] |
+| b085 | 15. 10. 1808 | Nicolaus | Griblje 44 | Matheus Filak | Anna Panc [~] | Joannes Pezdirc, Maria ... [~] |
+| b085 | 19. 10. 1808 | Matheus | Griblje 7 | Michael Požek | Maria Pezdirc | Marcus Križan, Anna ... [~] |
+| b086 | 17. 10. 1808 | Mathias | Griblje 14 | ... Šimec [~] | Anna Pezdirc | Joannes ... [~], Catharina Kral |
+| b086 | 29. 11. 1808 | Joannes | Griblje 37 | ... Pezdirc | Maria Požek | Joannes Pezdirc, Maria Pezdirc |
+| b086 | 28. 11. 1808 | Georgius | Griblje 18 | Joannes Millek | Anna Malešič | Michael Jakovčič, Maria Požek |
+| b087 | 22. 11. 1808 | Nicolaus | Griblje 40 | Petrus ... [~] | Anna ... [~] | Nicolaus ... [~], Maria Križan |
+| b088 | 16. 1. 1809 | Anna | Griblje 39 | Martinus Šimec | Anna Filak | Joannes Pedierz, Maria Klebušar |
+| b088 | 21. 1. 1809 | Mathias in Maria (dvojčka) | Griblje 26 | Nicolaus Brinc | Catharina Križan | Nicolaus Križan, Maria Požek |
+| b088 | 25. 1. 1809 | Mathias | Griblje 46 | Marcus ... [~] | Barbara ... [~] | Michael Jakovčič, Anna ... [~] |
+| b088 | 28. 1. 1809 | Mathias | Griblje 44 | Michael Šimec [~] | Dorothea ... [~] | Mathias Pezdirc, Maria Pezdirc |
+| b088 | februar 1809 | Anna | Griblje 18 | Daniel Millek [~] | Maria Jakovčič | Nicolaus Jakovčič, Maria Požek |
+
+**Opažanja dela 20 (01729):** 22 vpisov (dvojčki h.26 1808 in h.26 1809); v tej knjigi skupaj 209, v vseh knjigah 1279.
