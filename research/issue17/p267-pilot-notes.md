@@ -1412,3 +1412,8 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 ## Nadaljevanje 242: Krsti 01729 del 34 (b193–b200) — P586
 
 - 23 vpisov (maj 1826–nov 1827). Knjiga 01729: 495, skupaj **1565**. Ostane b201–b209.
+
+## Nadaljevanje 243: Krsti 01729 del 35 KONEC (b201–b209) — P587
+
+- 21 vpisov (nov 1827–dec 1828); b209 platnica »1797–1828«.
+- **Knjiga 01729 ZAKLJUČENA: 516 vpisov. CELOTNA SERIJA 1797–1885: 1586 vpisov** (01729 516 + 01730 352 + 01731 425 + 04104 293).

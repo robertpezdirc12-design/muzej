@@ -2763,3 +2763,47 @@ Opomba: pisava se spremeni (imena pogosto »Jure, Mihael, Mathe«); berljivost s
 | b200 | 17. 11. 1827 | Jure | Griblje 24 | Michal Brinc | Barbara Štajer | Jure Križan, Catharina Peddirz |
 
 **Opažanja dela 34 (01729):** 23 vpisov; v tej knjigi skupaj 495, v vseh knjigah 1565.
+
+## Knjiga 01729, del 35 (ZADNJI): slike b201–b209 (november 1827–december 1828)
+
+Opomba: knjiga se konča decembra 1828; b208 ima le še 4 vpise (zadnji gribljski 20. 12. 1828), b209 je platnica z oznako »Podzemelj R 1797–1828«.
+
+| Slika | Datum | Otrok | Hiša | Oče | Mati | Botra / boter |
+|---|---|---|---|---|---|---|
+| b201 | 21. 11. 1827 | Bara | Griblje 31 | Miko Pošeg | Catharina Kotojz [~] | Miko Urik, Anna Milek |
+| b201 | 16. 12. 1827 | Anna | Griblje 60 | Josephus Šelko | Maria Jurajevčič [~] | Mathe Peddirz, Maria Peddirz |
+| b201 | 22. 12. 1827 | Maria | Griblje 29 | Mathe Šimec | Anna Jaklevič | Mathe Jakovčič, Dora Urek |
+| b201 | 22. 12. 1827 | Agnes | Griblje 59 | Mathias Standler [~] | Theresia Pesher | Petrus Starešinič, Catharina Staudacher |
+| b202 | 2. 1. 1828 | Mathe in Joan (dvojčka) | Griblje 68 | Nikola Vrek | Maria Peddirz | Nikola Pošek, Dora Peddirz |
+| b202 | 5. 1. 1828 | Anna | Griblje 20 | Marko Peddirz | Anna Pošek | Marko Klobučar, Catharina Milek |
+| b202 | 13. 1. 1828 | Anna | Griblje 18 | Peter Šimec | Maria Sterbenz | Peter Peddirz, Barbara Jakovčič |
+| b203 | 12. 3. 1828 | Maria | Griblje 6 | Joannes Janovčič [~] | Catharina Šimec | Peter Šimec, Dora Janovčič |
+| b203 | 12. 3. 1828 | Joannes | Griblje 30 | Joannes Brinc | Maria Strauss | Miko Kambič, Catharina Križan |
+| b204 | 4. 4. 1828 | Jure | Griblje 26 | Jure Brinc | Maria Pesderz | Mathe Pesdirz, Anna Križan |
+| b204 | 8. 4. 1828 | Marko | Griblje 40 | Mathe Peddirz | Maria Filak | Josephus Šelko, Dora Križan |
+| b204 | 26. 4. 1828 | Ivan | Griblje 10 | Michael Kurre | Barbara Pesderz | Michael Jakovčič, Catharina Malešič |
+| b204 | 30. 4. 1828 | Mathe | Griblje 29 | Mathe Milek | Anna Zajner | Miko Pošek, Dora Pošek |
+| b204 | 13. 5. 1828 | Maria | Griblje 14 | Mathe Stubel | Barbara Adlešič | Marko Peddirz, Dora Pesdirz |
+| b205 | 30. 7. 1828 | Mathias | Griblje 51 | Peter Urik | Dora Peddirz | Mathe Filak, Maria Krišan |
+| b206 | 11. 8. 1828 | Catharina | Griblje 60 | Jure Šelko | Maria ... [~] | Anton Malešič, Catharina Peddirz |
+| b206 | 11. 9. 1828 | Mathe | Griblje 8 | Mathe Jakovčič | Dora ... [~] | Ivan Jakovčič, Anna ... [~] |
+| b207 | 15. 10. 1828 | Ivan | Griblje 42 | Mathe Pesdirz | Maria Jaklevič | Marko Pesdirz, Maria Brinc |
+| b207 | 19. 10. 1828 | Nikola | Griblje 11 | Miko Peddirz | Catharina Jakovčič | Peter Peddirz, Anna Šimec |
+| b207 | 7. 12. 1828 | Maria | Griblje 51 | Joannes ... [~] | Johanna Šunič | Johanna ... [~], Aloysia Richter |
+| b208 | 20. 12. 1828 | Anna | Griblje 5 | Ivan ... [~] | Anna Jakovčič | Ivan ... [~], Anna Filak |
+
+**Opažanja dela 35 (01729):** 21 vpisov (dvojčka h.68 2. 1. 1828 v enem vpisu); **knjiga 01729 ZAKLJUČENA: 516 vpisov (1797–1828)**.
+
+---
+
+## ZAKLJUČEK CELOTNE KRSTNE SERIJE PODZEMELJ (Griblje)
+
+| Knjiga | Obdobje | Vpisov |
+|---|---|---|
+| 01729 | 1797–1828 | 516 |
+| 01730 | 1829–1847 | 352 |
+| 01731 | 1848–1870 | 425 |
+| 04104 | 1871–1885 | 293 |
+| **SKUPAJ** | **1797–1885** | **1586** |
+
+Prepis je zgolj imenski prepis videnega; `[~]` označuje negotovo branje. Brez sklepov o istovetnosti oseb med različnimi zapisi priimka (Pederz/Pesdirz/Pezdirz/Pezdirec idr.).
