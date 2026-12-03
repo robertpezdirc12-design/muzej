@@ -886,3 +886,8 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 ## Nadaljevanje 112: Krsti 01730, del 23 (b137–b140) — P455
 
 - 8 vpisov (avg–nov 1847); skupaj **347**. Ostane še b141–b143 (konec knjige 01730).
+
+## Nadaljevanje 113: Krsti 01730 KONČANA (b141–b143) — P456
+
+- 5 vpisov (nov–dec 1847); skupaj **352 vpisov (1829–1847), knjiga 01730 kompletna**.
+- Naslednji korak: knjiga 01731 (1848–1870, 186 slik že prenesenih), vzporedno prenos 04104 145–200 in 01729 1–189.
