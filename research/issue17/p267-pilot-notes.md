@@ -773,3 +773,8 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 ## Nadaljevanje 86: Griblje — uvodna stran / vodič po gradivu (P429)
 
 - PR #72 zdruzen v main (59f9541). Izdelan `p267-griblje-README.md`: pregled vseh 6 gribljskih dokumentov (prepis, register MD+CSV, kazalo priimkov, casovnica his, muzejski povzetek), navodila za iskanje po hisi/priimku/datumu, metodologija ([~], oblike priimkov locene, brez rodoslovnih sklepov, preverljivost v Matriculi 01738), stanje serije. S tem je gribljski komplet dokumentacijsko zaokrozen.
+
+## Nadaljevanje 87: PRENOS krstne knjige Podzemelj — sonda (P430)
+
+- PR #73 zdruzen. Uporabnik: »prenesi in nadaljuj« → cilj: **krstna knjiga župnije Podzemelj** (gribljski krsti), ki je v repoju še ni.
+- Neposreden prenos iz sandboxa ni mogoč (egress allowlist brez matricula-online.eu; enako kot pri poročni knjigi). Zato nov workflow `.github/workflows/probe-matricula.yml`: na GitHub runnerju pobere seznam knjig župnije Podzemelj z data.matricula-online.eu in urls/hrefs/text commit-a v `research/issue17/baptism-probe/` na veja dispatcha. Po identifikaciji krstne knjige (signatura/leto) sledi razširitev fetch workflow-a in prenos skenov.

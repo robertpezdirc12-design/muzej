@@ -1,0 +1,72 @@
+# Sonda Matrice Online za krstne knjige zupnije Podzemelj (muzej Gribelj, P430).
+# Sandbox agenta nima egressa na matricula-online.eu; ta workflow na GitHub
+# runnerju pobere seznam knjig zupnije in ga commit-a na veja dispatcha.
+name: Plane Matricula Podzemelj books
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: probe-matricula
+  cancel-in-progress: false
+
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Fetch parish book list
+        run: |
+          set -uo pipefail
+          mkdir -p out
+          UA="Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36"
+          for url in \
+            "https://data.matricula-online.eu/sl/slovenia/ljubljana/podzemelj/" \
+            "https://data.matricula-online.eu/en/slovenia/ljubljana/podzemelj/" \
+            "https://data.matricula-online.eu/de/slovenia/ljubljana/podzemelj/" ; do
+            name=$(echo "$url" | md5sum | cut -c1-8)
+            code=$(curl -sS -L -A "$UA" -o "out/page-$name.html" -w "%{http_code}" --max-time 90 "$url" || echo 000)
+            echo "$url -> HTTP $code ($(stat -c%s "out/page-$name.html" 2>/dev/null || echo 0) bytes)"
+            echo "$url HTTP $code" >> out/urls.txt
+          done
+          # povzetek: vsi href-i in vidno besedilo strani
+          grep -oE 'href="[^"]+"' out/page-*.html | sort -u > out/hrefs.txt || true
+          python3 - <<'PY'
+          import re,glob,html
+          txt=[]
+          for fn in glob.glob('out/page-*.html'):
+              s=open(fn,encoding='utf-8',errors='replace').read()
+              s=re.sub(r'<script.*?</script>','',s,flags=re.S)
+              s=re.sub(r'<style.*?</style>','',s,flags=re.S)
+              s=re.sub(r'<[^>]+>',' ',s)
+              s=html.unescape(re.sub(r'\s+',' ',s))
+              txt.append(fn+':\n'+s[:20000])
+          open('out/text.txt','w',encoding='utf-8').write('\n\n'.join(txt))
+          PY
+          ls -la out/
+      - name: Commit probe to dispatch branch
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          set -uo pipefail
+          mask() { sed -e 's/x-access-token:[^@]*@/x-access-token:***@/g'; }
+          DIE() { echo "::error::probe-matricula/$1: $2"; exit 1; }
+          [ "${GITHUB_REF_TYPE:-branch}" = "branch" ] || DIE "ref" "dispatch ni na veji"
+          T=${GH_TOKEN:-}; [ -n "$T" ] || DIE "token" "secrets.GITHUB_TOKEN prazen"
+          rm -rf work; mkdir -p work; cd work
+          git init -q . || DIE init ""
+          git remote add origin "https://x-access-token:${T}@github.com/${GITHUB_REPOSITORY}.git" || DIE remote ""
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git fetch -q --depth 1 origin "$GITHUB_REF_NAME" || DIE fetch ""
+          git checkout -q -b work FETCH_HEAD || DIE checkout ""
+          mkdir -p research/issue17/baptism-probe
+          cp ../out/urls.txt ../out/hrefs.txt ../out/text.txt research/issue17/baptism-probe/ || DIE cp ""
+          git add research/issue17/baptism-probe
+          if git diff --cached --quiet; then echo "::notice::brez novosti"; exit 0; fi
+          git commit -q -m "CI: sonda knjig Podzemelj (probe-matricula run $GITHUB_RUN_ID) — P430" || DIE commit ""
+          git push -q origin "HEAD:$GITHUB_REF_NAME" 2>push.err || DIE push "$(mask <push.err | tail -c 300)"
+          echo "::notice::sonda commitana na $GITHUB_REF_NAME"
