@@ -778,3 +778,8 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 
 - PR #73 zdruzen. Uporabnik: »prenesi in nadaljuj« → cilj: **krstna knjiga župnije Podzemelj** (gribljski krsti), ki je v repoju še ni.
 - Neposreden prenos iz sandboxa ni mogoč (egress allowlist brez matricula-online.eu; enako kot pri poročni knjigi). Zato nov workflow `.github/workflows/probe-matricula.yml`: na GitHub runnerju pobere seznam knjig župnije Podzemelj z data.matricula-online.eu in urls/hrefs/text commit-a v `research/issue17/baptism-probe/` na veja dispatcha. Po identifikaciji krstne knjige (signatura/leto) sledi razširitev fetch workflow-a in prenos skenov.
+
+## Nadaljevanje 88: Krstne knjige identificirane (P431)
+
+- Sonda (run 47083217019) je vrnila seznam 22 knjig župnije Podzemelj. Za obdobje poročne knjige 1828–1873 so relevantne krstne knjige: **01729 (1797–1828), 01730 (1829–1847), 01731 (1848–1870), 04104 (1871–1885)**.
+- Nov workflow `fetch-baptism.yml` (book + scans|'inventory'): pobere seznam slik knjige z Matrice, po želji prenese izbrane slike in commit-a v `research/issue17/baptism-work/<book>/`. Najprej dispatch 'inventory' za vse 4 knjige (število slik), nato prenosi v serijah.
