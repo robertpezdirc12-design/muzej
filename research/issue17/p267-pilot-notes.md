@@ -1308,3 +1308,7 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 ## Nadaljevanje 216: Krsti 01729 del 8 (b029–b032) — P560
 
 - 8 vpisov (maj–nov 1800), b029 brez Gribelj. Knjiga 01729: 69, skupaj **1139**.
+
+## Nadaljevanje 217: Krsti 01729 del 9 (b033–b036) — P561
+
+- 15 vpisov (jan–sep 1801). Knjiga 01729: 84, skupaj **1154**.

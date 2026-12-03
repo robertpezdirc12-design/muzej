@@ -2109,3 +2109,27 @@ Opomba: na b029 ni gribljskih vpisov. Branje je pogosto negotovo [~].
 | b032 | 27. 11. 1800 | Joannes | Griblje 8 | Nicolaus Jakovčič | Ana Brinc | Joannes Feliak, Ana St... [~] |
 
 **Opažanja dela 8 (01729):** 8 vpisov; v tej knjigi skupaj 69, v vseh knjigah 1139.
+
+## Knjiga 01729, del 9: slike b033–b036 (december 1800–september 1801)
+
+Opomba: branje stare kurzive je pogosto negotovo [~].
+
+| Slika | Datum | Otrok | Hiša | Oče | Mati | Botra / boter |
+|---|---|---|---|---|---|---|
+| b033 | 9. 1. 1801 | Dorothea | Griblje 36 | Joan Lukemič [~] | Anna Bah... [~] | Jure Šimec, Anna Pejbert [~] |
+| b034 | 22. 2. 1801 | Catharina | Griblje 42 | Marcus Pederz | Dorothea ... [~] | Mathias Križan, Margaretha Urh |
+| b034 | 28. 2. 1801 | Anna | Griblje 35 | Joan Straus | Barbara Pederz | Joan Pederz, Maria ... [~] |
+| b034 | 7. 3. 1801 | Maria | Griblje 19 | Nicolaus Valešič [~] | Catharina Križan | Marcus Pederz, Catharina Križan |
+| b034 | 23. 3. 1801 | Joannes | Griblje 14 | Joan Brinc | Anna Jur... [~] | Mathe Križan, Maria ... [~] |
+| b034 | 2. 4. 1801 | Barbara | Griblje 27 | Nicolaus Šimec | Maria Klepec | Stanislaus ... [~] |
+| b035 | 7. 5. 1801 | Dorothea | Griblje 6 | Joannes Urh | Maria Klepec | ... Filak [~], Catharina Pederz |
+| b035 | 21. 5. 1801 | Anna | Griblje 29 | Nicolaus Urh | Maria Pederz | Marcus Pederz, Maria ... [~] |
+| b035 | 31. 5. 1801 | Joannes | Griblje 10 | Joannes K... [~] | Catharina Klepec | Mathe Šimec, Catharina ... [~] |
+| b035 | 25. 6. 1801 | Catharina | Griblje 12 | Michael P... [~] | Maria ... [~] | Joan Millek, Anna Šimec |
+| b035 | 5. 7. 1801 | Michael | Griblje 23 | Georgius Križan | Catharina Bus... [~] | Nicolaus Brinc, Maria ... [~] |
+| b035 | 20. 7. 1801 | Peter | Griblje 12 | Johan Millek | Barbara ... [~] | [~] |
+| b036 | 1. 8. 1801 | Nicolaus | Griblje 21 | Nicolaus Feliak | Catharina Bahor | Peter Šimec, Ana Theresia ... [~] |
+| b036 | 2. 8. 1801 | Catharina | Griblje 37 | Stanislaus Per... [~] | Barbara Peteg [~] | Marko ... [~], Maria Pederz |
+| b036 | 15. 8. 1801 | Mathias | Griblje 9 | Mathias ... [~] | Ana Jakovčič | Joannes Urh, Ana Jakovčič |
+
+**Opažanja dela 9 (01729):** 15 vpisov; v tej knjigi skupaj 84, v vseh knjigah 1154.
