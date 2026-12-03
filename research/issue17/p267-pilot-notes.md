@@ -1689,3 +1689,9 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 - Preverjene slike 1845 (del 18); pisava od sredine 1845 precej težja (nov pisar), zato razrešenih manj vpisov; popravki v p268 in izpeljanih datotekah.
 - Popravki: b110 boter Maria-e (h. 35) Mathias Milch potrjen; b116 starša Katharina-e (h. 74) Martin Brinc in Dorothea Lieberig potrjena.
 - Negotovo ostaja (težka pisava): b109 (h. 67), b112 (h. 26 in 51), b113 (h. 9 in hiša neznana), b115 (h. 20 in 28), b116 (h. 17) — za poznejšo podrobno preverbo z detajli.
+
+## Nadaljevanje 290: Preverba negotovih branj 01730, slike b117–b124 (P634)
+
+- Preverjene slike 1845–1846 (del 19, težka kurziva novega pisarja; preverjena tudi leva stran b124); popravki v p268 in izpeljanih datotekah.
+- Popravki: b117 starša Antona (h. 7) Johann **Tošer** in Helena **Strauss** (ista hiša 7 kot 1837/1840); b121 boter Ana-e (h. 68) Mathias Pedirz potrjen; b123 starša Ana-e (h. 5) Johann Strucelj in Katharina Agnič potrjena; b124 otrok pri h. 43 je **Josepha**, oče Hijeronimus von Thianich (leva stran: 31. 8. 1846, Griblje 43).
+- Negotovo ostaja: več botrov in posamezna imena v delu 19 (b118–b123) — kurziva je zelo težka; označeno za poznejšo detajlno preverbo.

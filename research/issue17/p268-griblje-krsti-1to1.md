@@ -437,18 +437,18 @@ Na b025 ni gribljskih vpisov.
 
 | Slika | Datum | Otrok | Hiša | Oče | Mati | Botra / boter |
 |---|---|---|---|---|---|---|
-| b117 | 15. 12. 1845 | Anton | Griblje 7 | Johann [~] | Helena [~] | [~], [~] |
+| b117 | 15. 12. 1845 | Anton | Griblje 7 | Johann Tošer | Helena Strauss | [~], [~] |
 | b118 | 6. 1. 1846 | Maria | Griblje 16 | Mathias Filak | Anna Gregorič | Mathias [~], [~] |
 | b118 | 22. 1. 1846 | Georg | Griblje 6 | Johann Jakoščič | Anna Dragoš | Johann [~], Katharina [~] |
 | b119 | 24. 1. 1846 | Maria | Griblje 3 | Georg [~] | Maria [~] | [~], [~] |
 | b119 | 3. 2. 1846 | Dorothea | Griblje 16 | Mathias Klobučar | Katharina Jakoščič | Andreas [~], Anna [~] |
-| b121 | 3. 3. 1846 | Anna | Griblje 68 | Marcus Vuk | Maria Starošinič | **Mathias Pedirz** [~], [~] |
+| b121 | 3. 3. 1846 | Anna | Griblje 68 | Marcus Vuk | Maria Starošinič | **Mathias Pedirz**, [~] |
 | b121 | 18. 3. 1846 | Georg | Griblje 26 | Mathias [~] | Maria [~] | Nicolaus Milch, [~] |
 | b122 | 31. 5. 1846 | Maria in Anna (dvojčici) | Griblje 8 | Michael Jakoščič | Barbara [~] | Johann Jakoščič, [~] |
-| b123 | 19. 6. 1846 | Anna | Griblje 5 | Johann Strucelj [~] | Katharina [~] | Michael [~], Katharina [~] |
+| b123 | 19. 6. 1846 | Anna | Griblje 5 | Johann Strucelj | Katharina Agnič | Michael [~], Katharina [~] |
 | b123 | 11. 7. 1846 | Anna | Griblje 66 | Johann Krischan | Anna Krischan | Joseph [~], Katharina Klobučar |
 | b124 | 18. 7. 1846 | Anna | Griblje 34 | Michael Husič | Katharina Krischan | **Mathias Pedirz**, Maria Deklič |
-| b124 | 31. 8. 1846 | [~] | Griblje 43 | [~] von Thianich [~] | Anna Strauss | Georg [~], Maria [~] |
+| b124 | 31. 8. 1846 | Josepha | Griblje 43 | Hijeronimus von Thianich | Anna Strauss | Georg [~], Maria [~] |
 
 **Opažanja dela 19:** slika b120 brez gribljskega vpisa. Leto 1846 je v tej pisavi izrazito težko berljivo — del bo ob zaključku knjige potreben vnovične preverbe z izrezi. Skupaj: **311 vpisov**.
 

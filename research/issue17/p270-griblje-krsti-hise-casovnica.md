@@ -146,7 +146,7 @@ Skupaj 1586 vpisov; 81 različnih hišnih številk (1–88, ne vse so zasedene);
 | 16. 4. 1839 | Margareth | Johann Strucelj | Katharina Agnič | 01730 / b063 |
 | 12. 11. 1841 | Johann | Johann Strucelj | Katharina Agnič | 01730 / b084 |
 | 30. 8. 1844 | Anna | Johann Strucelj | Catharina Agnič | 01730 / b106 |
-| 19. 6. 1846 | Anna | Johann Strucelj [~] | Katharina [~] | 01730 / b123 |
+| 19. 6. 1846 | Anna | Johann Strucelj | Katharina Agnič | 01730 / b123 |
 | 15. 4. 1859 | Georg | — | Katharina [~] | 01731 / b082 |
 | 18. 7. 1864 | Joanes | Joanes Krucelj | Maria [~] | 01731 / b123 |
 | 26. 12. 1865 | Stefan | Johann Krucelj | Maria [~] | 01731 / b134 |
@@ -216,7 +216,7 @@ Skupaj 1586 vpisov; 81 različnih hišnih številk (1–88, ne vse so zasedene);
 | 13. 3. 1820 | Georgius | Marcus Lukenič | Barbara Jarnevič | 01729 / b156 |
 | 19. 4. 1837 | Johann | Johann Tošer | Hellena Strauss | 01730 / b049 |
 | 28. 1. 1840 | Hellena | Johann Tošer | Hellena Strauss | 01730 / b070 |
-| 15. 12. 1845 | Anton | Johann [~] | Helena [~] | 01730 / b117 |
+| 15. 12. 1845 | Anton | Johann Tošer | Helena Strauss | 01730 / b117 |
 | 25. 11. 1848 | Nikolaus | Georg Jakoščič [~] | Anna [~] | 01731 / b007 |
 | 31. 7. 1862 | Jacobus | Andreas Totter | Margaretha Krucelj | 01731 / b108 |
 | 28. 6. 1865 | Margareta | Andreas Totter | Margaretha Krucelj | 01731 / b130 |
@@ -1285,7 +1285,7 @@ Skupaj 1586 vpisov; 81 različnih hišnih številk (1–88, ne vse so zasedene);
 | 26. 7. 1840 | Anna | Nicolaus Bula | Katharina Milch | 01730 / b073 |
 | 16. 7. 1842 | Georg | Nicolaus Bula | Katharina Milch | 01730 / b090 |
 | 12. 1. 1845 | Maria | Nicolaus Bula | Catharina Milch | 01730 / b108 |
-| 31. 8. 1846 | [~] | [~] von Thianich [~] | Anna Strauss | 01730 / b124 |
+| 31. 8. 1846 | Josepha | Hijeronimus von Thianich | Anna Strauss | 01730 / b124 |
 | 24. 11. 1848 | Agnes | Hieronymus von Thianich | Anna Strauss | 01731 / b007 |
 | 13. 3. 1849 | Katharina | Nikolaus [~] | Katharina Milch | 01731 / b009 |
 | 18. 4. 1849 | Anna | Markus [~] | Barbara [~] | 01731 / b009 |
