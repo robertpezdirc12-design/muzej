@@ -318,7 +318,7 @@ Skupaj 1586 vpisov; 81 različnih hišnih številk (1–88, ne vse so zasedene);
 | 4. 10. 1829 | Miko | Michael Kurre | Catharina Pidirz | 01730 / b008 |
 | 7. 9. 1830 | Mathias | Mathias Jakoščič | Barbara Šimic | 01730 / b014 |
 | 11./12. 4. 1831 | Marcus | Michael Kurre | **Catharina Pidirz** | 01730 / b016 |
-| 19. 7. 1834 | Nicolaus | Mathias Mrasing [~] | **Catharina Pidirz** | 01730 / b031 |
+| 19. 7. 1834 | Nicolaus | Mathias Mrasing | **Catharina Pidirz** | 01730 / b031 |
 | 17. 6. 1835 | Peter | Mathias Mrasing [~] | **Katharina Pesdirz** | 01730 / b037 |
 | 19. 10. 1837 | Martin | Mathias Mrasing | **Catharina Pedirz** | 01730 / b053 |
 | 5. 10. 1839 | Katharina | Mathias Mrasing | **Katharina Pedirz** | 01730 / b067 |
@@ -431,7 +431,7 @@ Skupaj 1586 vpisov; 81 različnih hišnih številk (1–88, ne vse so zasedene);
 | 17. 4. 1807 | Georgius | Joannes Vukanich | Anna Bohonich | 01729 / b073 |
 | 17. 10. 1808 | Mathias | ... Šimec [~] | Anna Pezdirc | 01729 / b086 |
 | 13. 5. 1828 | Maria | Mathe Stubel | Barbara Adlešič | 01729 / b204 |
-| 12. 10. 1834 | Mathias | Mathias Pasdirz [~] | Maria Husič | 01730 / b032 |
+| 12. 10. 1834 | Mathias | Mathias Pesdirz | Maria Husič | 01730 / b032 |
 | 28. 9. 1837 | Michael | **Mathias Pedirz** | Maria Husič | 01730 / b052 |
 | 21. 7. 1840 | Anna | **Mathias Pedirz** | Maria Husič | 01730 / b073 |
 | 30. 4. 1843 | Maria | **Mathias Pedirz** | Maria Husič | 01730 / b096 |
@@ -671,7 +671,7 @@ Skupaj 1586 vpisov; 81 različnih hišnih številk (1–88, ne vse so zasedene);
 | 29. 10. 1815 | Nicolaus | Georgius Križan | Catharina Jaklič | 01729 / b130 |
 | 14. 6. 1818 | Petrus | Joannes Millek | Anna Malešič | 01729 / b144 |
 | 17. 6. 1829 | (brez imena — mrtvorojen [~]) | — | — | 01730 / b005 |
-| 7. 9. 1834 | Johann | Johann Milič | Anna Šinic [~] | 01730 / b031 |
+| 7. 9. 1834 | Johann | Johann Milič | Anna Šimic | 01730 / b031 |
 | 2. 4. 1835 | Georg | Georg Vuk | Anna Jakoščič | 01730 / b035 |
 | 8. 4. 1837 | Anna | Johann Milch | Anna Šimic | 01730 / b049 |
 | 20. 1. 1838 | Mathias | Michael Deklič | Maria Malešič | 01730 / b056 |
@@ -1827,7 +1827,7 @@ Skupaj 1586 vpisov; 81 različnih hišnih številk (1–88, ne vse so zasedene);
 | 16. 9. 1827 | Maria | Mathe Verbič | Anna Hofman | 01729 / b199 |
 | 2. 1. 1828 | Mathe in Joan (dvojčka) | Nikola Vrek | Maria Peddirz | 01729 / b202 |
 | 9. 1. 1831 | Dorothea | Nicolaus Veith | **Maria Pesdirz** | 01730 / b016 |
-| 22./23. 10. 1834 | Maria | Nicolaus Milič | Margaretha Bedarič [~] | 01730 / b032 |
+| 22./23. 10. 1834 | Maria | Nicolaus Milič | Margaretha Brdanič | 01730 / b032 |
 | 22. 1. 1838 | Maria | Marcus Vuk | Maria Starošinič | 01730 / b056 |
 | 28. 5. 1842 | Johann | Marcus Vuk | Maria Starošinič | 01730 / b089 |
 | 3. 3. 1846 | Anna | Marcus Vuk | Maria Starošinič | 01730 / b121 |

@@ -1613,3 +1613,9 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 
 - Preverjene slike 1833–1834 (del 7); popravki v p268 in izpeljanih datotekah.
 - Popravki: b026 mati Ana-e (h. 44) Bara Petek potrjena; boter Ana-e (h. 41) Marcus Strauss; mati Michaela (h. 24) Maria **Veselič** (prej »Voglič«); boter Mathias-a (h. 54) Georg Johann Pedirz potrjen; b027 mati Georg-a (h. 37) Anna Ablašič potrjena; b028 boter Maria-e (h. 3) Mathias Munič potrjen; oče Maria-e (h. 30) Mathias Stubler potrjen.
+
+## Nadaljevanje 277: Preverba negotovih branj 01730, slike b029–b032 (P621)
+
+- Preverjene slike 1834 (del 8); popravki v p268 in izpeljanih datotekah.
+- Popravki: b029 boter Peter-a (h. 64) Mathias Pidirz potrjen; boter Maria-e (h. 4) Mathias Kohan potrjen; boter Georg-a (h. 35) Nicolaus Milič potrjen; b030 botra Peter-a (h. 24) Catharina Munič potrjena; b031 oče Nicolaus-a (h. 10) Mathias Mrasing potrjen; botra pri h. 5 Mathias Strucelj (prej »Stranc«) in Anna Klebec (prej »Klobučar«); mati Johanna (h. 22) Anna Šimic (prej »Šinic«); b032 oče Mathias-a (h. 14) Mathias **Pesdirz** (prej »Pasdirz«); mati Maria-e (h. 68) Margaretha Brdanič (prej »Bedarič«).
+- Negotovo ostaja: mati Maria-e (b029, h. 4) Hellena …, ime otroka in botra pri b031 (h. 5, h. 22).

@@ -7,11 +7,11 @@ Pregled je izpeljan iz registra `p269-griblje-krsti-register.csv` (prepis p268, 
 | Knjiga | Vpisov | Vpisov z vsaj enim [~] | [~] pri očetu | [~] pri materi | [~] pri botrih | [~] pri otroku/datumu |
 |---|---:|---:|---:|---:|---:|---:|
 | 01729 | 516 | 115 | 26 | 43 | 86 | 8 |
-| 01730 | 352 | 164 | 72 | 83 | 116 | 5 |
+| 01730 | 352 | 158 | 70 | 81 | 111 | 5 |
 | 01731 | 425 | 336 | 189 | 207 | 256 | 3 |
 | 04104 | 293 | 78 | 34 | 28 | 36 | 0 |
 
-Kontrolni seznam (očetov ali materin priimek negotov/manjka): **537 vpisov**. Pri preverbi ima prednost očetov priimek, ker nosi družinsko pripadnost otroka v poznejših virih.
+Kontrolni seznam (očetov ali materin priimek negotov/manjka): **533 vpisov**. Pri preverbi ima prednost očetov priimek, ker nosi družinsko pripadnost otroka v poznejših virih.
 
 ## Kontrolni seznam
 
@@ -92,10 +92,6 @@ Kontrolni seznam (očetov ali materin priimek negotov/manjka): **537 vpisov**. P
 | 01730 / b013 | 25. 6. 1830 | Catharina | 1 | [~] | Margaretha Jurajščič [~] | očetov priimek, materin priimek |
 | 01730 / b021 | 17. 2. 1832 | Mathias | 6 | Joseph Jakoščič | Katharina [~] | materin priimek |
 | 01730 / b029 | 9. 3. 1834 | Maria | 4 | — | Hellena [~] | očetov priimek, materin priimek |
-| 01730 / b031 | 19. 7. 1834 | Nicolaus | 10 | Mathias Mrasing [~] | **Catharina Pidirz** | očetov priimek |
-| 01730 / b031 | 7. 9. 1834 | Johann | 22 | Johann Milič | Anna Šinic [~] | materin priimek |
-| 01730 / b032 | 12. 10. 1834 | Mathias | 14 | Mathias Pasdirz [~] | Maria Husič | očetov priimek |
-| 01730 / b032 | 22./23. 10. 1834 | Maria | 68 | Nicolaus Milič | Margaretha Bedarič [~] | materin priimek |
 | 01730 / b033 | 26. 11. 1834 | Catharina | 46 | Mathias Klobučar | Catharina [~] | materin priimek |
 | 01730 / b033 | 7. 12. 1834 | Peter | 11 | Mathias Stranič [~] | Catharina Jakoščič | očetov priimek |
 | 01730 / b034 | 16. 1. 1835 | Mathias | 64 | Mathias Virbičar [~] | Anna Hofmann | očetov priimek |
