@@ -1,0 +1,36 @@
+# Griblje — poroke 1828–1873: vodič po gradivu (muzej Gribelj)
+
+Ta zbirka vsebuje celoten imenski prepis gribljskih porok iz **poročne knjige župnije Podzemelj 1828–1873** (Matricula Online, signatura 01738, 147 skenov, 952 vpisov v celotni knjigi). Griblje so v knjigi zapisane kot »Grüble«. Vključen je vsak vpis, pri katerem je vsaj en od zakoncev iz Gribelj — skupaj **242 porok**.
+
+## Kateri dokument za kaj
+
+| Dokument | Vsebina | Uporaba |
+|---|---|---|
+| `p267-griblje-muzej-povzetek.md` | Kratek pregled: statistika, hiše, priimki, zanimivosti | Za razstavno tablo, zloženko, spletno stran muzeja |
+| `p267-griblje-1to1.md` | Celotni imenski prepis 1828–1873, brez vrzeli (deli 1–7 + dopolnitve A–C) | Temeljni vir; preverjanje vsakega podatka |
+| `p267-griblje-register.md` | Register: statistika po desetletjih + kazalo po hišnih številkah | Iskanje po hiši |
+| `p267-griblje-register.csv` | Isti register v strojno berljivi obliki | Uvoz v preglednice, nadaljnje analize |
+| `p267-griblje-kazalo-priimkov.md` | 330 omemb oseb pod 137 zapisi priimkov | Iskanje po priimku |
+| `p267-griblje-hise-casovnica.md` | Za vsako od 72 hiš vse poroke kronološko | Razstavne table po hišah, družinske predstavitve |
+
+## Kako iskati
+
+- **Po hiši:** `register.md` (kazalo po številkah) ali `hise-casovnica.md` (celotne poroke skozi čas).
+- **Po priimku:** `kazalo-priimkov.md`. Pozor: priimki so razporejeni tako, kot so zapisani v viru — ista pisava se je skozi desetletja spreminjala (npr. Pesdirz / Peddirz / Pezdirc / Pesdirc so ločeni zapisi). Preverite več oblik.
+- **Po datumu ali paru:** celotni prepis `p267-griblje-1to1.md` je urejen kronološko.
+
+## Metodologija in opozorila
+
+- **Samo prepis vira.** Imena, starosti in hišne številke so prepisane dobesedno; nič ni »popravljeno« v sodobno obliko.
+- **[~]** označuje negotovo branje rokopisa (pisava kurrent). Pri delu 1840–1856 (dopolnitve A–C) je takih branj več; deloma so bila preverjena ob povečanih izrezi skenov (P427), preostala ostajajo označena.
+- **Brez rodoslovnih sklepov.** Dokumenti ne trdijo, da so osebe z istim priimkom ali isto hišno številko sorodniki; to lahko potrdi šele povezava s krstnimi in mrliškimi knjigami.
+- Vsak podatek je mogoče preveriti v izvirniku: Matricula Online, župnija Podzemelj, poročna knjiga 1828–1873 (01738). Številke skenov (s01–s147) so navedene v prepisu.
+- Statistike v povzetku in registru so izračunane iz prepisa; ob popravkih branja se dokumenti regenerirajo (zadnja regeneracija: P427/P428).
+
+## Stanje
+
+- Grobi prepis celotne knjige (952 vpisov): končan, na `main`.
+- Griblje 1:1: **končano brez vrzeli** (1828–1873), vključno z obdobjem 1840–1856.
+- Delovni dnevnik z vsemi koraki: `p267-pilot-notes.md` (§65–§86 za gribljsko serijo).
+
+*Gradivo je nastalo za muzej Gribelj. Prosto za muzejsko in raziskovalno rabo z navedbo vira (Matricula Online, župnija Podzemelj).*

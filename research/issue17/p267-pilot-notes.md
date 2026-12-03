@@ -769,3 +769,7 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 ## Nadaljevanje 85: Griblje — časovnica hiš (P428)
 
 - PR #71 zdruzen v main (b94529a). Iz registra izdelana `p267-griblje-hise-casovnica.md`: za vsako od 72 gribljskih his kronologicno vse poroke 1828–1873 z obema zakoncema in oznako vloge (zenin/nevesta s te hise, oba iz Gribelj). Uvod z metodoloskim opozorilom (omemba hise ≠ dokaz sorodstva). Primerno za razstavne table po hisah.
+
+## Nadaljevanje 86: Griblje — uvodna stran / vodič po gradivu (P429)
+
+- PR #72 zdruzen v main (59f9541). Izdelan `p267-griblje-README.md`: pregled vseh 6 gribljskih dokumentov (prepis, register MD+CSV, kazalo priimkov, casovnica his, muzejski povzetek), navodila za iskanje po hisi/priimku/datumu, metodologija ([~], oblike priimkov locene, brez rodoslovnih sklepov, preverljivost v Matriculi 01738), stanje serije. S tem je gribljski komplet dokumentacijsko zaokrozen.
