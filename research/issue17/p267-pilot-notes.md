@@ -976,3 +976,7 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 ## Nadaljevanje 133: Krsti 01731 del 20 (b079–b082) — P477
 
 - 5 vpisov (nov 1858–apr 1859); knjiga 01731: 236, skupaj **588**.
+
+## Nadaljevanje 134: Krsti 01731 del 21 (b083–b086) — P478
+
+- 10 vpisov (apr–okt 1859); knjiga 01731: 246, skupaj **598**.

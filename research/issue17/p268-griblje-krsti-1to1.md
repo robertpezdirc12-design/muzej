@@ -911,3 +911,20 @@ Slika b001 je platnica, b002 naslovni list (»Podzemelj R 1848–1870«). Nova k
 | b082 | 15. 4. 1859 | Georg | Griblje 5 | — | Katharina [~] | [~] Žunič, Maria Brinc |
 
 **Opažanja dela 20 (01731):** 5 vpisov; v tej knjigi skupaj 236, v obeh knjigah 588. Slika b080 brez gribljskega vpisa. Mati Maria Perdirec (h. 48, Johann Klobučar) in Anna Perdirec (h. 54).
+
+## Knjiga 01731, del 21: slike b083–b086 (april 1859 – oktober 1859)
+
+| Slika | Datum | Otrok | Hiša | Oče | Mati | Botra / boter |
+|---|---|---|---|---|---|---|
+| b083 | 27. 4. 1859 | Peter | Griblje 55 | Anton Simić | Maria Peček | Mathias [~], Maria Stabler |
+| b083 | 21. 5. 1859 | Anna | Griblje 19 | Johann Križ [~] | Katharina Simić | Mathias Jakoščič, Marina [~] |
+| b084 | 28. 5. 1859 | N. | Griblje 70 | Mathias Štraus | Anna [~] | — |
+| b084 | 10. 6. 1859 | Margareth | Griblje 6 | Josip Jakoščič | Anna Dragos | Mathias Dragos, Anna Dragos |
+| b084 | 22. 7. 1859 | Barbara | Griblje 38 | Mathias [~] | Barbara Brinc | Georg Tomić, Maria Klobučar |
+| b085 | 16. 9. 1859 | Johann | Griblje 41 | Johann Klobučar | Maria Stabler | Johann Klobučar, Anna Štraus |
+| b086 | 19. 9. 1859 | Catharina | Griblje 58 | Markus Peček | Anna Brinc | Georg Žunič, Marina [~] |
+| b086 | 6. 10. 1859 | Catharina | Griblje 34 | Johann Filak | Anna Dohlić | Johann Štraus, Urša [~] |
+| b086 | 9. 10. 1859 | Nicolaus | Griblje 65 | Johann Krizan | Maria Simić | Josip Simić, **Margaretha Perdirec** |
+| b086 | 14. 10. 1859 | Markus | Griblje 25 | Martin [~] | Barbara [~] | **Georg Perdirec**, **Maria Perdirec** |
+
+**Opažanja dela 21 (01731):** 10 vpisov; v tej knjigi skupaj 246, v obeh knjigah 598.
