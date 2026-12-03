@@ -6,12 +6,12 @@ Pregled je izpeljan iz registra `p269-griblje-krsti-register.csv` (prepis p268, 
 
 | Knjiga | Vpisov | Vpisov z vsaj enim [~] | [~] pri očetu | [~] pri materi | [~] pri botrih | [~] pri otroku/datumu |
 |---|---:|---:|---:|---:|---:|---:|
-| 01729 | 516 | 161 | 42 | 65 | 99 | 8 |
+| 01729 | 516 | 153 | 39 | 61 | 97 | 8 |
 | 01730 | 352 | 219 | 92 | 110 | 156 | 5 |
 | 01731 | 425 | 336 | 189 | 207 | 256 | 3 |
 | 04104 | 293 | 78 | 34 | 28 | 36 | 0 |
 
-Kontrolni seznam (očetov ali materin priimek negotov/manjka): **612 vpisov**. Pri preverbi ima prednost očetov priimek, ker nosi družinsko pripadnost otroka v poznejših virih.
+Kontrolni seznam (očetov ali materin priimek negotov/manjka): **606 vpisov**. Pri preverbi ima prednost očetov priimek, ker nosi družinsko pripadnost otroka v poznejših virih.
 
 ## Kontrolni seznam
 
@@ -82,12 +82,6 @@ Kontrolni seznam (očetov ali materin priimek negotov/manjka): **612 vpisov**. P
 | 01729 / b137 | 20. 1. 1817 | Mathias | 10 | Michael Kur... [~] | Barbara Jankovitsch | očetov priimek |
 | 01729 / b137 | 17. 3. 1817 | Georgius | 49 | Michael Šimec | Dorothea Kopez [~] | materin priimek |
 | 01729 / b137 | 22. 3. 1817 | Anna | 19 | Stanislaus Kral | Catharina Luksnitsch [~] | materin priimek |
-| 01729 / b142 | 19. 2. 1818 | Maria | 1 | Matheus ... [~] | Barbara ... [~] | očetov priimek, materin priimek |
-| 01729 / b143 | 11. 6. 1818 | Anna | 20 | Michael Pouscheg [~] | Catharina Šimec | očetov priimek |
-| 01729 / b144 | 2. 7. 1818 | Joannes | 27 | Joannes Malešič | Catharina Sajovitz [~] | materin priimek |
-| 01729 / b146 | 26. 9. 1818 | Catharina | 64 | Mathias Uerbič [~] | Anna Šimec | očetov priimek |
-| 01729 / b148 | 23. 11. 1818 | Nicolaus | 38 | Georgius Šimec | Margaretha Marenčič [~] | materin priimek |
-| 01729 / b148 | 13. 12. 1818 | Maria | 42 | Matheus Pezdirc | Maria Jaklovič [~] | materin priimek |
 | 01729 / b150 | 1. 5. 1819 | Joannes | 65 | Marcus Brinc | Dorothea ... [~] | materin priimek |
 | 01729 / b150 | 6. 5. 1819 | Michael | 10 | Michael Kurre [~] | Barbara Jankovič | očetov priimek |
 | 01729 / b153 | 11. 10. 1819 | Georgius | 52 | Petrus Pesdirz | Anna ... [~] | materin priimek |
