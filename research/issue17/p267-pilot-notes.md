@@ -686,3 +686,10 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 - Prevladujejo Starašinič, Klepec, Kambič, Jurajščič; stevilne poroke znotraj Krasinca (tudi enak priimek obeh, npr. 1868 Starašinič×Starašinič dvakrat isti dan) in Krasinec × Priložje (1835, 1836, 1870, 1872).
 - Priimek viru zapisan Pesdirz/Pezdirz: 1829 Georg h.2 × Anna Pesdirz (Boršt 13); 1870 Peter h.2 (urar) × Maria Mihelič; 1872 nevesti Maria h.3 in Katharina h.2; 1873 vdovec Peter h.28 — samo prepisi, brez rodoslovnih sklepov.
 - Popravki v facts: s02, s05, s127, s139, s145 (oznaka 1:1 P410).
+
+## Nadaljevanje 68: Griblje 1:1 — del 1 (3. 12. 2026) — P411
+
+- PR #65 (Krasinec) zdruzen v main. Nova serija: Griblje 1:1; generiranih 63 trakov `gr/g{n}.jpg`, prebranih s03–s16 → `p267-griblje-1to1.md` (del 1, 1828–1836).
+- Griblje so mocno endogamne (poroke znotraj vasi); priimki Krisan, Klobucar, Simic, Filak, Brinc.
+- ★ Priimek Pesdirz je 1831–1833 zgoscen tudi v Gribljah (h. 50, 20, 11, 42, 53 + roz. Pesdirz h. 10) — vzporedno s Krasincem; samo prepis.
+- Nadaljevanje: trakovi s17–s146 (v delovni mapi, necommitani).

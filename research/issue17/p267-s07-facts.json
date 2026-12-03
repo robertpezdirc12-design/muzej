@@ -1,116 +1,116 @@
 {
-  "faza": "P391",
-  "opseg": "s07 — 13 vrstic",
-  "metoda": "grobo branje iz izrezov p267-work (dates + L vrstice); desna stran ni brana 1:1 — vse z [~]; stevilcenje v zacetku knjige mestoma nedosledno [~]",
-  "datum": "3. 12. 2026",
-  "vir": "Matricula Online 01738, Podzemelj, Porocna knjiga 1828–1873; CI fetch-matricula",
-  "leto": "1831",
-  "folio": "[~]",
-  "x_open": [],
-  "VPISI": [
-    {
-      "st": "1 [~]",
-      "datum": "26. januar 1831",
-      "kraja": "Grüblen 3 (zenin) / [~] (nevesta)",
-      "zenin": "… [~]",
-      "nevesta": "… [~]",
-      "opomba": "★ NOVO LETO 1831"
-    },
-    {
-      "st": "2 [~]",
-      "datum": "1. februar 1831",
-      "kraja": "Grüblen 50 (zenin) / [~] (nevesta)",
-      "zenin": "… [~]",
-      "nevesta": "… [~]",
-      "opomba": ""
-    },
-    {
-      "st": "3 [~]",
-      "datum": "9. februar 1831",
-      "kraja": "Grüblen 56 (zenin) / [~] (nevesta)",
-      "zenin": "… [~]",
-      "nevesta": "… [~]",
-      "opomba": "★ ★ ★ REKORD KNJIGE: MNOZICNI DAN 9. 2. 1831 (11 vpisov na tej strani)"
-    },
-    {
-      "st": "4 [~]",
-      "datum": "9. februar 1831",
-      "kraja": "Primostek 17 (zenin) / [~] (nevesta)",
-      "zenin": "… [~]",
-      "nevesta": "… [~]",
-      "opomba": "×2"
-    },
-    {
-      "st": "5 [~]",
-      "datum": "9. februar 1831",
-      "kraja": "Krasinec 24 (zenin) / [~] (nevesta)",
-      "zenin": "… [~]",
-      "nevesta": "… [~]",
-      "opomba": "×3"
-    },
-    {
-      "st": "6 [~]",
-      "datum": "9. februar 1831",
-      "kraja": "Kapluše? 4 [~] (zenin) / [~] (nevesta)",
-      "zenin": "… [~]",
-      "nevesta": "… [~]",
-      "opomba": "×4"
-    },
-    {
-      "st": "7 [~]",
-      "datum": "9. februar 1831",
-      "kraja": "Grüblen 20 (zenin) / [~] (nevesta)",
-      "zenin": "… [~]",
-      "nevesta": "… [~]",
-      "opomba": "dvojna hisna 20 [~]; ×5"
-    },
-    {
-      "st": "8 [~]",
-      "datum": "9. februar 1831",
-      "kraja": "Otok 3 (zenin) / [~] (nevesta)",
-      "zenin": "… [~]",
-      "nevesta": "… [~]",
-      "opomba": "×6"
-    },
-    {
-      "st": "9 [~]",
-      "datum": "9. februar 1831",
-      "kraja": "Gradac 5 (zenin) / [~] (nevesta)",
-      "zenin": "… [~]",
-      "nevesta": "… [~]",
-      "opomba": "×7"
-    },
-    {
-      "st": "10 [~]",
-      "datum": "9. februar 1831",
-      "kraja": "Grüblen 65 (zenin) / [~] (nevesta)",
-      "zenin": "… [~]",
-      "nevesta": "… [~]",
-      "opomba": "×8"
-    },
-    {
-      "st": "11 [~]",
-      "datum": "9. februar 1831",
-      "kraja": "Otok 22 (zenin) / [~] (nevesta)",
-      "zenin": "… [~]",
-      "nevesta": "… [~]",
-      "opomba": "×9"
-    },
-    {
-      "st": "12 [~]",
-      "datum": "9. februar 1831",
-      "kraja": "Prilosje 15 (zenin) / [~] (nevesta)",
-      "zenin": "Nikol Kambic [~], 21 let (1:1)",
-      "nevesta": "Maria … [~] (Semel 17), 18 let (1:1)",
-      "opomba": "★ ★ Prilosje 15 v mnozicnem dnevu; ×10"
-    },
-    {
-      "st": "13 [~]",
-      "datum": "9. februar 1831",
-      "kraja": "Grüblen 1 (zenin) / [~] (nevesta)",
-      "zenin": "… [~]",
-      "nevesta": "… [~]",
-      "opomba": "★ dan 9. 2. 1831 = ×11 — REKORD CELOTNE KNJIGE"
-    }
-  ]
+ "faza": "P391",
+ "opseg": "s07 — 13 vrstic",
+ "metoda": "grobo branje iz izrezov p267-work (dates + L vrstice); desna stran ni brana 1:1 — vse z [~]; stevilcenje v zacetku knjige mestoma nedosledno [~]",
+ "datum": "3. 12. 2026",
+ "vir": "Matricula Online 01738, Podzemelj, Porocna knjiga 1828–1873; CI fetch-matricula",
+ "leto": "1831",
+ "folio": "[~]",
+ "x_open": [],
+ "VPISI": [
+  {
+   "st": "1 [~]",
+   "datum": "26. januar 1831",
+   "kraja": "Grüblen 3 (zenin) / [~] (nevesta)",
+   "zenin": "… [~]",
+   "nevesta": "… [~]",
+   "opomba": "★ NOVO LETO 1831"
+  },
+  {
+   "st": "2 [~]",
+   "datum": "1. februar 1831",
+   "kraja": "Grüblen 50 (zenin) / [~] (nevesta)",
+   "zenin": "… [~]",
+   "nevesta": "… [~]",
+   "opomba": ""
+  },
+  {
+   "st": "3 [~]",
+   "datum": "9. februar 1831",
+   "kraja": "Grüblen 56 (zenin) / [~] (nevesta)",
+   "zenin": "… [~]",
+   "nevesta": "… [~]",
+   "opomba": "★ ★ ★ REKORD KNJIGE: MNOZICNI DAN 9. 2. 1831 (11 vpisov na tej strani)"
+  },
+  {
+   "st": "4 [~]",
+   "datum": "9. februar 1831",
+   "kraja": "Primostek 17 (zenin) / [~] (nevesta)",
+   "zenin": "… [~]",
+   "nevesta": "… [~]",
+   "opomba": "×2"
+  },
+  {
+   "st": "5 [~]",
+   "datum": "9. februar 1831",
+   "kraja": "Krasinec 24 (zenin) / [~] (nevesta)",
+   "zenin": "… [~]",
+   "nevesta": "… [~]",
+   "opomba": "×3"
+  },
+  {
+   "st": "6 [~]",
+   "datum": "9. februar 1831",
+   "kraja": "Kapluše? 4 [~] (zenin) / [~] (nevesta)",
+   "zenin": "… [~]",
+   "nevesta": "… [~]",
+   "opomba": "×4"
+  },
+  {
+   "st": "7 [~]",
+   "datum": "9. februar 1831",
+   "kraja": "Grüblen 20 (zenin) / [~] (nevesta)",
+   "zenin": "… [~]",
+   "nevesta": "… [~]",
+   "opomba": "dvojna hisna 20 [~]; ×5"
+  },
+  {
+   "st": "8 [~]",
+   "datum": "9. februar 1831",
+   "kraja": "Otok 3 (zenin) / [~] (nevesta)",
+   "zenin": "… [~]",
+   "nevesta": "… [~]",
+   "opomba": "×6"
+  },
+  {
+   "st": "9 [~]",
+   "datum": "9. februar 1831",
+   "kraja": "Gradac 5 (zenin) / [~] (nevesta)",
+   "zenin": "… [~]",
+   "nevesta": "… [~]",
+   "opomba": "×7"
+  },
+  {
+   "st": "10 [~]",
+   "datum": "9. februar 1831",
+   "kraja": "Grüblen 65 (zenin) / [~] (nevesta)",
+   "zenin": "… [~]",
+   "nevesta": "… [~]",
+   "opomba": "×8"
+  },
+  {
+   "st": "11 [~]",
+   "datum": "9. februar 1831",
+   "kraja": "Otok 22 (zenin) / [~] (nevesta)",
+   "zenin": "… [~]",
+   "nevesta": "… [~]",
+   "opomba": "×9"
+  },
+  {
+   "st": "12 [~]",
+   "datum": "9. februar 1831",
+   "kraja": "Prilosje 15 (zenin) / [~] (nevesta)",
+   "zenin": "Nikol Kambic [~], 21 let (1:1)",
+   "nevesta": "Maria … [~] (Semel 17), 18 let (1:1)",
+   "opomba": "★ ★ Prilosje 15 v mnozicnem dnevu; ×10"
+  },
+  {
+   "st": "13 [~]",
+   "datum": "9. februar 1831",
+   "kraja": "Grüblen 1 (zenin) / [~] (nevesta)",
+   "zenin": "… [~]",
+   "nevesta": "… [~]",
+   "opomba": "★ dan 9. 2. 1831 = ×11 — REKORD CELOTNE KNJIGE"
+  }
+ ]
 }
