@@ -2456,3 +2456,35 @@ Opomba: branje je pogosto negotovo [~]. Slika b112 nima vpisov: leva stran prazn
 | b111 | 6. 7. 1812 | Anna | Griblje 6 | Joannes ... [~] | Dorothea ... [~] | Stanislaus Millek, Anna Šimec |
 
 **Opažanja dela 23 (01729):** 24 vpisov; v tej knjigi skupaj 281, v vseh knjigah 1351.
+
+## Knjiga 01729, del 24: slike b113–b120 (september 1812–november 1813)
+
+Opomba: branje je pogosto negotovo [~]; oblika vasi zdaj večinoma »Grüble«. Slika b113 brez gribljskih vpisov.
+
+| Slika | Datum | Otrok | Hiša | Oče | Mati | Botra / boter |
+|---|---|---|---|---|---|---|
+| b114 | 14. 10. 1812 | Catharina | Griblje 24 | Stanislaus Millek | Maria Jakovčič | Matheus Jakovčič, Catharina Pezdirc |
+| b114 | 21. 10. 1812 | Joannes | Griblje 41 | Michael Šimec | Dorothea ... [~] | Petrus Pezdirc, Dorothea Pezdirc |
+| b114 | 10. 11. 1812 | Maria | Griblje 19 | ... Kraill [~] | Catharina ... [~] | Joannes ... [~], Catharina Šimec |
+| b114 | 16. 11. 1812 | Maria | Griblje 59 | Matheus Pezdirc | Dorothea Dragoš | Petrus Dragoš, Dorothea ... [~] |
+| b114 | 29. 11. 1812 | Mathaeus | Griblje 51 | Matheus Pezdirc | Maria ... [~] | Marcus Pezdirc, Maria Pezdirc |
+| b114 | 5. 12. 1812 | Anna | Griblje 5 | Joannes Jakovčič | Anna Kambiž | Michael Jakovčič, Maria Filak |
+| b115 | 8. 1. 1813 | Mathias | Griblje 8 | Michael Brinc | Barbara Ste... [~] | Nicolaus Brinc, Barbara Pezdirc |
+| b115 | 15. 1. 1813 | Mathias | Griblje 44 | Georgius Šimec | Maria ... [~] | Joannes Pezdirc, Maria Klobučar |
+| b115 | 5. 2. 1813 | Anna | Griblje 15 | Georgius Šimec | Catharina Filak | Nicolaus Jakovčič, Anna Filak |
+| b116 | 15. 2. 1813 | Joannes | Griblje 38 | Joannes Pezdirc | Maria Požek | Matheus Pezdirc, Dorothea ... [~] |
+| b116 | 2. 3. 1813 | Anna | Griblje 26 | Joannes Brinc | Maria ... [~] | Nicolaus Križan, Maria Križan |
+| b116 | 17. 3. 1813 | Maria | Griblje 34 | Jakobus Stipanič | Anna Kambiž | Marcus ... [~], Anna Pezdirc |
+| b116 | 22. 3. 1813 | Anna | Griblje 57 | Joannes Malešič | Catharina ... [~] | Matheus Križan, Anna ... [~] |
+| b117 | 24. 3. 1813 | Hellena | Griblje 29 | Thomas Oswald | Lucia ... [~] | Matheus Filak, Maria Urik |
+| b117 | 11. 4. 1813 | Catharina | Griblje 6 | Matheus Jakovčič | Dora Dragoš | Stanislaus Millek, Anna Šimec |
+| b117 | 14. 4. 1813 | Catharina | Griblje 58 | Georgius Klobučar | Catharina ... [~] | Marcus ... [~], Dora ... [~] |
+| b117 | 9. 5. 1813 | Anna | Griblje 31 | Georgius Križan | Dorothea Križan | Nicolaus Šimec, Dorothea Pezdirc |
+| b117 | 11. 5. 1813 | Michael | Griblje 17 | Michael Požek | Maria Pezdirc | Stanislaus Millek, Maria Millek |
+| b118 | 30. 5. 1813 | Barbara | Griblje 2 | Georgius ... [~] | Maria ... [~] | Matheus ... [~], Maria Tomas |
+| b118 | 19. 7. 1813 | Nicolaus | Griblje 44 | Matheus Filak | Anna Jakovčič | Joannes Pezdirc, Maria ... [~] |
+| b119 | 7. 9. 1813 | Mathias | Griblje 30 | Matheus Križan | Dorothea ... [~] | Marcus Pezdirc, Maria Pezdirc |
+| b120 | 6. 11. 1813 | Catharina | Griblje 59 | Marcus Šimec | Anna Filak | Marcus Klobučar, Dora Pezdirc |
+| b120 | 10. 11. 1813 | Catharina | Griblje – | Nicolaus Požek | Catharina Šimec | Stanislaus Millek, Maria ... [~] |
+
+**Opažanja dela 24 (01729):** 23 vpisov; v tej knjigi skupaj 304, v vseh knjigah 1374.
