@@ -2539,3 +2539,31 @@ Opomba: branje je pogosto negotovo [~]; na b136 zaključek leta z »Nati 70«.
 | b136 | 7. 12. 1816 | Joannes | Griblje 39 | Petrus Pezdirc | Anna ... [~] | Nicolaus Urik, Maria Rus... [~] |
 
 **Opažanja dela 26 (01729):** 16 vpisov; v tej knjigi skupaj 337, v vseh knjigah 1407.
+
+## Knjiga 01729, del 27: slike b137–b144 (januar 1817–julij 1818)
+
+Opomba: pisava zdaj jasnejša, priimki pogosto s pripono »-itsch/-schitsch«; oblika priimka »Pesdirz«. Slika b141 brez gribljskih vpisov.
+
+| Slika | Datum | Otrok | Hiša | Oče | Mati | Botra / boter |
+|---|---|---|---|---|---|---|
+| b137 | 20. 1. 1817 | Mathias | Griblje 10 | Michael Kur... [~] | Barbara Jankovitsch | Michael Jakovčič, Catharina Malešič |
+| b137 | 17. 3. 1817 | Georgius | Griblje 49 | Michael Šimec | Dorothea Kopez [~] | Joannes Pesdirz, Dora Pesdirz |
+| b137 | 22. 3. 1817 | Anna | Griblje 19 | Stanislaus Kral | Catharina Luksnitsch [~] | Michael Šimec, Dora Jakovčič |
+| b138 | 5. 6. 1817 | Petrus | Griblje 45 | Joannes Šimec | Anna Pesdirz | Petrus Pesdirz, Maria Ruf... [~] |
+| b139 | 28. 6. 1817 | Anna | Griblje 28 | Marcus Križan | Catharina Brinc | Petrus Filak, Maria Wurich |
+| b139 | 5. 8. 1817 | Georgius | Griblje 25 | Nicolaus Brinc | Maria Klebec | Matheus Pesdirz, Barbara Pesdirz |
+| b139 | 20. 8. 1817 | Maria | Griblje 20 | Michael Posseg [~] | Maria Pesdirz | Petrus Klobučar, Maria Millek |
+| b140 | 15. 9. 1817 | Maria | Griblje 50 | Nicolaus Brula | Anna ... [~] | Nicolaus Šimec, Maria Pesdirz |
+| b140 | 24. 9. 1817 | Georgius | Griblje 45 | Georgius Strauss | Anna Dragoš | Joannes Pesdirz, Maria Ruf... [~] |
+| b142 | 17. 11. 1817 | Joannes | Griblje 24 | Michael Brinc | Barbara Steier | Matheus Križan, Barbara Pesdirz |
+| b142 | februar 1818 | Anna | Griblje 8 | Matheus Jakovčič | Dorothea Dragoš | Petrus Dragoš, Catharina Dragoš |
+| b142 | 10. 2. 1818 | Marcus | Griblje 62 | Nicolaus Križan | Catharina Mihelčič | Nicolaus Brinc, Anna Pesdirz |
+| b142 | 19. 2. 1818 | Maria | Griblje 1 | Matheus ... [~] | Barbara ... [~] | Georgius Klobučar, Dorothea Jakovčič |
+| b143 | 2. 5. 1818 | Maria | Griblje 26 | Joannes Brinc | Maria Strauss | Nicolaus Križan, Maria Križan |
+| b143 | 4. 5. 1818 | Anna | Griblje 24 | Matheus Filak | Anna Jakovčič | Joannes Pesdirz, Maria Ruf... [~] |
+| b143 | 11. 6. 1818 | Anna | Griblje 20 | Michael Pouscheg [~] | Catharina Šimec | Stanislaus Millek, Maria Urik |
+| b144 | 14. 6. 1818 | Petrus | Griblje 22 | Joannes Millek | Anna Malešič | Georgius Malešič, Maria Križan |
+| b144 | 2. 7. 1818 | Joannes | Griblje 27 | Joannes Malešič | Catharina Sajovitz [~] | Georgius Strauss, Dorothea Križan |
+| b144 | 10. 7. 1818 | Anna | Griblje 66 | Georgius Križan | Maria Jaklič | Michael Križan, Anna Stipanič |
+
+**Opažanja dela 27 (01729):** 19 vpisov; v tej knjigi skupaj 356, v vseh knjigah 1426.
