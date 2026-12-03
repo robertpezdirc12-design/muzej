@@ -126,3 +126,38 @@ Na b025 ni gribljskih vpisov.
 | b028 | 16./17. 2. 1834 | Mathias | Griblje 64 | Nicolaus Filak | Catharina Milič | Mario Krišan, Anna Brinc |
 
 **Opažanja dela 7:** oče Georg Pesdirz/Pidirz zapisan pri hišah 41 in 54 (1833) — samo prepis. Skupaj: 70 vpisov.
+
+## Knjiga 01730, del 8: slike b029–b036 (marec 1834 – april 1835)
+
+| Slika | Datum | Otrok | Hiša | Oče | Mati | Botra / boter |
+|---|---|---|---|---|---|---|
+| b029 | 7. 3. 1834 | Mathias | Griblje 45 | Georg Strauss | Anna Dragoš | Peter Vuk, Barbara Strucelj |
+| b029 | 9. 3. 1834 | Peter | Griblje 64 | Georg Pošek | Dorothea Brinc | Mathias Pidirz [~], Anna Malešič |
+| b029 | 9. 3. 1834 | Maria | Griblje 4 | — | Hellena [~] | Mathias Kohan [~], Anna Kral |
+| b029 | 26. 4. 1834 | Georg | Griblje 35 | Nicolaus Krišan | Catharina Filak | Nicolaus Milič [~], Maria Russ |
+| b030 | 4. 5. 1834 | Peter | Griblje 24 | Mathias Brinc | Maria Deklič | Georg Krišan, Catharina Munič [~] |
+| b030 | 22. 5. 1834 | Peter | Griblje 18 | Peter Šimic | Maria Sterbenc | **Mathias Pidirz** (boter), Barbara Jakoščič |
+| b030 | 4. 6. 1834 | Maria | Griblje 50 | **Johann Pesdirz** | Maria Brinc | **Mathias Pidirz**, Catharina Klobučar |
+| b030 | 7. 6. 1834 | Anna | Griblje 33 | Michael Deklič | Maria Malešič | Michael Husič, Maria Russ |
+| b031 | 19. 7. 1834 | Nicolaus | Griblje 10 | Mathias Mrasing [~] | **Catharina Pidirz** | Johann Malešič, Dorothea Jakoščič |
+| b031 | 24. 8. 1834 | Matarias [~] | Griblje 5 | Johann Strucelj | Anna Jakoščič | Mathias Stranc [~], Anna Klobučar [~] |
+| b031 | 7. 9. 1834 | Johann | Griblje 22 | Johann Milič | Anna Šinic [~] | Michael Husič, Maria [~] |
+| b031 | 19. 9. 1834 | Marcus | Griblje 28 | Georg Brinc | Anna Filak | Mathias Krišan, **Maria Pidirz** |
+| b032 | 12. 10. 1834 | Mathias | Griblje 14 | Mathias Pasdirz [~] | Maria Husič | Georg Vuk, Bartolomej Strucelj |
+| b032 | 22./23. 10. 1834 | Maria | Griblje 68 | Nicolaus Milič | Margaretha Bedarič [~] | Nicolaus Pošek, **Anna Pesdirz** |
+| b032 | 29. 10. 1834 | Catharina | Griblje 13 | Mathias Jakoščič | Barbara Šimic | Mathias Šimic, **Anna Pidirz** |
+| b032 | 30. 10. 1834 | Anna | Griblje 49 | **Johann Pesdirz** | Maria Jakoščič | **Mathias Pidirz**, Maria Filak |
+| b032 | 1. 11. 1834 | Mathias | Griblje 40 | **Mathias Perdirz** [Pesdirz] | Maria Filak | Johann Klobučar, Dorothea Krišan |
+| b033 | 1. 11. 1834 | Georg | Griblje 50 | **Mathias Pesdirz** | Catharina Muc | Mathias Strucelj, **Maria Pidirz** |
+| b033 | 26. 11. 1834 | Catharina | Griblje 46 | Mathias Klobučar | Catharina [~] | **Peter Pedirz** (boter), Barbara Strucelj |
+| b033 | 7. 12. 1834 | Peter | Griblje 11 | Mathias Stranič [~] | Catharina Jakoščič | **Mathias Pedirz** (boter), Catharina Dragoš |
+| b033 | 9./10. 12. 1834 | Maria | Griblje 66 | Johann Krišan | Anna Krišan | **Johann Pedirz** (boter), Dorothea Klobučar |
+| b034 | 6. 1. 1835 | Catharina | Griblje 6 | Johann Jakoščič | Catharina Šinic | Marcus Dragoš, Dorothea Jakoščič |
+| b034 | 16. 1. 1835 | Mathias | Griblje 64 | Mathias Virbičar [~] | Anna Hofmann | Joseph Kelko, Barbara Krišan |
+| b034 | 27. 1. 1835 | Mathias | Griblje 19 | Mathias Šimic | Anna [~] | Mathias Jakoščič, Maria Millek |
+| b035 | 1. 2. 1835 | Mathias | Griblje 48 | Johann Klobučar | Anna Klebic [~] | Mathias Strucelj, **Catharina Pedirz** |
+| b035 | 16. 3. 1835 | Johann | Griblje 54 | Peter Kišan [~] | Anna Ablašič [~] | Peter Filak, Dorothea Šimic |
+| b035 | 18. 3. 1835 | Marcus | Griblje 70 | Marcus Strauss | Maria Malešič | Peter Vuk, Barbara Strucelj |
+| b035 | 2. 4. 1835 | Georg | Griblje 22 | Georg Vuk | Anna Jakoščič | Mathias Šimic, Maria Pedirc [~] |
+
+**Opažanja dela 8:** na b036 ni gribljskih vpisov. Očeta z zapisom Pesdirz/Pedirz sta zdaj pogosta (h. 50 dvakrat novembra 1834 — različni materi, kot zapisano; h. 49, h. 40) — samo prepis, brez sklepov o istovetnosti osev. Skupaj: **98 vpisov**.
