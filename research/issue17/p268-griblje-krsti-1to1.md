@@ -1462,3 +1462,14 @@ Opomba: na b055 in b056 ni gribljskih vpisov.
 | b054 | 28. 7. 1875 | Johann | Griblje 57 | Michael Lozar | Barbara Starašinič | Johann Klobučar, Barbara Brodarič |
 
 **Opažanja dela 13 (04104):** 3 vpisi; v tej knjigi skupaj 85, v vseh knjigah 862.
+
+## Knjiga 04104, del 14: slike b057–b060 (september–november 1875)
+
+Opomba: na b057, b058 in b060 ni gribljskih vpisov.
+
+| Slika | Datum | Otrok | Hiša | Oče | Mati | Botra / boter |
+|---|---|---|---|---|---|---|
+| b059 | 18. 10. 1875 | Katarina | Griblje 48 | Joannes Klobučar | Barbara Pezdirec | Anton Brodarič, Agnes Strucelj |
+| b059 | 28. 10. 1875 | Nicolaus | Griblje 68 | Johann Urh | Maria Požek | Michael Lozar, Anna Požek |
+
+**Opažanja dela 14 (04104):** 2 vpisa; v tej knjigi skupaj 87, v vseh knjigah 864.

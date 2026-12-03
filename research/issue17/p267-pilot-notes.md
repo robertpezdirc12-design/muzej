@@ -1132,3 +1132,7 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 ## Nadaljevanje 172: Krsti 04104 del 13 (b053–b056) — P516
 
 - 3 vpisi (jun–jul 1875); b055–b056 brez Gribelj. Knjiga 04104: 85, skupaj **862**.
+
+## Nadaljevanje 173: Krsti 04104 del 14 (b057–b060) — P517
+
+- 2 vpisa (okt 1875); b057, b058, b060 brez Gribelj. Knjiga 04104: 87, skupaj **864**.
