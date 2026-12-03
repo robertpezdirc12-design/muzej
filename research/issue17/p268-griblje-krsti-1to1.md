@@ -1648,3 +1648,18 @@ Opomba: b105 je ponovitev strani z b104 (z vloženim listkom 1908), brez novih v
 | b112 | 4. 7. 1879 | Dorothea | Griblje 44 | Mathias Strucelj | Agnes, roj. Klobučar | Markus Straus, Maria Klobučar |
 
 **Opažanja dela 27 (04104):** 8 vpisov; v tej knjigi skupaj 153, v vseh knjigah 930.
+
+## Knjiga 04104, del 28: slike b113–b116 (julij–oktober 1879)
+
+Opomba: na b114 ni gribljskih vpisov.
+
+| Slika | Datum | Otrok | Hiša | Oče | Mati | Botra / boter |
+|---|---|---|---|---|---|---|
+| b113 | 17. 7. 1879 | Maria | Griblje 1 | Nikolaus Željko | Maria, roj. Križan | Johann Jakoščič, Maria Jakoščič |
+| b113 | 4. 8. 1879 | Margaretha | Griblje 46 | Markus Klobučar | Katharina, roj. Strucelj | Mathias Strucelj, Maria Jakoščič |
+| b115 | 29. 8. 1879 | Maria | Griblje 72 | Marco Straus | Katharina Dragoš | Jure Dragoš, Agnes Strucelj |
+| b115 | 1. 9. 1879 | Catharina | Griblje 62 | Anton Kure | Barbara, roj. Križan | Mathias Milek, Barbara Brodarič |
+| b116 | 26. 9. 1879 | Johann | Griblje 47 | Peter Klobučar | Katharina, roj. Brula [~] | Markus Straus, Maria Lasič [~] |
+| b116 | 9. 10. 1879 | Anna | Griblje 57 | Mihael Lozar | Barbara Starašinič | Anton Brodarič, Barbara Klobučar |
+
+**Opažanja dela 28 (04104):** 6 vpisov; v tej knjigi skupaj 159, v vseh knjigah 936.
