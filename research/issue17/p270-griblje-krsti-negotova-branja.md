@@ -6,12 +6,12 @@ Pregled je izpeljan iz registra `p269-griblje-krsti-register.csv` (prepis p268, 
 
 | Knjiga | Vpisov | Vpisov z vsaj enim [~] | [~] pri očetu | [~] pri materi | [~] pri botrih | [~] pri otroku/datumu |
 |---|---:|---:|---:|---:|---:|---:|
-| 01729 | 516 | 251 | 77 | 124 | 146 | 9 |
+| 01729 | 516 | 242 | 72 | 120 | 142 | 9 |
 | 01730 | 352 | 219 | 92 | 110 | 156 | 5 |
 | 01731 | 425 | 336 | 189 | 207 | 256 | 3 |
 | 04104 | 293 | 78 | 34 | 28 | 36 | 0 |
 
-Kontrolni seznam (očetov ali materin priimek negotov/manjka): **688 vpisov**. Pri preverbi ima prednost očetov priimek, ker nosi družinsko pripadnost otroka v poznejših virih.
+Kontrolni seznam (očetov ali materin priimek negotov/manjka): **680 vpisov**. Pri preverbi ima prednost očetov priimek, ker nosi družinsko pripadnost otroka v poznejših virih.
 
 ## Kontrolni seznam
 
@@ -63,15 +63,7 @@ Kontrolni seznam (očetov ali materin priimek negotov/manjka): **688 vpisov**. P
 | 01729 / b074 | 29. 4. 1807 | Joannes | 35 | Jakobus Stipanich | Anna | materin priimek |
 | 01729 / b077 | 17. 10. 1807 | Dorothea | 33 | ... Križan [~] | Catharina Mihelič | očetov priimek |
 | 01729 / b077 | 29. 10. 1807 | Mathaeus | 37 | ... Pederz | Maria Perley [~] | očetov priimek, materin priimek |
-| 01729 / b078 | 12. 12. 1807 | Matheus | 10 | Nicolaus Filak | Anna Staro... [~] | materin priimek |
-| 01729 / b078 | 16. 12. 1807 | Peter | 38 | Georgius Klebušar [~] | Catharina Horvath | očetov priimek |
-| 01729 / b079 | 5. 2. 1808 | Matheus | 29 | Nicolaus H... [~] | Maria Pezdirc | očetov priimek |
-| 01729 / b081 | 25. 3. 1808 | Anna | 38 | Marcus Pezdirc | Anna Cetko... [~] | materin priimek |
-| 01729 / b081 | 3. 5. 1808 | Maria | 8 | Matheus Jakovčič | Dorothea Dragoš [~] | materin priimek |
-| 01729 / b082 | 23. 5. 1808 | Georgius in Mattheus (dvojčka) | 26 | Michael Brinc | Anna Jur... [~] | materin priimek |
-| 01729 / b082 | 12. 7. 1808 | Petrus | 7 | Joannes Urik [~] | Maria Klepec | očetov priimek |
-| 01729 / b083 | 10. 7. 1808 | Maria | 13 | Georgius Tomas [~] | Catharina Filak | očetov priimek |
-| 01729 / b084 | 20. 8. 1808 | Michael | 1 | Nicolaus Šimič [~] | Maria Jasnevič [~] | očetov priimek, materin priimek |
+| 01729 / b084 | 20. 8. 1808 | Michael | 1 | Nicolaus Sunich | Maria Jameinich [~] | materin priimek |
 | 01729 / b085 | 11. 10. 1808 | Franciscus | 24 | Mathaeus Pez... [~] | Maria Mas... [~] | očetov priimek, materin priimek |
 | 01729 / b085 | 15. 10. 1808 | Nicolaus | 44 | Matheus Filak | Anna Panc [~] | materin priimek |
 | 01729 / b086 | 17. 10. 1808 | Mathias | 14 | ... Šimec [~] | Anna Pezdirc | očetov priimek |
