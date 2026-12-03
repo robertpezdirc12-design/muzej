@@ -1364,3 +1364,17 @@ Slika b001 je platnica, b002 naslovni list (»Podzemelj R 1848–1870«). Nova k
 | b028 | 3./4. 4. 1873 | Maria | Griblje 37 | Michael Husić | Katharina Kambič | Mathias Urh, Maria Pehlič |
 
 **Opažanja dela 6 (04104):** 9 vpisov; v tej knjigi skupaj 40, v vseh knjigah 817. Prehod v leto 1873 (b026).
+
+## Knjiga 04104, del 7: slike b029–b032 (april–avgust 1873)
+
+| Slika | Datum | Otrok | Hiša | Oče | Mati | Botra / boter |
+|---|---|---|---|---|---|---|
+| b029 | 13. 4. 1873 | Marcus | Griblje 13 | Mathias Jakoščič | Maria Filak | Michael Pezdirec, Maria Jakoščič |
+| b029 | 1. 5. 1873 | Johann | Griblje 50 | Marcus Pezdirec | Margareta Klepec | Michael Husić, Katharina Pezdirec |
+| b030 | 14. 6. 1873 | Antonius | Griblje 49 | Antonius Brodarič | Barbara Pezdirec | Peter Pezdirec, Maria Pehlič |
+| b031 | 4. 7. 1873 | Johann | Griblje 1 | Nicolaus Želko | Anna Žunić | Johann Jakoščič, Katharina Jakoščič |
+| b031 | 22. 7. 1873 | Georg († 12. 3. 1938) | Griblje 20 | Peter Pezdirec | Katharina Pehlič | Mathias Milik, Katharina Klobučar |
+| b032 | 1. 8. 1873 | Georgius | Griblje 69 | Joanes Husić | Barbara Prijanović | Joannes Brinc, Maria Pezdirec |
+| b032 | 9. 8. 1873 | Mathias | Griblje 74 | Mathias Kambič | Katharina Brinc | Mathias Stubler, Margareta Brodarič |
+
+**Opažanja dela 7 (04104):** 7 vpisov; v tej knjigi skupaj 47, v vseh knjigah 824. Marcus Pezdirec × Margareta Klepec (h.50) in Anton Brodarič × Barbara Pezdirec (h.49) nadaljujeta.

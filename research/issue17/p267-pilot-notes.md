@@ -1104,3 +1104,7 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 ## Nadaljevanje 165: Krsti 04104 del 6 (b025–b028) — P509
 
 - 9 vpisov (dec 1872–apr 1873); knjiga 04104: 40, skupaj **817**.
+
+## Nadaljevanje 166: Krsti 04104 del 7 (b029–b032) — P510
+
+- 7 vpisov (apr–avg 1873); knjiga 04104: 47, skupaj **824**.
