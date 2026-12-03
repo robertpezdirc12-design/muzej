@@ -1692,3 +1692,17 @@ Opomba: na b120 ni gribljskih vpisov (začetek leta 1880).
 | b124 | 31. 3. 1880 | Anna | Griblje 35 | Mathias Križan | Anna, roj. Požek | Georg Koško [~], Maria Urh |
 
 **Opažanja dela 30 (04104):** 8 vpisov; v tej knjigi skupaj 172, v vseh knjigah 949.
+
+## Knjiga 04104, del 31: slike b125–b128 (maj–julij 1880)
+
+| Slika | Datum | Otrok | Hiša | Oče | Mati | Botra / boter |
+|---|---|---|---|---|---|---|
+| b125 | 2. 5. 1880 | Anna | Griblje 74 | Mathias Rambič [~] | Katharina, roj. Borine [~] | Joannes Milek, Barbara Brodarič |
+| b126 | 13. 5. 1880 | Anna | Griblje 19 | Johann Križe [~] | Maria Šodec [~] | Georg Šimec, Katharina Milek |
+| b126 | 22. 5. 1880 | Maria | Griblje 37 | Michael Hušič | Katharina, roj. Rambič | Mathias Urh, Katharina Jakoščič |
+| b127 | 29./30. 5. 1880 | Peter | Griblje 7 | Andreas Foster [~] | Margaretha, roj. Strucelj | Georg Šimec, Maria Strucelj |
+| b127 | 11. 6. 1880 | Joannes | Griblje 31 | Johann Požek | Maria, roj. Pinc [~] | Johann Kuhar, Barbara Brodarič |
+| b128 | 22. 6. 1880 | Joannes | Griblje 24 | Mathias Porin [~] | Barbara, roj. Jakoščič | Georg Kralj, Maria Stibler [~] |
+| b128 | 9. 7. 1880 | Anna | Griblje 42 | Georg Pezdirec | Dorothea Križan | Miko Križan, Maria Pezdirec |
+
+**Opažanja dela 31 (04104):** 7 vpisov; v tej knjigi skupaj 179, v vseh knjigah 956.
