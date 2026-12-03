@@ -30,3 +30,19 @@ b001 = platnica (»Liber Baptismalis … 1829–1847«). b002 = str. 1 (januar�
 | b008 | 19. 10. 1829 | Joannes | Griblje 71 | Nicolaus Strauss | Anna Milič | **Joannes Pesdirz** (boter), Barbara Kruzel [~] |
 
 **Opažanja dela 2:** na b006 ni gribljskih vpisov. Priimek v oblikah Pesdirz/Pidirz se pojavlja kot priimek matere (Griblje 33, 1829; prim. Griblje 10) in botra (Griblje 71) — samo prepis.
+
+## Knjiga 01730, del 3: slike b009–b012 (oktober 1829 – april 1830)
+
+| Slika | Datum | Otrok | Hiša | Oče | Mati | Botra / boter |
+|---|---|---|---|---|---|---|
+| b009 | 20. 10. 1829 | Georgius | Griblje 57 | Joseph Šelko [~] | Maria Jurajščič [~] | **Marcus Pesdirz**, **Maria Pesdirz** |
+| b009 | 12. 11. 1829 | Joannes | Griblje 29 | Laurentius Millek | Anna Urbaš [~] | Nicolaus [~], Catharina Malešič |
+| b011 | 15. 1. 1830 | Mathias | Griblje 33 | Michael Deklič | Maria Malešič | Mathias Krišan, Maria Russ [~] |
+| b011 | 23. 1. 1830 | Anna | Griblje 49 | Nicolaus Šimic | Maria Jakoščič | **Georg Pesdirz** (boter), Maria [~] |
+| b012 | 27./28. 2. 1830 | Mathias | Griblje 31 | Nicolaus Pošek | Catharina Hotuj [~] | Nicolaus Vurič [~], Anna Millek |
+| b012 | 10. 3. 1830 | Barbara | Griblje 35 | Peter Filak | Maria Šinic [~] | Mathias Strucelj [~], Dorothea Vuk [~] |
+| b012 | 15. 3. 1830 | Georgius | Griblje 50 | **Mathias Pidirz** | Catharina Muc [~] | Mathias Strucelj [~], **Maria Pidirz** |
+| b012 | 20./21. 3. 1830 | Marcus | Griblje 20 | **Marcus Pidirz** | Anna Pinko [~] | Mathias Klobučar, Catharina [~] |
+| b012 | 12. 4. 1830 | (mrtvorojen) | Griblje 37 | Michael Hus [~] | Catharina Košan [~] | — |
+
+**Opažanja dela 3:** na b010 ni gribljskih vpisov (gribljski očeti se sicer pojavljajo tudi zunaj vasi, npr. Michael Pesdirz, Krasinec 28 — v prepis niso vključeni, ker kraj ni Griblje). Prvič v tej knjigi sta kot **očeta** iz Gribelj zapisana Mathias Pidirz (h. 50) in Marcus Pidirz (h. 20), oba marca 1830 — samo prepis.
