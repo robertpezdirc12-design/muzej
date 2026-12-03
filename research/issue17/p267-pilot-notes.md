@@ -1707,3 +1707,9 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 - Preverjene slike 1847 (dela 23–24, konec knjige 01730); popravki v p268 in izpeljanih datotekah.
 - Popravki: b137 botra Mathias-a (h. 56) Katharina Pošek; b138 oče Mathias-a (h. 42) Georg **Pedirz**, botra Maria Pedirz (prej zapisano »Pszdirz«); b141 druga botra Johanna (h. 52) Aloysia …; b142 boter Mathias Novak potrjen.
 - S tem je knjiga 01730 preverjena do konca (b143); odprta negotova branja v težki kurzivi 1845–1847 ostajajo zbrana v kontrolnem seznamu.
+
+## Nadaljevanje 293: Preverba negotovih branj 01731, slike b003–b006 (P637)
+
+- Izdelani izrezi za celo knjigo 01731 v /tmp/crops31/ (372 datotek); preverjen del 1 (1848); popravki v p268 in izpeljanih datotekah.
+- Popravki: b003 Peter Klobučar potrjen, mati Dorothea Dragoš, botra Katharina Pošek; Joseph Šimic potrjen; starša Katharina-e (h. 14) Mathias Pedirz in Maria Husič; b004 mati Markus-a (h. 6) Anna Tonc, boter Michael Pedirz; oče Dorothea-e (h. 23) Nikolaus Krischan; b005 botra Dorothea Klobučar, starša Maria-e (h. 21) Johann Pošek in Barbara Dragoš, Anna Pedirz potrjena, mati Ana-e (h. 52) Anna Pošek; b006 oče Michaela (h. 23) Georg Jakoščič.
+- Negotovo ostaja: posamezni botri/starši v delu 1 — zbrano v kontrolnem seznamu.

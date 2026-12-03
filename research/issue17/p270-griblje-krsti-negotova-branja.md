@@ -8,10 +8,10 @@ Pregled je izpeljan iz registra `p269-griblje-krsti-register.csv` (prepis p268, 
 |---|---:|---:|---:|---:|---:|---:|
 | 01729 | 516 | 115 | 26 | 43 | 86 | 8 |
 | 01730 | 352 | 83 | 33 | 44 | 74 | 4 |
-| 01731 | 425 | 336 | 189 | 207 | 256 | 3 |
+| 01731 | 425 | 336 | 183 | 202 | 254 | 3 |
 | 04104 | 293 | 78 | 34 | 28 | 36 | 0 |
 
-Kontrolni seznam (očetov ali materin priimek negotov/manjka): **477 vpisov**. Pri preverbi ima prednost očetov priimek, ker nosi družinsko pripadnost otroka v poznejših virih.
+Kontrolni seznam (očetov ali materin priimek negotov/manjka): **470 vpisov**. Pri preverbi ima prednost očetov priimek, ker nosi družinsko pripadnost otroka v poznejših virih.
 
 ## Kontrolni seznam
 
@@ -148,24 +148,17 @@ Kontrolni seznam (očetov ali materin priimek negotov/manjka): **477 vpisov**. P
 | 01730 / b142 | 25. 12. 1847 | Johann | 33 | Michael [~] | Maria [~] | očetov priimek, materin priimek |
 | 01730 / b142 | 28. 12. 1847 | Maria | 8 | Nicolaus [~] | Maria [~] | očetov priimek, materin priimek |
 | 01731 / b003 | 3. 1. 1848 | Katharina | 18 | Georg [~] | Maria [~] | očetov priimek, materin priimek |
-| 01731 / b003 | 3. 1. 1848 | Mathias | 47 | Peter Klobučar [~] | Dorothea [~] | očetov priimek, materin priimek |
-| 01731 / b003 | 10. 1. 1848 | Maria | 36 | Joseph Šimic [~] | Maria Jakoščič | očetov priimek |
 | 01731 / b003 | 11. 1. 1848 | Maria | 24 | Jakob Starc [~] | Maria Leljak [~] | očetov priimek, materin priimek |
 | 01731 / b003 | 24. 1. 1848 | Maria | 16 | Mathias Klobučar | Maria [~] | materin priimek |
 | 01731 / b003 | 28. 1. 1848 | Katharina | 24 | Jakob [~] | Anna [~] | očetov priimek, materin priimek |
 | 01731 / b003 | 9. 2. 1848 | Mathias | 23 | Peter Novak | Anna [~] | materin priimek |
-| 01731 / b003 | 13. 2. 1848 | Katharina | 14 | **Mathias Pedirz** [~] | Maria [~] | očetov priimek, materin priimek |
 | 01731 / b003 | 17. 2. 1848 | Mathias | 34 | Markus [~] | Katharina [~] | očetov priimek, materin priimek |
 | 01731 / b004 | 9. 3. 1848 | Katharina | 2 | Mathias [~] | Katharina [~] | očetov priimek, materin priimek |
-| 01731 / b004 | 9. 4. 1848 | Markus | 6 | Georg [~] | Anna [~] | očetov priimek, materin priimek |
-| 01731 / b004 | 5. 5. 1848 | Dorothea | 23 | Nikolaus [~] | Katharina Filak | očetov priimek |
+| 01731 / b004 | 9. 4. 1848 | Markus | 6 | Georg [~] | Anna Tonc | očetov priimek |
 | 01731 / b004 | 9. 5. 1848 | Johann | 21 | Mathias [~] | Maria Jakoščič | očetov priimek |
 | 01731 / b005 | 21. 5. 1848 | Georg | 32 | **Johann Pedirz** | Maria [~] | materin priimek |
-| 01731 / b005 | 28. 5. 1848 | Maria | 21 | Johann [~] | Barbara [~] | očetov priimek, materin priimek |
-| 01731 / b005 | 9. 6. 1848 | Anna | 52 | **Johann Pedirz** | Anna [~] | materin priimek |
 | 01731 / b005 | 24. 6. 1848 | Mathias | 26 | Johann [~] | Maria Klobučar | očetov priimek |
 | 01731 / b006 | 5. 9. 1848 | Katharina | 12 | Georg [~] | Helena [~] | očetov priimek, materin priimek |
-| 01731 / b006 | 9. 9. 1848 | Michael | 23 | Georg [~] | Barbara Jakoščič | očetov priimek |
 | 01731 / b006 | 1. 10. 1848 | Michael | 9 | Jakob Klobučar | [~] Kovač [~] | materin priimek |
 | 01731 / b006 | 16. 10. 1848 | Maria | 58 | Markus [~] | Katharina [~] | očetov priimek, materin priimek |
 | 01731 / b007 | 1. 11. 1848 | Johann | 17 | Anton Jakoščič | Anna [~] | materin priimek |
