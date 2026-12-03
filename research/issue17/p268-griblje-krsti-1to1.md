@@ -1028,3 +1028,21 @@ Slika b001 je platnica, b002 naslovni list (»Podzemelj R 1848–1870«). Nova k
 | b114 | 29. 7. 1863 | Anna | Griblje 19 | Johann [~] | Katarina [~] | Nikolaus Muc, Maria Krucel |
 
 **Opažanja dela 28 (01731):** 6 vpisov; v tej knjigi skupaj 297, v obeh knjigah 649. Sliki b111 in b113 brez gribljskih vpisov.
+
+## Knjiga 01731, del 29: slike b115–b118 (avgust 1863 – januar 1864)
+
+| Slika | Datum | Otrok | Hiša | Oče | Mati | Botra / boter |
+|---|---|---|---|---|---|---|
+| b115 | 4. 9. 1863 | Barbara | Griblje 34 | Johann Filak | Anna Dehlić | Georg Želko, Maria Urh |
+| b116 | 11. 10. 1863 | Markus | Griblje 72 | Markus Kraus | Katarina Dragos | Mathias Krucel, Maria Dragos |
+| b116 | 15. 10. 1863 | Michael | Griblje 14 | **Michael Pezdirec** | Anna Brinc | Mathias Peček, Maria Jakoščič |
+| b116 | 17. 10. 1863 | Barbara | Griblje 58 | Markus Peček | Anna Brinc | Nikolaus Muc, Anna [~] |
+| b117 | 7. 11. 1863 | Nicolaus | Griblje 51 | Peter [~] | Maria Filak | Mathias [~], Anna Krizan |
+| b117 | 15. 11. 1863 | Maria | Griblje 67 | Mathias Peček | **Maria Perdirec** | **Georg Perdirec**, Katarina Novak |
+| b117 | 18. 11. 1863 | Maria | Griblje 41 | Franz [~] | Maria [~] | Georg Klepec, Margaretha Klepec |
+| b117 | 25. 11. 1863 | Maria | Griblje 29 | Michael [~] | Maria Stabler | Johann [~], **Margaretha Pezdirec** |
+| b118 | 3. 1. 1864 | Joanes | Griblje 12 | Joanes Dragos | Anna Dragos | Peter Jakoščič, Katarina Jakoščič |
+| b118 | 3. 1. 1864 | Agnes | Griblje 44 | Mathias Krucel | Agnes Klobučar | Martin Kraus, Maria Klobučar |
+| b118 | 7. 1. 1864 | Mathias | Griblje 23 | Mathias Brinc | Maria Milch | Mathias Stabler, Maria Peček |
+
+**Opažanja dela 29 (01731):** 11 vpisov; v tej knjigi skupaj 308, v obeh knjigah 660. Hiša 14: Michael Pezdirec × Anna Brinc (Anna 1860, Michael 1863); hiša 67 zdaj z obliko Perdirec.
