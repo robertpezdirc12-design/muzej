@@ -2092,3 +2092,20 @@ Opomba: na b025 ni gribljskih vpisov. Branje je pogosto negotovo [~].
 | b028 | 10. 3. 1800 | Georgius | Griblje 27 | Georgius Leparec | Catharina Zamar [~] | Joan B... [~], Maria Pederz |
 
 **Opažanja dela 7 (01729):** 8 vpisov (od tega dvojčka h.29); v tej knjigi skupaj 61, v vseh knjigah 1131.
+
+## Knjiga 01729, del 8: slike b029–b032 (april–november 1800)
+
+Opomba: na b029 ni gribljskih vpisov. Branje je pogosto negotovo [~].
+
+| Slika | Datum | Otrok | Hiša | Oče | Mati | Botra / boter |
+|---|---|---|---|---|---|---|
+| b030 | 27. 5. 1800 | Peter | Griblje 11 | Joan Šimec | Anna Delibič [~] | Nicolaus Jalov... [~], Anna Šimec |
+| b030 | 10. 6. 1800 | Maria | Griblje 29 | Nicolaus Feliak | Anna Kambič | Joan Vu... [~], Ana Jakovčič |
+| b030 | 4. 8. 1800 | Anna | Griblje 28 | Georgius Šimec | Anna Šimec | Marko Pederz, Anna Pederz |
+| b031 | 2. 9. 1800 | Anna | Griblje 18 | Thomas Pederz [~] | Maria Post... [~] | Gregorius Pederz, Anna ... [~] |
+| b031 | 11. 9. 1800 | Catharina | Griblje 6 | Michael Jastkovič [~] | Anna Galovec | Joan Millek, Anna Šimič |
+| b031 | 28. 9. 1800 | Michael | Griblje 28 | Mathias Pehlić | Catharina Malle... [~] | Mathias Križan, Anna ... [~] |
+| b032 | 7. 10. 1800 [~] | Nicolaus | Griblje 1 | Michael Jurič [~] | Maria Horvat | Nicolaus Jakovčič, Dorothea Jakovčič |
+| b032 | 27. 11. 1800 | Joannes | Griblje 8 | Nicolaus Jakovčič | Ana Brinc | Joannes Feliak, Ana St... [~] |
+
+**Opažanja dela 8 (01729):** 8 vpisov; v tej knjigi skupaj 69, v vseh knjigah 1139.
