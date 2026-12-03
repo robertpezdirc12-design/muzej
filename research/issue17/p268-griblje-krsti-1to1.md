@@ -2133,3 +2133,17 @@ Opomba: branje stare kurzive je pogosto negotovo [~].
 | b036 | 15. 8. 1801 | Mathias | Griblje 9 | Mathias ... [~] | Ana Jakovčič | Joannes Urh, Ana Jakovčič |
 
 **Opažanja dela 9 (01729):** 15 vpisov; v tej knjigi skupaj 84, v vseh knjigah 1154.
+
+## Knjiga 01729, del 10: slike b037–b040 (september 1801–junij 1802)
+
+Opomba: na b039 ni gribljskih vpisov. Branje je pogosto negotovo [~].
+
+| Slika | Datum | Otrok | Hiša | Oče | Mati | Botra / boter |
+|---|---|---|---|---|---|---|
+| b037 | 20. 9. 1801 | Catharina | Griblje 43 | Matheus Križan | Dorothea ... [~] | Johan Pederz, Dorothea ... [~] |
+| b038 | 1. 11. 1801 | Barbara | Griblje 36 | Georgius Križan | Margaretha Perc [~] | Gregorius Pederz, Anna ... [~] |
+| b038 | 6. 11. 1801 | Maria | Griblje 3 | Mathe Križan | Catharina Pehlić | Johan Feliak, Anna Pederz |
+| b040 | 28. 5. 1802 | Joannes | Griblje 28 | Joannes Drulla | Maria Pedierz | Petrus Šimec, Catharina Lopar [~] |
+| b040 | 19. 6. 1802 | Anna | Griblje 33 | Mathias Pehlić | Catharina Mall... [~] | Stanislaus ... [~], Catharina Križan |
+
+**Opažanja dela 10 (01729):** 5 vpisov; v tej knjigi skupaj 89, v vseh knjigah 1159.
