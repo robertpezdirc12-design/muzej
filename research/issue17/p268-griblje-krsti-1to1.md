@@ -1621,3 +1621,15 @@ Opomba: na b103 ni gribljskih vpisov.
 | b104 | 2. 12. 1878 | Barbara | Griblje 67 | Mathias Jakoščič | Maria Pezdirec | Georg Pezdirec, Katharina Novak |
 
 **Opažanja dela 25 (04104):** 4 vpisi; v tej knjigi skupaj 142, v vseh knjigah 919.
+
+## Knjiga 04104, del 26: slike b105–b108 (december 1878–februar 1879)
+
+Opomba: b105 je ponovitev strani z b104 (z vloženim listkom 1908), brez novih vpisov; na b107 ni gribljskih vpisov. Na b106 je prehod v leto 1879.
+
+| Slika | Datum | Otrok | Hiša | Oče | Mati | Botra / boter |
+|---|---|---|---|---|---|---|
+| b106 | 8./9. 1. 1879 | Mathias | Griblje 51 | Mathias Urh | Maria Brodarič | Georg Pezdirec, Ana Filak |
+| b108 | 22. 2. 1879 | Anna | Griblje 68 | Johann Urh | Maria Požek | Michael Lozar, Katharina Leitković [~] |
+| b108 | 27. 2. 1879 | Maria | Griblje 16 | Mathias Filak | Anna Nemanić | Mathias Križan, Dorothea Križan |
+
+**Opažanja dela 26 (04104):** 3 vpisi; v tej knjigi skupaj 145, v vseh knjigah 922.
