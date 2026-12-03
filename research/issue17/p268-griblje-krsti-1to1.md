@@ -1000,3 +1000,18 @@ Slika b001 je platnica, b002 naslovni list (»Podzemelj R 1848–1870«). Nova k
 | b105 | 20. 3. 1862 | Johann | Griblje 24 | Peter Brinc | Anna Kraus | Josip Krucel, Anna Peček |
 
 **Opažanja dela 26 (01731):** 11 vpisov; v tej knjigi skupaj 283, v obeh knjigah 635. Slika b106 brez gribljskega vpisa. Hiša 54: Georg Simić × Anna Pezdirec (Johann 1859, Mathias 1862).
+
+## Knjiga 01731, del 27: slike b107–b110 (maj 1862 – december 1862)
+
+| Slika | Datum | Otrok | Hiša | Oče | Mati | Botra / boter |
+|---|---|---|---|---|---|---|
+| b108 | 12. 7. 1862 | Anna | Griblje 44 | Mathias [~] | Agnes Klobučar | Peter Klobučar, Katarina Štraus |
+| b108 | 31. 7. 1862 | Jacobus | Griblje 7 | Andreas Totter | Margaretha Krucelj | [~] |
+| b108 | 10. 8. 1862 | Georg | Griblje 26 | Johann Brinc | Maria Simić | **Marko Pezdirec**, Maria Stabler |
+| b109 | 9. 9. 1862 | Michael | Griblje 13 | Mathias Jakoščič | **Maria Pezdirec** | **Michael Pezdirec**, Maria Peček |
+| b109 | 12. 9. 1862 | Mathias | Griblje 37 | Michael [~] | Anna Filak | Mathias [~], Maria [~] |
+| b109 | 6. 10. 1862 | N. (mrtvorojen) | Griblje 64 | Mathias [~] | **Anna Pezdirec** | — |
+| b110 | 16. 11. 1862 | Martin | Griblje 45 | Marko Kraus | Sara [~] | Michael [~], **Katharina Pezdirec** |
+| b110 | 24. 12. 1862 | Barbara | Griblje 29 | Mathias Milch | Katarina Simić | Michael [~], Barbara Peček |
+
+**Opažanja dela 27 (01731):** 8 vpisov; v tej knjigi skupaj 291, v obeh knjigah 643. Slika b107 brez gribljskega vpisa. Oblika priimka zdaj dosledno »Pezdirec«.
