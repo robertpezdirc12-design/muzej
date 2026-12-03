@@ -1539,3 +1539,9 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 
 - Preverjenih 8 slik (1817–1818; konec dela 27 in začetek dela 28); b141 in b145 brez gribljskih vpisov potrjeno. Popravki v p268 in izpeljanih datotekah.
 - Večji popravki: b142 Maria (h. 1) — starša Matheus Šunič in Barbara Jenderšič (prej obe imeni »...«). b143: botra Ana-e (h. 24) Maria Rus; oče Ana-e (h. 20) potrjen Michael Pousheg. b144: mati Joannes-a (h. 27) Catharina Sajovitz potrjena. b146: oče Catharina-e (h. 64) Mathias Verbič (prej »Uerbič«). b148: mati Nicolaus-a (h. 38) Margaretha Marenčič in mati Maria-e (h. 42) Maria Jaklovič potrjeni; boter Dorothea-e (h. 37) Michael Dehlič.
+
+## Nadaljevanje 264: Preverba negotovih branj 01729, slike b149–b156 (P608)
+
+- Preverjenih 8 slik (1819–1820; konec dela 28 in večina dela 29); popravki v p268 in izpeljanih datotekah.
+- Večji popravki: b150 Margaretha — hiša popravljena 13 → 15 (na sliki jasno 15); mati Joannes-a (h. 65) Dorothea Jurajevčič; oče Michaela (h. 10) potrjen Michael Kurre. b153: mati Georgius-a (h. 52) Anna Starešinič. b154: mati Georgius-a (h. 24) Barbara Steier potrjena. b155: oče Catharina-e (h. 54) Nicolaus Leparec (zapis »Loparz«, prej »Lopanz«). b156: mati Georgius-a (h. 7) Barbara Jarnevič.
+- Negotovo ostaja: botra Franciscus-a Magdalena … (b151).

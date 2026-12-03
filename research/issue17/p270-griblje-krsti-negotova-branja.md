@@ -6,12 +6,12 @@ Pregled je izpeljan iz registra `p269-griblje-krsti-register.csv` (prepis p268, 
 
 | Knjiga | Vpisov | Vpisov z vsaj enim [~] | [~] pri očetu | [~] pri materi | [~] pri botrih | [~] pri otroku/datumu |
 |---|---:|---:|---:|---:|---:|---:|
-| 01729 | 516 | 153 | 39 | 61 | 97 | 8 |
+| 01729 | 516 | 147 | 37 | 57 | 97 | 8 |
 | 01730 | 352 | 219 | 92 | 110 | 156 | 5 |
 | 01731 | 425 | 336 | 189 | 207 | 256 | 3 |
 | 04104 | 293 | 78 | 34 | 28 | 36 | 0 |
 
-Kontrolni seznam (očetov ali materin priimek negotov/manjka): **606 vpisov**. Pri preverbi ima prednost očetov priimek, ker nosi družinsko pripadnost otroka v poznejših virih.
+Kontrolni seznam (očetov ali materin priimek negotov/manjka): **600 vpisov**. Pri preverbi ima prednost očetov priimek, ker nosi družinsko pripadnost otroka v poznejših virih.
 
 ## Kontrolni seznam
 
@@ -82,12 +82,6 @@ Kontrolni seznam (očetov ali materin priimek negotov/manjka): **606 vpisov**. P
 | 01729 / b137 | 20. 1. 1817 | Mathias | 10 | Michael Kur... [~] | Barbara Jankovitsch | očetov priimek |
 | 01729 / b137 | 17. 3. 1817 | Georgius | 49 | Michael Šimec | Dorothea Kopez [~] | materin priimek |
 | 01729 / b137 | 22. 3. 1817 | Anna | 19 | Stanislaus Kral | Catharina Luksnitsch [~] | materin priimek |
-| 01729 / b150 | 1. 5. 1819 | Joannes | 65 | Marcus Brinc | Dorothea ... [~] | materin priimek |
-| 01729 / b150 | 6. 5. 1819 | Michael | 10 | Michael Kurre [~] | Barbara Jankovič | očetov priimek |
-| 01729 / b153 | 11. 10. 1819 | Georgius | 52 | Petrus Pesdirz | Anna ... [~] | materin priimek |
-| 01729 / b154 | 30. 1. 1820 | Georgius | 24 | Michael Brinc | Barbara Steier [~] | materin priimek |
-| 01729 / b155 | 29. 2. 1820 | Catharina | 54 | Nicolaus Lopanz [~] | Maria Brinc | očetov priimek |
-| 01729 / b156 | 13. 3. 1820 | Georgius | 7 | Marcus Lukenič | Barbara ... [~] | materin priimek |
 | 01729 / b159 | 31. 10. 1820 | Anna | 43 | Nicolaus Brula | Anna ... [~] | materin priimek |
 | 01729 / b165 | 27. 8. 1821 | Matheus | 66 | Marcus Brinc | Dorothea ... [~] | materin priimek |
 | 01729 / b168 | 9. 4. 1822 | Marcus | 44 | Nicolaus Hušič [~] | Barbara Petech | očetov priimek |
