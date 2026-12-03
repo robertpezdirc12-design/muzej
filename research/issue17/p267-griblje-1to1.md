@@ -236,12 +236,12 @@ Imensko prebrane vse vrstice, v katerih je vsaj en od zakoncev iz Gribelj (v vir
 | 5. 3. 1848 [~] | Martin [~] (12, 45, vdovec) | Maria Filak (Griblje 23, 29) — znotraj Gribelj |
 | 13. 11. 1848 | Joseph Predrig [~] (10, 39) | Theresia [~] (Gradac [~] 33, 24) |
 | 13. 11. 1848 | Georg [~] (29, 27) | **Anna Pridrig (Griblje 20, 20)** — znotraj Gribelj |
-| 14. 2. 1849 | Markus [~] (13, 42) | Anna [~] (Gradac [~] 1, 33, vdova) |
+| 14. 2. 1849 | Georg Jakoščič (13, 42) | Anna Jakoščič [~] (Griblje 7, 33, vdova) — znotraj Gribelj (preverjeno ob povečanem izrezu s46, P427) |
 | 14. 2. 1849 | Mathias Lužan [~] (24, 46, vdovec) | Katharina [~] (Griblje 64, 30) — znotraj Gribelj |
 | 14. 2. 1849 | Georg [~] (19, 20) | Katharina [~] (Krasinec 4, 20) |
 | 14. 2. 1849 | Niklas Milč (19, 28, vdovec) | Barbara Vojinč [~] (Krasinec 35, 24) |
 | 14. 2. 1849 | Georg [~] (30, 28) | Maria [~] (Krasinec 6, 36) |
-| 14. 2. 1849 | Johann Krišan (63, 29, vdovec) | Maria [~] (Griblje 49, 22) — znotraj Gribelj |
+| 14. 2. 1849 | Johann Krišan (63, 29, vdovec) | Maria Šinič [~] (Griblje 49, 22) — znotraj Gribelj (preverjeno ob povečanem izrezu s46, P427) |
 | 14. 2. 1849 | Misael [~] (19) | Katharina [~] (Gradac [~] 25, 17) |
 | 14. 2. 1849 | Niklas [~] (37) | Maria [~] (Krasinec 40, 19) |
 | 2. 5. 1849 | Mathias [~] (42) | Margaretha [~] (Krasinec 18, 46) |

@@ -759,3 +759,9 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 ## Nadaljevanje 83: Griblje — kazalo priimkov (P426)
 
 - PR #69 zdruzen v main (1a81135). Iz registra izdelano `p267-griblje-kazalo-priimkov.md`: 329 omemb gribljskih oseb pod 137 zapisi priimkov, razvrsceno po obliki, kot je zapisana v viru (Pesdirz/Peddirz/Pezdirc/Pesdirc loceno, brez združevanja); 60 omemb z necitljivim priimkom v posebni skupini. Vsaka omemba: datum, ime, hisa, vloga, zakonec.
+
+## Nadaljevanje 84: Griblje — preverba branja ob povečanih izrezi (P427)
+
+- PR #70 zdruzen v main (8a95140). Generiranih 10 povečanih izrezov stolpcev imen (s44–s49, s58–s61, `gr3/`, po uporabi odstranjenih).
+- Ob izrezu s46 potrjeni/popravljeni 2 branji za 14. 2. 1849: Georg Jakoščič (13) × Anna Jakoščič [~] (Griblje 7, vdova) — prej obe imeni [~], nevesta prej napačno umesčena; Maria Šinič [~] (Griblje 49) kot nevesta Johanna Krišana. Ostala negotova branja ostajajo [~] — pisava obdobja je tudi ob povečavi delno nečitljiva; brez ugibanja.
+- Register in kazalo priimkov regenerirana po popravkih.
