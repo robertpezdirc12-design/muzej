@@ -234,28 +234,28 @@ Na b025 ni gribljskih vpisov.
 
 | Slika | Datum | Otrok | Hiša | Oče | Mati | Botra / boter |
 |---|---|---|---|---|---|---|
-| b057 | 24. 2. 1838 | Mathias | Griblje 44 | Mathias Strucelj | Barbara Peteh [~] | Peter Vuk, **Katharina Pedirz** |
+| b057 | 24. 2. 1838 | Mathias | Griblje 44 | Mathias Strucelj | Barbara Peteh | Peter Vuk, **Katharina Pedirz** |
 | b057 | 6./7. 3. 1838 | Dorothea | Griblje 49 | **Johann Pedirz** | Maria Jakoščič | Joseph Kelko, Katharina Filak |
-| b057 | 21./22. 3. 1838 | Georg | Griblje 48 | Johann Klobučar | Anna Klepec [~] | Mathias Strucelj, **Katharina Pedirz** |
-| b057 | 22. 3. 1838 | Anna | Griblje 60 | Joseph Kelko | Maria Jurajščič | **Johann Pedirz**, Katharina Pedirz [~] |
+| b057 | 21./22. 3. 1838 | Georg | Griblje 48 | Johann Klobučar | Anna Klebec | Mathias Strucelj, **Katharina Pedirz** |
+| b057 | 22. 3. 1838 | Anna | Griblje 60 | Joseph Kelko | Maria Jurajščič | **Johann Pedirz**, Katharina Pedirz |
 | b057 | 12./13. 4. 1838 | Hyeronimus | Griblje 73 | Hyeronimus von Thianich | Anna Strauss | [~] (organist), [~] |
 | b058 | 30. 6. 1838 | Peter | Griblje 20 | **Marcus Pedirz** | Anna Jakoščič | Nicolaus Milch, Katharina Klobučar |
-| b059 | 9. 9. 1838 | Catharina | Griblje 37 | Michael Štefan [~] | Catharina Krischan | **Marcus Pedirz**, Maria Deklič |
+| b059 | 9. 9. 1838 | Catharina | Griblje 37 | Michael Husič | Catharina Krischan | **Marcus Pedirz**, Maria Deklič |
 | b060 | 3. 10. 1838 | Michael | Griblje 19 | Mathias Šimic | Anna Jakoščič | Mathias Jakoščič, Maria Milch |
-| b060 | 31. 10. 1838 | Nicolaus | Griblje 11 | Mathias Brunc [~] | Catharina Jakoščič | **Peter Pedirz**, Catharina Dragoš [~] |
+| b060 | 31. 10. 1838 | Nicolaus | Griblje 11 | Mathias Munič | Catharina Jakoščič | **Peter Pedirz**, Catharina Dragoš |
 | b060 | 31. 10. 1838 | Catharina | Griblje 24 | Mathias Filak | **Catharina Pedirz** | Peter Vuk, Barbara Strucelj |
 | b060 | 24. 11. 1838 | Nicolaus | Griblje 65 | Marcus Brinc | Dorothea Šimic | Michael Pošek, Maria Pošek |
 | b061 | 1. 12. 1838 | Margareth | Griblje 26 | Johann Brinc | Maria Strauss | Mathias Krischan, Maria Brinc |
-| b061 | 12. 12. 1838 | Georg | Griblje 30 | Mathias Kubleš [~] | Anna Malešič | Peter Šimic, Dorothea Krischan |
-| b061 | 15. 12. 1838 | Maria | Griblje 72 | Marcus Franz [~] | Maria Malešič | Mathias Strucelj, Dorothea Vuk |
+| b061 | 12. 12. 1838 | Georg | Griblje 30 | Mathias Kubleš | Anna Malešič | Peter Šimic, Dorothea Krischan |
+| b061 | 15. 12. 1838 | Maria | Griblje 72 | Marcus Strauss | Maria Malešič | Mathias Strucelj, Dorothea Vuk |
 | b061 | 19. 12. 1838 | Maria | Griblje 28 | Georg Brinc | Anna Filak | Nicolaus Filak, **Maria Pedirz** |
-| b062 | 21. 1. 1839 | Mathias | Griblje 9 | Peter Jakoščič | Maria Krischan | Mathias Munic [~], Anna Dragoš |
+| b062 | 21. 1. 1839 | Mathias | Griblje 9 | Peter Jakoščič | Maria Krischan | Mathias Šunič, Anna Dragoš |
 | b062 | 21. 1. 1839 | Marcus | Griblje 46 | Mathias Klobučar | Katharina Jakoščič | **Peter Pedirz**, Barbara Strucelj |
 | b062 | 12. 2. 1839 | Katharina | Griblje 18 | Peter Šimic | Maria Sterbenc | **Mathias Pedirz**, Barbara Jakoščič |
 | b063 | 7. 4. 1839 | Georg (nezakonski) | Griblje 67 | (oče ni vpisan) | Anna [~] | Johann Malešič, Katharina Malešič |
-| b063 | 16. 4. 1839 | Margareth | Griblje 5 | Johann Strucelj | Katharina [~] | Mathias Filak, Anna Klepec |
+| b063 | 16. 4. 1839 | Margareth | Griblje 5 | Johann Strucelj | Katharina Agnič | Mathias Filak, Anna Klebec |
 | b063 | 17. 4. 1839 | Anna | Griblje 71 | Nicolaus Strauss | Anna Brinc | Marcus Strucelj, Dorothea Vuk |
-| b064 | 20. 4. 1839 | Anna | Griblje 24 | Marcus Brinc [~] | Dorothea [~] | Georg Munic [~], **Anna Pedirz** |
+| b064 | 20. 4. 1839 | Anna | Griblje 24 | Marcus Brinc | Dorothea [~] | Georg Munič, **Anna Pedirz** |
 
 **Opažanja dela 12 (samo prepis):** hiša 49 (Johann Pedirz × Maria Jakoščič) se pojavi 1834, 1837 in zdaj 7. 3. 1838; hiša 24 izmenično z očetoma Mathias Brinc in Mathias Filak (ženi Maria Deklič oz. Catharina Pedirz). Skupaj: **167 vpisov**.
 

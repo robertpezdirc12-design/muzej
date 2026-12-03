@@ -1647,3 +1647,9 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 - Preverjene slike 1837–1838 (del 11); popravki v p268 in izpeljanih datotekah.
 - Popravki: b049 boter Ana-e (h. 22) Michael **Pošek** (prej »Deklič«); mati Johanna (h. 5) Katharina Agnič, botra Maria Klebec (prej »Klobučar«); oče Johanna (h. 7) Johann Tošer; b052 botra Matthaeus-a (h. 3) Mathias Filak in Michaela (h. 50) Mathias Strucelj; mati Michaela (h. 65) Margaretha Prodarič potrjena; b054 boter Martina (h. 24) Mathias **Šunič** (prej »Šumic«); b056 botra Maria-e (h. 68) Anna Pošek potrjena; starša Mathias-a (h. 35) Peter Brinc in Maria **Jaklevič** (prej »Jakoščič«).
 - Negotovo ostaja: botri Johanna (b049, h. 7).
+
+## Nadaljevanje 283: Preverba negotovih branj 01730, slike b057–b064 (P627)
+
+- Preverjene slike 1838–1839 (del 12); popravki v p268 in izpeljanih datotekah. Za b059, b060 in b061 izdelani povečani detajli.
+- Popravki: b057 Barbara Peteh potrjena; mati Georg-a (h. 48) Anna **Klebec** (prej »Klepec«); botra Ana-e (h. 60) Katharina Pedirz potrjena; b059 oče Catharina-e (h. 37) Michael **Husič** (prej »Štefan«); b060 oče Nicolaus-a (h. 11) Mathias **Munič** (prej »Brunc«), botra Catharina Dragoš potrjena; b061 Mathias Kubleš potrjen, oče Maria-e (h. 72) Marcus **Strauss** (prej »Franz«); b062 boter Mathias-a (h. 9) Mathias **Šunič** (prej »Munic«); b063 mati Margareth (h. 5) Katharina Agnič; b064 oče Ana-e (h. 24) Marcus Brinc potrjen, boter Georg Munič.
+- Negotovo ostaja: botri Hyeronimus-a (b057, h. 73), mati Georg-a nezak. (b063, h. 67) in mati Ana-e (b064, h. 24) Dorothea …

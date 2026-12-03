@@ -31,10 +31,10 @@ Izpeljano programsko iz imenskega prepisa `p268-griblje-krsti-1to1.md` (skripta 
 | Šimic | 23 |
 | Milch | 21 |
 | Millek | 20 |
+| Strauss | 20 |
 | Pesdirz | 20 |
 | Krischan | 20 |
 | Pezdirc | 19 |
-| Strauss | 19 |
 | Milek | 17 |
 | Peček | 17 |
 | Strucelj | 15 |
@@ -79,9 +79,9 @@ Izpeljano programsko iz imenskega prepisa `p268-griblje-krsti-1to1.md` (skripta 
 | Milch | 12 |
 | Pošek | 11 |
 | Pesdirz | 11 |
-| Strauss | 8 |
+| Strauss | 9 |
 | Deklič | 8 |
-| Husič | 7 |
+| Husič | 8 |
 | Vuk | 7 |
 
 ### Knjiga 01731 (1848–1870) — očetje
@@ -149,8 +149,8 @@ Izpeljano programsko iz imenskega prepisa `p268-griblje-krsti-1to1.md` (skripta 
 | Milek | 65 |
 | Krischan | 63 |
 | Urik | 58 |
+| Strauss | 52 |
 | Peček | 52 |
-| Strauss | 51 |
 | Millek | 48 |
 | Pederz | 47 |
 
