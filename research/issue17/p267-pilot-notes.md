@@ -1084,3 +1084,7 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 ## Nadaljevanje 160: Krsti 04104 del 1 (b001–b008) — P504
 
 - Začetek knjige 04104 (1871–1885): 7 vpisov (feb–maj 1871); skupaj vse knjige **784**.
+
+## Nadaljevanje 161: Krsti 04104 del 2 (b009–b012) — P505
+
+- 7 vpisov (jul–nov 1871); knjiga 04104: 14, skupaj **791**.
