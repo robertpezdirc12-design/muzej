@@ -2567,3 +2567,35 @@ Opomba: pisava zdaj jasnejša, priimki pogosto s pripono »-itsch/-schitsch«; o
 | b144 | 10. 7. 1818 | Anna | Griblje 66 | Georgius Križan | Maria Jaklič | Michael Križan, Anna Stipanič |
 
 **Opažanja dela 27 (01729):** 19 vpisov; v tej knjigi skupaj 356, v vseh knjigah 1426.
+
+## Knjiga 01729, del 28: slike b145–b152 (september 1818–oktober 1819)
+
+Opomba: branje zdaj razmeroma jasno; oblika priimka večinoma »Pefsdirz/Pesdirz«. Slika b145 brez gribljskih vpisov.
+
+| Slika | Datum | Otrok | Hiša | Oče | Mati | Botra / boter |
+|---|---|---|---|---|---|---|
+| b146 | 9. 9. 1818 | Georgius | Griblje 58 | Georgius Požeg | Dorothea Brinc | Georgius Malešič, Dorothea Pezdirc |
+| b146 | 14. 9. 1818 | Maria | Griblje 35 | Petrus Filak | Maria Šimec | Petrus Pezdirc, Maria Russ |
+| b146 | 18. 9. 1818 | Barbara | Griblje 34 | Marcus Šimec | Anna Filak | Joannes Pezdirc, Maria Klobučar |
+| b146 | 22. 9. 1818 | Mathaeus | Griblje 48 | Georgius Klobučar | Catharina Urik | Joannes Pezdirc, Maria Russ |
+| b146 | 26. 9. 1818 | Catharina | Griblje 64 | Mathias Uerbič [~] | Anna Šimec | Georgius Šimec, Anna Šimec |
+| b147 | 18. 10. 1818 | Nicolaus | Griblje 47 | Nicolaus Strauss | Anna Brinc | Marcus Russ, Dorothea Urik |
+| b147 | 31. 10. 1818 | Anna | Griblje 34 | Joannes Pezdirc | Maria Požeg | Mathaeus Pezdirc, Anna Pezdirc |
+| b148 | 23. 11. 1818 | Nicolaus | Griblje 38 | Georgius Šimec | Margaretha Marenčič [~] | Joannes Pezdirc, Maria Klobučar |
+| b148 | 13. 12. 1818 | Maria | Griblje 42 | Matheus Pezdirc | Maria Jaklovič [~] | Joannes Pezdirc, Catharina Pezdirc |
+| b148 | 15. 12. 1818 | Dorothea | Griblje 37 | Petrus Križan | Maria Millek | Michael ... [~], Catharina Pezdirc |
+| b148 | 19. 12. 1818 | Joannes | Griblje 29 | Stanislaus Millek | Anna Urbas | Michael Jakovčič, Catharina Požek |
+| b149 | 10. 2. 1819 | Marcus | Griblje 36 | Matheus Križan | Dorothea Urik | Petrus Pezdirc, Dora Pezdirc |
+| b150 | 22. 4. 1819 | Margaretha | Griblje 13 | Nicolaus Kral | Anna Filak | Petrus Filak, Catharina Šimec |
+| b150 | 1. 5. 1819 | Joannes | Griblje 65 | Marcus Brinc | Dorothea ... [~] | Michael Požeg, Catharina Požek |
+| b150 | 6. 5. 1819 | Michael | Griblje 10 | Michael Kurre [~] | Barbara Jankovič | Michael Jakovčič, Catharina Malešič |
+| b151 | 7. 5. 1819 | Franciscus | Griblje 59 | Franz Pichler | Hellena Janklin | Sebastian Leitner, Magdalena ... [~] |
+| b151 | 12. 5. 1819 | Marcus | Griblje 47 | Marcus Klobučar | Dorothea Križan | Petrus Pezdirc, Maria Russ |
+| b151 | 20. 5. 1819 | Marcus | Griblje 63 | Georgius Križan | Dorothea Križan | Nicolaus Šimec, Dorothea Pezdirc |
+| b151 | 28. 6. 1819 | Maria | Griblje 8 | Matheus Jakovčič | Dorothea Dragoš | Marcus Dragoš, Maria Dragoš |
+| b151 | 5. 7. 1819 | Nicolaus | Griblje 68 | Nicolaus Vurič | Maria Pezdirc | Joannes Pezdirc, Dora Pezdirc |
+| b152 | 5. 8. 1819 | Marcus | Griblje 49 | Michael Šimec | Dorothea Lukinič | Joannes Pezdirc, Dora Pezdirc |
+| b152 | 7. 9. 1819 | Maria | Griblje 72 | Marcus Strauss | Maria Malešič | Marcus Russ, Dorothea Vurič |
+| b152 | 1. 10. 1819 | Catharina | Griblje 62 | Nicolaus Križan | Catharina Malešič | Nicolaus Brinc, Dorothea Urik |
+
+**Opažanja dela 28 (01729):** 23 vpisov; v tej knjigi skupaj 379, v vseh knjigah 1449.
