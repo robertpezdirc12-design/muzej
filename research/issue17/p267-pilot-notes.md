@@ -878,3 +878,7 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 ## Nadaljevanje 110: Krsti 01730, del 21 (b129–b132) — P453
 
 - 8 vpisov (dec 1846–mar 1847); skupaj **330**.
+
+## Nadaljevanje 111: Krsti 01730, del 22 (b133–b136) — P454
+
+- 9 vpisov (mar–jul 1847); skupaj **339**.

@@ -484,3 +484,19 @@ Na b025 ni gribljskih vpisov.
 | b132 | 2. 3. 1847 | Maria (nezakonska) | Griblje 3 | — (nezakonski) | Antonia Novak | Mathias [~], Maria [~] |
 
 **Opažanja dela 21:** Skupaj: **330 vpisov**.
+
+## Knjiga 01730, del 22: slike b133–b136 (marec 1847 – julij 1847)
+
+| Slika | Datum | Otrok | Hiša | Oče | Mati | Botra / boter |
+|---|---|---|---|---|---|---|
+| b133 | 13. 3. 1847 | Maria | Griblje 36 | Joseph [~] | Maria [~] | Joseph [~], Maria [~] |
+| b133 | 14. 3. 1847 | Maria | Griblje 60 | **Markus Pedirz** | Anna [~] | Michael [~], Katharina Pedirz |
+| b134 | 21. 4. 1847 | Georg (pripis: †14. 8. 1925) | Griblje 4 | Georg [~] | Katharina Puja [~] | Joseph [~], Katharina Novak [~] |
+| b134 | 15. 5. 1847 | Anton | Griblje 2 | Johann [~] | Anna [~] | Mathias [~], Maria [~] |
+| b134 | 20. 5. 1847 | Anton | Griblje 22 | Martin [~] | Katharina [~] | Georg [~], [~] |
+| b135 | 3. 6. 1847 | Maria | Griblje 13 | Markus [~] | Anna [~] | Anton [~], Maria [~] |
+| b135 | 21. 6. 1847 | Anna | Griblje 68 | Nicolaus Milch | Margaretha [~] | **Markus Pedirz**, Anna [~] |
+| b135 | 7. 7. 1847 | Anna | Griblje 4 | Mathias [~] | Katharina [~] | Markus Jakoščič, Maria [~] |
+| b136 | 17. 7. 1847 | Anna | Griblje 72 | Lorenz [~] | Agnes [~] | Johann [~], [~] |
+
+**Opažanja dela 22:** Skupaj: **339 vpisov**.
