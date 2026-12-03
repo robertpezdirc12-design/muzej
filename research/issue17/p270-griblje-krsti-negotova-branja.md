@@ -7,11 +7,11 @@ Pregled je izpeljan iz registra `p269-griblje-krsti-register.csv` (prepis p268, 
 | Knjiga | Vpisov | Vpisov z vsaj enim [~] | [~] pri očetu | [~] pri materi | [~] pri botrih | [~] pri otroku/datumu |
 |---|---:|---:|---:|---:|---:|---:|
 | 01729 | 516 | 115 | 26 | 43 | 86 | 8 |
-| 01730 | 352 | 210 | 89 | 105 | 148 | 5 |
+| 01730 | 352 | 202 | 87 | 98 | 142 | 5 |
 | 01731 | 425 | 336 | 189 | 207 | 256 | 3 |
 | 04104 | 293 | 78 | 34 | 28 | 36 | 0 |
 
-Kontrolni seznam (očetov ali materin priimek negotov/manjka): **570 vpisov**. Pri preverbi ima prednost očetov priimek, ker nosi družinsko pripadnost otroka v poznejših virih.
+Kontrolni seznam (očetov ali materin priimek negotov/manjka): **563 vpisov**. Pri preverbi ima prednost očetov priimek, ker nosi družinsko pripadnost otroka v poznejših virih.
 
 ## Kontrolni seznam
 
@@ -89,13 +89,6 @@ Kontrolni seznam (očetov ali materin priimek negotov/manjka): **570 vpisov**. P
 | 01729 / b206 | 11. 9. 1828 | Mathe | 8 | Mathe Jakovčič | Dora ... [~] | materin priimek |
 | 01729 / b207 | 7. 12. 1828 | Maria | 51 | Joannes ... [~] | Johanna Šunič | očetov priimek |
 | 01730 / b005 | 17. 6. 1829 | (brez imena — mrtvorojen [~]) | 22 | — | — | očetov priimek, materin priimek |
-| 01730 / b009 | 20. 10. 1829 | Georgius | 57 | Joseph Šelko [~] | Maria Jurajščič [~] | očetov priimek, materin priimek |
-| 01730 / b009 | 12. 11. 1829 | Joannes | 29 | Laurentius Millek | Anna Urbaš [~] | materin priimek |
-| 01730 / b012 | 27./28. 2. 1830 | Mathias | 31 | Nicolaus Pošek | Catharina Hotuj [~] | materin priimek |
-| 01730 / b012 | 10. 3. 1830 | Barbara | 35 | Peter Filak | Maria Šinic [~] | materin priimek |
-| 01730 / b012 | 15. 3. 1830 | Georgius | 50 | **Mathias Pidirz** | Catharina Muc [~] | materin priimek |
-| 01730 / b012 | 20./21. 3. 1830 | Marcus | 20 | **Marcus Pidirz** | Anna Pinko [~] | materin priimek |
-| 01730 / b012 | 12. 4. 1830 | (mrtvorojen) | 37 | Michael Hus [~] | Catharina Košan [~] | očetov priimek, materin priimek |
 | 01730 / b013 | 28. 5. 1830 | Anna | 2 | Georgius Zoitkovič [~] | Katharina Rosmann | očetov priimek |
 | 01730 / b013 | 15. 6. 1830 | Johann Baptist | 60 | Johann Wituš [~] | Josepha [~] | očetov priimek, materin priimek |
 | 01730 / b013 | 25. 6. 1830 | Catharina | 1 | [~] | Margaretha Jurajščič [~] | očetov priimek, materin priimek |

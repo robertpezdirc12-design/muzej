@@ -82,7 +82,7 @@ Izpeljano programsko iz imenskega prepisa `p268-griblje-krsti-1to1.md` (skripta 
 | Strauss | 8 |
 | Deklič | 8 |
 | Vuk | 8 |
-| Strucelj | 7 |
+| Husič | 7 |
 
 ### Knjiga 01731 (1848–1870) — očetje
 

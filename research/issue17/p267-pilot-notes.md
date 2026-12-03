@@ -1585,3 +1585,9 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 
 - Začetek preverbe knjige 01730 (1829); povečani izrezi v `/tmp/crops30/`. Popravki v p268 in izpeljanih datotekah.
 - Popravki: b002 mati Peter-a (h. 31) Anna Adlešič, botra Michael Šimic in Maria Filak; mati Mathe-ja (h. 24) Maria Dehlič (prej »Deklič«), boter Georgius Krišan; oče Georgius-a (h. 2) Jure Cvitkovič (prej »Pere«), boter Andreas Pidirz; b003 oče Mathe-ja (h. 67) Jure Pošek potrjen, botra Anna Malešič; b004 oče Mare (h. 13) Mathe Jakoščič potrjen; b007 mati Mathe-ja (h. 67) Margaretha Jaklič potrjena, boter Joseph Šelko (prej »Miklo«); b008 mati Miko-ja (h. 10) Catharina Pidirz potrjena, boter Ivan Malešič (prej Georg); botra Mathe-ja (h. 33) Peter Ulich in Maria Rus; botra Joannes-a (h. 71) Barbara Kruzel.
+
+## Nadaljevanje 272: Preverba negotovih branj 01730, slike b009–b012 (P616)
+
+- Preverjene slike 1829–1830 (del 3); popravki v p268 in izpeljanih datotekah.
+- Popravki: b009 oče Georgius-a (h. 57) Joseph Šelko potrjen, mati Maria Jurajevčič; oče Joannes-a (h. 29) **Stanislaus** Millek (prej Laurentius), mati Anna Urbaš potrjena, boter Nicolaus Pošek; b011 botri Maria Rus in Maria Šelko; b012 mati Mathias-a (h. 31) Catharina Hotujc, boter Nicolaus Vurič potrjen; mati Barbare (h. 35) Maria Šinc (»Shinz«), botra Mathias Strucelj in Dorothea Vith (»Vith«); mati Georgius-a (h. 50) Catharina Muc potrjena; mati Marcus-a (h. 20) Anna Pinko; starša mrtvorojenega (h. 37) Michael Husič in Catharina Krišan (prej »Hus/Košan«).
+- Negotovo ostaja: botra Marcus-a (h. 20) Catharina ….
