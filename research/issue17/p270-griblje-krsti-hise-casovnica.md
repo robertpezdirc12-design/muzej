@@ -1929,7 +1929,7 @@ Skupaj 1586 vpisov; 81 različnih hišnih številk (1–88, ne vse so zasedene);
 |---|---|---|---|---|
 | 26. 6. 1841 | Margareth | Marcus Brinc | Dorothea Bukovec | 01730 / b081 |
 | 4. 3. 1844 | Maria | Marcus Brinc | Dorothea Bukovz | 01730 / b102 |
-| 17. 11. 1845 | Katharina | Martin Brinc [~] | Dorothea Lieberig [~] | 01730 / b116 |
+| 17. 11. 1845 | Katharina | Martin Brinc | Dorothea Lieberig | 01730 / b116 |
 | 14. 4. 1849 | Markus in Georg (dvojčka) | Martin [~] | [~] Ludwig [~] | 01731 / b009 |
 | 15. 6. 1850 | N. (mrtvorojen) | Markus [~] | [~] Ludwig [~] | 01731 / b023 |
 | 9. 8. 1873 | Mathias | Mathias Kambič | Katharina Brinc | 04104 / b032 |

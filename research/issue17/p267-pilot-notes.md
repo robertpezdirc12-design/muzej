@@ -1683,3 +1683,9 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 - Preverjene slike 1844–1845 (del 17); popravki v p268 in izpeljanih datotekah.
 - Popravki: b102 starša Maria-e (h. 67) Wenzel Prajs in Barbara Batinick; b103 mati Maria-e nezak. (h. 60) Katharina Kralj; žena Johanna Kralja (h. 17) Margaretha **Jakša** (enako popravljeno tudi pri b088, 1842); b104 botra Anna Pedirz; b105 Nicolaus Muz potrjen; b106 starša Ana-e (h. 5) Johann Strucelj in Catharina Agnič, Marcus Pošek potrjen, Sara Jakoščič potrjena; b108 starša Michaela (h. 25) Michael **Jurajčič** in Maria **Jaklevič** (prej »Jurečič/Saklevič«), Michael Jurajčič potrjen tudi pri Peter-u (h. 29).
 - Negotovo ostaja: botri pri b102 (h. 67), b103 (h. 60) in botra Marcus-a (b106, h. 3).
+
+## Nadaljevanje 289: Preverba negotovih branj 01730, slike b109–b116 (P633)
+
+- Preverjene slike 1845 (del 18); pisava od sredine 1845 precej težja (nov pisar), zato razrešenih manj vpisov; popravki v p268 in izpeljanih datotekah.
+- Popravki: b110 boter Maria-e (h. 35) Mathias Milch potrjen; b116 starša Katharina-e (h. 74) Martin Brinc in Dorothea Lieberig potrjena.
+- Negotovo ostaja (težka pisava): b109 (h. 67), b112 (h. 26 in 51), b113 (h. 9 in hiša neznana), b115 (h. 20 in 28), b116 (h. 17) — za poznejšo podrobno preverbo z detajli.

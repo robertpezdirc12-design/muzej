@@ -416,7 +416,7 @@ Na b025 ni gribljskih vpisov.
 | b109 | 31. 1. 1845 | Georg | Griblje 42 | **Georg Pedirz** | Catharina Starošinič | **Mathias Pedirz**, **Maria Pedirz** |
 | b109 | 20. 2. 1845 | Catharina | Griblje 65 | Nicolaus Milch | Margaretha Brodarec | **Marcus Pedirz**, Catharina Malešič |
 | b110 | 5. 3. 1845 | Georg | Griblje 58 | Marcus Pošek | Catharina Brodarec | Mathias Milch, Dorothea Klobučar |
-| b110 | 7. 3. 1845 | Maria | Griblje 35 | Nicolaus Krischan | Catharina Filak | Mathias Milch [~], Barbara Strucelj |
+| b110 | 7. 3. 1845 | Maria | Griblje 35 | Nicolaus Krischan | Catharina Filak | Mathias Milch, Barbara Strucelj |
 | b110 | 27. 3. 1845 | Johann | Griblje 49 | **Johann Pedirz** | Maria Jakoščič | Joseph Kelko, Maria Klobučar |
 | b110 | 2. 4. 1845 | Peter | Griblje 18 | Peter Šimic | Maria Sterbenc | **Johann Pedirz**, Barbara Jakoščič |
 | b111 | 27. 4. 1845 | Georg | Griblje 67 | Georg Pošek | Maria Šmajgl | Mathias Klobučar, Margaretha Milch |
@@ -428,7 +428,7 @@ Na b025 ni gribljskih vpisov.
 | b113 | 31. 8. 1845 | Anna | Griblje [~] | [~] | Anna [~] | Georg [~], Maria [~] |
 | b115 | 25. 10. 1845 | Martin | Griblje 20 | **Marcus Pedirz** | Anna Krischan | Michael Milch [~], [~] |
 | b115 | 31. 10. 1845 | Nikolaus | Griblje 28 | Georg Brinc | Anna Filak | Georg [~], Maria [~] |
-| b116 | 17. 11. 1845 | Katharina | Griblje 74 | Martin Brinc [~] | Dorothea Lieberig [~] | Georg [~], [~] |
+| b116 | 17. 11. 1845 | Katharina | Griblje 74 | Martin Brinc | Dorothea Lieberig | Georg [~], [~] |
 | b116 | 2. 12. 1845 | Johann | Griblje 17 | Martin [~] | **Catharina Pedirz** [~] | Mathias [~], Catharina [~] |
 
 **Opažanja dela 18 (samo prepis):** od sredine 1845 se pisava v knjigi spremeni in je precej težje berljiva — negotova branja so označena [~] in jih bo treba ob koncu knjige posebej preveriti. Slika b114 brez jasno berljivega gribljskega vpisa. Skupaj: **299 vpisov**.

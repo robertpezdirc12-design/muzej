@@ -7,11 +7,11 @@ Pregled je izpeljan iz registra `p269-griblje-krsti-register.csv` (prepis p268, 
 | Knjiga | Vpisov | Vpisov z vsaj enim [~] | [~] pri očetu | [~] pri materi | [~] pri botrih | [~] pri otroku/datumu |
 |---|---:|---:|---:|---:|---:|---:|
 | 01729 | 516 | 115 | 26 | 43 | 86 | 8 |
-| 01730 | 352 | 86 | 39 | 50 | 78 | 5 |
+| 01730 | 352 | 85 | 38 | 49 | 77 | 5 |
 | 01731 | 425 | 336 | 189 | 207 | 256 | 3 |
 | 04104 | 293 | 78 | 34 | 28 | 36 | 0 |
 
-Kontrolni seznam (očetov ali materin priimek negotov/manjka): **483 vpisov**. Pri preverbi ima prednost očetov priimek, ker nosi družinsko pripadnost otroka v poznejših virih.
+Kontrolni seznam (očetov ali materin priimek negotov/manjka): **482 vpisov**. Pri preverbi ima prednost očetov priimek, ker nosi družinsko pripadnost otroka v poznejših virih.
 
 ## Kontrolni seznam
 
@@ -107,7 +107,6 @@ Kontrolni seznam (očetov ali materin priimek negotov/manjka): **483 vpisov**. P
 | 01730 / b113 | 4. 8. 1845 | Jakob | 26 | [~] | [~] | očetov priimek, materin priimek |
 | 01730 / b113 | 12. 8. 1845 | Maria | 9 | Johann Jakoščič | Maria [~] | materin priimek |
 | 01730 / b113 | 31. 8. 1845 | Anna |  | [~] | Anna [~] | očetov priimek, materin priimek |
-| 01730 / b116 | 17. 11. 1845 | Katharina | 74 | Martin Brinc [~] | Dorothea Lieberig [~] | očetov priimek, materin priimek |
 | 01730 / b116 | 2. 12. 1845 | Johann | 17 | Martin [~] | **Catharina Pedirz** [~] | očetov priimek, materin priimek |
 | 01730 / b117 | 15. 12. 1845 | Anton | 7 | Johann [~] | Helena [~] | očetov priimek, materin priimek |
 | 01730 / b119 | 24. 1. 1846 | Maria | 3 | Georg [~] | Maria [~] | očetov priimek, materin priimek |
