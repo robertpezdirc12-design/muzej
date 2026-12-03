@@ -899,3 +899,15 @@ Slika b001 je platnica, b002 naslovni list (»Podzemelj R 1848–1870«). Nova k
 | b078 | 19. 9. 1858 | Anna | Griblje 44 | [~] | Anna [~] | Anton Klobučar, Agnes Klobučar |
 
 **Opažanja dela 19 (01731):** 7 vpisov; v tej knjigi skupaj 231, v obeh knjigah 583. Oblika priimka zdaj večkrat »Perdirec«: oče Georg (h. 42) in Markus (h. 50), botri Markus/Anna/Georg Perdirec.
+
+## Knjiga 01731, del 20: slike b079–b082 (november 1858 – april 1859)
+
+| Slika | Datum | Otrok | Hiša | Oče | Mati | Botra / boter |
+|---|---|---|---|---|---|---|
+| b079 | 28. 11. 1858 | Nicolaus | Griblje 29 | Mathias [~] | Katharina Simić | Johann Peček, Maria Brinc |
+| b081 | 7. 3. 1859 | N. [~] | Griblje 37 | Michael [~] | Maria [~] | — |
+| b081 | 7. 3. 1859 | Johann | Griblje 54 | Georg Simić | **Anna Perdirec** | Mathias Novak, **Katharina Perdirec** |
+| b082 | 1. 4. 1859 | Georg | Griblje 48 | Johann Klobučar | **Maria Perdirec** | Michael [~], Anna [~] |
+| b082 | 15. 4. 1859 | Georg | Griblje 5 | — | Katharina [~] | [~] Žunič, Maria Brinc |
+
+**Opažanja dela 20 (01731):** 5 vpisov; v tej knjigi skupaj 236, v obeh knjigah 588. Slika b080 brez gribljskega vpisa. Mati Maria Perdirec (h. 48, Johann Klobučar) in Anna Perdirec (h. 54).

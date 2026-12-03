@@ -972,3 +972,7 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 ## Nadaljevanje 132: Krsti 01731 del 19 (b075–b078) — P476
 
 - 7 vpisov (apr–nov 1858); knjiga 01731: 231, skupaj **583**. Prevladuje oblika Perdirec.
+
+## Nadaljevanje 133: Krsti 01731 del 20 (b079–b082) — P477
+
+- 5 vpisov (nov 1858–apr 1859); knjiga 01731: 236, skupaj **588**.
