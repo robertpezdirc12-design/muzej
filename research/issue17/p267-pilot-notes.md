@@ -866,3 +866,7 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 ## Nadaljevanje 107: Krsti 01730, del 18 (b109–b116) — P450
 
 - 18 vpisov (jan–dec 1845); skupaj **299**. POZOR: pisava od sredine 1845 težja — več [~], predvidena poznejša preverba izrezov.
+
+## Nadaljevanje 108: Krsti 01730, del 19 (b117–b124) — P451
+
+- 12 vpisov (dec 1845–avg 1846); skupaj **311**. Pisava 1846 zelo težka — označeno za poznejšo preverbo.
