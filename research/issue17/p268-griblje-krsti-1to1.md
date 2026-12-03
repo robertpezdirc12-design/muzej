@@ -1282,3 +1282,17 @@ Slika b001 je platnica, b002 naslovni list (»Podzemelj R 1848–1870«). Nova k
 | b185 | 20. 12. 1870 | Peter | Griblje 29 | Peter Millik | Anna Križan | Janez Peček, Ana [~] |
 
 **Opažanja dela 46 (01731):** 6 vpisov; **knjiga 01731 zaključena: 425 gribljskih vpisov (1848–1870), skupaj z 01730 (352) = 777 vpisov**. Slika b184 brez gribljskih vpisov; b185 nosi zaključek knjige (»Schluss des Jahres 1870 und zugleich dieses Buches«, D. Tershek); b186 = zadnja platnica. Naslednja knjiga za prepis: 04104 (1871–1885), nato 01729 (1797–1828).
+
+## Knjiga 04104 (1871–1885), del 1: slike b001–b008 (januar–maj 1871)
+
+| Slika | Datum | Otrok | Hiša | Oče | Mati | Botra / boter |
+|---|---|---|---|---|---|---|
+| b005 | 12./13. 2. 1871 | Katharina | Griblje 24 | Mathias Kambič | Katarina Brinc | Mathias Stubler, Bara Brodarič |
+| b005 | 21. 2. 1871 | Joanes | Griblje 23 | Mathias Brinc | Maria Millik | Marko Klobučar, Maria Urh |
+| b005 | 25. 2. 1871 | Anna | Griblje 60 | Georg Želko | Catharina Križan | Janez Filak, Margareth Pezdirec |
+| b006 | 17. 3. 1871 | Joseph | Griblje 5 | Johann Štrucelj [~] | Maria Starašinić | Mathias [~], Marjeta [~] |
+| b007 | 18. 4. 1871 | Maria | Griblje 46 | Marko Klobučar | Katharina Oblak [~] | Peter Perdirec, Neža Štrucelj |
+| b008 | 8./9. 5. 1871 | Mathias | Griblje 69 | Johann Husić | Bara Prijanović | Janez Brinc, Anna Perdirec |
+| b008 | 11. 5. 1871 | Peter | Griblje 12 | Joanes Dragoš | Anna Dragoš | Peter Jakoščević [~], Katarina Jakoščević [~] |
+
+**Opažanja dela 1 (04104):** 7 vpisov; v tej knjigi skupaj 7, v vseh knjigah 784. b001 = platnica, b002 = naslovna nalepka »Podzemelj R 1871–1885«, b003–b004 brez gribljskih vpisov (b004 z vstavljenim krstnim listom iz 1884). oblika še vedno »Grüble/Grible«; enotno letno številčenje se nadaljuje iz 01731.

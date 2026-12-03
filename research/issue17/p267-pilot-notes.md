@@ -1080,3 +1080,7 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 ## Nadaljevanje 159: Krsti 01731 del 46 (b182–b186) — P503 — KNJIGA 01731 KONČANA
 
 - 6 vpisov (avg–dec 1870); **01731 skupaj 425**, obe knjigi **777**. Naslednji: 04104 (1871–1885), nato 01729.
+
+## Nadaljevanje 160: Krsti 04104 del 1 (b001–b008) — P504
+
+- Začetek knjige 04104 (1871–1885): 7 vpisov (feb–maj 1871); skupaj vse knjige **784**.
