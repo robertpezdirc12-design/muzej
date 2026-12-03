@@ -1,0 +1,76 @@
+{
+  "faza": "P386",
+  "opseg": "s02 — 8 vrstic",
+  "metoda": "grobo branje iz izrezov p267-work (dates + L vrstice); desna stran ni brana 1:1 — vse z [~]; stevilcenje v zacetku knjige mestoma nedosledno [~]",
+  "datum": "3. 12. 2026",
+  "vir": "Matricula Online 01738, Podzemelj, Porocna knjiga 1828–1873; CI fetch-matricula",
+  "leto": "1828",
+  "folio": "[~]",
+  "x_open": [],
+  "VPISI": [
+    {
+      "st": 1,
+      "datum": "20. januar 1828",
+      "kraja": "Semel 14 (zenin) / [~] (nevesta)",
+      "zenin": "… [~]",
+      "nevesta": "… [~]",
+      "opomba": "★ zacetek knjige 1828"
+    },
+    {
+      "st": 2,
+      "datum": "6. februar 1828",
+      "kraja": "Rogina vas (hisna ni berljiva) (zenin) / [~] (nevesta)",
+      "zenin": "… [~]",
+      "nevesta": "… [~]",
+      "opomba": "★ ★ MNOZICNI DAN 6. 2. 1828 (st. 2–8)"
+    },
+    {
+      "st": 3,
+      "datum": "6. februar 1828",
+      "kraja": "Cerkovice 5 (zenin) / [~] (nevesta)",
+      "zenin": "… [~]",
+      "nevesta": "… [~]",
+      "opomba": "×2"
+    },
+    {
+      "st": 4,
+      "datum": "6. februar 1828",
+      "kraja": "Brod na Hrvaskem (zenin) / [~] (nevesta)",
+      "zenin": "… [~]",
+      "nevesta": "… [~]",
+      "opomba": "★ ze 1828 cezmejno; ×3"
+    },
+    {
+      "st": 5,
+      "datum": "6. februar 1828",
+      "kraja": "Prilosje 30 (zenin) / [~] (nevesta)",
+      "zenin": "Jure Jaklevic [~], 21 let (1:1 P407)",
+      "nevesta": "Anna Mark… [~] (Otok 17), 23 let (1:1)",
+      "opomba": "★ ★ ★ PRILOSJE 30 ZE LETA 1828 — najstarejsi vpis Prilozja v knjigi! ×4"
+    },
+    {
+      "st": 6,
+      "datum": "6. februar 1828",
+      "kraja": "Krasinec 25 (zenin) / [~] (nevesta)",
+      "zenin": "… [~]",
+      "nevesta": "… [~]",
+      "opomba": "×5"
+    },
+    {
+      "st": 7,
+      "datum": "6. februar 1828",
+      "kraja": "Krasinec 24 (zenin) / [~] (nevesta)",
+      "zenin": "… [~]",
+      "nevesta": "… [~]",
+      "opomba": "×6"
+    },
+    {
+      "st": 8,
+      "datum": "6. februar 1828",
+      "kraja": "Mlake 10 (zenin) / [~] (nevesta)",
+      "zenin": "… [~]",
+      "nevesta": "… [~]",
+      "opomba": "★ dan 6. 2. 1828 = ×7"
+    }
+  ]
+}

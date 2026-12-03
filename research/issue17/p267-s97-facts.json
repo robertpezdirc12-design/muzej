@@ -1,0 +1,44 @@
+{
+  "faza": "P332",
+  "opseg": "s97 — 4 vrstice (št. 13–16; 15. februar 1865)",
+  "metoda": "grobo branje iz izrezov p267-work (dates + L vrstice); desna stran ni brana 1:1 — vse z [~]",
+  "datum": "2. 12. 2026",
+  "vir": "Matricula Online 01738, Podzemelj, Poročna knjiga 1828–1873; CI fetch-matricula",
+  "leto": "1865",
+  "folio": "margini niso berljivi v izrezih [~]",
+  "x_open": [],
+  "VPISI_s97": [
+    {
+      "st": 13,
+      "datum": "15. februar 1865",
+      "kraja": "Lokve? 6 [~] (ženin; »Pfarr Möttling«) / [~] (nevesta)",
+      "zenin": "… [~]",
+      "nevesta": "… [~]",
+      "opomba": "★ množični dan ×6"
+    },
+    {
+      "st": 14,
+      "datum": "15. februar 1865",
+      "kraja": "Lemes? 17 [~] (ženin) / [~] (nevesta)",
+      "zenin": "… [~]",
+      "nevesta": "… [~]",
+      "opomba": "★ ×7"
+    },
+    {
+      "st": 15,
+      "datum": "15. februar 1865",
+      "kraja": "Prilosje 29 (ženin) / [~] (nevesta)",
+      "zenin": "Jakob Kambic (Prilozje 29), 27 let (1:1)",
+      "nevesta": "Anna Starasin… [~] (Krasinec 24), 19 let (1:1)",
+      "opomba": "★ ★ Priložje 29 — tudi v množičnem dnevu; ×8"
+    },
+    {
+      "st": 16,
+      "datum": "15. februar 1865",
+      "kraja": "Krasine 24 (ženin) / [~] (nevesta)",
+      "zenin": "… [~]",
+      "nevesta": "… [~]",
+      "opomba": "★ ★ MNOŽIČNI DAN 15. 2. 1865 = ×9 skupaj"
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "faza": "P367",
+  "opseg": "s131 — 3 vrstice (st. 1–3; januar–februar 1871)",
+  "metoda": "grobo branje iz izrezov p267-work (dates + L vrstice); desna stran ni brana 1:1 — vse z [~]",
+  "datum": "3. 12. 2026",
+  "vir": "Matricula Online 01738, Podzemelj, Porocna knjiga 1828–1873; CI fetch-matricula",
+  "leto": "1871",
+  "folio": "margini niso berljivi v izrezih [~]",
+  "x_open": [],
+  "VPISI_s131": [
+    {
+      "st": 1,
+      "datum": "29. januar 1871",
+      "kraja": "Gradac 40 (zenin) / [~] (nevesta)",
+      "zenin": "… [~]",
+      "nevesta": "… [~]",
+      "opomba": "★ ★ NOVO LETO 1871"
+    },
+    {
+      "st": 2,
+      "datum": "1. februar 1871",
+      "kraja": "Vranovic? 11 [~] (zenin) / [~] (nevesta)",
+      "zenin": "… [~]",
+      "nevesta": "… [~]",
+      "opomba": ""
+    },
+    {
+      "st": 3,
+      "datum": "5. februar 1871",
+      "kraja": "Vranovic? 13 [~] (zenin) / [~] (nevesta)",
+      "zenin": "… [~]",
+      "nevesta": "… [~]",
+      "opomba": ""
+    }
+  ]
+}

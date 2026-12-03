@@ -1,0 +1,52 @@
+{
+  "faza": "P364",
+  "opseg": "s128 — 5 vrstic (st. 13–17; februar 1870)",
+  "metoda": "grobo branje iz izrezov p267-work (dates + L vrstice); desna stran ni brana 1:1 — vse z [~]",
+  "datum": "3. 12. 2026",
+  "vir": "Matricula Online 01738, Podzemelj, Porocna knjiga 1828–1873; CI fetch-matricula",
+  "leto": "1870",
+  "folio": "margini niso berljivi v izrezih [~]",
+  "x_open": [],
+  "VPISI_s128": [
+    {
+      "st": 13,
+      "datum": "20. februar 1870",
+      "kraja": "Gradac 1 (zenin) / [~] (nevesta)",
+      "zenin": "… [~]",
+      "nevesta": "… [~]",
+      "opomba": "★ Gradac 1"
+    },
+    {
+      "st": 14,
+      "datum": "20. februar 1870",
+      "kraja": "Krasinec 38 (zenin) / [~] (nevesta)",
+      "zenin": "… [~]",
+      "nevesta": "… [~]",
+      "opomba": ""
+    },
+    {
+      "st": 15,
+      "datum": "23. februar 1870",
+      "kraja": "Primostek 2 (zenin) / [~] (nevesta)",
+      "zenin": "… [~]",
+      "nevesta": "… [~]",
+      "opomba": "★ mnozicni dan 23. 2. (st. 15–20)"
+    },
+    {
+      "st": 16,
+      "datum": "23. februar 1870",
+      "kraja": "Otok 34 (zenin) / [~] (nevesta)",
+      "zenin": "… [~]",
+      "nevesta": "… [~]",
+      "opomba": "×2"
+    },
+    {
+      "st": 17,
+      "datum": "23. februar 1870",
+      "kraja": "Suhorice? 16 [~] (zenin) / [~] (nevesta)",
+      "zenin": "… [~]",
+      "nevesta": "… [~]",
+      "opomba": "×3"
+    }
+  ]
+}

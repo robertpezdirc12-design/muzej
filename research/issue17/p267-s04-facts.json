@@ -1,0 +1,84 @@
+{
+  "faza": "P388",
+  "opseg": "s04 — 9 vrstic",
+  "metoda": "grobo branje iz izrezov p267-work (dates + L vrstice); desna stran ni brana 1:1 — vse z [~]; stevilcenje v zacetku knjige mestoma nedosledno [~]",
+  "datum": "3. 12. 2026",
+  "vir": "Matricula Online 01738, Podzemelj, Porocna knjiga 1828–1873; CI fetch-matricula",
+  "leto": "1829",
+  "folio": "[~]",
+  "x_open": [],
+  "VPISI": [
+    {
+      "st": "1 [~]",
+      "datum": "18. januar 1829",
+      "kraja": "Gradac 1 (zenin) / [~] (nevesta)",
+      "zenin": "… [~]",
+      "nevesta": "… [~]",
+      "opomba": "★ ★ NOVO LETO 1829; Gradac 1 ze na zacetku"
+    },
+    {
+      "st": "2 [~]",
+      "datum": "4. februar 1829",
+      "kraja": "Grüblen 37 (zenin) / [~] (nevesta)",
+      "zenin": "… [~]",
+      "nevesta": "… [~]",
+      "opomba": ""
+    },
+    {
+      "st": "3 [~]",
+      "datum": "4. februar 1829",
+      "kraja": "Otok 22 (zenin) / [~] (nevesta)",
+      "zenin": "… [~]",
+      "nevesta": "… [~]",
+      "opomba": ""
+    },
+    {
+      "st": "4 [~]",
+      "datum": "4. februar 1829",
+      "kraja": "Otok 11 (zenin) / [~] (nevesta)",
+      "zenin": "… [~]",
+      "nevesta": "… [~]",
+      "opomba": ""
+    },
+    {
+      "st": "5 [~]",
+      "datum": "4. februar 1829",
+      "kraja": "Sallo…? na Hrvaskem [~] (zenin) / [~] (nevesta)",
+      "zenin": "… [~]",
+      "nevesta": "… [~]",
+      "opomba": "★ cezmejno"
+    },
+    {
+      "st": "6 [~]",
+      "datum": "11. februar 1829 [~]",
+      "kraja": "Semel 13 (zenin) / [~] (nevesta)",
+      "zenin": "… [~]",
+      "nevesta": "… [~]",
+      "opomba": ""
+    },
+    {
+      "st": "7 [~]",
+      "datum": "11. februar 1829 [~]",
+      "kraja": "Grad…? 2 (zupnija Semic) [~] (zenin) / [~] (nevesta)",
+      "zenin": "… [~]",
+      "nevesta": "… [~]",
+      "opomba": "★ Pfarr Semic"
+    },
+    {
+      "st": "8 [~]",
+      "datum": "11. februar 1829 [~]",
+      "kraja": "Koha…nice? na Hrvaskem [~] (zenin) / [~] (nevesta)",
+      "zenin": "… [~]",
+      "nevesta": "… [~]",
+      "opomba": ""
+    },
+    {
+      "st": "9 [~]",
+      "datum": "11. februar 1829 [~]",
+      "kraja": "Vranovic? 9 [~] (zenin) / [~] (nevesta)",
+      "zenin": "… [~]",
+      "nevesta": "… [~]",
+      "opomba": ""
+    }
+  ]
+}

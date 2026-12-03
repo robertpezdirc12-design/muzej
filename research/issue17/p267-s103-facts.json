@@ -1,0 +1,28 @@
+{
+  "faza": "P339",
+  "opseg": "s103 — 2 vrstici (st. 1–2; januar 1866)",
+  "metoda": "grobo branje iz izrezov p267-work (dates + L vrstice); desna stran ni brana 1:1 — vse z [~]",
+  "datum": "3. 12. 2026",
+  "vir": "Matricula Online 01738, Podzemelj, Porocna knjiga 1828–1873; CI fetch-matricula",
+  "leto": "1866",
+  "folio": "margini niso berljivi v izrezih [~]",
+  "x_open": [],
+  "VPISI_s103": [
+    {
+      "st": 1,
+      "datum": "7. januar 1866",
+      "kraja": "Otok 24 (zenin) / [~] (nevesta)",
+      "zenin": "… [~]",
+      "nevesta": "… [~]",
+      "opomba": "★ ★ NOVO LETO 1866"
+    },
+    {
+      "st": 2,
+      "datum": "14. januar 1866",
+      "kraja": "Gradac 66 (zenin) / [~] (nevesta)",
+      "zenin": "… [~]",
+      "nevesta": "… [~]",
+      "opomba": "★ Gradac hisna 66 — visoka"
+    }
+  ]
+}

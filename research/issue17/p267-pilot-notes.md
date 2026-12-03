@@ -571,3 +571,111 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 
 - Preiskan repo (`research/`, `src/`, `public/`): oblika »Prunf/Brunf…« se zunaj P267 facts/notes/kataloga **ne pojavlja nikjer**; katastrski datoteki (`kataster.json`, `kamra-kataster.json`) ne vsebujeta uporabnega seznama krajevnih oblik za okraj Podzemelj.
 - Identifikacija »Prunf…?« torej ostaja odvisna izključno od zunanjega vira (franciscejski kataster / Ortsverzeichnis za Möttling) — stanje nespremenjeno od §45, tu le dokumentirano, da interne poti ni več.
+
+## Nadaljevanje 53: s62 (2. 12. 2026) — facts v `p267-s62-facts.json` — NOVA SERIJA s62+ (po mergu PR #63)
+
+- **Vir rešen:** po mergu PR #63 (`ea5f6c4`) je CI workflow `fetch-matricula.yml` prenesel skene **s62–s73** na vejo (run 46994888935, checksums potrjeni) — »blokada« iz §48 velja le za neposredni prenos, ne za CI. Izrezi narejeni za vseh 12 skenov (`make_scan_rows.py`).
+- **9 vrstic (februar–november 1856, jänner–februar 1857)**; nova tiskana oblika (Bräutigam/Braut); celici let »1856« in »1857« (št. 1–3 nove verige) — serija zdaj **1851–1857**.
+- ★ Priložje se nadaljuje: Prilosje 7 (R4, ženin 41) in Prilosje 8 (R5, nevesta) — hišna 7 potrjena iz Dela C, 8 [~] nova.
+- ★ »Croatien« podnapis (R5) — čezmejni ženin (hrvaška stran Kolpe)?; ★ »Möttling« podnapis (R7) — skladno s P278.
+- ★ Preskok februar→september 1856 (kot v s57); marginalna št. 16 ob R3 [~]; folio ni berljiv (pričakovano 119/120 — preveri).
+- Nadaljevanje: s63 po istem receptu; po s73 nova CI serija (74–85).
+
+## Nadaljevanje 54: s63 + s64 (2. 12. 2026) — facts v `p267-s63-facts.json`, `p267-s64-facts.json`
+
+- **s63: 7 vrstic (št. 4–10, februar 1857)** — veriga iz s62 se nadaljuje brez vrzeli. ★ ★ **MNOŽIČNI DAN 11. 2. 1857 ×4** (št. 5–8); Krasinec v treh oblikah na enem skenu: »Krasinz« 37/38/2, »Krasine« 7, polno »**Krasinec**« 6 (št. 7) — pisarjeva polna oblika dokončno potrjuje P282. Par Krasinz 37 × Krasinz 38 (zaporedni hišni, ženin 17 let).
+- **s64: 7 vrstic (št. 11–17, februar–maj 1857)** — množična dneva 18. 2. ×2 in 6. 5. ×2; novi kraji: Dobravce/Dobravice [~], Cerkovse? 1 (×2), Boršt 16; nevesta št. 13 starejša (49? [~]).
+- Skupaj serija s62+ zdaj: 23 vrstic (1856–1857). Nadaljevanje: s65 (št. 18+).
+
+## Nadaljevanje 55: s65 (2. 12. 2026) — facts v `p267-s65-facts.json`
+
+- **5 vrstic (maj–september 1857 + 18. jänner 1858)**; stran delno prazna (manj porok v drugi polovici 1857). ★ ★ **NOVO LETO 1858** — zaporedje s50+ zdaj obsega 1851–1858.
+- Kraji: Grüblen 32, Otok 4, Cerkovice 22 [~] (prim. Cerkovse? s64 — verjetno isto), Gradac 49 in Gradac 14.
+- Serija s62+: 28 vrstic. Nadaljevanje: s66 (1858).
+
+## Nadaljevanje 56: s66–s68 (2. 12. 2026) — facts v `p267-s66…s68-facts.json`
+
+- **s66: 5 vrstic (št. 2–6, jänner–februar 1858)** — Primostek 17 (zapisan »Prime-stok«), Otok 18 × Boršt 19, Krasine 14.
+- **s67: 5 vrstic (št. 7–11, vse 10. februar 1858)** — Grüblen 37/35, **Prilosje 25** (Priložje tudi v 1858), Lemes? 14, Otok 18.
+- **s68: 6 vrstic (št. 12–17, februar–junij 1858)** — Rosalnice 4, Gradac 25, Krasine 12.
+- ★ ★ ★ **MNOŽIČNI DAN 10. 2. 1858 = ×9 čez tri strani** (s66 št. 5–6 + s67 št. 7–11 + s68 št. 12–13) — največji posamezni dan serije s50+ doslej.
+- Serija s62+: 44 vrstic (1856–1858). Nadaljevanje: s69.
+
+## Nadaljevanje 57: s69–s73 (2. 12. 2026) — facts v `p267-s69…s73-facts.json` — ZAKLJUČEK CI SERIJE 62–73
+
+- **s69:** 5 vrstic (št. 18–22, junij–november 1858) — Otok 24, Grüblen 14/27, Gradac 1.
+- **s70:** 5 vrstic (1858 št. 22–23 + 1859 št. 1–3) — ★ **NOVO LETO 1859**; Lemes? se utrjuje (tretja pojava).
+- **s71:** 4 vrstice (marec 1859) — **Klošter 50** (»Kloster«), Lemes 24, Gradac 1.
+- **s72:** 4 vrstice (junij–oktober 1859); **s73:** 3 vrstice (oktober–november 1859).
+- ★ ★ **Gradac hišna 1**: 4 pojave v petih vpisih s72–s73 (poleg s69/s71) — izstopajoč niz, razlog [~] (gostilna/župnijska hiša? — zabeleženo, ne ugibamo).
+- **Serija s62–s73 zaključena: 65 vrstic (1856–1859)**; skupaj korpus s23–s73 = 336 + 65 = 401 vrstica. Naslednja: s74–s85 (skeni že prispeli prek CI; izrezi narejeni), v teku CI 86–97.
+
+## Nadaljevanje 58: s74–s85 (2. 12. 2026) — facts v `p267-s74…s85-facts.json` — ZAKLJUČEK SERIJE 74–85
+
+- **63 vrstic** (november 1859 – februar 1863); nova leta **1860 (s75), 1861 (s79), 1862 (s82), 1863 (s85)** — korpus zdaj sega do 1863.
+- ★ ★ **Gradac hišna 1** je skozi 1859–1862 skoraj stalnica (s72–s85: vsaj 12 pojav) — najmočnejši posamezni (kraj, hiša) niz celotnega korpusa [razlog neznan: velika hiša/gostilna?].
+- ★ **Množični dnevi:** 30. 1. 1860 ×3 (z dvojno Grüblen 64), 8. 2. 1860 ×3, 30. 1. 1861 ×4, 19. 2. 1862 ×3, 4. 2. 1863 ×3.
+- ★ **Čezžupnijski ženini:** Croatien (s78), župnija Črnomelj (s83 št. 5), župnija Semič (s84 št. 10) — poroke segajo čez meje župnij in Kolpo.
+- ★ s79 št. 1: ženin iz Germ 28 berljiv kot »Anton Pez…?« [~] — zabeleženo brez sklepanja.
+- Serija s62–s85 skupaj: 128 vrstic; korpus s23–s85 = 464 vrstic. V teku: prepis s86–s97 (skeni lokalno), CI 98–109.
+
+## Nadaljevanje 59: s86–s97 (2. 12. 2026) — facts v `p267-s86…s97-facts.json` — ZAKLJUČEK SERIJE 86–97
+
+- **58 vrstic** (februar 1863 – februar 1865); nova leta **1864 (s88), 1865 (s94)**.
+- ★ ★ ★ **REKORD: množični dan 3. 2. 1864 = ×10** (s88 št. 6 + s89 št. 7–11 + s90 št. 12–15); nato 8. 2. 1865 ×7 in 15. 2. 1865 ×9.
+- ★ **Prilosje 41** (s90) in **Prilosje 29** (s97) — Priložje sega v 1864/65; ★ Črnomelj 135? (s86), Vojna vas/Črnomelj (s89), Fučkovci (s90).
+- Serija s62–s97 skupaj: 186 vrstic; **korpus s23–s97 = 522 vrstic** (1839–1865). Naprej: s98–s109 (skeni tu), CI 110–121 v teku; knjiga se konča pri sliki 147 (1873).
+
+## Nadaljevanje 60: s98–s109 (3. 12. 2026) — facts v `p267-s98…s109-facts.json`
+
+- **49 vrstic** (februar 1865 – februar 1867); nova leta **1866 (s103), 1867 (s108)**.
+- ★ **Prilosje 38 in 55** (s107, 28. 11. 1866) — Priložje zdaj sega do hišne 55; ★ Griblje 70 (s99), Gradac 66 (s103).
+- ★ Čezžupnijski/čezmejni ženini se gostijo: Adlešiči ×3, Semič ×2, Črnomelj ×2, Podlipnik (Hrvaška) ×2, Metlika 38.
+- ★ s104 št. 4 (Griblje 50): v izrezu delno berljiv ženin »Mar… Pezd…?« [~] — samo zabeleženo, brez sklepanja.
+- Serija s62–s109 skupaj: 235 vrstic; **korpus s23–s109 = 571 vrstic** (1839–1867). Naprej: s110–s133 (skeni tu), CI 134–147 v teku — zadnji del knjige.
+
+## Nadaljevanje 61: s110–s121 (3. 12. 2026) — facts v `p267-s110…s121-facts.json`
+
+- **50 vrstic** (februar 1867 – februar 1869); nova leta **1868 (s112), 1869 (s121)**.
+- ★ ★ **Prilosje 27 in Prilosje 28** (s118, feb/maj 1868) — klasični hišni številki Priložja spet v knjigi po 1865.
+- ★ ★ Dva množična dneva februarja 1868: **12. 2. ×8** in **19. 2. ×8**; Črnomelj hišna 173 (s111) — rekord korpusa; Klošter 43.
+- Serija s62–s121 skupaj: 285 vrstic; **korpus s23–s121 = 621 vrstic** (1839–1869). Naprej: s122–s147 (vsi skeni ze tu) — do konca knjige (1873).
+
+## Nadaljevanje 62: s122–s133 (3. 12. 2026) — facts v `p267-s122…s133-facts.json`
+
+- **54 vrstic** (februar 1869 – februar 1871); nova leta **1870 (s125), 1871 (s131)**.
+- ★ ★ Dan **3. 2. 1869 = ×9** (s121+s122); množična še 16. 2. 1870 ×7 in 23. 2. 1870 ×6.
+- ★ Gradac hišna 1: v 1869 kar 5 pojav (s122–s124) — niz se nadaljuje iz 1868.
+- ★ ★ **Prilosje 35** (1870) in **Prilosje 30** (8. 2. 1871) — klasična hišna številka 30 potrjena še v 1871.
+- ★ s132 št. 7: ženin iz izreza »Geo… Pez…?« [~] — samo zabeleženo.
+- Serija s62–s133 skupaj: 339 vrstic; **korpus s23–s133 = 675 vrstic** (1839–1871). Ostane: s134–s147 (1871–1873) — zakljucek knjige.
+
+## Nadaljevanje 63: s134–s147 (3. 12. 2026) — facts v `p267-s134…s147-facts.json` — ★ ★ ★ KNJIGA ZAKLJUCENA
+
+- **62 vrstic** (februar 1871 – junij 1873); nova leta **1872 (s138), 1873 (s143)**; s140 = prazna stran, s147 = platnica.
+- ★ ★ Dan **15. 2. 1871 = ×10** — izenačen rekord knjige (3. 2. 1864); 19. 2. 1873 ×8; februar 1872 v kratki obliki datumov.
+- ★ ★ **Prilosje 32 in Prilosje 26 (1872)** ter **Prilosje 25 (avgust 1873)** — Priložje je prisotno do zadnjega leta knjige; zadnji vpis: 11. 6. 1873 (s146).
+- ★ Ženin »in Steiermark« (s143) — geografsko najdaljši vpis; 1873 vijolično črnilo/nova roka.
+- **KONCNO STANJE: serija s62–s147 = 401 vrstic; KORPUS s23–s147 = 737 vrstic (1839–1873)** — celotna porocna knjiga Podzemelj 1828–1873 je zdaj grobo prepisana od s23 do konca (s1–s22 = zacetek 1828–1838 ostaja zunaj serije P267).
+
+## Nadaljevanje 64: s01–s22 (3. 12. 2026) — facts v `p267-s01…s22-facts.json` — ★ KNJIGA KOMPLETNA
+
+- **215 vrstic** (januar 1828 – februar 1839); s01 = platnica. S tem je prepisana **celotna knjiga s01–s147**.
+- ★ ★ ★ **Prilosje 30 ze 6. 2. 1828** (prvo leto knjige; mnozicni dan ×7), nato 1831 (hisna 15), 1832 (30), 1835 (25) — Prilozje je v knjigi od prvega do zadnjega leta (1828–1873).
+- ★ ★ **Nov rekord knjige: 9. 2. 1831 = ×11 porok** (×12 z mozno prvo vrstico s08); prestopni dan 29. 2. 1832 ×9; 6. 2. 1833 ×10; 30. 1. in 6. 2. 1839 po ×9.
+- Opombe: pisarski napaki letnic ('1826' za 1836, '1828' za 1838); stevilcenje se veckrat zacne ze novembra; zgodnja oblika 'dte/dto' za ponovljene datume.
+- **KONEC: KORPUS s01–s147 = 952 vrstic (1828–1873)** — celotna porocna knjiga Podzemelj grobo prepisana; odprto ostaja le 1:1 branje desnih strani (imena, starosti, price).
+
+## Nadaljevanje 65: Prilozje 1:1 (3. 12. 2026) — `p267-prilozje-1to1.md` (P407+)
+
+- Imensko prebranih vseh **20 vpisov s Prilozjem** (1828–1873) iz povecanih izrezov `pril_sNN.jpg`; povzetek + tabela v `p267-prilozje-1to1.md`, popravki tudi v facts JSON-ih.
+- ★ Priimki skozi cas: Jaklevic/Jahlevic (1828/1864/1871), Kambic (1831/1865), Nemanic (1835/1866/1870), Segina in Sustaric (1868/1872), Klepec (1858/1873).
+- ★ ★ Interna poroka Prilozje × Prilozje: 1845, 1868 (28×32), 1870 (35×32); vzajemni poroki 15. 2. 1865 (Prilozje 29 × Krasinec 24 v obe smeri).
+- ★ Priimek **Pezdirc** v viru: prica Jure Pezdirc (1868) in Anna Pezdirc, mati zenina Mika Nemanica (1870) — samo prepis, brez istovetenja z druzino uporabnika.
+- Popravka grobih branj: Prilozje 25 (1858) je nevestina hisa (Katharina Klepec); hisna 1835 je 35, ne 25.
+
+## Nadaljevanje 66: Gradac 1 RAZRESEN + Krasinec 1:1 (3. 12. 2026) — P408/P409
+
+- ★ ★ ★ **Gradac hisa 1 = GRAD GRADAC** ('Schloss Gradac No. 1'): zenini so menjajoce se grascinsko osebje — Tischlermeister, kovac, zidar Valentin Miotti iz Conegliana (Italija), Schlossergeselle iz Lemberga, obrtniki s Ceske/Koroske — zato 38+ porok brez ponavljanja priimkov. Dokument: `p267-gradac1-1to1.md`.
+- **Krasinec 1:1** (s63–s97): priimki Klepec, Starasinic, Kambic, Brodaric; priimek **Pezdirc** kot zenin v Krasincu 1857 (Georg, h. 2) in 1864 (Miha, h. 3) ter nevesta Barbara iz Gribeljske 19 — samo prepisi. Dokument: `p267-krasinec-1to1.md`, popravki v facts.
+- Genealoska previdnost: nic od navedenega samo po sebi ne dokazuje sorodstva s kaksno danasnjo druzino; gre za prepise matrik.

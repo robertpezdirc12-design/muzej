@@ -1,0 +1,44 @@
+{
+  "faza": "P348",
+  "opseg": "s112 — 4 vrstice (st. 1–4; januar–februar 1868)",
+  "metoda": "grobo branje iz izrezov p267-work (dates + L vrstice); desna stran ni brana 1:1 — vse z [~]",
+  "datum": "3. 12. 2026",
+  "vir": "Matricula Online 01738, Podzemelj, Porocna knjiga 1828–1873; CI fetch-matricula",
+  "leto": "1868",
+  "folio": "margini niso berljivi v izrezih [~]",
+  "x_open": [],
+  "VPISI_s112": [
+    {
+      "st": 1,
+      "datum": "26. januar 1868",
+      "kraja": "Vranovic? 1 [~] (zenin) / [~] (nevesta)",
+      "zenin": "… [~]",
+      "nevesta": "… [~]",
+      "opomba": "★ ★ NOVO LETO 1868"
+    },
+    {
+      "st": 2,
+      "datum": "5. februar 1868",
+      "kraja": "Kloster 43 (zenin) / [~] (nevesta)",
+      "zenin": "… [~]",
+      "nevesta": "… [~]",
+      "opomba": "★ Kloster (Kloster) 43"
+    },
+    {
+      "st": 3,
+      "datum": "9. februar 1868",
+      "kraja": "Grüblen 36 (zenin) / [~] (nevesta)",
+      "zenin": "… [~]",
+      "nevesta": "… [~]",
+      "opomba": ""
+    },
+    {
+      "st": 4,
+      "datum": "9. februar 1868",
+      "kraja": "Boršt 20 (zenin) / [~] (nevesta)",
+      "zenin": "… [~]",
+      "nevesta": "… [~]",
+      "opomba": ""
+    }
+  ]
+}

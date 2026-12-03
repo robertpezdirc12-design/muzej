@@ -1,0 +1,44 @@
+{
+  "faza": "P352",
+  "opseg": "s116 — 4 vrstice (st. 19–22; 19. februar 1868)",
+  "metoda": "grobo branje iz izrezov p267-work (dates + L vrstice); desna stran ni brana 1:1 — vse z [~]",
+  "datum": "3. 12. 2026",
+  "vir": "Matricula Online 01738, Podzemelj, Porocna knjiga 1828–1873; CI fetch-matricula",
+  "leto": "1868",
+  "folio": "margini niso berljivi v izrezih [~]",
+  "x_open": [],
+  "VPISI_s116": [
+    {
+      "st": 19,
+      "datum": "19. februar 1868",
+      "kraja": "Grüblen 46 (zenin) / [~] (nevesta)",
+      "zenin": "… [~]",
+      "nevesta": "… [~]",
+      "opomba": "×4"
+    },
+    {
+      "st": 20,
+      "datum": "19. februar 1868",
+      "kraja": "Grüblen 65 (zenin) / [~] (nevesta)",
+      "zenin": "… [~]",
+      "nevesta": "… [~]",
+      "opomba": "×5"
+    },
+    {
+      "st": 21,
+      "datum": "19. februar 1868",
+      "kraja": "Otok 20 (zenin) / [~] (nevesta)",
+      "zenin": "… [~]",
+      "nevesta": "… [~]",
+      "opomba": "×6"
+    },
+    {
+      "st": 22,
+      "datum": "19. februar 1868",
+      "kraja": "Krasinec 26 (zenin) / [~] (nevesta)",
+      "zenin": "… [~]",
+      "nevesta": "… [~]",
+      "opomba": "×7"
+    }
+  ]
+}

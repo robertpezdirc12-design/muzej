@@ -1,0 +1,132 @@
+{
+  "faza": "P393",
+  "opseg": "s09 — 15 vrstic",
+  "metoda": "grobo branje iz izrezov p267-work (dates + L vrstice); desna stran ni brana 1:1 — vse z [~]; stevilcenje v zacetku knjige mestoma nedosledno [~]",
+  "datum": "3. 12. 2026",
+  "vir": "Matricula Online 01738, Podzemelj, Porocna knjiga 1828–1873; CI fetch-matricula",
+  "leto": "1832",
+  "folio": "[~]",
+  "x_open": [],
+  "VPISI": [
+    {
+      "st": "1 [~]",
+      "datum": "18. januar 1832",
+      "kraja": "Gradac 49 (zenin) / [~] (nevesta)",
+      "zenin": "… [~]",
+      "nevesta": "… [~]",
+      "opomba": "★ NOVO LETO 1832"
+    },
+    {
+      "st": "2 [~]",
+      "datum": "18. januar 1832",
+      "kraja": "Krasinec 34 (zenin) / [~] (nevesta)",
+      "zenin": "… [~]",
+      "nevesta": "… [~]",
+      "opomba": ""
+    },
+    {
+      "st": "3 [~]",
+      "datum": "18. januar 1832",
+      "kraja": "Prilosje 30 (zenin) / [~] (nevesta)",
+      "zenin": "Marco … [~], 25 let (1:1)",
+      "nevesta": "Anna … [~] (Bogina vas 13), 32 let (1:1)",
+      "opomba": "★ ★ Prilosje 30 drugic (po 1828)"
+    },
+    {
+      "st": "4 [~]",
+      "datum": "25. januar 1832",
+      "kraja": "Krasinec 22 (zenin) / [~] (nevesta)",
+      "zenin": "… [~]",
+      "nevesta": "… [~]",
+      "opomba": ""
+    },
+    {
+      "st": "5 [~]",
+      "datum": "29. januar 1832",
+      "kraja": "Gradac 48 (zenin) / [~] (nevesta)",
+      "zenin": "… [~]",
+      "nevesta": "… [~]",
+      "opomba": ""
+    },
+    {
+      "st": "6 [~]",
+      "datum": "15. februar 1832",
+      "kraja": "Vranovic? 11 [~] (zenin) / [~] (nevesta)",
+      "zenin": "… [~]",
+      "nevesta": "… [~]",
+      "opomba": "★ mnozicni dan 15. 2."
+    },
+    {
+      "st": "7 [~]",
+      "datum": "15. februar 1832",
+      "kraja": "Germ 27 (zenin) / [~] (nevesta)",
+      "zenin": "… [~]",
+      "nevesta": "… [~]",
+      "opomba": "×2"
+    },
+    {
+      "st": "8 [~]",
+      "datum": "15. februar 1832",
+      "kraja": "Grüblen 22 (zenin) / [~] (nevesta)",
+      "zenin": "… [~]",
+      "nevesta": "… [~]",
+      "opomba": "dvojna 22 [~]; ×3"
+    },
+    {
+      "st": "9 [~]",
+      "datum": "15. februar 1832",
+      "kraja": "Vid…? 5 (zupnija Metlika) [~] (zenin) / [~] (nevesta)",
+      "zenin": "… [~]",
+      "nevesta": "… [~]",
+      "opomba": "×4"
+    },
+    {
+      "st": "10 [~]",
+      "datum": "22. februar 1832",
+      "kraja": "Primostek 7 (zenin) / [~] (nevesta)",
+      "zenin": "… [~]",
+      "nevesta": "… [~]",
+      "opomba": ""
+    },
+    {
+      "st": "11 [~]",
+      "datum": "29. februar 1832",
+      "kraja": "Boršt 19 (zenin) / [~] (nevesta)",
+      "zenin": "… [~]",
+      "nevesta": "… [~]",
+      "opomba": "★ prestopni dan 29. 2.! mnozicni dan (5 vpisov)"
+    },
+    {
+      "st": "12 [~]",
+      "datum": "29. februar 1832",
+      "kraja": "Semel 15 (zenin) / [~] (nevesta)",
+      "zenin": "… [~]",
+      "nevesta": "… [~]",
+      "opomba": "×2"
+    },
+    {
+      "st": "13 [~]",
+      "datum": "29. februar 1832",
+      "kraja": "Krasinec 19 (zenin) / [~] (nevesta)",
+      "zenin": "… [~]",
+      "nevesta": "… [~]",
+      "opomba": "×3"
+    },
+    {
+      "st": "14 [~]",
+      "datum": "29. februar 1832",
+      "kraja": "Germ 25 (zenin) / [~] (nevesta)",
+      "zenin": "… [~]",
+      "nevesta": "… [~]",
+      "opomba": "×4"
+    },
+    {
+      "st": "15 [~]",
+      "datum": "29. februar 1832",
+      "kraja": "Otok 16 (zenin) / [~] (nevesta)",
+      "zenin": "… [~]",
+      "nevesta": "… [~]",
+      "opomba": "×5"
+    }
+  ]
+}

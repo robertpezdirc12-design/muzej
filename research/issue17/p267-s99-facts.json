@@ -1,0 +1,44 @@
+{
+  "faza": "P335",
+  "opseg": "s99 — 4 vrstice (st. 21–24; februar–maj 1865)",
+  "metoda": "grobo branje iz izrezov p267-work (dates + L vrstice); desna stran ni brana 1:1 — vse z [~]",
+  "datum": "3. 12. 2026",
+  "vir": "Matricula Online 01738, Podzemelj, Porocna knjiga 1828–1873; CI fetch-matricula",
+  "leto": "1865",
+  "folio": "margini niso berljivi v izrezih [~]",
+  "x_open": [],
+  "VPISI_s99": [
+    {
+      "st": 21,
+      "datum": "22. februar 1865",
+      "kraja": "Vranovic? 20 [~] (zenin) / [~] (nevesta)",
+      "zenin": "… [~]",
+      "nevesta": "… [~]",
+      "opomba": ""
+    },
+    {
+      "st": 22,
+      "datum": "26. februar 1865",
+      "kraja": "Grüblen 70 (zenin) / [~] (nevesta)",
+      "zenin": "… [~]",
+      "nevesta": "… [~]",
+      "opomba": "★ Griblje hisna 70"
+    },
+    {
+      "st": 23,
+      "datum": "23. april 1865",
+      "kraja": "Gradac 1 (zenin) / [~] (nevesta)",
+      "zenin": "… [~]",
+      "nevesta": "… [~]",
+      "opomba": "★ Gradac 1"
+    },
+    {
+      "st": 24,
+      "datum": "21. maj 1865",
+      "kraja": "Bogina vas? 14 [~] (zenin) / [~] (nevesta)",
+      "zenin": "… [~]",
+      "nevesta": "… [~]",
+      "opomba": "prim. Rogina vas (s89) — variantno branje [~]"
+    }
+  ]
+}

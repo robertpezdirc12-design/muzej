@@ -1,0 +1,60 @@
+{
+  "faza": "P321",
+  "opseg": "s86 — 6 vrstic (št. 6–11; februar–maj 1863)",
+  "metoda": "grobo branje iz izrezov p267-work (dates + L vrstice); desna stran ni brana 1:1 — vse z [~]",
+  "datum": "2. 12. 2026",
+  "vir": "Matricula Online 01738, Podzemelj, Poročna knjiga 1828–1873; CI fetch-matricula",
+  "leto": "1863",
+  "folio": "margini niso berljivi v izrezih [~]",
+  "x_open": [],
+  "VPISI_s86": [
+    {
+      "st": 6,
+      "datum": "4. februar 1863",
+      "kraja": "Grüblen 5 (ženin) / [~] (nevesta)",
+      "zenin": "… [~]",
+      "nevesta": "… [~]",
+      "opomba": "★ množični dan 4. 2. se nadaljuje s s85 (skupaj ×5)"
+    },
+    {
+      "st": 7,
+      "datum": "4. februar 1863",
+      "kraja": "Grüblen 68 (ženin) / [~] (nevesta)",
+      "zenin": "… [~]",
+      "nevesta": "… [~]",
+      "opomba": "★ Griblje 68"
+    },
+    {
+      "st": 8,
+      "datum": "11. februar 1863",
+      "kraja": "Grüblen 40 (ženin) / [~] (nevesta)",
+      "zenin": "… [~]",
+      "nevesta": "… [~]",
+      "opomba": "★ par 11. 2. (št. 8–9)"
+    },
+    {
+      "st": 9,
+      "datum": "11. februar 1863",
+      "kraja": "Črnomelj? 135 [~] (ženin) / [~] (nevesta)",
+      "zenin": "… [~]",
+      "nevesta": "… [~]",
+      "opomba": "★ ★ hišna 135 — mestna hiša (Črnomelj?) [~]"
+    },
+    {
+      "st": 10,
+      "datum": "12. februar 1863",
+      "kraja": "Gradac 11 (ženin) / [~] (nevesta)",
+      "zenin": "… [~]",
+      "nevesta": "… [~]",
+      "opomba": "★ Gradac 11"
+    },
+    {
+      "st": 11,
+      "datum": "12. maj 1863",
+      "kraja": "Rado…? 13 [~] (ženin; »Pfarr Möttling«) / [~] (nevesta)",
+      "zenin": "… [~]",
+      "nevesta": "… [~]",
+      "opomba": "★ kraj [~]"
+    }
+  ]
+}

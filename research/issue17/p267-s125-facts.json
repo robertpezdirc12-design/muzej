@@ -1,0 +1,44 @@
+{
+  "faza": "P361",
+  "opseg": "s125 — 4 vrstice (st. 1–4; januar–februar 1870)",
+  "metoda": "grobo branje iz izrezov p267-work (dates + L vrstice); desna stran ni brana 1:1 — vse z [~]",
+  "datum": "3. 12. 2026",
+  "vir": "Matricula Online 01738, Podzemelj, Porocna knjiga 1828–1873; CI fetch-matricula",
+  "leto": "1870",
+  "folio": "margini niso berljivi v izrezih [~]",
+  "x_open": [],
+  "VPISI_s125": [
+    {
+      "st": 1,
+      "datum": "16. januar 1870",
+      "kraja": "Dobravice 19 (zenin) / [~] (nevesta)",
+      "zenin": "… [~]",
+      "nevesta": "… [~]",
+      "opomba": "★ ★ NOVO LETO 1870"
+    },
+    {
+      "st": 2,
+      "datum": "6. februar 1870",
+      "kraja": "Krasinec 1 (zenin) / [~] (nevesta)",
+      "zenin": "… [~]",
+      "nevesta": "… [~]",
+      "opomba": "★ Krasinec hisna 1"
+    },
+    {
+      "st": 3,
+      "datum": "8. februar 1870",
+      "kraja": "Naklo? 9 [~] (zupnija Crnomelj; zenin) / [~] (nevesta)",
+      "zenin": "… [~]",
+      "nevesta": "… [~]",
+      "opomba": "★ Pfarr Cernemel; kraj [~]"
+    },
+    {
+      "st": 4,
+      "datum": "9. februar 1870",
+      "kraja": "Gradac 3 (zenin) / [~] (nevesta)",
+      "zenin": "… [~]",
+      "nevesta": "… [~]",
+      "opomba": ""
+    }
+  ]
+}

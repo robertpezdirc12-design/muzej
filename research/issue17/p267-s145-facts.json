@@ -1,0 +1,68 @@
+{
+  "faza": "P381",
+  "opseg": "s145 — 7 vrstic (st. 11–17; februar–1873)",
+  "metoda": "grobo branje iz izrezov p267-work (dates + L vrstice); desna stran ni brana 1:1 — vse z [~]",
+  "datum": "3. 12. 2026",
+  "vir": "Matricula Online 01738, Podzemelj, Porocna knjiga 1828–1873; CI fetch-matricula",
+  "leto": "1873",
+  "folio": "margini niso berljivi v izrezih [~]",
+  "x_open": [],
+  "VPISI_s145": [
+    {
+      "st": 11,
+      "datum": "19. februar 1873",
+      "kraja": "Grüblen 2 (zenin) / [~] (nevesta)",
+      "zenin": "… [~]",
+      "nevesta": "… [~]",
+      "opomba": "×5"
+    },
+    {
+      "st": 12,
+      "datum": "19. februar 1873",
+      "kraja": "Grüblen 28/31 [~] (zenin) / [~] (nevesta)",
+      "zenin": "… [~]",
+      "nevesta": "… [~]",
+      "opomba": "×6"
+    },
+    {
+      "st": 13,
+      "datum": "19. februar 1873",
+      "kraja": "Krasinec 28 (zenin) / [~] (nevesta)",
+      "zenin": "… [~]",
+      "nevesta": "… [~]",
+      "opomba": "×7"
+    },
+    {
+      "st": 14,
+      "datum": "19. februar 1873",
+      "kraja": "Al…ke? 10 [~] (zenin) / [~] (nevesta)",
+      "zenin": "… [~]",
+      "nevesta": "… [~]",
+      "opomba": "★ dan 19. 2. 1873 = ×8 skupaj"
+    },
+    {
+      "st": 15,
+      "datum": "27. avgust 1873 [~]",
+      "kraja": "Zal…? 7 [~] (zenin) / [~] (nevesta)",
+      "zenin": "… [~]",
+      "nevesta": "… [~]",
+      "opomba": "datum/mesec negotov [~]"
+    },
+    {
+      "st": 16,
+      "datum": "27. avgust 1873 [~]",
+      "kraja": "Prilosje 25 (zenin) / [~] (nevesta)",
+      "zenin": "Marcus Kleplec (Prilozje 25), 32 let (1:1)",
+      "nevesta": "Margaretha roj. Bohor, vdova Sobic (Ertis 12), 22 let (1:1)",
+      "opomba": "★ ★ ★ Prilosje 25 — Prilozje v zadnjem letu knjige!"
+    },
+    {
+      "st": 17,
+      "datum": "1873 (mesec/dan negotov) [~]",
+      "kraja": "Gradac 1/6 [~] (zenin) / [~] (nevesta)",
+      "zenin": "… [~]",
+      "nevesta": "… [~]",
+      "opomba": "branje negotovo [~]"
+    }
+  ]
+}

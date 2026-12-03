@@ -1,0 +1,100 @@
+{
+  "faza": "P390",
+  "opseg": "s06 — 11 vrstic",
+  "metoda": "grobo branje iz izrezov p267-work (dates + L vrstice); desna stran ni brana 1:1 — vse z [~]; stevilcenje v zacetku knjige mestoma nedosledno [~]",
+  "datum": "3. 12. 2026",
+  "vir": "Matricula Online 01738, Podzemelj, Porocna knjiga 1828–1873; CI fetch-matricula",
+  "leto": "1829–1830",
+  "folio": "[~]",
+  "x_open": [],
+  "VPISI": [
+    {
+      "st": "18 [~]",
+      "datum": "1. marec 1829",
+      "kraja": "Grüblen 62 (zenin) / [~] (nevesta)",
+      "zenin": "… [~]",
+      "nevesta": "… [~]",
+      "opomba": ""
+    },
+    {
+      "st": "19 [~]",
+      "datum": "5. julij 1829",
+      "kraja": "Gradac 3 (zenin) / [~] (nevesta)",
+      "zenin": "… [~]",
+      "nevesta": "… [~]",
+      "opomba": ""
+    },
+    {
+      "st": "20 [~]",
+      "datum": "2. november 1829",
+      "kraja": "Gradac 15 (zenin) / [~] (nevesta)",
+      "zenin": "… [~]",
+      "nevesta": "… [~]",
+      "opomba": ""
+    },
+    {
+      "st": "1 [~]",
+      "datum": "12. januar 1830",
+      "kraja": "Krasinec 34 (zenin) / [~] (nevesta)",
+      "zenin": "… [~]",
+      "nevesta": "… [~]",
+      "opomba": "★ NOVO LETO 1830"
+    },
+    {
+      "st": "2 [~]",
+      "datum": "17. februar 1830",
+      "kraja": "Chunila? 8 (zupnija Metlika) [~] (zenin) / [~] (nevesta)",
+      "zenin": "… [~]",
+      "nevesta": "… [~]",
+      "opomba": "dvojna omemba zupnije [~]"
+    },
+    {
+      "st": "3 [~]",
+      "datum": "17. februar 1830",
+      "kraja": "Dobravice 17 (zenin) / [~] (nevesta)",
+      "zenin": "… [~]",
+      "nevesta": "… [~]",
+      "opomba": ""
+    },
+    {
+      "st": "4 [~]",
+      "datum": "17. februar 1830",
+      "kraja": "Zer…? 15 [~] (zenin) / [~] (nevesta)",
+      "zenin": "… [~]",
+      "nevesta": "… [~]",
+      "opomba": ""
+    },
+    {
+      "st": "5 [~]",
+      "datum": "17. februar 1830",
+      "kraja": "K…berg? 29 [~] (zenin) / [~] (nevesta)",
+      "zenin": "… [~]",
+      "nevesta": "… [~]",
+      "opomba": ""
+    },
+    {
+      "st": "6 [~]",
+      "datum": "18. februar 1830",
+      "kraja": "Möttling 140 (zenin) / [~] (nevesta)",
+      "zenin": "… [~]",
+      "nevesta": "… [~]",
+      "opomba": "★ Metlika hisna 140"
+    },
+    {
+      "st": "7 [~]",
+      "datum": "21. februar 1830",
+      "kraja": "Zastave? 10 [~] (zenin) / [~] (nevesta)",
+      "zenin": "… [~]",
+      "nevesta": "… [~]",
+      "opomba": ""
+    },
+    {
+      "st": "8 [~]",
+      "datum": "30. junij 1830",
+      "kraja": "Zer…? 7 [~] (zenin) / [~] (nevesta)",
+      "zenin": "… [~]",
+      "nevesta": "… [~]",
+      "opomba": ""
+    }
+  ]
+}

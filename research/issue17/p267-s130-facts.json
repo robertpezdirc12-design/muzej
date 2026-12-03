@@ -1,0 +1,52 @@
+{
+  "faza": "P366",
+  "opseg": "s130 — 5 vrstic (st. 23–27; maj–november 1870)",
+  "metoda": "grobo branje iz izrezov p267-work (dates + L vrstice); desna stran ni brana 1:1 — vse z [~]",
+  "datum": "3. 12. 2026",
+  "vir": "Matricula Online 01738, Podzemelj, Porocna knjiga 1828–1873; CI fetch-matricula",
+  "leto": "1870",
+  "folio": "margini niso berljivi v izrezih [~]",
+  "x_open": [],
+  "VPISI_s130": [
+    {
+      "st": 23,
+      "datum": "26. maj 1870",
+      "kraja": "Kloster 34 (zenin) / [~] (nevesta)",
+      "zenin": "… [~]",
+      "nevesta": "… [~]",
+      "opomba": ""
+    },
+    {
+      "st": 24,
+      "datum": "5. junij 1870",
+      "kraja": "Gradac 16 (zenin) / [~] (nevesta)",
+      "zenin": "… [~]",
+      "nevesta": "… [~]",
+      "opomba": ""
+    },
+    {
+      "st": 25,
+      "datum": "24. julij 1870",
+      "kraja": "Gradac 12 (zenin) / [~] (nevesta)",
+      "zenin": "… [~]",
+      "nevesta": "… [~]",
+      "opomba": ""
+    },
+    {
+      "st": 26,
+      "datum": "21. avgust 1870",
+      "kraja": "Gradac 3 (zenin) / [~] (nevesta)",
+      "zenin": "… [~]",
+      "nevesta": "… [~]",
+      "opomba": ""
+    },
+    {
+      "st": 27,
+      "datum": "6. november 1870",
+      "kraja": "Krasinec 27 (zenin) / [~] (nevesta)",
+      "zenin": "… [~]",
+      "nevesta": "… [~]",
+      "opomba": "konec leta 1870"
+    }
+  ]
+}

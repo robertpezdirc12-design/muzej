@@ -1,0 +1,60 @@
+{
+  "faza": "P358",
+  "opseg": "s122 — 6 vrstic (st. 6–11; februar 1869)",
+  "metoda": "grobo branje iz izrezov p267-work (dates + L vrstice); desna stran ni brana 1:1 — vse z [~]",
+  "datum": "3. 12. 2026",
+  "vir": "Matricula Online 01738, Podzemelj, Porocna knjiga 1828–1873; CI fetch-matricula",
+  "leto": "1869",
+  "folio": "margini niso berljivi v izrezih [~]",
+  "x_open": [],
+  "VPISI_s122": [
+    {
+      "st": 6,
+      "datum": "3. februar 1869",
+      "kraja": "Grüblen 39 (zenin) / [~] (nevesta)",
+      "zenin": "… [~]",
+      "nevesta": "… [~]",
+      "opomba": "★ mnozicni dan 3. 2. 1869 se nadaljuje s s121: zdaj ×5"
+    },
+    {
+      "st": 7,
+      "datum": "3. februar 1869",
+      "kraja": "Kloster 52 (zenin) / [~] (nevesta)",
+      "zenin": "… [~]",
+      "nevesta": "… [~]",
+      "opomba": "×6"
+    },
+    {
+      "st": 8,
+      "datum": "3. februar 1869",
+      "kraja": "Primostek 16 (zenin) / [~] (nevesta)",
+      "zenin": "… [~]",
+      "nevesta": "… [~]",
+      "opomba": "dvojna vrstica [~]; ×7"
+    },
+    {
+      "st": 9,
+      "datum": "3. februar 1869",
+      "kraja": "Primostek 16 (zenin) / [~] (nevesta)",
+      "zenin": "… [~]",
+      "nevesta": "… [~]",
+      "opomba": "ista hisa dvakrat istega dne [~]; ×8"
+    },
+    {
+      "st": 10,
+      "datum": "3. februar 1869",
+      "kraja": "Grüblen 22 (zenin) / [~] (nevesta)",
+      "zenin": "… [~]",
+      "nevesta": "… [~]",
+      "opomba": "★ ★ DAN 3. 2. 1869 = ×9 skupaj"
+    },
+    {
+      "st": 11,
+      "datum": "7. februar 1869",
+      "kraja": "Gradac 1 (zenin) / [~] (nevesta)",
+      "zenin": "… [~]",
+      "nevesta": "… [~]",
+      "opomba": "★ Gradac 1 — zacetek niza (gl. s123)"
+    }
+  ]
+}

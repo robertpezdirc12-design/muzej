@@ -1,0 +1,52 @@
+{
+  "faza": "P365",
+  "opseg": "s129 — 5 vrstic (st. 18–22; februar–marec 1870)",
+  "metoda": "grobo branje iz izrezov p267-work (dates + L vrstice); desna stran ni brana 1:1 — vse z [~]",
+  "datum": "3. 12. 2026",
+  "vir": "Matricula Online 01738, Podzemelj, Porocna knjiga 1828–1873; CI fetch-matricula",
+  "leto": "1870",
+  "folio": "margini niso berljivi v izrezih [~]",
+  "x_open": [],
+  "VPISI_s129": [
+    {
+      "st": 18,
+      "datum": "23. februar 1870",
+      "kraja": "Grüblen 29 (zenin) / [~] (nevesta)",
+      "zenin": "… [~]",
+      "nevesta": "… [~]",
+      "opomba": "×4"
+    },
+    {
+      "st": 19,
+      "datum": "23. februar 1870",
+      "kraja": "Gradac 49 (zenin) / [~] (nevesta)",
+      "zenin": "… [~]",
+      "nevesta": "… [~]",
+      "opomba": "×5"
+    },
+    {
+      "st": 20,
+      "datum": "23. februar 1870",
+      "kraja": "Primostek 9 (zenin) / [~] (nevesta)",
+      "zenin": "… [~]",
+      "nevesta": "… [~]",
+      "opomba": "★ dan 23. 2. 1870 = ×6 skupaj"
+    },
+    {
+      "st": 21,
+      "datum": "27. februar 1870",
+      "kraja": "Gradac 54 (zenin) / [~] (nevesta)",
+      "zenin": "… [~]",
+      "nevesta": "… [~]",
+      "opomba": ""
+    },
+    {
+      "st": 22,
+      "datum": "1. marec 1870",
+      "kraja": "Gradac 1 (zenin) / [~] (nevesta)",
+      "zenin": "… [~]",
+      "nevesta": "… [~]",
+      "opomba": "★ Gradac 1"
+    }
+  ]
+}

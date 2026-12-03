@@ -1,0 +1,52 @@
+{
+  "faza": "P345",
+  "opseg": "s109 — 5 vrstic (st. 5–9; februar 1867)",
+  "metoda": "grobo branje iz izrezov p267-work (dates + L vrstice); desna stran ni brana 1:1 — vse z [~]",
+  "datum": "3. 12. 2026",
+  "vir": "Matricula Online 01738, Podzemelj, Porocna knjiga 1828–1873; CI fetch-matricula",
+  "leto": "1867",
+  "folio": "margini niso berljivi v izrezih [~]",
+  "x_open": [],
+  "VPISI_s109": [
+    {
+      "st": 5,
+      "datum": "20. februar 1867",
+      "kraja": "Dobravice 33 (zenin) / [~] (nevesta)",
+      "zenin": "… [~]",
+      "nevesta": "… [~]",
+      "opomba": ""
+    },
+    {
+      "st": 6,
+      "datum": "20. februar 1867",
+      "kraja": "Grüblen 22 (zenin) / [~] (nevesta)",
+      "zenin": "… [~]",
+      "nevesta": "… [~]",
+      "opomba": ""
+    },
+    {
+      "st": 7,
+      "datum": "24. februar 1867",
+      "kraja": "Pranklina? 54 [~] (zupnija Podlipnik na Hrvaskem; zenin) / [~] (nevesta)",
+      "zenin": "… [~]",
+      "nevesta": "… [~]",
+      "opomba": "★ cezmejno Hrvaska drugic [~]"
+    },
+    {
+      "st": 8,
+      "datum": "24. februar 1867",
+      "kraja": "Grüblen 50 (zenin) / [~] (nevesta)",
+      "zenin": "… [~]",
+      "nevesta": "… [~]",
+      "opomba": ""
+    },
+    {
+      "st": 9,
+      "datum": "27. februar 1867",
+      "kraja": "Primostek 16 (zenin) / [~] (nevesta)",
+      "zenin": "… [~]",
+      "nevesta": "… [~]",
+      "opomba": ""
+    }
+  ]
+}

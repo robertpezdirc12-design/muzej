@@ -1,0 +1,52 @@
+{
+  "faza": "P360",
+  "opseg": "s124 — 5 vrstic (st. 18–22; junij–november 1869)",
+  "metoda": "grobo branje iz izrezov p267-work (dates + L vrstice); desna stran ni brana 1:1 — vse z [~]",
+  "datum": "3. 12. 2026",
+  "vir": "Matricula Online 01738, Podzemelj, Porocna knjiga 1828–1873; CI fetch-matricula",
+  "leto": "1869",
+  "folio": "margini niso berljivi v izrezih [~]",
+  "x_open": [],
+  "VPISI_s124": [
+    {
+      "st": 18,
+      "datum": "9. junij 1869",
+      "kraja": "Gradac 1 (zenin) / [~] (nevesta)",
+      "zenin": "… [~]",
+      "nevesta": "… [~]",
+      "opomba": "★ Gradac 1 — 5. v letu 1869"
+    },
+    {
+      "st": 19,
+      "datum": "8. avgust 1869",
+      "kraja": "Kapluše? 8 [~] (zenin) / [~] (nevesta)",
+      "zenin": "… [~]",
+      "nevesta": "… [~]",
+      "opomba": ""
+    },
+    {
+      "st": 20,
+      "datum": "10. november 1869",
+      "kraja": "Gradac 20 (zenin) / [~] (nevesta)",
+      "zenin": "… [~]",
+      "nevesta": "… [~]",
+      "opomba": ""
+    },
+    {
+      "st": 21,
+      "datum": "17. november 1869",
+      "kraja": "Krasinec 35 (zenin) / [~] (nevesta)",
+      "zenin": "… [~]",
+      "nevesta": "… [~]",
+      "opomba": ""
+    },
+    {
+      "st": 22,
+      "datum": "24. november 1869",
+      "kraja": "Dragase? 4 [~] (zenin) / [~] (nevesta)",
+      "zenin": "… [~]",
+      "nevesta": "… [~]",
+      "opomba": "konec leta 1869"
+    }
+  ]
+}

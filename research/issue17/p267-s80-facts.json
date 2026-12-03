@@ -1,0 +1,60 @@
+{
+  "faza": "P314",
+  "opseg": "s80 — 6 vrstic (št. 6–11; februar–september 1861)",
+  "metoda": "grobo branje iz izrezov p267-work (dates + L vrstice); desna stran ni brana 1:1 — vse z [~]",
+  "datum": "2. 12. 2026",
+  "vir": "Matricula Online 01738, Podzemelj, Poročna knjiga 1828–1873; CI fetch-matricula",
+  "leto": "1861",
+  "folio": "margini niso berljivi v izrezih [~]",
+  "x_open": [],
+  "VPISI_s80": [
+    {
+      "st": 6,
+      "datum": "6. februar 1861",
+      "kraja": "Gradac 27 (ženin) / [~] (nevesta)",
+      "zenin": "… [~]",
+      "nevesta": "… [~]",
+      "opomba": "★ par 6. 2. (št. 6–7)"
+    },
+    {
+      "st": 7,
+      "datum": "6. februar 1861",
+      "kraja": "Gradac 9 (ženin) / [~] (nevesta)",
+      "zenin": "… [~]",
+      "nevesta": "… [~]",
+      "opomba": "★ par 6. 2. ×2"
+    },
+    {
+      "st": 8,
+      "datum": "28. april 1861",
+      "kraja": "Gradac [~] (ženin) / [~] (nevesta)",
+      "zenin": "… [~]",
+      "nevesta": "… [~]",
+      "opomba": "★ hišna ni berljiva [~]"
+    },
+    {
+      "st": 9,
+      "datum": "9. maj 1861",
+      "kraja": "Gradac 1 (ženin) / [~] (nevesta)",
+      "zenin": "… [~]",
+      "nevesta": "… [~]",
+      "opomba": "★ Gradac 1 spet"
+    },
+    {
+      "st": 10,
+      "datum": "3. julij 1861",
+      "kraja": "Otok 15 (ženin) / [~] (nevesta)",
+      "zenin": "… [~]",
+      "nevesta": "… [~]",
+      "opomba": "★ Otok 15"
+    },
+    {
+      "st": 11,
+      "datum": "8. september 1861",
+      "kraja": "Krasine 38 (ženin) / [~] (nevesta)",
+      "zenin": "… [~]",
+      "nevesta": "… [~]",
+      "opomba": "★ Krasinec 38"
+    }
+  ]
+}

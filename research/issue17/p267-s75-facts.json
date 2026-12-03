@@ -1,0 +1,62 @@
+{
+  "faza": "P309",
+  "opseg": "s75 — 6 vrstic (št. 1–5 + dvojna; jänner–februar 1860)",
+  "metoda": "grobo branje iz izrezov p267-work (dates + L vrstice); desna stran ni brana 1:1 — vse z [~]",
+  "datum": "2. 12. 2026",
+  "vir": "Matricula Online 01738, Podzemelj, Poročna knjiga 1828–1873; CI fetch-matricula",
+  "leto": "1860",
+  "folio": "margini niso berljivi v izrezih [~]",
+  "x_open": [
+    "št. 3 dvojna vrstica Grüblen 64 [~]"
+  ],
+  "VPISI_s75": [
+    {
+      "st": 1,
+      "datum": "1. jänner 1860",
+      "kraja": "Gradac 1 (ženin) / [~] (nevesta)",
+      "zenin": "… [~]",
+      "nevesta": "… [~]",
+      "opomba": "★ ★ NOVO LETO 1860 (številčenje od 1); Gradac 1 tudi prvi vpis leta"
+    },
+    {
+      "st": 2,
+      "datum": "30. jänner 1860",
+      "kraja": "Klošter 45 (ženin) / [~] (nevesta)",
+      "zenin": "… [~]",
+      "nevesta": "… [~]",
+      "opomba": "★ Klošter 45 (prim. 50 v s71)"
+    },
+    {
+      "st": 3,
+      "datum": "30. jänner 1860",
+      "kraja": "Grüblen 64 (ženin) / [~] (nevesta)",
+      "zenin": "… [~]",
+      "nevesta": "… [~]",
+      "opomba": "★ množični dan 30. 1. (št. 2–3+)"
+    },
+    {
+      "st": 3,
+      "datum": "30. jänner 1860",
+      "kraja": "Grüblen 64 (ženin) / [~] (nevesta)",
+      "zenin": "… [~]",
+      "nevesta": "… [~]",
+      "opomba": "★ ★ druga vrstica istega dne in iste hiše 64 [~] — dvojni vpis ali dve poroki"
+    },
+    {
+      "st": 4,
+      "datum": "6. februar 1860",
+      "kraja": "Gradac 1 (ženin) / [~] (nevesta)",
+      "zenin": "… [~]",
+      "nevesta": "… [~]",
+      "opomba": "★ Gradac 1"
+    },
+    {
+      "st": 5,
+      "datum": "8. februar 1860",
+      "kraja": "Krasin…? 18 [~] (ženin) / [~] (nevesta)",
+      "zenin": "… [~]",
+      "nevesta": "… [~]",
+      "opomba": "★ Krasinec [~]"
+    }
+  ]
+}

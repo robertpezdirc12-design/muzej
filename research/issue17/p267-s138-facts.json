@@ -1,0 +1,52 @@
+{
+  "faza": "P374",
+  "opseg": "s138 — 5 vrstic (st. 1–5; januar–februar 1872)",
+  "metoda": "grobo branje iz izrezov p267-work (dates + L vrstice); desna stran ni brana 1:1 — vse z [~]",
+  "datum": "3. 12. 2026",
+  "vir": "Matricula Online 01738, Podzemelj, Porocna knjiga 1828–1873; CI fetch-matricula",
+  "leto": "1872",
+  "folio": "margini niso berljivi v izrezih [~]",
+  "x_open": [],
+  "VPISI_s138": [
+    {
+      "st": 1,
+      "datum": "14. januar 1872",
+      "kraja": "Krasinec 1 (zenin) / [~] (nevesta)",
+      "zenin": "… [~]",
+      "nevesta": "… [~]",
+      "opomba": "★ ★ NOVO LETO 1872 — nova, krajsa oblika datumov"
+    },
+    {
+      "st": 2,
+      "datum": "31. januar 1872",
+      "kraja": "Dobravice 24 (zenin) / [~] (nevesta)",
+      "zenin": "… [~]",
+      "nevesta": "… [~]",
+      "opomba": "datum v kratki obliki [~]"
+    },
+    {
+      "st": 3,
+      "datum": "31. januar 1872",
+      "kraja": "Grüblen 66 (zenin) / [~] (nevesta)",
+      "zenin": "… [~]",
+      "nevesta": "… [~]",
+      "opomba": ""
+    },
+    {
+      "st": 4,
+      "datum": "4. februar 1872",
+      "kraja": "Gradac 3 (von Ruci…vas, zupnija Crnomelj; zenin) / [~] (nevesta)",
+      "zenin": "… [~]",
+      "nevesta": "… [~]",
+      "opomba": "★ Pfarr Cernemel; opomba ob kraju [~]"
+    },
+    {
+      "st": 5,
+      "datum": "4. februar 1872",
+      "kraja": "Pra…sinec? 38 [~] (zenin) / [~] (nevesta)",
+      "zenin": "… [~]",
+      "nevesta": "… [~]",
+      "opomba": "branje kraja negotovo [~]"
+    }
+  ]
+}

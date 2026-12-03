@@ -1,0 +1,76 @@
+{
+  "faza": "P403",
+  "opseg": "s19 — 8 vrstic",
+  "metoda": "grobo branje iz izrezov p267-work (dates + L vrstice); desna stran ni brana 1:1 — vse z [~]; stevilcenje v zacetku knjige mestoma nedosledno [~]",
+  "datum": "3. 12. 2026",
+  "vir": "Matricula Online 01738, Podzemelj, Porocna knjiga 1828–1873; CI fetch-matricula",
+  "leto": "1837–1838",
+  "folio": "[~]",
+  "x_open": [],
+  "VPISI": [
+    {
+      "st": 13,
+      "datum": "12. april 1837",
+      "kraja": "Kapluše? 6 [~] (zenin) / [~] (nevesta)",
+      "zenin": "… [~]",
+      "nevesta": "… [~]",
+      "opomba": ""
+    },
+    {
+      "st": 14,
+      "datum": "8. maj 1837",
+      "kraja": "Grüblen 60 (zenin) / [~] (nevesta)",
+      "zenin": "… [~]",
+      "nevesta": "… [~]",
+      "opomba": ""
+    },
+    {
+      "st": 15,
+      "datum": "30. julij 1837",
+      "kraja": "Krasinec 7 (zenin) / [~] (nevesta)",
+      "zenin": "… [~]",
+      "nevesta": "… [~]",
+      "opomba": ""
+    },
+    {
+      "st": 16,
+      "datum": "7. avgust 1837",
+      "kraja": "Dobravice 10 (zenin) / [~] (nevesta)",
+      "zenin": "… [~]",
+      "nevesta": "… [~]",
+      "opomba": ""
+    },
+    {
+      "st": 17,
+      "datum": "31. avgust 1837",
+      "kraja": "Gradac 9 (zenin) / [~] (nevesta)",
+      "zenin": "… [~]",
+      "nevesta": "… [~]",
+      "opomba": ""
+    },
+    {
+      "st": 18,
+      "datum": "11. september 1837",
+      "kraja": "Grüblen 11 (zenin) / [~] (nevesta)",
+      "zenin": "… [~]",
+      "nevesta": "… [~]",
+      "opomba": "konec 1837"
+    },
+    {
+      "st": 1,
+      "datum": "7. februar 1838 (v knjigi '1828')",
+      "kraja": "Gradac 15 (zenin) / [~] (nevesta)",
+      "zenin": "… [~]",
+      "nevesta": "… [~]",
+      "opomba": "★ NOVO LETO 1838; mnozicni dan 7. 2."
+    },
+    {
+      "st": 2,
+      "datum": "7. februar 1838",
+      "kraja": "Krasinec 32 (zenin) / [~] (nevesta)",
+      "zenin": "… [~]",
+      "nevesta": "… [~]",
+      "opomba": "×2"
+    }
+  ]
+}

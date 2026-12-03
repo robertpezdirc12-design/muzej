@@ -1,0 +1,68 @@
+{
+  "faza": "P375",
+  "opseg": "s139 — 7 vrstic (st. 6–12; februar 1872)",
+  "metoda": "grobo branje iz izrezov p267-work (dates + L vrstice); desna stran ni brana 1:1 — vse z [~]",
+  "datum": "3. 12. 2026",
+  "vir": "Matricula Online 01738, Podzemelj, Porocna knjiga 1828–1873; CI fetch-matricula",
+  "leto": "1872",
+  "folio": "margini niso berljivi v izrezih [~]",
+  "x_open": [],
+  "VPISI_s139": [
+    {
+      "st": 6,
+      "datum": "7. februar 1872 [~]",
+      "kraja": "Bogina vas 15 (zenin) / [~] (nevesta)",
+      "zenin": "… [~]",
+      "nevesta": "… [~]",
+      "opomba": "★ mnozicni dan (kratka oblika '7.') st. 6–12"
+    },
+    {
+      "st": 7,
+      "datum": "7. februar 1872 [~]",
+      "kraja": "Krasinec 13 (zenin) / [~] (nevesta)",
+      "zenin": "… [~]",
+      "nevesta": "… [~]",
+      "opomba": "×2"
+    },
+    {
+      "st": 8,
+      "datum": "7. februar 1872 [~]",
+      "kraja": "Boršt (hisna ni zapisana) (zenin) / [~] (nevesta)",
+      "zenin": "… [~]",
+      "nevesta": "… [~]",
+      "opomba": "×3"
+    },
+    {
+      "st": 9,
+      "datum": "7. februar 1872 [~]",
+      "kraja": "Krasinec 40 (zenin) / [~] (nevesta)",
+      "zenin": "… [~]",
+      "nevesta": "… [~]",
+      "opomba": "×4"
+    },
+    {
+      "st": 10,
+      "datum": "7. februar 1872 [~]",
+      "kraja": "Krasinec 13 (zenin) / [~] (nevesta)",
+      "zenin": "… [~]",
+      "nevesta": "… [~]",
+      "opomba": "ista hisa drugic [~]; ×5"
+    },
+    {
+      "st": 11,
+      "datum": "7. februar 1872 [~]",
+      "kraja": "Bogina vas 14 (zenin) / [~] (nevesta)",
+      "zenin": "… [~]",
+      "nevesta": "… [~]",
+      "opomba": "×6"
+    },
+    {
+      "st": 12,
+      "datum": "7. februar 1872 [~]",
+      "kraja": "Krasinec 36? [~] (zenin) / [~] (nevesta)",
+      "zenin": "… [~]",
+      "nevesta": "… [~]",
+      "opomba": "delno izrezano; ×7"
+    }
+  ]
+}

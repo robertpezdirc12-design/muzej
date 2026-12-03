@@ -1,0 +1,68 @@
+{
+  "faza": "P380",
+  "opseg": "s144 — 7 vrstic (st. 4–10; februar 1873, vijolicno crrnilo)",
+  "metoda": "grobo branje iz izrezov p267-work (dates + L vrstice); desna stran ni brana 1:1 — vse z [~]",
+  "datum": "3. 12. 2026",
+  "vir": "Matricula Online 01738, Podzemelj, Porocna knjiga 1828–1873; CI fetch-matricula",
+  "leto": "1873",
+  "folio": "margini niso berljivi v izrezih [~]",
+  "x_open": [],
+  "VPISI_s144": [
+    {
+      "st": 4,
+      "datum": "9. februar 1873",
+      "kraja": "Lemes? 18 [~] (zenin) / [~] (nevesta)",
+      "zenin": "… [~]",
+      "nevesta": "… [~]",
+      "opomba": "★ nova roka/vijolicno crrnilo"
+    },
+    {
+      "st": 5,
+      "datum": "12. februar 1873",
+      "kraja": "Zalus…? 10 [~] (zupnija Lipnik na Hrvaskem; zenin) / [~] (nevesta)",
+      "zenin": "… [~]",
+      "nevesta": "… [~]",
+      "opomba": "★ Pfarr Lipnik in Croatien"
+    },
+    {
+      "st": 6,
+      "datum": "12. februar 1873",
+      "kraja": "Pri…jevska? 16 [~] (zupnija Metlika; zenin) / [~] (nevesta)",
+      "zenin": "… [~]",
+      "nevesta": "… [~]",
+      "opomba": "★ Pfarr Möttling; kraj [~]"
+    },
+    {
+      "st": 7,
+      "datum": "19. februar 1873",
+      "kraja": "Boršt 22 (zenin) / [~] (nevesta)",
+      "zenin": "… [~]",
+      "nevesta": "… [~]",
+      "opomba": "★ ★ MNOZICNI DAN 19. 2. 1873 (st. 7–14)"
+    },
+    {
+      "st": 8,
+      "datum": "19. februar 1873",
+      "kraja": "Germ 28 (zenin) / [~] (nevesta)",
+      "zenin": "… [~]",
+      "nevesta": "… [~]",
+      "opomba": "×2"
+    },
+    {
+      "st": 9,
+      "datum": "19. februar 1873",
+      "kraja": "Germ 25 (zenin) / [~] (nevesta)",
+      "zenin": "… [~]",
+      "nevesta": "… [~]",
+      "opomba": "Germ dvakrat istega dne; ×3"
+    },
+    {
+      "st": 10,
+      "datum": "19. februar 1873",
+      "kraja": "Krasinec 37 (zenin) / [~] (nevesta)",
+      "zenin": "… [~]",
+      "nevesta": "… [~]",
+      "opomba": "×4"
+    }
+  ]
+}

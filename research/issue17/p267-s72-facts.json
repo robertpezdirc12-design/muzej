@@ -1,0 +1,16 @@
+{
+  "faza": "P305",
+  "opseg": "s72 — 4 vrstice (št. 8–11; junij–oktober 1859)",
+  "metoda": "grobo branje iz izrezov p267-work/s72_L_r*.jpg + dates; desna stran ni brana 1:1 — vse z [~]",
+  "datum": "2. 12. 2026",
+  "vir": "Matricula Online 01738, Podzemelj, Poročna knjiga 1828–1873; sken s72 (0072); CI fetch-matricula run 46994888935",
+  "leto": "1859 (junij–oktober)",
+  "folio": "margini niso berljivi v izrezih [~]",
+  "x_open": ["kraj št. 8 »Svesah?« [~] (podnapis Pfar Möttling)"],
+  "VPISI_s72": [
+    {"st": 8, "datum": "8. junij 1859", "kraja": "Svesah? 4 [~] (ženin; podnapis »Pfar Möttling«) / [~] (nevesta)", "zenin": "… [~]", "nevesta": "… [~]", "opomba": "★ kraj [~]"},
+    {"st": 9, "datum": "7. avgust 1859", "kraja": "Gradac 1 (ženin) / [~] (nevesta)", "zenin": "… [~]", "nevesta": "… [~]", "opomba": "★ Gradac 1 — začetek niza pojav hiše 1 (glej §57)"},
+    {"st": 10, "datum": "7. avgust 1859", "kraja": "Gradac 1 (ženin) / [~] (nevesta)", "zenin": "… [~]", "nevesta": "… [~]", "opomba": "★ Gradac 1 drugič istega dne (št. 9–10)"},
+    {"st": 11, "datum": "17. oktober 1859", "kraja": "Gradac 31 (ženin) / [~] (nevesta)", "zenin": "… [~]", "nevesta": "… [~]", "opomba": "★ Gradac 31"}
+  ]
+}

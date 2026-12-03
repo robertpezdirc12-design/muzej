@@ -1,0 +1,52 @@
+{
+  "faza": "P346",
+  "opseg": "s110 — 5 vrstic (st. 10–14; februar–julij 1867)",
+  "metoda": "grobo branje iz izrezov p267-work (dates + L vrstice); desna stran ni brana 1:1 — vse z [~]",
+  "datum": "3. 12. 2026",
+  "vir": "Matricula Online 01738, Podzemelj, Porocna knjiga 1828–1873; CI fetch-matricula",
+  "leto": "1867",
+  "folio": "margini niso berljivi v izrezih [~]",
+  "x_open": [],
+  "VPISI_s110": [
+    {
+      "st": 10,
+      "datum": "27. februar 1867",
+      "kraja": "Otok 11 (zenin) / [~] (nevesta)",
+      "zenin": "… [~]",
+      "nevesta": "… [~]",
+      "opomba": ""
+    },
+    {
+      "st": 11,
+      "datum": "4. marec 1867",
+      "kraja": "Dobravice 22 (zenin) / [~] (nevesta)",
+      "zenin": "… [~]",
+      "nevesta": "… [~]",
+      "opomba": ""
+    },
+    {
+      "st": 12,
+      "datum": "16. junij 1867",
+      "kraja": "Krasinec 30 (zenin) / [~] (nevesta)",
+      "zenin": "… [~]",
+      "nevesta": "… [~]",
+      "opomba": ""
+    },
+    {
+      "st": 13,
+      "datum": "30. junij 1867",
+      "kraja": "Primostek 18 (zenin) / [~] (nevesta)",
+      "zenin": "… [~]",
+      "nevesta": "… [~]",
+      "opomba": ""
+    },
+    {
+      "st": 14,
+      "datum": "21. julij 1867",
+      "kraja": "Grüblen 44 (zenin) / [~] (nevesta)",
+      "zenin": "… [~]",
+      "nevesta": "… [~]",
+      "opomba": ""
+    }
+  ]
+}

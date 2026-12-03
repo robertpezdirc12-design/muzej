@@ -1,0 +1,108 @@
+{
+  "faza": "P398",
+  "opseg": "s14 — 12 vrstic",
+  "metoda": "grobo branje iz izrezov p267-work (dates + L vrstice); desna stran ni brana 1:1 — vse z [~]; stevilcenje v zacetku knjige mestoma nedosledno [~]",
+  "datum": "3. 12. 2026",
+  "vir": "Matricula Online 01738, Podzemelj, Porocna knjiga 1828–1873; CI fetch-matricula",
+  "leto": "1834–1835",
+  "folio": "[~]",
+  "x_open": [],
+  "VPISI": [
+    {
+      "st": 19,
+      "datum": "16. april 1834",
+      "kraja": "Cerkovice 7 (zenin) / [~] (nevesta)",
+      "zenin": "… [~]",
+      "nevesta": "… [~]",
+      "opomba": ""
+    },
+    {
+      "st": 20,
+      "datum": "30. julij 1834",
+      "kraja": "Cerkovice 24 (zenin) / [~] (nevesta)",
+      "zenin": "… [~]",
+      "nevesta": "… [~]",
+      "opomba": ""
+    },
+    {
+      "st": 1,
+      "datum": "26. november 1834 [~]",
+      "kraja": "Krasinec 8 (zenin) / [~] (nevesta)",
+      "zenin": "… [~]",
+      "nevesta": "… [~]",
+      "opomba": "stevilcenje 1835 se zacne ze novembra [~]"
+    },
+    {
+      "st": 2,
+      "datum": "11. februar 1835",
+      "kraja": "Dobravice 15 (zenin) / [~] (nevesta)",
+      "zenin": "… [~]",
+      "nevesta": "… [~]",
+      "opomba": "★ ★ MNOZICNI DAN 11. 2. 1835 (st. 2–8)"
+    },
+    {
+      "st": 3,
+      "datum": "11. februar 1835",
+      "kraja": "Dobravice 19 (zenin) / [~] (nevesta)",
+      "zenin": "… [~]",
+      "nevesta": "… [~]",
+      "opomba": "×2"
+    },
+    {
+      "st": 4,
+      "datum": "11. februar 1835",
+      "kraja": "Gradnik? … 5 [~] (zenin) / [~] (nevesta)",
+      "zenin": "… [~]",
+      "nevesta": "… [~]",
+      "opomba": "×3"
+    },
+    {
+      "st": 5,
+      "datum": "11. februar 1835",
+      "kraja": "Krasinec 26/25 [~] (zenin) / [~] (nevesta)",
+      "zenin": "… [~]",
+      "nevesta": "… [~]",
+      "opomba": "×4"
+    },
+    {
+      "st": 6,
+      "datum": "11. februar 1835",
+      "kraja": "Krasinec 27 (zenin) / [~] (nevesta)",
+      "zenin": "… [~]",
+      "nevesta": "… [~]",
+      "opomba": "×5"
+    },
+    {
+      "st": 7,
+      "datum": "11. februar 1835",
+      "kraja": "Gradac 20 (zenin) / [~] (nevesta)",
+      "zenin": "… [~]",
+      "nevesta": "… [~]",
+      "opomba": "×6"
+    },
+    {
+      "st": 8,
+      "datum": "11. februar 1835",
+      "kraja": "Gradac 21 (zenin) / [~] (nevesta)",
+      "zenin": "… [~]",
+      "nevesta": "… [~]",
+      "opomba": "★ dan = ×7"
+    },
+    {
+      "st": 9,
+      "datum": "18. februar 1835",
+      "kraja": "Primostek 10 (zenin) / [~] (nevesta)",
+      "zenin": "… [~]",
+      "nevesta": "… [~]",
+      "opomba": ""
+    },
+    {
+      "st": 10,
+      "datum": "18. februar 1835",
+      "kraja": "Primostek 9 (zenin) / [~] (nevesta)",
+      "zenin": "… [~]",
+      "nevesta": "… [~]",
+      "opomba": ""
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "faza": "P330",
+  "opseg": "s95 — 4 vrstice (št. 4–7; februar 1865)",
+  "metoda": "grobo branje iz izrezov p267-work (dates + L vrstice); desna stran ni brana 1:1 — vse z [~]",
+  "datum": "2. 12. 2026",
+  "vir": "Matricula Online 01738, Podzemelj, Poročna knjiga 1828–1873; CI fetch-matricula",
+  "leto": "1865",
+  "folio": "margini niso berljivi v izrezih [~]",
+  "x_open": [],
+  "VPISI_s95": [
+    {
+      "st": 4,
+      "datum": "8. februar 1865",
+      "kraja": "Krasine 19 (ženin) / [~] (nevesta)",
+      "zenin": "… [~]",
+      "nevesta": "… [~]",
+      "opomba": "★ množični dan 8. 2. zdaj ×5 (s94+s95)"
+    },
+    {
+      "st": 5,
+      "datum": "8. februar 1865",
+      "kraja": "Krasine 19 (ženin) / [~] (nevesta)",
+      "zenin": "… [~]",
+      "nevesta": "… [~]",
+      "opomba": "★ ista hiša drugič istega dne [~]; ×6"
+    },
+    {
+      "st": 6,
+      "datum": "8. februar 1865",
+      "kraja": "Krasine 44 (ženin) / [~] (nevesta)",
+      "zenin": "… [~]",
+      "nevesta": "… [~]",
+      "opomba": "★ ×7 — Krasinec prevladuje tega dne"
+    },
+    {
+      "st": 7,
+      "datum": "12. februar 1865",
+      "kraja": "Gradac 1 (ženin) / [~] (nevesta)",
+      "zenin": "… [~]",
+      "nevesta": "… [~]",
+      "opomba": "★ Gradac 1"
+    }
+  ]
+}

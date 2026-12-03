@@ -1,0 +1,44 @@
+{
+  "faza": "P329",
+  "opseg": "s94 — 4 vrstice (št. 1–3; februar 1865)",
+  "metoda": "grobo branje iz izrezov p267-work (dates + L vrstice); desna stran ni brana 1:1 — vse z [~]",
+  "datum": "2. 12. 2026",
+  "vir": "Matricula Online 01738, Podzemelj, Poročna knjiga 1828–1873; CI fetch-matricula",
+  "leto": "1865",
+  "folio": "margini niso berljivi v izrezih [~]",
+  "x_open": [],
+  "VPISI_s94": [
+    {
+      "st": 1,
+      "datum": "8. februar 1865",
+      "kraja": "Maho…? 11 [~] (ženin) / [~] (nevesta)",
+      "zenin": "… [~]",
+      "nevesta": "… [~]",
+      "opomba": "★ ★ NOVO LETO 1865 (leto zapisano ob vsaki vrstici); ★ množični dan 8. 2. (št. 1–3+)"
+    },
+    {
+      "st": 2,
+      "datum": "8. februar 1865",
+      "kraja": "Grüblen 28 (ženin) / [~] (nevesta)",
+      "zenin": "… [~]",
+      "nevesta": "… [~]",
+      "opomba": "★ množični dan ×2"
+    },
+    {
+      "st": 2,
+      "datum": "8. februar 1865",
+      "kraja": "Grüblen 68 (ženin) / [~] (nevesta)",
+      "zenin": "… [~]",
+      "nevesta": "… [~]",
+      "opomba": "★ druga vrstica št. 2 [~]; množični dan ×3"
+    },
+    {
+      "st": 3,
+      "datum": "8. februar 1865",
+      "kraja": "Gradac 24 (ženin) / [~] (nevesta)",
+      "zenin": "… [~]",
+      "nevesta": "… [~]",
+      "opomba": "★ množični dan ×4"
+    }
+  ]
+}

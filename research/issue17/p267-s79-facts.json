@@ -1,0 +1,52 @@
+{
+  "faza": "P313",
+  "opseg": "s79 — 5 vrstic (št. 1–5; jänner–februar 1861)",
+  "metoda": "grobo branje iz izrezov p267-work (dates + L vrstice); desna stran ni brana 1:1 — vse z [~]",
+  "datum": "2. 12. 2026",
+  "vir": "Matricula Online 01738, Podzemelj, Poročna knjiga 1828–1873; CI fetch-matricula",
+  "leto": "1861",
+  "folio": "margini niso berljivi v izrezih [~]",
+  "x_open": [],
+  "VPISI_s79": [
+    {
+      "st": 1,
+      "datum": "30. jänner 1861",
+      "kraja": "Germ 28 [~] (ženin) / [~] (nevesta)",
+      "zenin": "Anton Pez…? [~]",
+      "nevesta": "… [~]",
+      "opomba": "★ ★ NOVO LETO 1861; ★ množični dan 30. 1. (št. 1–4); ženin berljiv kot Anton Pez…? [~]"
+    },
+    {
+      "st": 2,
+      "datum": "30. jänner 1861",
+      "kraja": "Grüblen 60 (ženin) / [~] (nevesta)",
+      "zenin": "… [~]",
+      "nevesta": "… [~]",
+      "opomba": "★ množični dan ×2"
+    },
+    {
+      "st": 3,
+      "datum": "30. jänner 1861",
+      "kraja": "Podzemelj 12 (ženin) / [~] (nevesta)",
+      "zenin": "… [~]",
+      "nevesta": "… [~]",
+      "opomba": "★ župnijski kraj sam; ★ množični dan ×3"
+    },
+    {
+      "st": 4,
+      "datum": "30. jänner 1861",
+      "kraja": "Grüblen 72 (ženin) / [~] (nevesta)",
+      "zenin": "… [~]",
+      "nevesta": "… [~]",
+      "opomba": "★ Griblje 72 — visoka hišna; ★ množični dan ×4"
+    },
+    {
+      "st": 5,
+      "datum": "6. februar 1861",
+      "kraja": "Grüblen 24 (ženin) / [~] (nevesta)",
+      "zenin": "… [~]",
+      "nevesta": "… [~]",
+      "opomba": "★ Griblje 24"
+    }
+  ]
+}

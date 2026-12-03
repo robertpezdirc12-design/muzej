@@ -1,0 +1,100 @@
+{
+  "faza": "P399",
+  "opseg": "s15 — 11 vrstic",
+  "metoda": "grobo branje iz izrezov p267-work (dates + L vrstice); desna stran ni brana 1:1 — vse z [~]; stevilcenje v zacetku knjige mestoma nedosledno [~]",
+  "datum": "3. 12. 2026",
+  "vir": "Matricula Online 01738, Podzemelj, Porocna knjiga 1828–1873; CI fetch-matricula",
+  "leto": "1835–1836",
+  "folio": "[~]",
+  "x_open": [],
+  "VPISI": [
+    {
+      "st": 11,
+      "datum": "25. februar 1835",
+      "kraja": "Cer…? 3 [~] (zenin) / [~] (nevesta)",
+      "zenin": "… [~]",
+      "nevesta": "… [~]",
+      "opomba": ""
+    },
+    {
+      "st": 12,
+      "datum": "25. februar 1835",
+      "kraja": "Primostek 16 (zenin) / [~] (nevesta)",
+      "zenin": "… [~]",
+      "nevesta": "… [~]",
+      "opomba": ""
+    },
+    {
+      "st": 13,
+      "datum": "25. februar 1835",
+      "kraja": "Vranovic? 8 [~] (zenin) / [~] (nevesta)",
+      "zenin": "… [~]",
+      "nevesta": "… [~]",
+      "opomba": ""
+    },
+    {
+      "st": 14,
+      "datum": "1. marec 1835",
+      "kraja": "Grafenhof? 1 Gradac [~] (zenin) / [~] (nevesta)",
+      "zenin": "… [~]",
+      "nevesta": "… [~]",
+      "opomba": ""
+    },
+    {
+      "st": 15,
+      "datum": "28. julij 1835",
+      "kraja": "Dragase? 2 [~] (zenin) / [~] (nevesta)",
+      "zenin": "… [~]",
+      "nevesta": "… [~]",
+      "opomba": ""
+    },
+    {
+      "st": 16,
+      "datum": "20. avgust 1835",
+      "kraja": "Boršt 17 (zenin) / [~] (nevesta)",
+      "zenin": "… [~]",
+      "nevesta": "… [~]",
+      "opomba": ""
+    },
+    {
+      "st": 17,
+      "datum": "7. oktober 1835",
+      "kraja": "Prilosje 25 (zenin) / [~] (nevesta)",
+      "zenin": "Martin Nemanic, 40 let (1:1)",
+      "nevesta": "Katharina … [~] (Gradac 16), 24 let (1:1)",
+      "opomba": "1:1: hisna zenina 35 (grobo brano 25) [~]"
+    },
+    {
+      "st": 18,
+      "datum": "21. oktober 1835",
+      "kraja": "Otok 4 (zenin) / [~] (nevesta)",
+      "zenin": "… [~]",
+      "nevesta": "… [~]",
+      "opomba": ""
+    },
+    {
+      "st": 1,
+      "datum": "18. november 1835",
+      "kraja": "Vranovic? 19 [~] (zenin) / [~] (nevesta)",
+      "zenin": "… [~]",
+      "nevesta": "… [~]",
+      "opomba": "novo stevilcenje (1836) ze novembra [~]"
+    },
+    {
+      "st": 2,
+      "datum": "2. februar 1836",
+      "kraja": "Gradac 23 (zenin) / [~] (nevesta)",
+      "zenin": "… [~]",
+      "nevesta": "… [~]",
+      "opomba": ""
+    },
+    {
+      "st": 3,
+      "datum": "2. februar 1836",
+      "kraja": "Gradac 46 (zenin) / [~] (nevesta)",
+      "zenin": "… [~]",
+      "nevesta": "… [~]",
+      "opomba": ""
+    }
+  ]
+}

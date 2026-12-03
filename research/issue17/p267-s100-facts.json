@@ -1,0 +1,44 @@
+{
+  "faza": "P336",
+  "opseg": "s100 — 4 vrstice (st. 25–28; maj–julij 1865)",
+  "metoda": "grobo branje iz izrezov p267-work (dates + L vrstice); desna stran ni brana 1:1 — vse z [~]",
+  "datum": "3. 12. 2026",
+  "vir": "Matricula Online 01738, Podzemelj, Porocna knjiga 1828–1873; CI fetch-matricula",
+  "leto": "1865",
+  "folio": "margini niso berljivi v izrezih [~]",
+  "x_open": [],
+  "VPISI_s100": [
+    {
+      "st": 25,
+      "datum": "28. maj 1865",
+      "kraja": "Grüblen 15 (zenin) / [~] (nevesta)",
+      "zenin": "… [~]",
+      "nevesta": "… [~]",
+      "opomba": ""
+    },
+    {
+      "st": 26,
+      "datum": "31. maj 1865",
+      "kraja": "Jersic? 6 [~] (zenin) / [~] (nevesta)",
+      "zenin": "… [~]",
+      "nevesta": "… [~]",
+      "opomba": "nov kraj [~]"
+    },
+    {
+      "st": 27,
+      "datum": "5. julij 1865",
+      "kraja": "Zastave? 9 [~] (zenin in nevesta) / [~]",
+      "zenin": "… [~]",
+      "nevesta": "… [~]",
+      "opomba": "dvojna hisna 9 [~]"
+    },
+    {
+      "st": 28,
+      "datum": "16. julij 1865",
+      "kraja": "Möttling 38 (zenin) / [~] (nevesta)",
+      "zenin": "… [~]",
+      "nevesta": "… [~]",
+      "opomba": "★ Metlika hisna 38"
+    }
+  ]
+}

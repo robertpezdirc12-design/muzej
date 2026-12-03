@@ -1,0 +1,52 @@
+{
+  "faza": "P357",
+  "opseg": "s121 — 5 vrstic (st. 1–5; januar–februar 1869)",
+  "metoda": "grobo branje iz izrezov p267-work (dates + L vrstice); desna stran ni brana 1:1 — vse z [~]",
+  "datum": "3. 12. 2026",
+  "vir": "Matricula Online 01738, Podzemelj, Porocna knjiga 1828–1873; CI fetch-matricula",
+  "leto": "1869",
+  "folio": "margini niso berljivi v izrezih [~]",
+  "x_open": [],
+  "VPISI_s121": [
+    {
+      "st": 1,
+      "datum": "10. januar 1869",
+      "kraja": "Gradac 17 (zenin) / [~] (nevesta)",
+      "zenin": "… [~]",
+      "nevesta": "… [~]",
+      "opomba": "★ ★ NOVO LETO 1869"
+    },
+    {
+      "st": 2,
+      "datum": "3. februar 1869",
+      "kraja": "Girsic? 5 [~] (zenin) / [~] (nevesta)",
+      "zenin": "… [~]",
+      "nevesta": "… [~]",
+      "opomba": "★ mnozicni dan 3. 2. (st. 2–5)"
+    },
+    {
+      "st": 3,
+      "datum": "3. februar 1869",
+      "kraja": "Dobravice 8 (zenin) / [~] (nevesta)",
+      "zenin": "… [~]",
+      "nevesta": "… [~]",
+      "opomba": "×2"
+    },
+    {
+      "st": 4,
+      "datum": "3. februar 1869",
+      "kraja": "Krasinec 21 (zenin) / [~] (nevesta)",
+      "zenin": "… [~]",
+      "nevesta": "… [~]",
+      "opomba": "×3"
+    },
+    {
+      "st": 5,
+      "datum": "3. februar 1869",
+      "kraja": "Gradac 15 (zenin) / [~] (nevesta)",
+      "zenin": "… [~]",
+      "nevesta": "… [~]",
+      "opomba": "×4"
+    }
+  ]
+}
