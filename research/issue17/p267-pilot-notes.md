@@ -750,3 +750,8 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 - Register regeneriran: skupaj vpisi z vsaj enim gribljskim zakoncem; vrzel 1840–1856 zapolnjena.
 - Pesdirz/Pesdirc v dopolnitvah: neveste iz Krasinca (1845, 1847), Gradaca (1846, 1850), Otoka (1850, 1851), Podzemlja (1854) in Gribelj h. 34 (1854) — samo prepis.
 - Trakovi `gr2/` po vpisu odstranjeni (skeni ostanejo v `p267-work/`).
+
+## Nadaljevanje 82: Griblje — PR #68 zdruzen + muzejski povzetek (P425)
+
+- PR #68 (P423+P424) **MERGED** v main (af7b333, 2026-12-03).
+- Iz registra (242 vpisov, brez podvojenih kljucev datum+imeni) izdelan `p267-griblje-muzej-povzetek.md`: 95/242 (39 %) porok znotraj Gribelj, 72 his, povprecna starost zeninov 28,5 / nevest 23,7, hise z najvec omembami (8:13, 34:12, 22:11), najpogostejsi priimki (Krisan, Brinc, Jakoscic, Simic, Klobucar, Pezdirc-oblike skupaj 15), zunanji kraji partnerjev (Krasinec 32, Gradac 19, Otok 11...). Samo statistika prepisa, brez sklepov.
