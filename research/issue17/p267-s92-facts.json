@@ -1,52 +1,52 @@
 {
-  "faza": "P327",
-  "opseg": "s92 — 5 vrstic (št. 23–27; maj–november 1864)",
-  "metoda": "grobo branje iz izrezov p267-work (dates + L vrstice); desna stran ni brana 1:1 — vse z [~]",
-  "datum": "2. 12. 2026",
-  "vir": "Matricula Online 01738, Podzemelj, Poročna knjiga 1828–1873; CI fetch-matricula",
-  "leto": "1864",
-  "folio": "margini niso berljivi v izrezih [~]",
-  "x_open": [],
-  "VPISI_s92": [
-    {
-      "st": 23,
-      "datum": "22. maj 1864",
-      "kraja": "Gradac 11 (ženin) / [~] (nevesta)",
-      "zenin": "… [~]",
-      "nevesta": "… [~]",
-      "opomba": "★ Gradac 11"
-    },
-    {
-      "st": 24,
-      "datum": "31. julij 1864",
-      "kraja": "Gradac 7 (ženin) / [~] (nevesta)",
-      "zenin": "… [~]",
-      "nevesta": "… [~]",
-      "opomba": "★ Gradac 7"
-    },
-    {
-      "st": 25,
-      "datum": "11. september 1864",
-      "kraja": "Dobravice 22 [~] (ženin) / [~] (nevesta)",
-      "zenin": "… [~]",
-      "nevesta": "… [~]",
-      "opomba": "★ Dobravice"
-    },
-    {
-      "st": 26,
-      "datum": "14. september 1864",
-      "kraja": "Cerkovice 11 (ženin) / [~] (nevesta)",
-      "zenin": "… [~]",
-      "nevesta": "… [~]",
-      "opomba": "★ Cerkovice 11"
-    },
-    {
-      "st": 27,
-      "datum": "13. november 1864",
-      "kraja": "Gradac 9 (ženin) / [~] (nevesta)",
-      "zenin": "… [~]",
-      "nevesta": "… [~]",
-      "opomba": "★ Gradac 9"
-    }
-  ]
+ "faza": "P327",
+ "opseg": "s92 — 5 vrstic (št. 23–27; maj–november 1864)",
+ "metoda": "grobo branje iz izrezov p267-work (dates + L vrstice); desna stran ni brana 1:1 — vse z [~]",
+ "datum": "2. 12. 2026",
+ "vir": "Matricula Online 01738, Podzemelj, Poročna knjiga 1828–1873; CI fetch-matricula",
+ "leto": "1864",
+ "folio": "margini niso berljivi v izrezih [~]",
+ "x_open": [],
+ "VPISI_s92": [
+  {
+   "st": 23,
+   "datum": "22. maj 1864",
+   "kraja": "Gradac 11 (ženin) / [~] (nevesta)",
+   "zenin": "… [~]",
+   "nevesta": "… [~]",
+   "opomba": "★ Gradac 11"
+  },
+  {
+   "st": 24,
+   "datum": "31. julij 1864",
+   "kraja": "Gradac 7 (ženin) / [~] (nevesta)",
+   "zenin": "Franz Lux [~], 36 let (1:1)",
+   "nevesta": "Anna Maria Koc... [~] (Gradac 3), 33 let (1:1)",
+   "opomba": "★ Gradac 7 | 1:1 P421 Gradac"
+  },
+  {
+   "st": 25,
+   "datum": "11. september 1864",
+   "kraja": "Dobravice 22 [~] (ženin) / [~] (nevesta)",
+   "zenin": "… [~]",
+   "nevesta": "… [~]",
+   "opomba": "★ Dobravice"
+  },
+  {
+   "st": 26,
+   "datum": "14. september 1864",
+   "kraja": "Cerkovice 11 (ženin) / [~] (nevesta)",
+   "zenin": "… [~]",
+   "nevesta": "… [~]",
+   "opomba": "★ Cerkovice 11"
+  },
+  {
+   "st": 27,
+   "datum": "13. november 1864",
+   "kraja": "Gradac 9 (ženin) / [~] (nevesta)",
+   "zenin": "… [~]",
+   "nevesta": "… [~]",
+   "opomba": "★ Gradac 9"
+  }
+ ]
 }

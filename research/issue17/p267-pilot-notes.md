@@ -717,3 +717,23 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 ## Nadaljevanje 74: Griblje 1:1 DOKONCANO + zdruzitev PR #66 (4. 12. 2026) — P417
 
 - Prebrani trakovi s127–s146 → del 7 (1870–1873) + skupni povzetek. **Serija Griblje 1:1 je s tem skozi vso knjigo 1828–1873 zakljucena** (7 delov, dokument p267-griblje-1to1.md). Naslednja moznost: 1:1 za preostale kraje ali primerjava z rojstnimi/mrliskimi knjigami.
+
+## Nadaljevanje 75: Gradac (vas) 1:1 — del 1 (5. 12. 2026) — P418
+
+- Nova serija po zakljuceni Griblje: Gradac kot vas (Gradac 1/grad ze v p267-gradac1-1to1.md). Generiranih 71 trakov `ga/g{n}.jpg` (118 vrstic z omembo Gradca), prebrani s04–s16 → `p267-gradac-1to1.md` del 1 (1829–1836, 23 vpisov). Gradac se poroca navzven in znotraj vasi; nevesta stara 15 (1835). Nadaljevanje: s17–s146.
+
+## Nadaljevanje 76: Gradac (vas) 1:1 — del 2 (5. 12. 2026) — P419
+
+- Prebrani trakovi s17–s25 → del 2 (1836–1840, 8 vpisov). Razresena groba negotovost s25: obe strani Gradac (18 × 5). Nadaljevanje: s26–s146 (71 trakov generiranih).
+
+## Nadaljevanje 77: Gradac (vas) 1:1 — del 3 (5. 12. 2026) — P420
+
+- Prebrani trakovi s30, s32, s38, s65, s66, s68, s70, s72 → del 3 (1841–1859, 10 vpisov). V 1840–1856 je Gradac zabelezen redko; od 1857 prevladujejo poroke znotraj vasi. Nadaljevanje: s74–s146.
+
+## Nadaljevanje 78: Gradac (vas) 1:1 — del 4 (5. 12. 2026) — P421
+
+- Prebrani trakovi s77–s94 → del 4 (1860–1865, 16 vpisov). Poroke znotraj vasi pogoste; 1863 povezava vas × grad (Gradac 1). Nadaljevanje: s99–s146.
+
+## Nadaljevanje 79: Gradac (vas) 1:1 DOKONCANO + zdruzitev PR #67 (5. 12. 2026) — P422
+
+- Prebrani trakovi s101–s142 → del 5 (1865–1873) + skupni povzetek. **Serija Gradac (vas) 1:1 je zakljucena** (5 delov, dokument p267-gradac-1to1.md; 1829–1873). Razresen Georg Pezdirc (Gradac 4, 1871). Naslednja moznost: 1:1 za manjse kraje (Otok, Dobravice, Primostek ...) ali primerjava z rojstnimi/mrliskimi knjigami.

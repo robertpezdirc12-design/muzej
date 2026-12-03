@@ -1,111 +1,111 @@
 {
-  "faza": "P267-nadaljevanje-8",
-  "opseg": "s32 — osmi prirastek po pilotu (za s25–s31: p267-s3[01]-facts.json in s2[5-9])",
-  "metoda": "AGENT-VIZIJA (Read-tool: s32.jpg celotni sken + L_r2..L_r7 1:1; brez VLM klicev)",
-  "datum": "2026-12-02",
-  "vir": "Matricula Online 01738, Podzemelj, Poročna knjiga 1828–1873; sken s32 (levo = Brautigham/Braut, desno = Eltern/Beystände/Urkunden)",
-  "leto": "★ SKUPINA 10 VRSTIC = februar 1843 (margini 3–12); datumi berljivi kot 16. ali 18. februar [~] — verjetno zaporedni dnevi istega tedna",
-  "folio": "margini beremo 59/60 — X-OPEN-folio nadaljuje",
-  "VPISI_s32": [
-    {
-      "st": 3,
-      "datum": "[1]6./18. februar 1843 [~]",
-      "kraja": "Podvrh? [~] 2 × Primošt? [~] 17",
-      "zenin": "Michael Bradaritsch? [~] ½ Gribelj (21 let)",
-      "nevesta": "Anna Tomiz? ½ Gribelj? (28 let)",
-      "opomba": "★ Podvrh? = novo naselje; Tomiz? = rodbina v skupini (št. 4, 12); datum 16. ali 18. 2. [~]"
-    },
-    {
-      "st": 4,
-      "datum": "[1]6./18. februar 1843 [~]",
-      "kraja": "Primošt? [~] 18 × Podvrh? [~] 2",
-      "zenin": "George Tomiz? ¼ Gribelj? (26 let)",
-      "nevesta": "Anna Bradaritsch? ½ Gribelj? (17 let)",
-      "opomba": "★★ IZMENJALNA POROKA: št. 3 (Bradaritsch? × Tomiz?) + št. 4 (Tomiz? × Bradaritsch?) — družini Tomiz? in Bradaritsch? sta na isti dan izmenjali nevesto/ženina (dvojna poroka!)"
-    },
-    {
-      "st": 5,
-      "datum": "[1]6./18. februar 1843 [~]",
-      "kraja": "Boršt? [~] 18 × Boršt? [~] 28",
-      "zenin": "Johann Kotanich? ¾ Gribelj? (23 let)",
-      "nevesta": "Anna Sterkel? ½ Gribelj? (24 let)",
-      "opomba": "★ Boršt? = novo naselje; obe stranki iz istega naselja"
-    },
-    {
-      "st": 6,
-      "datum": "[1]6./18. februar 1843 [~]",
-      "kraja": "Gruble 42 × Primošt? [~] 25",
-      "zenin": "George Feddich? ¼ Gribelj? (19 let)",
-      "nevesta": "Katharina Baradinch? ½ Gribelj? (19 let)",
-      "opomba": "★ Gruble 42 — X-OPEN iz s27 »Pezdirc? 42 vs 52«: 42 je Gruble hiša (poleg 52); Feddich? drugič v snopu (št. 10)"
-    },
-    {
-      "st": 7,
-      "datum": "[1]6./18. februar 1843 [~]",
-      "kraja": "Primošt? [~] 31 × Primošt? [~] 27",
-      "zenin": "Nicolaus V[~]par? ¼ Gribelj? (28 let)",
-      "nevesta": "Maria Musich? ½ Gribelj? (26 let)",
-      "opomba": "obe stranki iz Primošt? (najbolj zastopanega naselja v seriji)"
-    },
-    {
-      "st": 8,
-      "datum": "[1]6./18. februar 1843 [~]",
-      "kraja": "Semel 25 × Rafalajg? [~] 38 St. Matingg",
-      "zenin": "Mathias Vakolich? ¼ Gribelj? (22 let)",
-      "nevesta": "Katharina Schekatsch? ½ Gribelj? (24 let)",
-      "opomba": "★ »St. Matingg« = krajinsko ime, ki se ponavlja (s30, s31 »Stara Matingg«, s32 ×2) — X-OPEN identiteta; Semel 25 (s31: 26/28)"
-    },
-    {
-      "st": 9,
-      "datum": "[1]6./18. februar 1843 [~]",
-      "kraja": "Vestaloyg? [~] 28 St. Matingg × Primošt? [~] 20",
-      "zenin": "Mathias Stefantich? ¾ Gribelj? (31 let)",
-      "nevesta": "Maria Bentschich? ¾ Gribelj? (32 let)",
-      "opomba": "★ starost 31/32 — najstarejši par v seriji do zdaj; novo naselje »Vestaloyg? St. Matingg«"
-    },
-    {
-      "st": 10,
-      "datum": "[1]6./18. februar 1843 [~]",
-      "kraja": "Primošt? [~] 28 × Zarkofje? [~] 7",
-      "zenin": "Johann Feddich? ¼ Gribelj? (26 let)",
-      "nevesta": "Katharina Kokotschich? ½ Gribelj? (30 let)",
-      "opomba": "★ Feddich? drugič (brata? George + Johann); novo naselje »Zarkofje?«"
-    },
-    {
-      "st": 11,
-      "datum": "[1]6./18. februar 1843 [~]",
-      "kraja": "Primošt? [~] 8 × Primošt? [~] 6",
-      "zenin": "Nicolaus Mur ¾ Gribelj? (24 let)",
-      "nevesta": "Katharina Mur ½ Gribelj? (31 let)",
-      "opomba": "★ ISTO PRIIMEK OBEJ STRANKI (Mur × Mur, 24 × 31) — sorodstvena poroka; desni stolpec = Beystände (potrdila) morda razširitev (dispensa?); X-OPEN"
-    },
-    {
-      "st": 12,
-      "datum": "[1]6./18. februar 1843 [~]",
-      "kraja": "Gradac 8 × Primošt? [~] 8",
-      "zenin": "Nicolaus Gregorich? ¼ Gribljom (28 let)",
-      "nevesta": "Maria Tomiz ½ Gribelj? (21 let)",
-      "opomba": "★ Gradac 8 (s30: Gradac 22; s31 X-OPEN Gradac/Grible); Tomiz? tretjič v snopu"
-    }
-  ],
-  "GRIBLJE_NOVO_s32": [
-    "hišne št. s32 (berljivo): 2 (Podvrh?), 17/18 (Primošt?), 2 (Podvrh?), 18/28 (Boršt?), 42 (Gruble), 25 (Primošt?), 31/27 (Primošt?), 25 (Semel), 38 (Rafalajg?), 28 (Vestaloyg?), 20/28/8/6/8 (Primošt?), 7 (Zarkofje?), 8 (Gradac), 32? (Starke?/Stefantich? opomba)",
-    "★ SKUPINA 10 porok v februarju 1843 (margini 3–12; datumi 16./18. 2. [~]) — največja gostota v seriji (10 vrstic na 1 sken); vzrok gostote neznan (pust? letni ciklus?) X-OPEN",
-    "★ IZMENJALNA DVOJNA POROKA: Tomiz? × Bradaritsch? (št. 3 + 4, ista skupina dni, izmenjava) — redko sociološko dejstvo",
-    "★ Mur × Mur (št. 11) — poroka z istim priimkom (sorodstvo?; Beystände-stolpec morda razširitev/dispensa)",
-    "★ Gruble 42 potrjen kot Gruble hiša (s27-X-OPEN 42 vs 52 rešen delno: obe obstajata); Feddich? (George + Johann) brata?; Tomiz? ×3 v enem dnevu",
-    "★ Primošt?/Primojost? = naselje z največ hišnimi števili v seriji (6, 8, 8, 17, 18, 20, 25, 27, 28, 31) — konsolidacija s Primojost? (1/3/13/14) [~]",
-    "nova naselja: Podvrh?, Boršt?, Rafalajg? St. Matingg, Vestaloyg? St. Matingg, Zarkofje?; »St. Matingg/Stara Matingg« = ponavljajoče krajinsko ime (s30/s31/s32 ×3)",
-    "desni stolpec (Urkunden): datumi objave razglasov ~22./23. 1. in 14. 2. 1843 — poroke ~4 tednov pozneje; ★ duhovniška podpis »Jos. Mal...?« (možen župnik Mal...) — X-OPEN ime"
-  ],
-  "X_OPEN_s32": [
-    "★ Mur × Mur (št. 11): sorodstvena razširitev? (Beystände-stolpec); prebrati desno",
-    "»St. Matingg« = identiteta krajevnega imena (s30 »Stara Matingg«, s31, s32 ×2)",
-    "možna izmenjava: ali so vrstice 3/4 res ista družina (Tomiz?/Bradaritsch?) — desni stolpec (Eltern) potrdi",
-    "Primošt? = Primojost? (s29 zrcalni par 3×13/13×3)? — konsolidacija",
-    "duhovniška podpis »Jos. Mal...?« — X-OPEN",
-    "folio-premik: 59/60? — nadaljuje"
-  ],
-  "SHTETEVJE": "10 vrstic (vsi 18. 2. 1843, snop); skupaj s pilotom, s25–s31: 78/120 vrstic serije P267",
-  "SKLEP": "recept potrjen osmič; desna stran nepotrebna (razen Beystände opombe za Mur). Nadaljevanje: s33–s37."
+ "faza": "P267-nadaljevanje-8",
+ "opseg": "s32 — osmi prirastek po pilotu (za s25–s31: p267-s3[01]-facts.json in s2[5-9])",
+ "metoda": "AGENT-VIZIJA (Read-tool: s32.jpg celotni sken + L_r2..L_r7 1:1; brez VLM klicev)",
+ "datum": "2026-12-02",
+ "vir": "Matricula Online 01738, Podzemelj, Poročna knjiga 1828–1873; sken s32 (levo = Brautigham/Braut, desno = Eltern/Beystände/Urkunden)",
+ "leto": "★ SKUPINA 10 VRSTIC = februar 1843 (margini 3–12); datumi berljivi kot 16. ali 18. februar [~] — verjetno zaporedni dnevi istega tedna",
+ "folio": "margini beremo 59/60 — X-OPEN-folio nadaljuje",
+ "VPISI_s32": [
+  {
+   "st": 3,
+   "datum": "[1]6./18. februar 1843 [~]",
+   "kraja": "Podvrh? [~] 2 × Primošt? [~] 17",
+   "zenin": "Michael Bradaritsch? [~] ½ Gribelj (21 let)",
+   "nevesta": "Anna Tomiz? ½ Gribelj? (28 let)",
+   "opomba": "★ Podvrh? = novo naselje; Tomiz? = rodbina v skupini (št. 4, 12); datum 16. ali 18. 2. [~]"
+  },
+  {
+   "st": 4,
+   "datum": "[1]6./18. februar 1843 [~]",
+   "kraja": "Primošt? [~] 18 × Podvrh? [~] 2",
+   "zenin": "George Tomiz? ¼ Gribelj? (26 let)",
+   "nevesta": "Anna Bradaritsch? ½ Gribelj? (17 let)",
+   "opomba": "★★ IZMENJALNA POROKA: št. 3 (Bradaritsch? × Tomiz?) + št. 4 (Tomiz? × Bradaritsch?) — družini Tomiz? in Bradaritsch? sta na isti dan izmenjali nevesto/ženina (dvojna poroka!)"
+  },
+  {
+   "st": 5,
+   "datum": "[1]6./18. februar 1843 [~]",
+   "kraja": "Boršt? [~] 18 × Boršt? [~] 28",
+   "zenin": "Johann Kotanich? ¾ Gribelj? (23 let)",
+   "nevesta": "Anna Sterkel? ½ Gribelj? (24 let)",
+   "opomba": "★ Boršt? = novo naselje; obe stranki iz istega naselja"
+  },
+  {
+   "st": 6,
+   "datum": "[1]6./18. februar 1843 [~]",
+   "kraja": "Gruble 42 × Primošt? [~] 25",
+   "zenin": "George Feddich? ¼ Gribelj? (19 let)",
+   "nevesta": "Katharina Baradinch? ½ Gribelj? (19 let)",
+   "opomba": "★ Gruble 42 — X-OPEN iz s27 »Pezdirc? 42 vs 52«: 42 je Gruble hiša (poleg 52); Feddich? drugič v snopu (št. 10)"
+  },
+  {
+   "st": 7,
+   "datum": "[1]6./18. februar 1843 [~]",
+   "kraja": "Primošt? [~] 31 × Primošt? [~] 27",
+   "zenin": "Nicolaus V[~]par? ¼ Gribelj? (28 let)",
+   "nevesta": "Maria Musich? ½ Gribelj? (26 let)",
+   "opomba": "obe stranki iz Primošt? (najbolj zastopanega naselja v seriji)"
+  },
+  {
+   "st": 8,
+   "datum": "[1]6./18. februar 1843 [~]",
+   "kraja": "Semel 25 × Rafalajg? [~] 38 St. Matingg",
+   "zenin": "Mathias Vakolich? ¼ Gribelj? (22 let)",
+   "nevesta": "Katharina Schekatsch? ½ Gribelj? (24 let)",
+   "opomba": "★ »St. Matingg« = krajinsko ime, ki se ponavlja (s30, s31 »Stara Matingg«, s32 ×2) — X-OPEN identiteta; Semel 25 (s31: 26/28)"
+  },
+  {
+   "st": 9,
+   "datum": "[1]6./18. februar 1843 [~]",
+   "kraja": "Vestaloyg? [~] 28 St. Matingg × Primošt? [~] 20",
+   "zenin": "Mathias Stefantich? ¾ Gribelj? (31 let)",
+   "nevesta": "Maria Bentschich? ¾ Gribelj? (32 let)",
+   "opomba": "★ starost 31/32 — najstarejši par v seriji do zdaj; novo naselje »Vestaloyg? St. Matingg«"
+  },
+  {
+   "st": 10,
+   "datum": "[1]6./18. februar 1843 [~]",
+   "kraja": "Primošt? [~] 28 × Zarkofje? [~] 7",
+   "zenin": "Johann Feddich? ¼ Gribelj? (26 let)",
+   "nevesta": "Katharina Kokotschich? ½ Gribelj? (30 let)",
+   "opomba": "★ Feddich? drugič (brata? George + Johann); novo naselje »Zarkofje?«"
+  },
+  {
+   "st": 11,
+   "datum": "[1]6./18. februar 1843 [~]",
+   "kraja": "Primošt? [~] 8 × Primošt? [~] 6",
+   "zenin": "Nicolaus Mur ¾ Gribelj? (24 let)",
+   "nevesta": "Katharina Mur ½ Gribelj? (31 let)",
+   "opomba": "★ ISTO PRIIMEK OBEJ STRANKI (Mur × Mur, 24 × 31) — sorodstvena poroka; desni stolpec = Beystände (potrdila) morda razširitev (dispensa?); X-OPEN"
+  },
+  {
+   "st": 12,
+   "datum": "[1]6./18. februar 1843 [~]",
+   "kraja": "Gradac 8 × Primošt? [~] 8",
+   "zenin": "Nicolaus Gregoric, 28 let, vdovec (1:1 P420)",
+   "nevesta": "Maria Tomc (Kapluse 3), 21 let (1:1)",
+   "opomba": "★ Gradac 8 (s30: Gradac 22; s31 X-OPEN Gradac/Grible); Tomiz? tretjič v snopu | 1:1 P420 Gradac"
+  }
+ ],
+ "GRIBLJE_NOVO_s32": [
+  "hišne št. s32 (berljivo): 2 (Podvrh?), 17/18 (Primošt?), 2 (Podvrh?), 18/28 (Boršt?), 42 (Gruble), 25 (Primošt?), 31/27 (Primošt?), 25 (Semel), 38 (Rafalajg?), 28 (Vestaloyg?), 20/28/8/6/8 (Primošt?), 7 (Zarkofje?), 8 (Gradac), 32? (Starke?/Stefantich? opomba)",
+  "★ SKUPINA 10 porok v februarju 1843 (margini 3–12; datumi 16./18. 2. [~]) — največja gostota v seriji (10 vrstic na 1 sken); vzrok gostote neznan (pust? letni ciklus?) X-OPEN",
+  "★ IZMENJALNA DVOJNA POROKA: Tomiz? × Bradaritsch? (št. 3 + 4, ista skupina dni, izmenjava) — redko sociološko dejstvo",
+  "★ Mur × Mur (št. 11) — poroka z istim priimkom (sorodstvo?; Beystände-stolpec morda razširitev/dispensa)",
+  "★ Gruble 42 potrjen kot Gruble hiša (s27-X-OPEN 42 vs 52 rešen delno: obe obstajata); Feddich? (George + Johann) brata?; Tomiz? ×3 v enem dnevu",
+  "★ Primošt?/Primojost? = naselje z največ hišnimi števili v seriji (6, 8, 8, 17, 18, 20, 25, 27, 28, 31) — konsolidacija s Primojost? (1/3/13/14) [~]",
+  "nova naselja: Podvrh?, Boršt?, Rafalajg? St. Matingg, Vestaloyg? St. Matingg, Zarkofje?; »St. Matingg/Stara Matingg« = ponavljajoče krajinsko ime (s30/s31/s32 ×3)",
+  "desni stolpec (Urkunden): datumi objave razglasov ~22./23. 1. in 14. 2. 1843 — poroke ~4 tednov pozneje; ★ duhovniška podpis »Jos. Mal...?« (možen župnik Mal...) — X-OPEN ime"
+ ],
+ "X_OPEN_s32": [
+  "★ Mur × Mur (št. 11): sorodstvena razširitev? (Beystände-stolpec); prebrati desno",
+  "»St. Matingg« = identiteta krajevnega imena (s30 »Stara Matingg«, s31, s32 ×2)",
+  "možna izmenjava: ali so vrstice 3/4 res ista družina (Tomiz?/Bradaritsch?) — desni stolpec (Eltern) potrdi",
+  "Primošt? = Primojost? (s29 zrcalni par 3×13/13×3)? — konsolidacija",
+  "duhovniška podpis »Jos. Mal...?« — X-OPEN",
+  "folio-premik: 59/60? — nadaljuje"
+ ],
+ "SHTETEVJE": "10 vrstic (vsi 18. 2. 1843, snop); skupaj s pilotom, s25–s31: 78/120 vrstic serije P267",
+ "SKLEP": "recept potrjen osmič; desna stran nepotrebna (razen Beystände opombe za Mur). Nadaljevanje: s33–s37."
 }

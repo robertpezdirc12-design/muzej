@@ -1,68 +1,68 @@
 {
-  "faza": "P378",
-  "opseg": "s142 — 7 vrstic (st. 19–25; junij–november 1872)",
-  "metoda": "grobo branje iz izrezov p267-work (dates + L vrstice); desna stran ni brana 1:1 — vse z [~]",
-  "datum": "3. 12. 2026",
-  "vir": "Matricula Online 01738, Podzemelj, Porocna knjiga 1828–1873; CI fetch-matricula",
-  "leto": "1872",
-  "folio": "margini niso berljivi v izrezih [~]",
-  "x_open": [],
-  "VPISI_s142": [
-    {
-      "st": 19,
-      "datum": "23. junij 1872",
-      "kraja": "Lemes? (mit Gradac No 24) 26 [~] (zenin) / [~] (nevesta)",
-      "zenin": "… [~]",
-      "nevesta": "… [~]",
-      "opomba": "opomba ob kraju [~]"
-    },
-    {
-      "st": 20,
-      "datum": "7. julij 1872",
-      "kraja": "Prilosje 26 (zenin) / [~] (nevesta)",
-      "zenin": "Georg Sodja (Prilozje 26), 22 let (1:1)",
-      "nevesta": "Maria Brodarec (Podzemelj 2), 24 let (1:1)",
-      "opomba": "★ ★ Prilosje 26 — klasicna hisna spet"
-    },
-    {
-      "st": 21,
-      "datum": "18. avgust 1872",
-      "kraja": "Gradac 1 (zenin) / [~] (nevesta)",
-      "zenin": "… [~]",
-      "nevesta": "… [~]",
-      "opomba": "★ Gradac 1"
-    },
-    {
-      "st": 22,
-      "datum": "1. september 1872",
-      "kraja": "Vranovic? 16 [~] (zenin) / [~] (nevesta)",
-      "zenin": "… [~]",
-      "nevesta": "… [~]",
-      "opomba": ""
-    },
-    {
-      "st": 23,
-      "datum": "6. oktober 1872",
-      "kraja": "Gradac 1 (zenin) / [~] (nevesta)",
-      "zenin": "… [~]",
-      "nevesta": "… [~]",
-      "opomba": "★ Gradac 1 drugic; dvojna vrstica [~]"
-    },
-    {
-      "st": 24,
-      "datum": "oktober 1872 (dan 13?) [~]",
-      "kraja": "Gradac 45 (zenin) / [~] (nevesta)",
-      "zenin": "… [~]",
-      "nevesta": "… [~]",
-      "opomba": ""
-    },
-    {
-      "st": 25,
-      "datum": "3. november 1872",
-      "kraja": "Gradac 18 (zenin) / [~] (nevesta)",
-      "zenin": "… [~]",
-      "nevesta": "… [~]",
-      "opomba": ""
-    }
-  ]
+ "faza": "P378",
+ "opseg": "s142 — 7 vrstic (st. 19–25; junij–november 1872)",
+ "metoda": "grobo branje iz izrezov p267-work (dates + L vrstice); desna stran ni brana 1:1 — vse z [~]",
+ "datum": "3. 12. 2026",
+ "vir": "Matricula Online 01738, Podzemelj, Porocna knjiga 1828–1873; CI fetch-matricula",
+ "leto": "1872",
+ "folio": "margini niso berljivi v izrezih [~]",
+ "x_open": [],
+ "VPISI_s142": [
+  {
+   "st": 19,
+   "datum": "23. junij 1872",
+   "kraja": "Lemes? (mit Gradac No 24) 26 [~] (zenin) / [~] (nevesta)",
+   "zenin": "… [~]",
+   "nevesta": "… [~]",
+   "opomba": "opomba ob kraju [~]"
+  },
+  {
+   "st": 20,
+   "datum": "7. julij 1872",
+   "kraja": "Prilosje 26 (zenin) / [~] (nevesta)",
+   "zenin": "Georg Sodja (Prilozje 26), 22 let (1:1)",
+   "nevesta": "Maria Brodarec (Podzemelj 2), 24 let (1:1)",
+   "opomba": "★ ★ Prilosje 26 — klasicna hisna spet"
+  },
+  {
+   "st": 21,
+   "datum": "18. avgust 1872",
+   "kraja": "Gradac 1 (zenin) / [~] (nevesta)",
+   "zenin": "… [~]",
+   "nevesta": "… [~]",
+   "opomba": "★ Gradac 1"
+  },
+  {
+   "st": 22,
+   "datum": "1. september 1872",
+   "kraja": "Vranovic? 16 [~] (zenin) / [~] (nevesta)",
+   "zenin": "… [~]",
+   "nevesta": "… [~]",
+   "opomba": ""
+  },
+  {
+   "st": 23,
+   "datum": "6. oktober 1872",
+   "kraja": "Gradac 1 (zenin) / [~] (nevesta)",
+   "zenin": "… [~]",
+   "nevesta": "… [~]",
+   "opomba": "★ Gradac 1 drugic; dvojna vrstica [~]"
+  },
+  {
+   "st": 24,
+   "datum": "oktober 1872 (dan 13?) [~]",
+   "kraja": "Gradac 45 (zenin) / [~] (nevesta)",
+   "zenin": "… [~]",
+   "nevesta": "… [~]",
+   "opomba": ""
+  },
+  {
+   "st": 25,
+   "datum": "3. november 1872",
+   "kraja": "Gradac 18 (zenin) / [~] (nevesta)",
+   "zenin": "Michael Mihelic, 42 let, strojnik (1:1)",
+   "nevesta": "Maria Kovacic (Gradac 64), 23 let (1:1)",
+   "opomba": "1:1 P422 Gradac"
+  }
+ ]
 }
