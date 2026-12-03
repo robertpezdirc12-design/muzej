@@ -815,3 +815,7 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 ## Nadaljevanje 95: Krsti 01730, del 6 (b021–b024) — P438
 
 - 13 vpisov (feb 1832–feb 1833); skupaj 61. Prenos 01731: 96/186, serija 3 (97–144) teče.
+
+## Nadaljevanje 96: Krsti 01730, del 7 (b025–b028) — P439
+
+- 9 vpisov (1833–feb 1834); skupaj 70.
