@@ -1633,3 +1633,18 @@ Opomba: b105 je ponovitev strani z b104 (z vloženim listkom 1908), brez novih v
 | b108 | 27. 2. 1879 | Maria | Griblje 16 | Mathias Filak | Anna Nemanić | Mathias Križan, Dorothea Križan |
 
 **Opažanja dela 26 (04104):** 3 vpisi; v tej knjigi skupaj 145, v vseh knjigah 922.
+
+## Knjiga 04104, del 27: slike b109–b112 (april–julij 1879)
+
+| Slika | Datum | Otrok | Hiša | Oče | Mati | Botra / boter |
+|---|---|---|---|---|---|---|
+| b109 | 3. 4. 1879 | Anna | Griblje 18 | Georg Šimec | Anna Milek | Mathias Žunič, Maria Jakoščič |
+| b109 | 13./14. 4. 1879 | Georg | Griblje 6 | Mathias Jakoščič | Anna, roj. Željko | Mathias Žunič, Katharina Željko |
+| b109 | 15. 4. 1879 | Georg | Griblje 22 | Johann Milek | Maria Pezdirec | Johann Milek, Barbara Brodarič |
+| b109 | 19./20. 4. 1879 | Georg | Griblje 34 | — (oče ni vpisan) | Anna Filak | Mathias Urh, Maria Pezdirec |
+| b110 | 12./13. 5. 1879 | Johann | Griblje 17 | Johann Kralj | Anna Jakoščič | Georg Starašinić, Maria Jakoščič |
+| b110 | 1. 6. 1879 | Maria | Griblje 25 | Mathias Brinc | Maria, roj. Mavrin | Johann Milek, Maria Požek |
+| b111 | 16. 6. 1879 | Nikolaus | Griblje 19 | Johann Hušič | Barbara Prijanović [~] | Miko Šimec, Anna Hušič |
+| b112 | 4. 7. 1879 | Dorothea | Griblje 44 | Mathias Strucelj | Agnes, roj. Klobučar | Markus Straus, Maria Klobučar |
+
+**Opažanja dela 27 (04104):** 8 vpisov; v tej knjigi skupaj 153, v vseh knjigah 930.

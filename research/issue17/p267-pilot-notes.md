@@ -1184,3 +1184,7 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 ## Nadaljevanje 185: Krsti 04104 del 26 (b105–b108) — P529
 
 - 3 vpisi (jan–feb 1879); b105 duplikat b104, b107 brez Gribelj. Knjiga 04104: 145, skupaj **922**.
+
+## Nadaljevanje 186: Krsti 04104 del 27 (b109–b112) — P530
+
+- 8 vpisov (apr–jul 1879); knjiga 04104: 153, skupaj **930**.
