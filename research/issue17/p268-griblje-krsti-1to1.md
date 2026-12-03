@@ -2182,3 +2182,24 @@ Opomba: na b047 in b048 ni gribljskih vpisov. Branje je pogosto negotovo [~].
 | b046 | 20. 2. 1803 | Joannes | Griblje 1 | Nicolaus Šunič [~] | Maria Hervath | Michael Jakovčič, Anna ... [~] |
 
 **Opažanja dela 12 (01729):** 9 vpisov (od tega dvojčici h.12); v tej knjigi skupaj 106, v vseh knjigah 1176. Oblika »Pfsdiertz« je verjetno zapis za Pezdirc.
+
+## Knjiga 01729, del 13: slike b049–b052 (avgust–december 1803)
+
+Opomba: branje je pogosto negotovo [~]; priimek je tu večkrat zapisan »Pefsdierz« / »Pefsdiertz«.
+
+| Slika | Datum | Otrok | Hiša | Oče | Mati | Botra / boter |
+|---|---|---|---|---|---|---|
+| b049 | 3. 8. 1803 | Michael | Griblje [~] | Marcus Šimec | Anna Pezdirc [~] | Nicolaus Jakovčič, Ana Filak |
+| b049 | 4. 8. 1803 | Catharina | Griblje 25 | Georgius Šimec | Anna Pezdirc [~] | Georgius Pezdirc [~], Dorothea Peh... [~] |
+| b050 | 17. 10. 1803 | Mathias | Griblje 35 | Joannes Straus | Barbara Pezdirc [~] | Martin ... [~], Maria Pezdirc [~] |
+| b051 | 18. 10. 1803 | Joannes | Griblje 40 | Joannes Luzanič [~] | Anna Bahor... [~] | Michael ... [~], Maria Rus... [~] |
+| b051 | 22. 10. 1803 | Maria | Griblje 29 | Georgius Šimec | Dorothea Verk... [~] | Georgius Šimec, Maria Klobučar |
+| b051 | 11. 11. 1803 | Mathias | Griblje 19 | Nicolaus Malešič [~] | Catharina Križan | Joannes Straus, Dora Križan |
+| b051 | 18. 11. 1803 | Anna | Griblje 9 | Joannes Filak | Maria Križan | Nicolaus Jakovčič, Maria Urh |
+| b051 | 25. 11. 1803 | Anna | Griblje 34 | Mathias Pezdirc [~] | Dorothea Dragoš | Peter Dragoš, Maria Pezdirc [~] |
+| b052 | 6. 12. 1803 | Maria | Griblje 14 | Mathias Brinc | Catharina Požek | Georgius Križan, Maria Križan |
+| b052 | 9. 12. 1803 | Joannes | Griblje 11 | Georgius Pezdirc [~] | Catharina Filak | Nicolaus Jakovčič, Ana Filak |
+| b052 | 29. 12. 1803 | Marcus | Griblje 9 | Mathias Filak | Ana Jakovčič | Joannes Urh, Ana Jakovčič |
+| b052 | 30. 12. 1803 | Johann | Griblje 15 | Juri Šimec | Katharina Filak | Nicolaus Jakov... [~], ... Filak [~] |
+
+**Opažanja dela 13 (01729):** 12 vpisov; v tej knjigi skupaj 118, v vseh knjigah 1188.
