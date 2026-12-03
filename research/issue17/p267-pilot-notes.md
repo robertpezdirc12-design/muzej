@@ -697,3 +697,7 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 ## Nadaljevanje 69: Griblje 1:1 — del 2 (3. 12. 2026) — P412
 
 - Prebrani trakovi s17–s25 → del 2 (1836–1840) v `p267-griblje-1to1.md`; vzajemni poroki his (9×63, 39×8), Peddirz h. 41 (1836) in h. 32 (1839). Nadaljevanje: s36–s62.
+
+## Nadaljevanje 70: Griblje 1:1 — del 3 (3. 12. 2026) — P413
+
+- Prebrani trakovi s36, s62–s73 → del 3 (1844–1859). ★ Pezdirc v Gribljah se nadaljuje v 1850-ih: Katharina Pesdirc Simic h. 49 (1857), Misael Pezdirc h. 14 (1858). Nadaljevanje: s74–s146.

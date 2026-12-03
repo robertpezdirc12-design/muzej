@@ -62,3 +62,20 @@ Griblje (v viru Grüblen/Grible) so najpogostejši kraj poročne knjige Podzemel
 | 14. 2. 1840 | Peter Klobučar (47, 26) | Dorothea Dragoš (Dragoše 3, 16) |
 
 **Opažanja dela 2:** vzajemni poroki hiš sta ponavljajoč vzorec Gribelj (1836: 9 × 63; 1839: 39 × 8). Priimek Peddirz se nadaljuje (1836 h. 41 vdovec; 1839 h. 32). Nadaljevanje: skeni s36+.
+## Del 3: 1844–1859 (skeni s36, s62–s73, izbor)
+
+| Datum | Ženin (Griblje hiša, starost) | Nevesta (hiša, starost) |
+|---|---|---|
+| 13. 6. 1845 | Nicolaus Peter Vranešič [~] (11, 35) | Anna Ferdič (Sastava [~] 10, 26, vdova) |
+| 1. 2. 1857 | Franc Totter [~] (7, 24) | Margaretha … [~] (Griblje 3, 17) — znotraj Gribelj |
+| 18. 2. 1857 | Johann Filak (34, 24) | Ana Diklić (Mala … na Hrvaškem 2, 19) |
+| 18. 2. 1857 | Mathias Kuncel (44, 19) | Anna Križan (Otok 34, 16) |
+| 27. 5. 1857 | Georg Stubler (Cerkovice 1, 43, vdovec) | **Katharina Pesdirc Šimič (Griblje 49, 24)** |
+| 27. 5. 1857 | Mathias Urik [~] (32, 26) | Maria Dohleč (Griblje 53, 21) — znotraj Gribelj |
+| 10. 2. 1858 | Mihael Stevič (37, 22) | Anna Filak (Lemeš 20, 20) |
+| 10. 2. 1858 | Mathias Dohlič (35, 20) | Maria Stevič (Griblje 34, 18) |
+| 19. 5. 1858 | **Misael Pezdirc (14, 20)** | Anna Brina (Griblje 74, 19) — znotraj Gribelj |
+| 4. 8. 1858 | Mathias Malešič (27, 65) | Barbara Brina (Griblje 26, 38) — znotraj Gribelj |
+| 9. 11. 1859 | Johann Križa (14, 27, vdovec) | Katarina Jaklič (Lemeš 16, 21) |
+
+**Opažanja dela 3:** priimek Pezdirc je v Gribljah prisoten tudi v 1850-ih (Katharina Pesdirc Šimič, h. 49, 1857; Misael Pezdirc, h. 14, 1858). Nadaljevanje: skeni s74+.
