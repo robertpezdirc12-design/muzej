@@ -6,37 +6,32 @@ Pregled je izpeljan iz registra `p269-griblje-krsti-register.csv` (prepis p268, 
 
 | Knjiga | Vpisov | Vpisov z vsaj enim [~] | [~] pri očetu | [~] pri materi | [~] pri botrih | [~] pri otroku/datumu |
 |---|---:|---:|---:|---:|---:|---:|
-| 01729 | 516 | 331 | 128 | 170 | 210 | 15 |
+| 01729 | 516 | 326 | 120 | 164 | 204 | 15 |
 | 01730 | 352 | 219 | 92 | 110 | 156 | 5 |
 | 01731 | 425 | 336 | 189 | 207 | 256 | 3 |
 | 04104 | 293 | 78 | 34 | 28 | 36 | 0 |
 
-Kontrolni seznam (očetov ali materin priimek negotov/manjka): **756 vpisov**. Pri preverbi ima prednost očetov priimek, ker nosi družinsko pripadnost otroka v poznejših virih.
+Kontrolni seznam (očetov ali materin priimek negotov/manjka): **751 vpisov**. Pri preverbi ima prednost očetov priimek, ker nosi družinsko pripadnost otroka v poznejših virih.
 
 ## Kontrolni seznam
 
 | Knjiga / slika | Datum | Otrok | Hiša | Oče (kot prepisan) | Mati (kot prepisana) | Kaj preveriti |
 |---|---|---|---|---|---|---|
-| 01729 / b003 | 14. 2. 1797 | Ana | 21 | Georgius Lepartz [~] | Catharina Vupar [~] | očetov priimek, materin priimek |
-| 01729 / b003 | 26. 2. 1797 | Georgius | 24 | Matthias Jurdič [~] | Margaretha Simič [~] | očetov priimek, materin priimek |
-| 01729 / b004 | 28. 1. 1797 | Anna | 1 | Nicolaus Punčič [~] | Dorothea Horvath | očetov priimek |
-| 01729 / b004 | 25. 3. 1797 | Georgius | 4 | Georgius Jastlevič [~] | Ana Vukmešič [~] | očetov priimek, materin priimek |
-| 01729 / b004 | 28. 3. 1797 | Michael | 11 | Georgius Šimec | Catharina Felič [~] | materin priimek |
-| 01729 / b004 | 2. 5. 1797 | Johanna |  | Michael Bankal [~] | Margaretha Stichite [~] | očetov priimek, materin priimek |
-| 01729 / b005 | 4. 5. 1797 | Dorothea | 13 | Stanislaus Millok [~] | Maria Gut... [~] | očetov priimek, materin priimek |
-| 01729 / b006 | 4. 7. 1797 | Petrus | 5 | Michael Sajina [~] | Anna Hom... [~] | očetov priimek, materin priimek |
-| 01729 / b006 | 14. 7. 1797 | Barbara | 11 | Georgius Jast... [~] | Catharina Pap... [~] | očetov priimek, materin priimek |
+| 01729 / b004 | 25. 3. 1797 | Georgius | 4 | Georgius Jastlevich | Ana Vidnesich [~] | materin priimek |
+| 01729 / b004 | 2. 5. 1797 | Johanna |  | Michael Brankal | Margaretha Stichite [~] | materin priimek |
+| 01729 / b005 | 4. 5. 1797 | Dorothea | 13 | Stanislaus Millek | Maria Gut... [~] | materin priimek |
+| 01729 / b006 | 4. 7. 1797 | Petrus | 8 | Michael Segina | Anna Hombitsch [~] | materin priimek |
+| 01729 / b006 | 14. 7. 1797 | Barbara | 11 | Georgius Jutkovich [~] | Catharina Papchich | očetov priimek |
 | 01729 / b006 | 4. 8. 1797 | Anna | 12 | Mathias Brinc | Catharina Post... [~] | materin priimek |
 | 01729 / b007 | 30. 8. 1797 | Joannes | 35 | Georgius Šimec | Catharina | materin priimek |
-| 01729 / b008 | 5. 10. 1797 [~] | Joannes | 13 | Joannes Š... [~] | Anna, roj. ... [~] | očetov priimek, materin priimek |
-| 01729 / b008 | 5. 10. 1797 [~] | Marcus | 4 | Mathias Jast... [~] | ..., roj. Luz... [~] | očetov priimek, materin priimek |
-| 01729 / b009 | 14. 10. 1797 [~] | Anna | 29 | Andre Brinc [~] | Dorothea, roj. ... [~] | očetov priimek, materin priimek |
-| 01729 / b009 | 2. 11. 1797 | Martinus |  | Nicolaus ... [~] | Maria Kaiser... [~] | očetov priimek, materin priimek |
-| 01729 / b009 | 11. 11. 1797 | Maria | 20 | Nicolaus Križan | ... Felič [~] | materin priimek |
-| 01729 / b010 | 29. 12. 1797 | Anna | 9 | Nicolaus Filak | Anna ... [~] | materin priimek |
-| 01729 / b010 | 13. 1. 1798 | Marcus | 18 | Mathias Filak | Anna Post... [~] | materin priimek |
-| 01729 / b011 | 12. 2. 1798 | Marcus | 24 | Joannes Šimec | Maria Potez [~] | materin priimek |
-| 01729 / b012 | 30. 3. 1798 | Catharina | 19 | Paulus Mal... [~] | Catharina Križan | očetov priimek |
+| 01729 / b008 | 5. 10. 1797 [~] | Joannes | 13 | Joannes Shimez | Anna, roj. Vefastitich [~] | materin priimek |
+| 01729 / b008 | 5. 10. 1797 [~] | Marcus | 4 | Mathias Jastovshich [~] | Dora, roj. Luzovich [~] | očetov priimek, materin priimek |
+| 01729 / b009 | 14. 10. 1797 [~] | Anna | 29 | Andreas Princz [~] | Dorothea, roj. Paulichich [~] | očetov priimek, materin priimek |
+| 01729 / b009 | 2. 11. 1797 | Martinus |  | Nicolaus ... [~] | Maria Kreimannin [~] | očetov priimek, materin priimek |
+| 01729 / b009 | 11. 11. 1797 | Maria | 22 | Nicolaus Križan | (samo priimek) Felich | materin priimek |
+| 01729 / b010 | 29. 12. 1797 | Anna | 9 | Nicolaus Filak | Anna Staresinich [~] | materin priimek |
+| 01729 / b010 | 13. 1. 1798 | Marcus | 10 | Mathias Filak | Anna Post... [~] | materin priimek |
+| 01729 / b012 | 30. 3. 1798 | Catharina | 19 | Paulus Maletich [~] | Catharina Križan | očetov priimek |
 | 01729 / b013 | 24. 4. 1798 | Petrus | 23 | Joannes ... [~] | Catharina, roj. Mu... [~] | očetov priimek, materin priimek |
 | 01729 / b014 | 31. 5. 1798 | Petrus | 30 | Michael Jas... [~] | Anna, roj. Horvat... [~] | očetov priimek, materin priimek |
 | 01729 / b015 | 29. 7. 1798 | Anna | 5 | Michael Jong... [~] | Barbara, roj. Brinc | očetov priimek |

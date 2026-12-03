@@ -1429,3 +1429,10 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 - `p270-griblje-krsti-negotova-branja.md`: obseg [~] po knjigah (vpisi z vsaj enim [~]: 01729 331, 01730 219, 01731 336, 04104 78) in kontrolni seznam 756 vpisov (po popravku b003).
 - Vse izpeljane datoteke zdaj gradi ena skripta `p270_build_derived.py` (register CSV, kazalo, časovnica, negotova branja).
 - Preverba na izrezu b003 (01729): branje popravljeno v Pederz/Posegg (prej Piderz/Josegg/Cosez/Poderz [~]) in popravljeno tudi v p268.
+
+## Nadaljevanje 246: Preverba negotovih branj 01729, slike b003–b012 (P590)
+
+- Na povečanih izrezih preverjenih 10 slik (b003–b012) knjige 01729 (1797–1798); popravki vneseni v p268 in prek `p270_build_derived.py` posodobljeni v registru, kazalu, časovnici hiš in seznamu negotovih branj. Kontrolni seznam: 756 → 751 vpisov.
+- Potrjeni popravki (izbor): Lepartz→Leparez, Jurdič→Jurich, Punčič→Punitich, Bankal→Brankal, Millok→Millek, Sajina→Segina; oblika Poderz je bila na več mestih napačna — pravilno Pederz/Pederez (mati in botri, b005–b012).
+- Popravljeni tudi hišni številki: b006 Petrus Griblje 5→8; b009 Maria Griblje 20→22; b010 Marcus Griblje 18→10 (vpis je v izvirniku prečrtan).
+- Nekatera branja ostajajo negotova [~] (npr. Vidnesich, Jutkovich, Maletich) — označena za morebitno poznejšo ponovno preverbo.
