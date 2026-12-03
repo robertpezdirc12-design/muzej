@@ -1,46 +1,105 @@
 {
-  "faza": "P267-nadaljevanje-11",
-  "opseg": "s35 — enajsti prirastek po pilotu (za s25–s34: p267-s3[01234]-facts.json in s2[5-9])",
-  "metoda": "AGENT-VIZIJA (Read-tool: s35.jpg celotni sken + L_r2..L_r6 1:1; brez VLM klicev)",
-  "datum": "2026-12-02",
-  "vir": "Matricula Online 01738, Podzemelj, Poročna knjiga 1828–1873; sken s35 (levo = Brautigham/Braut, desno = Eltern/Beystände/Urkunden)",
-  "leto": "1844 (margini 9–17); datumi 11. in 14. februar 1844 — ★ 14. 2. 1844 = 8 porok na isti dan (NOV REKORD GOSTOTE)",
-  "folio": "margini beremo 65/66 — X-OPEN-folio nadaljuje",
-
-  "VPISI_s35": [
-    { "st": 9, "datum": "11. februar 1844", "kraja": "Krafing? [~] 7 × Primošt? [~] 5", "zenin": "Georg Bratovigh? ¼ Griblani (44 let)", "nevesta": "Margaretha Tomi? ½ Gribl. [»Tomi? … oder no Mur?«] (30 let)", "opomba": "★★ ženin 44 let — najstarejši moški v seriji; ★★ nevestin vpis se glasi »Tomi? … oder no Mur?« — duhovnik sam okleva med Tomi in Mur (dokumentarna podrobnost!); ★ Krafing? = klan Krajing (6. različica) z hišno 7; Tomi? ŠESTIČ" },
-    { "st": 10, "datum": "14. februar 1844", "kraja": "Ober? [~] 20 × Oberdo.? [~] 24", "zenin": "Martin Mugel? [~] ¾ Gribljo[š?] (29 let)", "nevesta": "Maria Marentich? [~] ½ Gribl. Le plum? (28 let)", "opomba": "★ novo naselje Obervl.?/Oberdo.? [~] (20, 24) — X-OPEN identiteta" },
-    { "st": 11, "datum": "14. februar 1844", "kraja": "Zafajz? [~] 41 × Zafajz? [~] 4", "zenin": "Johann Dabravich? [~] ½ Gribljo[š?] (23 let)", "nevesta": "Barbara Baradartsch? [~] ½ Gribljo[š?] (21 let)", "opomba": "★ Zafajz? konsolidira (s34: 9; tu 4, 29, 41); ★ Baradartsch? = klan Bradaritsch?/Baradinch? (s32 ×2) tretjič" },
-    { "st": 12, "datum": "14. februar 1844", "kraja": "Krafing? [~] 40 × Krafing? [~] 36", "zenin": "Nicolaus Krainbirh? ¾ Gribljo[š?] (28 let)", "nevesta": "Anna Starostnikh? [~] ½ Gribl. Le plum? (28 let)", "opomba": "★★ Krafing? 40 + 36 (drugič v skenu); ★ Krainbirh? = pilotni klan (Krainbir? h?); ★ Starostnikh? drugič isti dan (št. 14)" },
-    { "st": 13, "datum": "14. februar 1844", "kraja": "Krafing? [~] 13 × Podbrd? [~] 11", "zenin": "Nicolaus Krainbirh? ¼ Griblani (28 let)", "nevesta": "Barbara Kral? ½ Gribljo[š?] (24 let)", "opomba": "★★★ DRUGI Nicolaus Krainbirh? (28 let) ISTEGA DNE (št. 12 + 13) — brata? ali ista oseba vpisana dvakrat? X-OPEN; ★★ Kral? ŠESTIČ (s30, s31, s34 ×2, s35 ×2)" },
-    { "st": 14, "datum": "14. februar 1844", "kraja": "Krafing? [~] 26 × Kraf[p]? [~] 6", "zenin": "Mathias Starostnikh? [~] ½ Gribljo[š?] (23 let)", "nevesta": "Anna Štajgeršič? [~] ½ Gribljo[š?] (23 let)", "opomba": "★★ Krafing? 26 (petič v skenu); ★ Starostnikh? drugič isti dan (ženin + nevesta št. 12)" },
-    { "st": 15, "datum": "14. februar 1844", "kraja": "Zafajz? [~] 29 × Semel 21", "zenin": "George Krapfal? [~] ¼ Gribljo[š?] (22 let)", "nevesta": "Barbara Schkrlich? [~] ½ Gribljo[š?] (20 let)", "opomba": "★★ Krapfal? = pilotni klan Krapf? (h16?) drugič; ★ Semel 21 nova (Semel: 21, 23, 25, 26, 28 — konsolidacija)" },
-    { "st": 16, "datum": "14. februar 1844", "kraja": "Gruble 50 × Kranovig? [~] 20", "zenin": "Marcus Feddler? [~] ¼ Gribljo[š?] (30 let)", "nevesta": "Anna Švegar? [~] ½ Gribljo[š?] (21 let)", "opomba": "★ Gruble 50 nova (visoko); ★ Kranovig? = klan Krajing (7. različica!) hiša 20" },
-    { "st": 17, "datum": "14. februar 1844", "kraja": "Gruble 51 × Gruble 24", "zenin": "Peter Vrh? [~] ¼ Gribljo[š?] (21 let)", "nevesta": "Maria Kral? ½ G[?] Griblj[?] (28 let)", "opomba": "★★ Gruble 51 nova (50+51 sosednji); ★★ Kral? ŠESTIČ+ (Maria Kral? Gruble 24) — Druga Kral? na isti dan (št. 13)" }
-  ],
-
-  "GRIBLJE_NOVO_s35": [
-    "hišne št. s35 (berljivo): 7 (Krafing?), 5 (Primošt?), 20/24 (Ober?), 41/4 (Zafajz?), 40/36 (Krafing?), 13 (Krafing?), 11 (Podbrd?), 26 (Krafing?), 6 (Kraf[p]?), 29 (Zafajz?), 21 (Semel), 50 (Gruble), 20 (Kranovig?), 51 (Gruble), 24 (Gruble)",
-    "★★ KRAFING?/KRAJING KLAN = 5 vrstic v enem skenu (7, 40, 36, 13, 26 + Kranovig? 20) — NAJVEČJE NASELJSKE GRUPE: hišne 6, 7, 13, 14, 18, 20, 21, 26, 36, 40 (+ s28 različice) — konsolidacija Krajing/Krafing/Kranovig/Granovige/Krag[s]ovigh? v ENO naselje",
-    "★★ 14. februar 1844 = 8 porok na isti dan — NOV REKORD GOSTOTE (s32: 10 vrstic a razpršenih; tu jasno 8 na isti datum)",
-    "★★ Kral? ŠESTIČ+ (št. 13 Barbara + št. 17 Maria — obe isti dan; s30, s31, s34 ×2) — druga najbogatejša rodbina",
-    "★★ Tomi? ŠESTIČ (št. 9) + duhovnikov vpis »Tomi? … oder no Mur?« — oklevanje med dvema priimkoma",
-    "★ Krapfal? = pilotni klan Krapf? drugič; ★ Krainbirh? ×2 isti dan (oba Nicolaus, oba 28 let — brata? X-OPEN); ★ Starostnikh? ×2 isti dan (ženin + nevesta); ★ Baradartsch? = Bradaritsch?/Baradinch? klan tretjič",
-    "★ Zafajz? konsolidira: 4, 9 (s34), 29, 41; ★ Semel: 21, 23 (s33), 25/26/28 (s31)",
-    "★ Gruble: 50, 51 (sosednji, novi), 24 nova; ★ novo naselje Ober?/Oberdo.? [~] (20, 24)",
-    "desni stolpec: podpis samo »Jos. Malézh?« (št. 9, 17) + Idem (10–15) — en duhovnik v tem skenu"
-  ],
-
-  "X_OPEN_s35": [
-    "★★★ Nicolaus Krainbirh? ×2 isti dan (št. 12, 13; oba 28 let) — brata? ali dvojno vpis?; preveriti desni stolpec (Eltern)",
-    "★★ Krafing? = Krajing? (s28 Krajing 14/18; s31 Granovige 6/14/18/21; s34 Krag[s]ovigh?) — konsolidacija enotnega naselja z ≥10 hišnimi števili",
-    "★ »Tomi? … oder no Mur?« (št. 9) — duhovnik okleva; Tomi/Mur sorodstvena zamešavka? X-OPEN",
-    "★ Kral? ×2 isti dan (Barbara 24 + Maria 28) — sestre? X-OPEN",
-    "★ Ober?/Oberdo.? (št. 10) — novo naselje, X-OPEN",
-    "★ Gruble 50/51 (sosednji) — new hišni pari; preveriti v catalogu",
-    "folio-premik: 65/66? — nadaljuje"
-  ],
-
-  "SHTETEVJE": "9 vrstic (11. + 14. februar 1844); skupaj s pilotom, s25–s34: 106/120 vrstic serije P267",
-  "SKLEP": "recept potrjen enajstič. Nadaljevanje: s36–s37 (2 skena, ~14 vrstic do konca 120)."
+ "faza": "P267-nadaljevanje-11",
+ "opseg": "s35 — enajsti prirastek po pilotu (za s25–s34: p267-s3[01234]-facts.json in s2[5-9])",
+ "metoda": "AGENT-VIZIJA (Read-tool: s35.jpg celotni sken + L_r2..L_r6 1:1; brez VLM klicev)",
+ "datum": "2026-12-02",
+ "vir": "Matricula Online 01738, Podzemelj, Poročna knjiga 1828–1873; sken s35 (levo = Brautigham/Braut, desno = Eltern/Beystände/Urkunden)",
+ "leto": "1844 (margini 9–17); datumi 11. in 14. februar 1844 — ★ 14. 2. 1844 = 8 porok na isti dan (NOV REKORD GOSTOTE)",
+ "folio": "margini beremo 65/66 — X-OPEN-folio nadaljuje",
+ "VPISI_s35": [
+  {
+   "st": 9,
+   "datum": "11. februar 1844",
+   "kraja": "Krafing? [~] 7 × Primošt? [~] 5",
+   "zenin": "Georg Bratovigh? ¼ Griblani (44 let)",
+   "nevesta": "Margaretha Tomi? ½ Gribl. [»Tomi? … oder no Mur?«] (30 let)",
+   "opomba": "★★ ženin 44 let — najstarejši moški v seriji; ★★ nevestin vpis se glasi »Tomi? … oder no Mur?« — duhovnik sam okleva med Tomi in Mur (dokumentarna podrobnost!); ★ Krafing? = klan Krajing (6. različica) z hišno 7; Tomi? ŠESTIČ"
+  },
+  {
+   "st": 10,
+   "datum": "14. februar 1844",
+   "kraja": "Ober? [~] 20 × Oberdo.? [~] 24",
+   "zenin": "Martin Mugel? [~] ¾ Gribljo[š?] (29 let)",
+   "nevesta": "Maria Marentich? [~] ½ Gribl. Le plum? (28 let)",
+   "opomba": "★ novo naselje Obervl.?/Oberdo.? [~] (20, 24) — X-OPEN identiteta"
+  },
+  {
+   "st": 11,
+   "datum": "14. februar 1844",
+   "kraja": "Zafajz? [~] 41 × Zafajz? [~] 4",
+   "zenin": "Johann Dabravich? [~] ½ Gribljo[š?] (23 let)",
+   "nevesta": "Barbara Baradartsch? [~] ½ Gribljo[š?] (21 let)",
+   "opomba": "★ Zafajz? konsolidira (s34: 9; tu 4, 29, 41); ★ Baradartsch? = klan Bradaritsch?/Baradinch? (s32 ×2) tretjič"
+  },
+  {
+   "st": 12,
+   "datum": "14. februar 1844",
+   "kraja": "Krafing? [~] 40 × Krafing? [~] 36",
+   "zenin": "Nicolaus Krainbirh? ¾ Gribljo[š?] (28 let)",
+   "nevesta": "Anna Starostnikh? [~] ½ Gribl. Le plum? (28 let)",
+   "opomba": "★★ Krafing? 40 + 36 (drugič v skenu); ★ Krainbirh? = pilotni klan (Krainbir? h?); ★ Starostnikh? drugič isti dan (št. 14)"
+  },
+  {
+   "st": 13,
+   "datum": "14. februar 1844",
+   "kraja": "Krafing? [~] 13 × Podbrd? [~] 11",
+   "zenin": "Nicolaus Krainbirh? ¼ Griblani (28 let)",
+   "nevesta": "Barbara Kral? ½ Gribljo[š?] (24 let)",
+   "opomba": "★★★ DRUGI Nicolaus Krainbirh? (28 let) ISTEGA DNE (št. 12 + 13) — brata? ali ista oseba vpisana dvakrat? X-OPEN; ★★ Kral? ŠESTIČ (s30, s31, s34 ×2, s35 ×2)"
+  },
+  {
+   "st": 14,
+   "datum": "14. februar 1844",
+   "kraja": "Krafing? [~] 26 × Kraf[p]? [~] 6",
+   "zenin": "Mathias Starostnikh? [~] ½ Gribljo[š?] (23 let)",
+   "nevesta": "Anna Štajgeršič? [~] ½ Gribljo[š?] (23 let)",
+   "opomba": "★★ Krafing? 26 (petič v skenu); ★ Starostnikh? drugič isti dan (ženin + nevesta št. 12)"
+  },
+  {
+   "st": 15,
+   "datum": "14. februar 1844",
+   "kraja": "Zafajz? [~] 29 × Semel 21",
+   "zenin": "George Krapfal? [~] ¼ Gribljo[š?] (22 let)",
+   "nevesta": "Barbara Schkrlich? [~] ½ Gribljo[š?] (20 let)",
+   "opomba": "★★ Krapfal? = pilotni klan Krapf? (h16?) drugič; ★ Semel 21 nova (Semel: 21, 23, 25, 26, 28 — konsolidacija)"
+  },
+  {
+   "st": 16,
+   "datum": "14. februar 1844",
+   "kraja": "Gruble 50 × Kranovig? [~] 20",
+   "zenin": "Marcus Peddirz (Gruble 50), 20 let (1:1)",
+   "nevesta": "Anna Sveigar (Vranovice 13), 21 let (1:1)",
+   "opomba": "★ Gruble 50 nova (visoko); ★ Kranovig? = klan Krajing (7. različica!) hiša 20 | 1:1 P423 Griblje-dopolnitev"
+  },
+  {
+   "st": 17,
+   "datum": "14. februar 1844",
+   "kraja": "Gruble 51 × Gruble 24",
+   "zenin": "Peter Vrh? [~] ¼ Gribljo[š?] (21 let)",
+   "nevesta": "Maria Kral? ½ G[?] Griblj[?] (28 let)",
+   "opomba": "★★ Gruble 51 nova (50+51 sosednji); ★★ Kral? ŠESTIČ+ (Maria Kral? Gruble 24) — Druga Kral? na isti dan (št. 13)"
+  }
+ ],
+ "GRIBLJE_NOVO_s35": [
+  "hišne št. s35 (berljivo): 7 (Krafing?), 5 (Primošt?), 20/24 (Ober?), 41/4 (Zafajz?), 40/36 (Krafing?), 13 (Krafing?), 11 (Podbrd?), 26 (Krafing?), 6 (Kraf[p]?), 29 (Zafajz?), 21 (Semel), 50 (Gruble), 20 (Kranovig?), 51 (Gruble), 24 (Gruble)",
+  "★★ KRAFING?/KRAJING KLAN = 5 vrstic v enem skenu (7, 40, 36, 13, 26 + Kranovig? 20) — NAJVEČJE NASELJSKE GRUPE: hišne 6, 7, 13, 14, 18, 20, 21, 26, 36, 40 (+ s28 različice) — konsolidacija Krajing/Krafing/Kranovig/Granovige/Krag[s]ovigh? v ENO naselje",
+  "★★ 14. februar 1844 = 8 porok na isti dan — NOV REKORD GOSTOTE (s32: 10 vrstic a razpršenih; tu jasno 8 na isti datum)",
+  "★★ Kral? ŠESTIČ+ (št. 13 Barbara + št. 17 Maria — obe isti dan; s30, s31, s34 ×2) — druga najbogatejša rodbina",
+  "★★ Tomi? ŠESTIČ (št. 9) + duhovnikov vpis »Tomi? … oder no Mur?« — oklevanje med dvema priimkoma",
+  "★ Krapfal? = pilotni klan Krapf? drugič; ★ Krainbirh? ×2 isti dan (oba Nicolaus, oba 28 let — brata? X-OPEN); ★ Starostnikh? ×2 isti dan (ženin + nevesta); ★ Baradartsch? = Bradaritsch?/Baradinch? klan tretjič",
+  "★ Zafajz? konsolidira: 4, 9 (s34), 29, 41; ★ Semel: 21, 23 (s33), 25/26/28 (s31)",
+  "★ Gruble: 50, 51 (sosednji, novi), 24 nova; ★ novo naselje Ober?/Oberdo.? [~] (20, 24)",
+  "desni stolpec: podpis samo »Jos. Malézh?« (št. 9, 17) + Idem (10–15) — en duhovnik v tem skenu"
+ ],
+ "X_OPEN_s35": [
+  "★★★ Nicolaus Krainbirh? ×2 isti dan (št. 12, 13; oba 28 let) — brata? ali dvojno vpis?; preveriti desni stolpec (Eltern)",
+  "★★ Krafing? = Krajing? (s28 Krajing 14/18; s31 Granovige 6/14/18/21; s34 Krag[s]ovigh?) — konsolidacija enotnega naselja z ≥10 hišnimi števili",
+  "★ »Tomi? … oder no Mur?« (št. 9) — duhovnik okleva; Tomi/Mur sorodstvena zamešavka? X-OPEN",
+  "★ Kral? ×2 isti dan (Barbara 24 + Maria 28) — sestre? X-OPEN",
+  "★ Ober?/Oberdo.? (št. 10) — novo naselje, X-OPEN",
+  "★ Gruble 50/51 (sosednji) — new hišni pari; preveriti v catalogu",
+  "folio-premik: 65/66? — nadaljuje"
+ ],
+ "SHTETEVJE": "9 vrstic (11. + 14. februar 1844); skupaj s pilotom, s25–s34: 106/120 vrstic serije P267",
+ "SKLEP": "recept potrjen enajstič. Nadaljevanje: s36–s37 (2 skena, ~14 vrstic do konca 120)."
 }
