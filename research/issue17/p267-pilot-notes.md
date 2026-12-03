@@ -1136,3 +1136,7 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 ## Nadaljevanje 173: Krsti 04104 del 14 (b057–b060) — P517
 
 - 2 vpisa (okt 1875); b057, b058, b060 brez Gribelj. Knjiga 04104: 87, skupaj **864**.
+
+## Nadaljevanje 174: Krsti 04104 del 15 (b061–b064) — P518
+
+- 2 vpisa (nov–dec 1875); b061–b062 duplikata b060 z listkoma. Knjiga 04104: 89, skupaj **866**. Konec leta 1875 na b064.

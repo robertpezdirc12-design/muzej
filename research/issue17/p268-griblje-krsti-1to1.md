@@ -1473,3 +1473,14 @@ Opomba: na b057, b058 in b060 ni gribljskih vpisov.
 | b059 | 28. 10. 1875 | Nicolaus | Griblje 68 | Johann Urh | Maria Požek | Michael Lozar, Anna Požek |
 
 **Opažanja dela 14 (04104):** 2 vpisa; v tej knjigi skupaj 87, v vseh knjigah 864.
+
+## Knjiga 04104, del 15: slike b061–b064 (november–december 1875)
+
+Opomba: b061 in b062 sta ponovitvi strani z b060 (z vloženima listkoma 1937/1938), brez novih gribljskih vpisov.
+
+| Slika | Datum | Otrok | Hiša | Oče | Mati | Botra / boter |
+|---|---|---|---|---|---|---|
+| b063 | 26. 11. 1875 | Josef | Griblje 1 | Nicolaus Željko | Anna Jakoščič | Johann Jakoščič, Maria Jakoščič |
+| b064 | 26. 12. 1875 | Anna | Griblje 11 | Mathias Žunić | Katarina Dragoš | Jure Šimec, Anna Jakoščič |
+
+**Opažanja dela 15 (04104):** 2 vpisa; v tej knjigi skupaj 89, v vseh knjigah 866. Na b064 zaključek leta 1875 (»finis anni 1875«).
