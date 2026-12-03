@@ -1528,3 +1528,9 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 - Preverjenih 8 slik (1814–1816; konec dela 25 in večina dela 26); popravki v p268 in izpeljanih datotekah. Kontrolni seznam: 623 → 616 vpisov.
 - Večji popravki: b125 Antonius (h. 59) — oče Blasius Rezar, mati Maria Požek, botra Joannes in Maria Hočevar (prej vse »...«); boter Catharina-e (h. 49) Marcus Rus. b126: mati Maria-e (h. 22) Dora Cvitkovič, boter Michael Požek. b127 oče Barbara-e (h. 4) Matheus Hudič. b128 boter Maria-e (h. 63) Matheus Dehlič. b130: mati Nicolaus-a (h. 22) Catharina Jaklič; mati Ana-e (h. 45) Maria Straus. b131: botra Ana-e (h. 48) Petrus Urik in Maria Rus. b132: oče Maria-e (h. 54) Nicolaus Leparec (zapis »Loparz«); mati Ana-e (h. 28) Margaretha Marentič.
 - Negotovo ostaja: Petrus h. 9 in Joannes h. 39 (b135–b136, naslednja serija).
+
+## Nadaljevanje 262: Preverba negotovih branj 01729, slike b133–b140 (P606)
+
+- Preverjenih 8 slik (1816–1817; konec dela 26 in začetek dela 27); popravki v p268 in izpeljanih datotekah.
+- Večji popravki: b135 Petrus (h. 9) — starša Joannes in Dorothea Jakovčič (prej obe imeni »...«). b136: mati Joannes-a (h. 39) Anna Starešinič, botra Maria Rus. b138 in b140: botra »Maria Ruf...« razrešena kot Maria Rus. b139: oče Maria-e (h. 20) potrjen Michael Posseg. b140: mati Maria-e (h. 50) Anna Jurajevčič.
+- Negotovo ostaja: Michael Kur… (b137, h. 10), Dorothea Kopez in Catharina Luksenitsch (b137).

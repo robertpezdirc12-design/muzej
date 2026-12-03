@@ -6,12 +6,12 @@ Pregled je izpeljan iz registra `p269-griblje-krsti-register.csv` (prepis p268, 
 
 | Knjiga | Vpisov | Vpisov z vsaj enim [~] | [~] pri očetu | [~] pri materi | [~] pri botrih | [~] pri otroku/datumu |
 |---|---:|---:|---:|---:|---:|---:|
-| 01729 | 516 | 167 | 44 | 68 | 102 | 8 |
+| 01729 | 516 | 161 | 42 | 65 | 99 | 8 |
 | 01730 | 352 | 219 | 92 | 110 | 156 | 5 |
 | 01731 | 425 | 336 | 189 | 207 | 256 | 3 |
 | 04104 | 293 | 78 | 34 | 28 | 36 | 0 |
 
-Kontrolni seznam (očetov ali materin priimek negotov/manjka): **616 vpisov**. Pri preverbi ima prednost očetov priimek, ker nosi družinsko pripadnost otroka v poznejših virih.
+Kontrolni seznam (očetov ali materin priimek negotov/manjka): **612 vpisov**. Pri preverbi ima prednost očetov priimek, ker nosi družinsko pripadnost otroka v poznejših virih.
 
 ## Kontrolni seznam
 
@@ -79,13 +79,9 @@ Kontrolni seznam (očetov ali materin priimek negotov/manjka): **616 vpisov**. P
 | 01729 / b108 | 27. 1. 1812 | Marcus | 22 | ... Brinc | Dorothea Jurajevčič | očetov priimek |
 | 01729 / b109 | 23. 2. 1812 | Marcus | 10 | ... Filak | Anna Kambič | očetov priimek |
 | 01729 / b109 | 27. 2. 1812 | Catharina | 18 | ... Millek | Maria Šimec | očetov priimek |
-| 01729 / b135 | 31. 10. 1816 | Petrus | 9 | Joannes ... [~] | Dorothea ... [~] | očetov priimek, materin priimek |
-| 01729 / b136 | 7. 12. 1816 | Joannes | 39 | Petrus Pezdirc | Anna ... [~] | materin priimek |
 | 01729 / b137 | 20. 1. 1817 | Mathias | 10 | Michael Kur... [~] | Barbara Jankovitsch | očetov priimek |
 | 01729 / b137 | 17. 3. 1817 | Georgius | 49 | Michael Šimec | Dorothea Kopez [~] | materin priimek |
 | 01729 / b137 | 22. 3. 1817 | Anna | 19 | Stanislaus Kral | Catharina Luksnitsch [~] | materin priimek |
-| 01729 / b139 | 20. 8. 1817 | Maria | 20 | Michael Posseg [~] | Maria Pesdirz | očetov priimek |
-| 01729 / b140 | 15. 9. 1817 | Maria | 50 | Nicolaus Brula | Anna ... [~] | materin priimek |
 | 01729 / b142 | 19. 2. 1818 | Maria | 1 | Matheus ... [~] | Barbara ... [~] | očetov priimek, materin priimek |
 | 01729 / b143 | 11. 6. 1818 | Anna | 20 | Michael Pouscheg [~] | Catharina Šimec | očetov priimek |
 | 01729 / b144 | 2. 7. 1818 | Joannes | 27 | Joannes Malešič | Catharina Sajovitz [~] | materin priimek |
