@@ -2691,17 +2691,17 @@ Opomba: priimki mater zdaj pogosto z »nata«; oblika priimka »Pesdirz/Pesderz/
 | b178 | 30. 12. 1823 | Anna | Griblje 29 | Stanislaus Millek | Anna Urbas | Nicolaus Pošeg, Catharina Malešič |
 | b179 | 11. 2. 1824 | Barbara | Griblje 20 | Michael Pošeg | Maria Pesderz | Petrus Klobučar, Anna Millek |
 | b179 | 25. 2. 1824 | Maria | Griblje 62 | Nicolaus Križan | Catharina Malešič | Petrus Urik, Catharina Brinc |
-| b179 | 13. 4. 1824 | Georgius | Griblje 37 | Petrus Križan | Maria Millek | Michael Šelko [~], Catharina Pesderz |
+| b179 | 13. 4. 1824 | Georgius | Griblje 37 | Petrus Križan | Maria Millek | Michael Dehlič, Catharina Pesderz |
 | b180 | 17. 5. 1824 | Maria | Griblje 49 | Michael Šimec | Dorothea Lukinič | Maria Pesderz, Dorothea Pesderz |
 | b180 | 19. 5. 1824 | Joannes | Griblje 64 | Matheus Verbič | Anna Šimec | Nicolaus Hufič, Catharina Šelko |
 | b180 | 25. 5. 1824 | Maria | Griblje 67 | Georgius Pošeg | Dorothea Brinc | Matheus Stubler, Dorothea Pesderz |
-| b180 | 6. 7. 1824 | Peter | Griblje 17 | Stanislaus Kral | Catharina Lukanič | Nicolaus Šimec, Dorothea ... [~] |
+| b180 | 6. 7. 1824 | Peter | Griblje 17 | Stanislaus Kral | Catharina Lukanič | Nicolaus Šimec, Dorothea Jurajevčič |
 | b181 | 5. 9. 1824 | Marcus | Griblje 45 | Georgius Strauss | Anna Dragoš | Nicolaus Hufič, Dorothea Urik |
-| b182 | 28. 9. 1824 | Joannes | Griblje 26 | Joannes Brinc | Catharina Strauss | Nicolaus Kambič, Catharina Ober... [~] |
-| b182 | 13. 10. 1824 | Maria | Griblje 5 | Joannes ... [~] | Anna Jakovčič | Joannes Klebec, Anna Filak |
+| b182 | 28. 9. 1824 | Joannes | Griblje 26 | Joannes Brinc | Catharina Strauss | Nicolaus Kambič, Catharina Obernak |
+| b182 | 13. 10. 1824 | Maria | Griblje 5 | Joannes Strucelj | Anna Jakovčič | Joannes Klebec, Anna Filak |
 | b182 | 17. 10. 1824 | Maria | Griblje 21 | Nicolaus Pošeg | Catharina Šimec | ... [~], Maria Urik |
 | b183 | 11. 11. 1824 | Georgius | Griblje 42 | Mathaeus Pesdirz | Maria Jaklevič | Joannes Pesdirz, Dorothea Pesdirz |
-| b183 | 25. 11. 1824 | Georgius | Griblje 65 | Marcus Brinc | Dorothea ... [~] | Michael Pošeg, Dorothea Pošek |
+| b183 | 25. 11. 1824 | Georgius | Griblje 65 | Marcus Brinc | Dorothea Jurajevčič | Michael Pošeg, Dorothea Pošek |
 | b183 | 26. 12. 1824 | Dorothea | Griblje 48 | Georgius Klobučar | Catharina Urik | Petrus Urik, Maria Russ |
 | b184 | 7. 1. 1825 | Anna | Griblje 72 | Marcus Strauss | Maria Malešič | Petrus Urik, Barbara Hufič |
 | b184 | 29. 1. 1825 | Maria | Griblje 55 | Joannes Šimec | Anna Pesdirz | Nicolaus Hufič, Maria Urik |

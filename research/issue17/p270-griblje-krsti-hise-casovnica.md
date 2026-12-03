@@ -138,7 +138,7 @@ Skupaj 1586 vpisov; 81 različnih hišnih številk (1–88, ne vse so zasedene);
 | 26. 1. 1806 | Anna | Mathaeus Jakovčič | Dorothea Bukoverz [~] | 01729 / b068 |
 | 14. 9. 1808 | Maria | Joannes Jakovčič | Anna Kambiž | 01729 / b085 |
 | 5. 12. 1812 | Anna | Joannes Jakovčič | Anna Kambiž | 01729 / b114 |
-| 13. 10. 1824 | Maria | Joannes ... [~] | Anna Jakovčič | 01729 / b182 |
+| 13. 10. 1824 | Maria | Joannes Strucelj | Anna Jakovčič | 01729 / b182 |
 | 20. 12. 1828 | Anna | Ivan ... [~] | Anna Jakovčič | 01729 / b208 |
 | 17. 10. 1831 | Catharina | Josue Munzal [~] | Anna Jakoščič [~] | 01730 / b019 |
 | 24. 8. 1834 | Matarias [~] | Johann Strucelj | Anna Jakoščič | 01730 / b031 |
@@ -1753,7 +1753,7 @@ Skupaj 1586 vpisov; 81 različnih hišnih številk (1–88, ne vse so zasedene);
 | Datum | Otrok | Oče | Mati | Knjiga / slika |
 |---|---|---|---|---|
 | 1. 5. 1819 | Joannes | Marcus Brinc | Dorothea Jurajevčič | 01729 / b150 |
-| 25. 11. 1824 | Georgius | Marcus Brinc | Dorothea ... [~] | 01729 / b183 |
+| 25. 11. 1824 | Georgius | Marcus Brinc | Dorothea Jurajevčič | 01729 / b183 |
 | 28. 9. 1837 | Michael | Nicolaus Milch | Margaretha Prodarič [~] | 01730 / b052 |
 | 24. 11. 1838 | Nicolaus | Marcus Brinc | Dorothea Šimic | 01730 / b060 |
 | 19. 10. 1839 | Nicolaus | Nicolaus Milch | Margaretha Brodarec [~] | 01730 / b068 |

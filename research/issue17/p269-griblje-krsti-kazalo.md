@@ -8,11 +8,11 @@ Izpeljano programsko iz imenskega prepisa `p268-griblje-krsti-1to1.md` (skripta 
 
 | Knjiga | Obdobje | Vpisov | Vpisov brez berljivega očetovega priimka | Različnih hišnih številk |
 |---|---|---:|---:|---:|
-| 01729 | 1797–1828 | 516 | 18 | 70 |
+| 01729 | 1797–1828 | 516 | 17 | 70 |
 | 01730 | 1829–1847 | 352 | 51 | 71 |
 | 01731 | 1848–1870 | 425 | 183 | 75 |
 | 04104 | 1871–1885 | 293 | 15 | 74 |
-| **Skupaj** | **1797–1885** | **1586** | **267** | — |
+| **Skupaj** | **1797–1885** | **1586** | **266** | — |
 
 ## Najpogostejši priimki očetov (v vseh knjigah, oblike ločeno)
 
@@ -37,9 +37,9 @@ Izpeljano programsko iz imenskega prepisa `p268-griblje-krsti-1to1.md` (skripta 
 | Pesdirz | 19 |
 | Milek | 17 |
 | Peček | 17 |
+| Strucelj | 14 |
 | Urh | 13 |
 | Kure | 13 |
-| Strucelj | 13 |
 | Krišan | 12 |
 | Pošek | 11 |
 | Perdirec | 11 |
@@ -141,7 +141,7 @@ Izpeljano programsko iz imenskega prepisa `p268-griblje-krsti-1to1.md` (skripta 
 | Jakovčič | 113 |
 | Pesdirz | 106 |
 | Milch | 105 |
-| Strucelj | 88 |
+| Strucelj | 89 |
 | Požek | 79 |
 | Šimic | 75 |
 | Brodarič | 69 |

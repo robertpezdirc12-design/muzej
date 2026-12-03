@@ -6,12 +6,12 @@ Pregled je izpeljan iz registra `p269-griblje-krsti-register.csv` (prepis p268, 
 
 | Knjiga | Vpisov | Vpisov z vsaj enim [~] | [~] pri očetu | [~] pri materi | [~] pri botrih | [~] pri otroku/datumu |
 |---|---:|---:|---:|---:|---:|---:|
-| 01729 | 516 | 138 | 34 | 53 | 95 | 8 |
+| 01729 | 516 | 133 | 33 | 52 | 92 | 8 |
 | 01730 | 352 | 219 | 92 | 110 | 156 | 5 |
 | 01731 | 425 | 336 | 189 | 207 | 256 | 3 |
 | 04104 | 293 | 78 | 34 | 28 | 36 | 0 |
 
-Kontrolni seznam (očetov ali materin priimek negotov/manjka): **593 vpisov**. Pri preverbi ima prednost očetov priimek, ker nosi družinsko pripadnost otroka v poznejših virih.
+Kontrolni seznam (očetov ali materin priimek negotov/manjka): **591 vpisov**. Pri preverbi ima prednost očetov priimek, ker nosi družinsko pripadnost otroka v poznejših virih.
 
 ## Kontrolni seznam
 
@@ -83,8 +83,6 @@ Kontrolni seznam (očetov ali materin priimek negotov/manjka): **593 vpisov**. P
 | 01729 / b137 | 17. 3. 1817 | Georgius | 49 | Michael Šimec | Dorothea Kopez [~] | materin priimek |
 | 01729 / b137 | 22. 3. 1817 | Anna | 19 | Stanislaus Kral | Catharina Luksnitsch [~] | materin priimek |
 | 01729 / b170 | 3. 7. 1822 | Hellena | 70 | Franz Pichler [~] | Hellena Jankiel | očetov priimek |
-| 01729 / b182 | 13. 10. 1824 | Maria | 5 | Joannes ... [~] | Anna Jakovčič | očetov priimek |
-| 01729 / b183 | 25. 11. 1824 | Georgius | 65 | Marcus Brinc | Dorothea ... [~] | materin priimek |
 | 01729 / b188 | 18. 10. 1825 | Joannes | 44 | Mihael Hufič | Barbara Pelch [~] | materin priimek |
 | 01729 / b189 | 19. 11. 1825 | Georgius | 32 | Georgius Verich [~] | Anna Jakovčič | očetov priimek |
 | 01729 / b189 | 12. 12. 1825 | Anna | 68 | Nicolaus Ureith [~] | Maria Pesdirz | očetov priimek |

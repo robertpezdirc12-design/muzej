@@ -1556,3 +1556,9 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 - Preverjene slike 1822–1823 (del 31); popravki v p268 in izpeljanih datotekah.
 - Popravki: b170 botra Ana-e (h. 37) Catharina Dehlič; b171 oče Maria-e (h. 32) Georgius Vurič (prej »Ureith«) in mati Maria-e (h. 60) Maria Jurajevčič; b173 oče Georgius-a (h. 10) Michael Kurre potrjen; b176 mati Marcus-a (h. 50) Catharina Muc potrjena.
 - Negotovo ostaja: družina Pichler/Kromajer pri Helleni (b170, h. 70).
+
+## Nadaljevanje 267: Preverba negotovih branj 01729, slike b177–b184 (P611)
+
+- Preverjene slike 1823–1825 (del 32); popravki v p268 in izpeljanih datotekah.
+- Popravki: b179 boter Georgius-a (h. 37) Michael Dehlič (prej napačno »Šelko«); b180 botra Peter-a (h. 17) Dorothea Jurajevčič; b182 botra Joannes-a (h. 26) Catharina Obernak in oče Maria-e (h. 5) Joannes Strucelj; b183 mati Georgius-a (h. 65) Dorothea Jurajevčič.
+- Negotovo ostaja: boter Maria-e (h. 21) Stanislaus … (b182).
