@@ -2203,3 +2203,22 @@ Opomba: branje je pogosto negotovo [~]; priimek je tu večkrat zapisan »Pefsdie
 | b052 | 30. 12. 1803 | Johann | Griblje 15 | Juri Šimec | Katharina Filak | Nicolaus Jakov... [~], ... Filak [~] |
 
 **Opažanja dela 13 (01729):** 12 vpisov; v tej knjigi skupaj 118, v vseh knjigah 1188.
+
+## Knjiga 01729, del 14: slike b053–b056 (januar–avgust 1804)
+
+Opomba: branje je pogosto negotovo [~].
+
+| Slika | Datum | Otrok | Hiša | Oče | Mati | Botra / boter |
+|---|---|---|---|---|---|---|
+| b053 | 12. 1. 1804 | Anna | Griblje 20 | Marcus Pederz | Dorothea Černič | Nicolaus Vurič [~], Dorothea Križan |
+| b053 | 23. 1. 1804 | Mathias | Griblje 24 | Marcus Lobučar [~] | Dorothea Križan | Georgius Rus, Ana Pederz |
+| b054 | 5. 3. 1804 | Maria | Griblje 24 | Nicolaus Varič | Maria Pezdirc [~] | Georgius Pezdirc [~], Dora Pezdirc [~] |
+| b054 | 2. 4. 1804 | Anna | Griblje 21 | Joannes Falak [~] | Dorothea Šimec | Petrus Šimec, Ana Teresia Lok... [~] |
+| b054 | 7. 4. 1804 | Georgius | Griblje 5 | Michael Jakovčič | Ana Galovec | Joannes Luzanič, Maria Bulek [~] |
+| b055 | 29. 5. 1804 | Catharina (dvojčica) | Griblje 37 | Stanislaus Pezdirc [~] | Barbara Požek | Marcus Rus, Dora Pezdirc [~] |
+| b055 | 29. 5. 1804 | Dorothea (dvojčica) | Griblje 37 | Stanislaus Pezdirc [~] | Barbara Požek | Marcus Rus, Dora Pezdirc [~] |
+| b055 | 30. 5. 1804 | Catharina | Griblje 28 | Nicolaus Šimec | Maria Klepec | Joannes Pederz, Maria Rus |
+| b056 | 25. 6. 1804 | Petrus | Griblje 31 | Petrus Brinc | Dorothea Malešič | Marcus Pezdirc [~], Dora Šimec |
+| b056 | 3. 8. 1804 | Mathias | Griblje 12 | Michael Požek | Maria Pezdirc [~] | Stanislaus Milek, Anna Šimec |
+
+**Opažanja dela 14 (01729):** 10 vpisov (od tega dvojčici h.37); v tej knjigi skupaj 128, v vseh knjigah 1198.

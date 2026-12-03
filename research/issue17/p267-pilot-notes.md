@@ -1328,3 +1328,7 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 ## Nadaljevanje 221: Krsti 01729 del 13 (b049–b052) — P565
 
 - 12 vpisov (avg–dec 1803). Knjiga 01729: 118, skupaj **1188**.
+
+## Nadaljevanje 222: Krsti 01729 del 14 (b053–b056) — P566
+
+- 10 vpisov (jan–avg 1804), dvojčici h.37. Knjiga 01729: 128, skupaj **1198**.
