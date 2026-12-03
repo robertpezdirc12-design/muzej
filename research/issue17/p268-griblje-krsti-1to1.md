@@ -1269,3 +1269,16 @@ Slika b001 je platnica, b002 naslovni list (»Podzemelj R 1848–1870«). Nova k
 | b181 | 11. 8. 1870 | Mathias | Griblje 62 | Anton Kure [~] | Anna Križan | Mathe Millik, Mare Stubler |
 
 **Opažanja dela 45 (01731):** 6 vpisov; v tej knjigi skupaj 419, v obeh knjigah 771. Slika b179 brez gribljskih vpisov. Michael Pezdirec × Anna Brinc (h.14) — šesti otrok v seriji 1860–1870.
+
+## Knjiga 01731, del 46 (zadnji): slike b182–b186 (avgust–december 1870) — KNJIGA 01731 ZAKLJUČENA
+
+| Slika | Datum | Otrok | Hiša | Oče | Mati | Botra / boter |
+|---|---|---|---|---|---|---|
+| b182 | 19. 8. 1870 | Johann | Griblje 28 | Jure Peček | Anna Kukar | Mathe Millik, Anna Križan |
+| b182 | 28. 8. 1870 | Barbara | Griblje 44 | Mathe Štrucelj | Agnes Klobučar | Marko Štraus, Mare Klobučar |
+| b182 | 3. 9. 1870 | Katharina | Griblje 37 | Mihael Husić | Katharina Kambič | Mathe Pehlič, Mare Urh |
+| b183 | 30. 9. 1870 | Joanes | Griblje 53 | Joanes Pezdirec | Anna Perdirec | Jure Pezdirec, Anna Dragoš |
+| b185 | 6. 12. 1870 | Maria | Griblje 7 | Janez Totter | Maria Brinc | Andreas Totter, Anna Pezdirec |
+| b185 | 20. 12. 1870 | Peter | Griblje 29 | Peter Millik | Anna Križan | Janez Peček, Ana [~] |
+
+**Opažanja dela 46 (01731):** 6 vpisov; **knjiga 01731 zaključena: 425 gribljskih vpisov (1848–1870), skupaj z 01730 (352) = 777 vpisov**. Slika b184 brez gribljskih vpisov; b185 nosi zaključek knjige (»Schluss des Jahres 1870 und zugleich dieses Buches«, D. Tershek); b186 = zadnja platnica. Naslednja knjiga za prepis: 04104 (1871–1885), nato 01729 (1797–1828).
