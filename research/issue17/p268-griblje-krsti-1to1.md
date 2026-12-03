@@ -1984,3 +1984,21 @@ Opomba: b001 je platnica, b002 naslovnica (»Krstna knjiga 1797–1828, Podzemel
 | b004 | 2. 5. 1797 | Johanna | Griblje [~] | Michael Bankal [~] | Margaretha Stichite [~] | [~], Rosalia Pille... [~] |
 
 **Opažanja dela 1 (01729):** 7 vpisov; v tej knjigi skupaj 7, v vseh knjigah 1077. Že v 1797 se pojavljajo oblike priimka Piderz/Poderz/Paderz [~].
+
+## Knjiga 01729, del 2: slike b005–b008 (maj–oktober 1797)
+
+Opomba: branje stare kurzive je pogosto negotovo [~].
+
+| Slika | Datum | Otrok | Hiša | Oče | Mati | Botra / boter |
+|---|---|---|---|---|---|---|
+| b005 | 4. 5. 1797 | Dorothea | Griblje 13 | Stanislaus Millok [~] | Maria Gut... [~] | Michael Bot... [~], Anna Jast... [~] |
+| b005 | 11. 5. 1797 | Joannes | Griblje 35 | Joannes Straus | Barbara Poderz | Stanislaus ... [~], Maria Poderz |
+| b006 | 4. 7. 1797 | Petrus | Griblje 5 | Michael Sajina [~] | Anna Hom... [~] | Petrus Hor... [~], Barbara Hobanič [~] |
+| b006 | 14. 7. 1797 | Barbara | Griblje 11 | Georgius Jast... [~] | Catharina Pap... [~] | Georgius Poderz, Catharina Šimič [~] |
+| b006 | 3. 8. 1797 | Mathias | Griblje 25 | Georgius Šimec | Anna Šimec | Joannes Poderz [~] |
+| b006 | 4. 8. 1797 | Anna | Griblje 12 | Mathias Brinc | Catharina Post... [~] | Mathias Križan, Maria ... [~] |
+| b007 | 30. 8. 1797 | Joannes | Griblje 35 | Georgius Šimec | Catharina | Georgius Šimec, ... Poderz [~] |
+| b008 | 5. 10. 1797 [~] | Joannes | Griblje 13 | Joannes Š... [~] | Anna, roj. ... [~] | Nikolaus Jako... [~], ... Š... [~] |
+| b008 | 5. 10. 1797 [~] | Marcus | Griblje 4 | Mathias Jast... [~] | ..., roj. Luz... [~] | Mathias Jako... [~], Catharina Felič [~] |
+
+**Opažanja dela 2 (01729):** 9 vpisov; v tej knjigi skupaj 16, v vseh knjigah 1086.

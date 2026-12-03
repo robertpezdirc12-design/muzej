@@ -1280,3 +1280,7 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 ## Nadaljevanje 209: Krsti 01729 del 1 (b001–b004) — P553
 
 - Začetek zadnje knjige (1797–1828); b001 platnica, b002 naslovnica. 7 vpisov iz 1797, branje pogosto [~] zaradi stare kurzive. Knjiga 01729: 7, skupaj **1077**.
+
+## Nadaljevanje 210: Krsti 01729 del 2 (b005–b008) — P554
+
+- 9 vpisov (maj–okt 1797), veliko [~]. Knjiga 01729: 16, skupaj **1086**.
