@@ -9,10 +9,10 @@ Izpeljano programsko iz imenskega prepisa `p268-griblje-krsti-1to1.md` (skripta 
 | Knjiga | Obdobje | Vpisov | Vpisov brez berljivega očetovega priimka | Različnih hišnih številk |
 |---|---|---:|---:|---:|
 | 01729 | 1797–1828 | 516 | 15 | 70 |
-| 01730 | 1829–1847 | 352 | 50 | 71 |
+| 01730 | 1829–1847 | 352 | 49 | 71 |
 | 01731 | 1848–1870 | 425 | 183 | 75 |
 | 04104 | 1871–1885 | 293 | 15 | 74 |
-| **Skupaj** | **1797–1885** | **1586** | **263** | — |
+| **Skupaj** | **1797–1885** | **1586** | **262** | — |
 
 ## Najpogostejši priimki očetov (v vseh knjigah, oblike ločeno)
 
@@ -22,7 +22,7 @@ Izpeljano programsko iz imenskega prepisa `p268-griblje-krsti-1to1.md` (skripta 
 | Jakoščič | 74 |
 | Križan | 67 |
 | Klobučar | 58 |
-| Filak | 55 |
+| Filak | 56 |
 | Šimec | 54 |
 | Pezdirec | 52 |
 | Pedirz | 47 |
@@ -72,7 +72,7 @@ Izpeljano programsko iz imenskega prepisa `p268-griblje-krsti-1to1.md` (skripta 
 | Pedirz | 29 |
 | Jakoščič | 19 |
 | Šimic | 19 |
-| Filak | 16 |
+| Filak | 17 |
 | Krischan | 16 |
 | Klobučar | 15 |
 | Milch | 12 |
@@ -128,20 +128,20 @@ Izpeljano programsko iz imenskega prepisa `p268-griblje-krsti-1to1.md` (skripta 
 
 | Priimek (kot zapisan) | Omemb |
 |---|---:|
-| Jakoščič | 308 |
+| Jakoščič | 310 |
 | Križan | 266 |
-| Klobučar | 244 |
+| Klobučar | 243 |
 | Pezdirec | 197 |
 | Brinc | 194 |
-| Pedirz | 180 |
-| Filak | 179 |
+| Pedirz | 181 |
+| Filak | 180 |
 | Šimec | 170 |
 | Pezdirc | 130 |
 | Dragoš | 118 |
 | Jakovčič | 114 |
 | Pesdirz | 107 |
 | Milch | 105 |
-| Strucelj | 92 |
+| Strucelj | 97 |
 | Požek | 79 |
 | Šimic | 75 |
 | Malešič | 69 |
@@ -161,7 +161,7 @@ Izpeljano programsko iz imenskega prepisa `p268-griblje-krsti-1to1.md` (skripta 
 | Oblika | 01729 | 01730 | 01731 | 04104 | Skupaj |
 |---|---:|---:|---:|---:|---:|
 | Pezdirec | 0 | 0 | 92 | 105 | 197 |
-| Pedirz | 0 | 115 | 65 | 0 | 180 |
+| Pedirz | 0 | 116 | 65 | 0 | 181 |
 | Pezdirc | 130 | 0 | 0 | 0 | 130 |
 | Pesdirz | 77 | 30 | 0 | 0 | 107 |
 | Pederz | 47 | 0 | 0 | 0 | 47 |
@@ -186,7 +186,7 @@ Izpeljano programsko iz imenskega prepisa `p268-griblje-krsti-1to1.md` (skripta 
 | Padrica | 0 | 0 | 1 | 0 | 1 |
 | Pedice | 0 | 0 | 1 | 0 | 1 |
 | Perdič | 0 | 0 | 0 | 1 | 1 |
-| **Skupaj** | **298** | **185** | **194** | **127** | **804** |
+| **Skupaj** | **298** | **186** | **194** | **127** | **805** |
 
 ## Opombe
 

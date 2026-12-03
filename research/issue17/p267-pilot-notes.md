@@ -1603,3 +1603,8 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 - Preverjene slike 1831–1832 (dela 5–6); popravki v p268 in izpeljanih datotekah.
 - Popravki: b017 oče Johanna Baptista (h. 54) Nicolaus Loparz (prej »Lopan«), botra Johann in Maria Pidirz potrjena; oče Michaela (h. 51) Peter Vrik (prej »Vuk«), boter Mathias Filak potrjen, botra Maria Rus; b019 oče Catharina-e (h. 5) Josue Munzal potrjen, mati Anna Jakoščič; oče Marcus-a (h. 24) Mathias **Skala** (prej »Mala«), botra Catharina Palčič; b020 mati Catharina-e (h. 19) Anna Jaklevič, botra Maria Milek; botra Johanna (h. 67) Anna Stubler; oče Ana-e (h. 34) Michael Husič potrjen; b021 oče Mathias-a (h. 6) Joseph Jakoščič potrjen; boter Georgius-a (h. 56) Mathias Stubler; mati Marcus-a (h. 42) Maria Jaklevič.
 - Negotovo ostaja: mati in botri Mathias-a (b021, h. 6).
+
+## Nadaljevanje 275: Preverba negotovih branj 01730, slike b022–b024 (P619)
+
+- Preverjene slike 1832–1833 (del 6); popravki v p268 in izpeljanih datotekah.
+- Popravki: b022 boter Peter-a (h. 56) Mathias Stubler; mati Johanna (h. 48) Anna Klebec (prej »Klobučar«), botra Mathias Strucelj in Dorothea Pedirz; b023 mati Mathias-a (h. 46) Catharina Jakoščič, botra Barbara Kruzel; starša Catharina-e (h. 49) mati Maria Jakoščič, botra Joseph Šelko in Catharina Petric; boter Johanna (h. 33) Mathias Strucelj; oče Johanna (h. 34) Mathias Filak, botra Dorothea Vurič potrjena; oče Nicolaus-a (h. 60) Joseph **Šelko** (prej »Kelko«), mati Maria Jurajevčič, botra Anna Pesdirz potrjena; b024 boter pri Barbara-i (h. 72) in Peter-u (h. 71) Mathias Strucelj; boter Ana-e (h. 40) Joseph Šelko (prej »Kelko«).

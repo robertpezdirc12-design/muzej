@@ -1036,7 +1036,7 @@ Skupaj 1586 vpisov; 81 različnih hišnih številk (1–88, ne vse so zasedene);
 | 31. 10. 1818 | Anna | Joannes Pezdirc | Maria Požeg | 01729 / b147 |
 | 24. 9. 1823 | Maria | Matheus Filak | Catharina Pesdirz | 01729 / b176 |
 | 31. 1. 1832 | Anna | Michael Husič | Catharina Krišan | 01730 / b020 |
-| 19. 10. 1832 | Johann | Mathias [~] | **Catharina Pesdirz** | 01730 / b023 |
+| 19. 10. 1832 | Johann | Mathias Filak | **Catharina Pesdirz** | 01730 / b023 |
 | 19. 10. 1835 | Barbara | Mathias Filak | **Katharina Pesdirz** | 01730 / b039 |
 | 30. 8. 1841 | Anna | Mathias Filak | Anna Strauss | 01730 / b083 |
 | 18. 7. 1846 | Anna | Michael Husič | Katharina Krischan | 01730 / b124 |
@@ -1353,7 +1353,7 @@ Skupaj 1586 vpisov; 81 različnih hišnih številk (1–88, ne vse so zasedene);
 | 25. 1. 1809 | Mathias | Marcus Sunenitsch | Barbara Horvath | 01729 / b088 |
 | 16. 11. 1813 | Nicolaus | Marcus Lukinič | Dora Horvat | 01729 / b121 |
 | 13. 9. 1830 | Maria | Mathias Klobučar | Anna Horvat | 01730 / b014 |
-| 4. 10. 1832 | Mathias | Mathias Klobučar | Catharina [~] | 01730 / b023 |
+| 4. 10. 1832 | Mathias | Mathias Klobučar | Catharina Jakoščič | 01730 / b023 |
 | 26. 11. 1834 | Catharina | Mathias Klobučar | Catharina [~] | 01730 / b033 |
 | 7. 1. 1837 | Agnes | Mathias Klobučar | Katharina Jakoščič | 01730 / b047 |
 | 21. 1. 1839 | Marcus | Mathias Klobučar | Katharina Jakoščič | 01730 / b062 |
@@ -1398,7 +1398,7 @@ Skupaj 1586 vpisov; 81 različnih hišnih številk (1–88, ne vse so zasedene);
 | 31. 5. 1822 | Petrus | Georgius Klobučar | Katarina Urik | 01729 / b169 |
 | 26. 12. 1824 | Dorothea | Georgius Klobučar | Catharina Urik | 01729 / b183 |
 | 27. 12. 1825 | Marko in Michael (dvojčka) | Jure Klobučar | Catharina Urik | 01729 / b190 |
-| 30. 9. 1832 | Johann | Johann Klobučar | Anna Klobučar [~] | 01730 / b022 |
+| 30. 9. 1832 | Johann | Johann Klobučar | Anna Klebec | 01730 / b022 |
 | 1. 2. 1835 | Mathias | Johann Klobučar | Anna Klebic [~] | 01730 / b035 |
 | 21./22. 3. 1838 | Georg | Johann Klobučar | Anna Klepec [~] | 01730 / b057 |
 | 25. 4. 1841 | Anna | Johann Klobučar | Anna Klepec | 01730 / b080 |
@@ -1431,7 +1431,7 @@ Skupaj 1586 vpisov; 81 različnih hišnih številk (1–88, ne vse so zasedene);
 | 17. 5. 1824 | Maria | Michael Šimec | Dorothea Lukinič | 01729 / b180 |
 | 20. 12. 1826 | Maria | Miko Šimec | Maria Jakovčič | 01729 / b196 |
 | 23. 1. 1830 | Anna | Nicolaus Šimic | Maria Jakoščič | 01730 / b011 |
-| 5. 10. 1832 | Catharina | Nicolaus Šimic | Maria [~] | 01730 / b023 |
+| 5. 10. 1832 | Catharina | Nicolaus Šimic | Maria Jakoščič | 01730 / b023 |
 | 30. 10. 1834 | Anna | **Johann Pesdirz** | Maria Jakoščič | 01730 / b032 |
 | 9. 2. 1837 | Mathias | **Johann Peddirz** | Maria Jakoščič | 01730 / b048 |
 | 6./7. 3. 1838 | Dorothea | **Johann Pedirz** | Maria Jakoščič | 01730 / b057 |
@@ -1655,7 +1655,7 @@ Skupaj 1586 vpisov; 81 različnih hišnih številk (1–88, ne vse so zasedene);
 | 16. 12. 1827 | Anna | Josephus Šelko | Maria Jurajevčič | 01729 / b201 |
 | 11. 8. 1828 | Catharina | Jure Šelko | Maria Jaklevič | 01729 / b206 |
 | 15. 6. 1830 | Johann Baptist | Johann Wittrich | Josepha Vetahnik | 01730 / b013 |
-| 2. 11. 1832 | Nicolaus | Joseph Kelko [~] | Maria Jurajščič [~] | 01730 / b023 |
+| 2. 11. 1832 | Nicolaus | Joseph Šelko | Maria Jurajevčič | 01730 / b023 |
 | 23. 9. 1835 | Johann | Joseph Kelko | Maria Jurajščič [~] | 01730 / b039 |
 | 22. 3. 1838 | Anna | Joseph Kelko | Maria Jurajščič | 01730 / b057 |
 | 23. 1. 1842 | Michael (nezakonski) | (oče ni vpisan) | Katharina Kralj [~] | 01730 / b087 |

@@ -96,16 +96,16 @@ b001 = platnica (»Liber Baptismalis … 1829–1847«). b002 = str. 1 (januar�
 | b021 | 17. 2. 1832 | Mathias | Griblje 6 | Joseph Jakoščič | Katharina [~] | Johann [~], [~] |
 | b021 | 6. 4. 1832 | Georgius | Griblje 56 | Mathias Šimic | **Maria Pesdirz** | Mathias Stubler, Dorothea Krišan |
 | b021 | 7./8. 4. 1832 | Marcus | Griblje 42 | **Mathias Pidirz** | Maria Jaklevič | **Marco Pidirz**, Maria Brinc |
-| b022 | 18. 8. 1832 | Peter | Griblje 56 | Peter Šimic | Maria Butala | Mathias [~], Dorothea Krišan |
-| b022 | 30. 9. 1832 | Johann | Griblje 48 | Johann Klobučar | Anna Klobučar [~] | Mathias [~], Dorothea [~] |
-| b023 | 4. 10. 1832 | Mathias | Griblje 46 | Mathias Klobučar | Catharina [~] | **Peter Pidirz** (boter), Barbara [~] |
-| b023 | 5. 10. 1832 | Catharina | Griblje 49 | Nicolaus Šimic | Maria [~] | Joseph [~], Catharina [~] |
-| b023 | 8. 10. 1832 | Johann | Griblje 33 | Michael Deklič | Maria Malešič | Mathias [~], Catharina Husič |
-| b023 | 19. 10. 1832 | Johann | Griblje 34 | Mathias [~] | **Catharina Pesdirz** | Mathias [~], Dorothea Vurič [~] |
-| b023 | 2. 11. 1832 | Nicolaus | Griblje 60 | Joseph Kelko [~] | Maria Jurajščič [~] | **Johann Pidirz**, **Anna Pesdirz** [~] |
-| b024 | 1. 12. 1832 | Barbara | Griblje 72 | Marcus Strauss | Maria Malešič | Mathias [~], Dorothea Vuk |
-| b024 | 15. 12. 1832 | Peter | Griblje 71 | Nicolaus Strauss | Anna Brinc | Mathias [~], Dorothea Vuk |
-| b024 | 10./11. 2. 1833 | Anna | Griblje 40 | **Mathias Pesdirz** | Maria Filak | Joseph Kelko [~], Anna Krišan |
+| b022 | 18. 8. 1832 | Peter | Griblje 56 | Peter Šimic | Maria Butala | Mathias Stubler, Dorothea Krišan |
+| b022 | 30. 9. 1832 | Johann | Griblje 48 | Johann Klobučar | Anna Klebec | Mathias Strucelj, Dorothea Pedirz |
+| b023 | 4. 10. 1832 | Mathias | Griblje 46 | Mathias Klobučar | Catharina Jakoščič | **Peter Pidirz** (boter), Barbara Kruzel |
+| b023 | 5. 10. 1832 | Catharina | Griblje 49 | Nicolaus Šimic | Maria Jakoščič | Joseph Šelko, Catharina Petric |
+| b023 | 8. 10. 1832 | Johann | Griblje 33 | Michael Deklič | Maria Malešič | Mathias Strucelj, Catharina Husič |
+| b023 | 19. 10. 1832 | Johann | Griblje 34 | Mathias Filak | **Catharina Pesdirz** | Mathias Strucelj, Dorothea Vurič |
+| b023 | 2. 11. 1832 | Nicolaus | Griblje 60 | Joseph Šelko | Maria Jurajevčič | **Johann Pidirz**, **Anna Pesdirz** |
+| b024 | 1. 12. 1832 | Barbara | Griblje 72 | Marcus Strauss | Maria Malešič | Mathias Strucelj, Dorothea Vuk |
+| b024 | 15. 12. 1832 | Peter | Griblje 71 | Nicolaus Strauss | Anna Brinc | Mathias Strucelj, Dorothea Vuk |
+| b024 | 10./11. 2. 1833 | Anna | Griblje 40 | **Mathias Pesdirz** | Maria Filak | Joseph Šelko, Anna Krišan |
 
 **Opažanja dela 6:** hiša 40 (oče Mathias Pesdirz, mati Maria Filak) se ponovi — prim. krst Marie 3. 2. 1831 (b016). Samo prepis. Skupaj: 61 vpisov.
 
