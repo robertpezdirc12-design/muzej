@@ -928,3 +928,17 @@ Slika b001 je platnica, b002 naslovni list (»Podzemelj R 1848–1870«). Nova k
 | b086 | 14. 10. 1859 | Markus | Griblje 25 | Martin [~] | Barbara [~] | **Georg Perdirec**, **Maria Perdirec** |
 
 **Opažanja dela 21 (01731):** 10 vpisov; v tej knjigi skupaj 246, v obeh knjigah 598.
+
+## Knjiga 01731, del 22: slike b087–b090 (oktober 1859 – maj 1860)
+
+| Slika | Datum | Otrok | Hiša | Oče | Mati | Botra / boter |
+|---|---|---|---|---|---|---|
+| b087 | 7. 11. 1859 | Joanes | Griblje 1 | Georg Žunič | Katarina Peček | Georg Brinc, Katarina Filak |
+| b087 | 11. 11. 1859 | Mathias | Griblje 67 | Anton Peček | **Maria Perdirec** | **Georg Perdirec**, Katarina Novak |
+| b088 | 6. 12. 1859 | Maria | Griblje 1 | Andreas [~] | Margaretha [~] | [~] |
+| b088 | 10. 12. 1859 | Anna | Griblje 18 | Georg Simić | Margaretha Klepec | Mathias Peček, Katarina Šimić |
+| b088 | 7. 1. 1860 | Mathias | Griblje 39 | Johann Simić | Anna Milch | Markus Štraus, Maria Klobučar |
+| b089 | 14. 3. 1860 | Maria | Griblje 10 | Markus [~] | Anna Skala | Georg [~], Margaretha Kralj |
+| b090 | 15. 4. 1860 | Georg | Griblje 71 | Johann Štraus | Anna [~] | Mathias [~], Maria [~] |
+
+**Opažanja dela 22 (01731):** 7 vpisov; v tej knjigi skupaj 253, v obeh knjigah 605. Mati Maria Perdirec h. 67 (oče Anton Peček).
