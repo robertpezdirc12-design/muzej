@@ -1535,3 +1535,16 @@ Opomba: na b078 ni gribljskih vpisov; tam je prehod v leto 1877.
 | b080 | 28. 2./1. 3. 1877 | Josef | Griblje 13 | Mathias Jakoščič | Maria, roj. Križan | Mathias Kambič, Anna Pezdirec |
 
 **Opažanja dela 19 (04104):** 4 vpisi; v tej knjigi skupaj 108, v vseh knjigah 885.
+
+## Knjiga 04104, del 20: slike b081–b084 (marec–junij 1877)
+
+Opomba: na b084 ni gribljskih vpisov.
+
+| Slika | Datum | Otrok | Hiša | Oče | Mati | Botra / boter |
+|---|---|---|---|---|---|---|
+| b081 | 23. 3. 1877 | Maria | Griblje 56 | Daniel [~] | Anna Tomec | Mathias Urh, Barbara Brodarič |
+| b081 | 29./30. 3. 1877 | Mathias | Griblje 65 | Mathias Milek | Katharina, roj. Starašinić | Peter Pezdirec, Anna Hustar |
+| b082 | 30. 4. 1877 | Johann | Griblje 74 | Mathias Kambič | Catharina Brinc | Anton Brodarič, Maria Milek |
+| b083 | 8. 5. 1877 | Markus | Griblje 28 | Georg Požek | Margaretha, roj. Kuthar [~] | Mathias Milek, Barbara Kure |
+
+**Opažanja dela 20 (04104):** 4 vpisi; v tej knjigi skupaj 112, v vseh knjigah 889.
