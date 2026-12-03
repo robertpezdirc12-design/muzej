@@ -6,12 +6,12 @@ Pregled je izpeljan iz registra `p269-griblje-krsti-register.csv` (prepis p268, 
 
 | Knjiga | Vpisov | Vpisov z vsaj enim [~] | [~] pri očetu | [~] pri materi | [~] pri botrih | [~] pri otroku/datumu |
 |---|---:|---:|---:|---:|---:|---:|
-| 01729 | 516 | 234 | 66 | 112 | 134 | 9 |
+| 01729 | 516 | 221 | 59 | 103 | 126 | 8 |
 | 01730 | 352 | 219 | 92 | 110 | 156 | 5 |
 | 01731 | 425 | 336 | 189 | 207 | 256 | 3 |
 | 04104 | 293 | 78 | 34 | 28 | 36 | 0 |
 
-Kontrolni seznam (očetov ali materin priimek negotov/manjka): **670 vpisov**. Pri preverbi ima prednost očetov priimek, ker nosi družinsko pripadnost otroka v poznejših virih.
+Kontrolni seznam (očetov ali materin priimek negotov/manjka): **657 vpisov**. Pri preverbi ima prednost očetov priimek, ker nosi družinsko pripadnost otroka v poznejših virih.
 
 ## Kontrolni seznam
 
@@ -67,23 +67,10 @@ Kontrolni seznam (očetov ali materin priimek negotov/manjka): **670 vpisov**. P
 | 01729 / b086 | 17. 10. 1808 | Mathias | 14 | ... Šimec [~] | Anna Pezdirc | očetov priimek |
 | 01729 / b087 | 22. 11. 1808 | Nicolaus | 40 | Petrus Seselirz [~] | Anna Staresinič | očetov priimek |
 | 01729 / b089 | 25. 4. 1809 | Anna | 40 | Marcus Felesk [~] | Dora Križan | očetov priimek |
-| 01729 / b093 | 13. 10. 1809 | Anna | 54 | Nicolaus Malešič | Maria ... [~] | materin priimek |
-| 01729 / b093 | 8. 11. 1809 | Peter | 3 | Matheus Križan | Maria ... [~] | materin priimek |
-| 01729 / b095 | 21. 2. 1810 | Mathias | 6 | Matheus ... [~] | Dora Dragoš | očetov priimek |
-| 01729 / b095 | 23. 2. 1810 | Anna | 32 | ... Milach [~] | Catharina | očetov priimek, materin priimek |
-| 01729 / b096 | 8. 5. 1810 | Marcus | 18 | Michael Brinc | Anna Ste... [~] | materin priimek |
-| 01729 / b097 | 19. 6. 1810 | Joannes | 38 | Stephanus ... [~] | Maria Klepec | očetov priimek |
-| 01729 / b097 | 24. 6. 1810 | Joannes | 17 | Michael ... [~] | Maria Pezdirc | očetov priimek |
+| 01729 / b095 | 23. 2. 1810 | Anna | 32 | Georgius Milach | Catharina | materin priimek |
 | 01729 / b097 | 20. 6. 1810 [~] | Joannes |  | Joannes ... [~] | Anna ... [~] | očetov priimek, materin priimek |
-| 01729 / b097 | 6. 7. 1810 [~] | Anna | 9 | Nicolaus ... [~] | Anna Brinc | očetov priimek |
-| 01729 / b098 | september 1810 | Maria | 11 | Stanislaus Kral | Catharina ... [~] | materin priimek |
-| 01729 / b099 | 22. 9. 1810 | Michael | 6 | Franciscus ... [~] | Dorothea ... [~] | očetov priimek, materin priimek |
-| 01729 / b099 | 25. 9. 1810 | Catharina | 5 | Mathaeus ... [~] | Dorothea ... [~] | očetov priimek, materin priimek |
 | 01729 / b099 | 5. 10. 1810 | Catharina | 2 | Georgius ... [~] | Maria ... [~] | očetov priimek, materin priimek |
-| 01729 / b099 | 15. 10. 1810 | Catharina | 22 | Marcus Brinc | Dorothea ... [~] | materin priimek |
 | 01729 / b100 | 7. 11. 1810 | Catharina | 62 | Petrus Križan | Maria ... [~] | materin priimek |
-| 01729 / b100 | 25. 11. 1810 | Catharina | 52 | Matheus Pezdirc | Maria Jak... [~] | materin priimek |
-| 01729 / b100 | 27. 11. 1810 | Barbara | 24 | Jakobus Stipanič | Anna ... [~] | materin priimek |
 | 01729 / b101 | 4. 12. 1810 | Nicolaus in Barbara (dvojčka) | 23 | Matheus Šimec | Catharina ... [~] | materin priimek |
 | 01729 / b101 | 26. 12. 1810 | Mathias | 1 | Matheus ... [~] | Barbara ... [~] | očetov priimek, materin priimek |
 | 01729 / b101 | 28. 12. 1810 | Mathias | 54 | Martinus ... [~] | Maria ... [~] | očetov priimek, materin priimek |
