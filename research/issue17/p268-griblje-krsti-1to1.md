@@ -1173,3 +1173,12 @@ Slika b001 je platnica, b002 naslovni list (»Podzemelj R 1848–1870«). Nova k
 | b153 | 17. 12. 1867 | Maria | Griblje 70 | Mathias Pezdirec | Dora Jakoščič | Mathias Stubler [~], Anna Jakoščič |
 
 **Opažanja dela 38 (01731):** 9 vpisov; v tej knjigi skupaj 372, v obeh knjigah 724. Slika b154 (začetek 1868) brez gribljskih vpisov. Nove družine: Georg Pezdirec × Margareta Pezdirec (h.50) in Mathias Pezdirec × Dora Jakoščič (h.70); Janez Pezdirec h.53 nadaljuje (prim. Nothgetauft 1866).
+
+## Knjiga 01731, del 39: slike b155–b157 (februar–april 1868)
+
+| Slika | Datum | Otrok | Hiša | Oče | Mati | Botra / boter |
+|---|---|---|---|---|---|---|
+| b155 | 21. 2. 1868 | Anna | Griblje 24 | Johann Brinc | Anna Kraus [~] | Mathias [~], Maria Štrucelj |
+| b155 | 6./7. 3. 1868 | Margaritha († 27. 11. 1938) | Griblje 12 | Johann Dragos | Anna Dragos | Johann Jakoščič [~], Katarina Jakoščič |
+
+**Opažanja dela 39 (01731):** 2 vpisa; v tej knjigi skupaj 374, v obeh knjigah 726. Slika b156 brez gribljskih vpisov; b157 je ponovni posnetek iste strani kot b156 z vstavljenim listkom župnijskega urada (1941).
