@@ -1465,3 +1465,9 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 - Preverjenih 6 slik z gribljskimi vpisi (1802–1803; b047/b048 brez vpisov); popravki v p268 in izpeljanih datotekah. Kontrolni seznam: 723 → 711 vpisov.
 - Ključna ugotovitev: oblika priimka 1802–1803 je v izvirniku dosledno zapisana »Pefsdierz/Pefsdiertz« (dolgi s), ne Pezdirc — vnosi zdaj nosijo dejansko zapisano obliko (Joannes/Mathias/Georgius Pefsdiertz, Anna/Barbara/Maria Pefsdierz).
 - Večji popravki: b045 oče Mathias-a Marcus Kukinich (prej Lakinič); b051 oče Joannes-a Joannes Luxanitsch, mati Anna Bahoritsch; mati Maria-e Dorothea Berkopez (prej Verk...); oče Mathias-a Nicolaus Mallefitsch.
+
+## Nadaljevanje 252: Preverba negotovih branj 01729, slike b053–b060 (P596)
+
+- Preverjenih 7 slik z gribljskimi vpisi (1804; b057 brez gribljskih vpisov — potrjeno); popravki v p268 in izpeljanih datotekah. Kontrolni seznam: 711 → 702 vpisov.
+- Oblika »Pefsdiertz/Pefsdierz« potrjena tudi v 1804 (npr. Stanislaus Pefsdiertz, oče dvojčic h. 37; Marcus Pefsdiertz h. 35; Joannes Pefsdiertz h. 27). Večji popravki: b054 oče Maria-e (h. 24) je Nicolaus Vurich (prej Varič), boter Petrus Pefsdiertz (prej Georgius); oče Ana-e (h. 21) Joannes Fillak (prej Falak); b058 botra Michaela (25. 9. 1804) Marcus Jaglitsch [~] in Maria Jurajefschitsch (prej Juraj... / ...); b059 mati Marcusa (h. 35) Anna Tvitkovitsch [~] (prej Toit...), botra Nicolaus-a (h. 32) Petrus in Dora Pefsdiertz.
+- Negotovo ostaja: Ana Teresia Lohner [~] (b054), Marcus Jaglitsch [~] in Anna Tvitkovitsch [~] (priimek berljiv le delno), botra na b060 (Joannes ... [~]).

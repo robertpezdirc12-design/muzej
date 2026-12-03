@@ -6,12 +6,12 @@ Pregled je izpeljan iz registra `p269-griblje-krsti-register.csv` (prepis p268, 
 
 | Knjiga | Vpisov | Vpisov z vsaj enim [~] | [~] pri očetu | [~] pri materi | [~] pri botrih | [~] pri otroku/datumu |
 |---|---:|---:|---:|---:|---:|---:|
-| 01729 | 516 | 282 | 96 | 136 | 166 | 14 |
+| 01729 | 516 | 271 | 89 | 133 | 156 | 14 |
 | 01730 | 352 | 219 | 92 | 110 | 156 | 5 |
 | 01731 | 425 | 336 | 189 | 207 | 256 | 3 |
 | 04104 | 293 | 78 | 34 | 28 | 36 | 0 |
 
-Kontrolni seznam (očetov ali materin priimek negotov/manjka): **711 vpisov**. Pri preverbi ima prednost očetov priimek, ker nosi družinsko pripadnost otroka v poznejših virih.
+Kontrolni seznam (očetov ali materin priimek negotov/manjka): **702 vpisov**. Pri preverbi ima prednost očetov priimek, ker nosi družinsko pripadnost otroka v poznejših virih.
 
 ## Kontrolni seznam
 
@@ -51,16 +51,7 @@ Kontrolni seznam (očetov ali materin priimek negotov/manjka): **711 vpisov**. P
 | 01729 / b043 | 16. 10. 1802 | Joannes | 24 | Georgius Klobučar | Catharina | materin priimek |
 | 01729 / b044 | 9. 11. 1802 | Mathias | 10 | Petrus Kralj | Helena | materin priimek |
 | 01729 / b044 | 18. 11. 1802 | Joannes | 24 | Joanes Urih | Maria ... [~] | materin priimek |
-| 01729 / b053 | 23. 1. 1804 | Mathias | 24 | Marcus Lobučar [~] | Dorothea Križan | očetov priimek |
-| 01729 / b054 | 5. 3. 1804 | Maria | 24 | Nicolaus Varič | Maria Pezdirc [~] | materin priimek |
-| 01729 / b054 | 2. 4. 1804 | Anna | 21 | Joannes Falak [~] | Dorothea Šimec | očetov priimek |
-| 01729 / b055 | 29. 5. 1804 | Catharina (dvojčica) | 37 | Stanislaus Pezdirc [~] | Barbara Požek | očetov priimek |
-| 01729 / b055 | 29. 5. 1804 | Dorothea (dvojčica) | 37 | Stanislaus Pezdirc [~] | Barbara Požek | očetov priimek |
-| 01729 / b056 | 3. 8. 1804 | Mathias | 12 | Michael Požek | Maria Pezdirc [~] | materin priimek |
-| 01729 / b058 | 25. 9. 1804 | Michael |  | Mathias Jurajevčič | Maria Jagša [~] | materin priimek |
-| 01729 / b059 | 9. 11. 1804 | Joannes | 27 | Joannes Pezdirc [~] | Maria Požek | očetov priimek |
-| 01729 / b059 | 25. 11. 1804 | Marcus | 35 | Marcus Pezdirc [~] | Anna Toit... [~] | očetov priimek, materin priimek |
-| 01729 / b060 | 11. 12. 1804 | Margareta | 26 | Joannes Kraegel [~] | Katharina Križan | očetov priimek |
+| 01729 / b059 | 25. 11. 1804 | Marcus | 35 | Marcus Pefsdiertz | Anna Tvitkovitsch [~] | materin priimek |
 | 01729 / b061 | 25. 1. 1805 | Anna | 19 | Mathias Georgius Malešič | Catharina Verk... [~] | materin priimek |
 | 01729 / b063 | 22. 4. 1805 | Anna | 8 | Matheus Križan | Catharina Cuerich [~] | materin priimek |
 | 01729 / b063 | 11. 5. 1805 | Anna | 26 | Nicolaus Princ [~] | Catharina Križan | očetov priimek |
