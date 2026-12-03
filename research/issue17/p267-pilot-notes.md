@@ -755,3 +755,7 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 
 - PR #68 (P423+P424) **MERGED** v main (af7b333, 2026-12-03).
 - Iz registra (242 vpisov, brez podvojenih kljucev datum+imeni) izdelan `p267-griblje-muzej-povzetek.md`: 95/242 (39 %) porok znotraj Gribelj, 72 his, povprecna starost zeninov 28,5 / nevest 23,7, hise z najvec omembami (8:13, 34:12, 22:11), najpogostejsi priimki (Krisan, Brinc, Jakoscic, Simic, Klobucar, Pezdirc-oblike skupaj 15), zunanji kraji partnerjev (Krasinec 32, Gradac 19, Otok 11...). Samo statistika prepisa, brez sklepov.
+
+## Nadaljevanje 83: Griblje — kazalo priimkov (P426)
+
+- PR #69 zdruzen v main (1a81135). Iz registra izdelano `p267-griblje-kazalo-priimkov.md`: 329 omemb gribljskih oseb pod 137 zapisi priimkov, razvrsceno po obliki, kot je zapisana v viru (Pesdirz/Peddirz/Pezdirc/Pesdirc loceno, brez združevanja); 60 omemb z necitljivim priimkom v posebni skupini. Vsaka omemba: datum, ime, hisa, vloga, zakonec.
