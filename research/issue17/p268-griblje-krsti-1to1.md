@@ -2408,19 +2408,19 @@ Opomba: branje je pogosto negotovo [~]; oblike priimka zdaj tudi »Pezderz/Pesde
 | b100 | 27. 11. 1810 | Barbara | Griblje 24 | Jakobus Stipanič | Anna Kambič | Petrus Pezdirc, Anna Klepec |
 | b100 | 28. 11. 1810 | Catharina | Griblje 1 | Nicolaus Šimec | Maria Horvath | Matheus Jakovčič, Maria Križan |
 | b101 | 2. 12. 1810 | Joannes | Griblje 20 | Nicolaus Brinc | Maria Klebec | Nicolaus Brinc, Maria Pezdirc |
-| b101 | 4. 12. 1810 | Nicolaus in Barbara (dvojčka) | Griblje 23 | Matheus Šimec | Catharina ... [~] | Stanislaus Križan, Anna Šimec |
+| b101 | 4. 12. 1810 | Nicolaus in Barbara (dvojčka) | Griblje 23 | Matheus Šimec | Catharina Jurajevčič | Stanislaus Križan, Anna Šimec |
 | b101 | 24. 12. 1810 | Joannes | Griblje 20 | Nicolaus Kambiž | Catharina Požek | Georgius Križan, Maria Križan |
 | b101 | 26. 12. 1810 | Mathias | Griblje 1 | Matheus ... [~] | Barbara ... [~] | Georgius Klebušar, Dorothea Jakovčič |
-| b101 | 28. 12. 1810 | Mathias | Griblje 54 | Martinus ... [~] | Maria ... [~] | Georgius Šimec, Dora Filak |
-| b102 | 21. 1. 1811 | Georgius | Griblje 10 | Marius Filak | Maria ... [~] | Nicolaus ... [~], Maria ... [~] |
+| b101 | 28. 12. 1810 | Mathias | Griblje 54 | Martinus ... [~] | Maria Ott | Georgius Šimec, Dora Filak |
+| b102 | 21. 1. 1811 | Georgius | Griblje 10 | Marius Filak | Maria Starešinič | Nicolaus Jakovčič, Maria Urik |
 | b102 | 9. 2. 1811 | Georgius | Griblje 44 | Matheus Filak | Anna Jakovčič | Joannes Pezdirc, Maria Rus |
 | b103 | 18. 3. 1811 | Georgius | Griblje 30 | Nicolaus Križan | Dorothea Filak | Nicolaus Brinc, Maria Pezdirc |
-| b103 | 22. 3. 1811 | Maria | Griblje 48 | Georgius Klobučar | Catharina ... [~] | Joannes Pezdirc, Maria Križan |
+| b103 | 22. 3. 1811 | Maria | Griblje 48 | Georgius Klobučar | Catharina Fald | Joannes Pezdirc, Maria Križan |
 | b103 | 28. 3. 1811 | Marcus | Griblje 18 | Joannes Millek | Anna Malešič | Michael Požek, Maria Križan |
-| b103 | 30. 3. 1811 | Catharina | Griblje 28 | Nicolaus ... [~] | Maria Pezdirc | Petrus Pezdirc, Maria Pezdirc |
+| b103 | 30. 3. 1811 | Catharina | Griblje 28 | Nicolaus Urik | Maria Pezdirc | Petrus Pezdirc, Maria Pezdirc |
 | b104 | 15. 4. 1811 | Anna | Griblje 36 | Joannes Šimec | Anna Pezdirc | Petrus Pezdirc, Maria Križan |
-| b104 | 27. 4. 1811 | Maria | Griblje 39 | Marcus Šimec | Anna Filak | Petrus Klobučar, Maria Pezdirc |
-| b104 | 3. 5. 1811 | Maria | Griblje 27 | Georgius Malešič | Catharina ... [~] | Petrus Šimec, Dora Križan |
+| b104 | 27. 4. 1811 | Maria | Griblje 59 | Marcus Šimec | Anna Filak | Petrus Klobučar, Maria Pezdirc |
+| b104 | 3. 5. 1811 | Maria | Griblje 27 | Georgius Malešič | Catharina Muorin | Petrus Šimec, Dora Križan |
 
 **Opažanja dela 22 (01729):** 33 vpisov; v tej knjigi skupaj 257, v vseh knjigah 1327.
 
@@ -2430,19 +2430,19 @@ Opomba: branje je pogosto negotovo [~]. Slika b112 nima vpisov: leva stran prazn
 
 | Slika | Datum | Otrok | Hiša | Oče | Mati | Botra / boter |
 |---|---|---|---|---|---|---|
-| b105 | 5. 7. 1811 | Georgius | Griblje 7 | Joannes Wurich [~] | Maria Klepec | Georgius Straus [~], Maria Filak |
+| b105 | 5. 7. 1811 | Georgius | Griblje 7 | Joannes Wurich | Maria Klepec | Georgius Straus, Maria Filak |
 | b105 | 31. 8. 1811 | Nicolaus | Griblje 18 | Nicolaus Požek | Catharina Šimec | Joannes Šimec, Anna Millek |
-| b106 | 2. 9. 1811 | Nicolaus | Griblje 51 | Nicolaus Brula | Anna ... [~] | Joannes Pezdirc, Maria Šimec |
-| b106 | 12. 9. 1811 | Michael (mortuus) | Griblje 53 | Georgius Šimec | Margaretha ... [~] | Petrus Klobučar, Maria Pezdirc |
-| b106 | 15. 9. 1811 | Anna | Griblje 27 | Nicolaus Lep... [~] | Maria Brinc | Petrus Pezdirc, Maria Križan |
+| b106 | 2. 9. 1811 | Nicolaus | Griblje 51 | Nicolaus Brula | Anna Jurajevčič | Joannes Pezdirc, Maria Šimec |
+| b106 | 12. 9. 1811 | Michael (mortuus) | Griblje 53 | Georgius Šimec | Margaretha Marentič | Petrus Klobučar, Maria Pezdirc |
+| b106 | 15. 9. 1811 | Anna | Griblje 27 | Nicolaus Leparec | Maria Brinc | Petrus Pezdirc, Maria Križan |
 | b106 | 16. 9. 1811 | Catharina | Griblje 15 | Josephus ... [~] | Maria ... [~] | Paulus ... [~] |
-| b106 | 19. 9. 1811 | Michael | Griblje 36 | Marcus ... [~] | Dora Horvat | Michael Jakovčič, Anna Šimec |
-| b106 | 27. 10. 1811 | Maria | Griblje 34 | Marcus Šimec | Anna ... [~] | Marcus Šimec, Maria Klobučar |
-| b107 | 24. 11. 1811 | Joannes | Griblje 39 | Marcus Pezdirc | Dorothea Tschernitsch | Matheus ... [~], Maria Pezdirc |
-| b107 | 24. 11. 1811 | Nicolaus | Griblje 49 | Matheus Križan | Dora ... [~] | Matheus Pezdirc, Maria ... [~] |
+| b106 | 19. 9. 1811 | Michael | Griblje 36 | Marcus Lukinič | Dora Horvat | Michael Jakovčič, Anna Šimec |
+| b106 | 27. 10. 1811 | Maria | Griblje 34 | Marcus Šimec | Anna Kral | Marcus Šimec, Maria Klobučar |
+| b107 | 24. 11. 1811 | Joannes | Griblje 39 | Marcus Pezdirc | Dorothea Tschernitsch | Matheus Križan, Maria Pezdirc |
+| b107 | 24. 11. 1811 | Nicolaus | Griblje 49 | Matheus Križan | Dora Urik | Matheus Pezdirc, Maria Šimonič |
 | b108 | 1. 12. 1811 | Joannes | Griblje 21 | ... Križan | Anna Križan | Nicolaus Križan, Dora Klobučar |
 | b108 | 28. 12. 1811 | Anna | Griblje 6 | ... Jakovčič | Dora Dragoš | Stanislaus Millek, Anna Šimec |
-| b108 | 27. 1. 1812 | Marcus | Griblje 22 | ... Brinc | Dorothea ... [~] | Marcus ... [~], Catharina Požek |
+| b108 | 27. 1. 1812 | Marcus | Griblje 22 | ... Brinc | Dorothea Jurajevčič | Marcus Rus, Catharina Požek |
 | b109 | 23. 2. 1812 | Marcus | Griblje 10 | ... Filak | Anna ... [~] | Nicolaus ... [~], Catharina Šimec |
 | b109 | 27. 2. 1812 | Catharina | Griblje 18 | ... Millek | Maria Šimec | Michael Požek, Anna Šimec |
 | b110 | 19. 4. 1812 | Georgius | Griblje 29 | Joannes Križan | Anna ... [~] | Georgius Šimec, Anna Filak |
