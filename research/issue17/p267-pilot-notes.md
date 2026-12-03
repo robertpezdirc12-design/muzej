@@ -922,3 +922,7 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 ## Nadaljevanje 120: Krsti 01731 del 7 (b027–b030) — P464
 
 - 11 vpisov (dec 1850–sep 1851); knjiga 01731: 111, skupaj **463**.
+
+## Nadaljevanje 121: Krsti 01731 del 8 (b031–b034) — P465
+
+- 10 vpisov (sep 1851–mar 1852); knjiga 01731: 121, skupaj **473**.
