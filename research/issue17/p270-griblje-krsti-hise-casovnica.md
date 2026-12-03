@@ -145,7 +145,7 @@ Skupaj 1586 vpisov; 81 različnih hišnih številk (1–88, ne vse so zasedene);
 | 15. 4. 1837 | Johann | Johann Strucelj | Katharina Agnič | 01730 / b049 |
 | 16. 4. 1839 | Margareth | Johann Strucelj | Katharina Agnič | 01730 / b063 |
 | 12. 11. 1841 | Johann | Johann Strucelj | Katharina Agnič | 01730 / b084 |
-| 30. 8. 1844 | Anna | Johann [~] | Catharina [~] | 01730 / b106 |
+| 30. 8. 1844 | Anna | Johann Strucelj | Catharina Agnič | 01730 / b106 |
 | 19. 6. 1846 | Anna | Johann Strucelj [~] | Katharina [~] | 01730 / b123 |
 | 15. 4. 1859 | Georg | — | Katharina [~] | 01731 / b082 |
 | 18. 7. 1864 | Joanes | Joanes Krucelj | Maria [~] | 01731 / b123 |
@@ -459,7 +459,7 @@ Skupaj 1586 vpisov; 81 različnih hišnih številk (1–88, ne vse so zasedene);
 | 16. 9. 1811 | Catharina | Josephus ... [~] | Maria ... [~] | 01729 / b106 |
 | 5. 2. 1813 | Anna | Georgius Šimec | Catharina Filak | 01729 / b115 |
 | 22. 4. 1819 | Margaretha | Nicolaus Kral | Anna Filak | 01729 / b150 |
-| 7. 8. 1844 | Maria | Nicolaus Muz [~] | Catharina Tomz | 01730 / b105 |
+| 7. 8. 1844 | Maria | Nicolaus Muz | Catharina Tomz | 01730 / b105 |
 | 4. 9. 1849 | Mathias | Georg [~] | Anna Milch | 01731 / b013 |
 | 7. 1. 1853 | Nikolaus | Nikolaus Milch | Maria [~] | 01731 / b038 |
 | 8. 10. 1868 | otrok, krščen v sili (Nothgetauft) | Miko Muc | Margareta Jaklić | 01731 / b163 |
@@ -499,8 +499,8 @@ Skupaj 1586 vpisov; 81 različnih hišnih številk (1–88, ne vse so zasedene);
 | 6. 11. 1816 | Georgius | Georgius Pezdirc | Anna Križan | 01729 / b135 |
 | 24. 11. 1821 | Joannes Evang. | Stanislaus Kral | Catharina Lukinič | 01729 / b167 |
 | 6. 7. 1824 | Peter | Stanislaus Kral | Catharina Lukanič | 01729 / b180 |
-| 7./8. 4. 1842 | Anna | Johann Kralj | Margaretha [~] | 01730 / b088 |
-| 28. 5. 1844 | Johann | Johann Kralj | Margaretha [~] | 01730 / b103 |
+| 7./8. 4. 1842 | Anna | Johann Kralj | Margaretha Jakša | 01730 / b088 |
+| 28. 5. 1844 | Johann | Johann Kralj | Margaretha Jakša | 01730 / b103 |
 | 2. 12. 1845 | Johann | Martin [~] | **Catharina Pedirz** [~] | 01730 / b116 |
 | 1. 11. 1848 | Johann | Anton Jakoščič | Anna [~] | 01731 / b007 |
 | 27. 3. 1849 | Georg | Johann Paul | Margaretha Jakoščič | 01731 / b009 |
@@ -792,7 +792,7 @@ Skupaj 1586 vpisov; 81 različnih hišnih številk (1–88, ne vse so zasedene);
 | 9. 8. 1840 | Peter | Peter Brinc | Maria Jakoščič | 01730 / b074 |
 | 29. 11. 1841 | Nicolaus | Nicolaus Krischan | Katharina Filak | 01730 / b085 |
 | 6. 12. 1842 | Nicolaus | Peter Brinc | Maria Jakoščič | 01730 / b093 |
-| 4. 1. 1845 | Michael | Michael Jurečič [~] | Maria Saklevič [~] | 01730 / b108 |
+| 4. 1. 1845 | Michael | Michael Jurajčič | Maria Jaklevič | 01730 / b108 |
 | 16. 9. 1852 | Maria | Michael [~] | Maria [~] | 01731 / b036 |
 | 3. 3. 1858 | Catharina | Michael [~] | Maria Jakovčič [~] | 01731 / b073 |
 | 14. 10. 1859 | Markus | Martin [~] | Barbara [~] | 01731 / b086 |
@@ -1659,7 +1659,7 @@ Skupaj 1586 vpisov; 81 različnih hišnih številk (1–88, ne vse so zasedene);
 | 23. 9. 1835 | Johann | Joseph Kelko | Maria Jurajevčič | 01730 / b039 |
 | 22. 3. 1838 | Anna | Joseph Kelko | Maria Jurajščič | 01730 / b057 |
 | 23. 1. 1842 | Michael (nezakonski) | (oče ni vpisan) | Katharina Kralj | 01730 / b087 |
-| 2. 5. 1844 | Maria (nezakonska) | (oče ni vpisan) | Katharina [~] | 01730 / b103 |
+| 2. 5. 1844 | Maria (nezakonska) | (oče ni vpisan) | Katharina Kralj | 01730 / b103 |
 | 14. 3. 1847 | Maria | **Markus Pedirz** | Anna [~] | 01730 / b133 |
 | 29. 7. 1849 | Maria | [~] | Maria [~] | 01731 / b012 |
 | 18. 10. 1860 | Georg | Georg [~] | Katharina Krizan | 01731 / b094 |
@@ -1782,7 +1782,7 @@ Skupaj 1586 vpisov; 81 različnih hišnih številk (1–88, ne vse so zasedene);
 | 14. 7. 1837 | Anna | Johann Krischan | Anna Krischan | 01730 / b051 |
 | 14. 9. 1839 | Michael | Johann Krischan | Anna Krischan | 01730 / b067 |
 | 28. 4. 1843 | Johann | Johann Krischan | Anna Krischan | 01730 / b096 |
-| 10. 1. 1845 | Maria | (oče ni vpisan) [~] | Anna Krischan | 01730 / b108 |
+| 10. 1. 1845 | Maria | (oče ni vpisan) | Anna Krischan | 01730 / b108 |
 | 11. 7. 1846 | Anna | Johann Krischan | Anna Krischan | 01730 / b123 |
 | 9. 6. 1849 | Nikolaus | Johann Krischan | Anna Krischan | 01731 / b011 |
 | 26./27. 12. 1872 | Maria | Johan [~] | Mathias Milik [~] | 04104 / b025 |
@@ -1802,7 +1802,7 @@ Skupaj 1586 vpisov; 81 različnih hišnih številk (1–88, ne vse so zasedene);
 | 26. 9. 1836 | Theresia | Georg Pošek | Dorothea Brinc | 01730 / b045 |
 | 7. 4. 1839 | Georg (nezakonski) | (oče ni vpisan) | Anna [~] | 01730 / b063 |
 | 27. 11. 1840 | Maria | Georg Pošek | Maria Šmajgl | 01730 / b076 |
-| 15. 3. 1844 | Maria | [~] Prajs [~] | Barbara Batinick [~] | 01730 / b102 |
+| 15. 3. 1844 | Maria | Wenzel Prajs | Barbara Batinick | 01730 / b102 |
 | 31. 1. 1845 | Mathias (nezakonski) | N. N. (neznan) | Maria [~] | 01730 / b109 |
 | 27. 4. 1845 | Georg | Georg Pošek | Maria Šmajgl | 01730 / b111 |
 | 15. 11. 1846 | Nikolaus (nezakonski) | — (nezakonski) | Katharina [~] | 01730 / b127 |

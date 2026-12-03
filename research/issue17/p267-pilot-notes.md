@@ -1677,3 +1677,9 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 - Preverjene slike 1842–1844 (del 16); popravki v p268 in izpeljanih datotekah.
 - Popravki: b095 boter Georg-a (h. 33) Michael Husič; b096 botra Ana-e (h. 9) Katharina **Šunič** (prej »Šimonig«); b099 mati Michaela (h. 39) Anna Milch potrjena, mati Ana-e (h. 21) Anna **Šunič** (prej »Šimonig«), botra Maria Vuk; b100 starša Maria-e (h. 41) Marcus **Husič** (prej »Hušek«) in Maria Stubler.
 - Negotovo ostaja: botra Andreas-a (b093, h. 64) in botri Johanna (b096, h. 73, par von Thianich).
+
+## Nadaljevanje 288: Preverba negotovih branj 01730, slike b101–b108 (P632)
+
+- Preverjene slike 1844–1845 (del 17); popravki v p268 in izpeljanih datotekah.
+- Popravki: b102 starša Maria-e (h. 67) Wenzel Prajs in Barbara Batinick; b103 mati Maria-e nezak. (h. 60) Katharina Kralj; žena Johanna Kralja (h. 17) Margaretha **Jakša** (enako popravljeno tudi pri b088, 1842); b104 botra Anna Pedirz; b105 Nicolaus Muz potrjen; b106 starša Ana-e (h. 5) Johann Strucelj in Catharina Agnič, Marcus Pošek potrjen, Sara Jakoščič potrjena; b108 starša Michaela (h. 25) Michael **Jurajčič** in Maria **Jaklevič** (prej »Jurečič/Saklevič«), Michael Jurajčič potrjen tudi pri Peter-u (h. 29).
+- Negotovo ostaja: botri pri b102 (h. 67), b103 (h. 60) in botra Marcus-a (b106, h. 3).

@@ -337,7 +337,7 @@ Na b025 ni gribljskih vpisov.
 | b087 | 4. 3. 1842 | Peter | Griblje 39 | Peter Šimic | Anna Jakoščič | Mathias Klobučar, Maria Strauss |
 | b088 | 4. 3. 1842 | Johann | Griblje 50 | **Mathias Pedirz** | Katharina Muz | Mathias Strucelj, Maria Klobučar |
 | b088 | 28. 3. 1842 | Georg | Griblje 19 | Mathias Šimic | Anna Jakoščič | Mathias Milch, Barbara Jakoščič |
-| b088 | 7./8. 4. 1842 | Anna | Griblje 17 | Johann Kralj | Margaretha [~] | Johann Milch, Katharina Pošek |
+| b088 | 7./8. 4. 1842 | Anna | Griblje 17 | Johann Kralj | Margaretha Jakša | Johann Milch, Katharina Pošek |
 | b089 | 28. 4. 1842 | Maria | Griblje 41 | Marcus Husič | Katharina Brinc | Johann Klobučar, Anna Strauss |
 | b089 | 28. 5. 1842 | Johann | Griblje 68 | Marcus Vuk | Maria Starošinič | **Mathias Pedirz**, Anna Pošek |
 | b089 | 4. 6. 1842 | Johann | Griblje 8 | Michael Jakoščič | Barbara Šimic | Marcus Dragoš, Katharina Jakoščič |
@@ -384,27 +384,27 @@ Na b025 ni gribljskih vpisov.
 | b101 | 30. 1. 1844 | Georg | Griblje 41 | **Georg Pedirz** | Anna Brinc | Marcus Strauss, Anna Strauss |
 | b101 | 23. 2. 1844 | Anna | Griblje 62 | Johann Krischan | Anna Filak | **Mathias Pedirz**, Anna Šimic |
 | b102 | 4. 3. 1844 | Maria | Griblje 74 | Marcus Brinc | Dorothea Bukovz | Georg Šimonig, Anna Pošek |
-| b102 | 15. 3. 1844 | Maria | Griblje 67 | [~] Prajs [~] | Barbara Batinick [~] | [~], [~] |
+| b102 | 15. 3. 1844 | Maria | Griblje 67 | Wenzel Prajs | Barbara Batinick | [~], [~] |
 | b102 | 25. 3. 1844 | Maria | Griblje 1 | Georg Šimonig | Katharina Pošek | Michael Jakoščič, Maria Jakoščič |
-| b103 | 2. 5. 1844 | Maria (nezakonska) | Griblje 60 | (oče ni vpisan) | Katharina [~] | [~], [~] |
+| b103 | 2. 5. 1844 | Maria (nezakonska) | Griblje 60 | (oče ni vpisan) | Katharina Kralj | [~], [~] |
 | b103 | 9. 5. 1844 | Anna | Griblje 13 | Mathias Jakoščič | Barbara Šimic | Mathias Šimic, **Anna Pedirz** |
-| b103 | 28. 5. 1844 | Johann | Griblje 17 | Johann Kralj | Margaretha [~] | Johann Milch, Katharina Pošek |
-| b104 | 1. 6. 1844 | Johann | Griblje 23 | Mathias Brinc | Anna Šimic | **Georg Pedirz**, Anna [~] |
+| b103 | 28. 5. 1844 | Johann | Griblje 17 | Johann Kralj | Margaretha Jakša | Johann Milch, Katharina Pošek |
+| b104 | 1. 6. 1844 | Johann | Griblje 23 | Mathias Brinc | Anna Šimic | **Georg Pedirz**, Anna Pedirz |
 | b104 | 2. 7. 1844 | Johann | Griblje 2 | Johann Klepec | **Anna Pedirz** | Peter Jakoščič, Catharina Šimonig |
 | b105 | 22. 7. 1844 | Georg | Griblje 54 | **Georg Pedirz** | Anna Lopary | **Georg Pedirz**, Maria Vuk |
-| b105 | 7. 8. 1844 | Maria | Griblje 15 | Nicolaus Muz [~] | Catharina Tomz | Peter Šimic, Catharina Pošek |
+| b105 | 7. 8. 1844 | Maria | Griblje 15 | Nicolaus Muz | Catharina Tomz | Peter Šimic, Catharina Pošek |
 | b105 | 8. 8. 1844 | Nicolaus | Griblje 61 | Nicolaus Filak | Catharina Milch | Marcus Krischan, Maria Šimic |
-| b106 | 30. 8. 1844 | Anna | Griblje 5 | Johann [~] | Catharina [~] | Mathias Strauss, Anna Klepec |
+| b106 | 30. 8. 1844 | Anna | Griblje 5 | Johann Strucelj | Catharina Agnič | Mathias Strauss, Anna Klebec |
 | b106 | 2. 9. 1844 | Marcus | Griblje 3 | Marcus Dragoš | Catharina Dragoš | Peter Jakoščič, Barbara [~] |
 | b106 | 5. 9. 1844 | Catharina | Griblje 33 | Michael Deklič | Maria Malešič | Michael Husič, Barbara Strucelj |
-| b106 | 16. 9. 1844 | Peter | Griblje 47 | Peter Klobučar | Dorothea Dragoš | Marcus Pošek [~], Barbara Strucelj |
-| b106 | 29. 9. 1844 | Johann | Griblje 6 | Johann Jakoščič | Anna Dragoš | Johann Dragoš, Sara Jakoščič [~] |
+| b106 | 16. 9. 1844 | Peter | Griblje 47 | Peter Klobučar | Dorothea Dragoš | Marcus Pošek, Barbara Strucelj |
+| b106 | 29. 9. 1844 | Johann | Griblje 6 | Johann Jakoščič | Anna Dragoš | Johann Dragoš, Sara Jakoščič |
 | b107 | 10. 11. 1844 | Maria | Griblje 24 | Mathias Filak | Anna Strauss | Michael Husič, Barbara Strucelj |
 | b107 | 10. 11. 1844 | Maria | Griblje 48 | Johann Klobučar | **Maria Pedirz** | **Mathias Pedirz**, Barbara Strauss |
-| b108 | 4. 1. 1845 | Michael | Griblje 25 | Michael Jurečič [~] | Maria Saklevič [~] | Mathias Milch, **Anna Pedirz** |
-| b108 | 10. 1. 1845 | Maria | Griblje 66 | (oče ni vpisan) [~] | Anna Krischan | Johann Kralj, Maria Pošek |
+| b108 | 4. 1. 1845 | Michael | Griblje 25 | Michael Jurajčič | Maria Jaklevič | Mathias Milch, **Anna Pedirz** |
+| b108 | 10. 1. 1845 | Maria | Griblje 66 | (oče ni vpisan) | Anna Krischan | Johann Kralj, Maria Pošek |
 | b108 | 12. 1. 1845 | Maria | Griblje 43 | Nicolaus Bula | Catharina Milch | Nicolaus Krischan, Anna Šimic |
-| b108 | 12. 1. 1845 | Peter | Griblje 29 | Mathias Milch | Maria Šimic | Michael Jurajčič [~], Maria Pošek |
+| b108 | 12. 1. 1845 | Peter | Griblje 29 | Mathias Milch | Maria Šimic | Michael Jurajčič, Maria Pošek |
 
 **Opažanja dela 17 (samo prepis):** izven Gribelj se v Podzemlju (4. 10. 1844, b106) kot oče pojavi Michael Pedirz — samo opažanje. Skupaj: **281 vpisov**.
 
