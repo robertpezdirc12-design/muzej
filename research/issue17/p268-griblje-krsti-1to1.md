@@ -166,19 +166,19 @@ Na b025 ni gribljskih vpisov.
 
 | Slika | Datum | Otrok | Hiša | Oče | Mati | Botra / boter |
 |---|---|---|---|---|---|---|
-| b037 | 17. 6. 1835 | Peter | Griblje 10 | Mathias Mrasing [~] | **Katharina Pesdirz** | Johann Malešič, Dorothea Jakoščič |
-| b037 | 17. 6. 1835 | Anna | Griblje 53 | Johann Peding [~] | Maria Brinc | **Mathias Pedirz**, Catharina Klobučar |
+| b037 | 17. 6. 1835 | Peter | Griblje 10 | Mathias Mrasing | **Katharina Pesdirz** | Johann Malešič, Dorothea Jakoščič |
+| b037 | 17. 6. 1835 | Anna | Griblje 53 | Johann Pedirz | Maria Brinc | **Mathias Pedirz**, Catharina Klobučar |
 | b037 | 24. 6. 1835 | Maria | Griblje 18 | Peter Šimic | Maria Sterbenc | **Peter Pidirz**, Barbara Jakoščič |
-| b037 | 3. 7. 1835 | Anna | Griblje 51 | Peter [~] | **Dorothea Pesdirz** | Mathias Filak, Maria Krišan |
+| b037 | 3. 7. 1835 | Anna | Griblje 51 | Peter Vrik | **Dorothea Pesdirz** | Mathias Filak, Maria Krišan |
 | b038 | 16. 7. 1835 | Maria | Griblje 33 | Michael Deklič | Maria Malešič | Michael Husič, Maria Russ |
 | b038 | 26. 7. 1835 | Georg | Griblje 41 | Nicolaus Strauss | Anna Princ [Brinc] | Peter Vuk, Maria Russ |
-| b039 | 23. 9. 1835 | Johann | Griblje 60 | Joseph Kelko | Maria Jurajščič [~] | **Johann Pedirz**, **Catharina Pedirz** |
+| b039 | 23. 9. 1835 | Johann | Griblje 60 | Joseph Kelko | Maria Jurajevčič | **Johann Pedirz**, **Catharina Pedirz** |
 | b039 | 28. 9. 1835 | Michael | Griblje 37 | Michael Husič | Katharina Krišan | **Marcus Pedirz**, Maria Deklič |
 | b039 | 14./15. 10. 1835 | Maria | Griblje 20 | **Marcus Pesdirz** | Anna Malešič | Mathias Klobučar, Margaretha Filak |
 | b039 | 19. 10. 1835 | Barbara | Griblje 34 | Mathias Filak | **Katharina Pesdirz** | Peter Vuk, Barbara Strucelj |
-| b040 | 21. 12. 1835 | Maria | Griblje 44 | **Georg Pesdirz** | Katharina Starošinič | Mathias [~], Barbara Strucelj |
-| b040 | 20. 12. 1835 | Maria | Griblje 24 | Mathias Brinc | Maria Deklič | Georg Munič [~], Dorothea [~] |
-| b040 | 5. 1. 1836 | Mathias | Griblje 3 | Peter Krišan | Anna Deklič | Miko Kurkan [~], **Catharina Pedirz** |
+| b040 | 21. 12. 1835 | Maria | Griblje 44 | **Georg Pesdirz** | Katharina Starošinič | Mathias Straz, Barbara Strucelj |
+| b040 | 20. 12. 1835 | Maria | Griblje 24 | Mathias Brinc | Maria Deklič | Georg Munič, Dorothea Krišan |
+| b040 | 5. 1. 1836 | Mathias | Griblje 3 | Peter Krišan | Anna Deklič | Miko Krišan, **Catharina Pedirz** |
 | b040 | 14. 1. 1836 | Maria | Griblje 23 | Mathias Brinc | Maria Veselič | Nicolaus Lopan, Barbara Strucelj |
 
 **Opažanja dela 9:** pari se v knjigi ponavljajo (npr. Mathias Mrasing × Katharina Pesdirz, h. 10, 1834 in 1835; Mathias Brinc × Maria Deklič, h. 24) — samo prepis. Skupaj: **112 vpisov**.

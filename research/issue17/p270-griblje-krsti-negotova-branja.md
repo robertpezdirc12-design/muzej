@@ -7,11 +7,11 @@ Pregled je izpeljan iz registra `p269-griblje-krsti-register.csv` (prepis p268, 
 | Knjiga | Vpisov | Vpisov z vsaj enim [~] | [~] pri očetu | [~] pri materi | [~] pri botrih | [~] pri otroku/datumu |
 |---|---:|---:|---:|---:|---:|---:|
 | 01729 | 516 | 115 | 26 | 43 | 86 | 8 |
-| 01730 | 352 | 151 | 67 | 77 | 110 | 5 |
+| 01730 | 352 | 144 | 64 | 76 | 107 | 5 |
 | 01731 | 425 | 336 | 189 | 207 | 256 | 3 |
 | 04104 | 293 | 78 | 34 | 28 | 36 | 0 |
 
-Kontrolni seznam (očetov ali materin priimek negotov/manjka): **527 vpisov**. Pri preverbi ima prednost očetov priimek, ker nosi družinsko pripadnost otroka v poznejših virih.
+Kontrolni seznam (očetov ali materin priimek negotov/manjka): **523 vpisov**. Pri preverbi ima prednost očetov priimek, ker nosi družinsko pripadnost otroka v poznejših virih.
 
 ## Kontrolni seznam
 
@@ -92,10 +92,6 @@ Kontrolni seznam (očetov ali materin priimek negotov/manjka): **527 vpisov**. P
 | 01730 / b013 | 25. 6. 1830 | Catharina | 1 | [~] | Margaretha Jurajščič [~] | očetov priimek, materin priimek |
 | 01730 / b021 | 17. 2. 1832 | Mathias | 6 | Joseph Jakoščič | Katharina [~] | materin priimek |
 | 01730 / b029 | 9. 3. 1834 | Maria | 4 | — | Hellena [~] | očetov priimek, materin priimek |
-| 01730 / b037 | 17. 6. 1835 | Peter | 10 | Mathias Mrasing [~] | **Katharina Pesdirz** | očetov priimek |
-| 01730 / b037 | 17. 6. 1835 | Anna | 53 | Johann Peding [~] | Maria Brinc | očetov priimek |
-| 01730 / b037 | 3. 7. 1835 | Anna | 51 | Peter [~] | **Dorothea Pesdirz** | očetov priimek |
-| 01730 / b039 | 23. 9. 1835 | Johann | 60 | Joseph Kelko | Maria Jurajščič [~] | materin priimek |
 | 01730 / b041 | 23. 1. 1836 | Anna | 54 | **Georg Peddirz** [~] | Anna Lopary [~] | očetov priimek, materin priimek |
 | 01730 / b042 | 15. 3. 1836 | Margaretha | 20 | Mathias Kubleš [~] | Anna Malešič | očetov priimek |
 | 01730 / b043 | 29. 5. 1836 | Margaretha | 64 | Mathias Verbičar [~] | Anna Rožman | očetov priimek |

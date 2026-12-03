@@ -1624,3 +1624,8 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 
 - Preverjene slike 1834–1835 (konec dela 8); popravki v p268 in izpeljanih datotekah.
 - Popravki: b033 mati Catharina-e (h. 46) Catharina Jakoščič; oče Peter-a (h. 11) Mathias **Šunič** (prej »Stranič«); b034 oče Mathias-a (h. 64) Mathias Verbičar (prej »Virbičar«); mati Mathias-a (h. 19) Anna Jaklevič; b035 mati Mathias-a (h. 48) Anna Klebec (prej »Klebic«); starša Johanna (h. 54) Peter Krišan in Anna Ablašič potrjena; botra Georg-a (h. 22) Maria Pedirz.
+
+## Nadaljevanje 279: Preverba negotovih branj 01730, slike b037–b040 (P623)
+
+- Preverjene slike 1835–1836 (del 9); popravki v p268 in izpeljanih datotekah.
+- Popravki: b037 oče Peter-a (h. 10) Mathias Mrasing potrjen; oče Ana-e (h. 53) Johann **Pedirz** (prej »Peding«); oče Ana-e (h. 51) Peter Vrik; b039 mati Johanna (h. 60) Maria Jurajevčič; b040 boter Maria-e (h. 44) Mathias Straz (tako zapisano); botra Maria-e (h. 24) Georg Munič potrjen in Dorothea Krišan; boter Mathias-a (h. 3) Miko Krišan (prej »Kurkan«).

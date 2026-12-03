@@ -9,10 +9,10 @@ Izpeljano programsko iz imenskega prepisa `p268-griblje-krsti-1to1.md` (skripta 
 | Knjiga | Obdobje | Vpisov | Vpisov brez berljivega očetovega priimka | Različnih hišnih številk |
 |---|---|---:|---:|---:|
 | 01729 | 1797–1828 | 516 | 15 | 70 |
-| 01730 | 1829–1847 | 352 | 49 | 71 |
+| 01730 | 1829–1847 | 352 | 48 | 71 |
 | 01731 | 1848–1870 | 425 | 183 | 75 |
 | 04104 | 1871–1885 | 293 | 15 | 74 |
-| **Skupaj** | **1797–1885** | **1586** | **262** | — |
+| **Skupaj** | **1797–1885** | **1586** | **261** | — |
 
 ## Najpogostejši priimki očetov (v vseh knjigah, oblike ločeno)
 
@@ -25,7 +25,7 @@ Izpeljano programsko iz imenskega prepisa `p268-griblje-krsti-1to1.md` (skripta 
 | Filak | 56 |
 | Šimec | 54 |
 | Pezdirec | 52 |
-| Pedirz | 47 |
+| Pedirz | 48 |
 | Jakovčič | 28 |
 | Požek | 24 |
 | Šimic | 23 |
@@ -69,7 +69,7 @@ Izpeljano programsko iz imenskega prepisa `p268-griblje-krsti-1to1.md` (skripta 
 | Priimek (kot zapisan) | Vpisov |
 |---|---:|
 | Brinc | 31 |
-| Pedirz | 29 |
+| Pedirz | 30 |
 | Jakoščič | 19 |
 | Šimic | 19 |
 | Filak | 17 |
@@ -133,7 +133,7 @@ Izpeljano programsko iz imenskega prepisa `p268-griblje-krsti-1to1.md` (skripta 
 | Klobučar | 242 |
 | Pezdirec | 197 |
 | Brinc | 194 |
-| Pedirz | 183 |
+| Pedirz | 184 |
 | Filak | 180 |
 | Šimec | 170 |
 | Pezdirc | 130 |
@@ -161,7 +161,7 @@ Izpeljano programsko iz imenskega prepisa `p268-griblje-krsti-1to1.md` (skripta 
 | Oblika | 01729 | 01730 | 01731 | 04104 | Skupaj |
 |---|---:|---:|---:|---:|---:|
 | Pezdirec | 0 | 0 | 92 | 105 | 197 |
-| Pedirz | 0 | 118 | 65 | 0 | 183 |
+| Pedirz | 0 | 119 | 65 | 0 | 184 |
 | Pezdirc | 130 | 0 | 0 | 0 | 130 |
 | Pesdirz | 77 | 31 | 0 | 0 | 108 |
 | Pederz | 47 | 0 | 0 | 0 | 47 |
@@ -185,7 +185,7 @@ Izpeljano programsko iz imenskega prepisa `p268-griblje-krsti-1to1.md` (skripta 
 | Padrica | 0 | 0 | 1 | 0 | 1 |
 | Pedice | 0 | 0 | 1 | 0 | 1 |
 | Perdič | 0 | 0 | 0 | 1 | 1 |
-| **Skupaj** | **298** | **186** | **194** | **127** | **805** |
+| **Skupaj** | **298** | **187** | **194** | **127** | **806** |
 
 ## Opombe
 

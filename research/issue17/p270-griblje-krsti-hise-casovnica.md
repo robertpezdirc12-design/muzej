@@ -319,7 +319,7 @@ Skupaj 1586 vpisov; 81 različnih hišnih številk (1–88, ne vse so zasedene);
 | 7. 9. 1830 | Mathias | Mathias Jakoščič | Barbara Šimic | 01730 / b014 |
 | 11./12. 4. 1831 | Marcus | Michael Kurre | **Catharina Pidirz** | 01730 / b016 |
 | 19. 7. 1834 | Nicolaus | Mathias Mrasing | **Catharina Pidirz** | 01730 / b031 |
-| 17. 6. 1835 | Peter | Mathias Mrasing [~] | **Katharina Pesdirz** | 01730 / b037 |
+| 17. 6. 1835 | Peter | Mathias Mrasing | **Katharina Pesdirz** | 01730 / b037 |
 | 19. 10. 1837 | Martin | Mathias Mrasing | **Catharina Pedirz** | 01730 / b053 |
 | 5. 10. 1839 | Katharina | Mathias Mrasing | **Katharina Pedirz** | 01730 / b067 |
 | 19. 5. 1841 | Anna | Mathias Mrasing | Catharina Jakoščič [~] | 01730 / b081 |
@@ -1488,7 +1488,7 @@ Skupaj 1586 vpisov; 81 različnih hišnih številk (1–88, ne vse so zasedene);
 | 30. 7. 1828 | Mathias | Peter Urik | Dora Peddirz | 01729 / b205 |
 | 7. 12. 1828 | Maria | Joannes ... [~] | Johanna Šunič | 01729 / b207 |
 | 6. 8. 1831 | Michael | Peter Vrik | **Dorothea Pidirz** | 01730 / b017 |
-| 3. 7. 1835 | Anna | Peter [~] | **Dorothea Pesdirz** | 01730 / b037 |
+| 3. 7. 1835 | Anna | Peter Vrik | **Dorothea Pesdirz** | 01730 / b037 |
 | 17. 11. 1839 | Nicolaus | Peter Vuk | **Dorothea Pedirz** | 01730 / b069 |
 | 10. 10. 1840 | Katharina | Peter Krischan | Anna Šimic | 01730 / b075 |
 | 20. 7. 1845 | Andreas | **Andreas Pedirz** [~] | Maria Filak | 01730 / b112 |
@@ -1525,7 +1525,7 @@ Skupaj 1586 vpisov; 81 različnih hišnih številk (1–88, ne vse so zasedene);
 |---|---|---|---|---|
 | 12. 9. 1811 | Michael (mortuus) | Georgius Šimec | Margaretha Marentič | 01729 / b106 |
 | 14. 8. 1816 | Georgius | Joannes Pezdirc | Maria Požek | 01729 / b133 |
-| 17. 6. 1835 | Anna | Johann Peding [~] | Maria Brinc | 01730 / b037 |
+| 17. 6. 1835 | Anna | Johann Pedirz | Maria Brinc | 01730 / b037 |
 | 18. 2. 1841 | Maria | **Johann Pedirz** | Maria Brinc | 01730 / b078 |
 | 12. 1. 1844 | Mathias | **Johann Pedirz** | Maria Brinc | 01730 / b100 |
 | 15. 11. 1847 | Katharina | Johann [~] | Katharina [~] | 01730 / b140 |
@@ -1656,7 +1656,7 @@ Skupaj 1586 vpisov; 81 različnih hišnih številk (1–88, ne vse so zasedene);
 | 11. 8. 1828 | Catharina | Jure Šelko | Maria Jaklevič | 01729 / b206 |
 | 15. 6. 1830 | Johann Baptist | Johann Wittrich | Josepha Vetahnik | 01730 / b013 |
 | 2. 11. 1832 | Nicolaus | Joseph Šelko | Maria Jurajevčič | 01730 / b023 |
-| 23. 9. 1835 | Johann | Joseph Kelko | Maria Jurajščič [~] | 01730 / b039 |
+| 23. 9. 1835 | Johann | Joseph Kelko | Maria Jurajevčič | 01730 / b039 |
 | 22. 3. 1838 | Anna | Joseph Kelko | Maria Jurajščič | 01730 / b057 |
 | 23. 1. 1842 | Michael (nezakonski) | (oče ni vpisan) | Katharina Kralj [~] | 01730 / b087 |
 | 2. 5. 1844 | Maria (nezakonska) | (oče ni vpisan) | Katharina [~] | 01730 / b103 |
