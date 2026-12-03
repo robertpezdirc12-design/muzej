@@ -1545,3 +1545,8 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 - Preverjenih 8 slik (1819–1820; konec dela 28 in večina dela 29); popravki v p268 in izpeljanih datotekah.
 - Večji popravki: b150 Margaretha — hiša popravljena 13 → 15 (na sliki jasno 15); mati Joannes-a (h. 65) Dorothea Jurajevčič; oče Michaela (h. 10) potrjen Michael Kurre. b153: mati Georgius-a (h. 52) Anna Starešinič. b154: mati Georgius-a (h. 24) Barbara Steier potrjena. b155: oče Catharina-e (h. 54) Nicolaus Leparec (zapis »Loparz«, prej »Lopanz«). b156: mati Georgius-a (h. 7) Barbara Jarnevič.
 - Negotovo ostaja: botra Franciscus-a Magdalena … (b151).
+
+## Nadaljevanje 265: Preverba negotovih branj 01729, slike b157–b168 (P609)
+
+- Preverjene slike 1820–1822 (konec dela 29 in del 30); popravki v p268 in izpeljanih datotekah.
+- Popravki: b159 mati Ana-e (h. 43) Anna Jurajevčič; b163 botra Ana-e (h. 64) Barbara Hufič potrjena; b165 mati Matheus-a (h. 66) Dorothea Jurajevčič; b168 oče Marcus-a (h. 44) Nicolaus Hušič potrjen (zapis »Hufsitsch«).

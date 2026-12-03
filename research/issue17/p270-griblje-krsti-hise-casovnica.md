@@ -1281,7 +1281,7 @@ Skupaj 1586 vpisov; 81 različnih hišnih številk (1–88, ne vse so zasedene);
 | 28. 11. 1805 | Catharina | Marcus Dehlich | Margaritha Zainer | 01729 / b067 |
 | 3. 11. 1807 | Catharina | Matheus Jaklitsch | Catharina Malešič | 01729 / b076 |
 | 6. 7. 1820 | Nicolaus | Georgius Klobučar | Catharina Urik | 01729 / b157 |
-| 31. 10. 1820 | Anna | Nicolaus Brula | Anna ... [~] | 01729 / b159 |
+| 31. 10. 1820 | Anna | Nicolaus Brula | Anna Jurajevčič | 01729 / b159 |
 | 26. 7. 1840 | Anna | Nicolaus Bula [~] | Katharina Milch | 01730 / b073 |
 | 16. 7. 1842 | Georg | Nicolaus Bula | Katharina Milch | 01730 / b090 |
 | 12. 1. 1845 | Maria | Nicolaus Bula | Catharina Milch | 01730 / b108 |
@@ -1307,7 +1307,7 @@ Skupaj 1586 vpisov; 81 različnih hišnih številk (1–88, ne vse so zasedene);
 | 9. 2. 1811 | Georgius | Matheus Filak | Anna Jakovčič | 01729 / b102 |
 | 15. 1. 1813 | Mathias | Georgius Šimec | Maria Marentič | 01729 / b115 |
 | 19. 7. 1813 | Nicolaus | Matheus Filak | Anna Jakovčič | 01729 / b118 |
-| 9. 4. 1822 | Marcus | Nicolaus Hušič [~] | Barbara Petech | 01729 / b168 |
+| 9. 4. 1822 | Marcus | Nicolaus Hušič | Barbara Petech | 01729 / b168 |
 | 18. 10. 1825 | Joannes | Mihael Hufič | Barbara Pelch [~] | 01729 / b188 |
 | 22. 5. 1833 | Anna | Mathias Strucelj | Bara Petek [~] | 01730 / b026 |
 | 21. 12. 1835 | Maria | **Georg Pesdirz** | Katharina Starošinič | 01730 / b040 |
@@ -1775,7 +1775,7 @@ Skupaj 1586 vpisov; 81 različnih hišnih številk (1–88, ne vse so zasedene);
 |---|---|---|---|---|
 | 10. 7. 1818 | Anna | Georgius Križan | Maria Jaklič | 01729 / b144 |
 | 25. 4. 1821 | Catharina | Georgius Križan | Margaretha Jaklič | 01729 / b162 |
-| 27. 8. 1821 | Matheus | Marcus Brinc | Dorothea ... [~] | 01729 / b165 |
+| 27. 8. 1821 | Matheus | Marcus Brinc | Dorothea Jurajevčič | 01729 / b165 |
 | 18. 8. 1823 | Marcus | Georgius Križan | Maria Jaklič | 01729 / b175 |
 | 25. 8. 1826 | Miko | Jure Križan | Margaretha Jaklič | 01729 / b194 |
 | 9./10. 12. 1834 | Maria | Johann Krišan | Anna Krišan | 01730 / b033 |

@@ -2619,7 +2619,7 @@ Opomba: branje zdaj razmeroma jasno; oblika priimka večinoma »Pefsdirz/Pesdirz
 | b157 | 6. 7. 1820 | Nicolaus | Griblje 43 | Georgius Klobučar | Catharina Urik | Petrus Urik, Barbara Kušič |
 | b158 | 17. 9. 1820 | Michael | Griblje 8 | Mathias Jakovčič | Dorothea Dragoš | Marcus Dragoš, Anna Dragoš |
 | b159 | 25. 10. 1820 | Catharina | Griblje 25 | Nicolaus Brinc | Maria Klebec | Matheus Pesdirz, Barbara Pesdirz |
-| b159 | 31. 10. 1820 | Anna | Griblje 43 | Nicolaus Brula | Anna ... [~] | Nicolaus Šimec, Maria Pesdirz |
+| b159 | 31. 10. 1820 | Anna | Griblje 43 | Nicolaus Brula | Anna Jurajevčič | Nicolaus Šimec, Maria Pesdirz |
 | b160 | 16. 11. 1820 | Georgius | Griblje 4 | Martin Novak | Anna Stubler | Matheus Stubler, Maria Stubler |
 | b160 | 18. 11. 1820 | Barbara | Griblje 71 | Nicolaus Strauss | Anna Brinc | Petrus Urik, Barbara Kušič |
 | b160 | 1. 12. 1820 | Georgius | Griblje 60 | Josephus Šelko | Anna Šimec | Marcus Pesdirz, Dora Pesdirz |
@@ -2636,15 +2636,15 @@ Opomba: slika b161 brez gribljskih vpisov.
 | b162 | 25. 3. 1821 | Marcus | Griblje 39 | Marcus Šimec | Anna Filak | Joannes Pesdirz, Barbara Pesdirz |
 | b162 | 26. 3. 1821 | Anna | Griblje 35 | Petrus Filak | Maria Šimec | Nicolaus Kušič, Dorothea Urik |
 | b162 | 25. 4. 1821 | Catharina | Griblje 66 | Georgius Križan | Margaretha Jaklič | Marcus Klobučar, Anna Stipanič |
-| b163 | 6. 5. 1821 | Anna | Griblje 64 | Matheus Verbič | Anna Šimec | Josephus Šelko, Barbara Hufič [~] |
+| b163 | 6. 5. 1821 | Anna | Griblje 64 | Matheus Verbič | Anna Šimec | Josephus Šelko, Barbara Hufič |
 | b163 | 22. 5. 1821 | Petrus | Griblje 36 | Matheus Križan | Dorothea Urik | Petrus Urik, Catharina Klobučar |
 | b163 | 25. 5. 1821 | Joannes Bapt. | Griblje 62 | Nicolaus Križan | Catharina Malešič | Nicolaus Brinc, Dora Urik |
 | b164 | 8. 7. 1821 | Joannes | Griblje 21 | Nicolaus Pošeg | Catharina Šimec | Stanislaus Millek, Maria Vurič |
-| b165 | 27. 8. 1821 | Matheus | Griblje 66 | Marcus Brinc | Dorothea ... [~] | Michael Pošeg, Catharina Pošeg |
+| b165 | 27. 8. 1821 | Matheus | Griblje 66 | Marcus Brinc | Dorothea Jurajevčič | Michael Pošeg, Catharina Pošeg |
 | b165 | 15. 9. 1821 | Matheus | Griblje 50 | Mathaeus Pesdirz | Maria Jaklevič | Joannes Pesdirz, Anna Pesdirz |
 | b166 | 9. 10. 1821 | Catharina | Griblje 38 | Georgius Šimec | Margaretha Marenčič | Michael Šimec, Maria Klobučar |
 | b167 | 24. 11. 1821 | Joannes Evang. | Griblje 17 | Stanislaus Kral | Catharina Lukinič | Nicolaus Šimec, Dora Jakovčič |
-| b168 | 9. 4. 1822 | Marcus | Griblje 44 | Nicolaus Hušič [~] | Barbara Petech | Marcus Pesdirz, Dorothea Pesdirz |
+| b168 | 9. 4. 1822 | Marcus | Griblje 44 | Nicolaus Hušič | Barbara Petech | Marcus Pesdirz, Dorothea Pesdirz |
 | b168 | 15. 4. 1822 | Georgius | Griblje 23 | Mathaeus Brinc | Maria Veselič | Marcus Šimec, Maria Russ |
 | b168 | 17. 5. 1822 | Peter | Griblje 49 | Michael Šimec | Dorothea Lukinič | Joannes Pesdirz, Dorothea Pesdirz |
 

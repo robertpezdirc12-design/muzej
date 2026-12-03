@@ -6,12 +6,12 @@ Pregled je izpeljan iz registra `p269-griblje-krsti-register.csv` (prepis p268, 
 
 | Knjiga | Vpisov | Vpisov z vsaj enim [~] | [~] pri očetu | [~] pri materi | [~] pri botrih | [~] pri otroku/datumu |
 |---|---:|---:|---:|---:|---:|---:|
-| 01729 | 516 | 147 | 37 | 57 | 97 | 8 |
+| 01729 | 516 | 143 | 36 | 55 | 96 | 8 |
 | 01730 | 352 | 219 | 92 | 110 | 156 | 5 |
 | 01731 | 425 | 336 | 189 | 207 | 256 | 3 |
 | 04104 | 293 | 78 | 34 | 28 | 36 | 0 |
 
-Kontrolni seznam (očetov ali materin priimek negotov/manjka): **600 vpisov**. Pri preverbi ima prednost očetov priimek, ker nosi družinsko pripadnost otroka v poznejših virih.
+Kontrolni seznam (očetov ali materin priimek negotov/manjka): **597 vpisov**. Pri preverbi ima prednost očetov priimek, ker nosi družinsko pripadnost otroka v poznejših virih.
 
 ## Kontrolni seznam
 
@@ -82,9 +82,6 @@ Kontrolni seznam (očetov ali materin priimek negotov/manjka): **600 vpisov**. P
 | 01729 / b137 | 20. 1. 1817 | Mathias | 10 | Michael Kur... [~] | Barbara Jankovitsch | očetov priimek |
 | 01729 / b137 | 17. 3. 1817 | Georgius | 49 | Michael Šimec | Dorothea Kopez [~] | materin priimek |
 | 01729 / b137 | 22. 3. 1817 | Anna | 19 | Stanislaus Kral | Catharina Luksnitsch [~] | materin priimek |
-| 01729 / b159 | 31. 10. 1820 | Anna | 43 | Nicolaus Brula | Anna ... [~] | materin priimek |
-| 01729 / b165 | 27. 8. 1821 | Matheus | 66 | Marcus Brinc | Dorothea ... [~] | materin priimek |
-| 01729 / b168 | 9. 4. 1822 | Marcus | 44 | Nicolaus Hušič [~] | Barbara Petech | očetov priimek |
 | 01729 / b170 | 3. 7. 1822 | Hellena | 70 | Franz Pichler [~] | Hellena Jankiel | očetov priimek |
 | 01729 / b171 | 17. 9. 1822 | Maria | 32 | Georgius Ureith [~] | Anna Jakovčič | očetov priimek |
 | 01729 / b171 | 14. 10. 1822 | Maria | 60 | Josephus Šelko | Maria ... [~] | materin priimek |
