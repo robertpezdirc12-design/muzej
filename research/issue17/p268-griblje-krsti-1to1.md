@@ -942,3 +942,18 @@ Slika b001 je platnica, b002 naslovni list (»Podzemelj R 1848–1870«). Nova k
 | b090 | 15. 4. 1860 | Georg | Griblje 71 | Johann Štraus | Anna [~] | Mathias [~], Maria [~] |
 
 **Opažanja dela 22 (01731):** 7 vpisov; v tej knjigi skupaj 253, v obeh knjigah 605. Mati Maria Perdirec h. 67 (oče Anton Peček).
+
+## Knjiga 01731, del 23: slike b091–b094 (maj 1860 – oktober 1860)
+
+| Slika | Datum | Otrok | Hiša | Oče | Mati | Botra / boter |
+|---|---|---|---|---|---|---|
+| b091 | 28. 6. 1860 | Anna | Griblje 9 | Johann Jakoščič | Maria Krizan | Johann Dragos, Katarina Žunič |
+| b092 | 3. 8. 1860 | Nicolaus | Griblje 37 | Michael [~] | Maria Stabler | Josip [~], **Maria Pedirec** |
+| b093 | 19. 8. 1860 | Catharina | Griblje 51 | Anton [~] | Maria Filak | Mathias [~], Anna Krizan |
+| b093 | 11. 9. 1860 | Anna | Griblje 14 | **Michael Perdirec** | Anna Brinc | Mathias Peček, Maria Jakoščič |
+| b094 | 22. 9. 1860 | Anna | Griblje 47 | Johann Klobučar | Maria Jakoščič | Johann [~], Agnes [~] |
+| b094 | 25. 9. 1860 | Catharina | Griblje 19 | Johann [~] | Katharina [~] | Nikolaus Muc, Anna Kralj |
+| b094 | 28. 9. 1860 | Peter | Griblje 24 | Johann Brinc | Barbara Gabrijan | Mathias [~], Maria [~] |
+| b094 | 18. 10. 1860 | Georg | Griblje 60 | Georg [~] | Katharina Krizan | Johann Filak, **Margaretha Pedirec** |
+
+**Opažanja dela 23 (01731):** 8 vpisov; v tej knjigi skupaj 261, v obeh knjigah 613. Oče Michael Perdirec h. 14.
