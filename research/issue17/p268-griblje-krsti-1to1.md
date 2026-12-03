@@ -1975,7 +1975,7 @@ Opomba: b001 je platnica, b002 naslovnica (»Krstna knjiga 1797–1828, Podzemel
 
 | Slika | Datum | Otrok | Hiša | Oče | Mati | Botra / boter |
 |---|---|---|---|---|---|---|
-| b003 | januar 1797 [~] | Georgius | Griblje 31 [~] | Stanislaus Piderz [~] | Barbara Josegg [~] | Michael Cosez [~], Maria Poderz [~] |
+| b003 | januar 1797 [~] | Georgius | Griblje 31 [~] | Stanislaus Pederz | Barbara Posegg | Michael Posegg, Maria Pederz |
 | b003 | 14. 2. 1797 | Ana | Griblje 21 | Georgius Lepartz [~] | Catharina Vupar [~] | Joannes Poderz [~], Anna Poderz [~] |
 | b003 | 26. 2. 1797 | Georgius | Griblje 24 | Matthias Jurdič [~] | Margaretha Simič [~] | Georgius Paderz [~], Dorothea Paderz [~] |
 | b004 | 28. 1. 1797 | Anna | Griblje 1 | Nicolaus Punčič [~] | Dorothea Horvath | Michael Jankovič [~], Anna Jankovič [~] |

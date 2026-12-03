@@ -1,6 +1,6 @@
 # Griblje — krsti 1797–1885: register in kazalo priimkov (P588)
 
-Izpeljano programsko iz imenskega prepisa `p268-griblje-krsti-1to1.md`. Strojno berljiv register vseh vpisov je v `p269-griblje-krsti-register.csv` (en vpis = ena vrstica: knjiga, slika, datum, otrok, hiša, oče, mati, botri — tako, kot so zapisani v prepisu).
+Izpeljano programsko iz imenskega prepisa `p268-griblje-krsti-1to1.md` (skripta `p270_build_derived.py`). Strojno berljiv register vseh vpisov je v `p269-griblje-krsti-register.csv` (en vpis = ena vrstica: knjiga, slika, datum, otrok, hiša, oče, mati, botri — tako, kot so zapisani v prepisu).
 
 **Metodologija:** priimki so šteti **tako, kot so zapisani** — različne oblike (npr. Šimec/Šimic, Krišan/Križan, Pedirz/Pesdirz/Pezdirc/Pezdirec) **niso združene** in iz štetja ne sledi noben sklep o istovetnosti oseb ali družin. Priimki otrok v viru niso zapisani; kazalo zato šteje samo izrecno imenovane osebe (očete, matere, botre). Negotova branja so v prepisu označena z [~], v registru pa so ohranjena.
 
@@ -59,7 +59,7 @@ Izpeljano programsko iz imenskega prepisa `p268-griblje-krsti-1to1.md`. Strojno 
 | Požek | 11 |
 | Strauss | 11 |
 | Pesdirz | 9 |
-| Pederz | 7 |
+| Pederz | 8 |
 | Malešič | 7 |
 | Pošeg | 7 |
 | Šunič | 6 |
@@ -165,16 +165,15 @@ Izpeljano programsko iz imenskega prepisa `p268-griblje-krsti-1to1.md`. Strojno 
 | Pezdirc | 160 | 0 | 0 | 0 | 160 |
 | Pesdirz | 77 | 29 | 0 | 0 | 106 |
 | Perdirec | 0 | 0 | 24 | 20 | 44 |
-| Pederz | 36 | 0 | 0 | 0 | 36 |
+| Pederz | 38 | 0 | 0 | 0 | 38 |
 | Pidirz | 0 | 33 | 0 | 0 | 33 |
 | Peddirz | 14 | 3 | 0 | 0 | 17 |
-| Poderz | 12 | 0 | 0 | 0 | 12 |
+| Poderz | 11 | 0 | 0 | 0 | 11 |
 | Pesderz | 11 | 0 | 0 | 0 | 11 |
 | Padirec | 0 | 0 | 7 | 1 | 8 |
 | Paderz | 2 | 0 | 0 | 0 | 2 |
 | Padirz | 0 | 0 | 2 | 0 | 2 |
 | Pedirec | 0 | 0 | 2 | 0 | 2 |
-| Piderz | 1 | 0 | 0 | 0 | 1 |
 | Pezderka | 1 | 0 | 0 | 0 | 1 |
 | Pasdirz | 0 | 1 | 0 | 0 | 1 |
 | Pedirc | 0 | 1 | 0 | 0 | 1 |

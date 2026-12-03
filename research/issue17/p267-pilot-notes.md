@@ -1422,3 +1422,10 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 
 - Iz p268 programsko izpeljan register `p269-griblje-krsti-register.csv` (1586 vrstic; po knjigah 516/352/425/293 — ujema se s prepisom).
 - Kazalo `p269-griblje-krsti-kazalo.md`: priimki očetov in omembe oseb po knjigah, oblike zapisane ločeno (brez združevanja); Pezdir*-oblike skupaj 816 omemb (največ Pezdirec 197, Pedirz 178, Pezdirc 160, Pesdirz 106, Perdirec 44, Pederz 36, Pidirz 33).
+
+## Nadaljevanje 245: Časovnica hiš krstov, pregled negotovih branj, prva preverba (P589)
+
+- `p270-griblje-krsti-hise-casovnica.md`: 1586 krstov po 81 hišnih številkah (1797–1885) + 11 brez hiše.
+- `p270-griblje-krsti-negotova-branja.md`: obseg [~] po knjigah (vpisi z vsaj enim [~]: 01729 331, 01730 219, 01731 336, 04104 78) in kontrolni seznam 757 vpisov.
+- Vse izpeljane datoteke zdaj gradi ena skripta `p270_build_derived.py` (register CSV, kazalo, časovnica, negotova branja).
+- Preverba na izrezu b003 (01729): branje popravljeno v Pederz/Posegg (prej Piderz/Josegg/Cosez/Poderz [~]) in popravljeno tudi v p268.
