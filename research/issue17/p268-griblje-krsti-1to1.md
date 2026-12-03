@@ -1608,3 +1608,16 @@ Opomba: na b098 ni gribljskih vpisov.
 | b100 | 19./20. 8. 1878 | Petrus | Griblje 53 | Johann Pezdirec | Anna, roj. Terdič | Anton Brodarič, Anna Dragoš |
 
 **Opažanja dela 24 (04104):** 9 vpisov; v tej knjigi skupaj 138, v vseh knjigah 915.
+
+## Knjiga 04104, del 25: slike b101–b104 (september–december 1878)
+
+Opomba: na b103 ni gribljskih vpisov.
+
+| Slika | Datum | Otrok | Hiša | Oče | Mati | Botra / boter |
+|---|---|---|---|---|---|---|
+| b101 | 28./29. 9. 1878 | Michael | Griblje 77 | Johann Duktar [~] | Katharina, roj. Križan | Anton Kure, Margaretha Duktar |
+| b102 | 2./3. 10. 1878 | Johann | Griblje 6 | — (oče ni vpisan) | Maria Jakoščič | Mathias Urh, Katharina Pezdirec |
+| b102 | 23. 10. 1878 | Johann | Griblje 38 | Georg Šimec | Anna, roj. Križan | Jakob Tokar [~], Anna Dragoš |
+| b104 | 2. 12. 1878 | Barbara | Griblje 67 | Mathias Jakoščič | Maria Pezdirec | Georg Pezdirec, Katharina Novak |
+
+**Opažanja dela 25 (04104):** 4 vpisi; v tej knjigi skupaj 142, v vseh knjigah 919.
