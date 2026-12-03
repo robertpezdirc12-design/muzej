@@ -1340,3 +1340,7 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 ## Nadaljevanje 224: Krsti 01729 del 16 (b061–b064) — P568
 
 - 10 vpisov (jan–sep 1805). Knjiga 01729: 149, skupaj **1219**.
+
+## Nadaljevanje 225: Krsti 01729 del 17 (b065–b068) — P569
+
+- 12 vpisov (nov 1805–jan 1806). Knjiga 01729: 161, skupaj **1231**.

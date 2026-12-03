@@ -2261,3 +2261,24 @@ Opomba: branje je pogosto negotovo [~].
 | b064 | 7. 9. 1805 | Catharina | Griblje 3 | Matheus Križan | Maria Dragoš | Joannes Felak, Anna Šimec |
 
 **Opažanja dela 16 (01729):** 10 vpisov; v tej knjigi skupaj 149, v vseh knjigah 1219.
+
+## Knjiga 01729, del 17: slike b065–b068 (november 1805–januar 1806)
+
+Opomba: branje je pogosto negotovo [~]; vrstni red datumov v knjigi ni povsem kronološki.
+
+| Slika | Datum | Otrok | Hiša | Oče | Mati | Botra / boter |
+|---|---|---|---|---|---|---|
+| b065 | 14. 11. 1805 | Nicolaus | Griblje 17 | Michael Požek [~] | Margaritha G... [~] | Joannes Mil... [~], Anna Šimec |
+| b065 | 4. 12. 1805 | Marcus | Griblje 1 | Joannes Vov... [~] | Margaritha Klepec | Joannes Felak, Barbara ... [~] |
+| b065 | 8. 12. 1805 | Nicolaus | Griblje 9 | Nicolaus Jakovčič | Anna Brinc | Nicolaus Felak, Catharina Šimec |
+| b066 | 25. 11. 1805 | Anna | Griblje 42 | Joannes Brula | Margaritha Pehe... [~] | Joannes Pederz [~], Dorothea Smoz [~] |
+| b066 | 26. 11. 1805 | Mathias | Griblje 30 | Nicolaus Križan | Dorothea Felak | Nicolaus Brinc, Anna Pezdirc |
+| b067 | 12. 12. 1805 | Nicolaus | Griblje 15 | ... Millek [~] | Maria Jakovčič | Michael Jakovčič, Maria Požek |
+| b067 | 22. 2. 1806 [~] | Mathias | Griblje 31 | Matthias Pezdirc | Dorothea Dragoš | Matheus Dragoš, Margaritha Pezdirc |
+| b067 | 28. 2. 1806 [~] | Catharina | Griblje 23 | Marcus Pehlić | Margaritha Zain... [~] | Stanislaus Krischan, Margaritha Križan |
+| b067 | 30. [~] | Nicolaus | Griblje 7 | Georgius Pezdirc | Anna Križan | Joannes Pezdirc, Anna Šimec |
+| b068 | 23. 12. 1805 | Joannes | Griblje 35 | Martin Hosar [~] | Barbara Peris [~] | Mathias ... [~], Elisabeth ... [~] |
+| b068 | 23. 12. 1805 | Georgius | Griblje 46 | Georgius Klobučar | Catharina Jal... [~] | Joannes Pezdirc, Margaritha Rus... [~] |
+| b068 | 26. 1. 1806 | Anna | Griblje 5 | Mathaeus Jakovčič | Dorothea Bukov... [~] | Michael Jakovčič, Anna Filak |
+
+**Opažanja dela 17 (01729):** 12 vpisov; v tej knjigi skupaj 161, v vseh knjigah 1231.
