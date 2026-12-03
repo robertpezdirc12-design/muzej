@@ -737,3 +737,9 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 ## Nadaljevanje 79: Gradac (vas) 1:1 DOKONCANO + zdruzitev PR #67 (5. 12. 2026) — P422
 
 - Prebrani trakovi s101–s142 → del 5 (1865–1873) + skupni povzetek. **Serija Gradac (vas) 1:1 je zakljucena** (5 delov, dokument p267-gradac-1to1.md; 1829–1873). Razresen Georg Pezdirc (Gradac 4, 1871). Naslednja moznost: 1:1 za manjse kraje (Otok, Dobravice, Primostek ...) ali primerjava z rojstnimi/mrliskimi knjigami.
+
+## Nadaljevanje 80: SAMO GRIBLJE (muzej Gribelj) — register + dopolnitev A (5. 12. 2026) — P423
+
+- **Uporabnikova usmeritev: odslej samo Griblje** (muzej Gribelj); druge krajevne serije zakljucene in zdruzene.
+- Iz prepisa izpeljan `p267-griblje-register.md` + `.csv` (107 vpisov, kazalo po 67 hisnih stevilkah, statistika; 62 % porok znotraj Gribelj).
+- Register je pokazal vrzel 1840–1856 (del 3 je bil izbor). Generiranih 35 trakov `gr2/` za s26–s61 (125 kandidatnih vrstic, v viru »Grüble«). Prebrani s26–s35 → **dopolnitev A (1840–1844, 26 vpisov)** v gribljski dokument; Peddirz se nadaljuje (h. 52 nevesta 1841, h. 42, h. 52 zenin, h. 50). Nadaljevanje: dopolnitvi B (1845–1850, s36–s49) in C (1851–1856, s50–s61), nato register regenerirati.

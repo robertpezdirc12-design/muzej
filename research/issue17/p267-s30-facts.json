@@ -1,40 +1,85 @@
 {
-  "faza": "P267-nadaljevanje-6",
-  "opseg": "s30 — šesti prirastek po pilotu (za s25–s29: p267-s2[5-9]-facts.json)",
-  "metoda": "AGENT-VIZIJA (Read-tool: s30.jpg celotni sken + L_r2..L_r7 1:1; brez VLM klicev)",
-  "datum": "2026-12-02",
-  "vir": "Matricula Online 01738, Podzemelj, Poročna knjiga 1828–1873; sken s30 (levo = Brautigham/Braut, desno = Eltern/Beystände)",
-  "leto": "★ MEJNI SKEN: konec 1841 (margini 22–24, junij 1841) + začetek 1842 (margini 1–4)",
-  "folio": "margini beremo 55/56 [~] — X-OPEN-folio nadaljuje",
-  "vrstice": "margini 22–24 (1841) + 1–4 (1842) → 7 vrstic; skupaj 60/120 = POLovice serije",
-
-  "VPISI_s30": [
-    { "st": 22, "datum": "14. junij 1841", "kraja": "Gradac 22 × Klošter [~] 37", "zenin": "Josiph Lomig? [vgl. Gmeinung, von Pod? b.h., Copagnie] (21 let)", "nevesta": "Agnes Selony [vgl. Gmeinung, iz Gribelj?] (40 let)", "opomba": "★ GRADAC 22 (ženin) — Gradac kot naslov podpira s25-X-OPEN »Gradac?/Grible?« (Gradac = poštno naselje Gribelj, 8332); ★ KLOŠTER 37 (nevesta) — Klošter = podružnična cerkev Žalostne Matere božje (A7: podružnice župnije Podzemelj)" },
-    { "st": 23, "datum": "21. junij 1841", "kraja": "Gruble 48 × Gruble 42", "zenin": "Johann Klebuchar iz Gribelj? (29 let)", "nevesta": "Maria Dobsny? iz Gribelj Le plum? (23 let)", "opomba": "★ Klebuchar? tretjič (s25 št. 5, s27 št. 1, s30); Dobsny? znova (s26 št. 13); Gruble 48 in 42 novi (s26 je imel Krajing 42, ne Gruble 42)" },
-    { "st": 24, "datum": "29. junij 1841", "kraja": "Gruble 52 × Gruble 21", "zenin": "Johann [Simon?] Dobing? iz Gribelj (25 let)", "nevesta": "Anna Bebek? [~] iz Gribelj Le plum? (23 let)", "opomba": "★ Gruble 52 drugič (s27 št. 4: Anna Pezdirc? h52; tu ženin h52); ★ Gruble 21 = hiša iz pilota (s24: Strunig?/Poschen h1×h21) — kontinuiteta čez 2 leti" },
-    { "st": "1842/1", "datum": "[~] 7. november [1841/1842?]", "kraja": "[~] Jacl?/Jazbin? 16 × Gradac? [~] 16", "zenin": "Martin Mi. meligh? [iz Gribelj?] (31 let)", "nevesta": "Katharina Mikheligh? [iz Gribelj?] (30 let)", "opomba": "datum/leto [~] (mejni sken); Mikheligh? = pilotska rodbina (s23/s24?)" },
-    { "st": "1842/2", "datum": "[~] 26. oktober [1841/1842?]", "kraja": "Obrn? [~] 6 × Semel [~] 14", "zenin": "Martin Rosmann? [~] iz Gribelj? (21 let)", "nevesta": "Maria Darkpez? [~] iz Gribelj? Le plum? (18 let)", "opomba": "Obrn? = naselje iz s28 št. 8 (»Obran=/Lograj?«)? [~]; Semel 14 nova" },
-    { "st": "1842/3", "datum": "[~] 3ten/31ten? februar 1842 [~]", "kraja": "[~] 26 × [~] 15", "zenin": "Mathias Vegin? [~] iz Gribelj? Dsja? (19 let)", "nevesta": "Maria Krz? [~] iz Gribelj? Le plum? (24 let)", "opomba": "datum NEMOGOČ iz celotnega skena (»31ten Februar« ne obstaja) — X-OPEN; naselji [~] (Draigh?/Dobrau?/Semel?); Krz? znova (s29)" },
-    { "st": "1842/4", "datum": "[~] 31. januar 1842 [~]", "kraja": "Sem? [~] 7 × Sem? [~] 11", "zenin": "Georg Zafajzigh? [~] iz Gribelj? Dsja? (22 let)", "nevesta": "Anna Murgigh? [~] iz Gribelj? Le plum? (19 let)", "opomba": "★ vrstni red bloka 1842 zmedi (7. 11. → 26. 10. → 2./31. 2. → 31. 1.) — verjetno vpis po datumu objave/registracije, ne poroke; X-OPEN" }
-  ],
-
-  "GRIBLJE_NOVO_s30": [
-    "hišne št. s30 (berljivo): 22 (Gradac), 37 (Klošter), 48 (Gruble), 42 (Gruble), 52 (Gruble), 21 (Gruble), 16? (Jacl?), 10? (Gradac?), 6 (Obrn?), 14 (Semel), 26?, 15?, 7? (Sem?), 11? (Sem?)",
-    "★ Gradac 22 + Klošter 37 (št. 22) — naselja iz širše župske skupnosti v istem vpisu",
-    "★ Gruble 52 (ženin) drugič + Gruble 21 (nevesta) iz pilota — kontinuiteta hiš čez leta",
-    "★ Klebuchar? tretjič; Dobsny? drugič; Krz? drugič; Mikheligh? znova",
-    "Semel/Sem? s hišnimi številkami: 14 (št. 1842/2), 7+11 (št. 1842/4) — Semel vse bolj deluje kot naselje z registrom (delež Gribelj? X-OPEN)",
-    "nove rodbine: Lomig?, Selony (pilotska? s23/st. 12 Anna Selony!), Dobing?, Bebek?, Rosmann?, Darkpez?, Vegin?, Zafajzigh?, Murgigh?"
-  ],
-
-  "X_OPEN_s30": [
-    "blok 1842: vrstni red datumov zmedi (7. 11. → 26. 10. → 2./31. 2. → 31. 1.) — vpis po registraciji?; »31ten Februar« nemogoč → 3ten/31ten Januaria? [~]",
-    "števila marginov se med leti ponastavijo (22–24 = 1841, 1–4 = 1842) — potrdi letno številčenje",
-    "naselja [~]: Jacl?/Jazbin?, Obrn? (s28 Obran=?), Semel vs Sem?, Gradac? (št. 1842/1 nevesta)",
-    "Agnes Selony (št. 22, 40 let) = Anna Selony [~]Strbl?/Strzl? iz s25 (št. 12, 12. 2. 1840)? — isto ime po 1,5 letih; možno mati/hči/pisarska napačina? X-OPEN",
-    "folio-premik: 55/56? — nadaljuje"
-  ],
-
-  "SHTETEVJE": "7 vrstic (konec 1841 + začetek 1842); skupaj s pilotom, s25–s29: 60/120 = POLICA serije P267",
-  "SKLEP": "recept potrjen šestič; desna stran nepotrebna. Nadaljevanje: s31–s37."
+ "faza": "P267-nadaljevanje-6",
+ "opseg": "s30 — šesti prirastek po pilotu (za s25–s29: p267-s2[5-9]-facts.json)",
+ "metoda": "AGENT-VIZIJA (Read-tool: s30.jpg celotni sken + L_r2..L_r7 1:1; brez VLM klicev)",
+ "datum": "2026-12-02",
+ "vir": "Matricula Online 01738, Podzemelj, Poročna knjiga 1828–1873; sken s30 (levo = Brautigham/Braut, desno = Eltern/Beystände)",
+ "leto": "★ MEJNI SKEN: konec 1841 (margini 22–24, junij 1841) + začetek 1842 (margini 1–4)",
+ "folio": "margini beremo 55/56 [~] — X-OPEN-folio nadaljuje",
+ "vrstice": "margini 22–24 (1841) + 1–4 (1842) → 7 vrstic; skupaj 60/120 = POLovice serije",
+ "VPISI_s30": [
+  {
+   "st": 22,
+   "datum": "14. junij 1841",
+   "kraja": "Gradac 22 × Klošter [~] 37",
+   "zenin": "Josiph Lomig? [vgl. Gmeinung, von Pod? b.h., Copagnie] (21 let)",
+   "nevesta": "Agnes Selony [vgl. Gmeinung, iz Gribelj?] (40 let)",
+   "opomba": "★ GRADAC 22 (ženin) — Gradac kot naslov podpira s25-X-OPEN »Gradac?/Grible?« (Gradac = poštno naselje Gribelj, 8332); ★ KLOŠTER 37 (nevesta) — Klošter = podružnična cerkev Žalostne Matere božje (A7: podružnice župnije Podzemelj)"
+  },
+  {
+   "st": 23,
+   "datum": "21. junij 1841",
+   "kraja": "Gruble 48 × Gruble 42",
+   "zenin": "Johann Klobucar, 29 let, vdovec (1:1)",
+   "nevesta": "Maria Peddirz (Gruble 42), 23 let (1:1)",
+   "opomba": "★ Klebuchar? tretjič (s25 št. 5, s27 št. 1, s30); Dobsny? znova (s26 št. 13); Gruble 48 in 42 novi (s26 je imel Krajing 42, ne Gruble 42) | 1:1 P423 Griblje-dopolnitev"
+  },
+  {
+   "st": 24,
+   "datum": "29. junij 1841",
+   "kraja": "Gruble 52 × Gruble 21",
+   "zenin": "Johann Peddirz, 23 let, vdovec (1:1)",
+   "nevesta": "Anna Posek (Gruble 21), 23 let (1:1)",
+   "opomba": "★ Gruble 52 drugič (s27 št. 4: Anna Pezdirc? h52; tu ženin h52); ★ Gruble 21 = hiša iz pilota (s24: Strunig?/Poschen h1×h21) — kontinuiteta čez 2 leti | 1:1 P423 Griblje-dopolnitev"
+  },
+  {
+   "st": "1842/1",
+   "datum": "[~] 7. november [1841/1842?]",
+   "kraja": "[~] Jacl?/Jazbin? 16 × Gradac? [~] 16",
+   "zenin": "Martin Mi. meligh? [iz Gribelj?] (31 let)",
+   "nevesta": "Katharina Mikheligh? [iz Gribelj?] (30 let)",
+   "opomba": "datum/leto [~] (mejni sken); Mikheligh? = pilotska rodbina (s23/s24?)"
+  },
+  {
+   "st": "1842/2",
+   "datum": "[~] 26. oktober [1841/1842?]",
+   "kraja": "Obrn? [~] 6 × Semel [~] 14",
+   "zenin": "Martin Rosmann? [~] iz Gribelj? (21 let)",
+   "nevesta": "Maria Darkpez? [~] iz Gribelj? Le plum? (18 let)",
+   "opomba": "Obrn? = naselje iz s28 št. 8 (»Obran=/Lograj?«)? [~]; Semel 14 nova"
+  },
+  {
+   "st": "1842/3",
+   "datum": "[~] 3ten/31ten? februar 1842 [~]",
+   "kraja": "[~] 26 × [~] 15",
+   "zenin": "Mathias Vegin? [~] iz Gribelj? Dsja? (19 let)",
+   "nevesta": "Maria Krz? [~] iz Gribelj? Le plum? (24 let)",
+   "opomba": "datum NEMOGOČ iz celotnega skena (»31ten Februar« ne obstaja) — X-OPEN; naselji [~] (Draigh?/Dobrau?/Semel?); Krz? znova (s29)"
+  },
+  {
+   "st": "1842/4",
+   "datum": "[~] 31. januar 1842 [~]",
+   "kraja": "Sem? [~] 7 × Sem? [~] 11",
+   "zenin": "Georg Zafajzigh? [~] iz Gribelj? Dsja? (22 let)",
+   "nevesta": "Anna Murgigh? [~] iz Gribelj? Le plum? (19 let)",
+   "opomba": "★ vrstni red bloka 1842 zmedi (7. 11. → 26. 10. → 2./31. 2. → 31. 1.) — verjetno vpis po datumu objave/registracije, ne poroke; X-OPEN"
+  }
+ ],
+ "GRIBLJE_NOVO_s30": [
+  "hišne št. s30 (berljivo): 22 (Gradac), 37 (Klošter), 48 (Gruble), 42 (Gruble), 52 (Gruble), 21 (Gruble), 16? (Jacl?), 10? (Gradac?), 6 (Obrn?), 14 (Semel), 26?, 15?, 7? (Sem?), 11? (Sem?)",
+  "★ Gradac 22 + Klošter 37 (št. 22) — naselja iz širše župske skupnosti v istem vpisu",
+  "★ Gruble 52 (ženin) drugič + Gruble 21 (nevesta) iz pilota — kontinuiteta hiš čez leta",
+  "★ Klebuchar? tretjič; Dobsny? drugič; Krz? drugič; Mikheligh? znova",
+  "Semel/Sem? s hišnimi številkami: 14 (št. 1842/2), 7+11 (št. 1842/4) — Semel vse bolj deluje kot naselje z registrom (delež Gribelj? X-OPEN)",
+  "nove rodbine: Lomig?, Selony (pilotska? s23/st. 12 Anna Selony!), Dobing?, Bebek?, Rosmann?, Darkpez?, Vegin?, Zafajzigh?, Murgigh?"
+ ],
+ "X_OPEN_s30": [
+  "blok 1842: vrstni red datumov zmedi (7. 11. → 26. 10. → 2./31. 2. → 31. 1.) — vpis po registraciji?; »31ten Februar« nemogoč → 3ten/31ten Januaria? [~]",
+  "števila marginov se med leti ponastavijo (22–24 = 1841, 1–4 = 1842) — potrdi letno številčenje",
+  "naselja [~]: Jacl?/Jazbin?, Obrn? (s28 Obran=?), Semel vs Sem?, Gradac? (št. 1842/1 nevesta)",
+  "Agnes Selony (št. 22, 40 let) = Anna Selony [~]Strbl?/Strzl? iz s25 (št. 12, 12. 2. 1840)? — isto ime po 1,5 letih; možno mati/hči/pisarska napačina? X-OPEN",
+  "folio-premik: 55/56? — nadaljuje"
+ ],
+ "SHTETEVJE": "7 vrstic (konec 1841 + začetek 1842); skupaj s pilotom, s25–s29: 60/120 = POLICA serije P267",
+ "SKLEP": "recept potrjen šestič; desna stran nepotrebna. Nadaljevanje: s31–s37."
 }

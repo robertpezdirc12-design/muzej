@@ -1,40 +1,84 @@
 {
-  "faza": "P267-nadaljevanje-3",
-  "opseg": "s27 — tretji prirastek po pilotu (za s25/s26: p267-s25-facts.json, p267-s26-facts.json)",
-  "metoda": "AGENT-VIZIJA (Read-tool: s27.jpg celotni sken + L_r2..L_r7 1:1; brez VLM klicev)",
-  "datum": "2026-12-02",
-  "vir": "Matricula Online 01738, Podzemelj, Poročna knjiga 1828–1873; sken s27 (levo = Brautigham/Braut, desno = Eltern/Beystände)",
-  "leto": "★ 1841 — NOV LETNIK: glava strani nosi »1841«; mejni letnik leži med s26 (št. 12–18, 1840) in s27 (št. 1–7, 1841)",
-  "folio": "margini beremo 49/50 [~]; serija marginov (s25 46/47?, s26 48/49?, s27 49/50?) NI več interno skladna — X-OPEN-folio ojačan (premik −3/−4/−5 negotov)",
-  "vrstice": "margini 1–7 → VPISI 1841, št. 1–7 (začetek novega letnika)",
-
-  "MASNICNI_DAN": "★ 3. 1. 1841 = množični dan ×6 (št. 2–7 vse »3ten Ianuarius«; št. 1 = 1. 1. 1841) — najmočnejši množični dan doslej v seriji (pred tem: 19. 2. 1840 ×3, 12. 2. 1840 ×2, P266 6. 2. 1839)",
-
-  "VPISI_s27": [
-    { "st": 1, "datum": "1. januar 1841", "kraja": "[~] Dorft? 16 × Krajing? [~] 24", "zenin": "Georg Klopoy? iz Gribelj? Dsja? [~] (23 let)", "nevesta": "Barbara [~Krz?] Klebuchar? [iz Gribelj?] (24 let)", "opomba": "Klebuchar? se pojavi znova (pilot s25 št. 5 Peter Klebuchar × Catharina Dragoffe); naselji [~]" },
-    { "st": 2, "datum": "3. januar 1841", "kraja": "Podbrd? [~] 41 × Krajing? [~] 4", "zenin": "Josiph Blazh? full Gribelj Dsja? (19 let)", "nevesta": "Maria Stenar? full Gribelj Le plum? (18 let)", "opomba": "Stenar? se pojavi znova (s26 št. 17 Mathias Stenar? Gruble 34); »full Gribelj« = pilotska formula »full Grüblen«" },
-    { "st": 3, "datum": "3. januar 1841", "kraja": "Podbrd? [~] 41 × Krajing? [~] 43", "zenin": "Mathias Blazh? full Gribelj Dsja? (24 let)", "nevesta": "Maria Krečak? [~] full Gribelj? Le plum? (20 let)", "opomba": "★ Blazh ×2 na istem danu in isti hiši (41) — brata?; ista hiša kot št. 2" },
-    { "st": 4, "datum": "3. januar 1841", "kraja": "Podbrd? [~] 8 × Gruble 52", "zenin": "Niclaus Zegarigh? (26 let)", "nevesta": "★ Anna PEZDIRC? full Gribelj? Le plum? (18 let)", "opomba": "★ PEZDIRC v Gribljah 1841 (h. 52) — Šopek: h. 42 = Pezdirc/»Grizin« (oče Katarine Zupaničeve); X-OPEN: 42 vs 52 (dve hiši? preštevilčenje?)" },
-    { "st": 5, "datum": "3. januar 1841", "kraja": "Draigh? [~] 3 × Draigh? [~] 8", "zenin": "Anton Novak? full Gribelj Dsja? (25 let)", "nevesta": "Anna Zegarigh? full Gribelj Le plum? (22 let)", "opomba": "Zegarigh? ×2 (št. 4 ženin + št. 5 nevesta) — rodbinska nit" },
-    { "st": 6, "datum": "3. januar 1841", "kraja": "Draigh? [~] 19 × Draigh? [~] 2", "zenin": "Mathias Bizelka? iz Gribelj? Dsja? (25 let)", "nevesta": "Maria Novak? iz Gribelj? Le plum? [~21/24] let", "opomba": "Novak? ×2 (št. 5 ženin + št. 6 nevesta); starost neveste [~]" },
-    { "st": 7, "datum": "3. januar 1841", "kraja": "Podbravi? [~] 9 × Dobrau? [~] 18", "zenin": "Niclaus Vec?righ? [~] full Gribelj Dsja? (18 let)", "nevesta": "Catharina Krugel? iz Gribelj Le plum? (20 let)", "opomba": "novi naselji: »Podbravi?« in »Dobrau?« [~] — za X-OPEN naselij s25/s26" }
-  ],
-
-  "GRIBLJE_NOVO_s27": [
-    "hišne št. s27 (berljivo): 16 (Dorft?), 24 (Krajing?), 41 (Podbrd?), 4 (Krajing?), 41 (Podbrd?), 43 (Krajing?), 8 (Podbrd?), 52 (Gruble), 3 (Draigh?), 8 (Draigh?), 19 (Draigh?), 2 (Draigh?), 9 (Podbravi?), 18 (Dobrau?)",
-    "★ Gruble 52 = Anna Pezdirc? — PEZDIRC v Gribljah (Šopek: h. 42 Pezdirc/»Grizin«); X-OPEN 42 vs 52",
-    "★ Blazh ×2 (h. 41, isti dan) — bratski par?",
-    "nove rodbine: Klopoy?, Blazh, Zegarigh?, Novak?, Bizelka?, Vec?righ?, Krugel?, Krečak?; nadaljnje: Klebuchar?, Stenar?",
-    "»full Gribelj« (št. 2–7) = formula »full Grüblen« iz pilota — nadaljnja potrditev"
-  ],
-
-  "X_OPEN_s27": [
-    "naselji [~]: Dorft? (s25 tudi), Draigh? (s25 tudi), Podbravi?, Dobrau?, Krajing? (s25/s26 Krajing brez [~]!) — urediti po katalogu/PT",
-    "Pezdirc h. 42 (Šopek) vs h. 52 (s27 št. 4) — rešiti s katalogom hišnih številk",
-    "starost neveste št. 6: 21 (1:1) vs 24 (celotni sken)",
-    "folio-premik: serija marginov ne več skladna (s25 46/47?, s26 48/49?, s27 49/50?) — X-OPEN-folio"
-  ],
-
-  "SHTETEVJE": "7 vrstic (št. 1–7, 1841); skupaj s pilotom, s25 in s26: 39/120 vrstic serije P267",
-  "SKLEP": "recept potrjen že tretjič; desna stran tokrat nepotrebna. Nadaljevanje: s28–s37."
+ "faza": "P267-nadaljevanje-3",
+ "opseg": "s27 — tretji prirastek po pilotu (za s25/s26: p267-s25-facts.json, p267-s26-facts.json)",
+ "metoda": "AGENT-VIZIJA (Read-tool: s27.jpg celotni sken + L_r2..L_r7 1:1; brez VLM klicev)",
+ "datum": "2026-12-02",
+ "vir": "Matricula Online 01738, Podzemelj, Poročna knjiga 1828–1873; sken s27 (levo = Brautigham/Braut, desno = Eltern/Beystände)",
+ "leto": "★ 1841 — NOV LETNIK: glava strani nosi »1841«; mejni letnik leži med s26 (št. 12–18, 1840) in s27 (št. 1–7, 1841)",
+ "folio": "margini beremo 49/50 [~]; serija marginov (s25 46/47?, s26 48/49?, s27 49/50?) NI več interno skladna — X-OPEN-folio ojačan (premik −3/−4/−5 negotov)",
+ "vrstice": "margini 1–7 → VPISI 1841, št. 1–7 (začetek novega letnika)",
+ "MASNICNI_DAN": "★ 3. 1. 1841 = množični dan ×6 (št. 2–7 vse »3ten Ianuarius«; št. 1 = 1. 1. 1841) — najmočnejši množični dan doslej v seriji (pred tem: 19. 2. 1840 ×3, 12. 2. 1840 ×2, P266 6. 2. 1839)",
+ "VPISI_s27": [
+  {
+   "st": 1,
+   "datum": "1. januar 1841",
+   "kraja": "[~] Dorft? 16 × Krajing? [~] 24",
+   "zenin": "Georg Klopoy? iz Gribelj? Dsja? [~] (23 let)",
+   "nevesta": "Barbara [~Krz?] Klebuchar? [iz Gribelj?] (24 let)",
+   "opomba": "Klebuchar? se pojavi znova (pilot s25 št. 5 Peter Klebuchar × Catharina Dragoffe); naselji [~]"
+  },
+  {
+   "st": 2,
+   "datum": "3. januar 1841",
+   "kraja": "Podbrd? [~] 41 × Krajing? [~] 4",
+   "zenin": "Josiph Blazh? full Gribelj Dsja? (19 let)",
+   "nevesta": "Maria Stenar? full Gribelj Le plum? (18 let)",
+   "opomba": "Stenar? se pojavi znova (s26 št. 17 Mathias Stenar? Gruble 34); »full Gribelj« = pilotska formula »full Grüblen«"
+  },
+  {
+   "st": 3,
+   "datum": "3. januar 1841",
+   "kraja": "Podbrd? [~] 41 × Krajing? [~] 43",
+   "zenin": "Mathias Blazh? full Gribelj Dsja? (24 let)",
+   "nevesta": "Maria Krečak? [~] full Gribelj? Le plum? (20 let)",
+   "opomba": "★ Blazh ×2 na istem danu in isti hiši (41) — brata?; ista hiša kot št. 2"
+  },
+  {
+   "st": 4,
+   "datum": "3. januar 1841",
+   "kraja": "Podbrd? [~] 8 × Gruble 52",
+   "zenin": "Niclaus Zegarigh? (26 let)",
+   "nevesta": "Anna Peddiz (Gruble=Griblje 52), 18 let (1:1 P423)",
+   "opomba": "★ PEZDIRC v Gribljah 1841 (h. 52) — Šopek: h. 42 = Pezdirc/»Grizin« (oče Katarine Zupaničeve); X-OPEN: 42 vs 52 (dve hiši? preštevilčenje?) | 1:1 P423 Griblje-dopolnitev"
+  },
+  {
+   "st": 5,
+   "datum": "3. januar 1841",
+   "kraja": "Draigh? [~] 3 × Draigh? [~] 8",
+   "zenin": "Anton Novak? full Gribelj Dsja? (25 let)",
+   "nevesta": "Anna Zegarigh? full Gribelj Le plum? (22 let)",
+   "opomba": "Zegarigh? ×2 (št. 4 ženin + št. 5 nevesta) — rodbinska nit"
+  },
+  {
+   "st": 6,
+   "datum": "3. januar 1841",
+   "kraja": "Draigh? [~] 19 × Draigh? [~] 2",
+   "zenin": "Mathias Bizelka? iz Gribelj? Dsja? (25 let)",
+   "nevesta": "Maria Novak? iz Gribelj? Le plum? [~21/24] let",
+   "opomba": "Novak? ×2 (št. 5 ženin + št. 6 nevesta); starost neveste [~]"
+  },
+  {
+   "st": 7,
+   "datum": "3. januar 1841",
+   "kraja": "Podbravi? [~] 9 × Dobrau? [~] 18",
+   "zenin": "Niclaus Vec?righ? [~] full Gribelj Dsja? (18 let)",
+   "nevesta": "Catharina Krugel? iz Gribelj Le plum? (20 let)",
+   "opomba": "novi naselji: »Podbravi?« in »Dobrau?« [~] — za X-OPEN naselij s25/s26"
+  }
+ ],
+ "GRIBLJE_NOVO_s27": [
+  "hišne št. s27 (berljivo): 16 (Dorft?), 24 (Krajing?), 41 (Podbrd?), 4 (Krajing?), 41 (Podbrd?), 43 (Krajing?), 8 (Podbrd?), 52 (Gruble), 3 (Draigh?), 8 (Draigh?), 19 (Draigh?), 2 (Draigh?), 9 (Podbravi?), 18 (Dobrau?)",
+  "★ Gruble 52 = Anna Pezdirc? — PEZDIRC v Gribljah (Šopek: h. 42 Pezdirc/»Grizin«); X-OPEN 42 vs 52",
+  "★ Blazh ×2 (h. 41, isti dan) — bratski par?",
+  "nove rodbine: Klopoy?, Blazh, Zegarigh?, Novak?, Bizelka?, Vec?righ?, Krugel?, Krečak?; nadaljnje: Klebuchar?, Stenar?",
+  "»full Gribelj« (št. 2–7) = formula »full Grüblen« iz pilota — nadaljnja potrditev"
+ ],
+ "X_OPEN_s27": [
+  "naselji [~]: Dorft? (s25 tudi), Draigh? (s25 tudi), Podbravi?, Dobrau?, Krajing? (s25/s26 Krajing brez [~]!) — urediti po katalogu/PT",
+  "Pezdirc h. 42 (Šopek) vs h. 52 (s27 št. 4) — rešiti s katalogom hišnih številk",
+  "starost neveste št. 6: 21 (1:1) vs 24 (celotni sken)",
+  "folio-premik: serija marginov ne več skladna (s25 46/47?, s26 48/49?, s27 49/50?) — X-OPEN-folio"
+ ],
+ "SHTETEVJE": "7 vrstic (št. 1–7, 1841); skupaj s pilotom, s25 in s26: 39/120 vrstic serije P267",
+ "SKLEP": "recept potrjen že tretjič; desna stran tokrat nepotrebna. Nadaljevanje: s28–s37."
 }
