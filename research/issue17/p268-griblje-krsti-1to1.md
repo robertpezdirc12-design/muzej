@@ -2738,28 +2738,28 @@ Opomba: pisava se spremeni (imena pogosto »Jure, Mihael, Mathe«); berljivost s
 
 | Slika | Datum | Otrok | Hiša | Oče | Mati | Botra / boter |
 |---|---|---|---|---|---|---|
-| b193 | 31. 5. 1826 | Johann | Griblje 50 | Nicolaus Brula | ... [~] | Nicolaus Šimec, Maria Brinc |
+| b193 | 31. 5. 1826 | Johann | Griblje 50 | Nicolaus Brula | Anna Jurajevčič | Nicolaus Šimec, Maria Brinc |
 | b193 | 1. 7. 1826 | Bara | Griblje 36 | Mathe Križan | Dora Vreh | Joannes Pesdirz, Catharina Klobučar |
 | b193 | 1. 7. 1826 | Johann | Griblje 30 | Mathe Stubler | Anna Malešič | Jure Križan, Maria Šimec |
-| b194 | 12. 8. 1826 | Peter | Griblje 37 | Peter Križan | Maria Millek | Marko Pesdirz, Catharina ... [~] |
+| b194 | 12. 8. 1826 | Peter | Griblje 37 | Peter Križan | Maria Millek | Marko Pesdirz, Catharina Dehlič |
 | b194 | 25. 8. 1826 | Miko | Griblje 66 | Jure Križan | Margaretha Jaklič | Josephus Šelko, Dora Klobučar |
 | b195 | 18. 9. 1826 | Bara | Griblje 54 | Miko Loparz | Maria Brinc | Joannes Pesdirz, Maria Pesdirz |
-| b195 | 30. 9. 1826 | Cathe | Griblje 32 | Mathe Filak | Catharina Pesdirz | Mathe ... [~], Dora Urik |
-| b195 | 9. 10. 1826 | Carl | Griblje 51 | Johan ... [~] | Maria ... [~] | Mathe Šimec, Anna Šimec |
+| b195 | 30. 9. 1826 | Cathe | Griblje 32 | Mathe Filak | Catharina Pesdirz | Mathe Stunzel, Dora Urik |
+| b195 | 9. 10. 1826 | Carl | Griblje 51 | Johann Jamnik | Maria ... [~] | Mathe Šimec, Anna Šimec |
 | b195 | 14. 10. 1826 | Georg | Griblje 28 | Georg Brinc | Maria Pesdirz | Miko Križan, Maria Pesdirz |
 | b195 | 20. 10. 1826 | Katarina | Griblje 26 | Johann Brinc | Maria Šimec | Miko Kambič, Katra Križan |
 | b196 | 20. 11. 1826 | Anna | Griblje 67 | Jure Pošeg | Dora Brinc | Marko Pesdirz, Anna Stubler |
 | b196 | 20. 12. 1826 | Maria | Griblje 49 | Miko Šimec | Maria Jakovčič | Mathe Pesdirz, Maria Šelko |
-| b197 | 26. 2. 1827 | Mathe | Griblje 30 | Mathe Pesdirz | Catharina Muc [~] | Mathe Pesdirz, Barbara ... [~] |
+| b197 | 26. 2. 1827 | Mathe | Griblje 30 | Mathe Pesdirz | Catharina Muc | Mathe Pesdirz, Barbara Strucelj |
 | b198 | 18. 3. 1827 | Maria | Griblje 67 | Marko Strauss | Maria Malešič | Peter Urik, Barbara ... [~] |
 | b198 | 24. 3. 1827 | Anna | Griblje 29 | Pane Milek | Anna Urbas | Miko Pošek, Catharina Malešič |
 | b198 | 20. 4. 1827 | Marko | Griblje 1 | Mathe Šunič | Barbara Gerdešič | Mihal Jakovčič, Dora Jakovčič |
-| b198 | 23. 4. 1827 | Anna | Griblje 62 | Miko Križan | Catharina ... [~] | Peter Urik, Maria Brinc |
+| b198 | 23. 4. 1827 | Anna | Griblje 62 | Miko Križan | Catharina (brez priimka v viru) | Peter Urik, Maria Brinc |
 | b198 | 13. 5. 1827 | Anna | Griblje 23 | Mathe Brinc | Maria Veselič | Miko Loparz, Maria Križan |
 | b198 | 19. 5. 1827 | Anna | Griblje 60 | Johann Ziegler | Ursula ... [~] | Josephus Šelko, Dora Klobučar |
-| b199 | 16. 9. 1827 | Maria | Griblje 68 | Mathe Verbič | Anna ... [~] | Mathe ... [~], Maria Šelko |
-| b200 | 12. 10. 1827 | Anna | Griblje 20 | Jure Vireth [~] | Anna Jakovčič | Mathe Šimec, Anna Pesdirz |
-| b200 | 26. 10. 1827 | Jure | Griblje 45 | Jure Pesdirz | Anna Dragoš | Joannes Peddirz, Barbara ... [~] |
+| b199 | 16. 9. 1827 | Maria | Griblje 68 | Mathe Verbič | Anna Hofman | Mathe Stunzel, Maria Šelko |
+| b200 | 12. 10. 1827 | Anna | Griblje 20 | Jure Vireth | Anna Jakovčič | Mathe Šimec, Anna Pesdirz |
+| b200 | 26. 10. 1827 | Jure | Griblje 45 | Jure Pesdirz | Anna Dragoš | Joannes Peddirz, Barbara Strucelj |
 | b200 | 17. 11. 1827 | Jure | Griblje 24 | Michal Brinc | Barbara Štajer | Jure Križan, Catharina Peddirz |
 
 **Opažanja dela 34 (01729):** 23 vpisov; v tej knjigi skupaj 495, v vseh knjigah 1565.

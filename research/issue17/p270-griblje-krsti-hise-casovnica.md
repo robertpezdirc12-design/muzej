@@ -603,7 +603,7 @@ Skupaj 1586 vpisov; 81 različnih hišnih številk (1–88, ne vse so zasedene);
 | 11. 6. 1818 | Anna | Michael Pousheg | Catharina Šimec | 01729 / b143 |
 | 13. 2. 1820 | Catharina | Michael Pošeg | Maria Pesdirz | 01729 / b155 |
 | 11. 2. 1824 | Barbara | Michael Pošeg | Maria Pesderz | 01729 / b179 |
-| 12. 10. 1827 | Anna | Jure Vireth [~] | Anna Jakovčič | 01729 / b200 |
+| 12. 10. 1827 | Anna | Jure Vireth | Anna Jakovčič | 01729 / b200 |
 | 5. 1. 1828 | Anna | Marko Peddirz | Anna Pošek | 01729 / b202 |
 | 20./21. 3. 1830 | Marcus | **Marcus Pidirz** | Anna Pinko [~] | 01730 / b012 |
 | 14./15. 10. 1835 | Maria | **Marcus Pesdirz** | Anna Malešič | 01730 / b039 |
@@ -938,7 +938,7 @@ Skupaj 1586 vpisov; 81 različnih hišnih številk (1–88, ne vse so zasedene);
 | 7. 9. 1813 | Mathias | Matheus Križan | Dorothea Urik | 01729 / b119 |
 | 2. 6. 1823 | Matheus | Matheus Stubler | Anna Malešič | 01729 / b175 |
 | 1. 7. 1826 | Johann | Mathe Stubler | Anna Malešič | 01729 / b193 |
-| 26. 2. 1827 | Mathe | Mathe Pesdirz | Catharina Muc [~] | 01729 / b197 |
+| 26. 2. 1827 | Mathe | Mathe Pesdirz | Catharina Muc | 01729 / b197 |
 | 12. 3. 1828 | Joannes | Joannes Brinc | Maria Strauss | 01729 / b203 |
 | 7. 11. 1830 | Anna | Mathias Struber [~] | Anna Malešič | 01730 / b015 |
 | 28. 1. 1834 | Maria | Mathias Stubler [~] | Anna Malešič | 01730 / b028 |
@@ -1458,7 +1458,7 @@ Skupaj 1586 vpisov; 81 različnih hišnih številk (1–88, ne vse so zasedene);
 | 15. 9. 1817 | Maria | Nicolaus Brula | Anna Jurajevčič | 01729 / b140 |
 | 15. 9. 1821 | Matheus | Mathaeus Pesdirz | Maria Jaklevič | 01729 / b165 |
 | 21. 10. 1823 | Marcus | Mathias Pesdirz | Catharina Muc | 01729 / b176 |
-| 31. 5. 1826 | Johann | Nicolaus Brula | ... [~] | 01729 / b193 |
+| 31. 5. 1826 | Johann | Nicolaus Brula | Anna Jurajevčič | 01729 / b193 |
 | 15. 3. 1830 | Georgius | **Mathias Pidirz** | Catharina Muc [~] | 01730 / b012 |
 | 4. 6. 1834 | Maria | **Johann Pesdirz** | Maria Brinc | 01730 / b030 |
 | 1. 11. 1834 | Georg | **Mathias Pesdirz** | Catharina Muc | 01730 / b033 |
@@ -1484,7 +1484,7 @@ Skupaj 1586 vpisov; 81 različnih hišnih številk (1–88, ne vse so zasedene);
 | 29. 11. 1812 | Mathaeus | Matheus Pezdirc | Maria Saklarič | 01729 / b114 |
 | 7. 2. 1820 | Maria | Petrus Urik | Dorothea Pesdirz | 01729 / b154 |
 | 24. 9. 1825 | Ivan | Peter Urik | Dorothea Pesdirz | 01729 / b187 |
-| 9. 10. 1826 | Carl | Johan ... [~] | Maria ... [~] | 01729 / b195 |
+| 9. 10. 1826 | Carl | Johann Jamnik | Maria ... [~] | 01729 / b195 |
 | 30. 7. 1828 | Mathias | Peter Urik | Dora Peddirz | 01729 / b205 |
 | 7. 12. 1828 | Maria | Joannes ... [~] | Johanna Šunič | 01729 / b207 |
 | 6. 8. 1831 | Michael | Peter Vuk [~] | **Dorothea Pidirz** | 01730 / b017 |
@@ -1691,7 +1691,7 @@ Skupaj 1586 vpisov; 81 različnih hišnih številk (1–88, ne vse so zasedene);
 | 1. 10. 1819 | Catharina | Nicolaus Križan | Catharina Malešič | 01729 / b152 |
 | 25. 5. 1821 | Joannes Bapt. | Nicolaus Križan | Catharina Malešič | 01729 / b163 |
 | 25. 2. 1824 | Maria | Nicolaus Križan | Catharina Malešič | 01729 / b179 |
-| 23. 4. 1827 | Anna | Miko Križan | Catharina ... [~] | 01729 / b198 |
+| 23. 4. 1827 | Anna | Miko Križan | Catharina (brez priimka v viru) | 01729 / b198 |
 | 11. 6. 1836 | Anna | Mathias Krišan | Maria Milch [~] | 01730 / b043 |
 | 9. 8. 1840 | Maria | Mathias Krischan | Maria Milch | 01730 / b074 |
 | 23. 2. 1844 | Anna | Johann Krischan | Anna Filak | 01730 / b101 |
@@ -1824,7 +1824,7 @@ Skupaj 1586 vpisov; 81 različnih hišnih številk (1–88, ne vse so zasedene);
 |---|---|---|---|---|
 | 5. 7. 1819 | Nicolaus | Nicolaus Vurič | Maria Pezdirc | 01729 / b151 |
 | 12. 12. 1825 | Anna | Nicolaus Urik | Maria Pesdirz | 01729 / b189 |
-| 16. 9. 1827 | Maria | Mathe Verbič | Anna ... [~] | 01729 / b199 |
+| 16. 9. 1827 | Maria | Mathe Verbič | Anna Hofman | 01729 / b199 |
 | 2. 1. 1828 | Mathe in Joan (dvojčka) | Nikola Vrek | Maria Peddirz | 01729 / b202 |
 | 9. 1. 1831 | Dorothea | Nicolaus Veith [~] | **Maria Pesdirz** | 01730 / b016 |
 | 22./23. 10. 1834 | Maria | Nicolaus Milič | Margaretha Bedarič [~] | 01730 / b032 |

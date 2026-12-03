@@ -6,12 +6,12 @@ Pregled je izpeljan iz registra `p269-griblje-krsti-register.csv` (prepis p268, 
 
 | Knjiga | Vpisov | Vpisov z vsaj enim [~] | [~] pri očetu | [~] pri materi | [~] pri botrih | [~] pri otroku/datumu |
 |---|---:|---:|---:|---:|---:|---:|
-| 01729 | 516 | 128 | 31 | 50 | 91 | 8 |
+| 01729 | 516 | 120 | 29 | 46 | 86 | 8 |
 | 01730 | 352 | 219 | 92 | 110 | 156 | 5 |
 | 01731 | 425 | 336 | 189 | 207 | 256 | 3 |
 | 04104 | 293 | 78 | 34 | 28 | 36 | 0 |
 
-Kontrolni seznam (očetov ali materin priimek negotov/manjka): **587 vpisov**. Pri preverbi ima prednost očetov priimek, ker nosi družinsko pripadnost otroka v poznejših virih.
+Kontrolni seznam (očetov ali materin priimek negotov/manjka): **583 vpisov**. Pri preverbi ima prednost očetov priimek, ker nosi družinsko pripadnost otroka v poznejših virih.
 
 ## Kontrolni seznam
 
@@ -83,13 +83,9 @@ Kontrolni seznam (očetov ali materin priimek negotov/manjka): **587 vpisov**. P
 | 01729 / b137 | 17. 3. 1817 | Georgius | 49 | Michael Šimec | Dorothea Kopez [~] | materin priimek |
 | 01729 / b137 | 22. 3. 1817 | Anna | 19 | Stanislaus Kral | Catharina Luksnitsch [~] | materin priimek |
 | 01729 / b170 | 3. 7. 1822 | Hellena | 70 | Franz Pichler [~] | Hellena Jankiel | očetov priimek |
-| 01729 / b193 | 31. 5. 1826 | Johann | 50 | Nicolaus Brula | ... [~] | materin priimek |
-| 01729 / b195 | 9. 10. 1826 | Carl | 51 | Johan ... [~] | Maria ... [~] | očetov priimek, materin priimek |
-| 01729 / b197 | 26. 2. 1827 | Mathe | 30 | Mathe Pesdirz | Catharina Muc [~] | materin priimek |
-| 01729 / b198 | 23. 4. 1827 | Anna | 62 | Miko Križan | Catharina ... [~] | materin priimek |
+| 01729 / b195 | 9. 10. 1826 | Carl | 51 | Johann Jamnik | Maria ... [~] | materin priimek |
+| 01729 / b198 | 23. 4. 1827 | Anna | 62 | Miko Križan | Catharina (brez priimka v viru) | materin priimek |
 | 01729 / b198 | 19. 5. 1827 | Anna | 60 | Johann Ziegler | Ursula ... [~] | materin priimek |
-| 01729 / b199 | 16. 9. 1827 | Maria | 68 | Mathe Verbič | Anna ... [~] | materin priimek |
-| 01729 / b200 | 12. 10. 1827 | Anna | 20 | Jure Vireth [~] | Anna Jakovčič | očetov priimek |
 | 01729 / b201 | 21. 11. 1827 | Bara | 31 | Miko Pošeg | Catharina Kotojz [~] | materin priimek |
 | 01729 / b201 | 16. 12. 1827 | Anna | 60 | Josephus Šelko | Maria Jurajevčič [~] | materin priimek |
 | 01729 / b201 | 22. 12. 1827 | Agnes | 59 | Mathias Standler [~] | Theresia Pesher | očetov priimek |
