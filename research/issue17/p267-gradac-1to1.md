@@ -63,3 +63,26 @@ Gradac kot vas (hišne številke 2–75) je po številu vpisov največji še neo
 | 17. 10. 1859 | Franz Wagner (31, 30, tesar z Bohemije [~]) | … Eval [~] (Gradac 35, 25) — znotraj Gradca |
 
 **Opažanja dela 3:** v letih 1840–1856 je Gradac v facts redko zabeležen (le hiše 8, 16, 22 v katalogu hiš) — deloma odraz vira, deloma grobih prepisov tega obdobja. Od 1857 se vasi vrne gostota vpisov, pretežno porok znotraj Gradca (49×35, 14×53, 29×32, 25×23, 31×35). Vrstice Gradac 1 (s69–s73) so v grajskem dokumentu. Nadaljevanje: skeni s74+.
+
+## Del 4: 1860–1865 (skeni s77–s94)
+
+| Datum | Ženin (Gradac hiša, starost) | Nevesta (hiša, starost) |
+|---|---|---|
+| 19. 2. 1860 | Martin Kambič (36, 27) | Gertrud Boč [~] (Semič 34, 20) |
+| 15. 10. 1860 | Martin Tobič [~] (16, 38) | Katharina Kutelič [~] (Lemeš 128 [~], 26) |
+| 26. 11. 1860 | Bartholomäus Marentič (14, 32) | Katharina Jakša (Gradac 5, 26) — znotraj Gradca |
+| 6. 2. 1861 | Martin Malešič (27, 22) | Maria Butala (Vranovice 3, 22) |
+| 6. 2. 1861 | Georg Podner [~] (9, 26) | Maria Eva Bezlein [~] (Boršt 18, 30) |
+| 12. 1. 1862 | Stanislaus Klepec (51, 48) | Margareta Jakša (Črnomelj [~] 27, 28) |
+| 16. 2. 1862 | Josef Bručan [~] (2, 26) | Margareta Erjanc [~] (Gradac 51, 20) — znotraj Gradca |
+| 2. 2. 1863 | Mathias Stepanič (6, 28) | Katharina Snoj (Gradac 1 — grad, 24) |
+| 12. 2. 1863 | Mathias Klebec (11, 43, vdovec) | Maria Butala (župnija Črnomelj 4, 28) |
+| 24. 1. 1864 | Johan Kampahan [~] (34, 32) | Anna Malešič (Gradac 27, 22) — znotraj Gradca |
+| 31. 1. 1864 | Andreas Dotter (29, 31) | Anna Škala (Gradac 12, 20) — znotraj Gradca |
+| 2. 2. 1864 | Janez Mihelič (18, 31) | Maria Vlašič (Tribuče 28, 32) |
+| 22. 5. 1864 | Heinrich Prelesnik (11, 33, vdovec) | Maria Švec (Horn… [~] 22, 28) |
+| 31. 7. 1864 | Franz Lux [~] (7, 36) | Anna Maria Koč… [~] (Gradac 3, 33) — znotraj Gradca |
+| 13. 11. 1864 | Mathias Vespič [~] (9, 30) | Margareta Mihelič (Gradac 10, 26) — znotraj Gradca |
+| 8. 2. 1865 | Martin Butala (24, 31) | Anna Jakša (Vranovice 2, 23) |
+
+**Opažanja dela 4:** poroke znotraj Gradca ostajajo pogoste (14×5, 2×51, 34×27, 29×12, 7×3, 9×10); vpis 2. 2. 1863 povezuje vas z gradom (Stepanič × Snoj, Gradac 1). Priimka Dotter iz dela 3 se nadaljuje (Andreas, h. 29, 1864) — samo prepis. Nadaljevanje: skeni s99+.

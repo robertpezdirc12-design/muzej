@@ -729,3 +729,7 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 ## Nadaljevanje 77: Gradac (vas) 1:1 — del 3 (5. 12. 2026) — P420
 
 - Prebrani trakovi s30, s32, s38, s65, s66, s68, s70, s72 → del 3 (1841–1859, 10 vpisov). V 1840–1856 je Gradac zabelezen redko; od 1857 prevladujejo poroke znotraj vasi. Nadaljevanje: s74–s146.
+
+## Nadaljevanje 78: Gradac (vas) 1:1 — del 4 (5. 12. 2026) — P421
+
+- Prebrani trakovi s77–s94 → del 4 (1860–1865, 16 vpisov). Poroke znotraj vasi pogoste; 1863 povezava vas × grad (Gradac 1). Nadaljevanje: s99–s146.
