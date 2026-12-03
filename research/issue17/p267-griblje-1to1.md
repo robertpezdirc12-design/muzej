@@ -37,3 +37,28 @@ Griblje (v viru Grüblen/Grible) so najpogostejši kraj poročne knjige Podzemel
 
 **Opažanja dela 1:** Griblje so že v 1828–1836 izrazito endogamna vas (velik delež porok znotraj Gribelj); pogosti priimki: Krišan, Klobučar, Šimic, Filak, Milek, Brinc, Jakoščič. Priimek viru zapisan **Pesdirz** je v Gribljah v 1831–1833 zgoščen (Georg h. 50, Marco h. 20, Catharina h. 11, Maria iz Podzemlja 3, Anna h. 42, Catharina roz. Pesdirz h. 10, Joh. h. 53) — vzporedno s pojavom v Krasincu (1829). Samo prepis; nadaljevanje: skeni s17+.
 
+## Del 2: 1836–1840 (skeni s17–s25)
+
+| Datum | Ženin (Griblje hiša, starost) | Nevesta (hiša, starost) |
+|---|---|---|
+| 12. 4. 1836 | Mathias Brinc (29, 36, vdovec) | Anna Šimic (Griblje 39, 27) — znotraj Gribelj |
+| 16. 5. 1836 | Hyeronimus von Trianich [~] (67, 25) — plemiški/podčastniški zapis [~] | Anna Stravs [~] (Griblje 7, 20) |
+| 3. 11. 1836 | **Georg Peddirz (41, 38, vdovec)** | Anna Brinc (Griblje 26, 20) — znotraj Gribelj |
+| 23. 11. 1836 | Marcus Devig [~] (20, 22) | Anna Krišan, roz. Jakoščič (Griblje 63, 24, vdova) |
+| 1. 2. 1837 | Georg Krišan (Krasinec 25, 35, vdovec) | Anna Krišan (Griblje 36, 27) |
+| 1. 2. 1837 | Johann Krišan (63, 20) | Anna Filak (Griblje 34, 18) — znotraj Gribelj |
+| 6. 2. 1837 | Martin Papič (Cerkovice 33, 33, vdovec) | Maria Kralj (Griblje 17, 24) |
+| 8. 5. 1837 | Georg Šimic (60, 62, vdovec) | Anna Milič, roz. Brodarič [~] (Griblje 29, 45, vdova) — znotraj Gribelj |
+| 11. 9. 1837 | Georg Perdoščič [~] (11, 30) | Maria Kaas [~] (Griblje 11, 25; opomba o Möttlingu št. 132) |
+| 14. 2. 1838 | Marius Brinc (67, 30, vdovec) | Dorothea Šimic (Griblje 64, 35, vdova) — znotraj Gribelj |
+| 21. 11. 1838 | Marcus Brinc (24, 27) | Dorothea Bukovc (Cerkovice 4, 25) |
+| 30. 1. 1839 | Peter Šimic (39, 34) | Anna Jakoščič (Griblje 8, 21) — znotraj Gribelj |
+| 30. 1. 1839 | Michael Jakoščič (8, 18) | Barbara Šimic (Griblje 39, 20) — vzajemno hiši 39 × 8, isti dan |
+| 30. 1. 1839 | Johann Malešič [~] (27, 20) | Anna Šegina (Priložje 27, 19) — Griblje × Priložje |
+| 30. 1. 1839 | **Johann Peddirz (32, 20)** | Katharina Milič (Griblje 29, 27) — znotraj Gribelj |
+| 30. 1. 1839 | Nicolaus Kralav [~] (45, 27) | Katharina Milič (Griblje 22, 26) — znotraj Gribelj |
+| 6. 2. 1839 | Peter Šimic (55, 21) | Maria Pošek (Griblje 67, 15) — znotraj Gribelj |
+| 6. 2. 1839 | Georg Pošek (67, 20) | Maria Šmajce [~] (Otok 23, 19) |
+| 14. 2. 1840 | Peter Klobučar (47, 26) | Dorothea Dragoš (Dragoše 3, 16) |
+
+**Opažanja dela 2:** vzajemni poroki hiš sta ponavljajoč vzorec Gribelj (1836: 9 × 63; 1839: 39 × 8). Priimek Peddirz se nadaljuje (1836 h. 41 vdovec; 1839 h. 32). Nadaljevanje: skeni s36+.

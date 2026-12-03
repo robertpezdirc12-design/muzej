@@ -1,84 +1,84 @@
 {
-  "faza": "P405",
-  "opseg": "s21 — 9 vrstic",
-  "metoda": "grobo branje iz izrezov p267-work (dates + L vrstice); desna stran ni brana 1:1 — vse z [~]; stevilcenje v zacetku knjige mestoma nedosledno [~]",
-  "datum": "3. 12. 2026",
-  "vir": "Matricula Online 01738, Podzemelj, Porocna knjiga 1828–1873; CI fetch-matricula",
-  "leto": "1839",
-  "folio": "[~]",
-  "x_open": [],
-  "VPISI": [
-    {
-      "st": 3,
-      "datum": "30. januar 1839",
-      "kraja": "Gradac 26 (zenin) / [~] (nevesta)",
-      "zenin": "… [~]",
-      "nevesta": "… [~]",
-      "opomba": "★ ★ MNOZICNI DAN 30. 1. 1839 (st. 3–11)"
-    },
-    {
-      "st": 4,
-      "datum": "30. januar 1839",
-      "kraja": "Grüblen 39 (zenin) / [~] (nevesta)",
-      "zenin": "… [~]",
-      "nevesta": "… [~]",
-      "opomba": "×2"
-    },
-    {
-      "st": 5,
-      "datum": "30. januar 1839",
-      "kraja": "Grüblen 8 (zenin) / [~] (nevesta)",
-      "zenin": "… [~]",
-      "nevesta": "… [~]",
-      "opomba": "×3"
-    },
-    {
-      "st": 6,
-      "datum": "30. januar 1839",
-      "kraja": "Grüblen 27 (zenin) / [~] (nevesta)",
-      "zenin": "… [~]",
-      "nevesta": "… [~]",
-      "opomba": "×4"
-    },
-    {
-      "st": 7,
-      "datum": "30. januar 1839",
-      "kraja": "Primostek 11 (zenin) / [~] (nevesta)",
-      "zenin": "… [~]",
-      "nevesta": "… [~]",
-      "opomba": "×5"
-    },
-    {
-      "st": 8,
-      "datum": "30. januar 1839",
-      "kraja": "Grüblen 32 (zenin) / [~] (nevesta)",
-      "zenin": "… [~]",
-      "nevesta": "… [~]",
-      "opomba": "×6"
-    },
-    {
-      "st": 9,
-      "datum": "30. januar 1839",
-      "kraja": "Grüblen 45 (zenin) / [~] (nevesta)",
-      "zenin": "… [~]",
-      "nevesta": "… [~]",
-      "opomba": "×7"
-    },
-    {
-      "st": 10,
-      "datum": "30. januar 1839",
-      "kraja": "Germ 28 (zenin) / [~] (nevesta)",
-      "zenin": "… [~]",
-      "nevesta": "… [~]",
-      "opomba": "×8"
-    },
-    {
-      "st": 11,
-      "datum": "30. januar 1839",
-      "kraja": "Primostek 10 (zenin) / [~] (nevesta)",
-      "zenin": "… [~]",
-      "nevesta": "… [~]",
-      "opomba": "★ dan = ×9"
-    }
-  ]
+ "faza": "P405",
+ "opseg": "s21 — 9 vrstic",
+ "metoda": "grobo branje iz izrezov p267-work (dates + L vrstice); desna stran ni brana 1:1 — vse z [~]; stevilcenje v zacetku knjige mestoma nedosledno [~]",
+ "datum": "3. 12. 2026",
+ "vir": "Matricula Online 01738, Podzemelj, Porocna knjiga 1828–1873; CI fetch-matricula",
+ "leto": "1839",
+ "folio": "[~]",
+ "x_open": [],
+ "VPISI": [
+  {
+   "st": 3,
+   "datum": "30. januar 1839",
+   "kraja": "Gradac 26 (zenin) / [~] (nevesta)",
+   "zenin": "… [~]",
+   "nevesta": "… [~]",
+   "opomba": "★ ★ MNOZICNI DAN 30. 1. 1839 (st. 3–11)"
+  },
+  {
+   "st": 4,
+   "datum": "30. januar 1839",
+   "kraja": "Grüblen 39 (zenin) / [~] (nevesta)",
+   "zenin": "… [~]",
+   "nevesta": "… [~]",
+   "opomba": "×2"
+  },
+  {
+   "st": 5,
+   "datum": "30. januar 1839",
+   "kraja": "Grüblen 8 (zenin) / [~] (nevesta)",
+   "zenin": "… [~]",
+   "nevesta": "… [~]",
+   "opomba": "×3"
+  },
+  {
+   "st": 6,
+   "datum": "30. januar 1839",
+   "kraja": "Grüblen 27 (zenin) / [~] (nevesta)",
+   "zenin": "… [~]",
+   "nevesta": "… [~]",
+   "opomba": "×4"
+  },
+  {
+   "st": 7,
+   "datum": "30. januar 1839",
+   "kraja": "Primostek 11 (zenin) / [~] (nevesta)",
+   "zenin": "… [~]",
+   "nevesta": "… [~]",
+   "opomba": "×5"
+  },
+  {
+   "st": 8,
+   "datum": "30. januar 1839",
+   "kraja": "Grüblen 32 (zenin) / [~] (nevesta)",
+   "zenin": "Johann Peddirz, 20 let (1:1)",
+   "nevesta": "Katharina Milic (Griblje 29), 27 let (1:1)",
+   "opomba": "×6 | 1:1 P412 Griblje"
+  },
+  {
+   "st": 9,
+   "datum": "30. januar 1839",
+   "kraja": "Grüblen 45 (zenin) / [~] (nevesta)",
+   "zenin": "… [~]",
+   "nevesta": "… [~]",
+   "opomba": "×7"
+  },
+  {
+   "st": 10,
+   "datum": "30. januar 1839",
+   "kraja": "Germ 28 (zenin) / [~] (nevesta)",
+   "zenin": "… [~]",
+   "nevesta": "… [~]",
+   "opomba": "×8"
+  },
+  {
+   "st": 11,
+   "datum": "30. januar 1839",
+   "kraja": "Primostek 10 (zenin) / [~] (nevesta)",
+   "zenin": "… [~]",
+   "nevesta": "… [~]",
+   "opomba": "★ dan = ×9"
+  }
+ ]
 }

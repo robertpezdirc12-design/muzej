@@ -693,3 +693,7 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 - Griblje so mocno endogamne (poroke znotraj vasi); priimki Krisan, Klobucar, Simic, Filak, Brinc.
 - ★ Priimek Pesdirz je 1831–1833 zgoscen tudi v Gribljah (h. 50, 20, 11, 42, 53 + roz. Pesdirz h. 10) — vzporedno s Krasincem; samo prepis.
 - Nadaljevanje: trakovi s17–s146 (v delovni mapi, necommitani).
+
+## Nadaljevanje 69: Griblje 1:1 — del 2 (3. 12. 2026) — P412
+
+- Prebrani trakovi s17–s25 → del 2 (1836–1840) v `p267-griblje-1to1.md`; vzajemni poroki his (9×63, 39×8), Peddirz h. 41 (1836) in h. 32 (1839). Nadaljevanje: s36–s62.
