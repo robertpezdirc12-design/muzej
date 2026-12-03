@@ -7,11 +7,11 @@ Pregled je izpeljan iz registra `p269-griblje-krsti-register.csv` (prepis p268, 
 | Knjiga | Vpisov | Vpisov z vsaj enim [~] | [~] pri očetu | [~] pri materi | [~] pri botrih | [~] pri otroku/datumu |
 |---|---:|---:|---:|---:|---:|---:|
 | 01729 | 516 | 115 | 26 | 43 | 86 | 8 |
-| 01730 | 352 | 133 | 58 | 72 | 100 | 5 |
+| 01730 | 352 | 125 | 56 | 69 | 94 | 5 |
 | 01731 | 425 | 336 | 189 | 207 | 256 | 3 |
 | 04104 | 293 | 78 | 34 | 28 | 36 | 0 |
 
-Kontrolni seznam (očetov ali materin priimek negotov/manjka): **515 vpisov**. Pri preverbi ima prednost očetov priimek, ker nosi družinsko pripadnost otroka v poznejših virih.
+Kontrolni seznam (očetov ali materin priimek negotov/manjka): **511 vpisov**. Pri preverbi ima prednost očetov priimek, ker nosi družinsko pripadnost otroka v poznejših virih.
 
 ## Kontrolni seznam
 
@@ -94,10 +94,6 @@ Kontrolni seznam (očetov ali materin priimek negotov/manjka): **515 vpisov**. P
 | 01730 / b029 | 9. 3. 1834 | Maria | 4 | — | Hellena [~] | očetov priimek, materin priimek |
 | 01730 / b042 | 15. 3. 1836 | Margaretha | 20 | Mathias Kubleš [~] | Anna Malešič | očetov priimek |
 | 01730 / b044 | 5. 7. 1836 | Anna | 19 | (oče ni vpisan) | Anna Šimič | očetov priimek |
-| 01730 / b049 | 15. 4. 1837 | Johann | 5 | Johann Strucelj | Katharina [~] | materin priimek |
-| 01730 / b049 | 19. 4. 1837 | Johann | 7 | Johann Toš [~] | Hellena Strauss | očetov priimek |
-| 01730 / b052 | 28. 9. 1837 | Michael | 65 | Nicolaus Milch | Margaretha Prodarič [~] | materin priimek |
-| 01730 / b056 | 14. 2. 1838 | Mathias | 35 | Peter [~] | Maria Jakoščič [~] | očetov priimek, materin priimek |
 | 01730 / b057 | 24. 2. 1838 | Mathias | 44 | Mathias Strucelj | Barbara Peteh [~] | materin priimek |
 | 01730 / b057 | 21./22. 3. 1838 | Georg | 48 | Johann Klobučar | Anna Klepec [~] | materin priimek |
 | 01730 / b059 | 9. 9. 1838 | Catharina | 37 | Michael Štefan [~] | Catharina Krischan | očetov priimek |

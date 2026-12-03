@@ -1641,3 +1641,9 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 - Preverjene slike 1836–1837 (konec dela 10); popravki v p268 in izpeljanih datotekah.
 - Popravki: b046 oče Maria-e (h. 73) Hijeronimus von Thianich potrjen, boter Georg Gerdešič (prej »Sedlič«); b047 botra Agnes (h. 46) Barbara Kruzel (prej »Krišan«); b048 oče Joseph-a (h. 20) Mathias Krišan potrjen.
 - Negotovo ostaja: družina Margaretha-e (b042, h. 20).
+
+## Nadaljevanje 282: Preverba negotovih branj 01730, slike b049–b056 (P626)
+
+- Preverjene slike 1837–1838 (del 11); popravki v p268 in izpeljanih datotekah.
+- Popravki: b049 boter Ana-e (h. 22) Michael **Pošek** (prej »Deklič«); mati Johanna (h. 5) Katharina Agnič, botra Maria Klebec (prej »Klobučar«); oče Johanna (h. 7) Johann Tošer; b052 botra Matthaeus-a (h. 3) Mathias Filak in Michaela (h. 50) Mathias Strucelj; mati Michaela (h. 65) Margaretha Prodarič potrjena; b054 boter Martina (h. 24) Mathias **Šunič** (prej »Šumic«); b056 botra Maria-e (h. 68) Anna Pošek potrjena; starša Mathias-a (h. 35) Peter Brinc in Maria **Jaklevič** (prej »Jakoščič«).
+- Negotovo ostaja: botri Johanna (b049, h. 7).
