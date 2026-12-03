@@ -1228,3 +1228,7 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 ## Nadaljevanje 196: Krsti 04104 del 37 (b149–b152) — P540
 
 - 6 vpisov (jan–maj 1882). Knjiga 04104: 212, skupaj **989**.
+
+## Nadaljevanje 197: Krsti 04104 del 38 (b153–b156) — P541
+
+- 4 vpisi (jun–okt 1882). Knjiga 04104: 216, skupaj **993**.

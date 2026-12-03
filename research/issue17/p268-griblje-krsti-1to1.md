@@ -1789,3 +1789,14 @@ Opomba: na b147 ni gribljskih vpisov; na tej strani se leto 1881 zaključi (»Fi
 | b152 | 22. 4. 1882 | Barbara | Griblje 46 | Marko Klobučar | Katarina Milek | Janez Jakoščič, Agnes Strucelj |
 
 **Opažanja dela 37 (04104):** 6 vpisov; v tej knjigi skupaj 212, v vseh knjigah 989.
+
+## Knjiga 04104, del 38: slike b153–b156 (junij–oktober 1882)
+
+| Slika | Datum | Otrok | Hiša | Oče | Mati | Botra / boter |
+|---|---|---|---|---|---|---|
+| b153 | 13./14. 6. 1882 | Maria | Griblje 31 | Joannes Požek | Maria, roj. Borine [~] | Anton Brodarič, Katharina Kuhar |
+| b154 | 14. 8. 1882 | Johann | Griblje 65 | Mathias Milek | Catharina Starašinič | Peter Perdirec, Barbara Adlešič |
+| b155 | 23. 8. 1882 | Maria | Griblje 41 | Mathias Hušič | Agnes, roj. Jakoščič | Johann Jakoščič, Maria Jakoščič |
+| b156 | 11./12. 10. 1882 | Barbara | Griblje 5 | Peter Brinc | Maria Starašinič, vdova Strucelj | Jakob Totter, Dora Križan |
+
+**Opažanja dela 38 (04104):** 4 vpisi; v tej knjigi skupaj 216, v vseh knjigah 993.
