@@ -974,3 +974,11 @@ Slika b001 je platnica, b002 naslovni list (»Podzemelj R 1848–1870«). Nova k
 | b098 | 19. 5. 1861 | Markus | Griblje 50 | **Markus Pezdirec** | Margaretha Klepec | **Georg Pezdirec**, Anna [~] |
 
 **Opažanja dela 24 (01731):** 10 vpisov; v tej knjigi skupaj 271, v obeh knjigah 623. Kraj zdaj zapisan »Grublje«. Prvič oblika s črko z: **Pezdirec** (mati Anna h. 64, boter Peter; dvojčka Marcus in Michael, h. 42, oče Georg Pezdirec).
+
+## Knjiga 01731, del 25: slike b099–b102 (maj 1861 – november 1861)
+
+| Slika | Datum | Otrok | Hiša | Oče | Mati | Botra / boter |
+|---|---|---|---|---|---|---|
+| b102 | 30. 10. 1861 | Maria | Griblje 34 | Ivan Filak | Anna [~] | Georg Želko, Anna Kraus [~] |
+
+**Opažanja dela 25 (01731):** le 1 gribljski vpis; v tej knjigi skupaj 272, v obeh knjigah 624. Slika b099 je duplikat b098 z vloženo sodno razglasitvijo smrti (Gradac, 1941); sliki b100 in b101 brez gribljskih vpisov (v Podzemlju 3. 8. 1861 oče Andreas Pezdirec).
