@@ -1426,6 +1426,6 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 ## Nadaljevanje 245: Časovnica hiš krstov, pregled negotovih branj, prva preverba (P589)
 
 - `p270-griblje-krsti-hise-casovnica.md`: 1586 krstov po 81 hišnih številkah (1797–1885) + 11 brez hiše.
-- `p270-griblje-krsti-negotova-branja.md`: obseg [~] po knjigah (vpisi z vsaj enim [~]: 01729 331, 01730 219, 01731 336, 04104 78) in kontrolni seznam 757 vpisov.
+- `p270-griblje-krsti-negotova-branja.md`: obseg [~] po knjigah (vpisi z vsaj enim [~]: 01729 331, 01730 219, 01731 336, 04104 78) in kontrolni seznam 756 vpisov (po popravku b003).
 - Vse izpeljane datoteke zdaj gradi ena skripta `p270_build_derived.py` (register CSV, kazalo, časovnica, negotova branja).
 - Preverba na izrezu b003 (01729): branje popravljeno v Pederz/Posegg (prej Piderz/Josegg/Cosez/Poderz [~]) in popravljeno tudi v p268.
