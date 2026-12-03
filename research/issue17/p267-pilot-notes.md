@@ -717,3 +717,7 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 ## Nadaljevanje 74: Griblje 1:1 DOKONCANO + zdruzitev PR #66 (4. 12. 2026) — P417
 
 - Prebrani trakovi s127–s146 → del 7 (1870–1873) + skupni povzetek. **Serija Griblje 1:1 je s tem skozi vso knjigo 1828–1873 zakljucena** (7 delov, dokument p267-griblje-1to1.md). Naslednja moznost: 1:1 za preostale kraje ali primerjava z rojstnimi/mrliskimi knjigami.
+
+## Nadaljevanje 75: Gradac (vas) 1:1 — del 1 (5. 12. 2026) — P418
+
+- Nova serija po zakljuceni Griblje: Gradac kot vas (Gradac 1/grad ze v p267-gradac1-1to1.md). Generiranih 71 trakov `ga/g{n}.jpg` (118 vrstic z omembo Gradca), prebrani s04–s16 → `p267-gradac-1to1.md` del 1 (1829–1836, 23 vpisov). Gradac se poroca navzven in znotraj vasi; nevesta stara 15 (1835). Nadaljevanje: s17–s146.
