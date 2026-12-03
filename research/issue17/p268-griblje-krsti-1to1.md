@@ -1310,3 +1310,15 @@ Slika b001 je platnica, b002 naslovni list (»Podzemelj R 1848–1870«). Nova k
 | b012 | 15. 11. 1871 | Johann | Griblje 22 | Johann Milih | Mare Križan | Marko Peček, Mare Stubler |
 
 **Opažanja dela 2 (04104):** 7 vpisov; v tej knjigi skupaj 14, v vseh knjigah 791. Slika b009 brez gribljskih vpisov. Družine iz 01731 se nadaljujejo: Klobučar × Pezdirec (h.48), Peter Pezdirec × Katarina Pehlič (h.20), Štraus × Dragoš (h.72).
+
+## Knjiga 04104, del 3: slike b013–b016 (november 1871 – marec 1872)
+
+| Slika | Datum | Otrok | Hiša | Oče | Mati | Botra / boter |
+|---|---|---|---|---|---|---|
+| b013 | 25. 11. 1871 | Maria | Griblje 6 | Mathias Jakoščič | Anna Želko | Jure Žunič, Anna Dragoš |
+| b013 | 22. 12. 1871 | Barbara | Griblje 10 | Marius Kure [~] | Anna Skala | Jure Tašič, Marjeta Kralj |
+| b014 | 5. 1. 1872 | Mathias | Griblje 11 | Mathias Žunič | Catharina Dragoš | Georg Šimič, Anna Jakoščič |
+| b015 | 16. 2. 1872 | Mathias | Griblje 70 | Mathias Pezdirec | Dora Jakoščič | Mathias Stubler, Bara Brodarič |
+| b016 | 11. 3. 1872 | Maria | Griblje 3 | Peter Križan | Dora Križan | Jure Šimić [~], Maria [~] |
+
+**Opažanja dela 3 (04104):** 5 vpisov; v tej knjigi skupaj 19, v vseh knjigah 796. Mathias Pezdirec × Dora Jakoščič (h.70): tretji otrok (1867, 1869, 1872).
