@@ -500,3 +500,18 @@ Na b025 ni gribljskih vpisov.
 | b136 | 17. 7. 1847 | Anna | Griblje 72 | Lorenz [~] | Agnes [~] | Johann [~], [~] |
 
 **Opažanja dela 22:** Skupaj: **339 vpisov**.
+
+## Knjiga 01730, del 23: slike b137–b140 (september 1847 – november 1847)
+
+| Slika | Datum | Otrok | Hiša | Oče | Mati | Botra / boter |
+|---|---|---|---|---|---|---|
+| b137 | 16. 8. 1847 | Johann | Griblje [~] | Georg [~] | Anna [~] | Johann [~], Katharina [~] |
+| b137 | 27. 8. 1847 | Mathias | Griblje 56 | Markus Krischan | Maria [~] | Mathias Klobučar, Katharina [~] |
+| b138 | 12. 10. 1847 | Thomas | Griblje 26 | Jakob [~] | Maria [~] | Georg [~], Maria [~] |
+| b138 | 14. 10. 1847 | Mathias | Griblje 42 | Georg [~] | Katharina [~] | Mathias [~], Maria **Pszdirz** [~] |
+| b138 | 19. 10. 1847 | Johann | Griblje 31 [~] | Joseph [~] | Anna [~] | Jakob [~], Katharina [~] |
+| b138 | 21. 10. 1847 | Nikolaus | Griblje 18 | Nicolaus Milch | Katharina [~] | Anton [~], Katharina [~] |
+| b138 | 29. 10. 1847 | Katharina | Griblje 6 | Johann [~] | Anna Dragoš | Johann [~], Katharina [~] |
+| b140 | 15. 11. 1847 | Katharina | Griblje 53 | Johann [~] | Katharina [~] | Joseph **Plat**, Katharina [~] |
+
+**Opažanja dela 23:** slika b139 brez gribljskega vpisa. Skupaj: **347 vpisov**.

@@ -882,3 +882,7 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 ## Nadaljevanje 111: Krsti 01730, del 22 (b133–b136) — P454
 
 - 9 vpisov (mar–jul 1847); skupaj **339**.
+
+## Nadaljevanje 112: Krsti 01730, del 23 (b137–b140) — P455
+
+- 8 vpisov (avg–nov 1847); skupaj **347**. Ostane še b141–b143 (konec knjige 01730).
