@@ -1348,3 +1348,19 @@ Slika b001 je platnica, b002 naslovni list (»Podzemelj R 1848–1870«). Nova k
 | b024 | 22. 11. 1872 | Katharina | Griblje 39 | Nicolaus Šimić | Katharina Jakoščič | Peter Klobučar, Barbara Brodarič |
 
 **Opažanja dela 5 (04104):** 5 vpisov; v tej knjigi skupaj 31, v vseh knjigah 808. Slika b022 brez gribljskih vpisov. Na b024 je isti vpis (Šimić, h.39) pod št. 106 ponovljen in prečrtan — štet samo enkrat. Johann Pezdirec × Anna Jakoščič (h.40) nadaljujeta serijo iz 01731.
+
+## Knjiga 04104, del 6: slike b025–b028 (december 1872 – april 1873)
+
+| Slika | Datum | Otrok | Hiša | Oče | Mati | Botra / boter |
+|---|---|---|---|---|---|---|
+| b025 | 26./27. 12. 1872 | Maria | Griblje 66 | Johan [~] | Mathias Milik [~] | Peter Brinc, Katharina Pezdirec |
+| b025 | 29. 12. 1872 | Maria | Griblje 29 | Peter Millik | Anna Križan | Matthias Brinc, Barbara Peček |
+| b026 | 5. 1. 1873 | Johann | Griblje 67 | Mathias Jakoščič | Maria Pezdirec | Jure Pezdirec, Katharina Novak |
+| b026 | 15. 1. 1873 | Anna | Griblje 15 | Nicolaus Muc | Margareta Jaklić | Georg Kralj, Maria Peček |
+| b026 | 18. 1. 1873 | Mathias | Griblje 5 | Johann Štrucelj | Maria Starašinić | Mathias Štrucelj, Maria Totter |
+| b027 | 7. 2. 1873 | Mathias | Griblje 7 | Andreas Totter | Margareta Štrucelj | Johann Štrucelj, Anna [~] |
+| b028 | 10. 3. 1873 | Anna | Griblje 16 | Mathias Filak [~] | Anna Nemanič | Georg Filak [~], Dora Križan |
+| b028 | 2. 4. 1873 | Mathias | Griblje 34 | Johann Filak | Anna Pehlič | Georg Križan, Katharina Želko |
+| b028 | 3./4. 4. 1873 | Maria | Griblje 37 | Michael Husić | Katharina Kambič | Mathias Urh, Maria Pehlič |
+
+**Opažanja dela 6 (04104):** 9 vpisov; v tej knjigi skupaj 40, v vseh knjigah 817. Prehod v leto 1873 (b026).
