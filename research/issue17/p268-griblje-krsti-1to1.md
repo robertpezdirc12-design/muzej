@@ -1193,3 +1193,20 @@ Slika b001 je platnica, b002 naslovni list (»Podzemelj R 1848–1870«). Nova k
 | b161 | 16. 6. 1868 | Margareta | Griblje 40 | Joanes Pezdirec | Anna Jakoščič | Janez Klobučar, Maria Šimić |
 
 **Opažanja dela 40 (01731):** 4 vpisi; v tej knjigi skupaj 378, v obeh knjigah 730. Slika b158 je ponovni posnetek strani b157 (vstavljen listek župnijskega urada, 1941: smrt Marije Oberman roj. Urh, roj. 24. 3. 1868); b159 brez gribljskih vpisov. Janez Pezdirec × Anna Jakoščič (h.40) nadaljujeta (1865, 1867, 1868).
+
+## Knjiga 01731, del 41: slike b162–b165 (julij–december 1868)
+
+| Slika | Datum | Otrok | Hiša | Oče | Mati | Botra / boter |
+|---|---|---|---|---|---|---|
+| b162 | 22. 7. 1868 | Marjeta | Griblje 47 | Peter Klobučar | Mare Jakoščič | Miko Šimić, Neža Štrucelj [~] |
+| b162 | 17. 8. 1868 | Maria | Griblje 65 | Mathias Milih [~] | Margaretha Klobučar | Jakob Kukar [~], Katharina Pezdirec |
+| b162 | 1. 9. 1868 | Katharina | Griblje 72 | Marko Štraus | Katharina Dragoš | Mathias Štrucelj, Mare Dragoš |
+| b163 | 17. 9. 1868 | Anna | Griblje 37 | Michael Husić | Katharina Kambič [~] | Mathe Urlih [~], Maria Pehlič [~] |
+| b163 | 9. 10. 1868 | Anna | Griblje 64 | Mathias Verbiščar [~] | Anna Pezdirec | Mathe Pezdirec, Mara Jakoščič |
+| b163 | 8. 10. 1868 | otrok, krščen v sili (Nothgetauft) | Griblje 15 | Miko Muc | Margareta Jaklić | — |
+| b163 | 27. 10. 1868 | Joanes | Griblje 49 | Anton Brodarič | Bara Pezdirec | Mathe Pehlič, Katarina Pezdirec |
+| b164 | 9./10. 11. 1868 | Mathias | Griblje 6 | Mathias Jakoščič | Anna Želko | Mathe Žunič, Anna Dragos |
+| b164 | 12. 11. 1868 | Andreas | Griblje 7 | Andreas Totter | Margareta Štrucelj [~] | Josef Štrucelj, Maria Štrucelj |
+| b165 | 29. 11. 1868 | Joanes | Griblje 19 | Janez Križan | Katharina Jaklić | Peter Klebec [~], Marjeta Muc [~] |
+
+**Opažanja dela 41 (01731):** 10 vpisov; v tej knjigi skupaj 388, v obeh knjigah 740. Hiša 64: Mathias × Anna Pezdirec (prim. mati Anna Pezdirec h.64 1864–1865); Anton Brodarič × Bara Pezdirec (h.49).
