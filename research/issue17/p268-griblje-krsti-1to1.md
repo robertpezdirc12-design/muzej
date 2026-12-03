@@ -1590,3 +1590,21 @@ Opomba: na b093–b095 ni gribljskih vpisov (začetek leta 1878).
 | b096 | 25. 4. 1878 | Johann | Griblje 29 | Peter Milek | Anna Križan | Johann Požek, Barbara Adlešič |
 
 **Opažanja dela 23 (04104):** 3 vpisi; v tej knjigi skupaj 129, v vseh knjigah 906.
+
+## Knjiga 04104, del 24: slike b097–b100 (april–avgust 1878)
+
+Opomba: na b098 ni gribljskih vpisov.
+
+| Slika | Datum | Otrok | Hiša | Oče | Mati | Botra / boter |
+|---|---|---|---|---|---|---|
+| b097 | 25. 4. 1878 | (brez imena, vpis brez botrov) | Griblje 44 | Mathias Strucelj | Agnes, roj. Klobučar | — |
+| b097 | 26. 4. 1878 | Joannes | Griblje 11 | Mathias Žunič | Katharina, roj. Jakoščič | Mathias Jakoščič, Anna Šimec |
+| b097 | 28./29. 4. 1878 | Anna | Griblje 1 | Nicolaus Željko | Anna, roj. Jakoščič | Johann Jakoščič, Agnes Jakoščič |
+| b097 | 1. 5. 1878 | Maria | Griblje 43 | Johann Ulešič [~] | Maria, roj. Brula [~] | Marcus Straus, Catharina Klobučar |
+| b099 | 30. 6./1. 7. 1878 | Margaretha | Griblje 69 | Nicolaus Perdič | Katharina, roj. Adlešič | Johann Pezdirec, Katharina Kambič |
+| b099 | 9. 7. 1878 | Nicolaus | Griblje 55 | Nicolaus Šimec | Maria Pezdirec | Marko Straus, Ana Kukar |
+| b100 | 7. 8. 1878 | Catharina | Griblje 8 | Johann Jakoščič | Maria Urh | Ive Dragoš, Catharina Klobučar |
+| b100 | 11. 8. 1878 | Anna | Griblje 48 | Johann Klobučar | Barbara, roj. Pezdirec | Anton Brodarič, Agnes Strucelj |
+| b100 | 19./20. 8. 1878 | Petrus | Griblje 53 | Johann Pezdirec | Anna, roj. Terdič | Anton Brodarič, Anna Dragoš |
+
+**Opažanja dela 24 (04104):** 9 vpisov; v tej knjigi skupaj 138, v vseh knjigah 915.
