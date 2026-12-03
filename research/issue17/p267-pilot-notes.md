@@ -713,3 +713,7 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 ## Nadaljevanje 73: Griblje 1:1 — del 6 (4. 12. 2026) — P416
 
 - Prebrani trakovi s109–s122 → del 6 (1867–1869). ★ Poroka Pezdirc × Pezdirc (24. 2. 1867, Griblje 50 × Podzemelj 10); zenin star 71 (1868). Nadaljevanje: s127–s146.
+
+## Nadaljevanje 74: Griblje 1:1 DOKONCANO + zdruzitev PR #66 (4. 12. 2026) — P417
+
+- Prebrani trakovi s127–s146 → del 7 (1870–1873) + skupni povzetek. **Serija Griblje 1:1 je s tem skozi vso knjigo 1828–1873 zakljucena** (7 delov, dokument p267-griblje-1to1.md). Naslednja moznost: 1:1 za preostale kraje ali primerjava z rojstnimi/mrliskimi knjigami.

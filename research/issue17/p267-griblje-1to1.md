@@ -133,3 +133,28 @@ Griblje (v viru Grüblen/Grible) so najpogostejši kraj poročne knjige Podzemel
 | 3. 2. 1869 | Janez Millik (22, 34, vdovec) | Maria Križan (Griblje 63, 28) — znotraj Gribelj |
 
 **Opažanja dela 6:** ★ 24. 2. 1867 poroka Pezdirc × Pezdirc (Jure, Griblje 50 × Margareta, Podzemelj 10); na s122 tudi Joži Pezdirc (Kloster 52). Nadaljevanje: skeni s127+.
+## Del 7 (zadnji): 1870–1873 (skeni s127–s146)
+
+| Datum | Ženin (Griblje hiša, starost) | Nevesta (hiša, starost) |
+|---|---|---|
+| 16. 2. 1870 | Janez Totter (Griblje 7, 32) | Maria Brinc (Griblje 74, 25) — znotraj Gribelj |
+| 23. 2. 1870 | Peter Millik (Griblje 29, 25) | Anna Križan (Griblje 66, 23) — znotraj Gribelj |
+| 8. 2. 1871 | Peter Križan (Griblje 3, 23) | Dora Križan (Griblje 35, 22) — enak priimek, znotraj Gribelj |
+| 15. 2. 1871 | Janez Jakoščič (Griblje 8, 28) | Anna Brodarič (Krasinec 7, 21) |
+| 25. 10. 1871 | Mathe Jakoščič (Griblje 13, 41, vdovec) | Maria Filak (Griblje 31, 27) — znotraj Gribelj |
+| 29. 11. 1871 | Jure Starašinič (Cerkovice 14, 37, vdovec) | Maria Kralj (Griblje 17, 25) |
+| 31. 1. 1872 | Johann Križan (Griblje 66, 28) | Katharina Milik (Griblje 22, 28) — znotraj Gribelj |
+| 24. 11. 1872 | Michael Ložar (Griblje 57, župnija Črnomelj, 27) | Barbara Starašinič (Krasinec 24, 22) |
+| 29. 1. 1873 | Anton Kure (Griblje 62, 35, vdovec) | Barbara Križan (Griblje 63, 19) — znotraj Gribelj |
+| 5. 2. 1873 | Mathias Brinc (Griblje 28, 35) | Maria Mavrin (Črnovice 15, 28) |
+| 19. 2. 1873 | Peter Klebec (Griblje 2, 24) | Maria Jakoščič (Cerkovice 7, 18) |
+| 19. 2. 1873 | Miklo Županič (Griblje 28/31, 31) | **Maria Kambič (Griblje 73, 23)** — znotraj Gribelj |
+| 6. 1873 (datum nepopoln) | Mathias Jakoščič (Griblje 13) | Maria Križan (Griblje 62) — znotraj Gribelj |
+
+**Opažanja dela 7:** na s132 Georg Pezdirc (Gradac 4) × Theresia Šeritar (Podzemelj 11); na s145 **Peter Pezdirc (Krasinec 28, 46, vdovec)** × Anna Kralj (Metlika 10, 21) in Georg Kralj × **Anna Pezdirc (Podzemelj 28, 23)** — samo prepisi.
+
+## Skupni povzetek serije Griblje 1:1 (1828–1873)
+
+Griblje so skozi celotno obdobje izrazito endogamna vas: velik delež porok znotraj vasi, pogoste vzajemne poroke dveh hiš isti dan (npr. 1836 hiši 9 × 63; 1868 hiši 46 × 65) in poroke z enakim priimkom obeh zakoncev. Vodilni priimki: Križan, Klobučar, Šimič, Filak, Milik/Millik, Brinc, Jakoščič, Kambič. Priimek **Pesdirz/Pesdirc/Pezdirc** se v Gribljah pojavlja skozi vsa desetletja (1831–1833 zgoščeno; 1867 celo poroka Pezdirc × Pezdirc) — vzporedno s Krasincem, Priložjem (samo posredno) in Podzemljem; dokumentirani so izključno prepisi iz vira, brez sklepov o sorodstvu med nosilci priimka.
+
+*— KONEC serije Griblje.*
