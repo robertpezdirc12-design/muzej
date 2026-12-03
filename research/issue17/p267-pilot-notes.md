@@ -1124,3 +1124,7 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 ## Nadaljevanje 170: Krsti 04104 del 11 (b045–b048) — P514
 
 - 10 vpisov (nov 1874–jan 1875); knjiga 04104: 76, skupaj **853**. Prehod v 1875 na b047; dva vpisa brez očeta.
+
+## Nadaljevanje 171: Krsti 04104 del 12 (b049–b052) — P515
+
+- 6 vpisov (feb–maj 1875); knjiga 04104: 82, skupaj **859**.

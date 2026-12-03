@@ -1437,3 +1437,16 @@ Opomba: na b041 ni gribljskih vpisov.
 | b048 | 26. 1. 1875 | Maria | Griblje 28 | Georg Požek [~] | Margaretha Hužar [~] | Mathias Milek, Anna Požek |
 
 **Opažanja dela 11 (04104):** 10 vpisov; v tej knjigi skupaj 76, v vseh knjigah 853. Prehod v leto 1875 na b047. Dva vpisa brez očeta (b047 h.30, b048 h.45) — pri b048 je v stolpcu zakonskosti označeno nezakonsko; imeni mater in botrov tam delno negotovi [~].
+
+## Knjiga 04104, del 12: slike b049–b052 (februar–maj 1875)
+
+| Slika | Datum | Otrok | Hiša | Oče | Mati | Botra / boter |
+|---|---|---|---|---|---|---|
+| b049 | 7./8. 2. 1875 | Catharina | Griblje 34 | Johann Filak | Anna Pehlič | Georg Željko [~], Maria Straus |
+| b049 | 11./12. 2. 1875 | Michael | Griblje 37 | Michael Flušič [~] | Katharina Kambič | Mathias Urh, Anna Pezdirec |
+| b049 | 12. 2. 1875 | Maria | Griblje 74 | Mathias Kambič | Katharina Brinc | Johann Milek, Barbara Popovac [~] |
+| b050 | 24. 3. 1875 | Johann | Griblje 33 | Mathias Pehlič | Maria Huščič [~] | Johann Pezdirec, Barbara Brodarič |
+| b051 | 28. 4. 1875 | Anna | Griblje 29 | Peter Milek | Anna Križan | Johann Milešič [~], Anna Požek |
+| b052 | 22./23. 5. 1875 | Catharina | Griblje 64 | Mathias Verbžar [~] | Anna Pezdirec | Markus Požek, Maria Jakoščič |
+
+**Opažanja dela 12 (04104):** 6 vpisov; v tej knjigi skupaj 82, v vseh knjigah 859.
