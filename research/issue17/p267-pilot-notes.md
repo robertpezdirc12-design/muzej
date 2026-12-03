@@ -794,3 +794,8 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 - Prenesena celotna knjiga **01730: 143 slik** (`baptism-work/01730/b001–b143`, 3 CI serije). b001 platnica potrjuje »Liber Baptismalis 1829–1847«.
 - Format: leva stran datum/kraj (»Grüble«)/hiša/otrok/spol, desna stran oče/mati/botri/krstitelj. Pilot v novem dokumentu `p268-griblje-krsti-1to1.md` (b002–b004): 5 gribljskih krstov 1829; med botri že 1829 zapisi Pesdirz (Catharina, Mathias, Mare).
 - Naslednje: prepis 01730 naprej po slikah; vzporedno prenos 01731 (186 slik) in začetka 04104 ter repa 01729.
+
+## Nadaljevanje 91: Krsti 01730, del 2 (b005–b008) — P434
+
+- Vpisanih 6 gribljskih krstov maj–oktober 1829 (en mrtvorojen, Griblje 22). Pesdirz/Pidirz kot matere (h. 33; h. 10) in boter (h. 71) — samo prepis.
+- Prenos 01731: seriji 1 (1–48) končana, serija 2 (49–96) teče (run 47087356505).
