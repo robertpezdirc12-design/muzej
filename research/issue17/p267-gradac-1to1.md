@@ -46,3 +46,20 @@ Gradac kot vas (hišne številke 2–75) je po številu vpisov največji še neo
 | 12. 2. 1840 | Martin Niklič [~] (18, 44) | Anna Salovo [~], roj. Jedl… [~] (Gradac 5, 26, vdova) — znotraj Gradca |
 
 **Opažanja dela 2:** hiša Gradac 15 se v treh letih dvakrat poroči z Otokom 18 (Marentič × Jurajščič 1836 in 1838 — samo prepis, brez sklepov o sorodstvu). Vrstica s25 (12. 2. 1840) razrešuje grobo negotovost »Gradac?/Grible?«: obe strani sta Gradac (hiši 18 × 5). Nadaljevanje: pozni skeni s26+ (1840–1873).
+
+## Del 3: 1841–1859 (skeni s30–s72)
+
+| Datum | Ženin (Gradac hiša, starost) | Nevesta (hiša, starost) |
+|---|---|---|
+| 14. 6. 1841 | Joseph Šime… [~] (26, 31, vojak k. k. regimente [~]) | Agnes Ivanč [~] (Kloster 37, 40, vdova) |
+| 7. 11. 1841/42 [~] | Martin Mihelič (Svet… [~] 1, 31) | Katharina Mihelič (Gradac 16, 30) — enak priimek obeh |
+| 16./18. 2. 1843 | Nicolaus Gregorič (8, 28, vdovec) | Maria Tomc (Kapluše 3, 21) |
+| 25. 1. 1846 | Mathias Kraljič [~] (Krasinec [~] 31, 41) | Anna Galovc (Gradac 19, 34) |
+| 27. 9. 1857 | Johann Kreisel [~] (49, 23) | Apolonia Klemenčič (Gradac 35, 23) — znotraj Gradca |
+| 18. 1. 1858 | Franz Marentič (14, 25) | Margareta … [~] (Gradac 53, 23) — znotraj Gradca |
+| 18. 1. 1858 | Mathias Dotter [~] (29, 36) | Margareta Švajga [~] (Gradac 32, 27) — znotraj Gradca |
+| 14. 2. 1858 | Simon Horvatin [~] (25, 25) | Gertrud Lorman [~] (Gradac 23, 19) — znotraj Gradca |
+| 20. 2. 1859 | Mathias Filak (… 19, 30) | nevesta [~], vdova (Gradac 47, 35) |
+| 17. 10. 1859 | Franz Wagner (31, 30, tesar z Bohemije [~]) | … Eval [~] (Gradac 35, 25) — znotraj Gradca |
+
+**Opažanja dela 3:** v letih 1840–1856 je Gradac v facts redko zabeležen (le hiše 8, 16, 22 v katalogu hiš) — deloma odraz vira, deloma grobih prepisov tega obdobja. Od 1857 se vasi vrne gostota vpisov, pretežno porok znotraj Gradca (49×35, 14×53, 29×32, 25×23, 31×35). Vrstice Gradac 1 (s69–s73) so v grajskem dokumentu. Nadaljevanje: skeni s74+.
