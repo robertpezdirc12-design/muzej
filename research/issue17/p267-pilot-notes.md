@@ -1332,3 +1332,7 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 ## Nadaljevanje 222: Krsti 01729 del 14 (b053–b056) — P566
 
 - 10 vpisov (jan–avg 1804), dvojčici h.37. Knjiga 01729: 128, skupaj **1198**.
+
+## Nadaljevanje 223: Krsti 01729 del 15 (b057–b060) — P567
+
+- 11 vpisov (sep–dec 1804), b057 brez Gribelj. Knjiga 01729: 139, skupaj **1209**.
