@@ -1958,3 +1958,13 @@ Opomba: na b195 ni gribljskih vpisov.
 | b196 | 17./18. 11. 1885 | Mathias | Griblje 73 | Nikolaus Županič | Katharina, roj. Pezdirec | Anton Cajnar, Maria Starašinič |
 
 **Opažanja dela 48 (04104):** 10 vpisov; v tej knjigi skupaj 292, v vseh knjigah 1069.
+
+## Knjiga 04104, del 49: slike b197–b200 (november–december 1885) — KNJIGA ZAKLJUČENA
+
+Opomba: na b197 in b198 ni gribljskih vpisov; b200 je platnica. Knjiga 04104 je s tem prepisana v celoti (b001–b200).
+
+| Slika | Datum | Otrok | Hiša | Oče | Mati | Botra / boter |
+|---|---|---|---|---|---|---|
+| b199 | 30. 12. 1885 | Anton | Griblje 3 | Peter Brinc | Marija, roj. Starašinič | Peter Križan, Marjeta Totar |
+
+**Opažanja dela 49 (04104):** 1 vpis. **Knjiga 04104 skupaj 293 vpisov** (januar 1871–december 1885); v vseh do zdaj prepisanih knjigah 1070.

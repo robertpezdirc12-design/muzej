@@ -1272,3 +1272,7 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 ## Nadaljevanje 207: Krsti 04104 del 48 (b193–b196) — P551
 
 - 10 vpisov (jul–nov 1885); b195 brez Gribelj. Knjiga 04104: 292, skupaj **1069**.
+
+## Nadaljevanje 208: Krsti 04104 del 49 (b197–b200) — KNJIGA 04104 KONČANA — P552
+
+- 1 vpis; b197/b198 brez Gribelj, b200 platnica. **Knjiga 04104 kompletna: 293 vpisov (1871–1885)**; skupaj **1070**. Naprej knjiga 01729 (1797–1828).
