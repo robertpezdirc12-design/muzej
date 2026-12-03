@@ -956,3 +956,7 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 ## Nadaljevanje 128: Krsti 01731 del 15 (b059–b062) — P472
 
 - 10 vpisov (maj–nov 1856); knjiga 01731: 202, skupaj **554**. Zadnji prenos 01729 145–189 v teku; push po zaključku CI.
+
+## Nadaljevanje 129: Krsti 01731 del 16 (b063–b066) — P473
+
+- 4 vpisi (dec 1856–apr 1857); knjiga 01731: 206, skupaj **558**. Knjiga 01729 zdaj kompletna (209/209 slik). b066 = duplikat b065 z listino 1870.

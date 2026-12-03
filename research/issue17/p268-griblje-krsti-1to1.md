@@ -842,3 +842,14 @@ Slika b001 je platnica, b002 naslovni list (»Podzemelj R 1848–1870«). Nova k
 | b062 | 9. 11. 1856 | Katharina | Griblje 47 | Peter Klobučar | Maria [~] | Mathias [~], **Maria Pedirz** [~] |
 
 **Opažanja dela 15 (01731):** 10 vpisov; v tej knjigi skupaj 202, v obeh knjigah 554. Oče Georg Pedirz h. 41; mati Maria Pedirz h. 67 in h. 13; boter Peter Pedirz; botra Eva Pedirz.
+
+## Knjiga 01731, del 16: slike b063–b066 (december 1856 – april 1857)
+
+| Slika | Datum | Otrok | Hiša | Oče | Mati | Botra / boter |
+|---|---|---|---|---|---|---|
+| b063 | 5. 12. 1856 | Katharina | Griblje 29 | Mathias Milch | Katharina [~] | Michael [~], Barbara [~] |
+| b064 | 2. 1. 1857 | Mathias | Griblje 41 | Markus [~] | Anna [~] | Johann [~], Anna [~] |
+| b065 | 21. 3. 1857 | Margareth | Griblje 9 | Johann Jakoščič [~] | Maria [~] | Georg [~], Anna [~] |
+| b065 | 5. 4. 1857 | Joannes | Griblje 58 | Markus [~] | Anna Brinc | Nikolaus [~], Katharina [~] |
+
+**Opažanja dela 16 (01731):** 4 vpisi; v tej knjigi skupaj 206, v obeh knjigah 558. Slika b066 je duplikat odprtja b065 z vloženo listino iz leta 1870 (Semič), brez novih gribljskih vpisov. Od 1857 se v knjigi pojavlja zapis kraja »Grible«.
