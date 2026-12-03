@@ -1,0 +1,187 @@
+# Griblje — krsti 1797–1885: register in kazalo priimkov (P588)
+
+Izpeljano programsko iz imenskega prepisa `p268-griblje-krsti-1to1.md`. Strojno berljiv register vseh vpisov je v `p269-griblje-krsti-register.csv` (en vpis = ena vrstica: knjiga, slika, datum, otrok, hiša, oče, mati, botri — tako, kot so zapisani v prepisu).
+
+**Metodologija:** priimki so šteti **tako, kot so zapisani** — različne oblike (npr. Šimec/Šimic, Krišan/Križan, Pedirz/Pesdirz/Pezdirc/Pezdirec) **niso združene** in iz štetja ne sledi noben sklep o istovetnosti oseb ali družin. Priimki otrok v viru niso zapisani; kazalo zato šteje samo izrecno imenovane osebe (očete, matere, botre). Negotova branja so v prepisu označena z [~], v registru pa so ohranjena.
+
+## Pregled po knjigah
+
+| Knjiga | Obdobje | Vpisov | Vpisov brez berljivega očetovega priimka | Različnih hišnih številk |
+|---|---|---:|---:|---:|
+| 01729 | 1797–1828 | 516 | 52 | 70 |
+| 01730 | 1829–1847 | 352 | 51 | 71 |
+| 01731 | 1848–1870 | 425 | 183 | 75 |
+| 04104 | 1871–1885 | 293 | 15 | 74 |
+| **Skupaj** | **1797–1885** | **1586** | **301** | — |
+
+## Najpogostejši priimki očetov (v vseh knjigah, oblike ločeno)
+
+| Priimek (kot zapisan) | Vpisov |
+|---|---:|
+| Brinc | 102 |
+| Jakoščič | 75 |
+| Križan | 71 |
+| Šimec | 63 |
+| Klobučar | 58 |
+| Filak | 57 |
+| Pezdirec | 52 |
+| Pedirz | 47 |
+| Pezdirc | 28 |
+| Požek | 24 |
+| Jakovčič | 23 |
+| Šimic | 23 |
+| Milch | 21 |
+| Krischan | 20 |
+| Millek | 19 |
+| Strauss | 19 |
+| Pesdirz | 19 |
+| Peček | 17 |
+| Milek | 16 |
+| Urh | 14 |
+| Kure | 13 |
+| Strucelj | 13 |
+| Krišan | 12 |
+| Pošek | 11 |
+| Perdirec | 11 |
+
+### Knjiga 01729 (1797–1828) — očetje
+
+| Priimek (kot zapisan) | Vpisov |
+|---|---:|
+| Križan | 55 |
+| Šimec | 52 |
+| Brinc | 49 |
+| Pezdirc | 28 |
+| Filak | 24 |
+| Jakovčič | 23 |
+| Millek | 18 |
+| Klobučar | 13 |
+| Požek | 11 |
+| Strauss | 11 |
+| Pesdirz | 9 |
+| Pederz | 7 |
+| Malešič | 7 |
+| Pošeg | 7 |
+| Šunič | 6 |
+
+### Knjiga 01730 (1829–1847) — očetje
+
+| Priimek (kot zapisan) | Vpisov |
+|---|---:|
+| Brinc | 31 |
+| Pedirz | 29 |
+| Jakoščič | 19 |
+| Šimic | 19 |
+| Filak | 16 |
+| Krischan | 16 |
+| Klobučar | 15 |
+| Milch | 12 |
+| Krišan | 11 |
+| Pošek | 11 |
+| Pesdirz | 10 |
+| Strauss | 8 |
+| Deklič | 8 |
+| Vuk | 8 |
+| Strucelj | 7 |
+
+### Knjiga 01731 (1848–1870) — očetje
+
+| Priimek (kot zapisan) | Vpisov |
+|---|---:|
+| Jakoščič | 30 |
+| Pezdirec | 25 |
+| Klobučar | 18 |
+| Pedirz | 18 |
+| Peček | 16 |
+| Brinc | 11 |
+| Simić | 10 |
+| Milch | 9 |
+| Filak | 9 |
+| Perdirec | 6 |
+| Štraus | 6 |
+| Krizan | 5 |
+| Totter | 5 |
+| Želko | 5 |
+| Krischan | 4 |
+
+### Knjiga 04104 (1871–1885) — očetje
+
+| Priimek (kot zapisan) | Vpisov |
+|---|---:|
+| Pezdirec | 27 |
+| Jakoščič | 25 |
+| Križan | 14 |
+| Milek | 14 |
+| Požek | 13 |
+| Klobučar | 12 |
+| Brinc | 11 |
+| Šimec | 11 |
+| Urh | 9 |
+| Kure | 8 |
+| Filak | 8 |
+| Željko | 7 |
+| Žunič | 6 |
+| Lozar | 6 |
+| Strucelj | 6 |
+
+## Najpogosteje omenjene osebe po priimku (očetje + matere + botri)
+
+| Priimek (kot zapisan) | Omemb |
+|---|---:|
+| Jakoščič | 309 |
+| Križan | 283 |
+| Klobučar | 243 |
+| Brinc | 204 |
+| Pezdirec | 197 |
+| Šimec | 192 |
+| Filak | 185 |
+| Pedirz | 178 |
+| Pezdirc | 160 |
+| Dragoš | 120 |
+| Jakovčič | 106 |
+| Pesdirz | 106 |
+| Milch | 105 |
+| Strucelj | 88 |
+| Požek | 79 |
+| Šimic | 75 |
+| Brodarič | 69 |
+| Malešič | 68 |
+| Milek | 63 |
+| Krischan | 61 |
+| Peček | 52 |
+| Urik | 51 |
+| Strauss | 50 |
+| Urh | 46 |
+| Millek | 45 |
+
+## Oblike zapisa priimka Pezdir* — omembe oseb po knjigah
+
+Šteje vse izrecno imenovane osebe (očete, matere, botre), katerih zapisani priimek se začne s Pe-/Pa-/Per-/Be- in vsebuje -dir-/-der-/-dic-. Oblike so navedene ločeno, brez združevanja.
+
+| Oblika | 01729 | 01730 | 01731 | 04104 | Skupaj |
+|---|---:|---:|---:|---:|---:|
+| Pezdirec | 0 | 0 | 92 | 105 | 197 |
+| Pedirz | 0 | 113 | 65 | 0 | 178 |
+| Pezdirc | 160 | 0 | 0 | 0 | 160 |
+| Pesdirz | 77 | 29 | 0 | 0 | 106 |
+| Perdirec | 0 | 0 | 24 | 20 | 44 |
+| Pederz | 36 | 0 | 0 | 0 | 36 |
+| Peddirz | 14 | 3 | 0 | 0 | 17 |
+| Pesderz | 11 | 0 | 0 | 0 | 11 |
+| Padirec | 0 | 0 | 7 | 1 | 8 |
+| Paderz | 2 | 0 | 0 | 0 | 2 |
+| Padirz | 0 | 0 | 2 | 0 | 2 |
+| Pedirec | 0 | 0 | 2 | 0 | 2 |
+| Pezderka | 1 | 0 | 0 | 0 | 1 |
+| Pasdirz | 0 | 1 | 0 | 0 | 1 |
+| Pedirc | 0 | 1 | 0 | 0 | 1 |
+| Pedice | 0 | 0 | 1 | 0 | 1 |
+| Perdič | 0 | 0 | 0 | 1 | 1 |
+| **Skupaj** | **301** | **147** | **193** | **127** | **768** |
+
+## Opombe
+
+- Otrok je v knjigah zapisan samo s krstnim imenom; priimek otroka v kazalu ni pripisan.
+- Botri so v registru v enem polju, ločeni z vejico; pri štetju omemb je vsak boter štet posebej.
+- Vpisi brez Gribelj v posameznih slikah so zabeleženi v prepisu p268 in niso del registra.
+- Za osebne povezave in preverbo posameznih branj glej prepis p268 (po slikah bNNN) in dnevnik p267.
