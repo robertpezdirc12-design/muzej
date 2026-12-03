@@ -1497,3 +1497,15 @@ Opomba: na b065 in b067 ni vpisov z rojstnim krajem Griblje (na b065 je le opomb
 | b068 | 1./2. 5. 1876 | Mathias | Griblje 20 | Peter Perdirec | Katarina Pehlič | Mathias Milek, Barbara Brodarič |
 
 **Opažanja dela 16 (04104):** 4 vpisi; v tej knjigi skupaj 93, v vseh knjigah 870. V teh vpisih se spet pojavita obliki Padirec in Perdirec (h.40, h.20).
+
+## Knjiga 04104, del 17: slike b069–b072 (maj–avgust 1876)
+
+| Slika | Datum | Otrok | Hiša | Oče | Mati | Botra / boter |
+|---|---|---|---|---|---|---|
+| b069 | 19./20. 5. 1876 | Joannes | Griblje 16 | Mathias Filak | Anna Nemanić | Georg Željko, Dorothea Križan |
+| b070 | 3. 7. 1876 | Anna | Griblje 7 | Joannes Totter [~] | Catharina Križan | Anton Kure, Maria Totter |
+| b070 | 8. 7. 1876 | Nicolaus | Griblje 15 | Nicolaus Muc | Margaretha Jaklič | Johann Kralj, Maria Skrije [~] |
+| b071 | 1. 8. 1876 | Katharina | Griblje 22 | Johann Milek | Maria Pezdirec | Anton Brodarič, Maria Milek |
+| b072 | 25. 8. 1876 | (brez imena, »Nothgetauft« ni vpisan — vpis brez krsta) | Griblje 55 | — (oče ni vpisan) | Agnes Marin [~] | — |
+
+**Opažanja dela 17 (04104):** 5 vpisov; v tej knjigi skupaj 98, v vseh knjigah 875. Zadnji vpis (b072) je brez imena otroka in brez botrov.
