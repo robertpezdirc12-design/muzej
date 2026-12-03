@@ -832,3 +832,7 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 
 - 16 vpisov (jan 1836–mar 1837), med njimi dvojčka (Griblje 61); skupaj **128**.
 - Prenosa v teku/čakajoča: 01729 rep (190–209) in 04104 (49–96) — preveriti ob naslednjem koraku.
+
+## Nadaljevanje 100: Krsti 01730, del 11 (b049–b056) — P443
+
+- 17 vpisov (apr 1837–feb 1838); b050 brez Gribelj; skupaj **145**.

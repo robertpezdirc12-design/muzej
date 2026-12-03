@@ -205,3 +205,27 @@ Na b025 ni gribljskih vpisov.
 | b048 | 4. 3. 1837 | Joseph | Griblje 20 | Mathias Krišan [~] | Anna Jakoščič | Nicolaus Milch, Katharina Klobučar |
 
 **Opažanja dela 10 (samo prepis, brez sklepov):** hiša 40 (Mathias Pedirz × Maria Filak) se po 1831, 1833 in 1834 pojavi tudi 4. 8. 1836; hiša 49 (Johann Peddirz) po 30. 10. 1834 tudi 9. 2. 1837. Izven Gribelj (ne prepisano, samo zabeleženo): 21. 3. 1836 v Borštu oče Georg Peddirz in mati Anna Peddirz (otrok Katharina, h. 23); 10. 5. 1837 v Otoku botra Anna Pedirz. Skupaj: **128 vpisov**.
+
+## Knjiga 01730, del 11: slike b049–b056 (april 1837 – februar 1838)
+
+| Slika | Datum | Otrok | Hiša | Oče | Mati | Botra / boter |
+|---|---|---|---|---|---|---|
+| b049 | 8. 4. 1837 | Anna | Griblje 22 | Johann Milch | Anna Šimic | Michael Deklič [~], Katharina Husič |
+| b049 | 15. 4. 1837 | Johann | Griblje 5 | Johann Strucelj | Katharina [~] | Mathias Filak, Maria Klobučar [~] |
+| b049 | 19. 4. 1837 | Johann | Griblje 7 | Johann Toš [~] | Hellena Strauss | [~], [~] |
+| b051 | 14. 7. 1837 | Anna | Griblje 66 | Johann Krischan | Anna Krischan | Mathias Klobučar, **Maria Pedirz** |
+| b052 | 18. 9. 1837 | Matthaeus | Griblje 3 | Peter Krischan | Anna Deklič | Mathias [~], Maria Filak |
+| b052 | 24. 9. 1837 | Michael | Griblje 50 | **Mathias Pesdirz** | Katharina Muz | Mathias [~], **Maria Pedirz** |
+| b052 | 28. 9. 1837 | Michael | Griblje 65 | Nicolaus Milch | Margaretha Prodarič [~] | Johann Malešič, **Anna Pesdirz** |
+| b052 | 28. 9. 1837 | Michael | Griblje 14 | **Mathias Pedirz** | Maria Husič | Georg Vuk, Barbara Strucelj |
+| b053 | 8. 10. 1837 | Nicolaus | Griblje 41 | **Georg Pedirz** | Anna Brinc | Mathias Strucelj, Maria Strauss |
+| b053 | 19. 10. 1837 | Martin | Griblje 10 | Mathias Mrasing | **Catharina Pedirz** | Johann Malešič, Dorothea Jakoščič |
+| b053 | 25. 10. 1837 | Catharina | Griblje 19 | Mathias Jakoščič | Barbara Šimic | **Peter Pedirz**, Anna Šimic |
+| b054 | 11. 11. 1837 | Martin | Griblje 24 | Mathias Brinc | Maria Deklič | Mathias Šumic [~], Anna Krischan |
+| b055 | 19. 1. 1838 | Johann | Griblje 50 | **Johann Peddirz** | Maria Brinc | **Mathias Pedirz**, Katharina Klobučar |
+| b056 | 20. 1. 1838 | Mathias | Griblje 22 | Michael Deklič | Maria Malešič | Mathias Strucelj, Katharina Husič |
+| b056 | 21. 1. 1838 | Mathias | Griblje 23 | Mathias Brinc | Anna Šimic | Mathias Strucelj, **Anna Pedirz** |
+| b056 | 22. 1. 1838 | Maria | Griblje 68 | Marcus Vuk | Maria Starošinič | **Marcus Pedirz**, Anna Pošek [~] |
+| b056 | 14. 2. 1838 | Mathias | Griblje 35 | Peter [~] | Maria Jakoščič [~] | **Marcus Pedirz**, Maria Milch |
+
+**Opažanja dela 11 (samo prepis):** slika **b050 brez Gribelj** (zabeleženo); izven Gribelj se v Podzemlju (b050, 5. 7. 1837) kot oče pojavi Michael Peddirz — samo opažanje, ni prepisano. Hiša 50 se pojavi z dvema očetoma z obliko priimka (Mathias Pesdirz 24. 9. 1837; Johann Peddirz 19. 1. 1838), hiša 10 znova Mathias Mrasing × Catharina Pedirz (1834, 1835, 1837). Skupaj: **145 vpisov**.
