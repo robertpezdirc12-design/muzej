@@ -746,7 +746,7 @@ Skupaj 1586 vpisov; 81 različnih hišnih številk (1–88, ne vse so zasedene);
 | 26. 1. 1829 | Mathe | Mathe Brinz | Maria Dehlič | 01730 / b002 |
 | 30. 7./1. 8. 1830 | Catharina | Michael Brinc | Barbara Stojer | 01730 / b014 |
 | 29. 10. 1831 | Marcus | Mathias Skala | Catharina Muc | 01730 / b019 |
-| 27. 7. 1833 | Michael | Mathe Brinc | Mare Voglič [~] | 01730 / b026 |
+| 27. 7. 1833 | Michael | Mathe Brinc | Maria Veselič | 01730 / b026 |
 | 4. 5. 1834 | Peter | Mathias Brinc | Maria Deklič | 01730 / b030 |
 | 20. 12. 1835 | Maria | Mathias Brinc | Maria Deklič | 01730 / b040 |
 | 11. 11. 1837 | Martin | Mathias Brinc | Maria Deklič | 01730 / b054 |
@@ -941,7 +941,7 @@ Skupaj 1586 vpisov; 81 različnih hišnih številk (1–88, ne vse so zasedene);
 | 26. 2. 1827 | Mathe | Mathe Pesdirz | Catharina Muc | 01729 / b197 |
 | 12. 3. 1828 | Joannes | Joannes Brinc | Maria Strauss | 01729 / b203 |
 | 7. 11. 1830 | Anna | Mathias Struber | Anna Malešič | 01730 / b015 |
-| 28. 1. 1834 | Maria | Mathias Stubler [~] | Anna Malešič | 01730 / b028 |
+| 28. 1. 1834 | Maria | Mathias Stubler | Anna Malešič | 01730 / b028 |
 | 12. 12. 1838 | Georg | Mathias Kubleš [~] | Anna Malešič | 01730 / b061 |
 | 14. 11. 1841 | Maria | Mathias Kubleš | Anna Malešič | 01730 / b085 |
 | 28. 4. 1850 | Markus | **Markus Pedirz** | Anna [~] | 01731 / b019 |
@@ -1131,7 +1131,7 @@ Skupaj 1586 vpisov; 81 različnih hišnih številk (1–88, ne vse so zasedene);
 | 13. 4. 1824 | Georgius | Petrus Križan | Maria Millek | 01729 / b179 |
 | 12. 8. 1826 | Peter | Peter Križan | Maria Millek | 01729 / b194 |
 | 12. 4. 1830 | (mrtvorojen) | Michael Husič | Catharina Krišan | 01730 / b012 |
-| 2. 11. 1833 | Georg | Peter Krišan | Anna Ablašič [~] | 01730 / b027 |
+| 2. 11. 1833 | Georg | Peter Krišan | Anna Ablašič | 01730 / b027 |
 | 28. 9. 1835 | Michael | Michael Husič | Katharina Krišan | 01730 / b039 |
 | 9. 9. 1838 | Catharina | Michael Štefan [~] | Catharina Krischan | 01730 / b059 |
 | 27. 11. 1839 | Maria | Michael Husič | Katharina Krischan | 01730 / b069 |
@@ -1309,7 +1309,7 @@ Skupaj 1586 vpisov; 81 različnih hišnih številk (1–88, ne vse so zasedene);
 | 19. 7. 1813 | Nicolaus | Matheus Filak | Anna Jakovčič | 01729 / b118 |
 | 9. 4. 1822 | Marcus | Nicolaus Hušič | Barbara Petech | 01729 / b168 |
 | 18. 10. 1825 | Joannes | Mihael Hufič | Barbara Peleh | 01729 / b188 |
-| 22. 5. 1833 | Anna | Mathias Strucelj | Bara Petek [~] | 01730 / b026 |
+| 22. 5. 1833 | Anna | Mathias Strucelj | Bara Petek | 01730 / b026 |
 | 21. 12. 1835 | Maria | **Georg Pesdirz** | Katharina Starošinič | 01730 / b040 |
 | 24. 2. 1838 | Mathias | Mathias Strucelj | Barbara Peteh [~] | 01730 / b057 |
 | 19. 9. 1858 | Anna | [~] | Anna [~] | 01731 / b078 |

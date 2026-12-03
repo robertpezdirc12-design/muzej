@@ -115,14 +115,14 @@ Na b025 ni gribljskih vpisov.
 
 | Slika | Datum | Otrok | Hiša | Oče | Mati | Botra / boter |
 |---|---|---|---|---|---|---|
-| b026 | 22. 5. 1833 | Anna | Griblje 44 | Mathias Strucelj | Bara Petek [~] | **Maria Pidirz**, **Dorothea Pidirz** |
-| b026 | 1. 6. 1833 | Anna | Griblje 41 | **Georg Pesdirz** | Catharina Starošinič | Marcus [~], Maria Krišan |
-| b026 | 27. 7. 1833 | Michael | Griblje 24 | Mathe Brinc | Mare Voglič [~] | Mathias Strucelj, **Anna Pidirz** |
-| b026 | 24. 8. 1833 | Mathias | Griblje 54 | **Georg Pidirz** | Anna Lopan | Georg Johann Pidirz [~], **Maria Pidirz** |
-| b027 | 2. 11. 1833 | Georg | Griblje 37 | Peter Krišan | Anna Ablašič [~] | Georg Šimic, Dorothea Šimic |
+| b026 | 22. 5. 1833 | Anna | Griblje 44 | Mathias Strucelj | Bara Petek | **Maria Pidirz**, **Dorothea Pidirz** |
+| b026 | 1. 6. 1833 | Anna | Griblje 41 | **Georg Pesdirz** | Catharina Starošinič | Marcus Strauss, Maria Krišan |
+| b026 | 27. 7. 1833 | Michael | Griblje 24 | Mathe Brinc | Maria Veselič | Mathias Strucelj, **Anna Pidirz** |
+| b026 | 24. 8. 1833 | Mathias | Griblje 54 | **Georg Pidirz** | Anna Lopan | Georg Johann Pedirz, **Maria Pidirz** |
+| b027 | 2. 11. 1833 | Georg | Griblje 37 | Peter Krišan | Anna Ablašič | Georg Šimic, Dorothea Šimic |
 | b027 | 20. 11. 1833 | Katarina | Griblje 26 | Johann Brinc | Maria Strauss | Nicolaus Krišan, Catharina Brinc |
-| b028 | 30. 11. 1833 | Maria | Griblje 3 | Peter Kišan [Krišan] | Nona Deklič | Mathias Munič [~], Catharina Filak |
-| b028 | 28. 1. 1834 | Maria | Griblje 30 | Mathias Stubler [~] | Anna Malešič | Peter Šimic, Dorothea Krišan |
+| b028 | 30. 11. 1833 | Maria | Griblje 3 | Peter Kišan [Krišan] | Nona Deklič | Mathias Munič, Catharina Filak |
+| b028 | 28. 1. 1834 | Maria | Griblje 30 | Mathias Stubler | Anna Malešič | Peter Šimic, Dorothea Krišan |
 | b028 | 16./17. 2. 1834 | Mathias | Griblje 64 | Nicolaus Filak | Catharina Milič | Mario Krišan, Anna Brinc |
 
 **Opažanja dela 7:** oče Georg Pesdirz/Pidirz zapisan pri hišah 41 in 54 (1833) — samo prepis. Skupaj: 70 vpisov.

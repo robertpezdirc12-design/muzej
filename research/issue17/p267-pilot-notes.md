@@ -1608,3 +1608,8 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 
 - Preverjene slike 1832–1833 (del 6); popravki v p268 in izpeljanih datotekah.
 - Popravki: b022 boter Peter-a (h. 56) Mathias Stubler; mati Johanna (h. 48) Anna Klebec (prej »Klobučar«), botra Mathias Strucelj in Dorothea Pedirz; b023 mati Mathias-a (h. 46) Catharina Jakoščič, botra Barbara Kruzel; starša Catharina-e (h. 49) mati Maria Jakoščič, botra Joseph Šelko in Catharina Petric; boter Johanna (h. 33) Mathias Strucelj; oče Johanna (h. 34) Mathias Filak, botra Dorothea Vurič potrjena; oče Nicolaus-a (h. 60) Joseph **Šelko** (prej »Kelko«), mati Maria Jurajevčič, botra Anna Pesdirz potrjena; b024 boter pri Barbara-i (h. 72) in Peter-u (h. 71) Mathias Strucelj; boter Ana-e (h. 40) Joseph Šelko (prej »Kelko«).
+
+## Nadaljevanje 276: Preverba negotovih branj 01730, slike b026–b028 (P620)
+
+- Preverjene slike 1833–1834 (del 7); popravki v p268 in izpeljanih datotekah.
+- Popravki: b026 mati Ana-e (h. 44) Bara Petek potrjena; boter Ana-e (h. 41) Marcus Strauss; mati Michaela (h. 24) Maria **Veselič** (prej »Voglič«); boter Mathias-a (h. 54) Georg Johann Pedirz potrjen; b027 mati Georg-a (h. 37) Anna Ablašič potrjena; b028 boter Maria-e (h. 3) Mathias Munič potrjen; oče Maria-e (h. 30) Mathias Stubler potrjen.
