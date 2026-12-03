@@ -836,3 +836,7 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 ## Nadaljevanje 100: Krsti 01730, del 11 (b049–b056) — P443
 
 - 17 vpisov (apr 1837–feb 1838); b050 brez Gribelj; skupaj **145**.
+
+## Nadaljevanje 101: Krsti 01730, del 12 (b057–b064) — P444
+
+- 22 vpisov (feb 1838–apr 1839); skupaj **167**.
