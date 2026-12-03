@@ -869,3 +869,19 @@ Slika b001 je platnica, b002 naslovni list (»Podzemelj R 1848–1870«). Nova k
 | b070 | 3. 11. 1857 | Andreas | Griblje 28 | — | Maria [~] | Janko [~], Maria [~] |
 
 **Opažanja dela 17 (01731):** 9 vpisov; v tej knjigi skupaj 215, v obeh knjigah 567. Pojavita se obliki »Pedice« (mati, h. 20) in »Padirec« (oče Johann, boter Georg, h. 53).
+
+## Knjiga 01731, del 18: slike b071–b074 (november 1857 – april 1858)
+
+| Slika | Datum | Otrok | Hiša | Oče | Mati | Botra / boter |
+|---|---|---|---|---|---|---|
+| b071 | 17. 12. 1857 | Anna | Griblje 31 | Johann Filak | Anna [~] | Johann Štraus, Urša [~] |
+| b072 | 17. 1. 1858 | Mathias | Griblje 67 | Mathias Peček | **Maria Padirec** | **Georg Padirec**, Urša Novak |
+| b073 | 14. 2. 1858 | Barbara | Griblje 56 | Johann Tomić | Maria Jakoščič | Georg [~], Marina [~] |
+| b073 | 15. 2. 1858 | Mathias | Griblje 36 | Markus Krizan | Anna [~] | Anton [~], Stefan Klobučar |
+| b073 | 19. 2. 1858 | Anna | Griblje 19 | — | Maria Tomić [~] | Anna Filak |
+| b073 | 19. 2. 1858 | Maria | Griblje 19 | — | Maria Tomić [~] | Anna Filak |
+| b073 | 3. 3. 1858 | Catharina | Griblje 25 | Michael [~] | Maria Jakovčič [~] | **Markus Padirec**, Urša [~] |
+| b074 | 4. 3. 1858 | Maria | Griblje 6 | Georg [~] | Katharina Krizman | **Markus Padirec**, Anna Filak |
+| b074 | 5. 4. 1858 | Anna | Griblje 12 | Mathias [~] | Helena Tome | Nikola [~], Anna [~] |
+
+**Opažanja dela 18 (01731):** 9 vpisov; v tej knjigi skupaj 224, v obeh knjigah 576. Mati Maria Padirec h. 67; boter Markus Padirec dvakrat. Dvojčici (?) Anna in Maria, h. 19, 19. 2. 1858.

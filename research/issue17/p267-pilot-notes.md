@@ -964,3 +964,7 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 ## Nadaljevanje 130: Krsti 01731 del 17 (b067–b070) — P474
 
 - 9 vpisov (apr–nov 1857); knjiga 01731: 215, skupaj **567**. Obliki Pedice/Padirec pri h. 20 in 53.
+
+## Nadaljevanje 131: Krsti 01731 del 18 (b071–b074) — P475
+
+- 9 vpisov (nov 1857–apr 1858); knjiga 01731: 224, skupaj **576**.
