@@ -2357,3 +2357,27 @@ Opomba: branje je pogosto negotovo [~]; od b086 se pisava spremeni in je še te�
 | b088 | februar 1809 | Anna | Griblje 18 | Daniel Millek [~] | Maria Jakovčič | Nicolaus Jakovčič, Maria Požek |
 
 **Opažanja dela 20 (01729):** 22 vpisov (dvojčki h.26 1808 in h.26 1809); v tej knjigi skupaj 209, v vseh knjigah 1279.
+
+## Knjiga 01729, del 21: slike b089–b096 (februar 1809–maj 1810)
+
+Opomba: branje je pogosto negotovo [~]; novejša pisava oblike priimka piše tudi »Besdirz/Pesdirz« [~].
+
+| Slika | Datum | Otrok | Hiša | Oče | Mati | Botra / boter |
+|---|---|---|---|---|---|---|
+| b089 | 22. 2. 1809 | Georgius | Griblje 10 | Marcus Pezdirc | Dorothea Tscherni... [~] | Matheus Križan, Maria Urik |
+| b089 | 27. 2. 1809 | Maria | Griblje 47 | Marcus Klebušar | Dorothea Križan | ... [~], Maria Križan |
+| b089 | 1. 4. 1809 | Johann | Griblje 48 | Joannes Straus [~] | Maria Pezdirc | Petrus Pezdirc, Maria Križan |
+| b089 | 25. 4. 1809 | Anna | Griblje 40 | Marcus Filak [~] | Dora Križan | Matheus Križan |
+| b090 | 17. 5. 1809 | Catharina | Griblje 4 | Joannes ... [~] | Anna ... [~] | Marcus ... [~], Catharina ... [~] |
+| b091 | 27. 7. 1809 | Anna | Griblje 44 | Matheus Križan | Dora Urik | Marcus Pezdirc, Anna Pezdirc |
+| b092 | 14. 9. 1809 | Matheus | Griblje 19 | Georgius Križan | Anna Križan | Marcus ... [~], Dorothea Križan |
+| b092 | 15. 9. 1809 | Mathias | Griblje 42 | Petrus Križan | Maria Millek | Mathias ... [~], Dora Pezdirc |
+| b093 | 13. 10. 1809 | Anna | Griblje 54 | Nicolaus Malešič | Maria ... [~] | Matheus Križan, Maria ... [~] |
+| b093 | 8. 11. 1809 | Peter | Griblje 3 | Matheus Križan | Maria ... [~] | Joannes ... [~], Anna Šimec |
+| b094 | 22. 12. 1809 | Catharina | Griblje 16 | Joannes Millek | Maria Šimec | Matheus Jakovčič, Maria Požek |
+| b095 | 9. 2. 1810 | Marcus | Griblje 27 | Nicolaus Urik | Maria Pezdirc | Joannes Pezdirc |
+| b095 | 21. 2. 1810 | Mathias | Griblje 6 | Matheus ... [~] | Dora Dragoš | ... [~], Anna Šimec |
+| b095 | 23. 2. 1810 | Anna | Griblje 32 | ... Milach [~] | Catharina | Nicolaus Urik, Anna Šimec |
+| b096 | 8. 5. 1810 | Marcus | Griblje 18 | Michael Brinc | Anna Ste... [~] | Georgius Križan, ... Pezdirc |
+
+**Opažanja dela 21 (01729):** 15 vpisov; v tej knjigi skupaj 224, v vseh knjigah 1294.

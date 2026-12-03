@@ -1356,3 +1356,7 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 ## Nadaljevanje 228: Krsti 01729 del 20 (b081–b088) — P572
 
 - 22 vpisov (mar 1808–feb 1809), 2× dvojčki h.26. Knjiga 01729: 209, skupaj **1279**.
+
+## Nadaljevanje 229: Krsti 01729 del 21 (b089–b096) — P573
+
+- 15 vpisov (feb 1809–maj 1810). Knjiga 01729: 224, skupaj **1294**.
