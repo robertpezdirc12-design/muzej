@@ -6,12 +6,12 @@ Pregled je izpeljan iz registra `p269-griblje-krsti-register.csv` (prepis p268, 
 
 | Knjiga | Vpisov | Vpisov z vsaj enim [~] | [~] pri očetu | [~] pri materi | [~] pri botrih | [~] pri otroku/datumu |
 |---|---:|---:|---:|---:|---:|---:|
-| 01729 | 516 | 326 | 120 | 164 | 204 | 15 |
+| 01729 | 516 | 324 | 115 | 163 | 201 | 14 |
 | 01730 | 352 | 219 | 92 | 110 | 156 | 5 |
 | 01731 | 425 | 336 | 189 | 207 | 256 | 3 |
 | 04104 | 293 | 78 | 34 | 28 | 36 | 0 |
 
-Kontrolni seznam (očetov ali materin priimek negotov/manjka): **751 vpisov**. Pri preverbi ima prednost očetov priimek, ker nosi družinsko pripadnost otroka v poznejših virih.
+Kontrolni seznam (očetov ali materin priimek negotov/manjka): **748 vpisov**. Pri preverbi ima prednost očetov priimek, ker nosi družinsko pripadnost otroka v poznejših virih.
 
 ## Kontrolni seznam
 
@@ -32,18 +32,15 @@ Kontrolni seznam (očetov ali materin priimek negotov/manjka): **751 vpisov**. P
 | 01729 / b010 | 29. 12. 1797 | Anna | 9 | Nicolaus Filak | Anna Staresinich [~] | materin priimek |
 | 01729 / b010 | 13. 1. 1798 | Marcus | 10 | Mathias Filak | Anna Post... [~] | materin priimek |
 | 01729 / b012 | 30. 3. 1798 | Catharina | 19 | Paulus Maletich [~] | Catharina Križan | očetov priimek |
-| 01729 / b013 | 24. 4. 1798 | Petrus | 23 | Joannes ... [~] | Catharina, roj. Mu... [~] | očetov priimek, materin priimek |
-| 01729 / b014 | 31. 5. 1798 | Petrus | 30 | Michael Jas... [~] | Anna, roj. Horvat... [~] | očetov priimek, materin priimek |
-| 01729 / b015 | 29. 7. 1798 | Anna | 5 | Michael Jong... [~] | Barbara, roj. Brinc | očetov priimek |
-| 01729 / b017 | 22. 9. 1798 | Catharina | 28 | Mathe Pehlić | Catharina Mak... [~] | materin priimek |
-| 01729 / b017 | 27. 9. 1798 | Jure [~] | 3 | Mathe Jastlevič [~] | Ana Pederz | očetov priimek |
-| 01729 / b019 | 20. 11. 1798 | Georgius |  | Stane Pederz | Barbara Post... [~] | materin priimek |
-| 01729 / b019 | 30. 11. 1798 | Nicolaus | 16 | Michael Križan | Catharina Š... [~] | materin priimek |
-| 01729 / b019 | 4. 12. 1798 | Mathias | 24 | Nicolaus Šimec [~] | Maria Klepec | očetov priimek |
-| 01729 / b019 | 26./27. 12. 1798 | Catharina | 26 | Nicolaus Jurjevčič [~] | Catharina Križan | očetov priimek |
-| 01729 / b020 | 15. 1. 1799 | Maria | 42 | Marko Pederz | Dora ... [~] | materin priimek |
-| 01729 / b020 | 29. 1. 1799 | Mathe | 4 | Mathe Josefčič [~] | Dora Dus... [~] | očetov priimek, materin priimek |
-| 01729 / b020 | 24. 2. 1799 | Anna | 6 | Joannes ... [~] | Maria, roj. ... [~] | očetov priimek, materin priimek |
+| 01729 / b013 | 24. 4. 1798 | Petrus | 23 | Joannes Krishan | Catharina, roj. Musz [~] | materin priimek |
+| 01729 / b014 | 11. 6. 1798 | Petrus | 30 | Michael Jasovchich [~] | Anna, roj. Horvatchich | očetov priimek |
+| 01729 / b015 | 29. 7. 1798 | Anna | 5 | Michael Jorgevchich [~] | Barbara, roj. Brincz | očetov priimek |
+| 01729 / b017 | 22. 9. 1798 | Catharina | 28 | Mathe Dehlich | Catharina Maletich [~] | materin priimek |
+| 01729 / b019 | 20. 11. 1798 | Georgius |  | Stanez Pederz | Barbara Bosheg [~] | materin priimek |
+| 01729 / b019 | 30. 11. 1798 | Nicolaus | 16 | Michael Krijchan | Catharina Strube [~] | materin priimek |
+| 01729 / b020 | 15. 1. 1799 | Maria | 42 | Marco Pederz | Dora Chomitsch [~] | materin priimek |
+| 01729 / b020 | 29. 1. 1799 | Mathe | 4 | Mathe Josefchich | Dora Burlovich [~] | materin priimek |
+| 01729 / b020 | 24. 2. 1799 | Anna | 6 | Joannes Vith [~] | Maria, roj. ... [~] | očetov priimek, materin priimek |
 | 01729 / b021 | 22. 3. 1799 | Georgius | 9 | Ivan Šimec | Maria Post... [~] | materin priimek |
 | 01729 / b022 | 18. 5. 1799 | Maria | 11 | Martin Šimec [~] | Ana Kambič | očetov priimek |
 | 01729 / b023 | 22. 5. 1799 | Catharina | 38 | Ivan ... Pederz [~] | ... [~] | očetov priimek, materin priimek |

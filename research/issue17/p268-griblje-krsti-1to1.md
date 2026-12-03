@@ -2027,12 +2027,12 @@ Opomba: branje stare kurzive je pogosto negotovo [~].
 
 | Slika | Datum | Otrok | Hiša | Oče | Mati | Botra / boter |
 |---|---|---|---|---|---|---|
-| b013 | 24. 4. 1798 | Petrus | Griblje 23 | Joannes ... [~] | Catharina, roj. Mu... [~] | Nicolaus Brinc, Margaretha ... [~] |
-| b014 | 31. 5. 1798 | Petrus | Griblje 30 | Michael Jas... [~] | Anna, roj. Horvat... [~] | Joannes ... [~], Anna ... [~] |
-| b014 | 17. 7. 1798 | Mathias | Griblje 18 | Nicolaus Brinc | Dorothea Klepec | Michael ... [~], Catharina ... [~] |
+| b013 | 24. 4. 1798 | Petrus | Griblje 23 | Joannes Krishan | Catharina, roj. Musz [~] | Nicolaus Brincz, Margaretha ... [~] |
+| b014 | 11. 6. 1798 | Petrus | Griblje 30 | Michael Jasovchich [~] | Anna, roj. Horvatchich | Joannes ... [~], Anna Krishan |
+| b014 | 17. 7. 1798 | Mathias | Griblje 18 | Nicolaus Brincz | Dora Klepez | Michael Boch... [~], Catharina Krishan |
 | b014 | 17. 7. 1798 | Peter | Griblje 38 | Jure Pederz | Ana Šimec | Mathias Filak, Catharina ... [~] |
-| b015 | 29. 7. 1798 | Anna | Griblje 5 | Michael Jong... [~] | Barbara, roj. Brinc | Mathias ... [~], Barbara ... [~] |
-| b016 | 28. 8. 1798 | Mathias | Griblje 1 | Ivan Hlebec | Catharina Križan | Jure Šimec, ... Kralj... [~] |
+| b015 | 29. 7. 1798 | Anna | Griblje 5 | Michael Jorgevchich [~] | Barbara, roj. Brincz | Mathias ... [~], Barbara Stareshinich |
+| b016 | 28. 8. 1798 | Mathias | Griblje 1 | Ivan Hlebez | Catharina Krijchan | Jure Shimez, Mare Kral |
 
 **Opažanja dela 4 (01729):** 6 vpisov; v tej knjigi skupaj 31, v vseh knjigah 1101.
 
@@ -2042,16 +2042,16 @@ Opomba: branje stare kurzive je pogosto negotovo [~].
 
 | Slika | Datum | Otrok | Hiša | Oče | Mati | Botra / boter |
 |---|---|---|---|---|---|---|
-| b017 | 22. 9. 1798 | Catharina | Griblje 28 | Mathe Pehlić | Catharina Mak... [~] | Mathe Križan, Maria ... [~] |
-| b017 | 27. 9. 1798 | Jure [~] | Griblje 3 | Mathe Jastlevič [~] | Ana Pederz | ... Klepec [~], Maria ... [~] |
-| b018 | 7. 11. 1798 | Georgius | Griblje 9 | Joannes Filič | Maria, roj. Križan | Joannes Vi... [~], ... Jast... [~] |
-| b019 | 20. 11. 1798 | Georgius | Griblje [~] | Stane Pederz | Barbara Post... [~] | Ivan Klepec, Maria Post... [~] |
-| b019 | 30. 11. 1798 | Nicolaus | Griblje 16 | Michael Križan | Catharina Š... [~] | Nicolaus Filak, Catharina Pederz |
-| b019 | 4. 12. 1798 | Mathias | Griblje 24 | Nicolaus Šimec [~] | Maria Klepec | Gregorius Pederz, Anna Križan |
-| b019 | 26./27. 12. 1798 | Catharina | Griblje 26/9 [~] | Nicolaus Jurjevčič [~] | Catharina Križan | Mathias Jast... [~], Dora Kralj |
-| b020 | 15. 1. 1799 | Maria | Griblje 42 | Marko Pederz | Dora ... [~] | Jure Križan, Ana Urh |
-| b020 | 29. 1. 1799 | Mathe | Griblje 4 | Mathe Josefčič [~] | Dora Dus... [~] | Michael Josef... [~], Ana Filak |
-| b020 | 24. 2. 1799 | Anna | Griblje 6 | Joannes ... [~] | Maria, roj. ... [~] | Martinus ... [~], Maria ... [~] |
+| b017 | 22. 9. 1798 | Catharina | Griblje 28 | Mathe Dehlich | Catharina Maletich [~] | Mathe Krishan, Maria Russ |
+| b017 | 27. 9. 1798 | Jure | Griblje 3 | Mathe Jaslevich | Ana Pederz | Stane Klepez, Maria ... [~] |
+| b018 | 7. 11. 1798 | Georgius | Griblje 9 | Joannes Filič | Maria, roj. Križan | Joannes Vissich [~], Anna Jakovchich [~] |
+| b019 | 20. 11. 1798 | Georgius | Griblje [~] | Stanez Pederz | Barbara Bosheg [~] | Ivan Pewenz [~], Maria Postheg [~] |
+| b019 | 30. 11. 1798 | Nicolaus | Griblje 16 | Michael Krijchan | Catharina Strube [~] | Nicolaus Fillak, Catharina Pederz |
+| b019 | 4. 12. 1798 | Mathias | Griblje 24 | Nicolaus Shimaz | Maria Klepez | Gregorius Pederz, Ana Krijchan |
+| b019 | 26./27. 12. 1798 | Catharina | Griblje 26/9 [~] | Nicolaus Jurojevchich | Catharina Krijchan | Mathias Jaslichich [~], Dora Kral |
+| b020 | 15. 1. 1799 | Maria | Griblje 42 | Marco Pederz | Dora Chomitsch [~] | Jure Krijchan, Ana Urich |
+| b020 | 29. 1. 1799 | Mathe | Griblje 4 | Mathe Josefchich | Dora Burlovich [~] | Michael Josefchich, Ana Fillak |
+| b020 | 24. 2. 1799 | Anna | Griblje 6 | Joannes Vith [~] | Maria, roj. ... [~] | Martinus Prodan [~], Maria ... [~] |
 
 **Opažanja dela 5 (01729):** 10 vpisov; v tej knjigi skupaj 41, v vseh knjigah 1111.
 

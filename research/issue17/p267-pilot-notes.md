@@ -1436,3 +1436,9 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 - Potrjeni popravki (izbor): Lepartz→Leparez, Jurdič→Jurich, Punčič→Punitich, Bankal→Brankal, Millok→Millek, Sajina→Segina; oblika Poderz je bila na več mestih napačna — pravilno Pederz/Pederez (mati in botri, b005–b012).
 - Popravljeni tudi hišni številki: b006 Petrus Griblje 5→8; b009 Maria Griblje 20→22; b010 Marcus Griblje 18→10 (vpis je v izvirniku prečrtan).
 - Nekatera branja ostajajo negotova [~] (npr. Vidnesich, Jutkovich, Maletich) — označena za morebitno poznejšo ponovno preverbo.
+
+## Nadaljevanje 247: Preverba negotovih branj 01729, slike b013–b020 (P591)
+
+- Preverjenih 8 slik (1798–1799); popravki v p268 in izpeljanih datotekah prek `p270_build_derived.py`. Kontrolni seznam: 751 → 748 vpisov.
+- Večji popravki: b013 oče Petrus-a je Joannes Krishan (prej nebran); b014 datum Petrus-a 31. 5. → 11. 6. 1798, oče Michael Jasovchich; b017 oče Mathe Dehlich (prej Pehlić), mati Catharina Maletich; b019 materi Catharina Strube namesto Š..., oče Nicolaus Shimaz.
+- Obliki Pederz/Pederez potrjeni tudi v tej seriji; več priimkov zdaj v izvirni obliki zapisa (Krishan, Krijchan, Fillak, Klepez, Shimez).
