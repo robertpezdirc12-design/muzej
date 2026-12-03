@@ -665,3 +665,11 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 - ★ ★ **Nov rekord knjige: 9. 2. 1831 = ×11 porok** (×12 z mozno prvo vrstico s08); prestopni dan 29. 2. 1832 ×9; 6. 2. 1833 ×10; 30. 1. in 6. 2. 1839 po ×9.
 - Opombe: pisarski napaki letnic ('1826' za 1836, '1828' za 1838); stevilcenje se veckrat zacne ze novembra; zgodnja oblika 'dte/dto' za ponovljene datume.
 - **KONEC: KORPUS s01–s147 = 952 vrstic (1828–1873)** — celotna porocna knjiga Podzemelj grobo prepisana; odprto ostaja le 1:1 branje desnih strani (imena, starosti, price).
+
+## Nadaljevanje 65: Prilozje 1:1 (3. 12. 2026) — `p267-prilozje-1to1.md` (P407+)
+
+- Imensko prebranih vseh **20 vpisov s Prilozjem** (1828–1873) iz povecanih izrezov `pril_sNN.jpg`; povzetek + tabela v `p267-prilozje-1to1.md`, popravki tudi v facts JSON-ih.
+- ★ Priimki skozi cas: Jaklevic/Jahlevic (1828/1864/1871), Kambic (1831/1865), Nemanic (1835/1866/1870), Segina in Sustaric (1868/1872), Klepec (1858/1873).
+- ★ ★ Interna poroka Prilozje × Prilozje: 1845, 1868 (28×32), 1870 (35×32); vzajemni poroki 15. 2. 1865 (Prilozje 29 × Krasinec 24 v obe smeri).
+- ★ Priimek **Pezdirc** v viru: prica Jure Pezdirc (1868) in Anna Pezdirc, mati zenina Mika Nemanica (1870) — samo prepis, brez istovetenja z druzino uporabnika.
+- Popravka grobih branj: Prilozje 25 (1858) je nevestina hisa (Katharina Klepec); hisna 1835 je 35, ne 25.
