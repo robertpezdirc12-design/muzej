@@ -350,3 +350,29 @@ Na b025 ni gribljskih vpisov.
 | b092 | 2. 11. 1842 | Martin | Griblje 65 | Marcus Brinc | Dorothea Šimic | Marcus Pošek, Maria Šimic |
 
 **Opažanja dela 15 (samo prepis):** hiša 40 (Mathias Pedirz × Maria Filak) zdaj šestič (1831–1841); hiša 50 z Mathias Pedirz dvakrat z različnima ženama v zapisu (Katharina Muz 1837 in 1842; vmes Johann Peddirz × Maria Brinc 1838) — brez sklepov. Pri vpisu b092 (26. 10. 1842) je v knjigi poznejši pripis smrti (†23. 10. 1922). Skupaj: **238 vpisov**.
+
+## Knjiga 01730, del 16: slike b093–b100 (november 1842 – januar 1844)
+
+| Slika | Datum | Otrok | Hiša | Oče | Mati | Botra / boter |
+|---|---|---|---|---|---|---|
+| b093 | 24. 11. 1842 | Andreas | Griblje 64 | Mathias Verbičar | Anna Rožman | Mathias Strucelj, [~] |
+| b093 | 6. 12. 1842 | Nicolaus | Griblje 25 | Peter Brinc | Maria Jakoščič | Mathias Milch, Katharina Pošek |
+| b095 | 20. 2. 1843 | Georg | Griblje 33 | Michael Deklič | Maria Malešič | [~], Barbara Strucelj |
+| b095 | 9./10. 3. 1843 | Margareth | Griblje 49 | **Johann Pedirz** | Maria Jakoščič | Johann Klobučar, Maria Kelko |
+| b095 | 25. 4. 1843 | Katharina | Griblje 24 | Mathias Filak | Anna Strauss | Mathias Strucelj, Dorothea Vuk |
+| b096 | 28. 4. 1843 | Johann | Griblje 66 | Johann Krischan | Anna Krischan | Mathias Klobučar, **Maria Pedirz** |
+| b096 | 30. 4. 1843 | Maria | Griblje 14 | **Mathias Pedirz** | Maria Husič | Mathias Strucelj, Barbara Jakoščič |
+| b096 | 1. 5. 1843 | Anna | Griblje 9 | Peter Jakoščič | Maria Krischan | Marcus Dragoš, Katharina Šimonig [~] |
+| b096 | 18. 5. 1843 | Johann | Griblje 73 | Hijeronimus von Thianich | Anna Strauss | Joseph [~], Maria [~] |
+| b097 | 1. 8. 1843 | Marcus | Griblje 58 | Marcus Pošek | Katharina Brodarec | Peter Klobučar, Margaretha Milch |
+| b097 | 12. 8. 1843 | Johann | Griblje 3 | Peter Krischan | Anna Deklič | Nicolaus Krischan, Anna Filak |
+| b098 | 4. 9. 1843 | Maria | Griblje 20 | **Marcus Pedirz** | Anna Krischan | Mathias Klobučar, Margaretha Milch |
+| b099 | 27. 9. 1843 | Michael | Griblje 39 | Peter Šimic | Anna Milch [~] | Peter Klobučar, Maria Strauss |
+| b099 | 24. 10. 1843 | Johann | Griblje 24 | Mathias Brinc | Maria Deklič | Georg Šimonig, Dorothea Krischan |
+| b099 | 31. 10. 1843 | Anna | Griblje 21 | Johann Pošek | Anna Šimonig [~] | Mathias Milch, Maria [~] |
+| b099 | 5. 11. 1843 | Johann | Griblje 46 | Mathias Klobučar | Katharina Jakoščič | Mathias Strucelj, **Anna Pedirz** |
+| b099 | 10. 11. 1843 | Katharina | Griblje 22 | Johann Milch | Anna Šimic | Michael Husič, Barbara Pošek |
+| b100 | 4. 1. 1844 | Maria | Griblje 41 | Marcus Hušek [~] | Maria Strubler [~] | Nicolaus Strauss, Maria Klobučar |
+| b100 | 12. 1. 1844 | Mathias | Griblje 53 | **Johann Pedirz** | Maria Brinc | **Georg Pedirz**, Katharina Klobučar |
+
+**Opažanja dela 16 (samo prepis):** slika **b094 brez Gribelj** (dec 1842–feb 1843; v Krasincu se 1. 1. 1843 kot oče pojavi Georg Peddier — samo opažanje). Hiša 49 (Johann Pedirz × Maria Jakoščič) zdaj petič; hiša 24 spet izmenično Brinc/Filak. Skupaj: **257 vpisov**.
