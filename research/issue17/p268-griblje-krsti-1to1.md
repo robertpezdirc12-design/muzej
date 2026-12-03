@@ -1406,3 +1406,17 @@ Slika b001 je platnica, b002 naslovni list (»Podzemelj R 1848–1870«). Nova k
 | b040 | 21. 3. 1874 | Mathias | Griblje 39 | Miha Šimić | Katharina Jakoščič | Anton Brodarič, Maria Klobučar |
 
 **Opažanja dela 9 (04104):** 7 vpisov; v tej knjigi skupaj 61, v vseh knjigah 838. Na b037 prehod v leto 1874 (»Joseph annus Domini 1874«). Johann Klobučar × Barbara Pezdirec (h.48) nadaljujeta kot v 1872.
+
+## Knjiga 04104, del 10: slike b041–b044 (maj–oktober 1874)
+
+Opomba: na b041 ni gribljskih vpisov.
+
+| Slika | Datum | Otrok | Hiša | Oče | Mati | Botra / boter |
+|---|---|---|---|---|---|---|
+| b042 | 15./16. 8. 1874 | Johann | Griblje 70 | Mathias Pezdirec | Dora Jakoščič | Anton Brodarič, Maria Milek |
+| b043 | 4. 9. 1874 | Dorothea | Griblje 60 | Georg Töstel [~] | Katharina Križan | Johann Filak, Margaretha Pezdirec |
+| b043 | 4./5. 9. 1874 | Maria | Griblje 49 | Anton Brodarič | Barbara Perdirec | Mathias Pehlič, Katharina Perdirec |
+| b044 | 20./21. 9. 1874 | Michael | Griblje 9 | Johann Jakoščič | Maria Jakoščič | Nicolaus Želko, Anna Dragoš |
+| b044 | 10./11. 10. 1874 | Georg | Griblje 63 | Mathias Jakoščič | Maria Križan | Michael Pezdirec, Anna Jakoščič |
+
+**Opažanja dela 10 (04104):** 5 vpisov; v tej knjigi skupaj 66, v vseh knjigah 843.
