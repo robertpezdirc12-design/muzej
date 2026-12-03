@@ -939,3 +939,8 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 ## Nadaljevanje 124: Krsti 01731 del 11 (b043–b046) — P468
 
 - 10 vpisov (nov 1853–apr 1854); knjiga 01731: 162, skupaj **514**.
+
+## Nadaljevanje 125: Krsti 01731 del 12 (b047–b050) — P469
+
+- 13 vpisov (apr 1854–jan 1855); knjiga 01731: 175, skupaj **527**.
+- Prenos 01729: vzrok spodletelih runov = CI push dirka z lastnimi pushi (prenos sam uspe). Ponovno poslan 1–48, pred pushom tega dela se počaka na CI.
