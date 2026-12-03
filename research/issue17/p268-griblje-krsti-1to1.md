@@ -1968,3 +1968,19 @@ Opomba: na b197 in b198 ni gribljskih vpisov; b200 je platnica. Knjiga 04104 je 
 | b199 | 30. 12. 1885 | Anton | Griblje 3 | Peter Brinc | Marija, roj. Starašinič | Peter Križan, Marjeta Totar |
 
 **Opažanja dela 49 (04104):** 1 vpis. **Knjiga 04104 skupaj 293 vpisov** (januar 1871–december 1885); v vseh do zdaj prepisanih knjigah 1070.
+
+## Knjiga 01729, del 1: slike b001–b004 (1797)
+
+Opomba: b001 je platnica, b002 naslovnica (»Krstna knjiga 1797–1828, Podzemelj«). Zapis je v starejši kurzivi (obrazec »Geburts-Buch«); branje je zato pogosto negotovo in je označeno z [~].
+
+| Slika | Datum | Otrok | Hiša | Oče | Mati | Botra / boter |
+|---|---|---|---|---|---|---|
+| b003 | januar 1797 [~] | Georgius | Griblje 31 [~] | Stanislaus Piderz [~] | Barbara Josegg [~] | Michael Cosez [~], Maria Poderz [~] |
+| b003 | 14. 2. 1797 | Ana | Griblje 21 | Georgius Lepartz [~] | Catharina Vupar [~] | Joannes Poderz [~], Anna Poderz [~] |
+| b003 | 26. 2. 1797 | Georgius | Griblje 24 | Matthias Jurdič [~] | Margaretha Simič [~] | Georgius Paderz [~], Dorothea Paderz [~] |
+| b004 | 28. 1. 1797 | Anna | Griblje 1 | Nicolaus Punčič [~] | Dorothea Horvath | Michael Jankovič [~], Anna Jankovič [~] |
+| b004 | 25. 3. 1797 | Georgius | Griblje 4 | Georgius Jastlevič [~] | Ana Vukmešič [~] | Mathias Klepetz, Barbara Klepetz |
+| b004 | 28. 3. 1797 | Michael | Griblje 11 | Georgius Šimec | Catharina Felič [~] | Joannes Gel... [~], Anna Jako... [~] |
+| b004 | 2. 5. 1797 | Johanna | Griblje [~] | Michael Bankal [~] | Margaretha Stichite [~] | [~], Rosalia Pille... [~] |
+
+**Opažanja dela 1 (01729):** 7 vpisov; v tej knjigi skupaj 7, v vseh knjigah 1077. Že v 1797 se pojavljajo oblike priimka Piderz/Poderz/Paderz [~].
