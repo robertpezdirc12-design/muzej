@@ -312,7 +312,7 @@ Skupaj 1586 vpisov; 81 različnih hišnih številk (1–88, ne vse so zasedene);
 | 23. 2. 1812 | Marcus | ... Filak | Anna Kambič | 01729 / b109 |
 | 20. 1. 1817 | Mathias | Michael Kur... [~] | Barbara Jankovitsch | 01729 / b137 |
 | 6. 5. 1819 | Michael | Michael Kurre | Barbara Jankovič | 01729 / b150 |
-| 17. 1. 1823 | Georgius | Michael Kurre [~] | Barbara Jankovič | 01729 / b173 |
+| 17. 1. 1823 | Georgius | Michael Kurre | Barbara Jankovič | 01729 / b173 |
 | 7. 9. 1825 | Joannes | Mihael Kure | Barbara Jankovič | 01729 / b187 |
 | 26. 4. 1828 | Ivan | Michael Kurre | Barbara Pesderz | 01729 / b204 |
 | 4. 10. 1829 | Miko | Michael Kurre | Catharina Pidirz [~] | 01730 / b008 |
@@ -983,7 +983,7 @@ Skupaj 1586 vpisov; 81 različnih hišnih številk (1–88, ne vse so zasedene);
 |---|---|---|---|---|
 | 28. 11. 1804 | Nicolaus | Michael Šimec | Dorothea Luzanič | 01729 / b059 |
 | 23. 2. 1810 | Anna | Georgius Milach | Catharina | 01729 / b095 |
-| 17. 9. 1822 | Maria | Georgius Ureith [~] | Anna Jakovčič | 01729 / b171 |
+| 17. 9. 1822 | Maria | Georgius Vurič | Anna Jakovčič | 01729 / b171 |
 | 19. 11. 1825 | Georgius | Georgius Verich [~] | Anna Jakovčič | 01729 / b189 |
 | 30. 9. 1826 | Cathe | Mathe Filak | Catharina Pesdirz | 01729 / b195 |
 | 28. 9. 1830 | Mathias | Georg Vuk | Anna Jakoščič | 01730 / b014 |
@@ -1457,7 +1457,7 @@ Skupaj 1586 vpisov; 81 različnih hišnih številk (1–88, ne vse so zasedene);
 | februar 1807 | Georgius | Matheus Križan | Dorothea Urikh | 01729 / b073 |
 | 15. 9. 1817 | Maria | Nicolaus Brula | Anna Jurajevčič | 01729 / b140 |
 | 15. 9. 1821 | Matheus | Mathaeus Pesdirz | Maria Jaklevič | 01729 / b165 |
-| 21. 10. 1823 | Marcus | Mathias Pesdirz | Catharina Muc [~] | 01729 / b176 |
+| 21. 10. 1823 | Marcus | Mathias Pesdirz | Catharina Muc | 01729 / b176 |
 | 31. 5. 1826 | Johann | Nicolaus Brula | ... [~] | 01729 / b193 |
 | 15. 3. 1830 | Georgius | **Mathias Pidirz** | Catharina Muc [~] | 01730 / b012 |
 | 4. 6. 1834 | Maria | **Johann Pesdirz** | Maria Brinc | 01730 / b030 |
@@ -1648,7 +1648,7 @@ Skupaj 1586 vpisov; 81 različnih hišnih številk (1–88, ne vse so zasedene);
 |---|---|---|---|---|
 | 25. 8. 1816 | Maria | Georgius Križan | Dorothea Križan | 01729 / b134 |
 | 1. 12. 1820 | Georgius | Josephus Šelko | Anna Šimec | 01729 / b160 |
-| 14. 10. 1822 | Maria | Josephus Šelko | Maria ... [~] | 01729 / b171 |
+| 14. 10. 1822 | Maria | Josephus Šelko | Maria Jurajevčič | 01729 / b171 |
 | 23. 4. 1825 | Maria | Josephus Šelko | Maria Šunič | 01729 / b185 |
 | 31. 10. 1825 | Georgius | Georgius Križan | Dorothea Križan | 01729 / b188 |
 | 19. 5. 1827 | Anna | Johann Ziegler | Ursula ... [~] | 01729 / b198 |
