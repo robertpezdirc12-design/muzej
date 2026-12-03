@@ -1129,3 +1129,18 @@ Slika b001 je platnica, b002 naslovni list (»Podzemelj R 1848–1870«). Nova k
 | b141 | 12. 8. 1866 | Georg | Griblje 28 | Georg Peček | Ana [~] | Nikolaus Milch, Katarina Novak |
 
 **Opažanja dela 35 (01731):** 4 vpisi; v tej knjigi skupaj 349, v obeh knjigah 701. Sliki b140 in b142 brez gribljskih vpisov.
+
+## Knjiga 01731, del 36: slike b143–b146 (oktober 1866 – marec 1867)
+
+| Slika | Datum | Otrok | Hiša | Oče | Mati | Botra / boter |
+|---|---|---|---|---|---|---|
+| b143 | 12. 10. 1866 | Margareta | Griblje 42 | Jure Pezdirec | Katarina Starašinčič [~] | Ivan Pezdirec, Margareta Pezdirec |
+| b143 | 23. 10. 1866 | Peter | Griblje 20 | Peter Perdirec | Katarina Pehlič [~] | Matija Meleh [~], Margareta Klobučar |
+| b144 | 1. 11. 1866 | mrtvorojeni otrok (Todtgeboren) | Griblje 58 | Markus Peček [~] | Anna Brinc | — (brez krsta) |
+| b144 | 25. 11. 1866 | otrok, krščen v sili (Nothgetauft) | Griblje 53 | Janez Pezdirec | Anna Perdirec | — |
+| b144 | 28. 11. 1866 | Bara († 27. 5. 1919 [~]) | Griblje 72 | Markus Štraus [~] | Katarina Dragos [~] | Jure Dragos, Agnes Štrucelj [~] |
+| b144 | 15. 12. 1866 | Barbara | Griblje 37 | Miha Husič [~] | Katarina Štambur [~] | Matija [~], Maria Urh |
+| b145 | 14. 1. 1867 | Maria | Griblje 40 | Janez Perdirec | Ana Jakoščič | Janez Klobučar, Maria Šimić |
+| b145 | 20. 1. 1867 | Agnes | Griblje 13 | Mathias Jakoščič | Maria Pezdirec | Mih. Pezdirec, Mara Jakoščič |
+
+**Opažanja dela 36 (01731):** 8 vpisov; v tej knjigi skupaj 357, v obeh knjigah 709. Slika b146 brez gribljskih vpisov. Družini: Jure Pezdirec × Katarina (h.42) in Janez Perdirec × Ana Jakoščič (h.40, prim. Anna 1865); Mathias Jakoščič × Maria Pezdirec (h.13) nadaljujeta.
