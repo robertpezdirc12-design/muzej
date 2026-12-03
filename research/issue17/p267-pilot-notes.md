@@ -948,3 +948,7 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 ## Nadaljevanje 126: Krsti 01731 del 13 (b051–b054) — P470
 
 - 7 vpisov (jan–avg 1855); knjiga 01731: 182, skupaj **534**. Prenos 01729 49–96 poslan, čaka se CI pred pushom.
+
+## Nadaljevanje 127: Krsti 01731 del 14 (b055–b058) — P471
+
+- 10 vpisov (avg 1855–apr 1856); knjiga 01731: 192, skupaj **544**. Prenos 01729 97–144 v teku; push šele po zaključku CI.

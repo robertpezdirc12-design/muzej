@@ -808,3 +808,20 @@ Slika b001 je platnica, b002 naslovni list (»Podzemelj R 1848–1870«). Nova k
 | b054 | 2. 8. 1855 | Maria | Griblje 26 | Johann [~] | Maria [~] | **Markus Pedirz**, Katharina [~] |
 
 **Opažanja dela 13 (01731):** slika b051 brez jasno gribljskega vpisa. 7 vpisov; v tej knjigi skupaj 182, v obeh knjigah 534.
+
+## Knjiga 01731, del 14: slike b055–b058 (avgust 1855 – april 1856)
+
+| Slika | Datum | Otrok | Hiša | Oče | Mati | Botra / boter |
+|---|---|---|---|---|---|---|
+| b055 | 29. 8. 1855 | Barbara | Griblje 48 | Johann Klobučar | **Maria Pedirz** | Markus [~], Katharina [~] |
+| b055 | 10. 10. 1855 | Maria | Griblje 34 | Georg [~] | **Anna Pedirz** | **Georg Pedirz**, Katharina [~] |
+| b056 | 15. 10. 1855 | Maria | Griblje 18 | Georg [~] | Theresia [~] | Mathias [~], **Anna Pedirz** |
+| b057 | 8. 12. 1855 | Johann | Griblje 31 | Peter [~] | Maria [~] | Markus [~], Barbara [~] |
+| b057 | 31. 12. 1855 | Maria | Griblje 8 | Michael [~] | Katharina [~] | Johann [~], Barbara [~] |
+| b057 | 1. 1. 1856 | Joseph | Griblje 6 | Johann [~] | Anna [~] | Mathias [~], Anna [~] |
+| b057 | 24. 2. 1856 | Anna | Griblje 38 | Markus [~] | Anna [~] | Nikolaus Milch, Katharina [~] |
+| b058 | 18. 3. 1856 | Franziska | Griblje 63 | Johann [~] | Maria [~] | Johann [~], **Margaretha Pedirz** |
+| b058 | 29. 3. 1856 | Georg | Griblje 36 | Markus [~] | Anna [~] | Mathias Klobučar, Katharina [~] |
+| b058 | 14. 4. 1856 | Anna | Griblje 80 | **Markus Pedirz** | Margaretha [~] | Michael [~], **Katharina Pedirz** |
+
+**Opažanja dela 14 (01731):** 10 vpisov; v tej knjigi skupaj 192, v obeh knjigah 544. Mati Maria Pedirz (h. 48) in Anna Pedirz (h. 34); oče Markus Pedirz h. 80.
