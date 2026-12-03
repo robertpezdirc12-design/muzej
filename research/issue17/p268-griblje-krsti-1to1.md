@@ -1563,3 +1563,18 @@ Opomba: na b087 ni gribljskih vpisov.
 | b088 | 11. 10. 1877 | Maria | Griblje 35 | Mathias Križan | Anna Požek | Mathias Urh, Maria Željko |
 
 **Opažanja dela 21 (04104):** 6 vpisov; v tej knjigi skupaj 118, v vseh knjigah 895. Dvojčici Barbara in Margaretha (h.14, Michael Pezdirec × Anna Brinc) 31. 8. 1877.
+
+## Knjiga 04104, del 22: slike b089–b092 (oktober–december 1877)
+
+| Slika | Datum | Otrok | Hiša | Oče | Mati | Botra / boter |
+|---|---|---|---|---|---|---|
+| b089 | 22./23. 10. 1877 | Catharina | Griblje 20 | Peter Pezdirec | Catharina Pehlič | Anton Brodarič, Catharina Milek |
+| b089 | 23./24. 10. 1877 | Nicolaus | Griblje 9 | Johann Jakoščič | Maria, roj. Jakoščič | Nicolaus Željko, Anna Dragoš |
+| b089 | 31. 10./1. 11. 1877 | Johann | Griblje 40 | Johann Pezdirec | Anna, roj. Jakoščič | Mathias Pehlič, Barbara Klobučar |
+| b090 | 18. 11. 1877 | Katharina | Griblje 49 | Anton Brodarič | Barbara Pezdirec | Peter Pezdirec, Anna Hušič |
+| b090 | 27. 11. 1877 | Maria | Griblje 75 | Michael Lozar | Barbara Starašinič | Anton Brodarič, Barbara Klobučar |
+| b091 | 3. 12. 1877 | Johann | Griblje 3 | Peter Križan | Dorothea, roj. Križan | Georg Šimec, Maria Strucelj |
+| b091 | 8. 12. 1877 | Nikolaus | Griblje 34 | Johann Filak | Anna, roj. Pehlič | Georg Željko, Maria Straus |
+| b092 | 18. 12. 1877 | Nicolaus | Griblje 33 | Mathias Pehlič | Maria Hušič | Anton Brodarič, Anna Pezdirec |
+
+**Opažanja dela 22 (04104):** 8 vpisov; v tej knjigi skupaj 126, v vseh knjigah 903.
