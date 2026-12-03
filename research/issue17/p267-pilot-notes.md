@@ -1392,3 +1392,7 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 ## Nadaljevanje 237: Krsti 01729 del 29 (b153–b160) — P581
 
 - 19 vpisov (okt 1819–dec 1820). Knjiga 01729: 398, skupaj **1468**.
+
+## Nadaljevanje 238: Krsti 01729 del 30 (b161–b168) — P582
+
+- 15 vpisov (mar 1821–maj 1822); b161 brez Gribelj. Knjiga 01729: 413, skupaj **1483**.
