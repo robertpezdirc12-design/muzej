@@ -944,3 +944,7 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 
 - 13 vpisov (apr 1854–jan 1855); knjiga 01731: 175, skupaj **527**.
 - Prenos 01729: vzrok spodletelih runov = CI push dirka z lastnimi pushi (prenos sam uspe). Ponovno poslan 1–48, pred pushom tega dela se počaka na CI.
+
+## Nadaljevanje 126: Krsti 01731 del 13 (b051–b054) — P470
+
+- 7 vpisov (jan–avg 1855); knjiga 01731: 182, skupaj **534**. Prenos 01729 49–96 poslan, čaka se CI pred pushom.

@@ -794,3 +794,17 @@ Slika b001 je platnica, b002 naslovni list (»Podzemelj R 1848–1870«). Nova k
 | b050 | 22. 1. 1855 | Mathias | Griblje 34 | Michael [~] | Maria [~] | Markus [~], Eva Milch |
 
 **Opažanja dela 12 (01731):** 13 vpisov; v tej knjigi skupaj 175, v obeh knjigah 527.
+
+## Knjiga 01731, del 13: slike b051–b054 (januar 1855 – avgust 1855)
+
+| Slika | Datum | Otrok | Hiša | Oče | Mati | Botra / boter |
+|---|---|---|---|---|---|---|
+| b052 | 14. 3. 1855 | Maria | Griblje 12 | Georg [~] | Katharina [~] | Georg [~], [~] |
+| b052 | 21. 4. 1855 | Georg | Griblje 23 | Michael [~] | Maria [~] | **Markus Pedirz**, Maria Milch |
+| b052 | 22. 4. 1855 | Markus | Griblje 45 | Markus [~] | Barbara [~] | **Georg Pedirz**, Maria [~] |
+| b052 | 1. 5. 1855 | Mathias | Griblje 11 | Mathias [~] | Gertrud [~] | Mathias Plat, Maria [~] |
+| b053 | 1. 5. 1855 | Johann | Griblje 41 | Johann [~] | Anna [~] | Markus [~], Barbara [~] |
+| b053 | 24. 5. 1855 | Katharina | Griblje 36 | Johann [~] | Maria Jakoščič | Mathias [~], Maria [~] |
+| b054 | 2. 8. 1855 | Maria | Griblje 26 | Johann [~] | Maria [~] | **Markus Pedirz**, Katharina [~] |
+
+**Opažanja dela 13 (01731):** slika b051 brez jasno gribljskega vpisa. 7 vpisov; v tej knjigi skupaj 182, v obeh knjigah 534.
