@@ -1,0 +1,60 @@
+{
+  "faza": "P359",
+  "opseg": "s123 — 6 vrstic (st. 12–17; februar–junij 1869)",
+  "metoda": "grobo branje iz izrezov p267-work (dates + L vrstice); desna stran ni brana 1:1 — vse z [~]",
+  "datum": "3. 12. 2026",
+  "vir": "Matricula Online 01738, Podzemelj, Porocna knjiga 1828–1873; CI fetch-matricula",
+  "leto": "1869",
+  "folio": "margini niso berljivi v izrezih [~]",
+  "x_open": [],
+  "VPISI_s123": [
+    {
+      "st": 12,
+      "datum": "7. februar 1869",
+      "kraja": "Gradac 1 (zenin) / [~] (nevesta)",
+      "zenin": "… [~]",
+      "nevesta": "… [~]",
+      "opomba": "★ Gradac 1 drugic v dveh dneh"
+    },
+    {
+      "st": 13,
+      "datum": "8. februar 1869",
+      "kraja": "Gradac 1 (zenin) / [~] (nevesta)",
+      "zenin": "… [~]",
+      "nevesta": "… [~]",
+      "opomba": "★ Gradac 1 tretjic zapored"
+    },
+    {
+      "st": 14,
+      "datum": "28. april 1869",
+      "kraja": "Bedenj 11 (zupnija Adlesici; zenin) / [~] (nevesta)",
+      "zenin": "… [~]",
+      "nevesta": "… [~]",
+      "opomba": "★ Pfarr Adlesic"
+    },
+    {
+      "st": 15,
+      "datum": "16. maj 1869",
+      "kraja": "Gradac 1 (zenin) / [~] (nevesta)",
+      "zenin": "… [~]",
+      "nevesta": "… [~]",
+      "opomba": "★ Gradac 1 — 4. v letu"
+    },
+    {
+      "st": 16,
+      "datum": "23. maj 1869",
+      "kraja": "Gradac 4 (zenin) / [~] (nevesta)",
+      "zenin": "… [~]",
+      "nevesta": "… [~]",
+      "opomba": ""
+    },
+    {
+      "st": 17,
+      "datum": "6. junij 1869",
+      "kraja": "Gradac 30 (zenin) / [~] (nevesta)",
+      "zenin": "… [~]",
+      "nevesta": "… [~]",
+      "opomba": ""
+    }
+  ]
+}

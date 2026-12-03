@@ -1,0 +1,44 @@
+{
+  "faza": "P368",
+  "opseg": "s132 — 4 vrstice (st. 4–7; februar 1871)",
+  "metoda": "grobo branje iz izrezov p267-work (dates + L vrstice); desna stran ni brana 1:1 — vse z [~]",
+  "datum": "3. 12. 2026",
+  "vir": "Matricula Online 01738, Podzemelj, Porocna knjiga 1828–1873; CI fetch-matricula",
+  "leto": "1871",
+  "folio": "margini niso berljivi v izrezih [~]",
+  "x_open": [],
+  "VPISI_s132": [
+    {
+      "st": 4,
+      "datum": "8. februar 1871",
+      "kraja": "Grüblen 3 (zenin) / [~] (nevesta)",
+      "zenin": "… [~]",
+      "nevesta": "… [~]",
+      "opomba": "★ mnozicni dan 8. 2. (st. 4–6)"
+    },
+    {
+      "st": 5,
+      "datum": "8. februar 1871",
+      "kraja": "Prilosje 30 (zenin) / [~] (nevesta)",
+      "zenin": "… [~]",
+      "nevesta": "… [~]",
+      "opomba": "★ ★ ★ Prilosje 30 — klasicna hisna Prilozja v 1871!"
+    },
+    {
+      "st": 6,
+      "datum": "8. februar 1871",
+      "kraja": "Boršt 37 (zenin) / [~] (nevesta)",
+      "zenin": "… [~]",
+      "nevesta": "… [~]",
+      "opomba": "dvojna vrstica [~]; ×3"
+    },
+    {
+      "st": 7,
+      "datum": "12. februar 1871",
+      "kraja": "Gradac 4 (zenin: Geo… Pez…? [~]) / [~] (nevesta)",
+      "zenin": "… [~]",
+      "nevesta": "… [~]",
+      "opomba": "★ v izrezu delno berljiv zenin 'Geo… Pez…' [~] — brez sklepanja o istovetnosti"
+    }
+  ]
+}

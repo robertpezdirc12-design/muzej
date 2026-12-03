@@ -1,0 +1,36 @@
+{
+  "faza": "P369",
+  "opseg": "s133 — 3 vrstice (st. 8–10; 15. februar 1871)",
+  "metoda": "grobo branje iz izrezov p267-work (dates + L vrstice); desna stran ni brana 1:1 — vse z [~]",
+  "datum": "3. 12. 2026",
+  "vir": "Matricula Online 01738, Podzemelj, Porocna knjiga 1828–1873; CI fetch-matricula",
+  "leto": "1871",
+  "folio": "margini niso berljivi v izrezih [~]",
+  "x_open": [],
+  "VPISI_s133": [
+    {
+      "st": 8,
+      "datum": "15. februar 1871",
+      "kraja": "Gradac 31 (zenin) / [~] (nevesta)",
+      "zenin": "… [~]",
+      "nevesta": "… [~]",
+      "opomba": "★ mnozicni dan 15. 2. (st. 8–10)"
+    },
+    {
+      "st": 9,
+      "datum": "15. februar 1871",
+      "kraja": "Dragase? 1 [~] (zenin) / [~] (nevesta)",
+      "zenin": "… [~]",
+      "nevesta": "… [~]",
+      "opomba": "×2"
+    },
+    {
+      "st": 10,
+      "datum": "15. februar 1871",
+      "kraja": "Otok 6 (zenin) / [~] (nevesta)",
+      "zenin": "… [~]",
+      "nevesta": "… [~]",
+      "opomba": "×3"
+    }
+  ]
+}

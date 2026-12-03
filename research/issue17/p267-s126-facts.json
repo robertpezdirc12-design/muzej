@@ -1,0 +1,44 @@
+{
+  "faza": "P362",
+  "opseg": "s126 — 4 vrstice (st. 5–8; februar 1870)",
+  "metoda": "grobo branje iz izrezov p267-work (dates + L vrstice); desna stran ni brana 1:1 — vse z [~]",
+  "datum": "3. 12. 2026",
+  "vir": "Matricula Online 01738, Podzemelj, Porocna knjiga 1828–1873; CI fetch-matricula",
+  "leto": "1870",
+  "folio": "margini niso berljivi v izrezih [~]",
+  "x_open": [],
+  "VPISI_s126": [
+    {
+      "st": 5,
+      "datum": "13. februar 1870",
+      "kraja": "Prilosje 35 (zenin) / [~] (nevesta)",
+      "zenin": "… [~]",
+      "nevesta": "… [~]",
+      "opomba": "★ ★ Prilosje 35 — Prilozje tudi v 1870"
+    },
+    {
+      "st": 6,
+      "datum": "16. februar 1870",
+      "kraja": "Lucile? 19 [~] (zupnija Metlika; zenin) / [~] (nevesta)",
+      "zenin": "… [~]",
+      "nevesta": "… [~]",
+      "opomba": "★ ★ MNOZICNI DAN 16. 2. 1870 (st. 6–12); Pfarr Möttling"
+    },
+    {
+      "st": 7,
+      "datum": "16. februar 1870",
+      "kraja": "Ober…? 12 [~] (zupnija Wosel…?; zenin) / [~] (nevesta)",
+      "zenin": "… [~]",
+      "nevesta": "… [~]",
+      "opomba": "branje zupnije negotovo [~]; ×2"
+    },
+    {
+      "st": 8,
+      "datum": "16. februar 1870",
+      "kraja": "Boršt 22 (zenin) / [~] (nevesta)",
+      "zenin": "… [~]",
+      "nevesta": "… [~]",
+      "opomba": "×3"
+    }
+  ]
+}

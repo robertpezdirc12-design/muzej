@@ -640,3 +640,12 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 - ★ ★ **Prilosje 27 in Prilosje 28** (s118, feb/maj 1868) — klasični hišni številki Priložja spet v knjigi po 1865.
 - ★ ★ Dva množična dneva februarja 1868: **12. 2. ×8** in **19. 2. ×8**; Črnomelj hišna 173 (s111) — rekord korpusa; Klošter 43.
 - Serija s62–s121 skupaj: 285 vrstic; **korpus s23–s121 = 621 vrstic** (1839–1869). Naprej: s122–s147 (vsi skeni ze tu) — do konca knjige (1873).
+
+## Nadaljevanje 62: s122–s133 (3. 12. 2026) — facts v `p267-s122…s133-facts.json`
+
+- **54 vrstic** (februar 1869 – februar 1871); nova leta **1870 (s125), 1871 (s131)**.
+- ★ ★ Dan **3. 2. 1869 = ×9** (s121+s122); množična še 16. 2. 1870 ×7 in 23. 2. 1870 ×6.
+- ★ Gradac hišna 1: v 1869 kar 5 pojav (s122–s124) — niz se nadaljuje iz 1868.
+- ★ ★ **Prilosje 35** (1870) in **Prilosje 30** (8. 2. 1871) — klasična hišna številka 30 potrjena še v 1871.
+- ★ s132 št. 7: ženin iz izreza »Geo… Pez…?« [~] — samo zabeleženo.
+- Serija s62–s133 skupaj: 339 vrstic; **korpus s23–s133 = 675 vrstic** (1839–1871). Ostane: s134–s147 (1871–1873) — zakljucek knjige.
