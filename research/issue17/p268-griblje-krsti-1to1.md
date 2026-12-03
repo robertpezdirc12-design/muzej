@@ -2514,3 +2514,28 @@ Opomba: branje je pogosto negotovo [~]; oblika vasi večinoma »Grüble«, priim
 | b128 | 9. 4. 1815 | Maria | Griblje 63 | Petrus Križan | Maria Millek | Matheus ... [~], Dora Pezdirc |
 
 **Opažanja dela 25 (01729):** 17 vpisov; v tej knjigi skupaj 321, v vseh knjigah 1391.
+
+## Knjiga 01729, del 26: slike b129–b136 (september 1815–december 1816)
+
+Opomba: branje je pogosto negotovo [~]; na b136 zaključek leta z »Nati 70«.
+
+| Slika | Datum | Otrok | Hiša | Oče | Mati | Botra / boter |
+|---|---|---|---|---|---|---|
+| b129 | 5. 9. 1815 | Catharina | Griblje 26 | Nicolaus Brinc | Catharina Križan | Nicolaus Križan, Maria Križan |
+| b130 | 22. 10. 1815 | Nicolaus | Griblje 6 | Matheus Jakovčič | Dora Dragoš | Stanislaus Millek, Anna Šimec |
+| b130 | 29. 10. 1815 | Nicolaus | Griblje 22 | Georgius Križan | Catharina ... [~] | Nicolaus Križan, Maria Kraill |
+| b130 | 5. 12. 1815 | Anna | Griblje 45 | Joannes Brinc | Maria ... [~] | Nicolaus Križan, Maria Križan |
+| b130 | 14. 12. 1815 | Maria | Griblje 49 | Matheus Križan | Dora Urik | Matheus Pezdirc, Anna Pezdirc |
+| b131 | 21. 5. 1816 | Anna | Griblje 48 | Georgius Klobučar | Catharina Urik | Petrus ... [~], Maria Rus... [~] |
+| b132 | 12. 6. 1816 | Maria | Griblje 54 | Nicolaus ... [~] | Maria Brinc | Joannes Pezdirc, Maria Pezdirc |
+| b132 | 22. 6. 1816 | Joannes | Griblje 56 | Nicolaus Šimec | Maria Klepec | Stanislaus Križan, Dora Urik |
+| b132 | 7. 7. 1816 | Anna | Griblje 28 | Georgius Šimec | Margaretha ... [~] | Joannes Pezdirc, Maria Klobučar |
+| b133 | 15. 7. 1816 | Mathaeus | Griblje 6 | Joannes Jakovčič | Anna Kambiž | Michael Jakovčič, Anna Dragoš |
+| b133 | 14. 8. 1816 | Georgius | Griblje 53 | Joannes Pezdirc | Maria Požek | Joannes Pezdirc, Maria Pezdirc |
+| b134 | 25. 8. 1816 | Maria | Griblje 60 | Georgius Križan | Dorothea Križan | Marcus Pezdirc, Maria Šimec |
+| b134 | 6. 9. 1816 | Anna | Griblje 29 | Stanislaus Millek | Maria Jakovčič | Michael Jakovčič, Anna Požek |
+| b135 | 31. 10. 1816 | Petrus | Griblje 9 | Joannes ... [~] | Dorothea ... [~] | Marcus Dragoš, Anna Pezdirc |
+| b135 | 6. 11. 1816 | Georgius | Griblje 17 | Georgius Pezdirc | Anna Križan | Petrus Pezdirc, Anna Šimec |
+| b136 | 7. 12. 1816 | Joannes | Griblje 39 | Petrus Pezdirc | Anna ... [~] | Nicolaus Urik, Maria Rus... [~] |
+
+**Opažanja dela 26 (01729):** 16 vpisov; v tej knjigi skupaj 337, v vseh knjigah 1407.
