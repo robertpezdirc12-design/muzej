@@ -1256,3 +1256,16 @@ Slika b001 je platnica, b002 naslovni list (»Podzemelj R 1848–1870«). Nova k
 | b177 | 7. 3. 1870 | Mathias | Griblje 67 | Mathias Jakoščič | Mare Pezdirec | Jure Pezdirec, Katharina Novak |
 
 **Opažanja dela 44 (01731):** 8 vpisov; v tej knjigi skupaj 413, v obeh knjigah 765. Začetek leta 1870 (b176). Mathias Pezdirec × Dora Jakoščič (h.70, 1867→1869) in Johan Pezdirec × Anna Jakoščič (h.40, serija 1865–1870) nadaljujeta.
+
+## Knjiga 01731, del 45: slike b178–b181 (marec–avgust 1870)
+
+| Slika | Datum | Otrok | Hiša | Oče | Mati | Botra / boter |
+|---|---|---|---|---|---|---|
+| b178 | 4. 4. 1870 | Katarina | Griblje 14 | Michael Pezdirec | Anna Brinc | Mathe Jakoščič, Mara Jakoščič |
+| b180 | 14. 6. 1870 | Peter | Griblje 49 | Anton Brodarič | Bara Pezdirec | Mathias Pehlič, Katharina Pezdirec |
+| b181 | 23. 7. 1870 | mrtvorojeni otrok | Griblje 72 | Marko Štraus | Katerina Dragoš | — |
+| b181 | 28. 7. 1870 | Nicolaus | Griblje 39 | Mitko Šimić | Katarina Jakoščič | Peter Klobučar, Ana Pezdirec |
+| b181 | 5. 8. 1870 | Anna († 3. 4. 1912) | Griblje 71 | Janez Križan | Anna Stubler | Jure Pezdirec, Mare Urh |
+| b181 | 11. 8. 1870 | Mathias | Griblje 62 | Anton Kure [~] | Anna Križan | Mathe Millik, Mare Stubler |
+
+**Opažanja dela 45 (01731):** 6 vpisov; v tej knjigi skupaj 419, v obeh knjigah 771. Slika b179 brez gribljskih vpisov. Michael Pezdirec × Anna Brinc (h.14) — šesti otrok v seriji 1860–1870.
