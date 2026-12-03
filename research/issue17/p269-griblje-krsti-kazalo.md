@@ -8,27 +8,27 @@ Izpeljano programsko iz imenskega prepisa `p268-griblje-krsti-1to1.md` (skripta 
 
 | Knjiga | Obdobje | Vpisov | Vpisov brez berljivega očetovega priimka | Različnih hišnih številk |
 |---|---|---:|---:|---:|
-| 01729 | 1797–1828 | 516 | 46 | 70 |
+| 01729 | 1797–1828 | 516 | 44 | 70 |
 | 01730 | 1829–1847 | 352 | 51 | 71 |
 | 01731 | 1848–1870 | 425 | 183 | 75 |
 | 04104 | 1871–1885 | 293 | 15 | 74 |
-| **Skupaj** | **1797–1885** | **1586** | **295** | — |
+| **Skupaj** | **1797–1885** | **1586** | **293** | — |
 
 ## Najpogostejši priimki očetov (v vseh knjigah, oblike ločeno)
 
 | Priimek (kot zapisan) | Vpisov |
 |---|---:|
-| Brinc | 97 |
-| Jakoščič | 75 |
+| Brinc | 96 |
+| Jakoščič | 74 |
 | Križan | 67 |
 | Klobučar | 58 |
 | Filak | 56 |
 | Šimec | 54 |
 | Pezdirec | 52 |
 | Pedirz | 47 |
+| Jakovčič | 23 |
 | Požek | 23 |
 | Šimic | 23 |
-| Jakovčič | 22 |
 | Milch | 21 |
 | Millek | 20 |
 | Krischan | 20 |
@@ -49,10 +49,10 @@ Izpeljano programsko iz imenskega prepisa `p268-griblje-krsti-1to1.md` (skripta 
 | Priimek (kot zapisan) | Vpisov |
 |---|---:|
 | Križan | 51 |
-| Brinc | 44 |
 | Šimec | 43 |
+| Brinc | 43 |
 | Filak | 23 |
-| Jakovčič | 22 |
+| Jakovčič | 23 |
 | Millek | 19 |
 | Pezdirc | 19 |
 | Klobučar | 13 |
@@ -128,11 +128,11 @@ Izpeljano programsko iz imenskega prepisa `p268-griblje-krsti-1to1.md` (skripta 
 
 | Priimek (kot zapisan) | Omemb |
 |---|---:|
-| Jakoščič | 309 |
+| Jakoščič | 308 |
 | Križan | 263 |
 | Klobučar | 243 |
 | Pezdirec | 197 |
-| Brinc | 195 |
+| Brinc | 194 |
 | Filak | 178 |
 | Pedirz | 178 |
 | Šimec | 170 |
@@ -140,7 +140,7 @@ Izpeljano programsko iz imenskega prepisa `p268-griblje-krsti-1to1.md` (skripta 
 | Dragoš | 118 |
 | Pesdirz | 106 |
 | Milch | 105 |
-| Jakovčič | 98 |
+| Jakovčič | 101 |
 | Strucelj | 88 |
 | Požek | 76 |
 | Šimic | 75 |
@@ -149,10 +149,10 @@ Izpeljano programsko iz imenskega prepisa `p268-griblje-krsti-1to1.md` (skripta 
 | Milek | 63 |
 | Krischan | 63 |
 | Peček | 52 |
-| Urik | 51 |
+| Urik | 50 |
 | Strauss | 50 |
 | Pederz | 47 |
-| Millek | 46 |
+| Millek | 47 |
 
 ## Oblike zapisa priimka Pezdir* — omembe oseb po knjigah
 

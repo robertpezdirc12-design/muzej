@@ -6,12 +6,12 @@ Pregled je izpeljan iz registra `p269-griblje-krsti-register.csv` (prepis p268, 
 
 | Knjiga | Vpisov | Vpisov z vsaj enim [~] | [~] pri očetu | [~] pri materi | [~] pri botrih | [~] pri otroku/datumu |
 |---|---:|---:|---:|---:|---:|---:|
-| 01729 | 516 | 264 | 86 | 130 | 153 | 11 |
+| 01729 | 516 | 251 | 77 | 124 | 146 | 9 |
 | 01730 | 352 | 219 | 92 | 110 | 156 | 5 |
 | 01731 | 425 | 336 | 189 | 207 | 256 | 3 |
 | 04104 | 293 | 78 | 34 | 28 | 36 | 0 |
 
-Kontrolni seznam (očetov ali materin priimek negotov/manjka): **697 vpisov**. Pri preverbi ima prednost očetov priimek, ker nosi družinsko pripadnost otroka v poznejših virih.
+Kontrolni seznam (očetov ali materin priimek negotov/manjka): **688 vpisov**. Pri preverbi ima prednost očetov priimek, ker nosi družinsko pripadnost otroka v poznejših virih.
 
 ## Kontrolni seznam
 
@@ -58,18 +58,9 @@ Kontrolni seznam (očetov ali materin priimek negotov/manjka): **697 vpisov**. P
 | 01729 / b068 | 23. 12. 1805 | Joannes | 35 | Martin Hespar [~] | Barbara Peris [~] | očetov priimek, materin priimek |
 | 01729 / b068 | 23. 12. 1805 | Georgius | 46 | Georgius Klobučar | Catharina Jalecka [~] | materin priimek |
 | 01729 / b068 | 26. 1. 1806 | Anna | 5 | Mathaeus Jakovčič | Dorothea Bukoverz [~] | materin priimek |
-| 01729 / b069 | 9. 4. 1806 | Georgius | 4 | Joannes Lu... [~] | Anna Pakorič [~] | očetov priimek, materin priimek |
-| 01729 / b070 | 24. 7. 1806 | Michael in Anna (dvojčka) | 20 | Michael Brinc [~] | Anna Jur... [~] | očetov priimek, materin priimek |
-| 01729 / b070 | 31. 7. 1806 | Maria | 42 | Nicolaus Filak | Catharina Puher [~] | materin priimek |
-| 01729 / b070 | 18. 11. 1806 | Michael | 26 | Mathaeus Tomas [~] | Catharina Jur... [~] | očetov priimek, materin priimek |
-| 01729 / b071 | 10. 9. 1806 | Marcus | 42 | Marcus Pezdirc | ... Thovnič [~] | materin priimek |
-| 01729 / b072 | 19. 11. 1806 | Anna | 31 | Marcus ... [~] | Maria Kom... [~] | očetov priimek, materin priimek |
-| 01729 / b073 | 23. 2. 1807 [~] | Georgius | 8 | Nicolaus Jakoščič [~] | Anna Brinc | očetov priimek |
-| 01729 / b073 | februar 1807 | Georgius | 50 | Matheus Križan | Dorothea Urik [~] | materin priimek |
-| 01729 / b073 | 17. 4. 1807 | Georgius | 14 | Joannes Vulkanič [~] | Anna Bohonič [~] | očetov priimek, materin priimek |
-| 01729 / b074 | 29. 4. 1807 | Joannes | 35 | Jakobus Stipanič [~] | Anna | očetov priimek, materin priimek |
-| 01729 / b074 | 2. 5. 1807 | Anna | 2 | Joannes Klebec [~] | Maria Brinc | očetov priimek |
-| 01729 / b076 | 5. 11. 1807 | Catharina | 13 | Matheus ... [~] | Catharina Malešič | očetov priimek |
+| 01729 / b071 | 12. 9. 1806 | Marcus | 42 | Marcus Pezdirc | Dorothea Zhaunich [~] | materin priimek |
+| 01729 / b072 | 19. 11. 1806 | Anna | 31 | Mathias Stepanich | Maria Kond... [~] | materin priimek |
+| 01729 / b074 | 29. 4. 1807 | Joannes | 35 | Jakobus Stipanich | Anna | materin priimek |
 | 01729 / b077 | 17. 10. 1807 | Dorothea | 33 | ... Križan [~] | Catharina Mihelič | očetov priimek |
 | 01729 / b077 | 29. 10. 1807 | Mathaeus | 37 | ... Pederz | Maria Perley [~] | očetov priimek, materin priimek |
 | 01729 / b078 | 12. 12. 1807 | Matheus | 10 | Nicolaus Filak | Anna Staro... [~] | materin priimek |
