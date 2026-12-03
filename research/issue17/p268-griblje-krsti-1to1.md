@@ -853,3 +853,19 @@ Slika b001 je platnica, b002 naslovni list (»Podzemelj R 1848–1870«). Nova k
 | b065 | 5. 4. 1857 | Joannes | Griblje 58 | Markus [~] | Anna Brinc | Nikolaus [~], Katharina [~] |
 
 **Opažanja dela 16 (01731):** 4 vpisi; v tej knjigi skupaj 206, v obeh knjigah 558. Slika b066 je duplikat odprtja b065 z vloženo listino iz leta 1870 (Semič), brez novih gribljskih vpisov. Od 1857 se v knjigi pojavlja zapis kraja »Grible«.
+
+## Knjiga 01731, del 17: slike b067–b070 (april 1857 – november 1857)
+
+| Slika | Datum | Otrok | Hiša | Oče | Mati | Botra / boter |
+|---|---|---|---|---|---|---|
+| b067 | 14. 5. 1857 | Anna | Griblje 57 | Johann [~] | Maria Filak | [~] |
+| b067 | 5. 6. 1857 | Anna | Griblje 55 | Jakob [~] | Maria Peček | Johann [~], Maria [~] |
+| b068 | 13. 8. 1857 | Joannes | Griblje 79 | Josip Križ [~] | Katharina Simić | Mathias Jakoščič, Maria [~] |
+| b068 | 15. 8. 1857 | Catharina | Griblje 71 | Johann Štaus | Anna [~] | Mathias [~], Maria [~] |
+| b068 | 21. 8. 1857 | Georg | Griblje 18 | Georg Šimić | Margaretha [~] | Mathias Peček, Ana Padrica [~] |
+| b069 | 13. 9. 1857 | Matthias | Griblje 21 | Johann [~] | Barbara Gabrijan | Mathias [~], Maria [~] |
+| b069 | 11. 10. 1857 | Nicolaus | Griblje 20 | Mathias [~] | **Anna Pedice** | Georg Jakoščič, Eva [~] |
+| b069 | 17. 10. 1857 | Michael | Griblje 53 | **Johann Padirec** | Maria Brinc | **Georg Padirec**, Maria Klobučar |
+| b070 | 3. 11. 1857 | Andreas | Griblje 28 | — | Maria [~] | Janko [~], Maria [~] |
+
+**Opažanja dela 17 (01731):** 9 vpisov; v tej knjigi skupaj 215, v obeh knjigah 567. Pojavita se obliki »Pedice« (mati, h. 20) in »Padirec« (oče Johann, boter Georg, h. 53).

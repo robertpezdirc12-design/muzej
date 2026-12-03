@@ -960,3 +960,7 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 ## Nadaljevanje 129: Krsti 01731 del 16 (b063–b066) — P473
 
 - 4 vpisi (dec 1856–apr 1857); knjiga 01731: 206, skupaj **558**. Knjiga 01729 zdaj kompletna (209/209 slik). b066 = duplikat b065 z listino 1870.
+
+## Nadaljevanje 130: Krsti 01731 del 17 (b067–b070) — P474
+
+- 9 vpisov (apr–nov 1857); knjiga 01731: 215, skupaj **567**. Obliki Pedice/Padirec pri h. 20 in 53.
