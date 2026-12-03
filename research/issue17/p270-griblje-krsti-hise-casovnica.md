@@ -346,7 +346,7 @@ Skupaj 1586 vpisov; 81 različnih hišnih številk (1–88, ne vse so zasedene);
 | 11. 11. 1804 | Mathias | Nicolaus Požek | Catharina Klobučar | 01729 / b059 |
 | september 1810 | Maria | Stanislaus Kral | Catharina Lukinič | 01729 / b098 |
 | 19. 10. 1828 | Nikola | Miko Peddirz | Catharina Jakovčič | 01729 / b207 |
-| 7. 12. 1834 | Peter | Mathias Stranič [~] | Catharina Jakoščič | 01730 / b033 |
+| 7. 12. 1834 | Peter | Mathias Šunič | Catharina Jakoščič | 01730 / b033 |
 | 31. 10. 1838 | Nicolaus | Mathias Brunc [~] | Catharina Jakoščič | 01730 / b060 |
 | 7. 12. 1840 | Maria | Mathias Šimonig [~] | Catharina Jakoščič | 01730 / b077 |
 | 26. 10. 1842 | Mathias | Mathias [~] | **Katharina Pedirz** | 01730 / b092 |
@@ -565,7 +565,7 @@ Skupaj 1586 vpisov; 81 različnih hišnih številk (1–88, ne vse so zasedene);
 | 10. 11. 1812 | Maria | Stanislaus Kraill | Catharina Lukinič | 01729 / b114 |
 | 22. 3. 1817 | Anna | Stanislaus Kral | Catharina Luksnitsch [~] | 01729 / b137 |
 | 4. 11. 1831 | Catharina | Mathias Šimic | Anna Jaklevič | 01730 / b020 |
-| 27. 1. 1835 | Mathias | Mathias Šimic | Anna [~] | 01730 / b034 |
+| 27. 1. 1835 | Mathias | Mathias Šimic | Anna Jaklevič | 01730 / b034 |
 | 5. 7. 1836 | Anna | (oče ni vpisan) | Anna Šimonič [~] | 01730 / b044 |
 | 25. 10. 1837 | Catharina | Mathias Jakoščič | Barbara Šimic | 01730 / b053 |
 | 3. 10. 1838 | Michael | Mathias Šimic | Anna Jakoščič | 01730 / b060 |
@@ -1354,7 +1354,7 @@ Skupaj 1586 vpisov; 81 različnih hišnih številk (1–88, ne vse so zasedene);
 | 16. 11. 1813 | Nicolaus | Marcus Lukinič | Dora Horvat | 01729 / b121 |
 | 13. 9. 1830 | Maria | Mathias Klobučar | Anna Horvat | 01730 / b014 |
 | 4. 10. 1832 | Mathias | Mathias Klobučar | Catharina Jakoščič | 01730 / b023 |
-| 26. 11. 1834 | Catharina | Mathias Klobučar | Catharina [~] | 01730 / b033 |
+| 26. 11. 1834 | Catharina | Mathias Klobučar | Catharina Jakoščič | 01730 / b033 |
 | 7. 1. 1837 | Agnes | Mathias Klobučar | Katharina Jakoščič | 01730 / b047 |
 | 21. 1. 1839 | Marcus | Mathias Klobučar | Katharina Jakoščič | 01730 / b062 |
 | 12. 3. 1841 | Margareth | Mathias Klobučar | Katharina Jakoščič | 01730 / b079 |
@@ -1399,7 +1399,7 @@ Skupaj 1586 vpisov; 81 različnih hišnih številk (1–88, ne vse so zasedene);
 | 26. 12. 1824 | Dorothea | Georgius Klobučar | Catharina Urik | 01729 / b183 |
 | 27. 12. 1825 | Marko in Michael (dvojčka) | Jure Klobučar | Catharina Urik | 01729 / b190 |
 | 30. 9. 1832 | Johann | Johann Klobučar | Anna Klebec | 01730 / b022 |
-| 1. 2. 1835 | Mathias | Johann Klobučar | Anna Klebic [~] | 01730 / b035 |
+| 1. 2. 1835 | Mathias | Johann Klobučar | Anna Klebec | 01730 / b035 |
 | 21./22. 3. 1838 | Georg | Johann Klobučar | Anna Klepec [~] | 01730 / b057 |
 | 25. 4. 1841 | Anna | Johann Klobučar | Anna Klepec | 01730 / b080 |
 | 20. 10. 1842 | Johann | Johann Klobučar | **Maria Pedirz** | 01730 / b092 |
@@ -1555,7 +1555,7 @@ Skupaj 1586 vpisov; 81 različnih hišnih številk (1–88, ne vse so zasedene);
 | 18. 9. 1826 | Bara | Miko Loparz | Maria Brinc | 01729 / b195 |
 | 10. 6. 1831 | Johann Baptist | Nicolaus Loparz | Maria Brinc | 01730 / b017 |
 | 24. 8. 1833 | Mathias | **Georg Pidirz** | Anna Lopan | 01730 / b026 |
-| 16. 3. 1835 | Johann | Peter Kišan [~] | Anna Ablašič [~] | 01730 / b035 |
+| 16. 3. 1835 | Johann | Peter Krišan | Anna Ablašič | 01730 / b035 |
 | 23. 1. 1836 | Anna | **Georg Peddirz** [~] | Anna Lopary [~] | 01730 / b041 |
 | 28. 10. 1839 | Maria | **Georg Pedirz** | Anna Lopary | 01730 / b068 |
 | 22. 7. 1844 | Georg | **Georg Pedirz** | Anna Lopary | 01730 / b105 |
@@ -1735,7 +1735,7 @@ Skupaj 1586 vpisov; 81 različnih hišnih številk (1–88, ne vse so zasedene);
 | 6./7. 1. 1831 | Barbara | Mathias Verbičar | Anna Rosmann | 01730 / b016 |
 | 16./17. 2. 1834 | Mathias | Nicolaus Filak | Catharina Milič | 01730 / b028 |
 | 9. 3. 1834 | Peter | Georg Pošek | Dorothea Brinc | 01730 / b029 |
-| 16. 1. 1835 | Mathias | Mathias Virbičar [~] | Anna Hofmann | 01730 / b034 |
+| 16. 1. 1835 | Mathias | Mathias Verbičar | Anna Hofmann | 01730 / b034 |
 | 29. 5. 1836 | Margaretha | Mathias Verbičar [~] | Anna Rožman | 01730 / b043 |
 | 30. 12. 1839 | Mathias | Mathias Verbičar | Anna Rožman | 01730 / b069 |
 | 9. 11. 1840 | Josepha (nezakonska) | Christian [~] | Theresia Ziegler | 01730 / b076 |

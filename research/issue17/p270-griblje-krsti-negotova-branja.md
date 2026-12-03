@@ -7,11 +7,11 @@ Pregled je izpeljan iz registra `p269-griblje-krsti-register.csv` (prepis p268, 
 | Knjiga | Vpisov | Vpisov z vsaj enim [~] | [~] pri očetu | [~] pri materi | [~] pri botrih | [~] pri otroku/datumu |
 |---|---:|---:|---:|---:|---:|---:|
 | 01729 | 516 | 115 | 26 | 43 | 86 | 8 |
-| 01730 | 352 | 158 | 70 | 81 | 111 | 5 |
+| 01730 | 352 | 151 | 67 | 77 | 110 | 5 |
 | 01731 | 425 | 336 | 189 | 207 | 256 | 3 |
 | 04104 | 293 | 78 | 34 | 28 | 36 | 0 |
 
-Kontrolni seznam (očetov ali materin priimek negotov/manjka): **533 vpisov**. Pri preverbi ima prednost očetov priimek, ker nosi družinsko pripadnost otroka v poznejših virih.
+Kontrolni seznam (očetov ali materin priimek negotov/manjka): **527 vpisov**. Pri preverbi ima prednost očetov priimek, ker nosi družinsko pripadnost otroka v poznejših virih.
 
 ## Kontrolni seznam
 
@@ -92,12 +92,6 @@ Kontrolni seznam (očetov ali materin priimek negotov/manjka): **533 vpisov**. P
 | 01730 / b013 | 25. 6. 1830 | Catharina | 1 | [~] | Margaretha Jurajščič [~] | očetov priimek, materin priimek |
 | 01730 / b021 | 17. 2. 1832 | Mathias | 6 | Joseph Jakoščič | Katharina [~] | materin priimek |
 | 01730 / b029 | 9. 3. 1834 | Maria | 4 | — | Hellena [~] | očetov priimek, materin priimek |
-| 01730 / b033 | 26. 11. 1834 | Catharina | 46 | Mathias Klobučar | Catharina [~] | materin priimek |
-| 01730 / b033 | 7. 12. 1834 | Peter | 11 | Mathias Stranič [~] | Catharina Jakoščič | očetov priimek |
-| 01730 / b034 | 16. 1. 1835 | Mathias | 64 | Mathias Virbičar [~] | Anna Hofmann | očetov priimek |
-| 01730 / b034 | 27. 1. 1835 | Mathias | 19 | Mathias Šimic | Anna [~] | materin priimek |
-| 01730 / b035 | 1. 2. 1835 | Mathias | 48 | Johann Klobučar | Anna Klebic [~] | materin priimek |
-| 01730 / b035 | 16. 3. 1835 | Johann | 54 | Peter Kišan [~] | Anna Ablašič [~] | očetov priimek, materin priimek |
 | 01730 / b037 | 17. 6. 1835 | Peter | 10 | Mathias Mrasing [~] | **Katharina Pesdirz** | očetov priimek |
 | 01730 / b037 | 17. 6. 1835 | Anna | 53 | Johann Peding [~] | Maria Brinc | očetov priimek |
 | 01730 / b037 | 3. 7. 1835 | Anna | 51 | Peter [~] | **Dorothea Pesdirz** | očetov priimek |
