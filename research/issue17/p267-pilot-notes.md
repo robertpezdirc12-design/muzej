@@ -870,3 +870,7 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 ## Nadaljevanje 108: Krsti 01730, del 19 (b117–b124) — P451
 
 - 12 vpisov (dec 1845–avg 1846); skupaj **311**. Pisava 1846 zelo težka — označeno za poznejšo preverbo.
+
+## Nadaljevanje 109: Krsti 01730, del 20 (b125–b128) + ponovitev prenosa 04104 — P452
+
+- 11 vpisov (sep–dec 1846); skupaj **322**. Prenos 04104 145–200 je bil `failure`, ponovno poslan (run v concurrency čakalni vrsti).
