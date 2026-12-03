@@ -914,3 +914,7 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 ## Nadaljevanje 118: Krsti 01731 del 5 (b019–b022) — P462
 
 - 8 vpisov (apr–jun 1850); knjiga 01731: 82, skupaj **434**. b021/b022 = duplikata z vloženima listinama.
+
+## Nadaljevanje 119: Krsti 01731 del 6 (b023–b026) — P463
+
+- 18 vpisov (jun–dec 1850); knjiga 01731: 100, skupaj **452**. Prenos 01729 1–48 ponovno poslan.

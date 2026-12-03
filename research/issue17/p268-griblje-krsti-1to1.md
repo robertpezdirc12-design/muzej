@@ -652,3 +652,28 @@ Slika b001 je platnica, b002 naslovni list (»Podzemelj R 1848–1870«). Nova k
 | b020 | 6. 6. 1850 | Katharina | Griblje 34 | Georg [~] | Anna [~] | **Georg Pedirz**, Katharina Novak |
 
 **Opažanja dela 5 (01731):** slike b021 in b022 sta ponovni posnetki istega odprtja (str. 35–36) z vloženima listinama (mrliško potrdilo 1901 in krstni list 1931 za Gradac št. 68), ki del vpisov prekrivata — gribljski vpisi so že zajeti z b020. 8 vpisov; v tej knjigi skupaj 82, v obeh knjigah 434.
+
+## Knjiga 01731, del 6: slike b023–b026 (junij 1850 – december 1850)
+
+| Slika | Datum | Otrok | Hiša | Oče | Mati | Botra / boter |
+|---|---|---|---|---|---|---|
+| b023 | 15. 6. 1850 | N. (mrtvorojen) | Griblje 74 | Markus [~] | [~] Ludwig [~] | — (mrtvorojen) |
+| b023 | 18. 6. 1850 | Maria | Griblje 35 | Nikolaus [~] | Katharina Filak | Nikolaus [~], Barbara [~] |
+| b023 | 9. 7. 1850 | Peter | Griblje 3 | Anton Jakoščič | Maria [~] | Mathias [~], Margaretha [~] |
+| b023 | 12. 7. 1850 | Peter | Griblje 53 | Anton [~] | Maria [~] | Markus [~], Maria [~] |
+| b024 | 2. 8. 1850 | Anna | Griblje 36 | Johann [~] | Maria Jakoščič | Johann [~], Maria [~] |
+| b024 | 12. 8. 1850 | Anna | Griblje 18 | Nikolaus Milch | Katharina [~] | Johann [~], Katharina Milch |
+| b024 | 24. 8. 1850 | Maria | Griblje 39 | Joseph [~] | Maria Krischan | Jakob [~], Maria Anna [~] |
+| b025 | 1. 10. 1850 | Maria | Griblje 31 | Anton [~] | Maria Filak | Markus [~], Eva [~] |
+| b025 | 16. 10. 1850 | Maria | Griblje 32 | **Johann Pedirz** | Anna [~] | Mathias [~], Maria [~] |
+| b025 | 26. 10. 1850 | Nikolaus | Griblje 50 | **Johann Pedirz** | Maria [~] | Anton Klobučar, **Katharina Pedirz** |
+| b025 | 3. 11. 1850 | Markus | Griblje 83 | Martin [~] | Katharina [~] | Joseph Plat, Maria [~] |
+| b026 | 22. 11. 1850 | Jakob | Griblje 24 | Jakob [~] | Maria Leljak | Jakob Klobučar, Anna [~] |
+| b026 | 25. 11. 1850 | Maria | Griblje 18 | Michael [~] | Anna [~] | Mathias Novak, Maria [~] |
+| b026 | 29. 11. 1850 | Barbara | Griblje 14 | Johann [~] | Margaretha [~] | Georg Jakoščič, Katharina [~] |
+| b026 | 6. 12. 1850 | Maria | Griblje 2 | Anton Jakoščič | Katharina [~] | Anton [~], Margaretha [~] |
+| b026 | 17. 12. 1850 | Katharina | Griblje 20 | Mathias Filak | Katharina [~] | Nikolaus [~], Eva [~] |
+| b026 | 17. 12. 1850 | Joseph | Griblje 12 | Georg [~] | Helena [~] | Anton Plat, [~] |
+| b026 | 24. 12. 1850 | Dorothea | Griblje 72 | Markus Dragoš | Katharina Dragoš | Michael [~], Maria Jakoščič |
+
+**Opažanja dela 6 (01731):** 18 vpisov; v tej knjigi skupaj 100, v obeh knjigah 452.
