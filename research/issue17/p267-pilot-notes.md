@@ -783,3 +783,8 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 
 - Sonda (run 47083217019) je vrnila seznam 22 knjig župnije Podzemelj. Za obdobje poročne knjige 1828–1873 so relevantne krstne knjige: **01729 (1797–1828), 01730 (1829–1847), 01731 (1848–1870), 04104 (1871–1885)**.
 - Nov workflow `fetch-baptism.yml` (book + scans|'inventory'): pobere seznam slik knjige z Matrice, po želji prenese izbrane slike in commit-a v `research/issue17/baptism-work/<book>/`. Najprej dispatch 'inventory' za vse 4 knjige (število slik), nato prenosi v serijah.
+
+## Nadaljevanje 89: Inventar krstnih knjig + začetek prenosa (P432)
+
+- Inventory dispatchi (fetch-baptism): **01729 = 209 slik (1797–1828), 01730 = 143 slik (1829–1847), 01731 = 186 slik (1848–1870), 04104 = 200 slik (1871–1885)**; URL-vzorec potrjen (`Krstne knjige/R Podzemelj <leta>-NNNN.jpg`). Inventory JSON v `baptism-work/<book>/`.
+- Za gribljske krste 1828–1873 potrebujemo: rep 01729 (1828), celo 01730 + 01731, začetek 04104 (1871–1873). Prenosi v serijah po ~48 slik (concurrency workflow-a = 1 run hkrati).
