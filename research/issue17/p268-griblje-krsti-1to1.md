@@ -1721,3 +1721,15 @@ Opomba: na b130 ni gribljskih vpisov.
 | b132 | 29. 10. 1880 | Katharina | Griblje 29 | Peter Milek | Anna Križan | Ivan Adlešič, Barbara Požek |
 
 **Opažanja dela 32 (04104):** 6 vpisov; v tej knjigi skupaj 185, v vseh knjigah 962.
+
+## Knjiga 04104, del 33: slike b133–b136 (november 1880–januar 1881)
+
+Opomba: na b135 ni gribljskih vpisov; na tej strani se leto 1880 zaključi (»Finis«, št. 122).
+
+| Slika | Datum | Otrok | Hiša | Oče | Mati | Botra / boter |
+|---|---|---|---|---|---|---|
+| b133 | 4./5. 11. 1880 | Maria | Griblje 77 | Georg Požek | Katharina, roj. Križan | Anton Kure, Maria Tretar [~] |
+| b134 | 1./2. 12. 1880 | Barbara | Griblje 5 | — (oče ni vpisan) | Maria Strucelj [~] | Jakob Totter [~], Dorothea Križan |
+| b136 | 1. 1. 1881 | Agnes | Griblje 55 | Nikolaus Šimec | Maria, roj. Pezdirec | Markus Straus, Anna Kuhar |
+
+**Opažanja dela 33 (04104):** 3 vpisi; v tej knjigi skupaj 188, v vseh knjigah 965.
