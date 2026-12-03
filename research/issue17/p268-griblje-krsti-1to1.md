@@ -2140,11 +2140,11 @@ Opomba: na b039 ni gribljskih vpisov. Branje je pogosto negotovo [~].
 
 | Slika | Datum | Otrok | Hiša | Oče | Mati | Botra / boter |
 |---|---|---|---|---|---|---|
-| b037 | 20. 9. 1801 | Catharina | Griblje 43 | Matheus Križan | Dorothea ... [~] | Johan Pederz, Dorothea ... [~] |
-| b038 | 1. 11. 1801 | Barbara | Griblje 36 | Georgius Križan | Margaretha Perc [~] | Gregorius Pederz, Anna ... [~] |
-| b038 | 6. 11. 1801 | Maria | Griblje 3 | Mathe Križan | Catharina Pehlić | Johan Feliak, Anna Pederz |
-| b040 | 28. 5. 1802 | Joannes | Griblje 28 | Joannes Drulla | Maria Pedierz | Petrus Šimec, Catharina Lopar [~] |
-| b040 | 19. 6. 1802 | Anna | Griblje 33 | Mathias Pehlić | Catharina Mall... [~] | Stanislaus ... [~], Catharina Križan |
+| b037 | 20. 9. 1801 | Catharina | Griblje 43 | Matheus Krisan | Dorothea Vunich | Johan Pederz, Dorothea Pederz |
+| b038 | 1. 11. 1801 | Barbara | Griblje 36 | Georgius Križan | Margaretha Peris | Gregorius Pederz, Anna Jepat [~] |
+| b038 | 6. 11. 1801 | Maria | Griblje 3 | Mathe Krisan | Chatharina Dehlich | Johan Felich, Anna Simetz |
+| b040 | 28. 5. 1802 | Joannes | Griblje 28 | Joannes Drulla | Maria Pedierz | Petro Schimetz, Catharina Loparz |
+| b040 | 19. 6. 1802 | Anna | Griblje 33 | Mathias Dehlich | Catharina Malleshirk | Stanislaus Kirishan, Catharina Kirishan |
 
 **Opažanja dela 10 (01729):** 5 vpisov; v tej knjigi skupaj 89, v vseh knjigah 1159.
 
@@ -2154,14 +2154,14 @@ Opomba: branje je pogosto negotovo [~].
 
 | Slika | Datum | Otrok | Hiša | Oče | Mati | Botra / boter |
 |---|---|---|---|---|---|---|
-| b041 | 4. 8. 1802 | Georgius | Griblje 18 | Nicolaus Brinc | Catharina Križan | Michael ... [~], Catharina Križan |
-| b042 | 24. 9. 1802 | Anna | Griblje 15 | Mathias Brinc | Catharina Požek | Mathias Križan, Ana Križan |
-| b042 | 24. 9. 1802 | Dorothea | Griblje 17 | Mathias Šimec | Catharina Juraje... [~] | Georgius Šimec, Ana Križan |
-| b043 | 28. 9. 1802 | Anna | Griblje 13 | ... Millek [~] | Ana Male... [~] | Michael ... [~], Ana Jakovčič |
+| b041 | 4. 8. 1802 | Georgius | Griblje 18 | Nicolaus Brinc | Catharina Križan | Michael Pochek [~], Catharina Krischan |
+| b042 | 24. 9. 1802 | Anna | Griblje 15 | Mathias Brintz | Catharina Poscheg | Mathias Križan, Ana Križan |
+| b042 | 24. 9. 1802 | Dorothea | Griblje 17 | Mathias Schimety | Catharina Jurajefschitsch | Georgig Schimetz, Ana Krischan |
+| b043 | 28. 9. 1802 | Anna | Griblje 13 | Joannes Milleg [~] | Ana Malefitsch | Michael Ponheg [~], Ana Janofeschitsch |
 | b043 | 16. 10. 1802 | Joannes | Griblje 24 | Georgius Klobučar | Catharina | Joannes Pederz, Maria Križan |
 | b044 | 25. 10. 1802 | Mathias | Griblje 8 | Nicolaus Jakovčič | Anna Brinc | Joannes Filak, Catharina Šimec |
-| b044 | 9. 11. 1802 | Mathias | Griblje 10 | Petrus Kralj | Helena | Mathias Šimec, Catharina Hebec [~] |
-| b044 | 18. 11. 1802 | Joannes | Griblje 24 | Joannes Urh | Maria ... [~] | Joannes ... [~], Ana Filak |
+| b044 | 9. 11. 1802 | Mathias | Griblje 10 | Petrus Kralj | Helena | Mathias Schimetz, Catharina Hebetz |
+| b044 | 18. 11. 1802 | Joannes | Griblje 24 | Joanes Urih | Maria ... [~] | Joanes Shtraus, Ana Filijak |
 
 **Opažanja dela 11 (01729):** 8 vpisov; v tej knjigi skupaj 97, v vseh knjigah 1167.
 

@@ -1453,3 +1453,9 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 
 - Preverjenih 7 slik (1800–1801; b029 brez gribljskih vpisov, b032 potrjen datum 7. 10.); popravki v p268 in izpeljanih datotekah. Kontrolni seznam: 738 → 727.
 - Večji popravki: b030 hiša Maria-e Griblje 29→9; b031 mati Anna-e (h.18) je Maria Boshek (prej Post...), oče Catharina-e Michael Jakovchich (prej Jastkovič), oče Michael-a Mathias Dehlich (prej Pehlić); b034 mati Catharina-e Dorothea Zhernich, mati Maria-e Nicolaus Waleschich; b036 oče Catharina-e Stanislaus Pederz (prej Per...).
+
+## Nadaljevanje 250: Preverba negotovih branj 01729, slike b037–b044 (P594)
+
+- Preverjenih 8 slik (1801–1802; b039 brez gribljskih vpisov); popravki v p268 in izpeljanih datotekah. Kontrolni seznam: 727 → 723 vpisov.
+- Večji popravki: b038 mati Maria-e (h.3) je Chatharina Dehlich (prej Pehlić), botra Anna Simetz (prej Pederz); b040 oče Anna-e Mathias Dehlich (prej Pehlić — ista zamenjava že tretjič), mati Catharina Malleshirk; b037 mati Dorothea Vunich; b043 oče Joannes Milleg, mati Ana Malefitsch.
+- Pri b043 hišna številka Joannes-a (zap. 24, na sliki videti kot 32/34) ostaja odprta — ni spremenjena.

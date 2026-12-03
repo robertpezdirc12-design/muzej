@@ -6,12 +6,12 @@ Pregled je izpeljan iz registra `p269-griblje-krsti-register.csv` (prepis p268, 
 
 | Knjiga | Vpisov | Vpisov z vsaj enim [~] | [~] pri očetu | [~] pri materi | [~] pri botrih | [~] pri otroku/datumu |
 |---|---:|---:|---:|---:|---:|---:|
-| 01729 | 516 | 302 | 103 | 147 | 182 | 14 |
+| 01729 | 516 | 297 | 103 | 142 | 177 | 14 |
 | 01730 | 352 | 219 | 92 | 110 | 156 | 5 |
 | 01731 | 425 | 336 | 189 | 207 | 256 | 3 |
 | 04104 | 293 | 78 | 34 | 28 | 36 | 0 |
 
-Kontrolni seznam (očetov ali materin priimek negotov/manjka): **727 vpisov**. Pri preverbi ima prednost očetov priimek, ker nosi družinsko pripadnost otroka v poznejših virih.
+Kontrolni seznam (očetov ali materin priimek negotov/manjka): **723 vpisov**. Pri preverbi ima prednost očetov priimek, ker nosi družinsko pripadnost otroka v poznejših virih.
 
 ## Kontrolni seznam
 
@@ -47,14 +47,10 @@ Kontrolni seznam (očetov ali materin priimek negotov/manjka): **727 vpisov**. P
 | 01729 / b035 | 31. 5. 1801 | Joannes | 10 | Joanis Kraal [~] | Chatharina Klepez | očetov priimek |
 | 01729 / b035 | 20. 7. 1801 | Peter | 12 | Johan Milek | Barbara ... [~] | materin priimek |
 | 01729 / b036 | 15. 8. 1801 | Mathias | 9 | Mathias Filjak [~] | Ana Jakovchich | očetov priimek |
-| 01729 / b037 | 20. 9. 1801 | Catharina | 43 | Matheus Križan | Dorothea ... [~] | materin priimek |
-| 01729 / b038 | 1. 11. 1801 | Barbara | 36 | Georgius Križan | Margaretha Perc [~] | materin priimek |
-| 01729 / b040 | 19. 6. 1802 | Anna | 33 | Mathias Pehlić | Catharina Mall... [~] | materin priimek |
-| 01729 / b042 | 24. 9. 1802 | Dorothea | 17 | Mathias Šimec | Catharina Juraje... [~] | materin priimek |
-| 01729 / b043 | 28. 9. 1802 | Anna | 13 | ... Millek [~] | Ana Male... [~] | očetov priimek, materin priimek |
+| 01729 / b043 | 28. 9. 1802 | Anna | 13 | Joannes Milleg [~] | Ana Malefitsch | očetov priimek |
 | 01729 / b043 | 16. 10. 1802 | Joannes | 24 | Georgius Klobučar | Catharina | materin priimek |
 | 01729 / b044 | 9. 11. 1802 | Mathias | 10 | Petrus Kralj | Helena | materin priimek |
-| 01729 / b044 | 18. 11. 1802 | Joannes | 24 | Joannes Urh | Maria ... [~] | materin priimek |
+| 01729 / b044 | 18. 11. 1802 | Joannes | 24 | Joanes Urih | Maria ... [~] | materin priimek |
 | 01729 / b045 | 28. 11. 1802 | Maria | 28 | Joannes Pezdirc [~] (»Pfsdiertz«) | Maria Požek | očetov priimek |
 | 01729 / b045 | 14. 1. 1803 | Mathias | 40 | Marcus Lakinič [~] | Barbara Horvath | očetov priimek |
 | 01729 / b046 | 18. 2. 1803 | Mathias | 15 | Michael Brinc | Anna Juraj... [~] | materin priimek |
