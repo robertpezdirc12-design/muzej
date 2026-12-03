@@ -139,7 +139,7 @@ Skupaj 1586 vpisov; 81 različnih hišnih številk (1–88, ne vse so zasedene);
 | 14. 9. 1808 | Maria | Joannes Jakovčič | Anna Kambiž | 01729 / b085 |
 | 5. 12. 1812 | Anna | Joannes Jakovčič | Anna Kambiž | 01729 / b114 |
 | 13. 10. 1824 | Maria | Joannes Strucelj | Anna Jakovčič | 01729 / b182 |
-| 20. 12. 1828 | Anna | Ivan ... [~] | Anna Jakovčič | 01729 / b208 |
+| 20. 12. 1828 | Anna | Ivan Strucelj | Anna Jakovčič | 01729 / b208 |
 | 17. 10. 1831 | Catharina | Josue Munzal [~] | Anna Jakoščič [~] | 01730 / b019 |
 | 24. 8. 1834 | Matarias [~] | Johann Strucelj | Anna Jakoščič | 01730 / b031 |
 | 15. 4. 1837 | Johann | Johann Strucelj | Katharina [~] | 01730 / b049 |
@@ -175,7 +175,7 @@ Skupaj 1586 vpisov; 81 različnih hišnih številk (1–88, ne vse so zasedene);
 | 22. 10. 1815 | Nicolaus | Matheus Jakovčič | Dora Dragoš | 01729 / b130 |
 | 15. 7. 1816 | Mathaeus | Joannes Jakovčič | Anna Kambiž | 01729 / b133 |
 | 19. 3. 1820 | Georgius | Joannes Jakovčič | Anna Kambič | 01729 / b156 |
-| 12. 3. 1828 | Maria | Joannes Janovčič [~] | Catharina Šimec | 01729 / b203 |
+| 12. 3. 1828 | Maria | Joannes Janovčič | Catharina Šimec | 01729 / b203 |
 | 17. 2. 1832 | Mathias | Joseph Jakoščič [~] | Katharina [~] | 01730 / b021 |
 | 6. 1. 1835 | Catharina | Johann Jakoščič | Catharina Šinic | 01730 / b034 |
 | 26. 9. 1836 | Michael | Johann Salopek [~] | Catharina Šimic | 01730 / b045 |
@@ -960,7 +960,7 @@ Skupaj 1586 vpisov; 81 različnih hišnih številk (1–88, ne vse so zasedene);
 | 19. 11. 1806 | Anna | Mathias Stepanich | Maria Kond... [~] | 01729 / b072 |
 | 9. 5. 1813 | Anna | Georgius Križan | Dorothea Križan | 01729 / b117 |
 | 11. 5. 1826 | Anna | Peter Krišan | Anna Adlešič | 01729 / b192 |
-| 21. 11. 1827 | Bara | Miko Pošeg | Catharina Kotojz [~] | 01729 / b201 |
+| 21. 11. 1827 | Bara | Miko Pošeg | Catharina Kotojc | 01729 / b201 |
 | 23. 1. 1829 | Peter | Peter Krišan | Anna [~] | 01730 / b002 |
 | 27./28. 2. 1830 | Mathias | Nicolaus Pošek | Catharina Hotuj [~] | 01730 / b012 |
 | 7. 1. 1831 | Maria | Peter Krišan | Anna Adlešič [~] | 01730 / b016 |
@@ -1639,7 +1639,7 @@ Skupaj 1586 vpisov; 81 različnih hišnih številk (1–88, ne vse so zasedene);
 | 6. 11. 1813 | Catharina | Marcus Šimec | Anna Filak | 01729 / b120 |
 | 9. 10. 1814 | Antonius | Blasius Rezar | Maria Požek | 01729 / b125 |
 | 7. 5. 1819 | Franciscus | Franz Pichler | Hellena Janklin | 01729 / b151 |
-| 22. 12. 1827 | Agnes | Mathias Standler [~] | Theresia Pesher | 01729 / b201 |
+| 22. 12. 1827 | Agnes | Mathias Handler | Theresia Pesher | 01729 / b201 |
 | 2. 3. 1883 | Anna | Nikolaus Šimec | Katharina, roj. Jakoščič | 04104 / b163 |
 
 ## Griblje 60 — 22 krstov
@@ -1652,8 +1652,8 @@ Skupaj 1586 vpisov; 81 različnih hišnih številk (1–88, ne vse so zasedene);
 | 23. 4. 1825 | Maria | Josephus Šelko | Maria Šunič | 01729 / b185 |
 | 31. 10. 1825 | Georgius | Georgius Križan | Dorothea Križan | 01729 / b188 |
 | 19. 5. 1827 | Anna | Johann Ziegler | Ursula ... [~] | 01729 / b198 |
-| 16. 12. 1827 | Anna | Josephus Šelko | Maria Jurajevčič [~] | 01729 / b201 |
-| 11. 8. 1828 | Catharina | Jure Šelko | Maria ... [~] | 01729 / b206 |
+| 16. 12. 1827 | Anna | Josephus Šelko | Maria Jurajevčič | 01729 / b201 |
+| 11. 8. 1828 | Catharina | Jure Šelko | Maria Jaklevič | 01729 / b206 |
 | 15. 6. 1830 | Johann Baptist | Johann Wituš [~] | Josepha [~] | 01730 / b013 |
 | 2. 11. 1832 | Nicolaus | Joseph Kelko [~] | Maria Jurajščič [~] | 01730 / b023 |
 | 23. 9. 1835 | Johann | Joseph Kelko | Maria Jurajščič [~] | 01730 / b039 |

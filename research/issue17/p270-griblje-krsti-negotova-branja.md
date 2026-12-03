@@ -6,12 +6,12 @@ Pregled je izpeljan iz registra `p269-griblje-krsti-register.csv` (prepis p268, 
 
 | Knjiga | Vpisov | Vpisov z vsaj enim [~] | [~] pri očetu | [~] pri materi | [~] pri botrih | [~] pri otroku/datumu |
 |---|---:|---:|---:|---:|---:|---:|
-| 01729 | 516 | 120 | 29 | 46 | 86 | 8 |
+| 01729 | 516 | 115 | 26 | 43 | 86 | 8 |
 | 01730 | 352 | 219 | 92 | 110 | 156 | 5 |
 | 01731 | 425 | 336 | 189 | 207 | 256 | 3 |
 | 04104 | 293 | 78 | 34 | 28 | 36 | 0 |
 
-Kontrolni seznam (očetov ali materin priimek negotov/manjka): **583 vpisov**. Pri preverbi ima prednost očetov priimek, ker nosi družinsko pripadnost otroka v poznejših virih.
+Kontrolni seznam (očetov ali materin priimek negotov/manjka): **577 vpisov**. Pri preverbi ima prednost očetov priimek, ker nosi družinsko pripadnost otroka v poznejših virih.
 
 ## Kontrolni seznam
 
@@ -86,14 +86,8 @@ Kontrolni seznam (očetov ali materin priimek negotov/manjka): **583 vpisov**. P
 | 01729 / b195 | 9. 10. 1826 | Carl | 51 | Johann Jamnik | Maria ... [~] | materin priimek |
 | 01729 / b198 | 23. 4. 1827 | Anna | 62 | Miko Križan | Catharina (brez priimka v viru) | materin priimek |
 | 01729 / b198 | 19. 5. 1827 | Anna | 60 | Johann Ziegler | Ursula ... [~] | materin priimek |
-| 01729 / b201 | 21. 11. 1827 | Bara | 31 | Miko Pošeg | Catharina Kotojz [~] | materin priimek |
-| 01729 / b201 | 16. 12. 1827 | Anna | 60 | Josephus Šelko | Maria Jurajevčič [~] | materin priimek |
-| 01729 / b201 | 22. 12. 1827 | Agnes | 59 | Mathias Standler [~] | Theresia Pesher | očetov priimek |
-| 01729 / b203 | 12. 3. 1828 | Maria | 6 | Joannes Janovčič [~] | Catharina Šimec | očetov priimek |
-| 01729 / b206 | 11. 8. 1828 | Catharina | 60 | Jure Šelko | Maria ... [~] | materin priimek |
 | 01729 / b206 | 11. 9. 1828 | Mathe | 8 | Mathe Jakovčič | Dora ... [~] | materin priimek |
 | 01729 / b207 | 7. 12. 1828 | Maria | 51 | Joannes ... [~] | Johanna Šunič | očetov priimek |
-| 01729 / b208 | 20. 12. 1828 | Anna | 5 | Ivan ... [~] | Anna Jakovčič | očetov priimek |
 | 01730 / b002 | 23. 1. 1829 | Peter | 31 | Peter Krišan | Anna [~] | materin priimek |
 | 01730 / b002 | 26. 1. 1829 | Mathe | 24 | Mathe Brinz | Mare Deklič [~] | materin priimek |
 | 01730 / b002 | 11. 2. 1829 | Georgius | 2 | Pere [~] | Catharina Rosmann [~] | očetov priimek, materin priimek |

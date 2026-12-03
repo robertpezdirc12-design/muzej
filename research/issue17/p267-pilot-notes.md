@@ -1574,3 +1574,9 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 - Preverjene slike 1826–1827 (del 34); popravki v p268 in izpeljanih datotekah.
 - Popravki: b193 mati Johanna (h. 50) Anna Jurajevčič; b194 botra Peter-a (h. 37) Catharina Dehlič (»Deglizh«); b195 boter Cathe (h. 32) Mathe Stunzel (tako zapisano; prim. Strucelj) in oče Carl-a (h. 51) Johann Jamnik; b197 mati Mathe-ja (h. 30) Catharina Muc potrjena, botra Barbara Strucelj; b198 mati Ana-e (h. 62) Catharina brez priimka v viru; b199 mati Maria-e (h. 68) Anna Hofman, boter Mathe Stunzel; b200 oče Ana-e (h. 20) Jure Vireth potrjen, botra Jure-ta (h. 45) Barbara Strucelj.
 - Negotovo ostaja: mati Carl-a (b195), botra Maria-e (b198, h. 67) in mati Ana-e (b198, h. 60) Ursula ….
+
+## Nadaljevanje 270: Preverba negotovih branj 01729, slike b201–b208 (P614) — knjiga 01729 v celoti preverjena
+
+- Preverjene slike 1827–1828 (del 35, zadnji del knjige 01729); popravki v p268 in izpeljanih datotekah. S tem je preverba negotovih branj knjige 01729 (b003–b208) zaključena.
+- Popravki: b201 mati Bara-e (h. 31) Catharina Kotojc, mati Ana-e (h. 60) Maria Jurajevčič potrjena, oče Agnes (h. 59) Mathias Handler (prej »Standler«); b203 oče Maria-e (h. 6) Joannes Janovčič potrjen; b206 mati Catharina-e (h. 60) Maria Jaklevič; b208 oče Ana-e (h. 5) Ivan Strucelj (»Strutzel«).
+- Negotovo ostaja: priimek matere in botre pri Mathe-ju (b206, h. 8; videti »Klajde«), boter Ana-e (b208) in družina pri Maria-i (b207, h. 51).
