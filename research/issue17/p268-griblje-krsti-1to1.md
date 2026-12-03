@@ -1059,3 +1059,18 @@ Slika b001 je platnica, b002 naslovni list (»Podzemelj R 1848–1870«). Nova k
 | b121 | 23. 4. 1864 | Georg | Griblje 13 | Mathias Jakoščič | **Maria Pezdirec** | **Michael Pezdirec**, Maria Peček |
 
 **Opažanja dela 30 (01731):** 6 vpisov; v tej knjigi skupaj 314, v obeh knjigah 666. Sliki b120 in b122 brez gribljskih vpisov. Hiša 50: Markus Pezdirec × Margaretha Klepec (Markus 1861, Barbara 1864); hiša 13: Mathias Jakoščič × Maria Pezdirec (Michael 1862, Georg 1864).
+
+## Knjiga 01731, del 31: slike b123–b126 (julij 1864 – december 1864)
+
+| Slika | Datum | Otrok | Hiša | Oče | Mati | Botra / boter |
+|---|---|---|---|---|---|---|
+| b123 | 18. 7. 1864 | Joanes | Griblje 5 | Joanes Krucelj | Maria [~] | Matko [~], Margaretha Totter |
+| b123 | 10. 8. 1864 | Mathias | Griblje 21 | Johann Peček | Barbara Verbiščar | Mathias [~], Margaretha Kralj |
+| b123 | 10. 8. 1864 | Barbara | Griblje 21 | Johann Peček | Barbara Verbiščar | Mathias [~], Margaretha Kralj |
+| b124 | 12. 10. 1864 | Maria | Griblje 27 | Johann Stabler | Maria [~] | Mathias Milch, Maria Stabler |
+| b124 | 15. 10. 1864 | Maria | Griblje 33 | Mathias Dehlić | Maria [~] | Anton [~], Maria Stabler |
+| b125 | 16. 11. 1864 | Markus | Griblje 10 | Markus [~] | Anna Skala | Georg [~], Margaretha Kralj |
+| b125 | 26. 11. 1864 | Katharina | Griblje 60 | Georg Želko | Katarina Krizan | Ivan Filak, **Margaretha Pezdirec** |
+| b126 | 16. 12. 1864 | Nicolaus | Griblje 24 | Peter Brinc | Anna Štraus | Josip [~], Anna Peček |
+
+**Opažanja dela 31 (01731):** 8 vpisov; v tej knjigi skupaj 322, v obeh knjigah 674. Dvojčka (?) Mathias in Barbara, h. 21, 10. 8. 1864.
