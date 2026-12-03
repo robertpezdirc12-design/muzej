@@ -1,0 +1,76 @@
+{
+  "faza": "P389",
+  "opseg": "s05 — 8 vrstic",
+  "metoda": "grobo branje iz izrezov p267-work (dates + L vrstice); desna stran ni brana 1:1 — vse z [~]; stevilcenje v zacetku knjige mestoma nedosledno [~]",
+  "datum": "3. 12. 2026",
+  "vir": "Matricula Online 01738, Podzemelj, Porocna knjiga 1828–1873; CI fetch-matricula",
+  "leto": "1829",
+  "folio": "[~]",
+  "x_open": [],
+  "VPISI": [
+    {
+      "st": "10 [~]",
+      "datum": "17. februar 1829",
+      "kraja": "Grüblen 5 (zenin) / [~] (nevesta)",
+      "zenin": "… [~]",
+      "nevesta": "… [~]",
+      "opomba": ""
+    },
+    {
+      "st": "11 [~]",
+      "datum": "17. februar 1829",
+      "kraja": "Gradac 24 (zenin) / [~] (nevesta)",
+      "zenin": "… [~]",
+      "nevesta": "… [~]",
+      "opomba": ""
+    },
+    {
+      "st": "12 [~]",
+      "datum": "18. februar 1829",
+      "kraja": "Primostek 10 (zenin) / [~] (nevesta)",
+      "zenin": "… [~]",
+      "nevesta": "… [~]",
+      "opomba": ""
+    },
+    {
+      "st": "13 [~]",
+      "datum": "22. februar 1829",
+      "kraja": "Krupp…? 1 [~] (zenin) / [~] (nevesta)",
+      "zenin": "… [~]",
+      "nevesta": "… [~]",
+      "opomba": ""
+    },
+    {
+      "st": "14 [~]",
+      "datum": "26. februar 1829",
+      "kraja": "Zernil…? 14 [~] (zenin) / [~] (nevesta)",
+      "zenin": "… [~]",
+      "nevesta": "… [~]",
+      "opomba": "dvojna vrstica [~]"
+    },
+    {
+      "st": "15 [~]",
+      "datum": "26. februar 1829",
+      "kraja": "Vranovic? 14 [~] (zenin) / [~] (nevesta)",
+      "zenin": "… [~]",
+      "nevesta": "… [~]",
+      "opomba": ""
+    },
+    {
+      "st": "16 [~]",
+      "datum": "1. marec 1829",
+      "kraja": "Krasinec 2 (zenin) / [~] (nevesta)",
+      "zenin": "… [~]",
+      "nevesta": "… [~]",
+      "opomba": ""
+    },
+    {
+      "st": "17 [~]",
+      "datum": "marec 1829 [~]",
+      "kraja": "Praso…lina? [~] (zenin) / [~] (nevesta)",
+      "zenin": "… [~]",
+      "nevesta": "… [~]",
+      "opomba": "branje negotovo [~]"
+    }
+  ]
+}

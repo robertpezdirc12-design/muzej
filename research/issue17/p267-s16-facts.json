@@ -1,0 +1,92 @@
+{
+  "faza": "P400",
+  "opseg": "s16 — 10 vrstic",
+  "metoda": "grobo branje iz izrezov p267-work (dates + L vrstice); desna stran ni brana 1:1 — vse z [~]; stevilcenje v zacetku knjige mestoma nedosledno [~]",
+  "datum": "3. 12. 2026",
+  "vir": "Matricula Online 01738, Podzemelj, Porocna knjiga 1828–1873; CI fetch-matricula",
+  "leto": "1836",
+  "folio": "[~]",
+  "x_open": [],
+  "VPISI": [
+    {
+      "st": 4,
+      "datum": "3. februar 1836",
+      "kraja": "Dragase? 1 [~] (zenin) / [~] (nevesta)",
+      "zenin": "… [~]",
+      "nevesta": "… [~]",
+      "opomba": ""
+    },
+    {
+      "st": 5,
+      "datum": "9. februar 1836 [~]",
+      "kraja": "Dutoraj? 4 (zupnija Crnomelj) [~] (zenin) / [~] (nevesta)",
+      "zenin": "… [~]",
+      "nevesta": "… [~]",
+      "opomba": ""
+    },
+    {
+      "st": 6,
+      "datum": "10. februar 1836",
+      "kraja": "Grüblen 9 (zenin) / [~] (nevesta)",
+      "zenin": "… [~]",
+      "nevesta": "… [~]",
+      "opomba": "★ mnozicni dan 10. 2. 1836"
+    },
+    {
+      "st": 7,
+      "datum": "10. februar 1836",
+      "kraja": "Grüblen 63 (zenin) / [~] (nevesta)",
+      "zenin": "… [~]",
+      "nevesta": "… [~]",
+      "opomba": "×2"
+    },
+    {
+      "st": 8,
+      "datum": "10. februar 1836",
+      "kraja": "Krasinec 19 (zenin) / [~] (nevesta)",
+      "zenin": "… [~]",
+      "nevesta": "… [~]",
+      "opomba": "×3"
+    },
+    {
+      "st": 9,
+      "datum": "10. februar 1836",
+      "kraja": "Grüblen 25 (zenin) / [~] (nevesta)",
+      "zenin": "… [~]",
+      "nevesta": "… [~]",
+      "opomba": "opomba Krupp… [~]; ×4"
+    },
+    {
+      "st": 10,
+      "datum": "10. februar 1836",
+      "kraja": "Otok 14 (zenin) / [~] (nevesta)",
+      "zenin": "… [~]",
+      "nevesta": "… [~]",
+      "opomba": "×5"
+    },
+    {
+      "st": 11,
+      "datum": "10. februar 1836",
+      "kraja": "Gradac 4 (zenin) / [~] (nevesta)",
+      "zenin": "… [~]",
+      "nevesta": "… [~]",
+      "opomba": "×6"
+    },
+    {
+      "st": 12,
+      "datum": "10. februar 1836",
+      "kraja": "Brod na Hrvaskem 0 (zenin) / [~] (nevesta)",
+      "zenin": "… [~]",
+      "nevesta": "… [~]",
+      "opomba": "×7"
+    },
+    {
+      "st": 13,
+      "datum": "15. februar 1836",
+      "kraja": "Germ 26 (zenin) / [~] (nevesta)",
+      "zenin": "… [~]",
+      "nevesta": "… [~]",
+      "opomba": ""
+    }
+  ]
+}

@@ -1,0 +1,84 @@
+{
+  "faza": "P406",
+  "opseg": "s22 — 9 vrstic",
+  "metoda": "grobo branje iz izrezov p267-work (dates + L vrstice); desna stran ni brana 1:1 — vse z [~]; stevilcenje v zacetku knjige mestoma nedosledno [~]",
+  "datum": "3. 12. 2026",
+  "vir": "Matricula Online 01738, Podzemelj, Porocna knjiga 1828–1873; CI fetch-matricula",
+  "leto": "1839",
+  "folio": "[~]",
+  "x_open": [],
+  "VPISI": [
+    {
+      "st": 12,
+      "datum": "6. februar 1839",
+      "kraja": "Krasinec 6 (zenin) / [~] (nevesta)",
+      "zenin": "… [~]",
+      "nevesta": "… [~]",
+      "opomba": "★ mnozicni dan 6. 2. 1839 (st. 12–20)"
+    },
+    {
+      "st": 13,
+      "datum": "6. februar 1839",
+      "kraja": "Semel 24 (zenin) / [~] (nevesta)",
+      "zenin": "… [~]",
+      "nevesta": "… [~]",
+      "opomba": "×2"
+    },
+    {
+      "st": 14,
+      "datum": "6. februar 1839",
+      "kraja": "Dragase? 5 [~] (zenin) / [~] (nevesta)",
+      "zenin": "… [~]",
+      "nevesta": "… [~]",
+      "opomba": "×3"
+    },
+    {
+      "st": 15,
+      "datum": "6. februar 1839",
+      "kraja": "Semel 22 (zenin) / [~] (nevesta)",
+      "zenin": "… [~]",
+      "nevesta": "… [~]",
+      "opomba": "×4"
+    },
+    {
+      "st": 16,
+      "datum": "6. februar 1839",
+      "kraja": "Grüblen 55 / Vranovic? 33 [~] (zenin) / [~] (nevesta)",
+      "zenin": "… [~]",
+      "nevesta": "… [~]",
+      "opomba": "dvojna navedba [~]; ×5"
+    },
+    {
+      "st": 17,
+      "datum": "6. februar 1839",
+      "kraja": "Vranovic? 13 [~] (zenin) / [~] (nevesta)",
+      "zenin": "… [~]",
+      "nevesta": "… [~]",
+      "opomba": "×6"
+    },
+    {
+      "st": 18,
+      "datum": "6. februar 1839",
+      "kraja": "Kapluše? 9 [~] (zenin) / [~] (nevesta)",
+      "zenin": "… [~]",
+      "nevesta": "… [~]",
+      "opomba": "×7"
+    },
+    {
+      "st": 19,
+      "datum": "6. februar 1839",
+      "kraja": "Grüblen 67 (zenin) / [~] (nevesta)",
+      "zenin": "… [~]",
+      "nevesta": "… [~]",
+      "opomba": "×8"
+    },
+    {
+      "st": 20,
+      "datum": "6. februar 1839",
+      "kraja": "Kapluše? 9 [~] (zenin) / [~] (nevesta)",
+      "zenin": "… [~]",
+      "nevesta": "… [~]",
+      "opomba": "★ dan = ×9; tu se serija nadaljuje na s23 (1839)"
+    }
+  ]
+}

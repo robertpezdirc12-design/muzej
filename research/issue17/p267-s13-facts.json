@@ -1,0 +1,100 @@
+{
+  "faza": "P397",
+  "opseg": "s13 — 11 vrstic",
+  "metoda": "grobo branje iz izrezov p267-work (dates + L vrstice); desna stran ni brana 1:1 — vse z [~]; stevilcenje v zacetku knjige mestoma nedosledno [~]",
+  "datum": "3. 12. 2026",
+  "vir": "Matricula Online 01738, Podzemelj, Porocna knjiga 1828–1873; CI fetch-matricula",
+  "leto": "1834",
+  "folio": "[~]",
+  "x_open": [],
+  "VPISI": [
+    {
+      "st": 8,
+      "datum": "5. februar 1834",
+      "kraja": "Cerkovice 2 (zenin) / [~] (nevesta)",
+      "zenin": "… [~]",
+      "nevesta": "… [~]",
+      "opomba": "★ mnozicni dan 5. 2. 1834 (st. 8–13)"
+    },
+    {
+      "st": 9,
+      "datum": "5. februar 1834",
+      "kraja": "Gradac 32 (zenin) / [~] (nevesta)",
+      "zenin": "… [~]",
+      "nevesta": "… [~]",
+      "opomba": "×2"
+    },
+    {
+      "st": 10,
+      "datum": "5. februar 1834",
+      "kraja": "Boršt 17 (zenin) / [~] (nevesta)",
+      "zenin": "… [~]",
+      "nevesta": "… [~]",
+      "opomba": "×3"
+    },
+    {
+      "st": 11,
+      "datum": "5. februar 1834",
+      "kraja": "Boršt 18 (zenin) / [~] (nevesta)",
+      "zenin": "… [~]",
+      "nevesta": "… [~]",
+      "opomba": "×4"
+    },
+    {
+      "st": 12,
+      "datum": "5. februar 1834",
+      "kraja": "Dolen…? 24 / Kapluše? 8 (zupnija Crnomelj) [~] (zenin) / [~] (nevesta)",
+      "zenin": "… [~]",
+      "nevesta": "… [~]",
+      "opomba": "dvojna navedba [~]; ×5"
+    },
+    {
+      "st": 13,
+      "datum": "5. februar 1834",
+      "kraja": "Grüblen 68 (zenin) / [~] (nevesta)",
+      "zenin": "… [~]",
+      "nevesta": "… [~]",
+      "opomba": "×6"
+    },
+    {
+      "st": 14,
+      "datum": "5. februar 1834 [~]",
+      "kraja": "… Pfarr Katonje? 3 [~] (zenin) / [~] (nevesta)",
+      "zenin": "… [~]",
+      "nevesta": "… [~]",
+      "opomba": ""
+    },
+    {
+      "st": 15,
+      "datum": "5. februar 1834 [~]",
+      "kraja": "Pravitina? 0 (Pfarr Podlapich) [~] (zenin) / [~] (nevesta)",
+      "zenin": "… [~]",
+      "nevesta": "… [~]",
+      "opomba": ""
+    },
+    {
+      "st": 16,
+      "datum": "10. februar 1834",
+      "kraja": "Cerkovice 26 (zenin) / [~] (nevesta)",
+      "zenin": "… [~]",
+      "nevesta": "… [~]",
+      "opomba": ""
+    },
+    {
+      "st": 17,
+      "datum": "10. februar 1834",
+      "kraja": "Dobravice 13 (zenin) / [~] (nevesta)",
+      "zenin": "… [~]",
+      "nevesta": "… [~]",
+      "opomba": ""
+    },
+    {
+      "st": 18,
+      "datum": "10. februar 1834",
+      "kraja": "Kreuzdorf 13 (zupnija Metlika) (zenin) / [~] (nevesta)",
+      "zenin": "… [~]",
+      "nevesta": "… [~]",
+      "opomba": ""
+    }
+  ]
+}

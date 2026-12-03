@@ -657,3 +657,11 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 - ★ ★ **Prilosje 32 in Prilosje 26 (1872)** ter **Prilosje 25 (avgust 1873)** — Priložje je prisotno do zadnjega leta knjige; zadnji vpis: 11. 6. 1873 (s146).
 - ★ Ženin »in Steiermark« (s143) — geografsko najdaljši vpis; 1873 vijolično črnilo/nova roka.
 - **KONCNO STANJE: serija s62–s147 = 401 vrstic; KORPUS s23–s147 = 737 vrstic (1839–1873)** — celotna porocna knjiga Podzemelj 1828–1873 je zdaj grobo prepisana od s23 do konca (s1–s22 = zacetek 1828–1838 ostaja zunaj serije P267).
+
+## Nadaljevanje 64: s01–s22 (3. 12. 2026) — facts v `p267-s01…s22-facts.json` — ★ KNJIGA KOMPLETNA
+
+- **215 vrstic** (januar 1828 – februar 1839); s01 = platnica. S tem je prepisana **celotna knjiga s01–s147**.
+- ★ ★ ★ **Prilosje 30 ze 6. 2. 1828** (prvo leto knjige; mnozicni dan ×7), nato 1831 (hisna 15), 1832 (30), 1835 (25) — Prilozje je v knjigi od prvega do zadnjega leta (1828–1873).
+- ★ ★ **Nov rekord knjige: 9. 2. 1831 = ×11 porok** (×12 z mozno prvo vrstico s08); prestopni dan 29. 2. 1832 ×9; 6. 2. 1833 ×10; 30. 1. in 6. 2. 1839 po ×9.
+- Opombe: pisarski napaki letnic ('1826' za 1836, '1828' za 1838); stevilcenje se veckrat zacne ze novembra; zgodnja oblika 'dte/dto' za ponovljene datume.
+- **KONEC: KORPUS s01–s147 = 952 vrstic (1828–1873)** — celotna porocna knjiga Podzemelj grobo prepisana; odprto ostaja le 1:1 branje desnih strani (imena, starosti, price).

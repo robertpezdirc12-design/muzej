@@ -1,0 +1,100 @@
+{
+  "faza": "P392",
+  "opseg": "s08 — 11 vrstic",
+  "metoda": "grobo branje iz izrezov p267-work (dates + L vrstice); desna stran ni brana 1:1 — vse z [~]; stevilcenje v zacetku knjige mestoma nedosledno [~]",
+  "datum": "3. 12. 2026",
+  "vir": "Matricula Online 01738, Podzemelj, Porocna knjiga 1828–1873; CI fetch-matricula",
+  "leto": "1831",
+  "folio": "[~]",
+  "x_open": [],
+  "VPISI": [
+    {
+      "st": "14 [~]",
+      "datum": "9. februar 1831",
+      "kraja": "Skrilje 1 (zenin) / [~] (nevesta)",
+      "zenin": "… [~]",
+      "nevesta": "… [~]",
+      "opomba": "dan 9. 2. se morda nadaljuje (×12?) [~]"
+    },
+    {
+      "st": "15 [~]",
+      "datum": "14. februar 1831",
+      "kraja": "Krasinec 17 (zenin) / [~] (nevesta)",
+      "zenin": "… [~]",
+      "nevesta": "… [~]",
+      "opomba": ""
+    },
+    {
+      "st": "16 [~]",
+      "datum": "14. februar 1831",
+      "kraja": "Gradac 35 (zenin) / [~] (nevesta)",
+      "zenin": "… [~]",
+      "nevesta": "… [~]",
+      "opomba": ""
+    },
+    {
+      "st": "17 [~]",
+      "datum": "6. junij 1831",
+      "kraja": "Germ 26 (zenin) / [~] (nevesta)",
+      "zenin": "… [~]",
+      "nevesta": "… [~]",
+      "opomba": ""
+    },
+    {
+      "st": "18 [~]",
+      "datum": "2. april 1831 [~]",
+      "kraja": "Möttling 9 (zenin) / [~] (nevesta)",
+      "zenin": "… [~]",
+      "nevesta": "… [~]",
+      "opomba": ""
+    },
+    {
+      "st": "19 [~]",
+      "datum": "24. avgust 1831",
+      "kraja": "Grüblen 46 (zenin) / [~] (nevesta)",
+      "zenin": "… [~]",
+      "nevesta": "… [~]",
+      "opomba": ""
+    },
+    {
+      "st": "20 [~]",
+      "datum": "24. avgust 1831",
+      "kraja": "Grüblen 48 (zenin) / [~] (nevesta)",
+      "zenin": "… [~]",
+      "nevesta": "… [~]",
+      "opomba": ""
+    },
+    {
+      "st": "21 [~]",
+      "datum": "1. november 1831",
+      "kraja": "Gra…? Gund…? 1 [~] (zenin) / [~] (nevesta)",
+      "zenin": "… [~]",
+      "nevesta": "… [~]",
+      "opomba": "branje negotovo [~]"
+    },
+    {
+      "st": "22 [~]",
+      "datum": "6. november 1831",
+      "kraja": "Semel 24 (zenin) / [~] (nevesta)",
+      "zenin": "… [~]",
+      "nevesta": "… [~]",
+      "opomba": ""
+    },
+    {
+      "st": "23 [~]",
+      "datum": "23. november 1831",
+      "kraja": "Vid…? 9 (zupnija Metlika) [~] (zenin) / [~] (nevesta)",
+      "zenin": "… [~]",
+      "nevesta": "… [~]",
+      "opomba": ""
+    },
+    {
+      "st": "24 [~]",
+      "datum": "29. november 1831",
+      "kraja": "Möttling 108 (zenin) / [~] (nevesta)",
+      "zenin": "… [~]",
+      "nevesta": "… [~]",
+      "opomba": "★ Metlika hisna 108; konec 1831"
+    }
+  ]
+}

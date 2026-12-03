@@ -1,0 +1,116 @@
+{
+  "faza": "P395",
+  "opseg": "s11 — 13 vrstic",
+  "metoda": "grobo branje iz izrezov p267-work (dates + L vrstice); desna stran ni brana 1:1 — vse z [~]; stevilcenje v zacetku knjige mestoma nedosledno [~]",
+  "datum": "3. 12. 2026",
+  "vir": "Matricula Online 01738, Podzemelj, Porocna knjiga 1828–1873; CI fetch-matricula",
+  "leto": "1833",
+  "folio": "[~]",
+  "x_open": [],
+  "VPISI": [
+    {
+      "st": "7 [~]",
+      "datum": "6. februar 1833",
+      "kraja": "Dobravice 13 (zenin) / [~] (nevesta)",
+      "zenin": "… [~]",
+      "nevesta": "… [~]",
+      "opomba": "×6"
+    },
+    {
+      "st": "8 [~]",
+      "datum": "6. februar 1833",
+      "kraja": "Grüblen 53 (zenin) / [~] (nevesta)",
+      "zenin": "… [~]",
+      "nevesta": "… [~]",
+      "opomba": "×7"
+    },
+    {
+      "st": "9 [~]",
+      "datum": "6. februar 1833",
+      "kraja": "Otok 31 (zenin) / [~] (nevesta)",
+      "zenin": "… [~]",
+      "nevesta": "… [~]",
+      "opomba": "×8"
+    },
+    {
+      "st": "10 [~]",
+      "datum": "6. februar 1833",
+      "kraja": "Primostek 2 (zenin) / [~] (nevesta)",
+      "zenin": "… [~]",
+      "nevesta": "… [~]",
+      "opomba": "×9"
+    },
+    {
+      "st": "11 [~]",
+      "datum": "6. februar 1833",
+      "kraja": "Sostova? 10 [~] (zenin) / [~] (nevesta)",
+      "zenin": "… [~]",
+      "nevesta": "… [~]",
+      "opomba": "×10 — dan 6. 2. 1833 = ×10 cez s10–s11"
+    },
+    {
+      "st": "12 [~]",
+      "datum": "6. februar 1833",
+      "kraja": "…Villa…? 3 [~] (zenin) / [~] (nevesta)",
+      "zenin": "… [~]",
+      "nevesta": "… [~]",
+      "opomba": "opomba ob kraju [~]"
+    },
+    {
+      "st": "13 [~]",
+      "datum": "6. februar 1833",
+      "kraja": "Desinec? 13 (zupnija …) [~] (zenin) / [~] (nevesta)",
+      "zenin": "… [~]",
+      "nevesta": "… [~]",
+      "opomba": ""
+    },
+    {
+      "st": "14 [~]",
+      "datum": "6. februar 1833",
+      "kraja": "Desinec? 5 [~] (zenin) / [~] (nevesta)",
+      "zenin": "… [~]",
+      "nevesta": "… [~]",
+      "opomba": ""
+    },
+    {
+      "st": "15 [~]",
+      "datum": "13. februar 1833",
+      "kraja": "Krasinec 32 (zenin) / [~] (nevesta)",
+      "zenin": "… [~]",
+      "nevesta": "… [~]",
+      "opomba": "★ mnozicni dan 13. 2."
+    },
+    {
+      "st": "16 [~]",
+      "datum": "13. februar 1833",
+      "kraja": "Otok 18 (zenin) / [~] (nevesta)",
+      "zenin": "… [~]",
+      "nevesta": "… [~]",
+      "opomba": "×2"
+    },
+    {
+      "st": "17 [~]",
+      "datum": "13. februar 1833",
+      "kraja": "Krasinec 20 (zenin) / [~] (nevesta)",
+      "zenin": "… [~]",
+      "nevesta": "… [~]",
+      "opomba": "×3"
+    },
+    {
+      "st": "18 [~]",
+      "datum": "13. februar 1833",
+      "kraja": "Semel 26 (zenin) / [~] (nevesta)",
+      "zenin": "… [~]",
+      "nevesta": "… [~]",
+      "opomba": "×4"
+    },
+    {
+      "st": "19 [~]",
+      "datum": "13. februar 1833",
+      "kraja": "Gradac 21 (zenin) / [~] (nevesta)",
+      "zenin": "… [~]",
+      "nevesta": "… [~]",
+      "opomba": "×5"
+    }
+  ]
+}

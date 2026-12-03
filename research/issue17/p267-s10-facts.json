@@ -1,0 +1,132 @@
+{
+  "faza": "P394",
+  "opseg": "s10 — 15 vrstic",
+  "metoda": "grobo branje iz izrezov p267-work (dates + L vrstice); desna stran ni brana 1:1 — vse z [~]; stevilcenje v zacetku knjige mestoma nedosledno [~]",
+  "datum": "3. 12. 2026",
+  "vir": "Matricula Online 01738, Podzemelj, Porocna knjiga 1828–1873; CI fetch-matricula",
+  "leto": "1832–1833",
+  "folio": "[~]",
+  "x_open": [],
+  "VPISI": [
+    {
+      "st": "16 [~]",
+      "datum": "29. februar 1832",
+      "kraja": "Grüblen 2 (zenin) / [~] (nevesta)",
+      "zenin": "… [~]",
+      "nevesta": "… [~]",
+      "opomba": "dan 29. 2. se nadaljuje"
+    },
+    {
+      "st": "17 [~]",
+      "datum": "29. februar 1832",
+      "kraja": "Grüblen 36 (zenin) / [~] (nevesta)",
+      "zenin": "… [~]",
+      "nevesta": "… [~]",
+      "opomba": ""
+    },
+    {
+      "st": "18 [~]",
+      "datum": "29. februar 1832",
+      "kraja": "Slamna vas 23 (zenin) / [~] (nevesta)",
+      "zenin": "… [~]",
+      "nevesta": "… [~]",
+      "opomba": ""
+    },
+    {
+      "st": "19 [~]",
+      "datum": "29. februar 1832",
+      "kraja": "Saloka? na Hrvaskem [~] (zenin) / [~] (nevesta)",
+      "zenin": "… [~]",
+      "nevesta": "… [~]",
+      "opomba": "★ dan 29. 2. 1832 = skupaj ×9 cez s09–s10"
+    },
+    {
+      "st": "20 [~]",
+      "datum": "5. marec 1832",
+      "kraja": "Krasinec 31 (zenin) / [~] (nevesta)",
+      "zenin": "… [~]",
+      "nevesta": "… [~]",
+      "opomba": ""
+    },
+    {
+      "st": "21 [~]",
+      "datum": "28. maj 1832",
+      "kraja": "Saloka? 0 na … [~] (zenin) / [~] (nevesta)",
+      "zenin": "… [~]",
+      "nevesta": "… [~]",
+      "opomba": ""
+    },
+    {
+      "st": "22 [~]",
+      "datum": "20. junij 1832",
+      "kraja": "Grüblen 66 (zenin) / [~] (nevesta)",
+      "zenin": "… [~]",
+      "nevesta": "… [~]",
+      "opomba": ""
+    },
+    {
+      "st": "23 [~]",
+      "datum": "28. november 1832",
+      "kraja": "C…? 66 [~] (zenin) / [~] (nevesta)",
+      "zenin": "… [~]",
+      "nevesta": "… [~]",
+      "opomba": ""
+    },
+    {
+      "st": "24 [~]",
+      "datum": "28. november 1832",
+      "kraja": "Grüblen 56 (zenin) / [~] (nevesta)",
+      "zenin": "… [~]",
+      "nevesta": "… [~]",
+      "opomba": ""
+    },
+    {
+      "st": "1 [~]",
+      "datum": "3. februar 1833",
+      "kraja": "Gradac 6 (zenin) / [~] (nevesta)",
+      "zenin": "… [~]",
+      "nevesta": "… [~]",
+      "opomba": "★ NOVO LETO 1833"
+    },
+    {
+      "st": "2 [~]",
+      "datum": "6. februar 1833",
+      "kraja": "Kapluše? 3 [~] (zenin) / [~] (nevesta)",
+      "zenin": "… [~]",
+      "nevesta": "… [~]",
+      "opomba": "★ mnozicni dan 6. 2. 1833"
+    },
+    {
+      "st": "3 [~]",
+      "datum": "6. februar 1833",
+      "kraja": "Mlake 11 (zenin) / [~] (nevesta)",
+      "zenin": "… [~]",
+      "nevesta": "… [~]",
+      "opomba": "×2"
+    },
+    {
+      "st": "4 [~]",
+      "datum": "6. februar 1833",
+      "kraja": "Cer…? 6 [~] (zenin) / [~] (nevesta)",
+      "zenin": "… [~]",
+      "nevesta": "… [~]",
+      "opomba": "×3"
+    },
+    {
+      "st": "5 [~]",
+      "datum": "6. februar 1833",
+      "kraja": "Dra…? 25 (zupnija Metlika) [~] (zenin) / [~] (nevesta)",
+      "zenin": "… [~]",
+      "nevesta": "… [~]",
+      "opomba": "×4"
+    },
+    {
+      "st": "6 [~]",
+      "datum": "6. februar 1833",
+      "kraja": "Grüblen 50 (zenin) / [~] (nevesta)",
+      "zenin": "… [~]",
+      "nevesta": "… [~]",
+      "opomba": "×5"
+    }
+  ]
+}

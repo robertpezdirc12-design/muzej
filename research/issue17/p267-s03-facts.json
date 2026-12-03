@@ -1,0 +1,68 @@
+{
+  "faza": "P387",
+  "opseg": "s03 — 7 vrstic",
+  "metoda": "grobo branje iz izrezov p267-work (dates + L vrstice); desna stran ni brana 1:1 — vse z [~]; stevilcenje v zacetku knjige mestoma nedosledno [~]",
+  "datum": "3. 12. 2026",
+  "vir": "Matricula Online 01738, Podzemelj, Porocna knjiga 1828–1873; CI fetch-matricula",
+  "leto": "1828",
+  "folio": "[~]",
+  "x_open": [],
+  "VPISI": [
+    {
+      "st": 9,
+      "datum": "12. februar 1828",
+      "kraja": "Semel 17 (zenin) / [~] (nevesta)",
+      "zenin": "… [~]",
+      "nevesta": "… [~]",
+      "opomba": ""
+    },
+    {
+      "st": 10,
+      "datum": "12. februar 1828",
+      "kraja": "Podzemelj 28 (zenin) / [~] (nevesta)",
+      "zenin": "… [~]",
+      "nevesta": "… [~]",
+      "opomba": ""
+    },
+    {
+      "st": 11,
+      "datum": "12. februar 1828",
+      "kraja": "Skrilje 2 (zenin) / [~] (nevesta)",
+      "zenin": "… [~]",
+      "nevesta": "… [~]",
+      "opomba": ""
+    },
+    {
+      "st": 12,
+      "datum": "17. februar 1828",
+      "kraja": "Otok 8 (zenin) / [~] (nevesta)",
+      "zenin": "… [~]",
+      "nevesta": "… [~]",
+      "opomba": ""
+    },
+    {
+      "st": 13,
+      "datum": "27. maj 1828",
+      "kraja": "Grüblen 61 (zenin) / [~] (nevesta)",
+      "zenin": "… [~]",
+      "nevesta": "… [~]",
+      "opomba": ""
+    },
+    {
+      "st": "14 [~]",
+      "datum": "21. september 1828",
+      "kraja": "Log…? 4 [~] (zenin) / [~] (nevesta)",
+      "zenin": "… [~]",
+      "nevesta": "… [~]",
+      "opomba": "stevilka ni berljiva [~]"
+    },
+    {
+      "st": "15 [~]",
+      "datum": "26. november 1828",
+      "kraja": "Vranovic? 19 [~] (zenin) / [~] (nevesta)",
+      "zenin": "… [~]",
+      "nevesta": "… [~]",
+      "opomba": "konec 1828"
+    }
+  ]
+}
