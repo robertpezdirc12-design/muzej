@@ -9,10 +9,10 @@ Izpeljano programsko iz imenskega prepisa `p268-griblje-krsti-1to1.md` (skripta 
 | Knjiga | Obdobje | Vpisov | Vpisov brez berljivega očetovega priimka | Različnih hišnih številk |
 |---|---|---:|---:|---:|
 | 01729 | 1797–1828 | 516 | 15 | 70 |
-| 01730 | 1829–1847 | 352 | 47 | 71 |
+| 01730 | 1829–1847 | 352 | 45 | 71 |
 | 01731 | 1848–1870 | 425 | 183 | 75 |
 | 04104 | 1871–1885 | 293 | 15 | 74 |
-| **Skupaj** | **1797–1885** | **1586** | **260** | — |
+| **Skupaj** | **1797–1885** | **1586** | **258** | — |
 
 ## Najpogostejši priimki očetov (v vseh knjigah, oblike ločeno)
 
@@ -41,8 +41,8 @@ Izpeljano programsko iz imenskega prepisa `p268-griblje-krsti-1to1.md` (skripta 
 | Urh | 13 |
 | Kure | 13 |
 | Krišan | 13 |
+| Šunič | 11 |
 | Pošek | 11 |
-| Perdirec | 11 |
 
 ### Knjiga 01729 (1797–1828) — očetje
 
@@ -80,8 +80,8 @@ Izpeljano programsko iz imenskega prepisa `p268-griblje-krsti-1to1.md` (skripta 
 | Pošek | 11 |
 | Pesdirz | 11 |
 | Strauss | 9 |
+| Husič | 9 |
 | Deklič | 8 |
-| Husič | 8 |
 | Vuk | 7 |
 
 ### Knjiga 01731 (1848–1870) — očetje

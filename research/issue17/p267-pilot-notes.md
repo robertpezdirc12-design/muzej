@@ -1665,3 +1665,9 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 - Preverjene slike 1840–1841 (del 14); popravki v p268 in izpeljanih datotekah.
 - Popravki: b073 oče Ana-e (h. 43) Nicolaus Bula potrjen; b074 botra Maria-e (h. 9) Barbara **Šunič**; b076 mati Maria-e (h. 67) Maria Šmajgl potrjena; b077 oče Maria-e (h. 11) Mathias **Šunič** (prej »Šimonig«), mati Mathias-a (h. 16) Anna Gregorič potrjena.
 - Negotovo ostaja: botri Ana-e (b074, h. 73), oče/botri Josepha-e nezak. (b076, h. 64) in mati Maria-e (b079, h. 27) Anna …
+
+## Nadaljevanje 286: Preverba negotovih branj 01730, slike b081–b092 (P630)
+
+- Preverjene slike 1841–1842 (del 15); popravki v p268 in izpeljanih datotekah.
+- Popravki: b081 Catharina Jakoščič in Dorothea Bukovec potrjeni, boter Margareth (h. 74) Mathias **Šunič** (prej »Šimonig«); b084 botra Nicolaus-a (h. 24) Maria Šunič, mati Johanna (h. 5) Katharina Agnič; b085 boter Nicolaus-a (h. 9) Georg **Šunič** (prej »Šimonig«); b087 mati Michaela nezak. (h. 60) Katharina Kralj potrjena; b089 oče Maria-e (h. 41) Marcus **Husič** (prej »Musič«); b091 starša Mathias-a (h. 2) Johann **Klebec** in Anna Pedirz, botra Katharina Šunič; b092 oče Mathias-a (h. 11) Mathias Šunič.
+- Negotovo ostaja: priimek Margaretha-e, žene Johanna Kralja (b088, h. 17).
