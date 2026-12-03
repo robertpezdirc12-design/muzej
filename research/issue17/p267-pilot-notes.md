@@ -1591,3 +1591,9 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 - Preverjene slike 1829–1830 (del 3); popravki v p268 in izpeljanih datotekah.
 - Popravki: b009 oče Georgius-a (h. 57) Joseph Šelko potrjen, mati Maria Jurajevčič; oče Joannes-a (h. 29) **Stanislaus** Millek (prej Laurentius), mati Anna Urbaš potrjena, boter Nicolaus Pošek; b011 botri Maria Rus in Maria Šelko; b012 mati Mathias-a (h. 31) Catharina Hotujc, boter Nicolaus Vurič potrjen; mati Barbare (h. 35) Maria Šinc (»Shinz«), botra Mathias Strucelj in Dorothea Vith (»Vith«); mati Georgius-a (h. 50) Catharina Muc potrjena; mati Marcus-a (h. 20) Anna Pinko; starša mrtvorojenega (h. 37) Michael Husič in Catharina Krišan (prej »Hus/Košan«).
 - Negotovo ostaja: botra Marcus-a (h. 20) Catharina ….
+
+## Nadaljevanje 273: Preverba negotovih branj 01730, slike b013–b016 (P617)
+
+- Preverjene slike 1830–1831 (del 4); popravki v p268 in izpeljanih datotekah.
+- Popravki: b013 oče Ana-e (h. 2) Georgius Cvitkovič (»Ziotkovich«); starša Johanna Baptista (h. 60) Johann Wittrich in Josepha Vetahnik (prej »Wituš«); b014 mati Catharina-e (h. 24) Barbara Stojer potrjena, botra Anna Milk; botra Mathias-a (h. 23) Anna Loparz (prej »Lapan«), mati Maria Veselič potrjena; boter Maria-e (h. 46) Mathias Pedirz; botra Mathias-a (h. 32) Maria Pedirz; b015 očeta Mathias Struber in Marcus Strac potrjena; b016 oče Barbare (h. 64) Mathias Verbičar potrjen, botra Joseph Šelko in Barbara Strucelj; mati Maria-e (h. 31) Anna Adlešič potrjena; oče Dorothea-e (h. 68) Nicolaus Veith potrjen, botra Dorothea Pesdirz; boter Maria-e (h. 40) Joseph Šelko; mati Georgius-a (h. 18) Maria Šterbenc.
+- Negotovo ostaja: starša Catharina-e (b013, h. 1).

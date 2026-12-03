@@ -51,26 +51,26 @@ b001 = platnica (»Liber Baptismalis … 1829–1847«). b002 = str. 1 (januar�
 
 | Slika | Datum | Otrok | Hiša | Oče | Mati | Botra / boter |
 |---|---|---|---|---|---|---|
-| b013 | 28. 5. 1830 | Anna | Griblje 2 | Georgius Zoitkovič [~] | Katharina Rosmann | **Andreas Pidirz** (boter), Anna Tomz |
+| b013 | 28. 5. 1830 | Anna | Griblje 2 | Georgius Cvitkovič | Katharina Rosmann | **Andreas Pidirz** (boter), Anna Tomz |
 | b013 | 13. 6. 1830 | Johann Baptist | Griblje 26 | Johann Brinc | Maria Strauss | Nicolaus Krišan, Catharina Kambič |
-| b013 | 15. 6. 1830 | Johann Baptist | Griblje 60 | Johann Wituš [~] | Josepha [~] | [~] |
+| b013 | 15. 6. 1830 | Johann Baptist | Griblje 60 | Johann Wittrich | Josepha Vetahnik | [~] |
 | b013 | 25. 6. 1830 | Catharina | Griblje 1 | [~] | Margaretha Jurajščič [~] | [~] |
-| b014 | 30. 7./1. 8. 1830 | Catharina | Griblje 24 | Michael Brinc | Barbara Stojer [~] | Georg Krišan, Anna Milk [~] |
+| b014 | 30. 7./1. 8. 1830 | Catharina | Griblje 24 | Michael Brinc | Barbara Stojer | Georg Krišan, Anna Milk |
 | b014 | 27. 8. 1830 | Dorothea | Griblje 45 | Georg Strauss | Anna Dragoš | Mathias Strucelj, Dorothea Vuk |
-| b014 | 1. 9. 1830 | Mathias | Griblje 23 | Mathias Brinc | Maria Veselič [~] | Mathias Strucelj, Anna Lapan [~] |
+| b014 | 1. 9. 1830 | Mathias | Griblje 23 | Mathias Brinc | Maria Veselič | Mathias Strucelj, Anna Loparz |
 | b014 | 7. 9. 1830 | Mathias | Griblje 10 | Mathias Jakoščič | Barbara Šimic | Mathias Šimic, **Maria Pidirz** (botra) |
-| b014 | 13. 9. 1830 | Maria | Griblje 46 | Mathias Klobučar | Anna Horvat | Mathias [~], Barbara Krišan |
-| b014 | 28. 9. 1830 | Mathias | Griblje 32 | Georg Vuk | Anna Jakoščič | Mathias Šimic, Maria [~] |
-| b015 | 7. 11. 1830 | Anna | Griblje 30 | Mathias Struber [~] | Anna Malešič | Mathias Šimic, Dora Krišan |
-| b015 | 26. 12. 1830 | Catharina | Griblje 72 | Marcus Strac [~] | Maria Malešič | Mathias Strucelj, Dora Vuk |
-| b016 | 6./7. 1. 1831 | Barbara | Griblje 64 | Mathias Verbičar [~] | Anna Rosmann | Joseph [~], Barbara Strucelj [~] |
-| b016 | 7. 1. 1831 | Maria | Griblje 31 | Peter Krišan | Anna Adlešič [~] | Michael Šimic, Maria Filak |
-| b016 | 9. 1. 1831 | Dorothea | Griblje 68 | Nicolaus Veith [~] | **Maria Pesdirz** | Nicolaus Pošek, Dorothea [~] |
-| b016 | 3. 2. 1831 | Maria | Griblje 40 | **Mathias Pesdirz** | Maria Filak | Joseph [~], Catharina Krišan |
+| b014 | 13. 9. 1830 | Maria | Griblje 46 | Mathias Klobučar | Anna Horvat | Mathias Pedirz, Barbara Krišan |
+| b014 | 28. 9. 1830 | Mathias | Griblje 32 | Georg Vuk | Anna Jakoščič | Mathias Šimic, Maria Pedirz |
+| b015 | 7. 11. 1830 | Anna | Griblje 30 | Mathias Struber | Anna Malešič | Mathias Šimic, Dora Krišan |
+| b015 | 26. 12. 1830 | Catharina | Griblje 72 | Marcus Strac | Maria Malešič | Mathias Strucelj, Dora Vuk |
+| b016 | 6./7. 1. 1831 | Barbara | Griblje 64 | Mathias Verbičar | Anna Rosmann | Joseph Šelko, Barbara Strucelj |
+| b016 | 7. 1. 1831 | Maria | Griblje 31 | Peter Krišan | Anna Adlešič | Michael Šimic, Maria Filak |
+| b016 | 9. 1. 1831 | Dorothea | Griblje 68 | Nicolaus Veith | **Maria Pesdirz** | Nicolaus Pošek, Dorothea Pesdirz |
+| b016 | 3. 2. 1831 | Maria | Griblje 40 | **Mathias Pesdirz** | Maria Filak | Joseph Šelko, Catharina Krišan |
 | b016 | 14. 3. 1831 | (krst v sili) | Griblje 28 | Georg Brinc | **Maria Pesdirz** | — |
 | b016 | 4. 4. 1831 | Anna | Griblje 61 | Nicolaus Filak | Catharina Milič | Johann Šimic, Catharina Krišan |
 | b016 | 11./12. 4. 1831 | Marcus | Griblje 10 | Michael Kurre | **Catharina Pidirz** | Johann Malešič, Dorothea Jakoščič |
-| b016 | 24. 4. 1831 | Georgius | Griblje 18 | Peter Šimic | Maria Sterbenc [~] | **Mathias Pidirz** (boter), Barbara Jakoščič |
+| b016 | 24. 4. 1831 | Georgius | Griblje 18 | Peter Šimic | Maria Šterbenc | **Mathias Pidirz** (boter), Barbara Jakoščič |
 
 **Opažanja dela 4:** zapisi Pesdirz/Pidirz so zdaj pogosti kot starši (oče h. 40, materi h. 68 in h. 28) in botri — samo prepis. Skupaj krstni prepis: 40 vpisov (1829–1831).
 

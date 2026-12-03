@@ -7,11 +7,11 @@ Pregled je izpeljan iz registra `p269-griblje-krsti-register.csv` (prepis p268, 
 | Knjiga | Vpisov | Vpisov z vsaj enim [~] | [~] pri očetu | [~] pri materi | [~] pri botrih | [~] pri otroku/datumu |
 |---|---:|---:|---:|---:|---:|---:|
 | 01729 | 516 | 115 | 26 | 43 | 86 | 8 |
-| 01730 | 352 | 202 | 87 | 98 | 142 | 5 |
+| 01730 | 352 | 190 | 81 | 93 | 135 | 5 |
 | 01731 | 425 | 336 | 189 | 207 | 256 | 3 |
 | 04104 | 293 | 78 | 34 | 28 | 36 | 0 |
 
-Kontrolni seznam (očetov ali materin priimek negotov/manjka): **563 vpisov**. Pri preverbi ima prednost očetov priimek, ker nosi družinsko pripadnost otroka v poznejših virih.
+Kontrolni seznam (očetov ali materin priimek negotov/manjka): **553 vpisov**. Pri preverbi ima prednost očetov priimek, ker nosi družinsko pripadnost otroka v poznejših virih.
 
 ## Kontrolni seznam
 
@@ -89,17 +89,7 @@ Kontrolni seznam (očetov ali materin priimek negotov/manjka): **563 vpisov**. P
 | 01729 / b206 | 11. 9. 1828 | Mathe | 8 | Mathe Jakovčič | Dora ... [~] | materin priimek |
 | 01729 / b207 | 7. 12. 1828 | Maria | 51 | Joannes ... [~] | Johanna Šunič | očetov priimek |
 | 01730 / b005 | 17. 6. 1829 | (brez imena — mrtvorojen [~]) | 22 | — | — | očetov priimek, materin priimek |
-| 01730 / b013 | 28. 5. 1830 | Anna | 2 | Georgius Zoitkovič [~] | Katharina Rosmann | očetov priimek |
-| 01730 / b013 | 15. 6. 1830 | Johann Baptist | 60 | Johann Wituš [~] | Josepha [~] | očetov priimek, materin priimek |
 | 01730 / b013 | 25. 6. 1830 | Catharina | 1 | [~] | Margaretha Jurajščič [~] | očetov priimek, materin priimek |
-| 01730 / b014 | 30. 7./1. 8. 1830 | Catharina | 24 | Michael Brinc | Barbara Stojer [~] | materin priimek |
-| 01730 / b014 | 1. 9. 1830 | Mathias | 23 | Mathias Brinc | Maria Veselič [~] | materin priimek |
-| 01730 / b015 | 7. 11. 1830 | Anna | 30 | Mathias Struber [~] | Anna Malešič | očetov priimek |
-| 01730 / b015 | 26. 12. 1830 | Catharina | 72 | Marcus Strac [~] | Maria Malešič | očetov priimek |
-| 01730 / b016 | 6./7. 1. 1831 | Barbara | 64 | Mathias Verbičar [~] | Anna Rosmann | očetov priimek |
-| 01730 / b016 | 7. 1. 1831 | Maria | 31 | Peter Krišan | Anna Adlešič [~] | materin priimek |
-| 01730 / b016 | 9. 1. 1831 | Dorothea | 68 | Nicolaus Veith [~] | **Maria Pesdirz** | očetov priimek |
-| 01730 / b016 | 24. 4. 1831 | Georgius | 18 | Peter Šimic | Maria Sterbenc [~] | materin priimek |
 | 01730 / b017 | 10. 6. 1831 | Johann Baptist | 54 | Nicolaus Lopan [~] | Maria Brinc | očetov priimek |
 | 01730 / b017 | 6. 8. 1831 | Michael | 51 | Peter Vuk [~] | **Dorothea Pidirz** | očetov priimek |
 | 01730 / b019 | 17. 10. 1831 | Catharina | 5 | Josue Munzal [~] | Anna Jakoščič [~] | očetov priimek, materin priimek |
