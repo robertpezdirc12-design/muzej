@@ -845,3 +845,8 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 
 - 20 vpisov (jun 1839–jun 1840); skupaj **187**.
 - Run 04104 49–96 (47089543256) je dolgo `in_progress` — preveriti/preklicati ob naslednjem koraku; prepis 01730 ni odvisen od njega.
+
+## Nadaljevanje 103: Krsti 01730, del 14 (b073–b080) — P446
+
+- 22 vpisov (jul 1840–apr 1841); skupaj **209**.
+- 04104: po failure prvega poskusa (47089543256) je ponovitev uspela — 96 slik; serija 97–144 v teku.
