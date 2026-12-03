@@ -1120,3 +1120,7 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 ## Nadaljevanje 169: Krsti 04104 del 10 (b041–b044) — P513
 
 - 5 vpisov (maj–okt 1874); b041 brez Gribelj. Knjiga 04104: 66, skupaj **843**.
+
+## Nadaljevanje 170: Krsti 04104 del 11 (b045–b048) — P514
+
+- 10 vpisov (nov 1874–jan 1875); knjiga 04104: 76, skupaj **853**. Prehod v 1875 na b047; dva vpisa brez očeta.
