@@ -2054,3 +2054,24 @@ Opomba: branje stare kurzive je pogosto negotovo [~].
 | b020 | 24. 2. 1799 | Anna | Griblje 6 | Joannes ... [~] | Maria, roj. ... [~] | Martinus ... [~], Maria ... [~] |
 
 **Opažanja dela 5 (01729):** 10 vpisov; v tej knjigi skupaj 41, v vseh knjigah 1111.
+
+## Knjiga 01729, del 6: slike b021–b024 (februar–avgust 1799)
+
+Opomba: branje stare kurzive je pogosto negotovo [~].
+
+| Slika | Datum | Otrok | Hiša | Oče | Mati | Botra / boter |
+|---|---|---|---|---|---|---|
+| b021 | 24. 2. 1799 [~] | Georgius | Griblje 25 | Nicolaus Filak | Catharina, roj. Pederz | Mathias ... [~], Dora ... [~] |
+| b021 | 10. 3. 1799 | Marcus | Griblje 35 | Jure Straus | Dora Pederz | Marko ... [~], Maria Pederz |
+| b021 | 22. 3. 1799 | Georgius | Griblje 9 | Ivan Šimec | Maria Post... [~] | Ivan Post... [~], Ana ... [~] |
+| b022 | 18. 5. 1799 | Maria | Griblje 11 | Martin Šimec [~] | Ana Kambič | Nicolaus Josef... [~], Catharina Filak |
+| b023 | 22. 5. 1799 | Catharina | Griblje 38 | Ivan ... Pederz [~] | ... [~] | Ivan ... [~], Dora ... [~] |
+| b023 | 23. 5. 1799 | Maria | Griblje 29 | Mathe Filak | Ana Josef... [~] | Nicolaus Josef... [~], Maria Stuk... [~] |
+| b023 | 10. 6. 1799 | Maria | Griblje 17 | Mathe Šimec | Catharina ... [~] | Marko ... [~], Ana Šimec |
+| b023 | 16. 6. 1799 | Peter | Griblje 12 | Michael Post... [~] | Maria Prijan... [~] | Jure Šimec, Dora ... [~] |
+| b023 | 20. 7. 1799 | Maria | Griblje 18 | Michael Brinc | Ana Jankovič | Michael ... [~], Catharina Križan |
+| b024 | 5. 8. 1799 | Maria | Griblje 1 | Nico ... [~] | Maria Horvath | Nico Josef... [~], Ana ... [~] |
+| b024 | 20. 8. 1799 | Anna | Griblje 12 | Nico Post... [~] | Catharina ... Križan [~] | Ivan ... [~], ... [~] |
+| b024 | 25. 8. 1799 | Mathias | Griblje 11 | Jure Šimec | Catharina Filak | Mathe Filak, Ana Jako... [~] |
+
+**Opažanja dela 6 (01729):** 12 vpisov; v tej knjigi skupaj 53, v vseh knjigah 1123.
