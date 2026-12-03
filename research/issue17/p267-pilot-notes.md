@@ -902,3 +902,7 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 - 20 vpisov (nov 1848–maj 1849); knjiga 01731: 45, skupaj **397**.
 - 04104 kompletna (200/200): CI commit je pristal na `main` (dispatch brez --ref), datoteke 145–200 prenešene na vejo (P458).
 - Poslan prenos 01729 slik 1–48 z `--ref arena/a9760a4b-muzej` (nadaljevati 49–96, 97–144, 145–189 ob naslednjih korakih).
+
+## Nadaljevanje 116: Krsti 01731 del 3 (b011–b014) — P460
+
+- 16 vpisov (maj–okt 1849); knjiga 01731: 61, skupaj **413**.

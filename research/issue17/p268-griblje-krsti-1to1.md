@@ -594,3 +594,26 @@ Slika b001 je platnica, b002 naslovni list (»Podzemelj R 1848–1870«). Nova k
 | b010 | 16. 5. 1849 | Katharina | Griblje 11 | Mathias [~] | Katharina [~] | Markus Jakoščič, Maria Jakoščič |
 
 **Opažanja dela 2 (01731):** 20 vpisov; v tej knjigi skupaj 45, v obeh knjigah 397. Oblika priimka zdaj tudi »Padirz« (b009, b010).
+
+## Knjiga 01731, del 3: slike b011–b014 (maj 1849 – oktober 1849)
+
+| Slika | Datum | Otrok | Hiša | Oče | Mati | Botra / boter |
+|---|---|---|---|---|---|---|
+| b011 | 24. 5. 1849 | Barbara | Griblje 3 | Markus [~] | Anna [~] | Mathias Novak, Eva [~] |
+| b011 | 24. 5. 1849 | Margaretha | Griblje 28 | Mathias [~] | Margaretha [~] | Johann [~], Eva Milch |
+| b011 | 30. 5. 1849 | Markus in Anna (dvojčka) | Griblje 28 | Georg [~] | Maria [~] | Mathias Klobučar, Maria Milch |
+| b011 | 9. 6. 1849 | Nikolaus | Griblje 66 | Johann Krischan | Anna Krischan | **Johann Pedirz**, Katharina Klobučar |
+| b011 | 18. 6. 1849 | Anna | Griblje 21 | Johann [~] | Anna Paul | Georg Jakoščič, Maria [~] |
+| b012 | 11. 7. 1849 | Georg | Griblje 68 | Markus [~] | Maria [~] | **Markus Pedirz**, Barbara [~] |
+| b012 | 13. 7. 1849 | Anton | Griblje 49 | **Johann Pedirz** | Maria Jakoščič | Johann Klobučar, Maria [~] |
+| b012 | 29. 7. 1849 | Maria | Griblje 60 | [~] | Maria [~] | Joseph **Pedirz** [~], Eva Jakoščič |
+| b013 | 29. 8. 1849 | Barbara | Griblje 65 | Nikolaus Milch | Margaretha [~] | Jakob [~], Eva **Pedirz** [~] |
+| b013 | 1. 9. 1849 | Peter (nezakonski) | Griblje 6 [~] | — (nezakonski) | Katharina [~] | Georg [~], Anna [~] |
+| b013 | 3. 9. 1849 | Michael | Griblje 48 | Johann Klobučar | **Maria Pedirz** | Mathias [~], Maria [~] |
+| b013 | 4. 9. 1849 | Mathias | Griblje 15 | Georg [~] | Anna Milch | Joseph [~], Katharina Jakoščič |
+| b014 | 11. 9. 1849 | Michael | Griblje 24 [~] | [~] | Anna Leljak | Mathias [~], Maria [~] |
+| b014 | 25. 9. 1849 | Mathias | Griblje 23 | Martin [~] | Katharina [~] | Jakob Klobučar, Eva [~] |
+| b014 | 28. 9. 1849 | Barbara | Griblje 2 | Martin [~] | Katharina [~] | Markus [~], Katharina [~] |
+| b014 | 17. 10. 1849 | N. Klobučar (mrtvorojen) | Griblje 47 | [~] Klobučar | [~] | — (mrtvorojen) |
+
+**Opažanja dela 3 (01731):** 16 vpisov; v tej knjigi skupaj 61, v obeh knjigah 413.
