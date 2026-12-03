@@ -7,11 +7,11 @@ Pregled je izpeljan iz registra `p269-griblje-krsti-register.csv` (prepis p268, 
 | Knjiga | Vpisov | Vpisov z vsaj enim [~] | [~] pri očetu | [~] pri materi | [~] pri botrih | [~] pri otroku/datumu |
 |---|---:|---:|---:|---:|---:|---:|
 | 01729 | 516 | 115 | 26 | 43 | 86 | 8 |
-| 01730 | 352 | 144 | 64 | 76 | 107 | 5 |
+| 01730 | 352 | 136 | 60 | 72 | 102 | 5 |
 | 01731 | 425 | 336 | 189 | 207 | 256 | 3 |
 | 04104 | 293 | 78 | 34 | 28 | 36 | 0 |
 
-Kontrolni seznam (očetov ali materin priimek negotov/manjka): **523 vpisov**. Pri preverbi ima prednost očetov priimek, ker nosi družinsko pripadnost otroka v poznejših virih.
+Kontrolni seznam (očetov ali materin priimek negotov/manjka): **517 vpisov**. Pri preverbi ima prednost očetov priimek, ker nosi družinsko pripadnost otroka v poznejših virih.
 
 ## Kontrolni seznam
 
@@ -92,14 +92,8 @@ Kontrolni seznam (očetov ali materin priimek negotov/manjka): **523 vpisov**. P
 | 01730 / b013 | 25. 6. 1830 | Catharina | 1 | [~] | Margaretha Jurajščič [~] | očetov priimek, materin priimek |
 | 01730 / b021 | 17. 2. 1832 | Mathias | 6 | Joseph Jakoščič | Katharina [~] | materin priimek |
 | 01730 / b029 | 9. 3. 1834 | Maria | 4 | — | Hellena [~] | očetov priimek, materin priimek |
-| 01730 / b041 | 23. 1. 1836 | Anna | 54 | **Georg Peddirz** [~] | Anna Lopary [~] | očetov priimek, materin priimek |
 | 01730 / b042 | 15. 3. 1836 | Margaretha | 20 | Mathias Kubleš [~] | Anna Malešič | očetov priimek |
-| 01730 / b043 | 29. 5. 1836 | Margaretha | 64 | Mathias Verbičar [~] | Anna Rožman | očetov priimek |
-| 01730 / b043 | 11. 6. 1836 | Anna | 62 | Mathias Krišan | Maria Milch [~] | materin priimek |
-| 01730 / b044 | 5. 7. 1836 | Anna | 19 | (oče ni vpisan) | Anna Šimonič [~] | očetov priimek, materin priimek |
-| 01730 / b044 | 1. 8. 1836 | Margareth | 26 | Johann Brinc | Maria Franz [~] | materin priimek |
-| 01730 / b045 | 26. 9. 1836 | Theresia | 67 | Georg Pošek [~] | Dorothea Brinc | očetov priimek |
-| 01730 / b045 | 26. 9. 1836 | Michael | 6 | Johann Salopek [~] | Catharina Šimic | očetov priimek |
+| 01730 / b044 | 5. 7. 1836 | Anna | 19 | (oče ni vpisan) | Anna Šimič | očetov priimek |
 | 01730 / b046 | 6. 12. 1836 | Maria | 73 | Hijeronimus von Thianich [~] | Anna Strauss | očetov priimek |
 | 01730 / b048 | 4. 3. 1837 | Joseph | 20 | Mathias Krišan [~] | Anna Jakoščič | očetov priimek |
 | 01730 / b049 | 15. 4. 1837 | Johann | 5 | Johann Strucelj | Katharina [~] | materin priimek |

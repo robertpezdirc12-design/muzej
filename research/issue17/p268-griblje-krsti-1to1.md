@@ -187,17 +187,17 @@ Na b025 ni gribljskih vpisov.
 
 | Slika | Datum | Otrok | Hiša | Oče | Mati | Botra / boter |
 |---|---|---|---|---|---|---|
-| b041 | 23. 1. 1836 | Anna | Griblje 54 | **Georg Peddirz** [~] | Anna Lopary [~] | **Mathias Pedirz** [~], Dorothea Vuk |
+| b041 | 23. 1. 1836 | Anna | Griblje 54 | **Georg Pedirz** | Anna Loparz | **Mathias Pedirz**, Dorothea Vuk |
 | b042 | 15. 3. 1836 | Margaretha | Griblje 20 | Mathias Kubleš [~] | Anna Malešič | Mathias Krišan [~], Anna Tomšič [~] |
-| b043 | 6. 5. 1836 | Katharina | Griblje 35 | Nicolaus Krišan | Katharina Filak | Mathias Strucelj, Anna Milch [~] |
-| b043 | 29. 5. 1836 | Margaretha | Griblje 64 | Mathias Verbičar [~] | Anna Rožman | Mathias Strucelj, Maria Šelko [~] |
-| b043 | 11. 6. 1836 | Anna | Griblje 62 | Mathias Krišan | Maria Milch [~] | Johann Brinc, Dorothea Vuk |
-| b044 | 5. 7. 1836 | Anna | Griblje 19 | (oče ni vpisan) | Anna Šimonič [~] | Johann Malešič, Anna Milch |
-| b044 | 1. 8. 1836 | Margareth | Griblje 26 | Johann Brinc | Maria Franz [~] | Mathias Brinc, Maria Milch |
+| b043 | 6. 5. 1836 | Katharina | Griblje 35 | Nicolaus Krišan | Katharina Filak | Mathias Strucelj, Anna Milich |
+| b043 | 29. 5. 1836 | Margaretha | Griblje 64 | Mathias Verbičar | Anna Rožman | Mathias Strucelj, Maria Šelko |
+| b043 | 11. 6. 1836 | Anna | Griblje 62 | Mathias Krišan | Maria Milich | Johann Brinc, Dorothea Vuk |
+| b044 | 5. 7. 1836 | Anna | Griblje 19 | (oče ni vpisan) | Anna Šimič | Johann Malešič, Anna Milch |
+| b044 | 1. 8. 1836 | Margareth | Griblje 26 | Johann Brinc | Maria Franz | Mathias Brinc, Maria Milch |
 | b044 | 4. 8. 1836 | Clara | Griblje 40 | **Mathias Pedirz** | Maria Filak | Johann Klobučar, Anna Krišan |
 | b044 | 13. 8. 1836 | Bartholomaeus | Griblje 28 | Georg Brinc | Anna Filak | Nicolaus Filak, **Maria Pedirz** |
-| b045 | 26. 9. 1836 | Theresia | Griblje 67 | Georg Pošek [~] | Dorothea Brinc | Johann Stamnkar [~], **Catharina Pedirz** |
-| b045 | 26. 9. 1836 | Michael | Griblje 6 | Johann Salopek [~] | Catharina Šimic | Marcus Dragoš [~], Dorothea Salopek |
+| b045 | 26. 9. 1836 | Theresia | Griblje 67 | Georg Pošek | Dorothea Brinc | Johann Staudacher, **Catharina Pedirz** |
+| b045 | 26. 9. 1836 | Michael | Griblje 6 | Johann Jakoščič | Catharina Šimic | Marcus Dragoš, Dorothea Jakoščič |
 | b046 | 14. 11. 1836 | Nicolaus in Bartholoma (dvojčka) | Griblje 61 | Nicolaus Filak | Catharina Milch | Marcus Krišan, Anna Šimic |
 | b046 | 6. 12. 1836 | Maria | Griblje 73 | Hijeronimus von Thianich [~] | Anna Strauss | Georg Sedlič [~], Maria von Thianich |
 | b047 | 7. 1. 1837 | Agnes | Griblje 46 | Mathias Klobučar | Katharina Jakoščič | **Mathias Pedirz**, Barbara Krišan [~] |

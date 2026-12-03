@@ -1629,3 +1629,9 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 
 - Preverjene slike 1835–1836 (del 9); popravki v p268 in izpeljanih datotekah.
 - Popravki: b037 oče Peter-a (h. 10) Mathias Mrasing potrjen; oče Ana-e (h. 53) Johann **Pedirz** (prej »Peding«); oče Ana-e (h. 51) Peter Vrik; b039 mati Johanna (h. 60) Maria Jurajevčič; b040 boter Maria-e (h. 44) Mathias Straz (tako zapisano); botra Maria-e (h. 24) Georg Munič potrjen in Dorothea Krišan; boter Mathias-a (h. 3) Miko Krišan (prej »Kurkan«).
+
+## Nadaljevanje 280: Preverba negotovih branj 01730, slike b041–b045 (P624)
+
+- Preverjene slike 1836 (del 10, delno); popravki v p268 in izpeljanih datotekah.
+- Popravki: b041 starša Ana-e (h. 54) Georg Pedirz in Anna Loparz, boter Mathias Pedirz potrjen; b043 botri Anna Milich in Maria Šelko, mati Ana-e (h. 62) Maria Milich, oče Margaretha-e (h. 64) Mathias Verbičar potrjen; b044 mati Ana-e (h. 19) Anna Šimič (prej »Šimonič«); mati Margareth (h. 26) Maria Franz potrjena; b045 oče Theresia-e (h. 67) Georg Pošek potrjen, boter Johann Staudacher (prej »Stamnkar«); oče Michaela (h. 6) Johann **Jakoščič** (prej »Salopek«), botra Marcus Dragoš in Dorothea Jakoščič.
+- Negotovo ostaja: družina Margaretha-e (b042, h. 20) — vrstico je treba še natančno uskladiti z levo stranjo.
