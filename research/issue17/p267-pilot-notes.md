@@ -823,3 +823,7 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 ## Nadaljevanje 97: Krsti 01730, del 8 (b029–b036) — P440 (večji korak)
 
 - 28 vpisov (mar 1834–apr 1835); skupaj **98**. Prenosi: 01731 kompletna (186), 04104 serija 1 teče; sledi 01729 rep za 1828.
+
+## Nadaljevanje 98: Krsti 01730, del 9 (b037–b040) — P441
+
+- 14 vpisov (jun 1835–jan 1836); skupaj **112**.
