@@ -2282,3 +2282,23 @@ Opomba: branje je pogosto negotovo [~]; vrstni red datumov v knjigi ni povsem kr
 | b068 | 26. 1. 1806 | Anna | Griblje 5 | Mathaeus Jakovčič | Dorothea Bukov... [~] | Michael Jakovčič, Anna Filak |
 
 **Opažanja dela 17 (01729):** 12 vpisov; v tej knjigi skupaj 161, v vseh knjigah 1231.
+
+## Knjiga 01729, del 18: slike b069–b072 (april–december 1806)
+
+Opomba: branje je pogosto negotovo [~]; datumi med stranmi niso povsem kronološki.
+
+| Slika | Datum | Otrok | Hiša | Oče | Mati | Botra / boter |
+|---|---|---|---|---|---|---|
+| b069 | 9. 4. 1806 | Georgius | Griblje 4 | Joannes Lu... [~] | Anna Pakorič [~] | Michael Jak... [~], Anna Ruš... [~] |
+| b069 | 11. 5. 1806 | Maria | Griblje 44 | Matheus Filak | Anna Jakovčič | Joannes Pezdirc, Maria Rus... [~] |
+| b070 | 24. 7. 1806 | Michael in Anna (dvojčka) | Griblje 20 | Michael Brinc [~] | Anna Jur... [~] | Nicolaus Brinc, Barbara Pezdirc |
+| b070 | 25. 7. 1806 | Georgius | Griblje 54 | Nicolaus Malešič | Catharina Križan | Marcus Pezdirc, Dorothea Križan |
+| b070 | 31. 7. 1806 | Maria | Griblje 42 | Nicolaus Filak | Catharina Puher [~] | Petrus Tomas [~], Maria Jur... [~] |
+| b070 | 18. 11. 1806 | Michael | Griblje 26 | Mathaeus Tomas [~] | Catharina Jur... [~] | Marcus ... [~] |
+| b071 | 10. 9. 1806 | Marcus | Griblje 42 | Marcus Pezdirc | ... Thovnič [~] | Matheus Križan, Margaritha ... [~] |
+| b071 | 12. 11. 1806 | Maria | Griblje 18 | Joannes Millek | Anna Malešič | Michael Jak... [~], Maria Požek |
+| b072 | 22. 11. 1806 | Anna | Griblje 16 | Michael Požek | Maria Pezdirc | Joannes ... [~], Maria ... [~] |
+| b072 | 18. 12. 1806 | Anna | Griblje 13 | Nicolaus Požek | Catharina Klobučar | Stanislaus Mil... [~], Catharina Klobučar |
+| b072 | 19. 11. 1806 | Anna | Griblje 31 | Marcus ... [~] | Maria Kom... [~] | Antonius ... [~], Margaritha ... [~] |
+
+**Opažanja dela 18 (01729):** 11 vpisov (dvojčka h.20, 24. 7. 1806); v tej knjigi skupaj 172, v vseh knjigah 1242.
