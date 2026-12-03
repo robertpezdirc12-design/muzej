@@ -1364,3 +1364,7 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 ## Nadaljevanje 230: Krsti 01729 del 22 (b097–b104) — P574
 
 - 33 vpisov (jun 1810–maj 1811), dvojčka h.23. Knjiga 01729: 257, skupaj **1327**.
+
+## Nadaljevanje 231: Krsti 01729 del 23 (b105–b112) — P575
+
+- 24 vpisov (jul 1811–jul 1812); b112 prazna + »Nota« 1816. Knjiga 01729: 281, skupaj **1351**.
