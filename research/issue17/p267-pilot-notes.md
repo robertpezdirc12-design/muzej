@@ -1653,3 +1653,9 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 - Preverjene slike 1838–1839 (del 12); popravki v p268 in izpeljanih datotekah. Za b059, b060 in b061 izdelani povečani detajli.
 - Popravki: b057 Barbara Peteh potrjena; mati Georg-a (h. 48) Anna **Klebec** (prej »Klepec«); botra Ana-e (h. 60) Katharina Pedirz potrjena; b059 oče Catharina-e (h. 37) Michael **Husič** (prej »Štefan«); b060 oče Nicolaus-a (h. 11) Mathias **Munič** (prej »Brunc«), botra Catharina Dragoš potrjena; b061 Mathias Kubleš potrjen, oče Maria-e (h. 72) Marcus **Strauss** (prej »Franz«); b062 boter Mathias-a (h. 9) Mathias **Šunič** (prej »Munic«); b063 mati Margareth (h. 5) Katharina Agnič; b064 oče Ana-e (h. 24) Marcus Brinc potrjen, boter Georg Munič.
 - Negotovo ostaja: botri Hyeronimus-a (b057, h. 73), mati Georg-a nezak. (b063, h. 67) in mati Ana-e (b064, h. 24) Dorothea …
+
+## Nadaljevanje 284: Preverba negotovih branj 01730, slike b065–b072 (P628)
+
+- Preverjene slike 1839–1840 (del 13); popravki v p268 in izpeljanih datotekah.
+- Popravki: b068 mati Nicolaus-a (h. 65) Margaretha Brodarec potrjena; b070 oče Hellena-e (h. 7) Johann **Tošer** (prej »Toš«; enako b049).
+- Negotovo ostaja: boter Anton … pri Katharina-i (b067, h. 10) in botri Hellena-e (b070, h. 7).

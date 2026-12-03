@@ -270,14 +270,14 @@ Na b025 ni gribljskih vpisov.
 | b067 | 14. 9. 1839 | Michael | Griblje 66 | Johann Krischan | Anna Krischan | **Johann Pedirz**, Katharina Klobučar |
 | b067 | 26. 9. 1839 | Katharina | Griblje 40 | **Mathias Pedirz** | Maria Filak | Mathias Krischan, Anna Klobučar |
 | b067 | 5. 10. 1839 | Katharina | Griblje 10 | Mathias Mrasing | **Katharina Pedirz** | Anton [~], Dorothea Jakoščič |
-| b068 | 19. 10. 1839 | Nicolaus | Griblje 65 | Nicolaus Milch | Margaretha Brodarec [~] | **Marcus Pedirz**, Catharina Malešič |
+| b068 | 19. 10. 1839 | Nicolaus | Griblje 65 | Nicolaus Milch | Margaretha Brodarec | **Marcus Pedirz**, Catharina Malešič |
 | b068 | 28. 10. 1839 | Maria | Griblje 54 | **Georg Pedirz** | Anna Lopary | Peter Vuk, **Maria Pedirz** |
 | b068 | 30. 10. 1839 | Mathias | Griblje 29 | Mathias Milch | Maria Šimic | Georg Pošek, Maria Brinc |
 | b069 | 17. 11. 1839 | Nicolaus | Griblje 51 | Peter Vuk | **Dorothea Pedirz** | Mathias Strucelj, Katharina Filak |
 | b069 | 27. 11. 1839 | Maria | Griblje 37 | Michael Husič | Katharina Krischan | **Mathias Pedirz**, Maria Deklič |
 | b069 | 22. 12. 1839 | Johann | Griblje 39 | Peter Šimic | Anna Jakoščič | Marcus Strauss, Katharina Klobučar |
 | b069 | 30. 12. 1839 | Mathias | Griblje 64 | Mathias Verbičar | Anna Rožman | Joseph Kelko, Barbara Strucelj |
-| b070 | 28. 1. 1840 | Hellena | Griblje 7 | Johann Toš [~] | Hellena Strauss | [~], [~] |
+| b070 | 28. 1. 1840 | Hellena | Griblje 7 | Johann Tošer | Hellena Strauss | [~], [~] |
 | b070 | 6. 2. 1840 | Peter | Griblje 23 | Mathias Brinc | Anna Šimic | Mathias Šimic, Maria Lopary |
 | b071 | 15. 3. 1840 | Maria | Griblje 20 | **Marcus Pedirz** | Anna Krischan | Mathias Klobučar, Margaretha Milch |
 | b072 | 11. 5. 1840 | Maria | Griblje 3 | Peter Krischan | Anna Deklič | Mathias Filak, Katharina Krischan |

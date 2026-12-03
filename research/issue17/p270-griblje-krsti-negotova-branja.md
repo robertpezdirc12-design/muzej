@@ -7,11 +7,11 @@ Pregled je izpeljan iz registra `p269-griblje-krsti-register.csv` (prepis p268, 
 | Knjiga | Vpisov | Vpisov z vsaj enim [~] | [~] pri očetu | [~] pri materi | [~] pri botrih | [~] pri otroku/datumu |
 |---|---:|---:|---:|---:|---:|---:|
 | 01729 | 516 | 115 | 26 | 43 | 86 | 8 |
-| 01730 | 352 | 116 | 51 | 66 | 90 | 5 |
+| 01730 | 352 | 115 | 50 | 65 | 90 | 5 |
 | 01731 | 425 | 336 | 189 | 207 | 256 | 3 |
 | 04104 | 293 | 78 | 34 | 28 | 36 | 0 |
 
-Kontrolni seznam (očetov ali materin priimek negotov/manjka): **504 vpisov**. Pri preverbi ima prednost očetov priimek, ker nosi družinsko pripadnost otroka v poznejših virih.
+Kontrolni seznam (očetov ali materin priimek negotov/manjka): **502 vpisov**. Pri preverbi ima prednost očetov priimek, ker nosi družinsko pripadnost otroka v poznejših virih.
 
 ## Kontrolni seznam
 
@@ -96,8 +96,6 @@ Kontrolni seznam (očetov ali materin priimek negotov/manjka): **504 vpisov**. P
 | 01730 / b044 | 5. 7. 1836 | Anna | 19 | (oče ni vpisan) | Anna Šimič | očetov priimek |
 | 01730 / b063 | 7. 4. 1839 | Georg (nezakonski) | 67 | (oče ni vpisan) | Anna [~] | očetov priimek, materin priimek |
 | 01730 / b064 | 20. 4. 1839 | Anna | 24 | Marcus Brinc | Dorothea [~] | materin priimek |
-| 01730 / b068 | 19. 10. 1839 | Nicolaus | 65 | Nicolaus Milch | Margaretha Brodarec [~] | materin priimek |
-| 01730 / b070 | 28. 1. 1840 | Hellena | 7 | Johann Toš [~] | Hellena Strauss | očetov priimek |
 | 01730 / b073 | 26. 7. 1840 | Anna | 43 | Nicolaus Bula [~] | Katharina Milch | očetov priimek |
 | 01730 / b076 | 9. 11. 1840 | Josepha (nezakonska) | 64 | Christian [~] | Theresia Ziegler | očetov priimek |
 | 01730 / b076 | 27. 11. 1840 | Maria | 67 | Georg Pošek | Maria Šmajgl [~] | materin priimek |

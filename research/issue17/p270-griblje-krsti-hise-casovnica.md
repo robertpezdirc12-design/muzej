@@ -215,7 +215,7 @@ Skupaj 1586 vpisov; 81 različnih hišnih številk (1–88, ne vse so zasedene);
 | 5. 7. 1811 | Georgius | Joannes Wurich | Maria Klepec | 01729 / b105 |
 | 13. 3. 1820 | Georgius | Marcus Lukenič | Barbara Jarnevič | 01729 / b156 |
 | 19. 4. 1837 | Johann | Johann Tošer | Hellena Strauss | 01730 / b049 |
-| 28. 1. 1840 | Hellena | Johann Toš [~] | Hellena Strauss | 01730 / b070 |
+| 28. 1. 1840 | Hellena | Johann Tošer | Hellena Strauss | 01730 / b070 |
 | 15. 12. 1845 | Anton | Johann [~] | Helena [~] | 01730 / b117 |
 | 25. 11. 1848 | Nikolaus | Georg Jakoščič [~] | Anna [~] | 01731 / b007 |
 | 31. 7. 1862 | Jacobus | Andreas Totter | Margaretha Krucelj | 01731 / b108 |
@@ -1756,7 +1756,7 @@ Skupaj 1586 vpisov; 81 različnih hišnih številk (1–88, ne vse so zasedene);
 | 25. 11. 1824 | Georgius | Marcus Brinc | Dorothea Jurajevčič | 01729 / b183 |
 | 28. 9. 1837 | Michael | Nicolaus Milch | Margaretha Prodarič | 01730 / b052 |
 | 24. 11. 1838 | Nicolaus | Marcus Brinc | Dorothea Šimic | 01730 / b060 |
-| 19. 10. 1839 | Nicolaus | Nicolaus Milch | Margaretha Brodarec [~] | 01730 / b068 |
+| 19. 10. 1839 | Nicolaus | Nicolaus Milch | Margaretha Brodarec | 01730 / b068 |
 | 20. 12. 1841 | Mathias | Nicolaus Milch | Margaretha Brodarec | 01730 / b086 |
 | 2. 11. 1842 | Martin | Marcus Brinc | Dorothea Šimic | 01730 / b092 |
 | 20. 2. 1845 | Catharina | Nicolaus Milch | Margaretha Brodarec | 01730 / b109 |
