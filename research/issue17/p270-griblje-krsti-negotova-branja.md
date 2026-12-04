@@ -8,10 +8,10 @@ Pregled je izpeljan iz registra `p269-griblje-krsti-register.csv` (prepis p268, 
 |---|---:|---:|---:|---:|---:|---:|
 | 01729 | 516 | 115 | 26 | 43 | 86 | 8 |
 | 01730 | 352 | 82 | 33 | 43 | 74 | 4 |
-| 01731 | 425 | 297 | 121 | 138 | 221 | 3 |
+| 01731 | 425 | 289 | 117 | 136 | 215 | 3 |
 | 04104 | 293 | 78 | 34 | 28 | 36 | 0 |
 
-Kontrolni seznam (očetov ali materin priimek negotov/manjka): **394 vpisov**. Pri preverbi ima prednost očetov priimek, ker nosi družinsko pripadnost otroka v poznejših virih.
+Kontrolni seznam (očetov ali materin priimek negotov/manjka): **389 vpisov**. Pri preverbi ima prednost očetov priimek, ker nosi družinsko pripadnost otroka v poznejših virih.
 
 ## Kontrolni seznam
 
@@ -272,13 +272,8 @@ Kontrolni seznam (očetov ali materin priimek negotov/manjka): **394 vpisov**. P
 | 01731 / b078 | 19. 9. 1858 | Anna | 44 | [~] | Anna [~] | očetov priimek, materin priimek |
 | 01731 / b081 | 7. 3. 1859 | N. [~] | 37 | Michael [~] | Maria [~] | očetov priimek, materin priimek |
 | 01731 / b082 | 15. 4. 1859 | Georg | 5 | — | Katharina Strucel | očetov priimek |
-| 01731 / b083 | 21. 5. 1859 | Anna | 19 | Johann Križ [~] | Katharina Simić | očetov priimek |
-| 01731 / b084 | 28. 5. 1859 | N. | 70 | Mathias Štraus | Anna [~] | materin priimek |
-| 01731 / b084 | 22. 7. 1859 | Barbara | 38 | Mathias [~] | Barbara Brinc | očetov priimek |
-| 01731 / b086 | 14. 10. 1859 | Markus | 25 | Martin [~] | Barbara [~] | očetov priimek, materin priimek |
+| 01731 / b086 | 14. 10. 1859 | Markus | 25 | Markus Strauß | Barbara [~] | materin priimek |
 | 01731 / b088 | 6. 12. 1859 | Maria | 1 | Andreas [~] | Margaretha [~] | očetov priimek, materin priimek |
-| 01731 / b089 | 14. 3. 1860 | Maria | 10 | Markus [~] | Anna Skala | očetov priimek |
-| 01731 / b090 | 15. 4. 1860 | Georg | 71 | Johann Štraus | Anna [~] | materin priimek |
 | 01731 / b092 | 3. 8. 1860 | Nicolaus | 37 | Michael [~] | Maria Stabler | očetov priimek |
 | 01731 / b093 | 19. 8. 1860 | Catharina | 51 | Anton [~] | Maria Filak | očetov priimek |
 | 01731 / b094 | 25. 9. 1860 | Catharina | 19 | Johann [~] | Katharina [~] | očetov priimek, materin priimek |

@@ -1764,3 +1764,8 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 
 - Preverjene slike 1858–1859 (dela 19–20); popravki v p268 in izpeljanih datotekah. Slika b080 brez gribljskega vpisa (kot že zabeleženo).
 - Popravki: b075 mati Joannes-a (h. 42) Katharina Starasinić; starša/boter Matthias-a (h. 30) Mathias Stubler, boter Josip Strucel; b076 botra Catharina-e (h. 50) Ana Husič; starša/botra Michael-a (h. 21) Johann Pošek, Michael Husič in Katharina Malešič; b077 boter Joannes-a (h. 26) Mathias Stubler; b079 oče Nicolaus-a (h. 29) Mathias Mihelič; b082 botra Georg-a (h. 48) Mathias Strucel in Anna Hlebec (prej Michael/Anna); mati Georg-a (h. 5) Katharina Strucel, boter Mathias Žunič.
+
+## Nadaljevanje 304: Preverba negotovih branj 01731, slike b083–b090 (P656–P657)
+
+- Preverjene slike 1859–1860 (dela 21–22); popravki v p268 in izpeljanih datotekah.
+- Popravki: b083 botra Petra (h. 55) Mathias Strucel in Maria Stubler; oče Anna-e (h. 19) Johann Križe, botra Maria Muc; b084 mati N. (h. 70) Anna Pausic; oče Barbara-e (h. 38) Mathias Malešič (boter Georg Simić namesto Tomić); b086 botra Catharina-e (h. 58) Maria Muc; botra Catharina-e (h. 34) Katharina Želko (prej Urša); oče Markus-a (h. 25) Markus Strauß (prej Martin); b089 starša/boter Maria-e (h. 10) Markus Kure in Georg Tasić; b090 mati/botra Georg-a (h. 71) Anna Stubler, Mathias Stancel in Maria Husič.

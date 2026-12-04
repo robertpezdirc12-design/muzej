@@ -327,7 +327,7 @@ Skupaj 1586 vpisov; 81 različnih hišnih številk (1–88, ne vse so zasedene);
 | 2. 6. 1851 | Maria | Georg Jakoščič | Katharina [~] | 01731 / b029 |
 | 22. 11. 1852 | Katharina | Markus [~] | Anna Bala | 01731 / b037 |
 | 18. 8. 1856 | Maria | Johann Dragoš | Anna Dragoš | 01731 / b060 |
-| 14. 3. 1860 | Maria | Markus [~] | Anna Skala | 01731 / b089 |
+| 14. 3. 1860 | Maria | Markus Kure | Anna Skala | 01731 / b089 |
 | 16. 11. 1864 | Markus | Markus [~] | Anna Skala | 01731 / b125 |
 | 24. 9. 1867 | Ana | Marko Kure [~] | Ana Skala | 01731 / b151 |
 | 22. 12. 1871 | Barbara | Marius Kure [~] | Anna Skala | 04104 / b013 |
@@ -578,7 +578,7 @@ Skupaj 1586 vpisov; 81 različnih hišnih številk (1–88, ne vse so zasedene);
 | 9. 5. 1854 | Jakob | Mathias Tomašič | Maria Novak | 01731 / b047 |
 | 19. 2. 1858 | Anna | — | Maria Simić | 01731 / b073 |
 | 19. 2. 1858 | Maria | — | Maria Simić | 01731 / b073 |
-| 21. 5. 1859 | Anna | Johann Križ [~] | Katharina Simić | 01731 / b083 |
+| 21. 5. 1859 | Anna | Johann Križe | Katharina Simić | 01731 / b083 |
 | 25. 9. 1860 | Catharina | Johann [~] | Katharina [~] | 01731 / b094 |
 | 29. 7. 1863 | Anna | Johann [~] | Katarina [~] | 01731 / b114 |
 | 10. 11. 1865 | Nicolaus | Joanes [~] | Katarina [~] | 01731 / b133 |
@@ -795,7 +795,7 @@ Skupaj 1586 vpisov; 81 različnih hišnih številk (1–88, ne vse so zasedene);
 | 4. 1. 1845 | Michael | Michael Jurajčič | Maria Jaklevič | 01730 / b108 |
 | 16. 9. 1852 | Maria | Michael [~] | Maria [~] | 01731 / b036 |
 | 3. 3. 1858 | Catharina | Michael Jurjefčič | Maria Jaklovčič | 01731 / b073 |
-| 14. 10. 1859 | Markus | Martin [~] | Barbara [~] | 01731 / b086 |
+| 14. 10. 1859 | Markus | Markus Strauß | Barbara [~] | 01731 / b086 |
 | 17. 2. 1874 | Anna | Mathias Brinc | Maria Muvrin | 04104 / b038 |
 | 18./19. 9. 1876 | Mathias | Mathias Brinc | Maria Mavrin | 04104 / b074 |
 | 1. 6. 1879 | Maria | Mathias Brinc | Maria, roj. Mavrin | 04104 / b110 |
@@ -1167,7 +1167,7 @@ Skupaj 1586 vpisov; 81 različnih hišnih številk (1–88, ne vse so zasedene);
 | 9. 10. 1821 | Catharina | Georgius Šimec | Margaretha Marenčič | 01729 / b166 |
 | 15. 12. 1823 | Georgius | Georgius Šimec | Maria Marenčič | 01729 / b177 |
 | 24. 2. 1856 | Anna | Markus [~] | Anna [~] | 01731 / b057 |
-| 22. 7. 1859 | Barbara | Mathias [~] | Barbara Brinc | 01731 / b084 |
+| 22. 7. 1859 | Barbara | Mathias Malešič | Barbara Brinc | 01731 / b084 |
 | 30. 12. 1869 | Maria | Jure Šimić | Anna Križan | 01731 / b175 |
 | 2. 5. 1872 | Anna († 16. 3. 1935) | Georg Šimić [~] | Anna Križan | 04104 / b017 |
 | 22./23. 7. 1875 | Margaretha | Georg Šimec | Anna Križan | 04104 / b054 |
@@ -1864,7 +1864,7 @@ Skupaj 1586 vpisov; 81 različnih hišnih številk (1–88, ne vse so zasedene);
 |---|---|---|---|---|
 | 3. 7. 1822 | Hellena | Franz Pichler [~] | Hellena Jankiel | 01729 / b170 |
 | 18. 3. 1835 | Marcus | Marcus Strauss | Maria Malešič | 01730 / b035 |
-| 28. 5. 1859 | N. | Mathias Štraus | Anna [~] | 01731 / b084 |
+| 28. 5. 1859 | N. | Mathias Štraus | Anna Pausic | 01731 / b084 |
 | 16./17. 5. 1867 | Maria (nezakonska [~]) | — | Maria Rom [~] | 01731 / b148 |
 | 17. 12. 1867 | Maria | Mathias Pezdirec | Dora Jakoščič | 01731 / b153 |
 | 2. 10. 1869 | Katharina | Mathe Pezdirec | Dora Jakoščič | 01731 / b174 |
@@ -1884,7 +1884,7 @@ Skupaj 1586 vpisov; 81 različnih hišnih številk (1–88, ne vse so zasedene);
 | 15. 12. 1832 | Peter | Nicolaus Strauss | Anna Brinc | 01730 / b024 |
 | 17. 4. 1839 | Anna | Nicolaus Strauss | Anna Brinc | 01730 / b063 |
 | 15. 8. 1857 | Catharina | Johann Štaus | Anna Stubler | 01731 / b068 |
-| 15. 4. 1860 | Georg | Johann Štraus | Anna [~] | 01731 / b090 |
+| 15. 4. 1860 | Georg | Johann Štraus | Anna Stubler | 01731 / b090 |
 | 10. 4. 1863 | Anna | Johann Štraus | Anna Stubler | 01731 / b112 |
 | 5. 8. 1870 | Anna († 3. 4. 1912) | Janez Križan | Anna Stubler | 01731 / b181 |
 | 3./4. 8. 1885 | Marko | Markus Križan | Maria Straus | 04104 / b193 |
