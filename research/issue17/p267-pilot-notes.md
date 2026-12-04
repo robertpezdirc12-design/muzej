@@ -1825,3 +1825,9 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 
 - Preverjene slike 1869–1870 (dela 43–44); popravki v p268 in izpeljanih datotekah. Sliki b170 in b172 brez gribljskih vpisov.
 - Popravki: b171 materi Georgius-a (h. 51) in Ana-e (h. 28) potrjeni Maria Filak in Anna Kukar; b173 mati/botra Dora-e (h. 34) Anna Dehlič (ne Pehlič) in potrjena Ana Štrans; mati/boter Maria-e (h. 20) Katarina Dehlič (ne Pehlič) in potrjen Mathe Millik; b177 boter Margareth-e (h. 15) Ive Kralj (ne Jure Kralj); mati Maria-e (h. 24) potrjena Anna Štrans.
+
+## Nadaljevanje 316: Preverba negotovih branj 01731, slike b179–b186 — KNJIGA 01731 V CELOTI PREVERJENA (P680–P681)
+
+- Preverjene zadnje slike 1870 (dela 45–46); popravki v p268 in izpeljanih datotekah. Slika b179 brez gribljskega vpisa, b184 brez gribljskega vpisa, b185 z zaključkom knjige, b186 zadnja platnica.
+- Popravki: b181 oče Mathias-a (h. 62) potrjen Anton Kure; b185 botra Petra (h. 29) Ana Jurajefčič.
+- S tem so preverjene vse slike knjige 01731 (b003–b186). Odprti ostajata le posamezni negotovi branji, označeni v kontrolnem seznamu (npr. priimek očeta na b160, h. 33).

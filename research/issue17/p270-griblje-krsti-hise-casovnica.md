@@ -1698,7 +1698,7 @@ Skupaj 1586 vpisov; 81 različnih hišnih številk (1–88, ne vse so zasedene);
 | 15. 12. 1847 | Katharina | Johann Krischan | Anna Filak | 01730 / b141 |
 | 10. 1. 1869 | Anna (dvojčica) | Anton Kure | Anna Križan | 01731 / b166 |
 | 10. 1. 1869 | Maria (dvojčica, † 13. 9. 1938) | Anton Kure | Anna Križan | 01731 / b166 |
-| 11. 8. 1870 | Mathias | Anton Kure [~] | Anna Križan | 01731 / b181 |
+| 11. 8. 1870 | Mathias | Anton Kure | Anna Križan | 01731 / b181 |
 | 21. 12. 1873 | Barbara | Anton Kure | Barbara Križan | 04104 / b036 |
 | 16. 9. 1876 | Nicolaus | Anton Kure | Barbara Križan | 04104 / b073 |
 | 1. 9. 1879 | Catharina | Anton Kure | Barbara, roj. Križan | 04104 / b115 |
