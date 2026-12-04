@@ -99,7 +99,7 @@ Skupaj 1586 vpisov; 81 različnih hišnih številk (1–88, ne vse so zasedene);
 | 2. 3. 1847 | Maria (nezakonska) | — (nezakonski) | Antonia Novak | 01730 / b132 |
 | 24. 5. 1849 | Barbara | Markus Mihalič | Anna [~] | 01731 / b011 |
 | 9. 7. 1850 | Peter | Anton Jakoščič | Maria Šulbe | 01731 / b023 |
-| 29. 6. 1853 | Peter | Martin [~] | Maria Filak | 01731 / b041 |
+| 29. 6. 1853 | Peter | Martin Strauß | Maria Filak | 01731 / b041 |
 | 25. 7. 1853 | Maria | Nikolaus Ludwig | Katharina Šulbe | 01731 / b041 |
 | 23. 8. 1854 | Nikolaus | Nikolaus [~] | Katharina [~] | 01731 / b048 |
 | 9. 7. 1858 | N. N. | Johann Krizan | Anna Filak | 01731 / b076 |
@@ -945,7 +945,7 @@ Skupaj 1586 vpisov; 81 različnih hišnih številk (1–88, ne vse so zasedene);
 | 12. 12. 1838 | Georg | Mathias Kubleš | Anna Malešič | 01730 / b061 |
 | 14. 11. 1841 | Maria | Mathias Kubleš | Anna Malešič | 01730 / b085 |
 | 28. 4. 1850 | Markus | **Markus Pedirz** | Anna [~] | 01731 / b019 |
-| 19. 2. 1853 | Mathias | **Markus Pedirz** | Anna [~] | 01731 / b038 |
+| 19. 2. 1853 | Mathias | **Markus Pedirz** | Anna Šunič | 01731 / b038 |
 | 24. 5. 1858 | Matthias | Mathias Stubler | Maria Gabrijan | 01731 / b075 |
 | 7./9. 1. 1875 | Nicolaus (Mirko) | — (oče ni vpisan) | Theresia Perkovac | 04104 / b047 |
 
@@ -1999,4 +1999,4 @@ Skupaj 1586 vpisov; 81 različnih hišnih številk (1–88, ne vse so zasedene);
 | 10. 11. 1813 | Catharina | Nicolaus Požek | Catharina Šimec | 01729 / b120 |
 | 31. 8. 1845 | Anna | [~] | Anna [~] | 01730 / b113 |
 | 16. 8. 1847 | Johann | Georg [~] | Anna [~] | 01730 / b137 |
-| 12. 8. 1853 | Barbara (dvojčica) | Mathias Novak | Katharina [~] | 01731 / b041 |
+| 12. 8. 1853 | Barbara (dvojčica) | Mathias Novak | Katharina Šugelj | 01731 / b041 |
