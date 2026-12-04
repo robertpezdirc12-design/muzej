@@ -380,7 +380,7 @@ Skupaj 1586 vpisov; 81 različnih hišnih številk (1–88, ne vse so zasedene);
 | 3. 8. 1804 | Mathias | Michael Požek | Maria Pefsdiertz | 01729 / b056 |
 | 13. 8. 1841 | Michael | Marcus Dragoš | Katharina Dragoš | 01730 / b082 |
 | 5. 9. 1848 | Katharina | Georg [~] | Helena [~] | 01731 / b006 |
-| 17. 12. 1850 | Joseph | Georg [~] | Helena [~] | 01731 / b026 |
+| 17. 12. 1850 | Joseph | Georg Skala | Helena [~] | 01731 / b026 |
 | 8. 8. 1853 | Johann | Joseph [~] | Maria Jakoščič | 01731 / b041 |
 | 14. 3. 1855 | Maria | Georg Bala | Katharina Gregorič | 01731 / b052 |
 | 5. 4. 1858 | Anna | Mathias [~] | Helena Tome | 01731 / b074 |
@@ -965,7 +965,7 @@ Skupaj 1586 vpisov; 81 različnih hišnih številk (1–88, ne vse so zasedene);
 | 27./28. 2. 1830 | Mathias | Nicolaus Pošek | Catharina Hotujc | 01730 / b012 |
 | 7. 1. 1831 | Maria | Peter Krišan | Anna Adlešič | 01730 / b016 |
 | 19. 10. 1847 | Johann | Joseph [~] | Anna [~] | 01730 / b138 |
-| 1. 10. 1850 | Maria | Anton [~] | Maria Filak | 01731 / b025 |
+| 1. 10. 1850 | Maria | Anton Weiß | Maria Filak | 01731 / b025 |
 | 25. 1. 1853 | Katharina | Anton Weiß | Maria Filak | 01731 / b038 |
 | 13. 9. 1854 | Maria | Mathias [~] | Maria Jakoščič | 01731 / b049 |
 | 8. 12. 1855 | Johann | Peter [~] | Maria [~] | 01731 / b057 |

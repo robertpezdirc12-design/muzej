@@ -2036,3 +2036,8 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 - b018: starša Maria-e (h. 24) **Johann Michalič × Anna Rambich** (isti par in boter Georg Jakoščič kot 1853 pri h. 24); oče Josepha (h. 4) tudi pri 4× neenoličen.
 - b019: starša Georga (h. 2) **Johann Klebec × Anna Pedirz** (vir »Klebetz/Pedirz«); mati Georga (h. 16) **Margaretha Šulbe** (vir »Schulbe«); mati Markusa (h. 30) neenolična.
 - b020: oče Petra (h. 20) **Georg Husič**; mati Jakoba (h. 20) ter starša Johanna (h. 41) in Katharina-e (h. 34) neenolični.
+
+## Nadaljevanje 356: Ponovna preverba 01731 b023–b026 (P758–P759)
+
+- b025: oče Maria-e (h. 31) **Anton Weiß** (isti par Anton Weiß × Maria Filak tudi 1853 pri h. 31).
+- b026: oče Josepha (h. 12) **Georg Skala** (vir »Skala«); mati Helena ostaja [~]. Oče Jakoba (h. 24), mati Maria-e (h. 18), mati Katharina-e (h. 20) in oče Maria-e h. 39 (b024) tudi v tesnih izrezih neenolični; botri b023–b026 večinoma neenolični.

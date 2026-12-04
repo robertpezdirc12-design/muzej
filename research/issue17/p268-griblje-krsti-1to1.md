@@ -664,7 +664,7 @@ Slika b001 je platnica, b002 naslovni list (»Podzemelj R 1848–1870«). Nova k
 | b024 | 2. 8. 1850 | Anna | Griblje 36 | Johann Šimic | Maria Jakoščič | Johann [~], Maria [~] |
 | b024 | 12. 8. 1850 | Anna | Griblje 18 | Nikolaus Milch | Katharina Tonc | Johann [~], Katharina Milch |
 | b024 | 24. 8. 1850 | Maria | Griblje 39 | Joseph [~] | Maria Krischan | Jakob [~], Maria Anna [~] |
-| b025 | 1. 10. 1850 | Maria | Griblje 31 | Anton [~] | Maria Filak | Markus [~], Eva [~] |
+| b025 | 1. 10. 1850 | Maria | Griblje 31 | Anton Weiß | Maria Filak | Markus [~], Eva [~] |
 | b025 | 16. 10. 1850 | Maria | Griblje 32 | **Johann Pedirz** | Anna Pošek | Mathias [~], Maria [~] |
 | b025 | 26. 10. 1850 | Nikolaus | Griblje 50 | **Johann Pedirz** | Maria Leisig | Anton Klobučar, **Katharina Pedirz** |
 | b025 | 3. 11. 1850 | Markus | Griblje 83 | Martin Michalič | Katharina Michalič | Joseph Plat, Maria Michalič |
@@ -673,7 +673,7 @@ Slika b001 je platnica, b002 naslovni list (»Podzemelj R 1848–1870«). Nova k
 | b026 | 29. 11. 1850 | Barbara | Griblje 14 | Johann Tomašič | Margaretha Gregorič | Georg Jakoščič, Katharina [~] |
 | b026 | 6. 12. 1850 | Maria | Griblje 2 | Anton Jakoščič | Katharina Pedirz | Anton [~], Margaretha [~] |
 | b026 | 17. 12. 1850 | Katharina | Griblje 20 | Mathias Filak | Katharina [~] | Nikolaus [~], Eva [~] |
-| b026 | 17. 12. 1850 | Joseph | Griblje 12 | Georg [~] | Helena [~] | Anton Plat, [~] |
+| b026 | 17. 12. 1850 | Joseph | Griblje 12 | Georg Skala | Helena [~] | Anton Plat, [~] |
 | b026 | 24. 12. 1850 | Dorothea | Griblje 72 | Markus Dragoš | Katharina Dragoš | Michael Jakoščič, Maria Jakoščič |
 
 **Opažanja dela 6 (01731):** 18 vpisov; v tej knjigi skupaj 100, v obeh knjigah 452.
