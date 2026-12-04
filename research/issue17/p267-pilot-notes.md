@@ -3072,3 +3072,8 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 - V `p271` dodan del 10 knjige 04106: slike b029–b031 (avgust 1861 – april 1862), 8 gribljskih vpisov; skupaj zdaj 1011 vpisov.
 - Neštet: Andreas Pezdirc (Podzemelj, jan. 1862) — le opomba.
 - Naslednji korak: 04106 b032 naprej.
+
+### §526 (P972): Mrliški prepis 04106 b032–b034
+
+- V `p271` dodan del 11 knjige 04106: slike b032–b034 (maj – november 1862), 4 gribljski vpisi; skupaj zdaj 1015 vpisov.
+- Naslednji korak: 04106 b035 naprej.

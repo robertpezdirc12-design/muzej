@@ -1648,3 +1648,14 @@ Nov tiskan obrazec »Sterb-Buch«: datum smrti/pokopa, kraj, hišna št., ime in
 | b031 | 24. 4. 1862 | Anna Klobučar [~] | 47 | ž | 1½ | Wassersucht [~] |
 
 **Opažanja dela 10 (04106):** 8 gribljskih vpisov. Neštet sorodni vpis: Andreas Pezdirc (6. 1. 1862, h. 10, 36 let, Lungenentzündung) — kraj vpisan »Podzemelj«, ob imenu »in Griblje« [~]; ker kraj bivanja ni Griblje, ni štet med gribljske, zabeležen le tu, brez sklepa.
+
+## Knjiga 04106, del 11: slike b032–b034 (maj 1862 – november 1862)
+
+| Slika | Datum smrti | Pokojni/-a | Hiša | Spol | Starost | Vzrok / opomba |
+|---|---|---|---|---|---|---|
+| b034 | 4. 9. 1862 | Maria [priimek ~] | 1 | ž | 4 | Durchfall |
+| b034 | 17. 9. 1862 | Thomas [priimek ~] | 63 | m | 28 | Typhus |
+| b034 | 6. 10. 1862 | N. [priimek ~] (v sili krščen otrok brez imena) | 64 | [~] | — | v viru »nothgetauftes Kind« [~] |
+| b034 | 13. 10. 1862 | Johann Štrucelj [~] | 5 | m | 66 | Abzehrung |
+
+**Opažanja dela 11 (04106):** 4 gribljski vpisi; sliki b032 in b033 (ista stran, delno prekrita z vložkom iz 1860) brez gribljskih vpisov.
