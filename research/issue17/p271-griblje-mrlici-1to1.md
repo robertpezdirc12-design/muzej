@@ -606,3 +606,26 @@ V tem delu knjige so vzroki smrti deloma vpisani nemško (v kurzivi); prepisani 
 | b010 | 18. 2. 1831 | Michael Krishan | 66 | m | 61 | Altersschwäche [~] |
 
 **Opažanja dela 3 (01735):** 9 gribljskih vpisov.
+
+## Knjiga 01735, del 4: slike b011–b013 (marec 1831 – avgust 1831)
+
+| Slika | Datum | Pokojni/-a | Hiša | Spol | Starost | Vzrok / opomba |
+|---|---|---|---|---|---|---|
+| b011 | 18. 3. 1831 | Marco Krishan | 66 | m | 6 | Fraisen [~] |
+| b011 | 30. 3. 1831 | Anna Klobushar | 46 | ž | 25 | Nervenfieber [~] |
+| b011 | 30. 3. 1831 | Mathias Krishan | 66 | m | 2 | Fraisen [~] |
+| b011 | 8. 4. 1831 | Nicolaus Krishan | 66 | m | 4 | Fraisen [~] |
+| b011 | 10. 4. 1831 | Magdalena Veseligh [~] | 18 | ž | 96 | Altersschwäche [~] |
+| b011 | 20. 5. 1831 | Cath. Brinz | 24 | ž | 10 dni | Fraisen [~] |
+| b011 | 29. 5. 1831 | Johann Pesdirz | 42 | m | 3 | Fraisen [~]; v viru »Johann Pesdirz« |
+| b011 | 3. 6. 1831 | Marco Pesdirz | 20 | m | 1 | Abzehrung [~]; v viru »Marco Pesdirz« |
+| b012 | 20. 7. 1831 | Georg Pesdirz | 50 | m | 1½ | Fraisen [~]; v viru »Georg Pesdirz« |
+| b012 | 14. 8. 1831 | Johann Pesdirz | 51 | m | 79 | Entkräftung [~]; v viru »Johann Pesdirz« |
+| b012 | 17. 8. 1831 | Maria Krishan | 31 | ž | 2 mes. | Ruhr [~] |
+| b012 | 21. 8. 1831 | Valentin Kramer | 59 | m | 49 | Nervenfieber [~] |
+| b013 | 21. 8. 1831 | Susana Kramer | 59 | ž | 45 | Auszehrung [~] |
+| b013 | 25. 8. 1831 | Anna Shimez | 39 | ž | 54 | Auszehrung [~] |
+| b013 | 29. 8. 1831 | Georg Lukinizh | 7 | m | 10 | Wassersucht [~] |
+| b013 | 31. 8. 1831 | Nicol. Peddirz | 11 | m | 22 | vzrok (nem.) [~]; v viru »Nicol. Peddirz« |
+
+**Opažanja dela 4 (01735):** 16 gribljskih vpisov; med njimi pet Pezdirc/Peddirz (h. 42, 20, 50, 51, 11) — prepisano dobesedno, brez sklepov o sorodstvu.

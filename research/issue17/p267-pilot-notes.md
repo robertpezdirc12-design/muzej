@@ -2752,3 +2752,9 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 - V `p271` dodan del 3 knjige 01735: slike b008–b010 (maj 1830 – februar 1831), 9 gribljskih vpisov; skupaj zdaj 365 vpisov.
 - Anna Pesdirz (14. 12. 1830, h. 20, 24, Brand).
 - Naslednji korak: 01735 b011 naprej.
+
+### §471 (P917): Mrliški prepis 01735 b011–b013
+
+- V `p271` dodan del 4 knjige 01735: slike b011–b013 (marec – avgust 1831), 16 gribljskih vpisov; skupaj zdaj 381 vpisov.
+- Pezdirc/Peddirz: Johann (h. 42), Marco (h. 20), Georg (h. 50), Johann (h. 51, 79), Nicol. Peddirz (h. 11).
+- Naslednji korak: 01735 b014 naprej.
