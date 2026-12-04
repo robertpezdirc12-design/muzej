@@ -8,10 +8,10 @@ Pregled je izpeljan iz registra `p269-griblje-krsti-register.csv` (prepis p268, 
 |---|---:|---:|---:|---:|---:|---:|
 | 01729 | 516 | 115 | 26 | 43 | 86 | 8 |
 | 01730 | 352 | 82 | 33 | 43 | 74 | 4 |
-| 01731 | 425 | 331 | 180 | 197 | 252 | 3 |
+| 01731 | 425 | 328 | 175 | 194 | 248 | 3 |
 | 04104 | 293 | 78 | 34 | 28 | 36 | 0 |
 
-Kontrolni seznam (očetov ali materin priimek negotov/manjka): **463 vpisov**. Pri preverbi ima prednost očetov priimek, ker nosi družinsko pripadnost otroka v poznejših virih.
+Kontrolni seznam (očetov ali materin priimek negotov/manjka): **460 vpisov**. Pri preverbi ima prednost očetov priimek, ker nosi družinsko pripadnost otroka v poznejših virih.
 
 ## Kontrolni seznam
 
@@ -168,14 +168,11 @@ Kontrolni seznam (očetov ali materin priimek negotov/manjka): **463 vpisov**. P
 | 01731 / b009 | 14. 4. 1849 | Markus in Georg (dvojčka) | 74 | Martin [~] | [~] Ludwig [~] | očetov priimek, materin priimek |
 | 01731 / b009 | 18. 4. 1849 | Anna | 43 | Markus [~] | Barbara [~] | očetov priimek, materin priimek |
 | 01731 / b010 | 16. 5. 1849 | Katharina | 11 | Mathias [~] | Katharina [~] | očetov priimek, materin priimek |
-| 01731 / b011 | 24. 5. 1849 | Barbara | 3 | Markus [~] | Anna [~] | očetov priimek, materin priimek |
-| 01731 / b011 | 24. 5. 1849 | Margaretha | 28 | Mathias [~] | Margaretha [~] | očetov priimek, materin priimek |
-| 01731 / b011 | 30. 5. 1849 | Markus in Anna (dvojčka) | 28 | Georg [~] | Maria [~] | očetov priimek, materin priimek |
-| 01731 / b011 | 18. 6. 1849 | Anna | 21 | Johann [~] | Anna Paul | očetov priimek |
-| 01731 / b012 | 11. 7. 1849 | Georg | 68 | Markus [~] | Maria [~] | očetov priimek, materin priimek |
+| 01731 / b011 | 24. 5. 1849 | Barbara | 3 | Markus Mihalič | Anna [~] | materin priimek |
+| 01731 / b011 | 24. 5. 1849 | Margaretha | 28 | Mathias Tonc | Margaretha [~] | materin priimek |
+| 01731 / b012 | 11. 7. 1849 | Georg | 68 | Markus Urik | Maria [~] | materin priimek |
 | 01731 / b012 | 29. 7. 1849 | Maria | 60 | [~] | Maria [~] | očetov priimek, materin priimek |
-| 01731 / b013 | 29. 8. 1849 | Barbara | 65 | Nikolaus Milch | Margaretha [~] | materin priimek |
-| 01731 / b013 | 1. 9. 1849 | Peter (nezakonski) | 6 | — (nezakonski) | Katharina [~] | očetov priimek, materin priimek |
+| 01731 / b013 | 1. 9. 1849 | Peter (nezakonski) | 6 | — (nezakonski) | Katharina Libong | očetov priimek |
 | 01731 / b013 | 4. 9. 1849 | Mathias | 15 | Georg [~] | Anna Milch | očetov priimek |
 | 01731 / b014 | 11. 9. 1849 | Michael | 24 | [~] | Anna Leljak | očetov priimek |
 | 01731 / b014 | 25. 9. 1849 | Mathias | 23 | Martin [~] | Katharina [~] | očetov priimek, materin priimek |

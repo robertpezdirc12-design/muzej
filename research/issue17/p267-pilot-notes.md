@@ -1718,3 +1718,8 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 
 - Preverjene slike 1848–1849 (del 2); popravki v p268 in izpeljanih datotekah.
 - Popravki: b007 mati Johanna (h. 17) Anna **Štegina** (enako popravljena tudi mati Maria-e pri b079 v knjigi 01730, prej »Štefan«); Katharina Pošek; Georg Jakoščič potrjen, mati Anna Husič; b008 starša Katharina-e (h. 1) Georg **Šunič** in Katharina Pošek; oče Gregor-ja (h. 51) Anton Tonc, botra Maria Krischan; mati Ana-e (h. 37) Katharina Krischan; b009 Katharina Padirz potrjena; b010 botra Eva Milch.
+
+## Nadaljevanje 295: Preverba negotovih branj 01731, slike b011–b014 (P639)
+
+- Preverjene slike 1849 (del 3); popravki v p268 in izpeljanih datotekah.
+- Popravki: b011 Markus Mihalič; Mathias Tonc; starša dvojčkov (h. 28) Georg Pošek in Maria Šunič; Johann Krischan, botra Maria Klobučar; b012 oče Georg-a (h. 68) Markus Urik, botra Barbara Pošek; botra Antona (h. 49) Maria Šulbe; Joseph Pedirz potrjen; b013 mati Barbara-e (h. 65) Margaretha Prodarič, Eva Pedirz potrjena; mati Peter-a nezak. Katharina Libong; botra Michaela (h. 48) Maria Pedirz.

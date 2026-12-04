@@ -97,7 +97,7 @@ Skupaj 1586 vpisov; 81 različnih hišnih številk (1–88, ne vse so zasedene);
 | 2. 9. 1844 | Marcus | Marcus Dragoš | Catharina Dragoš | 01730 / b106 |
 | 24. 1. 1846 | Maria | Georg [~] | Maria [~] | 01730 / b119 |
 | 2. 3. 1847 | Maria (nezakonska) | — (nezakonski) | Antonia Novak | 01730 / b132 |
-| 24. 5. 1849 | Barbara | Markus [~] | Anna [~] | 01731 / b011 |
+| 24. 5. 1849 | Barbara | Markus Mihalič | Anna [~] | 01731 / b011 |
 | 9. 7. 1850 | Peter | Anton Jakoščič | Maria [~] | 01731 / b023 |
 | 29. 6. 1853 | Peter | Martin [~] | Maria Filak | 01731 / b041 |
 | 25. 7. 1853 | Maria | Nikolaus [~] | Katharina [~] | 01731 / b041 |
@@ -187,7 +187,7 @@ Skupaj 1586 vpisov; 81 različnih hišnih številk (1–88, ne vse so zasedene);
 | 9. 4. 1848 | Markus | Georg [~] | Anna Tonc | 01731 / b004 |
 | 5. 2. 1849 | Mathias (nezakonski) | — (nezakonski) | Maria [~] | 01731 / b008 |
 | 7. 5. 1849 | Johann | Johann Jakoščič | Anna Dragoš | 01731 / b010 |
-| 1. 9. 1849 | Peter (nezakonski) | — (nezakonski) | Katharina [~] | 01731 / b013 |
+| 1. 9. 1849 | Peter (nezakonski) | — (nezakonski) | Katharina Libong | 01731 / b013 |
 | 10. 9. 1851 | Johann | Johann [~] | Maria [~] | 01731 / b031 |
 | 11. 10. 1851 | Maria | Johann Jakoščič | Anna Dragoš | 01731 / b031 |
 | 20. 3. 1853 | Johann (nezakonski) | — (nezakonski) | Katharina [~] | 01731 / b039 |
@@ -646,7 +646,7 @@ Skupaj 1586 vpisov; 81 različnih hišnih številk (1–88, ne vse so zasedene);
 | 31. 10. 1843 | Anna | Johann Pošek | Anna Šunič | 01730 / b099 |
 | 9. 5. 1848 | Johann | Mathias [~] | Maria Jakoščič | 01731 / b004 |
 | 28. 5. 1848 | Maria | Johann Pošek | Barbara Dragoš | 01731 / b005 |
-| 18. 6. 1849 | Anna | Johann [~] | Anna Paul | 01731 / b011 |
+| 18. 6. 1849 | Anna | Johann Krischan | Anna Paul | 01731 / b011 |
 | 14. 1. 1850 | Johann | Johann [~] | Barbara Dragoš | 01731 / b017 |
 | 21. 6. 1851 | Margaretha | Mathias [~] | Maria [~] | 01731 / b030 |
 | 6. 6. 1852 | Peter | Johann [~] | Barbara [~] | 01731 / b035 |
@@ -875,8 +875,8 @@ Skupaj 1586 vpisov; 81 različnih hišnih številk (1–88, ne vse so zasedene);
 | 31. 10. 1845 | Nikolaus | Georg Brinc | Anna Filak | 01730 / b115 |
 | 6. 10. 1846 | Maria | Michael [~] | Maria [~] | 01730 / b126 |
 | 8. 12. 1846 | Maria | Mathias [~] | Margaretha [~] | 01730 / b129 |
-| 24. 5. 1849 | Margaretha | Mathias [~] | Margaretha [~] | 01731 / b011 |
-| 30. 5. 1849 | Markus in Anna (dvojčka) | Georg [~] | Maria [~] | 01731 / b011 |
+| 24. 5. 1849 | Margaretha | Mathias Tonc | Margaretha [~] | 01731 / b011 |
+| 30. 5. 1849 | Markus in Anna (dvojčka) | Georg Pošek | Maria Šunič | 01731 / b011 |
 | 3. 3. 1851 | Katharina | Georg [~] | Maria [~] | 01731 / b028 |
 | 1. 8. 1852 | Anna | Georg [~] | Maria [~] | 01731 / b035 |
 | 3. 3. 1854 | Markus | Georg [~] | Maria [~] | 01731 / b045 |
@@ -1760,7 +1760,7 @@ Skupaj 1586 vpisov; 81 različnih hišnih številk (1–88, ne vse so zasedene);
 | 20. 12. 1841 | Mathias | Nicolaus Milch | Margaretha Brodarec | 01730 / b086 |
 | 2. 11. 1842 | Martin | Marcus Brinc | Dorothea Šimic | 01730 / b092 |
 | 20. 2. 1845 | Catharina | Nicolaus Milch | Margaretha Brodarec | 01730 / b109 |
-| 29. 8. 1849 | Barbara | Nikolaus Milch | Margaretha [~] | 01731 / b013 |
+| 29. 8. 1849 | Barbara | Nikolaus Milch | Margaretha Prodarič | 01731 / b013 |
 | 9. 10. 1859 | Nicolaus | Johann Krizan | Maria Simić | 01731 / b086 |
 | 17. 8. 1868 | Maria | Mathias Milih [~] | Margaretha Klobučar | 01731 / b162 |
 | 21. 12. 1869 | otrok, krščen v sili (Nothgetauft) | Martin Millik | Marjeta Klobučar | 01731 / b175 |
@@ -1832,7 +1832,7 @@ Skupaj 1586 vpisov; 81 različnih hišnih številk (1–88, ne vse so zasedene);
 | 28. 5. 1842 | Johann | Marcus Vuk | Maria Starošinič | 01730 / b089 |
 | 3. 3. 1846 | Anna | Marcus Vuk | Maria Starošinič | 01730 / b121 |
 | 21. 6. 1847 | Anna | Nicolaus Milch | Margaretha [~] | 01730 / b135 |
-| 11. 7. 1849 | Georg | Markus [~] | Maria [~] | 01731 / b012 |
+| 11. 7. 1849 | Georg | Markus Urik | Maria [~] | 01731 / b012 |
 | 5. 1. 1853 | Markus | Markus [~] | Maria [~] | 01731 / b037 |
 | 20. 2. 1864 | Katharina | Johann [~] | Maria Peček | 01731 / b119 |
 | 27. 4. 1866 | Maria | Ivan [~] | Maria Peček | 01731 / b138 |
