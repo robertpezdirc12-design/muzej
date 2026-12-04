@@ -2792,3 +2792,9 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 - V `p271` dodan del 10 knjige 01735: slike b029–b031 (januar – avgust 1834), 13 gribljskih vpisov; skupaj zdaj 439 vpisov.
 - Maria Pesdirz (9. 6. 1834, h. 53) in Marius Pesdirz (20. 8. 1834, h. 40); izpuščeni trije negribljski Pesdirz.
 - Naslednji korak: 01735 b032 naprej.
+
+### §478 (P924): Mrliški prepis 01735 b032–b034
+
+- V `p271` dodan del 11 knjige 01735: slike b032–b034 (avgust 1834 – februar 1835), 9 gribljskih vpisov; skupaj zdaj 448 vpisov.
+- Dorothea Peddirz (30. 8. 1834, h. 40, 64).
+- Naslednji korak: 01735 b035 naprej.

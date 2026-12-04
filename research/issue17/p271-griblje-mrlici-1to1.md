@@ -729,3 +729,19 @@ V tem delu knjige so vzroki smrti deloma vpisani nemško (v kurzivi); prepisani 
 | b031 | 20. 8. 1834 | Marius Pesdirz | 40 | m | 3 | Bräune [~]; v viru »Marius Pesdirz« |
 
 **Opažanja dela 10 (01735):** 13 gribljskih vpisov. Izpuščena (nista Griblje): Peter Pesdirz (Kaplišče, 10. 1. 1834, h. 4, 59), Marcus Pesdirz (Krasinec, 19. 2. 1834, h. 5, 29) in Anna Pesdirz (Krasinec, 7. 4. 1834, h. 2, 68) — zabeleženi le tu, brez sklepov.
+
+## Knjiga 01735, del 11: slike b032–b034 (avgust 1834 – februar 1835)
+
+| Slika | Datum | Pokojni/-a | Hiša | Spol | Starost | Vzrok / opomba |
+|---|---|---|---|---|---|---|
+| b032 | 30. 8. 1834 | Dorothea Peddirz | 40 | ž | 64 | Ruhr [~]; v viru »Dorothea Peddirz« |
+| b032 | 27. 9. 1834 | Nicol. Krishan | 62 | m | 60 | Nervenfieber [~] |
+| b032 | 30. 9. 1834 | Nicol. Maleshizh | 24 | m | 40 | Schwäche [~] |
+| b032 | 4. 10. 1834 | Anna Shimiz | 18 | ž | 73 | Altersschwäche [~] |
+| b032 | 28. 10. 1834 | Mathias Shunzhizh [~] | 40 | m | 70 | Schwäche [~] |
+| b033 | 7. 12. 1834 | Ursula Koll | 21 | ž | 49 | Lungenentzündung [~] |
+| b034 | 23. 1. 1835 | Mathias Kadishar [~] | 64 | m | 7 dni | Schwäche [~] |
+| b034 | 28. 1. 1835 | Johann Klobushar | 48 | m | 26 [~] | Fraisen [~] |
+| b034 | 15. 2. 1835 | Katharina Strauss | 7 | ž | 61 | Altersschwäche [~] |
+
+**Opažanja dela 11 (01735):** 9 gribljskih vpisov.
