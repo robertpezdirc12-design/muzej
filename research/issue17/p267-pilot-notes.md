@@ -3147,3 +3147,9 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 - V `p271` dodan del 23 knjige 04106: slike b068–b070 (november 1867 – marec 1868), 2 gribljska vpisa; skupaj zdaj 1082 vpisov. Slika b069 brez gribljskih vpisov.
 - Neštet Mathias Pezdirc (Boršt, jan. 1868).
 - Naslednji korak: 04106 b071 naprej.
+
+### §539 (P985): Mrliški prepis 04106 b071–b073
+
+- V `p271` dodan del 24 knjige 04106: slike b071–b073 (april–oktober 1868), 8 gribljskih vpisov; skupaj zdaj 1090 vpisov.
+- Oblika »Pezdirc«: Johann (maj 1868, h. 50); neštet Nicol. Pezdirc (Krasinec, jul. 1868).
+- Naslednji korak: 04106 b074 naprej.

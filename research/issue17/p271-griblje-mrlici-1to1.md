@@ -1810,3 +1810,18 @@ Nov tiskan obrazec »Sterb-Buch«: datum smrti/pokopa, kraj, hišna št., ime in
 | b068 | 27. 12. 1867 | Marko [priimek ~] | 51 | m | 1½ | Fraisen |
 
 **Opažanja dela 23 (04106):** 2 gribljska vpisa; slika b069 brez gribljskih vpisov. Neštet sorodni vpis: Mathias Pezdirc (21. 1. 1868, kraj Boršt [~], h. 28, 64 let) — le tu, brez sklepa.
+
+## Knjiga 04106, del 24: slike b071–b073 (april–oktober 1868)
+
+| Slika | Datum smrti | Pokojni/-a | Hiša | Spol | Starost | Vzrok / opomba |
+|---|---|---|---|---|---|---|
+| b071 | 20. 4. 1868 | Georg [priimek ~] | 54 | m | 48 | Asthma |
+| b071 | 10. 5. 1868 | Georg [priimek ~] | 54 | m | 68 | Altersschwäche [~] |
+| b071 | 23. 5. 1868 | Johann Pezdirc | 50 | m | 5½ mes. | Fraisen |
+| b072 | 10. 8. 1868 | Martha [priimek ~] | 36 | ž | 16½ | Gehirnentzündung [~] |
+| b073 | 23. 8. 1868 | Maria [priimek ~] | 65 | ž | 6 dni | Schwäche [~] |
+| b073 | 29. 8. 1868 | Maria [priimek ~] | 60 | ž | 68 | Altersschwäche [~] |
+| b073 | 31. 8. 1868 | Anna [priimek ~] | 26 | ž | 3½ | Durchfall |
+| b073 | 8. 10. 1868 | N. [priimek ~] (v sili krščen otrok) | 15 | m | — | v viru »nothgetauftes Kind« |
+
+**Opažanja dela 24 (04106):** 8 gribljskih vpisov. Oblika »Pezdirc«: Johann (23. 5. 1868, h. 50, 5½ meseca). Neštet sorodni vpis: Nicol. Pezdirc (27. 7. 1868, Krasinec, h. 3) — le tu, brez sklepa.
