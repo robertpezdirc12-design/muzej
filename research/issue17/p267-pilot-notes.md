@@ -2938,3 +2938,9 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 
 - V `p271` dodan del 35 knjige 01735: slike b104–b106 (september 1848 – maj 1849), 18 gribljskih vpisov; skupaj zdaj 706 vpisov.
 - Naslednji korak: 01735 b107 naprej.
+
+### §503 (P949): Mrliški prepis 01735 b107–b109
+
+- V `p271` dodan del 36 knjige 01735: slike b107–b109 (maj – avgust 1849), 21 gribljskih vpisov; skupaj zdaj 727 vpisov.
+- V viru »Pedvirz« [~]: Georg (h. 41) in Eva (h. 56), 1849 — za QA-preverbo.
+- Naslednji korak: 01735 b110 naprej.

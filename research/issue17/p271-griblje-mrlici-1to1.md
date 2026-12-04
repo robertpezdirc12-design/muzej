@@ -1171,3 +1171,31 @@ V tem delu knjige so vzroki smrti deloma vpisani nemško (v kurzivi); prepisani 
 | b106 | 14. 5. 1849 [~] | Stefan [priimek ~] | 2 | m | 1¼ | [~] |
 
 **Opažanja dela 35 (01735):** 18 gribljskih vpisov; branja pretežno `[~]` (QA z izrezi).
+
+## Knjiga 01735, del 36: slike b107–b109 (maj 1849 – avgust 1849)
+
+| Slika | Datum | Pokojni/-a | Hiša | Spol | Starost | Vzrok / opomba |
+|---|---|---|---|---|---|---|
+| b107 | 15. 5. 1849 [~] | Anton [priimek ~] | 20 | m | 2 | Zehrfieber [~] |
+| b107 | 18. 5. 1849 [~] | Johan [priimek ~] | 1 | m | 2 | [~] |
+| b107 | 24. 5. 1849 [~] | Johan [priimek ~] | 24 | m | nekaj ur | Schwäche [~] |
+| b107 | 25. 5. 1849 [~] | [ime ~] | 3 | [~] | 52 | Masern [~] |
+| b107 | 28. 5. 1849 [~] | Georg [priimek ~] | 39 | m | 1 | [~] |
+| b107 | 26. 5. 1849 [~] | Eva [priimek ~] | 11 | ž | 7 | [~] |
+| b107 | 2. 6. 1849 [~] | Katharina [priimek ~] | 9 | ž | 2 | [~] |
+| b107 | 7. 6. 1849 [~] | Maria [priimek ~] | 6 | ž | 65 | [~] |
+| b107 | 10. 6. 1849 [~] | Mathias [priimek ~] | 32 [~] | m | 3 | Masern [~] |
+| b107 | 13. 6. 1849 [~] | Georg [priimek ~] | 34 [~] | m | 6 | [~] |
+| b108 | 13. 6. 1849 [~] | Anna [priimek ~] | 39 | ž | 2 dni | [~] |
+| b108 | 14. 6. 1849 [~] | Jakob [priimek ~] | 34 | m | 3 dni | [~] |
+| b108 | 25. 6. 1849 [~] | Maria [priimek ~] | 53 | ž | ⅔ | [~] |
+| b108 | 1. 7. 1849 [~] | Eva [priimek ~] | 28 | ž | ⅓ | [~] |
+| b108 | 2. 7. 1849 [~] | Johan [priimek ~] | 36 | m | 2 | Auszehrung [~] |
+| b108 | 2. 7. 1849 [~] | Nikolaus [priimek ~] | 5 | m | 12 | [~] |
+| b108 | 6. 7. 1849 [~] | Johanna [priimek ~] | 17 | ž | ½ | Nervenfieber [~] |
+| b109 | 25. 7. 1849 [~] | Georg Pedvirz [~] | 41 | m | 3 | [~]; v viru »Georg Pedvirz« [~] |
+| b109 | 26. 7. 1849 [~] | Maria [priimek ~] | 21 | ž | 1 | Nervenfieber [~] |
+| b109 | 3. 8. 1849 [~] | Johan [priimek ~] | 23 | m | 1½ | [~] |
+| b109 | 12. 8. 1849 [~] | Eva Pedvirz [~] | 56 | ž | 1 | Fraisen [~]; v viru »Eva Pedvirz« [~] |
+
+**Opažanja dela 36 (01735):** 21 gribljskih vpisov; branja pretežno `[~]` (QA z izrezi). V viru »Pedvirz« [~]: Georg (jul. 1849, h. 41) in Eva (avg. 1849, h. 56) — dobesedno, brez sklepa; preveriti v QA. Pri več otroških vpisih maja–junija 1849 je vzrok v viru zapisan z »dto« za Masern — prepisano pri posameznih vpisih, brez sklepa o epidemiji.
