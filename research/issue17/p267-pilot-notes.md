@@ -2447,3 +2447,10 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 - b094: Petra (28. 9. 1860) Mathias Stubler in **Maria Strucelj**.
 - b108 Jacobus in b130 Margareta (starša Andreas Totter × Margaretha): botri v viru zapisani kot plemiška/proksi omemba z latinskimi opombami — brez enoličnega vnosa, ostane `[~]`.
 - S tem je pregled botrov knjige 01731 (b003–b186) zaključen; odprti ostanejo le v dnevniku sproti zabeleženi neenolični primeri.
+
+## Nadaljevanje 423: Pregled botrov 01730 b012–b042 (P866)
+
+- b012: botra Marcusa (20./21. 3. 1830) Mathias Klobučar in **Catharina Filak**.
+- b031: botra Johanna (7. 9. 1834) Michael Husič in **Maria Pošek**.
+- b042: botra Margarethe (15. 3. 1836) **Mathias Krišan in Anna Šimic** (v p268 predhodno negotovo »Tomšič« — v viru »Shimiz«).
+- Brez spremembe: b013 oba vpisa (plemiški/negotovi botri), b021 Mathias.

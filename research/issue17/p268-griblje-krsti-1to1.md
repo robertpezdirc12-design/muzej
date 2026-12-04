@@ -42,7 +42,7 @@ b001 = platnica (»Liber Baptismalis … 1829–1847«). b002 = str. 1 (januar�
 | b012 | 27./28. 2. 1830 | Mathias | Griblje 31 | Nicolaus Pošek | Catharina Hotujc | Nicolaus Vurič, Anna Millek |
 | b012 | 10. 3. 1830 | Barbara | Griblje 35 | Peter Filak | Maria Šinc | Mathias Strucelj, Dorothea Vith |
 | b012 | 15. 3. 1830 | Georgius | Griblje 50 | **Mathias Pidirz** | Catharina Muc | Mathias Strucelj, **Maria Pidirz** |
-| b012 | 20./21. 3. 1830 | Marcus | Griblje 20 | **Marcus Pidirz** | Anna Pinko | Mathias Klobučar, Catharina [~] |
+| b012 | 20./21. 3. 1830 | Marcus | Griblje 20 | **Marcus Pidirz** | Anna Pinko | Mathias Klobučar, Catharina Filak |
 | b012 | 12. 4. 1830 | (mrtvorojen) | Griblje 37 | Michael Husič | Catharina Krišan | — |
 
 **Opažanja dela 3:** na b010 ni gribljskih vpisov (gribljski očeti se sicer pojavljajo tudi zunaj vasi, npr. Michael Pesdirz, Krasinec 28 — v prepis niso vključeni, ker kraj ni Griblje). Prvič v tej knjigi sta kot **očeta** iz Gribelj zapisana Mathias Pidirz (h. 50) in Marcus Pidirz (h. 20), oba marca 1830 — samo prepis.
@@ -141,7 +141,7 @@ Na b025 ni gribljskih vpisov.
 | b030 | 7. 6. 1834 | Anna | Griblje 33 | Michael Deklič | Maria Malešič | Michael Husič, Maria Russ |
 | b031 | 19. 7. 1834 | Nicolaus | Griblje 10 | Mathias Mrasing | **Catharina Pidirz** | Johann Malešič, Dorothea Jakoščič |
 | b031 | 24. 8. 1834 | Matarias [~] | Griblje 5 | Johann Strucelj | Anna Jakoščič | Mathias Strucelj, Anna Klebec |
-| b031 | 7. 9. 1834 | Johann | Griblje 22 | Johann Milič | Anna Šimic | Michael Husič, Maria [~] |
+| b031 | 7. 9. 1834 | Johann | Griblje 22 | Johann Milič | Anna Šimic | Michael Husič, Maria Pošek |
 | b031 | 19. 9. 1834 | Marcus | Griblje 28 | Georg Brinc | Anna Filak | Mathias Krišan, **Maria Pidirz** |
 | b032 | 12. 10. 1834 | Mathias | Griblje 14 | Mathias Pesdirz | Maria Husič | Georg Vuk, Bartolomej Strucelj |
 | b032 | 22./23. 10. 1834 | Maria | Griblje 68 | Nicolaus Milič | Margaretha Brdanič | Nicolaus Pošek, **Anna Pesdirz** |
@@ -188,7 +188,7 @@ Na b025 ni gribljskih vpisov.
 | Slika | Datum | Otrok | Hiša | Oče | Mati | Botra / boter |
 |---|---|---|---|---|---|---|
 | b041 | 23. 1. 1836 | Anna | Griblje 54 | **Georg Pedirz** | Anna Loparz | **Mathias Pedirz**, Dorothea Vuk |
-| b042 | 15. 3. 1836 | Margaretha | Griblje 20 | Mathias Stubler | Anna Malešič | Mathias Krišan [~], Anna Tomšič [~] |
+| b042 | 15. 3. 1836 | Margaretha | Griblje 20 | Mathias Stubler | Anna Malešič | Mathias Krišan, Anna Šimic |
 | b043 | 6. 5. 1836 | Katharina | Griblje 35 | Nicolaus Krišan | Katharina Filak | Mathias Strucelj, Anna Milich |
 | b043 | 29. 5. 1836 | Margaretha | Griblje 64 | Mathias Verbičar | Anna Rožman | Mathias Strucelj, Maria Šelko |
 | b043 | 11. 6. 1836 | Anna | Griblje 62 | Mathias Krišan | Maria Milich | Johann Brinc, Dorothea Vuk |
