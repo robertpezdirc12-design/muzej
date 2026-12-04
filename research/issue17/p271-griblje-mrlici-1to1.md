@@ -671,3 +671,22 @@ V tem delu knjige so vzroki smrti deloma vpisani nemško (v kurzivi); prepisani 
 | b022 | 17. 10. 1832 | Margareth Urih | 32 | ž | 76 | Altersschwäche [~] |
 
 **Opažanja dela 7 (01735):** 8 gribljskih vpisov.
+
+## Knjiga 01735, del 8: slike b023–b025 (oktober 1832 – februar 1833)
+
+| Slika | Datum | Pokojni/-a | Hiša | Spol | Starost | Vzrok / opomba |
+|---|---|---|---|---|---|---|
+| b023 | 26. 10. 1832 | Peter Shimoz | 56 | m | 2 mes. | Schwäche [~] |
+| b023 | 30. 10. 1832 | Mathias Dohlig | 33 | m | 70 | Altersschwäche [~] |
+| b023 | 30. 10. 1832 | Mathias Dohlig | 33 | m | 2 | Würmer [~]; drugi vpis istega dne in hiše, brez sklepa |
+| b023 | 12. 11. 1832 | Anna Shimiz | 49 | ž | 23 | Würmer [~] |
+| b023 | 21. 11. 1832 | Cath. Filak | 34 | ž | 6 | Wassersucht [~] |
+| b024 | 12. 12. 1832 | Mathias Pesdirz | 40 | m | 73 | Wassersucht [~]; v viru »Mathias Pesdirz« |
+| b024 | 25. 12. 1832 | Cath. Krishan | 62 | ž | 57 | Wassersucht [~] |
+| b024 | 12. 1. 1833 | Nicolaus Vich | 68 | m | 87 | Lungenentzündung [~] |
+| b025 | 17. 1. 1833 | Maria Brinz | 28 | ž | 20 | vzrok (nem.) [~]; ime v viru popravljeno iz Nicolaus |
+| b025 | 24. 1. 1833 | Catharina Lopanz | 54 | ž | 72 | Altersschwäche [~] |
+| b025 | 5. 2. 1833 | Barbara Burghard | 70 | ž | 68 | Altersschwäche [~] |
+| b025 | 6. 2. 1833 | Maria Lopanz | 54 | ž | 41 | Wassersucht [~] |
+
+**Opažanja dela 8 (01735):** 12 gribljskih vpisov.

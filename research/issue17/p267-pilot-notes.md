@@ -2774,3 +2774,9 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 
 - V `p271` dodan del 7 knjige 01735: slike b020–b022 (marec – oktober 1832), 8 gribljskih vpisov; skupaj zdaj 402 vpisa.
 - Naslednji korak: 01735 b023 naprej.
+
+### §475 (P921): Mrliški prepis 01735 b023–b025
+
+- V `p271` dodan del 8 knjige 01735: slike b023–b025 (oktober 1832 – februar 1833), 12 gribljskih vpisov; skupaj zdaj 414 vpisov.
+- Mathias Pesdirz (12. 12. 1832, h. 40, 73).
+- Naslednji korak: 01735 b026 naprej.
