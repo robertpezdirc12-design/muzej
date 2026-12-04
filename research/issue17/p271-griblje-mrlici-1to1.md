@@ -961,3 +961,21 @@ V tem delu knjige so vzroki smrti deloma vpisani nemško (v kurzivi); prepisani 
 | b076 | 22. 11. 1842 | Anna Petriz [~] | 11 | ž | 62 | Lungenentzündung [~] |
 
 **Opažanja dela 25 (01735):** 14 gribljskih vpisov. Priimek je v viru dvakrat zapisan »Pedvirz« (Maria, 10. 7. 1842, h. 52; Anna, 13. 8. 1842, h. 41) — prepisano dobesedno, brez sklepa o obliki priimka.
+
+## Knjiga 01735, del 26: slike b077–b079 (november 1842 – avgust 1843)
+
+| Slika | Datum | Pokojni/-a | Hiša | Spol | Starost | Vzrok / opomba |
+|---|---|---|---|---|---|---|
+| b077 | 26. 11. 1842 | Barbara Shunizh | 1 | ž | 40 | Asthma [~] |
+| b077 | 28. 12. 1842 | Nicolaus Beula [~] | 40 | m | 36 | Asthma [~] |
+| b078 | 25. 2. 1843 | Peter Filak | 34 | m | 25 | Wassersucht [~] |
+| b078 | 2. 3. 1843 | Anna Stukler | 20 | ž | 29 | Lungensucht [~] |
+| b078 | 12. 3. 1843 | Matthias Stukler | 30 | m | 42 | Lungenentzündung [~] |
+| b078 | 11. 4. 1843 | Anna Filak | 34 | ž | 12 | Fraisen [~] |
+| b078 | 23. 5. 1843 | Matthias Allez [~] | 2 | m | 25 | Fraisen [~] |
+| b079 | 19. 6. 1843 | Agnes Shimiz | 38 | ž | 27 | Abzehrung [~] |
+| b079 | 10. 7. 1843 | Maria Petriz | 54 | ž | 3½ | Fraisen [~]; v viru »Maria Petriz« |
+| b079 | 27. 7. 1843 | Nicolaus Milek | 65 | m | 4 | Auszehrung [~] |
+| b079 | 1. 8. 1843 | Georg Dohlitsch [~] | 33 | m | ½ [~] | Fraisen [~] |
+
+**Opažanja dela 26 (01735):** 11 gribljskih vpisov. Izpuščena (ni Griblje): Anna Peddirz iz Podsemlja (30. 12. 1842, h. 3, 10½) — zabeležena le tu, brez sklepov.

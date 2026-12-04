@@ -2880,3 +2880,9 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 - V `p271` dodan del 25 knjige 01735: slike b074–b076 (julij – november 1842), 14 gribljskih vpisov; skupaj zdaj 566 vpisov.
 - V viru oblika »Pedvirz«: Maria (h. 52) in Anna (h. 41), obe 1842 — dobesedno, brez sklepa.
 - Naslednji korak: 01735 b077 naprej.
+
+### §493 (P939): Mrliški prepis 01735 b077–b079
+
+- V `p271` dodan del 26 knjige 01735: slike b077–b079 (november 1842 – avgust 1843), 11 gribljskih vpisov; skupaj zdaj 577 vpisov.
+- Izpuščena Anna Peddirz (Podsemelj, 30. 12. 1842).
+- Naslednji korak: 01735 b080 naprej.
