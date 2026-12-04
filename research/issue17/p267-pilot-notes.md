@@ -2560,3 +2560,10 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 - Pilot: b100 (november 1797 – april 1798), 10 vpisov: Dorothea Bederz, Anna Drinez, Marcus Paderz, Michael Paderz, Maria Simez, Michael Simech, Catharina Savab [~], Dorothea [~], Georgius Kristian, Anna Krishan.
 - Obrazec je tabelaričen (datum pokopa, kraj, hiša, ime, vera, spol, starost, vzrok, pokopališče, duhovnik); branje je pogosto negotovo `[~]` (kurziva).
 - Naslednji korak: nadaljevanje prepisovanja knjige 01734 od b100 proti koncu (do b184 ≈ 1828).
+
+### §440 (P886): Mrliški prepis 01734 b101–b103
+
+- V `p271` dodan del 2: slike b101–b103 (maj 1798 – avgust 1799), 24 gribljskih vpisov; skupaj zdaj 34 vpisov.
+- Med njimi prva omemba oblike Pezdirc v mrliški seriji: Peter Pezdirc (29. 7. 1799, h. 26, 1 leto) in Georg Pezdirc (11. 8. 1799, h. 27, 4½ mes.) — samo prepis, brez sklepov.
+- Veliko otroških smrti; številna branja `[~]` (zbledel vpis b102, 21. 11. 1798).
+- Naslednji korak: b104 naprej.

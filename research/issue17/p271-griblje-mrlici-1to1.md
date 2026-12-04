@@ -22,3 +22,34 @@ Opomba: obrazec je tabelaričen (»Sterb-Buch«): datum pokopa, kraj, hišna št
 | b100 | 26. 4. 1798 | Anna Krishan | 3 | ž | 4 |  |
 
 **Opažanja dela 1 (01734):** 10 gribljskih vpisov (november 1797 – april 1798); že v prvih vpisih se pojavljata obliki Paderz/Simez ob poznejših Pezdirc/Šimec — samo prepis, brez sklepov.
+
+## Knjiga 01734, del 2: slike b101–b103 (maj 1798 – avgust 1799)
+
+| Slika | Datum | Pokojni/-a | Hiša | Spol | Starost | Vzrok / opomba |
+|---|---|---|---|---|---|---|
+| b101 | 10. 5. 1798 | Catharina [~] | 5 | ž | 12 [~] |  |
+| b101 | 12. 5. 1798 | Joannes [~] | 8 | m | 7 [~] | v viru tudi rdeča številka 39 [~] |
+| b101 | 26. 5. 1798 | Maria Lukinich [~] | 20 | ž | 5 |  |
+| b101 | 30. 5. 1798 | Joannes [~] | 6 | m | 5 [~] | kraj zapisan »Drible« |
+| b101 | 3. 6. 1798 | Catharina [~] | 12 | ž | 9 |  |
+| b101 | 16. 6. 1798 | Mathias Schimegh [~] | 17 | m | 2 |  |
+| b101 | 1. 7. 1798 | Mathia Bosheg [~] | 12 | m | 2 |  |
+| b101 | 6. 7. 1798 | Michael Schimez | 17 | m | 1 |  |
+| b101 | 12. 7. 1798 | Ana [~] | 7 | ž | 1 |  |
+| b101 | 17. 7. 1798 | Michael Fellak [~] | 9 (tudi 16) [~] | m | 2½ |  |
+| b101 | 25. 8. 1798 | Joannes [~] | 37 | m | 6 |  |
+| b102 | 23. 9. 1798 | Mathe Filak [~] | 9 | m | 3 |  |
+| b102 | 4. 10. 1798 | Dora Krishan | 43 | ž | 54 |  |
+| b102 | 21. 11. 1798 | Georgius [~] | 9 | m | 14 [~] | vpis zelo zbledel |
+| b102 | 26. 11. 1798 | Jure Shimuz [~] | 26 | m | 15 |  |
+| b103 | 16. 2. 1799 | Maria Krishan | 9 | ž | 45 |  |
+| b103 | 18. 3. 1799 | Mathe [~] | 4 | m | 2 mes. [~] |  |
+| b103 | 20. 3. 1799 | Mathe Vurih [~] | 24 | m | 50 |  |
+| b103 | 29. 4. 1799 | Mare Shimaz [~] | 23 | ž | 54 |  |
+| b103 | 4. 7. 1799 | Peter [~] | 5 | m | 2 |  |
+| b103 | 16. 7. 1799 | Ivan [~] | 28 | m | 4 |  |
+| b103 | 29. 7. 1799 | Peter Pezdirc | 26 | m | 1 |  |
+| b103 | 10. 8. 1799 | Ivan Shimaz [~] | 17 [~] | m | 1 |  |
+| b103 | 11. 8. 1799 | Georg Pezdirc | 27 | m | 4½ mes. [~] |  |
+
+**Opažanja dela 2 (01734):** 24 gribljskih vpisov; visok delež otrok (starost 1–15 let). Oblike priimkov so prepisane dobesedno (Schimez/Schimegh/Shimaz, Krishan, Pezdirc ipd.) — brez sklepov o istovetnosti. Številna branja ostajajo `[~]` zaradi kurzive in zbledelosti (zlasti b102, vpis z dne 21. 11. 1798).
