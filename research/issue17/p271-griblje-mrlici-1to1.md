@@ -940,3 +940,24 @@ V tem delu knjige so vzroki smrti deloma vpisani nemško (v kurzivi); prepisani 
 | b073 | 16. 6. 1842 | hči Marije Alle-[~] (brez imena) | 2 | ž | — | v viru zapisana le kot hči; todt gefunden [~] |
 
 **Opažanja dela 24 (01735):** 7 gribljskih vpisov; slika b072 brez gribljskih vpisov. Izpuščen (ni Griblje): Joseph Pedvirz [~] iz Podsemlja (1. 3. 1842, h. 3, 5 dni) — zabeležen le tu, brez sklepov.
+
+## Knjiga 01735, del 25: slike b074–b076 (julij 1842 – november 1842)
+
+| Slika | Datum | Pokojni/-a | Hiša | Spol | Starost | Vzrok / opomba |
+|---|---|---|---|---|---|---|
+| b074 | 10. 7. 1842 | Maria Pedvirz | 52 | ž | 1¼ | Abzehrung [~]; v viru »Maria Pedvirz« |
+| b074 | 25. 7. 1842 | Nicolaus Pakshek [~] | 58 | m | 9 mes. | Fraisen [~] |
+| b074 | 26. 7. 1842 | Anna Klobuzhar | 48 | ž | 1¼ | Keuchhusten [~] |
+| b074 | 13. 8. 1842 | Anna Pedvirz | 41 | ž | 1¼ | Fraisen [~]; v viru »Anna Pedvirz« |
+| b074 | 20. 8. 1842 | Matthias Brinz | 24 | m | 12¾ [~] | [~] |
+| b075 | 30. 8. 1842 | Maria Stukler [~] | 70 | ž | ¾ | Ruhr [~] |
+| b075 | 4. 9. 1842 | Margareth Klobuzhar | 46 | ž | 1¼ | Ruhr [~] |
+| b075 | 11. 10. 1842 | Maria Brinz | 25 | ž | 62 | Altersschwäche [~] |
+| b076 | 15. 10. 1842 | Maria Brinz | 28 | ž | 10 [~] | Abzehrung [~] |
+| b076 | 16. 10. 1842 | Georg Krishan | 66 | m | 35 | Abzehrung [~] |
+| b076 | 22. 10. 1842 | Dorothea Brinz | 26 | ž | 20 | Auszehrung [~] |
+| b076 | 23. 10. 1842 | Michael Krishan | 66 | m | 3 | Fraisen [~] |
+| b076 | 10. 11. 1842 | Maria Brinz | 26 | ž | 48 | Abzehrung [~] |
+| b076 | 22. 11. 1842 | Anna Petriz [~] | 11 | ž | 62 | Lungenentzündung [~] |
+
+**Opažanja dela 25 (01735):** 14 gribljskih vpisov. Priimek je v viru dvakrat zapisan »Pedvirz« (Maria, 10. 7. 1842, h. 52; Anna, 13. 8. 1842, h. 41) — prepisano dobesedno, brez sklepa o obliki priimka.

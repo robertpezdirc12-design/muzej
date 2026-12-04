@@ -2874,3 +2874,9 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 - V `p271` dodan del 24 knjige 01735: slike b071–b073 (januar – junij 1842), 7 gribljskih vpisov; b072 brez Griblje; skupaj zdaj 552 vpisov.
 - Izpuščen Joseph Pedvirz [~] (Podsemelj, 1. 3. 1842).
 - Naslednji korak: 01735 b074 naprej.
+
+### §492 (P938): Mrliški prepis 01735 b074–b076
+
+- V `p271` dodan del 25 knjige 01735: slike b074–b076 (julij – november 1842), 14 gribljskih vpisov; skupaj zdaj 566 vpisov.
+- V viru oblika »Pedvirz«: Maria (h. 52) in Anna (h. 41), obe 1842 — dobesedno, brez sklepa.
+- Naslednji korak: 01735 b077 naprej.
