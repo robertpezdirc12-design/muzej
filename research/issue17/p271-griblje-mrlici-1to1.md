@@ -819,3 +819,19 @@ V tem delu knjige so vzroki smrti deloma vpisani nemško (v kurzivi); prepisani 
 | b049 | 24. 9. 1837 | Michael Pesdirz | 50 | m | 4 ure | Schwäche [~]; v viru »Michael Pesdirz« |
 
 **Opažanja dela 16 (01735):** 7 gribljskih vpisov.
+
+## Knjiga 01735, del 17: slike b050–b052 (december 1837 – julij 1838)
+
+| Slika | Datum | Pokojni/-a | Hiša | Spol | Starost | Vzrok / opomba |
+|---|---|---|---|---|---|---|
+| b050 | 13. 12. 1837 | Dorothea Shimiz | 49 | ž | 56 | Lungenentzündung [~] |
+| b050 | 20. 12. 1837 | Jana Matuziz [~] | 7 | ž | 32 | Wassersucht [~] |
+| b050 | 26. 1. 1838 | Anna Shimiz | 19 | ž | 16 | Abzehrung [~] |
+| b051 | 25. 3. 1838 | Anna Milek | 22 | ž | 57 | Abzehrung [~] |
+| b051 | 7. 4. 1838 | Nicolaus Filak | 16 | m | 70 | Schwäche [~] |
+| b051 | 1. 5. 1838 | Katharina Shimiz | 19 | ž | 64 | Altersschwäche [~] |
+| b051 | 2. 6. 1838 | Johann Stenzel [~] | 5 | m | 1 | Fraisen [~] |
+| b052 | 6. 6. 1838 | sin Petra Krishana (brez imena) | 57 | m | — | v viru »Sohn des Peter Krishan«, todtgeboren |
+| b052 | 9. 7. 1838 | Johann Jakofzhizh | 6 | m | 54 | Abzehrung [~] |
+
+**Opažanja dela 17 (01735):** 9 gribljskih vpisov. Izpuščena (ni Griblje): Anna Pesdirz iz Krasinca (6. 5. 1838, h. 3, 3) — zabeležena le tu, brez sklepov.

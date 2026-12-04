@@ -2828,3 +2828,9 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 - V `p271` dodan del 16 knjige 01735: slike b047–b049 (marec – september 1837), 7 gribljskih vpisov; skupaj zdaj 487 vpisov.
 - Pesdirz: Mathias (h. 49), Barbara (h. 41, 70), Maria (h. 20), Michael (h. 50).
 - Naslednji korak: 01735 b050 naprej.
+
+### §484 (P930): Mrliški prepis 01735 b050–b052
+
+- V `p271` dodan del 17 knjige 01735: slike b050–b052 (december 1837 – julij 1838), 9 gribljskih vpisov; skupaj zdaj 496 vpisov.
+- Izpuščena Anna Pesdirz (Krasinec, 6. 5. 1838).
+- Naslednji korak: 01735 b053 naprej.
