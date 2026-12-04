@@ -1701,3 +1701,15 @@ Nov tiskan obrazec »Sterb-Buch«: datum smrti/pokopa, kraj, hišna št., ime in
 | b042 | 22. 6. 1864 | Anna [priimek ~] | 71 | ž | 1 | Abzehrung |
 
 **Opažanja dela 14 (04106):** 9 gribljskih vpisov; slika b043 brez gribljskih vpisov. Oblika »Pezdirc«: Michael (apr. 1864, h. 14, 6 mes.).
+
+## Knjiga 04106, del 15: slike b044–b046 (september 1864 – januar 1865)
+
+| Slika | Datum smrti | Pokojni/-a | Hiša | Spol | Starost | Vzrok / opomba |
+|---|---|---|---|---|---|---|
+| b044 | 2. 9. 1864 | Joanes [priimek ~] | 3 | m | 1½ mes. | Schwäche |
+| b044 | 12. 9. 1864 | Mathias [priimek ~] | 27 | m | 1 mes. | Schwäche |
+| b045 | 4. 12. 1864 | N. [priimek ~] (v sili krščen otrok brez imena) | 1 | [~] | ½ ure | Frühgeburt |
+| b045 | 2. 12. 1864 | Anna Pezdirc | 14 | ž | 17 [~] | Abzehrung; v viru priimek zapisan »Pezdirc« |
+| b046 | 16. 1. 1865 | Maria Križan [~] | 3 | ž | 81 | Marasmus senilis |
+
+**Opažanja dela 15 (04106):** 5 gribljskih vpisov. Oblika »Pezdirc«: Anna (dec. 1864, h. 14). Neštet sorodni vpis: Michael Pezdirc (26. 12. 1864, h. 3, 63 let, Lungenentzündung) s krajem »Podzemelj« — le tu, brez sklepa.
