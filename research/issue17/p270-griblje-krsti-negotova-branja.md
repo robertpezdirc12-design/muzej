@@ -8,10 +8,10 @@ Pregled je izpeljan iz registra `p269-griblje-krsti-register.csv` (prepis p268, 
 |---|---:|---:|---:|---:|---:|---:|
 | 01729 | 516 | 101 | 12 | 20 | 83 | 8 |
 | 01730 | 352 | 81 | 30 | 42 | 72 | 4 |
-| 01731 | 425 | 161 | 39 | 57 | 139 | 1 |
+| 01731 | 425 | 161 | 39 | 54 | 139 | 1 |
 | 04104 | 293 | 2 | 1 | 0 | 1 | 0 |
 
-Kontrolni seznam (očetov ali materin priimek negotov/manjka): **198 vpisov**. Pri preverbi ima prednost očetov priimek, ker nosi družinsko pripadnost otroka v poznejših virih.
+Kontrolni seznam (očetov ali materin priimek negotov/manjka): **195 vpisov**. Pri preverbi ima prednost očetov priimek, ker nosi družinsko pripadnost otroka v poznejših virih.
 
 ## Kontrolni seznam
 
@@ -190,10 +190,7 @@ Kontrolni seznam (očetov ali materin priimek negotov/manjka): **198 vpisov**. P
 | 01731 / b052 | 21. 4. 1855 | Georg | 23 | Michael Jurajščič | Maria [~] | materin priimek |
 | 01731 / b057 | 24. 2. 1856 | Anna | 38 | Markus [~] | Anna [~] | očetov priimek, materin priimek |
 | 01731 / b058 | 18. 3. 1856 | Franziska | 63 | Johann [~] | Maria Šimic | očetov priimek |
-| 01731 / b059 | 3. 7. 1856 | Maria | 41 | **Georg Pedirz** | Anna [~] | materin priimek |
-| 01731 / b061 | 20. 9. 1856 | Katharina | 34 | Michael Husič | Maria [~] | materin priimek |
 | 01731 / b061 | 4. 10. 1856 | Johann | 21 | Jakob [~] | Maria Tomašič | očetov priimek |
-| 01731 / b064 | 2. 1. 1857 | Mathias | 41 | Markus Husič | Anna [~] | materin priimek |
 | 01731 / b067 | 5. 6. 1857 | Anna | 55 | Jakob [~] | Maria Peček | očetov priimek |
 | 01731 / b070 | 3. 11. 1857 | Andreas | 28 | — | Maria [~] | očetov priimek, materin priimek |
 | 01731 / b073 | 19. 2. 1858 | Anna | 19 | — | Maria Simić | očetov priimek |

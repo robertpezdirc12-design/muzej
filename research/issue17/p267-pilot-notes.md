@@ -2169,3 +2169,10 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 ## Nadaljevanje 377: Ponovna preverba 01731 b058 (P800)
 
 - b058: mati Frančiške (h. 63) **Maria Šimic** (v viru »Maria Schimitz«); očetov priimek (Johann B/P…) tudi na povečavi neenoličen, ostaja [~].
+
+## Nadaljevanje 378: Ponovna preverba 01731 b059–b064 (P801–P802)
+
+- b059: mati Maria-e (h. 41) **Anna Brinc** (kurentno »Anna Brinz«, kot pri starejših vpisih para Georg Pedirz × Anna Brinc na h. 41).
+- b061: mati Katarine (h. 34) **Maria Stubler**.
+- b064: mati Matevža (h. 41) **Anna Stubler**.
+- Brez spremembe: b061 Johann (h. 21) — oče Jakob (R/K…an) tudi na povečavi neenoličen.

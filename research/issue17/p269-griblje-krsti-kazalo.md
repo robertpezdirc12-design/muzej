@@ -131,7 +131,7 @@ Izpeljano programsko iz imenskega prepisa `p268-griblje-krsti-1to1.md` (skripta 
 | Jakoščič | 327 |
 | Križan | 270 |
 | Klobučar | 246 |
-| Brinc | 202 |
+| Brinc | 203 |
 | Pedirz | 200 |
 | Pezdirec | 195 |
 | Filak | 182 |
