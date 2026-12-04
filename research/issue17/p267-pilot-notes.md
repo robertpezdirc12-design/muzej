@@ -2967,3 +2967,9 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 - V `p271` dodan del 40 knjige 01735: slike b119–b121 (februar – november 1851), 23 gribljskih vpisov; skupaj zdaj 809 vpisov.
 - V viru »Pedvirz« [~]: Mathias (mar. 1851, h. 4).
 - Naslednji korak: 01735 b122 naprej.
+
+### §508 (P954): Mrliški prepis 01735 b122–b124
+
+- V `p271` dodan del 41 knjige 01735: slike b122–b124 (december 1851 – december 1852), 22 gribljskih vpisov; skupaj zdaj 831 vpisov.
+- V viru »Pedvirz« [~]: Anton (h. 54) in Maria (h. 33), 1852. Možna podvojitev Eve (h. 40) avg. 1852 označena za QA.
+- Naslednji korak: 01735 b125 naprej.

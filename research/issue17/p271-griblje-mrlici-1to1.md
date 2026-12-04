@@ -1309,3 +1309,32 @@ V tem delu knjige so vzroki smrti deloma vpisani nemško (v kurzivi); prepisani 
 | b121 | 24. 11. 1851 [~] | Eva [priimek ~] | 19 | ž | 48 | [~] |
 
 **Opažanja dela 40 (01735):** 23 gribljskih vpisov; branja pretežno `[~]` (QA z izrezi). V viru »Pedvirz« [~] (Mathias, mar. 1851, h. 4) — dobesedno, brez sklepa.
+
+## Knjiga 01735, del 41: slike b122–b124 (december 1851 – december 1852)
+
+| Slika | Datum | Pokojni/-a | Hiša | Spol | Starost | Vzrok / opomba |
+|---|---|---|---|---|---|---|
+| b122 | 27. 12. 1851 [~] | Georg [priimek ~] | 33 | m | 34 | Typhus [~] |
+| b122 | 3. 1. 1852 [~] | Anton [priimek ~] | 4 | m | 6 | Zehrfieber [~] |
+| b122 | 15. 1. 1852 [~] | Maria [priimek ~] | 1 | ž | 20 | Kindbettfieber [~] |
+| b122 | 28. 2. 1852 [~] | Katharina [priimek ~] | 18 | ž | 63 | Lungensucht [~] |
+| b122 | 11. 4. 1852 [~] | N. [priimek ~] (brez imena) | 3 | [~] | — | todtgeboren |
+| b122 | 12. 4. 1852 [~] | Jonathan [priimek ~] | 24 | m | 68 | [~] |
+| b122 | 15. 4. 1852 [~] | Mathias [priimek ~] | 13 | m | 3 | Zehrfieber [~] |
+| b122 | 15. 4. 1852 [~] | Maria [priimek ~] | 3 | ž | 2 dni | Schwäche [~] |
+| b122 | 16. 4. 1852 [~] | Eva [priimek ~] | 34 | ž | 21 | Kindbettfieber [~] |
+| b123 | 26. 4. 1852 [~] | Katharina [priimek ~] | 19 | ž | 41 | Entkräftung [~] |
+| b123 | 9. 6. 1852 [~] | Maria [priimek ~] | 21 | ž | 67 | Auszehrung [~] |
+| b123 | 8. 7. 1852 [~] | N. [priimek ~] (brez imena) | 17 | [~] | — | v viru »ungetauft« [~] |
+| b123 | 23. 7. 1852 [~] | Eva [priimek ~] | 21 | ž | 34 | Auszehrung [~] |
+| b123 | 24. 8. 1852 [~] | Eva [priimek ~] | 40 | ž | 2 | [~] |
+| b123 | 28. 8. 1852 [~] | Eva [priimek ~] | 40 | ž | 2 | [~] |
+| b123 | 7. 9. 1852 [~] | Anton Pedvirz [~] | 54 | m | 2 | Nervenfieber [~]; v viru »Anton Pedvirz« [~] |
+| b124 | 29. 9. 1852 [~] | Maria [priimek ~] | 31 | ž | 66 | Asthma [~] |
+| b124 | 1. 11. 1852 [~] | Katharina [priimek ~] | 19 | ž | 20 | Auszehrung [~] |
+| b124 | 9. 11. 1852 [~] | Johan [priimek ~] | 19 | m | nekaj ted. | Schwäche [~] |
+| b124 | 15. 11. 1852 [~] | Maria [priimek ~] | 24 | ž | 60 | Asthma [~] |
+| b124 | 16. 11. 1852 [~] | Margareta [priimek ~] | 18 | ž | 11 | Auszehrung [~] |
+| b124 | 19. 12. 1852 [~] | Maria Pedvirz [~] | 33 | ž | 11 | Auszehrung [~]; v viru »Maria Pedvirz« [~] |
+
+**Opažanja dela 41 (01735):** 22 gribljskih vpisov; branja pretežno `[~]` (QA z izrezi). V viru »Pedvirz« [~] dvakrat (Anton h. 54; Maria h. 33; 1852) — dobesedno, brez sklepa. Dva vpisa Eva (h. 40, 2 leti) 24. in 28. 8. 1852 sta v viru ločeni vrstici — šteta oba, brez sklepa o morebitni podvojitvi (preveriti v QA).
