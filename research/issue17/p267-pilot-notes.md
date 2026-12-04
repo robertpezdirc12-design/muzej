@@ -2553,3 +2553,10 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 - Dodan workflow `fetch-death.yml` (za dispatch bo uporaben po združitvi na `main`; do takrat prenos teče prek obstoječega `fetch-baptism`, ki sprejme poljubno signaturo, izhod pa prestavim v `death-work/`).
 - Inventarji (Matricula): 01734 = **184 slik**, 01735 = **146 slik**, 04106 = **208 slik** (skupaj 538).
 - Sledi: prenos skenov po knjigah, nato pilotni prepis gribljskih vpisov (samo Griblje, 1:1, brez sklepov o istovetnosti).
+
+### §439 (P885): Pilotni prepis mrliških vpisov iz knjige 01734
+
+- Nov dokument `p271-griblje-mrlici-1to1.md` — prepis samo za Griblje (mrliška knjiga Podzemelj, knjige 01734/01735/04106, vzporedno s krstno serijo od 1797).
+- Pilot: b100 (november 1797 – april 1798), 10 vpisov: Dorothea Bederz, Anna Drinez, Marcus Paderz, Michael Paderz, Maria Simez, Michael Simech, Catharina Savab [~], Dorothea [~], Georgius Kristian, Anna Krishan.
+- Obrazec je tabelaričen (datum pokopa, kraj, hiša, ime, vera, spol, starost, vzrok, pokopališče, duhovnik); branje je pogosto negotovo `[~]` (kurziva).
+- Naslednji korak: nadaljevanje prepisovanja knjige 01734 od b100 proti koncu (do b184 ≈ 1828).
