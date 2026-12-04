@@ -2214,7 +2214,7 @@ Opomba: branje je pogosto negotovo [~].
 | b053 | 23. 1. 1804 | Mathias | Griblje 24 | Marcus Lobutschar | Dorothea Križan | Georgius Rus, Ana Pederz |
 | b054 | 5. 3. 1804 | Maria | Griblje 24 | Nicolaus Vurich | Maria Pefsdiertz | Petrus Pefsdiertz, Dora Pefsdiertz |
 | b054 | 2. 4. 1804 | Anna | Griblje 21 | Joannes Fillak | Dorothea Šimec | Petrus Šimec, Ana Teresia Lohner [~] |
-| b054 | 7. 4. 1804 | Georgius | Griblje 5 | Michael Jakovčič | Ana Galovec | Joannes Luzanič, Maria Bulek [~] |
+| b054 | 7. 4. 1804 | Georgius | Griblje 5 | Michael Jakovčič | Ana Galovec | Joannes Luzanič, Maria Mellek |
 | b055 | 29. 5. 1804 | Catharina (dvojčica) | Griblje 37 | Stanislaus Pefsdiertz | Barbara Požek | Marcus Rus, Dora Pefsdiertz |
 | b055 | 29. 5. 1804 | Dorothea (dvojčica) | Griblje 37 | Stanislaus Pefsdiertz | Barbara Požek | Marcus Rus, Dora Pefsdiertz |
 | b055 | 30. 5. 1804 | Catharina | Griblje 28 | Nicolaus Šimec | Maria Klepec | Joannes Pederz, Maria Rus |
@@ -2229,7 +2229,7 @@ Opomba: na b057 ni gribljskih vpisov. Branje je pogosto negotovo [~].
 
 | Slika | Datum | Otrok | Hiša | Oče | Mati | Botra / boter |
 |---|---|---|---|---|---|---|
-| b058 | 25. 9. 1804 | Michael | Griblje [~] | Mathias Jurajevčič | Maria Jagscha | Marcus Jaglitsch [~], Maria Jurajefschitsch |
+| b058 | 25. 9. 1804 | Michael | Griblje [~] | Mathias Jurajevčič | Maria Jagscha | Marcus Jaglitsch, Maria Jurajefschitsch |
 | b058 | 6. 10. 1804 | Georgius | Griblje 7 | Nicolaus Šunič | Maria Hervath | Michael Jakovčič, Anna Jakovčič |
 | b058 | 12. 10. 1804 | Joannes | Griblje 42 | Mathias Križan | Dorothea Vurič | Joannes Pederz, Dora Pefsdiertz |
 | b058 | 17. 10. 1804 | Maria | Griblje 15 | Michael Brinc | Anna Jurajevčič | Nicolaus Brinc, Dora Pefsdiertz |
@@ -2254,7 +2254,7 @@ Opomba: branje je pogosto negotovo [~].
 | b061 | 12. 2. 1805 | Maria | Griblje 38 | Mathias Dehlich | Catharina Malešič | Marcus Rus, Dorothea Križan |
 | b062 | 11. 3. 1805 | Joannes | Griblje 5 | Joannes Jakovčič | Anna Kambič | Joannes Filak, Dorothea Jakovčič |
 | b062 | 6. 4. 1805 | Georgius | Griblje 21 | Georgius Križan | Anna Križan | Mathias Klobučar, Dorothea Križan |
-| b063 | 22. 4. 1805 | Anna | Griblje 3 | Matheus Križan | Catharina Cuerich | Joannes Tomej [~], Maria Feliak |
+| b063 | 22. 4. 1805 | Anna | Griblje 3 | Matheus Križan | Catharina Cuerich | Joanes Simec, Maria Fielak |
 | b063 | 11. 5. 1805 | Anna | Griblje 26 | Nicolaus Brinz | Catharina Križan | Georgius Križan, Maria Poshek |
 | b063 | 26. 7. 1805 | Michael | Griblje 6 | Michael Jakovčič | Anna Kovačič | Joannes Millek, Mathias ... [~] |
 | b064 | 19. 8. 1805 | Matheus | Griblje 20 | Peter Pezdirc | Anna Starešinič | Michael Vurič, Anna Križan |

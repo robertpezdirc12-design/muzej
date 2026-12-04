@@ -2506,3 +2506,8 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 - b035: Anna Jakovchich. b041: Michael Poschek. b043: Michael Posheg.
 - b045: druga botra je Ana Jakovchich (ne Joana Schovchich).
 - Brez enoličnega branja: b038 Anna Jepat/Jefat.
+
+## Nadaljevanje 432: Pregled botrov 01729 b054–b063 (P875)
+
+- b054: Georgius — Maria Mellek. b058: Marcus Jaglitsch. b063: Anna — Joanes Simec, Maria Fielak.
+- Brez enoličnega branja: b054 Ana Teresia Lohner/Lokner, b060 oba vpisa, b063 Michael (»Joan. Milleg et uxor«).
