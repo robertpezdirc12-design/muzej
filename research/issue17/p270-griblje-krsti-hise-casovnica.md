@@ -615,8 +615,8 @@ Skupaj 1586 vpisov; 81 različnih hišnih številk (1–88, ne vse so zasedene);
 | 25. 10. 1845 | Martin | **Marcus Pedirz** | Anna Krischan | 01730 / b115 |
 | 8. 12. 1847 | Agnes | Markus [~] | Maria [~] | 01730 / b141 |
 | 20. 11. 1848 | Nikolaus | **Markus Pedirz** | Anna Jakoščič | 01731 / b007 |
-| 15. 5. 1850 | Peter | Georg [~] | Anna [~] | 01731 / b020 |
-| 16. 5. 1850 | Jakob | Martin [~] | Agnes [~] | 01731 / b020 |
+| 15. 5. 1850 | Peter | Georg [~] | Anna Pedirz | 01731 / b020 |
+| 16. 5. 1850 | Jakob | Martin Simonič | Agnes [~] | 01731 / b020 |
 | 17. 12. 1850 | Katharina | Mathias Filak | Katharina [~] | 01731 / b026 |
 | 16. 3. 1852 | Anna | **Markus Pedirz** | Anna Krischan | 01731 / b034 |
 | 24. 6. 1853 | Anna | Martin [~] | Maria [~] | 01731 / b041 |
@@ -1019,7 +1019,7 @@ Skupaj 1586 vpisov; 81 različnih hišnih številk (1–88, ne vse so zasedene);
 | 23. 5. 1854 | Peter | **Johann Pedirz** | Maria Leisig | 01731 / b047 |
 | 6. 1. 1862 | Katharina | Peter Simić | Maria Peček | 01731 / b104 |
 | 15. 10. 1864 | Maria | Mathias Dehlić | Maria Husič | 01731 / b124 |
-| 12. 5. 1868 | Anna | Mathias [~] | Maria Husić | 01731 / b160 |
+| 12. 5. 1868 | Anna | Mathias Dehlič | Maria Husić | 01731 / b160 |
 | 14. 7. 1872 | Mathias | Mathias Dehlič | Maria Husić | 04104 / b020 |
 | 24. 3. 1875 | Johann | Mathias Dehlič | Maria Husič | 04104 / b050 |
 | 18. 12. 1877 | Nicolaus | Mathias Dehlič | Maria Husič | 04104 / b092 |
@@ -1042,7 +1042,7 @@ Skupaj 1586 vpisov; 81 različnih hišnih številk (1–88, ne vse so zasedene);
 | 18. 7. 1846 | Anna | Michael Husič | Katharina Krischan | 01730 / b124 |
 | 8. 12. 1846 | Anna | Martin Filak | Anna [~] | 01730 / b128 |
 | 17. 2. 1848 | Mathias | Markus [~] | Katharina [~] | 01731 / b003 |
-| 6. 6. 1850 | Katharina | Georg [~] | Anna [~] | 01731 / b020 |
+| 6. 6. 1850 | Katharina | **Georg Pedirz** | Anna [~] | 01731 / b020 |
 | 22. 1. 1855 | Mathias | Michael Husič | Maria [~] | 01731 / b050 |
 | 10. 10. 1855 | Maria | Georg Šimic | **Anna Pedirz** | 01731 / b055 |
 | 20. 9. 1856 | Katharina | Michael Husič | Maria [~] | 01731 / b061 |
@@ -1263,7 +1263,7 @@ Skupaj 1586 vpisov; 81 različnih hišnih številk (1–88, ne vse so zasedene);
 | 7./8. 4. 1832 | Marcus | **Mathias Pidirz** | Maria Jaklevič | 01730 / b021 |
 | 31. 1. 1845 | Georg | **Georg Pedirz** | Catharina Starošinič | 01730 / b109 |
 | 14. 10. 1847 | Mathias | Georg Pedirz | Katharina [~] | 01730 / b138 |
-| 22. 3. 1850 | Maria | **Georg Pedirz** | Katharina [~] | 01731 / b018 |
+| 22. 3. 1850 | Maria | **Georg Pedirz** | Katharina Starašinič | 01731 / b018 |
 | 5. 2. 1853 | Anna | **Georg Pedirz** | Katharina Tomašič | 01731 / b038 |
 | 23. 5. 1858 | Joannes | **Georg Perdirec** | Katharina Starasinić | 01731 / b075 |
 | 18. 4. 1861 | Marcus | **Georg Pezdirec** | Katharina Starasinić | 01731 / b098 |

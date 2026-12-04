@@ -634,7 +634,7 @@ Slika b001 je platnica, b002 naslovni list (»Podzemelj R 1848–1870«). Nova k
 | b017 | 6. 2. 1850 | Georg | Griblje 10 | Georg Jakoščič | Katharina [~] | Georg [~], Katharina [~] |
 | b018 | 10. 3. 1850 | Joseph | Griblje 4 | Georg [~] | Katharina Puja | Joseph Kovač, Maria Novak |
 | b018 | 21. 3. 1850 | Maria | Griblje 24 | Johann [~] | Anna [~] | Georg Jakoščič, [~] |
-| b018 | 22. 3. 1850 | Maria | Griblje 42 | **Georg Pedirz** | Katharina [~] | **Markus Pedirz**, **Maria Pedirz** |
+| b018 | 22. 3. 1850 | Maria | Griblje 42 | **Georg Pedirz** | Katharina Starašinič | **Markus Pedirz**, **Maria Pedirz** |
 
 **Opažanja dela 4 (01731):** 13 vpisov; v tej knjigi skupaj 74, v obeh knjigah 426.
 
@@ -646,10 +646,10 @@ Slika b001 je platnica, b002 naslovni list (»Podzemelj R 1848–1870«). Nova k
 | b019 | 20. 4. 1850 | N. Milch (mrtvorojen) | Griblje 22 | [~] Milch | [~] | — (mrtvorojen) |
 | b019 | 23. 4. 1850 | Georg | Griblje 16 | Mathias Klobučar | Margaretha [~] | Markus Milch, Katharina [~] |
 | b019 | 28. 4. 1850 | Markus | Griblje 30 | **Markus Pedirz** | Anna [~] | Georg [~], Katharina [~] |
-| b020 | 15. 5. 1850 | Peter | Griblje 20 | Georg [~] | Anna [~] | Markus Jakoščič, [~] |
-| b020 | 16. 5. 1850 | Jakob | Griblje 20 | Martin [~] | Agnes [~] | Georg [~], Maria [~] |
+| b020 | 15. 5. 1850 | Peter | Griblje 20 | Georg [~] | Anna Pedirz | Markus Jakoščič, [~] |
+| b020 | 16. 5. 1850 | Jakob | Griblje 20 | Martin Simonič | Agnes [~] | Georg [~], Maria [~] |
 | b020 | 24. 5. 1850 | Johann | Griblje 41 | **Georg Pedirz** | Anna [~] | Nikolaus [~], Maria [~] |
-| b020 | 6. 6. 1850 | Katharina | Griblje 34 | Georg [~] | Anna [~] | **Georg Pedirz**, Katharina Novak |
+| b020 | 6. 6. 1850 | Katharina | Griblje 34 | **Georg Pedirz** | Anna [~] | **Georg Pedirz**, Katharina Novak |
 
 **Opažanja dela 5 (01731):** slike b021 in b022 sta ponovni posnetki istega odprtja (str. 35–36) z vloženima listinama (mrliško potrdilo 1901 in krstni list 1931 za Gradac št. 68), ki del vpisov prekrivata — gribljski vpisi so že zajeti z b020. 8 vpisov; v tej knjigi skupaj 82, v obeh knjigah 434.
 
@@ -1187,7 +1187,7 @@ Slika b001 je platnica, b002 naslovni list (»Podzemelj R 1848–1870«). Nova k
 
 | Slika | Datum | Otrok | Hiša | Oče | Mati | Botra / boter |
 |---|---|---|---|---|---|---|
-| b160 | 12. 5. 1868 | Anna | Griblje 33 | Mathias [~] | Maria Husić | Mathe Stubler, Meta Brodarič |
+| b160 | 12. 5. 1868 | Anna | Griblje 33 | Mathias Dehlič | Maria Husić | Mathe Stubler, Meta Brodarič |
 | b160 | 4. 6. 1868 | Peter | Griblje 69 | Janez Husić | Bara Prijanović | Janez Brinc, Ana Pezdirec |
 | b161 | 12. 6. 1868 | Joanes | Griblje 44 | Mathias Štrucelj | Agnes Klobučar | Peter Klobučar, Bara Kraus |
 | b161 | 16. 6. 1868 | Margareta | Griblje 40 | Joanes Pezdirec | Anna Jakoščič | Janez Klobučar, Maria Šimić |

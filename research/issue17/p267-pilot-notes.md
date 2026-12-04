@@ -1956,3 +1956,8 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 
 - Preverjene zadnje slike 1885 (del 48–49); na b195, b197 in b198 ni gribljskih vpisov, b200 je platnica. S tem je preverba knjige 04104 (b003–b200) v celoti končana, enako kot predhodno 01729, 01730 in 01731.
 - Popravki: b193 mati Michaela (h. 24) Barbara, roj. Jakobčič (ne Jaklevič) in botra Maria Stubler (ne Hubler); b194 oče Janeza (h. 58) Janez Poček (ne Pešk); b196 mati Katharina-e (h. 2) Anna, roj. Jakoščič (ne Jakoševič) in boter Mathias Žunič (ne Kunec).
+
+## Nadaljevanje 342: Ponovna preverba delnih branj 01731 (b015, b018, b020, b160) na 2× izrezih (P732–P733)
+
+- Popravki: b160 oče Ana-e (h. 33) Mathias Dehlič (v viru »Deslisch«; isti par Mathias Dehlič × Maria Husić, h. 33, tudi 1872 v 04104 b020); b018 mati Maria-e (h. 42) Katharina Starašinič; b020 mati Petra (h. 20) Anna Pedirz, oče Jakoba (h. 20) Martin Simonič in oče Katharina-e (h. 34) Georg Pedirz.
+- Ostala mesta na b015 (Agnes h. 69, Anna h. 23, mati Maria-e h. 36) ter več botrov na b018/b020 tudi na 2× povečavi ostajajo negotova in obdržijo [~].

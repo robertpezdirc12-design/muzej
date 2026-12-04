@@ -8,10 +8,10 @@ Pregled je izpeljan iz registra `p269-griblje-krsti-register.csv` (prepis p268, 
 |---|---:|---:|---:|---:|---:|---:|
 | 01729 | 516 | 115 | 26 | 43 | 86 | 8 |
 | 01730 | 352 | 82 | 33 | 43 | 74 | 4 |
-| 01731 | 425 | 208 | 86 | 100 | 168 | 2 |
+| 01731 | 425 | 206 | 83 | 98 | 168 | 2 |
 | 04104 | 293 | 6 | 2 | 0 | 4 | 0 |
 
-Kontrolni seznam (očetov ali materin priimek negotov/manjka): **283 vpisov**. Pri preverbi ima prednost očetov priimek, ker nosi družinsko pripadnost otroka v poznejših virih.
+Kontrolni seznam (očetov ali materin priimek negotov/manjka): **281 vpisov**. Pri preverbi ima prednost očetov priimek, ker nosi družinsko pripadnost otroka v poznejših virih.
 
 ## Kontrolni seznam
 
@@ -187,15 +187,14 @@ Kontrolni seznam (očetov ali materin priimek negotov/manjka): **283 vpisov**. P
 | 01731 / b017 | 6. 2. 1850 | Georg | 10 | Georg Jakoščič | Katharina [~] | materin priimek |
 | 01731 / b018 | 10. 3. 1850 | Joseph | 4 | Georg [~] | Katharina Puja | očetov priimek |
 | 01731 / b018 | 21. 3. 1850 | Maria | 24 | Johann [~] | Anna [~] | očetov priimek, materin priimek |
-| 01731 / b018 | 22. 3. 1850 | Maria | 42 | **Georg Pedirz** | Katharina [~] | materin priimek |
 | 01731 / b019 | 1. 4. 1850 | Georg | 2 | Johann [~] | Anna [~] | očetov priimek, materin priimek |
 | 01731 / b019 | 20. 4. 1850 | N. Milch (mrtvorojen) | 22 | [~] Milch | [~] | očetov priimek, materin priimek |
 | 01731 / b019 | 23. 4. 1850 | Georg | 16 | Mathias Klobučar | Margaretha [~] | materin priimek |
 | 01731 / b019 | 28. 4. 1850 | Markus | 30 | **Markus Pedirz** | Anna [~] | materin priimek |
-| 01731 / b020 | 15. 5. 1850 | Peter | 20 | Georg [~] | Anna [~] | očetov priimek, materin priimek |
-| 01731 / b020 | 16. 5. 1850 | Jakob | 20 | Martin [~] | Agnes [~] | očetov priimek, materin priimek |
+| 01731 / b020 | 15. 5. 1850 | Peter | 20 | Georg [~] | Anna Pedirz | očetov priimek |
+| 01731 / b020 | 16. 5. 1850 | Jakob | 20 | Martin Simonič | Agnes [~] | materin priimek |
 | 01731 / b020 | 24. 5. 1850 | Johann | 41 | **Georg Pedirz** | Anna [~] | materin priimek |
-| 01731 / b020 | 6. 6. 1850 | Katharina | 34 | Georg [~] | Anna [~] | očetov priimek, materin priimek |
+| 01731 / b020 | 6. 6. 1850 | Katharina | 34 | **Georg Pedirz** | Anna [~] | materin priimek |
 | 01731 / b024 | 24. 8. 1850 | Maria | 39 | Joseph [~] | Maria Krischan | očetov priimek |
 | 01731 / b025 | 1. 10. 1850 | Maria | 31 | Anton [~] | Maria Filak | očetov priimek |
 | 01731 / b026 | 22. 11. 1850 | Jakob | 24 | Jakob [~] | Maria Leljak | očetov priimek |
@@ -285,7 +284,6 @@ Kontrolni seznam (očetov ali materin priimek negotov/manjka): **283 vpisov**. P
 | 01731 / b128 | 26. 3. 1865 | Anna | 53 | **Joanes Pezdirec** | Anna [~] | materin priimek |
 | 01731 / b144 | 1. 11. 1866 | mrtvorojeni otrok (Todtgeboren) | 58 | Markus Peček [~] | Anna Brinc | očetov priimek |
 | 01731 / b148 | 16./17. 5. 1867 | Maria (nezakonska [~]) | 70 | — | Maria Rom | očetov priimek |
-| 01731 / b160 | 12. 5. 1868 | Anna | 33 | Mathias [~] | Maria Husić | očetov priimek |
 | 04104 / b047 | 7./9. 1. 1875 | Nicolaus (Mirko) | 30 | — (oče ni vpisan) | Theresia Perkovac | očetov priimek |
 | 04104 / b048 | 13. 1. 1875 | Mathias | 45 | — (oče ni vpisan) | Anna Štraus | očetov priimek |
 | 04104 / b072 | 25. 8. 1876 | (brez imena, »Nothgetauft« ni vpisan — vpis brez krsta) | 55 | — (oče ni vpisan) | Agnes Marin | očetov priimek |
