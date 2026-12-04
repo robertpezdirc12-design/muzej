@@ -9,9 +9,9 @@ Pregled je izpeljan iz registra `p269-griblje-krsti-register.csv` (prepis p268, 
 | 01729 | 516 | 101 | 12 | 20 | 83 | 8 |
 | 01730 | 352 | 81 | 30 | 42 | 72 | 4 |
 | 01731 | 425 | 162 | 40 | 60 | 139 | 1 |
-| 04104 | 293 | 6 | 2 | 0 | 4 | 0 |
+| 04104 | 293 | 2 | 1 | 0 | 1 | 0 |
 
-Kontrolni seznam (očetov ali materin priimek negotov/manjka): **201 vpisov**. Pri preverbi ima prednost očetov priimek, ker nosi družinsko pripadnost otroka v poznejših virih.
+Kontrolni seznam (očetov ali materin priimek negotov/manjka): **200 vpisov**. Pri preverbi ima prednost očetov priimek, ker nosi družinsko pripadnost otroka v poznejših virih.
 
 ## Kontrolni seznam
 
@@ -207,7 +207,6 @@ Kontrolni seznam (očetov ali materin priimek negotov/manjka): **201 vpisov**. P
 | 04104 / b047 | 7./9. 1. 1875 | Nicolaus (Mirko) | 30 | — (oče ni vpisan) | Theresia Perkovac | očetov priimek |
 | 04104 / b048 | 13. 1. 1875 | Mathias | 45 | — (oče ni vpisan) | Anna Štraus | očetov priimek |
 | 04104 / b072 | 25. 8. 1876 | (brez imena, »Nothgetauft« ni vpisan — vpis brez krsta) | 55 | — (oče ni vpisan) | Agnes Marin | očetov priimek |
-| 04104 / b081 | 23. 3. 1877 | Maria | 56 | Daniel [~] | Anna Tomec | očetov priimek |
 | 04104 / b102 | 2./3. 10. 1878 | Johann | 6 | — (oče ni vpisan) | Maria Jakoščič | očetov priimek |
 | 04104 / b109 | 19./20. 4. 1879 | Georg | 34 | — (oče ni vpisan) | Anna Filak | očetov priimek |
 | 04104 / b134 | 1./2. 12. 1880 | Barbara | 5 | — (oče ni vpisan) | Maria Strucelj | očetov priimek |

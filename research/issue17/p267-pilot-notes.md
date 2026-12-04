@@ -2151,3 +2151,11 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 - b148: pri Maria-i (h. 70) je očetovo polje prazno, vpisana le mati Maria Rom z opombo o izvoru — oznaka »nezakonska« brez [~].
 - b150: botra Maria-e (h. 6) **Margarita Voltak** (v viru »Margareta Voltakova«).
 - S tem so v 01731 obdelana vsa mesta z [~] iz prvega prepisa; preostala [~] v tej knjigi so le še posamezna neenolična mesta (botrini priimki ipd.).
+
+## Nadaljevanje 375: Ponovna preverba 04104 (P796–P797)
+
+- b006: botrina Josef-a (h. 5) **Marjeta Tutar** (v viru »Marjeta Tutar«).
+- b070: botrina Miklavža (h. 15) **Maria Skrije** — branje potrjeno, [~] odstranjen.
+- b081: oče Maria-e (h. 56) **Daniel Stua**; vpis očeta je v viru prečrtan (otrok je bil po zapisu na levi strani naknadno pozakonjen z naknadno sklenjeno zakonsko zvezo).
+- b164: botrina Petra (h. 57) **Maria Krucelj** (ne Kucelj).
+- Brez spremembe: b170 (boter Johann [~] tudi na povečavi neenoličen), b183 (oče Georg [~] Šuštaršič/Suskovič neenolično). Vpisi 04104 brez vpisanega očeta so v viru res brez očeta (nezakonski) in niso bralna negotovost.

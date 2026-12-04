@@ -1589,7 +1589,7 @@ Skupaj 1586 vpisov; 81 različnih hišnih številk (1–88, ne vse so zasedene);
 | 27. 8. 1847 | Mathias | Markus Krischan | Maria [~] | 01730 / b137 |
 | 14. 2. 1858 | Barbara | Johann Tomić | Maria Jakoščič | 01731 / b073 |
 | 27. 1. 1862 | Joanes | Johann Simić | Maria Jakoščič | 01731 / b104 |
-| 23. 3. 1877 | Maria | Daniel [~] | Anna Tomec | 04104 / b081 |
+| 23. 3. 1877 | Maria | Daniel Stua (vpis očeta v viru prečrtan, otrok naknadno pozakonjen) | Anna Tomec | 04104 / b081 |
 | 1./2. 7. 1884 | Anna | — (oče ni vpisan) | Anna Šimec | 04104 / b179 |
 
 ## Griblje 57 — 12 krstov

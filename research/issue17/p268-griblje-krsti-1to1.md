@@ -1290,7 +1290,7 @@ Slika b001 je platnica, b002 naslovni list (»Podzemelj R 1848–1870«). Nova k
 | b005 | 12./13. 2. 1871 | Katharina | Griblje 24 | Mathias Kambič | Katarina Brinc | Mathias Stubler, Bara Brodarič |
 | b005 | 21. 2. 1871 | Joanes | Griblje 23 | Mathias Brinc | Maria Millik | Marko Klobučar, Maria Urh |
 | b005 | 25. 2. 1871 | Anna | Griblje 60 | Georg Želko | Catharina Križan | Janez Filak, Margareth Pezdirec |
-| b006 | 17. 3. 1871 | Joseph | Griblje 5 | Johann Štrucelj | Maria Starašinić | Mathias Žugelj, Marjeta [~] |
+| b006 | 17. 3. 1871 | Joseph | Griblje 5 | Johann Štrucelj | Maria Starašinić | Mathias Žugelj, Marjeta Tutar |
 | b007 | 18. 4. 1871 | Maria | Griblje 46 | Marko Klobučar | Katharina Milik | Peter Perdirec, Neža Štrucelj |
 | b008 | 8./9. 5. 1871 | Mathias | Griblje 69 | Johann Husić | Bara Prijanović | Janez Brinc, Anna Perdirec |
 | b008 | 11. 5. 1871 | Peter | Griblje 12 | Joanes Dragoš | Anna Dragoš | Peter Jakoščič, Katarina Jakoščič |
@@ -1504,7 +1504,7 @@ Opomba: na b065 in b067 ni vpisov z rojstnim krajem Griblje (na b065 je le opomb
 |---|---|---|---|---|---|---|
 | b069 | 19./20. 5. 1876 | Joannes | Griblje 16 | Mathias Filak | Anna Nemanić | Georg Željko, Dorothea Križan |
 | b070 | 3. 7. 1876 | Anna | Griblje 7 | Joannes Totter | Catharina Križan | Anton Kure, Maria Totter |
-| b070 | 8. 7. 1876 | Nicolaus | Griblje 15 | Nicolaus Muc | Margaretha Jaklič | Johann Kralj, Maria Skrije [~] |
+| b070 | 8. 7. 1876 | Nicolaus | Griblje 15 | Nicolaus Muc | Margaretha Jaklič | Johann Kralj, Maria Skrije |
 | b071 | 1. 8. 1876 | Katharina | Griblje 22 | Johann Milek | Maria Pezdirec | Anton Brodarič, Maria Milek |
 | b072 | 25. 8. 1876 | (brez imena, »Nothgetauft« ni vpisan — vpis brez krsta) | Griblje 55 | — (oče ni vpisan) | Agnes Marin | — |
 
@@ -1542,7 +1542,7 @@ Opomba: na b084 ni gribljskih vpisov.
 
 | Slika | Datum | Otrok | Hiša | Oče | Mati | Botra / boter |
 |---|---|---|---|---|---|---|
-| b081 | 23. 3. 1877 | Maria | Griblje 56 | Daniel [~] | Anna Tomec | Mathias Urh, Barbara Brodarič |
+| b081 | 23. 3. 1877 | Maria | Griblje 56 | Daniel Stua (vpis očeta v viru prečrtan, otrok naknadno pozakonjen) | Anna Tomec | Mathias Urh, Barbara Brodarič |
 | b081 | 29./30. 3. 1877 | Mathias | Griblje 65 | Mathias Milek | Katharina, roj. Starašinić | Peter Pezdirec, Anna Hustar |
 | b082 | 30. 4. 1877 | Johann | Griblje 74 | Mathias Kambič | Catharina Brinc | Anton Brodarič, Maria Milek |
 | b083 | 8. 5. 1877 | Markus | Griblje 28 | Georg Požek | Margaretha, roj. Kuhar | Mathias Milek, Barbara Kure |
@@ -1832,7 +1832,7 @@ Opomba: na b161 se leto 1882 zaključi (št. 104–106, »Incipit Annus Domini 1
 | b163 | 26. 2. 1883 | Josef | Griblje 7 | Andreas Totter | Margaretha Strucelj | Georg Šimec, Maria Strucelj |
 | b163 | 2. 3. 1883 | Anna | Griblje 59 | Nikolaus Šimec | Katharina, roj. Jakoščič | Peter Klobučar, Barbara Brodarič |
 | b164 | 17. 3. 1883 | Margaritha | Griblje 8 | Johann Jakoščič | Maria Urh | Marko Klobučar, Anna Dragoš |
-| b164 | 21. 3. 1883 | Peter | Griblje 57 | Peter Perdirec | Maria Županič | Jure Brodarič, Maria Kucelj [~] |
+| b164 | 21. 3. 1883 | Peter | Griblje 57 | Peter Perdirec | Maria Županič | Jure Brodarič, Maria Krucelj |
 
 **Opažanja dela 40 (04104):** 8 vpisov (med njimi dvojčka h.68); v tej knjigi skupaj 235, v vseh knjigah 1012.
 
