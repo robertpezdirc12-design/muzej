@@ -1772,8 +1772,8 @@ Opomba: na b147 ni gribljskih vpisov; na tej strani se leto 1881 zaključi (»Fi
 | b146 | 6./7. 11. 1881 | Johann | Griblje 6 | Mathias Jakoščič | Anna, roj. Željko | Georg Željko, Katharina Žunič |
 | b146 | 15. 11. 1881 | Anna | Griblje 22 | Johann Milek | Maria Perdirec | Johann Stubler, Barbara Brodarič |
 | b146 | 29. 11. 1881 | Maria | Griblje 42 | Georg Pezdirec | Dorothea, roj. Križan | Mathias Urh, Katharina Križan |
-| b148 | 8. 1. 1882 | Anna | Griblje 45 | — (oče ni vpisan) | Anna Straus | Miha Hušič, Anna Milek [~] |
-| b148 | 21. 1. 1882 | Maria | Griblje 15 | Johann Krasovec [~] | Maria Butala | Mathias Žunič, Anna Kralj |
+| b148 | 8. 1. 1882 | Anna | Griblje 45 | — (oče ni vpisan) | Anna Straus | Miha Hušič, Anna Milek |
+| b148 | 21. 1. 1882 | Maria | Griblje 15 | Johann Krasovec | Maria Butala | Mathias Žunič, Anna Kralj |
 
 **Opažanja dela 36 (04104):** 6 vpisov; v tej knjigi skupaj 206, v vseh knjigah 983.
 
@@ -1781,7 +1781,7 @@ Opomba: na b147 ni gribljskih vpisov; na tej strani se leto 1881 zaključi (»Fi
 
 | Slika | Datum | Otrok | Hiša | Oče | Mati | Botra / boter |
 |---|---|---|---|---|---|---|
-| b149 | 29. 1. 1882 | Johann | Griblje 27 | Johann Kuhar | Catharina Klobučar | Johann Požek, Maria Pinc |
+| b149 | 29. 1. 1882 | Johann | Griblje 27 | Johann Kuhar | Catharina Klobučar | Johann Požek, Maria Šimec |
 | b150 | 27./28. 2. 1882 | Agnes | Griblje 11 | Mathias Žunič | Katharina, roj. Dragoš | Georg Šimec, Anna Jakoščič |
 | b150 | 28. 2. 1882 | Mathias | Griblje 73 | Nikolaus Županič | Katharina, roj. Pezdirec | Johann Županič, Maria Starašinič |
 | b151 | 15./16. 3. 1882 | Katharina | Griblje 1 | Nikolaus Željko | Maria Križan | Jure Željko, Katharina Željko |
@@ -1794,7 +1794,7 @@ Opomba: na b147 ni gribljskih vpisov; na tej strani se leto 1881 zaključi (»Fi
 
 | Slika | Datum | Otrok | Hiša | Oče | Mati | Botra / boter |
 |---|---|---|---|---|---|---|
-| b153 | 13./14. 6. 1882 | Maria | Griblje 31 | Joannes Požek | Maria, roj. Borine [~] | Anton Brodarič, Katharina Kuhar |
+| b153 | 13./14. 6. 1882 | Maria | Griblje 31 | Joannes Požek | Maria, roj. Brinc | Anton Brodarič, Katharina Kuhar |
 | b154 | 14. 8. 1882 | Johann | Griblje 65 | Mathias Milek | Catharina Starašinič | Peter Perdirec, Barbara Adlešič |
 | b155 | 23. 8. 1882 | Maria | Griblje 41 | Mathias Hušič | Agnes, roj. Jakoščič | Johann Jakoščič, Maria Jakoščič |
 | b156 | 11./12. 10. 1882 | Barbara | Griblje 5 | Peter Brinc | Maria Starašinič, vdova Strucelj | Jakob Totter, Dora Križan |

@@ -466,7 +466,7 @@ Skupaj 1586 vpisov; 81 različnih hišnih številk (1–88, ne vse so zasedene);
 | 15. 2. 1870 | Margareth | Nikolaus Muc | Margareta Jaklić | 01731 / b177 |
 | 15. 1. 1873 | Anna | Nicolaus Muc | Margareta Jaklić | 04104 / b026 |
 | 8. 7. 1876 | Nicolaus | Nicolaus Muc | Margaretha Jaklič | 04104 / b070 |
-| 21. 1. 1882 | Maria | Johann Krasovec [~] | Maria Butala | 04104 / b148 |
+| 21. 1. 1882 | Maria | Johann Krasovec | Maria Butala | 04104 / b148 |
 
 ## Griblje 16 — 14 krstov
 
@@ -973,7 +973,7 @@ Skupaj 1586 vpisov; 81 različnih hišnih številk (1–88, ne vse so zasedene);
 | 1. 12. 1876 | Nikolaus | Nikolaus Županić | Katharina, roj. Pezdirec | 04104 / b077 |
 | 23. 11. 1879 | Johann | Miko Županič | Katharina Perdirec | 04104 / b118 |
 | 11. 6. 1880 | Joannes | Johann Požek | Maria, roj. Brinc | 04104 / b127 |
-| 13./14. 6. 1882 | Maria | Joannes Požek | Maria, roj. Borine [~] | 04104 / b153 |
+| 13./14. 6. 1882 | Maria | Joannes Požek | Maria, roj. Brinc | 04104 / b153 |
 | 29. 1. 1885 | Martin (dvojček) | Martin Papič | Maria, roj. Totar | 04104 / b187 |
 | 29. 1. 1885 | Anna (dvojčica) | Martin Papič | Maria, roj. Totar | 04104 / b187 |
 

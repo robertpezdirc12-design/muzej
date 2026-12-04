@@ -1921,3 +1921,8 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 
 - Preverjene slike 1881 (dela 34–36); popravki v p268 in izpeljanih datotekah.
 - Popravki: b140 boter Georg-a (h. 38) potrjen Jakob Totter; b141 boter Georg-a (h. 49) Mathias Dehlič (ne Pehlić) in mati Ana-e (h. 20) Katharina, roj. Dehlič (ne Pehlić); b142 boter Ana-e (h. 8) potrjen Marko Klobučar; b143 botra Dorothea-e (h. 14) Anna Kambič (ne Rambič); b144 botra Nikolaus-a (h. 57) Maria Brinc (ne Pinc); b146 boter Ana-e (h. 22) Johann Stubler (ne Lubler).
+
+## Nadaljevanje 335: Preverba negotovih branj 04104, slike b147–b154 (P718–P719)
+
+- Preverjene slike 1881–1882 (dela 36–38); na b147 ni gribljskih vpisov (zaključek leta 1881); popravki v p268 in izpeljanih datotekah.
+- Popravki: b148 botra Ana-e (h. 45) potrjena Anna Milek in oče Maria-e (h. 15) potrjen Johann Krasovec; b149 botra Johanna (h. 27) Maria Šimec (ne Pinc); b153 mati Maria-e (h. 31) Maria, roj. Brinc (ne Borine).
