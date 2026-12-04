@@ -3141,3 +3141,9 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 - V `p271` dodan del 22 knjige 04106: slike b065–b067 (junij–november 1867), 3 gribljski vpisi; skupaj zdaj 1080 vpisov. Slika b065 brez gribljskih vpisov.
 - Oblika »Pezdirc«: Maria (avg. 1867, h. 46); neštet Miko Pezdirc (Krasinec, sep. 1867).
 - Naslednji korak: 04106 b068 naprej.
+
+### §538 (P984): Mrliški prepis 04106 b068–b070
+
+- V `p271` dodan del 23 knjige 04106: slike b068–b070 (november 1867 – marec 1868), 2 gribljska vpisa; skupaj zdaj 1082 vpisov. Slika b069 brez gribljskih vpisov.
+- Neštet Mathias Pezdirc (Boršt, jan. 1868).
+- Naslednji korak: 04106 b071 naprej.

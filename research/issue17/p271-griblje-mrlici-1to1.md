@@ -1801,3 +1801,12 @@ Nov tiskan obrazec »Sterb-Buch«: datum smrti/pokopa, kraj, hišna št., ime in
 | b067 | 6. 11. 1867 | Nicolaus [priimek ~] | 18 | m | 2½ | Ruhr |
 
 **Opažanja dela 22 (04106):** 3 gribljski vpisi; slika b065 brez gribljskih vpisov. Neštet sorodni vpis: Miko Pezdirc (5. 9. 1867, Krasinec, h. 46, 1½ leta) — le tu, brez sklepa.
+
+## Knjiga 04106, del 23: slike b068–b070 (november 1867 – marec 1868)
+
+| Slika | Datum smrti | Pokojni/-a | Hiša | Spol | Starost | Vzrok / opomba |
+|---|---|---|---|---|---|---|
+| b068 | 28. 11. 1867 | Andrej [priimek ~] | 7 | m | 1 mes. | Fraisen |
+| b068 | 27. 12. 1867 | Marko [priimek ~] | 51 | m | 1½ | Fraisen |
+
+**Opažanja dela 23 (04106):** 2 gribljska vpisa; slika b069 brez gribljskih vpisov. Neštet sorodni vpis: Mathias Pezdirc (21. 1. 1868, kraj Boršt [~], h. 28, 64 let) — le tu, brez sklepa.
