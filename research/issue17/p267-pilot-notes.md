@@ -3111,3 +3111,9 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 - V `p271` dodan del 17 knjige 04106: slike b050–b052 (september 1865 – marec 1866), 4 gribljski vpisi; skupaj zdaj 1055 vpisov.
 - »Pezdirc«: Maria (h. 14, dec. 1865); neštet Josef Pezdirc (Podzemelj).
 - Naslednji korak: 04106 b053 naprej.
+
+### §533 (P979): Mrliški prepis 04106 b053–b055
+
+- V `p271` dodan del 18 knjige 04106: slike b053–b055 (marec – maj 1866), 2 gribljska vpisa; skupaj zdaj 1057 vpisov.
+- »Pezdirc«: Mathias (h. 14, maj 1866); nešteta Margareta Pezdirc (Prelože, apr. 1866).
+- Naslednji korak: 04106 b056 naprej.

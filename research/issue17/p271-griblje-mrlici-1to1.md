@@ -1741,3 +1741,12 @@ Nov tiskan obrazec »Sterb-Buch«: datum smrti/pokopa, kraj, hišna št., ime in
 | b052 | 10. 3. 1866 | Anna [priimek ~] | 19 | ž | 64 | Altersschwäche |
 
 **Opažanja dela 17 (04106):** 4 gribljski vpisi. Neštet sorodni vpis: Josef Pezdirc (22. 12. 1865, kraj Podzemelj, h. 10, 36 let) — le tu, brez sklepa.
+
+## Knjiga 04106, del 18: slike b053–b055 (marec 1866 – maj 1866)
+
+| Slika | Datum smrti | Pokojni/-a | Hiša | Spol | Starost | Vzrok / opomba |
+|---|---|---|---|---|---|---|
+| b053 | 26. 3. 1866 | Maria [priimek ~] | 41 | ž | 22 | Abzehrung |
+| b055 | 17. 5. 1866 | Mathias Pezdirc | 14 | m | 1 | Fraisen; v viru priimek zapisan »Pezdirc« |
+
+**Opažanja dela 18 (04106):** 2 gribljska vpisa; slika b054 (ista stran kot b053 z vloženim pismom iz 1859) brez novih vpisov. Neštet sorodni vpis: Margareta Pezdirc (3. 4. 1866, kraj Prelože, h. 4, 40 let, Typhus) — le tu, brez sklepa.
