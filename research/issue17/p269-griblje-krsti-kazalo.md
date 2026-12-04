@@ -10,15 +10,15 @@ Izpeljano programsko iz imenskega prepisa `p268-griblje-krsti-1to1.md` (skripta 
 |---|---|---:|---:|---:|
 | 01729 | 1797–1828 | 516 | 15 | 70 |
 | 01730 | 1829–1847 | 352 | 41 | 71 |
-| 01731 | 1848–1870 | 425 | 129 | 75 |
+| 01731 | 1848–1870 | 425 | 125 | 75 |
 | 04104 | 1871–1885 | 293 | 15 | 74 |
-| **Skupaj** | **1797–1885** | **1586** | **200** | — |
+| **Skupaj** | **1797–1885** | **1586** | **196** | — |
 
 ## Najpogostejši priimki očetov (v vseh knjigah, oblike ločeno)
 
 | Priimek (kot zapisan) | Vpisov |
 |---|---:|
-| Brinc | 97 |
+| Brinc | 98 |
 | Jakoščič | 77 |
 | Križan | 67 |
 | Klobučar | 58 |
@@ -93,7 +93,7 @@ Izpeljano programsko iz imenskega prepisa `p268-griblje-krsti-1to1.md` (skripta 
 | Klobučar | 18 |
 | Pedirz | 18 |
 | Peček | 16 |
-| Brinc | 11 |
+| Brinc | 12 |
 | Šimic | 10 |
 | Krischan | 10 |
 | Pošek | 10 |
@@ -132,13 +132,13 @@ Izpeljano programsko iz imenskega prepisa `p268-griblje-krsti-1to1.md` (skripta 
 | Križan | 267 |
 | Klobučar | 243 |
 | Pezdirec | 197 |
-| Brinc | 195 |
+| Brinc | 196 |
 | Pedirz | 195 |
 | Filak | 181 |
 | Šimec | 170 |
 | Pezdirc | 130 |
 | Dragoš | 123 |
-| Jakovčič | 114 |
+| Jakovčič | 113 |
 | Pesdirz | 108 |
 | Strucelj | 104 |
 | Milch | 104 |
@@ -149,7 +149,7 @@ Izpeljano programsko iz imenskega prepisa `p268-griblje-krsti-1to1.md` (skripta 
 | Pošek | 69 |
 | Brodarič | 69 |
 | Milek | 65 |
-| Urik | 59 |
+| Urik | 60 |
 | Strauss | 53 |
 | Peček | 52 |
 | Millek | 48 |
@@ -181,7 +181,7 @@ Izpeljano programsko iz imenskega prepisa `p268-griblje-krsti-1to1.md` (skripta 
 | Pedersou | 1 | 0 | 0 | 0 | 1 |
 | Pasdirz | 1 | 0 | 0 | 0 | 1 |
 | Pezderka | 1 | 0 | 0 | 0 | 1 |
-| Padrica | 0 | 0 | 1 | 0 | 1 |
+| Padirca | 0 | 0 | 1 | 0 | 1 |
 | Pedice | 0 | 0 | 1 | 0 | 1 |
 | Perdič | 0 | 0 | 0 | 1 | 1 |
 | **Skupaj** | **298** | **190** | **200** | **127** | **815** |

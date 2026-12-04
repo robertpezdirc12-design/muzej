@@ -8,10 +8,10 @@ Pregled je izpeljan iz registra `p269-griblje-krsti-register.csv` (prepis p268, 
 |---|---:|---:|---:|---:|---:|---:|
 | 01729 | 516 | 115 | 26 | 43 | 86 | 8 |
 | 01730 | 352 | 82 | 33 | 43 | 74 | 4 |
-| 01731 | 425 | 308 | 129 | 147 | 228 | 3 |
+| 01731 | 425 | 305 | 124 | 140 | 227 | 3 |
 | 04104 | 293 | 78 | 34 | 28 | 36 | 0 |
 
-Kontrolni seznam (očetov ali materin priimek negotov/manjka): **407 vpisov**. Pri preverbi ima prednost očetov priimek, ker nosi družinsko pripadnost otroka v poznejših virih.
+Kontrolni seznam (očetov ali materin priimek negotov/manjka): **398 vpisov**. Pri preverbi ima prednost očetov priimek, ker nosi družinsko pripadnost otroka v poznejših virih.
 
 ## Kontrolni seznam
 
@@ -263,19 +263,10 @@ Kontrolni seznam (očetov ali materin priimek negotov/manjka): **407 vpisov**. P
 | 01731 / b062 | 1. 11. 1856 | Nicolaus | 43 | Markus [~] | Barbara [~] | očetov priimek, materin priimek |
 | 01731 / b063 | 5. 12. 1856 | Katharina | 29 | Mathias Milch | Katharina [~] | materin priimek |
 | 01731 / b064 | 2. 1. 1857 | Mathias | 41 | Markus [~] | Anna [~] | očetov priimek, materin priimek |
-| 01731 / b067 | 14. 5. 1857 | Anna | 57 | Johann [~] | Maria Filak | očetov priimek |
 | 01731 / b067 | 5. 6. 1857 | Anna | 55 | Jakob [~] | Maria Peček | očetov priimek |
-| 01731 / b068 | 13. 8. 1857 | Joannes | 79 | Josip Križ [~] | Katharina Simić | očetov priimek |
-| 01731 / b068 | 15. 8. 1857 | Catharina | 71 | Johann Štaus | Anna [~] | materin priimek |
-| 01731 / b068 | 21. 8. 1857 | Georg | 18 | Georg Šimić | Margaretha [~] | materin priimek |
-| 01731 / b069 | 13. 9. 1857 | Matthias | 21 | Johann [~] | Barbara Gabrijan | očetov priimek |
-| 01731 / b069 | 11. 10. 1857 | Nicolaus | 20 | Mathias [~] | **Anna Pedice** | očetov priimek |
 | 01731 / b070 | 3. 11. 1857 | Andreas | 28 | — | Maria [~] | očetov priimek, materin priimek |
-| 01731 / b071 | 17. 12. 1857 | Anna | 31 | Johann Filak | Anna [~] | materin priimek |
-| 01731 / b073 | 15. 2. 1858 | Mathias | 36 | Markus Krizan | Anna [~] | materin priimek |
-| 01731 / b073 | 19. 2. 1858 | Anna | 19 | — | Maria Tomić [~] | očetov priimek, materin priimek |
-| 01731 / b073 | 19. 2. 1858 | Maria | 19 | — | Maria Tomić [~] | očetov priimek, materin priimek |
-| 01731 / b073 | 3. 3. 1858 | Catharina | 25 | Michael [~] | Maria Jakovčič [~] | očetov priimek, materin priimek |
+| 01731 / b073 | 19. 2. 1858 | Anna | 19 | — | Maria Simić | očetov priimek |
+| 01731 / b073 | 19. 2. 1858 | Maria | 19 | — | Maria Simić | očetov priimek |
 | 01731 / b074 | 4. 3. 1858 | Maria | 6 | Georg [~] | Katharina Krizman | očetov priimek |
 | 01731 / b074 | 5. 4. 1858 | Anna | 12 | Mathias [~] | Helena Tome | očetov priimek |
 | 01731 / b075 | 23. 5. 1858 | Joannes | 42 | **Georg Perdirec** | Katharina [~] | materin priimek |

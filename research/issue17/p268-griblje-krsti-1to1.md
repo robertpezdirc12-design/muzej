@@ -858,13 +858,13 @@ Slika b001 je platnica, b002 naslovni list (»Podzemelj R 1848–1870«). Nova k
 
 | Slika | Datum | Otrok | Hiša | Oče | Mati | Botra / boter |
 |---|---|---|---|---|---|---|
-| b067 | 14. 5. 1857 | Anna | Griblje 57 | Johann [~] | Maria Filak | [~] |
+| b067 | 14. 5. 1857 | Anna | Griblje 57 | Johann Urik | Maria Filak | [~] |
 | b067 | 5. 6. 1857 | Anna | Griblje 55 | Jakob [~] | Maria Peček | Johann [~], Maria [~] |
-| b068 | 13. 8. 1857 | Joannes | Griblje 79 | Josip Križ [~] | Katharina Simić | Mathias Jakoščič, Maria [~] |
-| b068 | 15. 8. 1857 | Catharina | Griblje 71 | Johann Štaus | Anna [~] | Mathias [~], Maria [~] |
-| b068 | 21. 8. 1857 | Georg | Griblje 18 | Georg Šimić | Margaretha [~] | Mathias Peček, Ana Padrica [~] |
-| b069 | 13. 9. 1857 | Matthias | Griblje 21 | Johann [~] | Barbara Gabrijan | Mathias [~], Maria [~] |
-| b069 | 11. 10. 1857 | Nicolaus | Griblje 20 | Mathias [~] | **Anna Pedice** | Georg Jakoščič, Eva [~] |
+| b068 | 13. 8. 1857 | Joannes | Griblje 79 | Johann Križe | Katharina Simić | Mathias Jakoščič, Maria [~] |
+| b068 | 15. 8. 1857 | Catharina | Griblje 71 | Johann Štaus | Anna Stubler | Mathias Strucel, Maria [~] |
+| b068 | 21. 8. 1857 | Georg | Griblje 18 | Georg Šimić | Margaretha Klepec | Mathias Peček, Ana Padirca |
+| b069 | 13. 9. 1857 | Matthias | Griblje 21 | Johann Brinc | Barbara Gabrijan | Mathias [~], Maria [~] |
+| b069 | 11. 10. 1857 | Nicolaus | Griblje 20 | Mathias Stubler | **Anna Pedice** | Georg Jakoščič, Eva [~] |
 | b069 | 17. 10. 1857 | Michael | Griblje 53 | **Johann Padirec** | Maria Brinc | **Georg Padirec**, Maria Klobučar |
 | b070 | 3. 11. 1857 | Andreas | Griblje 28 | — | Maria [~] | Janko [~], Maria [~] |
 
@@ -874,13 +874,13 @@ Slika b001 je platnica, b002 naslovni list (»Podzemelj R 1848–1870«). Nova k
 
 | Slika | Datum | Otrok | Hiša | Oče | Mati | Botra / boter |
 |---|---|---|---|---|---|---|
-| b071 | 17. 12. 1857 | Anna | Griblje 31 | Johann Filak | Anna [~] | Johann Štraus, Urša [~] |
+| b071 | 17. 12. 1857 | Anna | Griblje 31 | Johann Filak | Anna Dehlič | Johann Štraus, Urša [~] |
 | b072 | 17. 1. 1858 | Mathias | Griblje 67 | Mathias Peček | **Maria Padirec** | **Georg Padirec**, Urša Novak |
 | b073 | 14. 2. 1858 | Barbara | Griblje 56 | Johann Tomić | Maria Jakoščič | Georg [~], Marina [~] |
-| b073 | 15. 2. 1858 | Mathias | Griblje 36 | Markus Krizan | Anna [~] | Anton [~], Stefan Klobučar |
-| b073 | 19. 2. 1858 | Anna | Griblje 19 | — | Maria Tomić [~] | Anna Filak |
-| b073 | 19. 2. 1858 | Maria | Griblje 19 | — | Maria Tomić [~] | Anna Filak |
-| b073 | 3. 3. 1858 | Catharina | Griblje 25 | Michael [~] | Maria Jakovčič [~] | **Markus Padirec**, Urša [~] |
+| b073 | 15. 2. 1858 | Mathias | Griblje 36 | Markus Krizan | Anna Štegina | Anton [~], Stefan Klobučar |
+| b073 | 19. 2. 1858 | Anna | Griblje 19 | — | Maria Simić | Anna Filak |
+| b073 | 19. 2. 1858 | Maria | Griblje 19 | — | Maria Simić | Anna Filak |
+| b073 | 3. 3. 1858 | Catharina | Griblje 25 | Michael Jurjefčič | Maria Jaklovčič | **Markus Padirec**, Urša [~] |
 | b074 | 4. 3. 1858 | Maria | Griblje 6 | Georg [~] | Katharina Krizman | **Markus Padirec**, Anna Filak |
 | b074 | 5. 4. 1858 | Anna | Griblje 12 | Mathias [~] | Helena Tome | Nikola [~], Anna [~] |
 

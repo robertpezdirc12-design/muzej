@@ -1754,3 +1754,8 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 
 - Preverjene slike 1856–1857 (dela 15–16); popravki v p268 in izpeljanih datotekah. Slika b066 je duplikat z vloženo listino (Semič, 1870), brez novih vpisov.
 - Popravki: b059 starša Mathias-a (h. 22) Johann Milch in Anna Šimic, boter Michael Husič; oče Anna-e (h. 67) Mathias Pošek; b060 mati Georg-a (h. 63) Margaretha Lodarič; starša Maria-e (h. 10) Johann in Anna Dragoš; oče Mathias-a (h. 13) Mathias Jakoščič; b061 oče Katharina-e (h. 34) Michael Husič; mati Johann-a (h. 21) Maria Tomašič; b062 boter Nicolaus-a (h. 43) Michael Husič; mati Katharina-e (h. 47) Maria Jakoščič (opomba pri botri Maria Pedirz odstranjena kot potrjena); b065 mati Margareth-e (h. 9) Maria Križan; starša/botra Joannes-a (h. 58): oče Markus Pošek, botra Nikolaus Muc in Katharina Cajner.
+
+## Nadaljevanje 302: Preverba negotovih branj 01731, slike b067–b074 (P652–P653)
+
+- Preverjene slike 1857–1858 (dela 17–18); popravki v p268 in izpeljanih datotekah.
+- Popravki: b067 oče Anna-e (h. 57) Johann Urik; b068 oče Joannes-a (h. 79) Johann Križe (prej Josip Križ); mati Catharina-e (h. 71) Anna Stubler, boter Mathias Strucel; mati Georg-a (h. 18) Margaretha Klepec, botra potrjena kot Ana Padirca; b069 oče Matthias-a (h. 21) Johann Brinc; oče Nicolaus-a (h. 20) Mathias Stubler; b071 mati Anna-e (h. 31) Anna Dehlič; b073 mati Mathias-a (h. 36) Anna Štegina; mati dvojčic Anna/Maria (h. 19) Maria Simić (prej Tomić); starša Catharina-e (h. 25) Michael Jurjefčič in Maria Jaklovčič.
