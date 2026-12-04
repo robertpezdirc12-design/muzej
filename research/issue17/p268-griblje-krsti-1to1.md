@@ -645,7 +645,7 @@ Slika b001 je platnica, b002 naslovni list (»Podzemelj R 1848–1870«). Nova k
 | b019 | 1. 4. 1850 | Georg | Griblje 2 | Johann Klebec | Anna Pedirz | Anton Jakoščič, Katharina [~] |
 | b019 | 20. 4. 1850 | N. Milch (mrtvorojen) | Griblje 22 | [~] Milch | [~] | — (mrtvorojen) |
 | b019 | 23. 4. 1850 | Georg | Griblje 16 | Mathias Klobučar | Margaretha Šulbe | Markus Milch, Katharina [~] |
-| b019 | 28. 4. 1850 | Markus | Griblje 30 | **Markus Pedirz** | Anna [~] | Georg [~], Katharina [~] |
+| b019 | 28. 4. 1850 | Markus | Griblje 30 | **Markus Pedirz** | Anna Šunič | Georg [~], Katharina [~] |
 | b020 | 15. 5. 1850 | Peter | Griblje 20 | Georg Husič | Anna Pedirz | Markus Jakoščič, [~] |
 | b020 | 16. 5. 1850 | Jakob | Griblje 20 | Martin Simonič | Agnes [~] | Georg [~], Maria [~] |
 | b020 | 24. 5. 1850 | Johann | Griblje 41 | **Georg Pedirz** | Anna Brinc | Nikolaus [~], Maria [~] |

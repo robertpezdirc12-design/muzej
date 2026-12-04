@@ -944,7 +944,7 @@ Skupaj 1586 vpisov; 81 različnih hišnih številk (1–88, ne vse so zasedene);
 | 28. 1. 1834 | Maria | Mathias Stubler | Anna Malešič | 01730 / b028 |
 | 12. 12. 1838 | Georg | Mathias Kubleš | Anna Malešič | 01730 / b061 |
 | 14. 11. 1841 | Maria | Mathias Kubleš | Anna Malešič | 01730 / b085 |
-| 28. 4. 1850 | Markus | **Markus Pedirz** | Anna [~] | 01731 / b019 |
+| 28. 4. 1850 | Markus | **Markus Pedirz** | Anna Šunič | 01731 / b019 |
 | 19. 2. 1853 | Mathias | **Markus Pedirz** | Anna Šunič | 01731 / b038 |
 | 24. 5. 1858 | Matthias | Mathias Stubler | Maria Gabrijan | 01731 / b075 |
 | 7./9. 1. 1875 | Nicolaus (Mirko) | — (oče ni vpisan) | Theresia Perkovac | 04104 / b047 |

@@ -2185,3 +2185,8 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 
 - b020: mati Johanna (h. 41) **Anna Brinc** (»Anna Brinz«); mati Katarine (h. 34) **Anna Loparz** (»Anna Loparz«).
 - Brez spremembe: b020 Jakob (h. 20) — materin priimek (Agnes J…) neenoličen.
+
+## Nadaljevanje 381: Ponovna preverba 01731 b019–b024 (P806)
+
+- b019: mati Markusa (h. 30) **Anna Šunič** (kurentno »Anna Schonig«; isti par Markus Pedirz × Anna Šunič na h. 30 tudi 1853).
+- Brez spremembe: b024 Maria (h. 39) — oče Joseph (A…schitsch, prebivalec) tudi na povečavi neenoličen.
