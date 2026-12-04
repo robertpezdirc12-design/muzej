@@ -1769,3 +1769,8 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 
 - Preverjene slike 1859–1860 (dela 21–22); popravki v p268 in izpeljanih datotekah.
 - Popravki: b083 botra Petra (h. 55) Mathias Strucel in Maria Stubler; oče Anna-e (h. 19) Johann Križe, botra Maria Muc; b084 mati N. (h. 70) Anna Pausic; oče Barbara-e (h. 38) Mathias Malešič (boter Georg Simić namesto Tomić); b086 botra Catharina-e (h. 58) Maria Muc; botra Catharina-e (h. 34) Katharina Želko (prej Urša); oče Markus-a (h. 25) Markus Strauß (prej Martin); b089 starša/boter Maria-e (h. 10) Markus Kure in Georg Tasić; b090 mati/botra Georg-a (h. 71) Anna Stubler, Mathias Stancel in Maria Husič.
+
+## Nadaljevanje 305: Preverba negotovih branj 01731, slike b091–b098 (P658–P659)
+
+- Preverjene slike 1860–1861 (dela 23–24); popravki v p268 in izpeljanih datotekah.
+- Popravki: b092 starša/boter Nicolaus-a (h. 37) Michael Husič in Maria Stubler, boter Johann Milik; b093 oče Catharina-e (h. 51) Peter Urik (prej Anton), boter Mathias Strucel; b094 botra Anna-e (h. 47) Johann Pezdirec in Agnes Strucel; starša Catharina-e (h. 19) Johann Križe in Katharina Jahlič; boter Petra (h. 24) Mathias Stubler; oče Georg-a (h. 60) Georg Želko; b095 oče Catharina-e (h. 57) Mathias Strauß; b096 mati/botra Johann-a (h. 36) Anna Štegina, Mathias Klobučar in Maria Jakše; b098 mati dvojčkov Markus/Michael (h. 42) Katharina Starasinić (dekliški priimek namesto negotovega zapisa); botra Markus-a (h. 50) Anna Husič.

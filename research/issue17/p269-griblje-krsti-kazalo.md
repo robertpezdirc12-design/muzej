@@ -10,9 +10,9 @@ Izpeljano programsko iz imenskega prepisa `p268-griblje-krsti-1to1.md` (skripta 
 |---|---|---:|---:|---:|
 | 01729 | 1797–1828 | 516 | 15 | 70 |
 | 01730 | 1829–1847 | 352 | 41 | 71 |
-| 01731 | 1848–1870 | 425 | 119 | 75 |
+| 01731 | 1848–1870 | 425 | 114 | 75 |
 | 04104 | 1871–1885 | 293 | 15 | 74 |
-| **Skupaj** | **1797–1885** | **1586** | **190** | — |
+| **Skupaj** | **1797–1885** | **1586** | **185** | — |
 
 ## Najpogostejši priimki očetov (v vseh knjigah, oblike ločeno)
 
@@ -39,7 +39,7 @@ Izpeljano programsko iz imenskega prepisa `p268-griblje-krsti-1to1.md` (skripta 
 | Milek | 17 |
 | Peček | 17 |
 | Strucelj | 16 |
-| Husič | 15 |
+| Husič | 16 |
 | Kure | 14 |
 | Urh | 13 |
 | Krišan | 13 |
@@ -97,12 +97,12 @@ Izpeljano programsko iz imenskega prepisa `p268-griblje-krsti-1to1.md` (skripta 
 | Pošek | 11 |
 | Šimic | 10 |
 | Krischan | 10 |
+| Strauß | 10 |
 | Simić | 10 |
 | Milch | 9 |
 | Filak | 9 |
-| Strauß | 9 |
+| Husič | 6 |
 | Perdirec | 6 |
-| Štraus | 6 |
 
 ### Knjiga 04104 (1871–1885) — očetje
 
@@ -131,8 +131,8 @@ Izpeljano programsko iz imenskega prepisa `p268-griblje-krsti-1to1.md` (skripta 
 | Jakoščič | 319 |
 | Križan | 267 |
 | Klobučar | 243 |
-| Pezdirec | 197 |
 | Brinc | 196 |
+| Pezdirec | 196 |
 | Pedirz | 195 |
 | Filak | 181 |
 | Šimec | 170 |
@@ -149,7 +149,7 @@ Izpeljano programsko iz imenskega prepisa `p268-griblje-krsti-1to1.md` (skripta 
 | Pošek | 70 |
 | Brodarič | 69 |
 | Milek | 65 |
-| Urik | 60 |
+| Urik | 61 |
 | Strauss | 53 |
 | Peček | 52 |
 | Millek | 48 |
@@ -160,7 +160,7 @@ Izpeljano programsko iz imenskega prepisa `p268-griblje-krsti-1to1.md` (skripta 
 
 | Oblika | 01729 | 01730 | 01731 | 04104 | Skupaj |
 |---|---:|---:|---:|---:|---:|
-| Pezdirec | 0 | 0 | 92 | 105 | 197 |
+| Pezdirec | 0 | 0 | 91 | 105 | 196 |
 | Pedirz | 0 | 124 | 71 | 0 | 195 |
 | Pezdirc | 130 | 0 | 0 | 0 | 130 |
 | Pesdirz | 77 | 31 | 0 | 0 | 108 |
@@ -184,7 +184,7 @@ Izpeljano programsko iz imenskega prepisa `p268-griblje-krsti-1to1.md` (skripta 
 | Padirca | 0 | 0 | 1 | 0 | 1 |
 | Pedice | 0 | 0 | 1 | 0 | 1 |
 | Perdič | 0 | 0 | 0 | 1 | 1 |
-| **Skupaj** | **298** | **190** | **200** | **127** | **815** |
+| **Skupaj** | **298** | **190** | **199** | **127** | **814** |
 
 ## Opombe
 
