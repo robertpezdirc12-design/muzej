@@ -2740,3 +2740,9 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 - V `p271` dodan del 1 knjige 01735: slike b002–b004 (januar – avgust 1829), 5 gribljskih vpisov; skupaj zdaj 347 vpisov.
 - Izpuščen: Jure Pesdirz (Kaplišče, 19. 6. 1829).
 - Naslednji korak: 01735 b005 naprej.
+
+### §469 (P915): Mrliški prepis 01735 b005–b007
+
+- V `p271` dodan del 2 knjige 01735: slike b005–b007 (september 1829 – maj 1830), 9 gribljskih vpisov; skupaj zdaj 356 vpisov.
+- Nicolaus Peddirz (19. 5. 1830, h. 11, 25).
+- Naslednji korak: 01735 b008 naprej.

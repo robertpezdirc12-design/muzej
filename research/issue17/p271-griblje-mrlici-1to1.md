@@ -574,3 +574,19 @@ V tem delu knjige so vzroki smrti deloma vpisani nemško (v kurzivi); prepisani 
 | b004 | 12. 8. 1829 | Johann Brinz | 26 | m | 1½ | Auszehrung [~] |
 
 **Opažanja dela 1 (01735):** 5 gribljskih vpisov. Knjiga 01735 se začne z letom 1829 (tiskan obrazec »Sterb-Register«); slike b002–b004 so njene prve vpisne strani. Izpuščen (ni Griblje): Jure Pesdirz iz Kaplišča (19. 6. 1829, h. 4, 24) — zabeležen le tu, brez sklepov.
+
+## Knjiga 01735, del 2: slike b005–b007 (september 1829 – maj 1830)
+
+| Slika | Datum | Pokojni/-a | Hiša | Spol | Starost | Vzrok / opomba |
+|---|---|---|---|---|---|---|
+| b005 | 2. 9. 1829 | Anne Krishan | 31 | ž | 4 | Ruhr [~] |
+| b005 | 15. 9. 1829 | Peter Krishan | 31 | m | 9 mes. | Fraisen [~] |
+| b005 | 12. 10. 1829 | Miha Kurre | 10 | m | 8 dni | Fraisen [~]; ime »Miha« kot v viru |
+| b006 | 12. 11. 1829 | Mathe Jakofshizh | 13 | m | 4 | vzrok (nem.) [~] |
+| b006 | 4. 12. 1829 | Anna Urich | 32 | ž | 2 | Fraisen [~] |
+| b007 | 31. 3. 1830 | Marcus Dohligt [~] | 33 | m | 35 | Kollik [~] |
+| b007 | 10. 4. 1830 | Johann Urih | 68 | m | 24 | Fraisen [~] |
+| b007 | 14. 5. 1830 | Georg Krishan | 63 | m | 44 | Fraisen [~] |
+| b007 | 19. 5. 1830 | Nicolaus Peddirz | 11 | m | 25 | Auszehrung [~]; v viru »Nicolaus Peddirz« |
+
+**Opažanja dela 2 (01735):** 9 gribljskih vpisov.
