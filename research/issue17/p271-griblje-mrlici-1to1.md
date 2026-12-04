@@ -771,3 +771,23 @@ V tem delu knjige so vzroki smrti deloma vpisani nemško (v kurzivi); prepisani 
 | b040 | 16. 3. 1836 | Margareth Stukler [~] | 30 | ž | 1 dan | Schwäche [~] |
 
 **Opažanja dela 13 (01735):** 7 gribljskih vpisov. Izpuščena (ni Griblje): Maria Pesdirz iz Kaplišča (5. 2. 1836, h. 4, 14) — zabeležena le tu, brez sklepov.
+
+## Knjiga 01735, del 14: slike b041–b043 (maj 1836 – avgust 1836)
+
+| Slika | Datum | Pokojni/-a | Hiša | Spol | Starost | Vzrok / opomba |
+|---|---|---|---|---|---|---|
+| b041 | 23. 7. 1836 | Mathias Krishan | 3 | m | 35 | Fraisen [~] |
+| b041 | 28. 7. 1836 | Georg Shimiz | 11 | m | 65 | vzrok (nem.) [~] |
+| b041 | 31. 7. 1836 | Anna Pesdirz | 40 | ž | 32 | vzrok (nem.) [~]; v viru »Anna Pesdirz« |
+| b041 | 31. 7. 1836 | Mathias Krishan | 63 | m | 29 | vzrok (nem.) [~] |
+| b042 | 5. 8. 1836 | Anna Pesdirz | 20 | ž | 21 | vzrok (nem.) [~]; v viru »Anna Pesdirz« |
+| b042 | 6. 8. 1836 | Stanislaus Milek | 29 | m | 39 | vzrok (nem.) [~] |
+| b042 | 7. 8. 1836 | Maria Poshek | 20 | ž | 57 | vzrok (nem.) [~] |
+| b042 | 11. 8. 1836 | Cath. Pesdirz | 41 | ž | 24 | vzrok (nem.) [~]; v viru »Cath. Pesdirz« |
+| b043 | 13. 8. 1836 | Maria Brinz | 23 | ž | ½ | vzrok (nem.) [~] |
+| b043 | 14. 8. 1836 | Anna Pesdirz | 49 | ž | 2 | vzrok (nem.) [~]; v viru »Anna Pesdirz« |
+| b043 | 15. 8. 1836 | Anna Milek | 29 | ž | 20 | vzrok (nem.) [~] |
+| b043 | 16. 8. 1836 | Maria Stukler | 30 | ž | 26 | vzrok (nem.) [~] |
+| b043 | 19. 8. 1836 | Cath. Strauss | 7 [~] | ž | 48 | vzrok (nem.) [~] |
+
+**Opažanja dela 14 (01735):** 13 gribljskih vpisov. V avgustu 1836 se v viru pri številnih vpisih vseh vasi ponavlja isti zapis vzroka (berba negotova, povsod `[~]`) — zgolj opažanje zapisa, brez sklepa o bolezni. Izpuščeni (nista Griblje): Anna Pesdirz (Krasinec, 7. 8. 1836, h. 3, 29) in Catharina Pesdirz (Kaplišče, 7. 8. 1836, h. 4, 11 mes.) — zabeleženi le tu, brez sklepov.
