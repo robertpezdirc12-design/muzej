@@ -345,3 +345,13 @@ V tem delu knjige so vzroki smrti deloma vpisani nemško (v kurzivi); prepisani 
 | b142 | 4. 12. 1819 | [brez imena] | 31 |  |  | v viru »Von Marko … ein Kind« [~]; »tott geboren« (mrtvorojen) |
 
 **Opažanja dela 15 (01734):** 9 gribljskih vpisov. Nemški vzroki smrti v kurzivi so v tem delu večinoma težko berljivi in so označeni `[~]`. Zadnji vpis na b142 je mrtvorojen otrok brez imena.
+
+## Knjiga 01734, del 16: slike b143–b145 (december 1819 – julij 1820)
+
+| Slika | Datum | Pokojni/-a | Hiša | Spol | Starost | Vzrok / opomba |
+|---|---|---|---|---|---|---|
+| b143 | 19. 12. 1819 | Michael Shunitsch | 1 | m | 9 | vzrok nemško [~]; Carolus Kuhn, coop. |
+| b144 | 15. 6. 1820 | Catharina Krishan | 62 | ž | 8 mes. | vzrok nemško [~] |
+| b144 | 21. 7. 1820 | Margaretha Krall | 15 | ž | 1½ | »Frais« (nem.) |
+
+**Opažanja dela 16 (01734):** 3 gribljski vpisi; slika b145 je prazna (le natisnjena glava obrazca za 1820). Izpuščena (nista Griblje): Andreas Pezdirc iz Podsemla (21. 1. 1820, h. 40) in Mathias Pezdirc iz Krasinca (16. 7. 1820, h. 3) — zabeležena le tu, brez sklepov. Vpis 24. 7. 1820 (Mathia Krishan [~]) ima v viru prečrtan kraj Griblje in popravek na drug kraj, zato ni štet.

@@ -2648,3 +2648,9 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 - V `p271` dodan del 15: slike b140–b142 (november 1818 – december 1819), 9 gribljskih vpisov; skupaj zdaj 227 vpisov.
 - Nemški vzroki smrti v kurzivi mestoma neberljivi — označeni `[~]`, v zaključnem QA knjige 01734 jih je treba ponovno pregledati.
 - Naslednji korak: b143 naprej.
+
+### §454 (P900): Mrliški prepis 01734 b143–b145
+
+- V `p271` dodan del 16: slike b143–b145 (december 1819 – julij 1820), 3 gribljski vpisi; skupaj zdaj 230 vpisov. b145 prazna.
+- Izpuščena Pezdirc iz drugih vasi: Andreas (Podsemel, 21. 1. 1820), Mathias (Krasinec, 16. 7. 1820).
+- Naslednji korak: b146 naprej.
