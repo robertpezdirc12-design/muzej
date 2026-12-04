@@ -2222,3 +2222,10 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 - b048: starša Nikolausa (h. 3) **Nikolaus Ludwig × Katharina Šulbe** (»Katharina Schulbe«). Brez spremembe: mati Katharine h. 8 in Anna h. 18 — tudi na 3× povečavah neenolični.
 - b049: priimek očeta Marie (h. 31) v obliki »Lilli…itsch« tudi na povečavi neenoličen — brez spremembe.
 - b050: starša Nikolausa (h. 35) **Anton Šimic × Maria Pošek** (»Schimitz / Poßek«); mati Mathias (h. 34) **Maria Stubler** (Michael Husič; isti par na h. 34 tudi 1856).
+
+## Nadaljevanje 388: Ponovna preverba 01729 b015–b044 (P818–P819)
+
+- b015: oče Ane (h. 5, 1798) **Michael Jorgevchich** — priimek na 3× povečavi berljiv v zapisu vira (primerjaj obliki Jurojevchich 1798 in Jurjevchich 1799 v isti knjigi).
+- b020: oče Ane (h. 6, 1799) **Joannes Vith**. Brez spremembe: Dora Chomitsch (h. 42; m/rn neenolično), Dora Burlovich (h. 4; končnica neenolična) in Maria (h. 6; priimek zbledel).
+- b023: oče Catharine (h. 38, 1799) **Ivan Besderz** — v viru je prvi zapis priimka (»Bonda«) prečrtan in nadomeščen z »Besderz«; materin priimek (Marinna …) ostaja neenoličen.
+- b024: materin priimek Catharine (h. 12) prepisan/prečrtan, tudi na povečavi neenoličen; b035 Barbara (h. 12, 1801) — priimek v viru prekrit s črnilno packo; b044 Maria (h. 24, 1802) v obliki »…ilepez« neenolična. Pri b044 Mathias h. 10 ima mati v viru samo ime Helena (preverjeno).

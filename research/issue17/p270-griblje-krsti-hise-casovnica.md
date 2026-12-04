@@ -132,7 +132,7 @@ Skupaj 1586 vpisov; 81 različnih hišnih številk (1–88, ne vse so zasedene);
 
 | Datum | Otrok | Oče | Mati | Knjiga / slika |
 |---|---|---|---|---|
-| 29. 7. 1798 | Anna | Michael Jorgevchich [~] | Barbara, roj. Brincz | 01729 / b015 |
+| 29. 7. 1798 | Anna | Michael Jorgevchich | Barbara, roj. Brincz | 01729 / b015 |
 | 7. 4. 1804 | Georgius | Michael Jakovčič | Ana Galovec | 01729 / b054 |
 | 11. 3. 1805 | Joannes | Joannes Jakovčič | Anna Kambič | 01729 / b062 |
 | 26. 1. 1806 | Anna | Mathaeus Jakovčič | Dorothea Bukoverz [~] | 01729 / b068 |
@@ -163,7 +163,7 @@ Skupaj 1586 vpisov; 81 različnih hišnih številk (1–88, ne vse so zasedene);
 
 | Datum | Otrok | Oče | Mati | Knjiga / slika |
 |---|---|---|---|---|
-| 24. 2. 1799 | Anna | Joannes Vith [~] | Maria, roj. ... [~] | 01729 / b020 |
+| 24. 2. 1799 | Anna | Joannes Vith | Maria, roj. ... [~] | 01729 / b020 |
 | 11. 9. 1800 | Catharina | Michael Jakovchich | Anna Galovez | 01729 / b031 |
 | 7. 5. 1801 | Dorothea | Joannes Urh | Maria Klepec | 01729 / b035 |
 | 26. 7. 1805 | Michael | Michael Jakovčič | Anna Kovačič | 01729 / b063 |
@@ -1155,7 +1155,7 @@ Skupaj 1586 vpisov; 81 različnih hišnih številk (1–88, ne vse so zasedene);
 | Datum | Otrok | Oče | Mati | Knjiga / slika |
 |---|---|---|---|---|
 | 17. 7. 1798 | Peter | Jure Pederz | Ana Šimec | 01729 / b014 |
-| 22. 5. 1799 | Catharina | Ivan Bonda Pederz [~] | Marinna ... [~] | 01729 / b023 |
+| 22. 5. 1799 | Catharina | Ivan Besderz | Marinna ... [~] | 01729 / b023 |
 | 27. 11. 1799 | Maria | Ivan Cuzinich | Ana Zachorich | 01729 / b026 |
 | 12. 2. 1805 | Maria | Mathias Dehlich | Catharina Malešič | 01729 / b061 |
 | 16. 12. 1807 | Peter | Georgius Klebushar | Catharina Horvath | 01729 / b078 |

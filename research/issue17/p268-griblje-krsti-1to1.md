@@ -2031,7 +2031,7 @@ Opomba: branje stare kurzive je pogosto negotovo [~].
 | b014 | 11. 6. 1798 | Petrus | Griblje 30 | Michael Jasovchich | Anna, roj. Horvatchich | Joannes ... [~], Anna Krishan |
 | b014 | 17. 7. 1798 | Mathias | Griblje 18 | Nicolaus Brincz | Dora Klepez | Michael Boch... [~], Catharina Krishan |
 | b014 | 17. 7. 1798 | Peter | Griblje 38 | Jure Pederz | Ana Šimec | Mathias Filak, Catharina ... [~] |
-| b015 | 29. 7. 1798 | Anna | Griblje 5 | Michael Jorgevchich [~] | Barbara, roj. Brincz | Mathias ... [~], Barbara Stareshinich |
+| b015 | 29. 7. 1798 | Anna | Griblje 5 | Michael Jorgevchich | Barbara, roj. Brincz | Mathias ... [~], Barbara Stareshinich |
 | b016 | 28. 8. 1798 | Mathias | Griblje 1 | Ivan Hlebez | Catharina Krijchan | Jure Shimez, Mare Kral |
 
 **Opažanja dela 4 (01729):** 6 vpisov; v tej knjigi skupaj 31, v vseh knjigah 1101.
@@ -2051,7 +2051,7 @@ Opomba: branje stare kurzive je pogosto negotovo [~].
 | b019 | 26./27. 12. 1798 | Catharina | Griblje 26/9 [~] | Nicolaus Jurojevchich | Catharina Krijchan | Mathias Jaslichich [~], Dora Kral |
 | b020 | 15. 1. 1799 | Maria | Griblje 42 | Marco Pederz | Dora Chomitsch [~] | Jure Krijchan, Ana Urich |
 | b020 | 29. 1. 1799 | Mathe | Griblje 4 | Mathe Josefchich | Dora Burlovich [~] | Michael Josefchich, Ana Fillak |
-| b020 | 24. 2. 1799 | Anna | Griblje 6 | Joannes Vith [~] | Maria, roj. ... [~] | Martinus Prodan [~], Maria ... [~] |
+| b020 | 24. 2. 1799 | Anna | Griblje 6 | Joannes Vith | Maria, roj. ... [~] | Martinus Prodan [~], Maria ... [~] |
 
 **Opažanja dela 5 (01729):** 10 vpisov; v tej knjigi skupaj 41, v vseh knjigah 1111.
 
@@ -2065,7 +2065,7 @@ Opomba: branje stare kurzive je pogosto negotovo [~].
 | b021 | 10. 3. 1799 | Marcus | Griblje 35 | Jure Strufs | Dora Pederz | Marco Rufs, Mare Pederz |
 | b021 | 22. 3. 1799 | Georgius | Griblje 9 | Ivan Schimez | Mare Bosheg | Ivan Postan [~], Ana ... [~] |
 | b022 | 18. 5. 1799 | Maria | Griblje 11 | Moriz Shimez | Ana Kambitch | Nicloy Jarofchich, Catharina Fillak |
-| b023 | 22. 5. 1799 | Catharina | Griblje 38 | Ivan Bonda Pederz [~] | Marinna ... [~] | Ivan ... [~], Dora ... [~] |
+| b023 | 22. 5. 1799 | Catharina | Griblje 38 | Ivan Besderz | Marinna ... [~] | Ivan ... [~], Dora ... [~] |
 | b023 | 23. 5. 1799 | Maria | Griblje 29 | Mathe Tillak | Ana Josefchich | Nicola Josefchich, Mare Vurh [~] |
 | b023 | 10. 6. 1799 | Maria | Griblje 17 | Mathe Shimaz | Catharina Jurjevchich | Marco Rufs, Ana Shimaz |
 | b023 | 16. 6. 1799 | Peter | Griblje 12 | Michael Bosheg | Mare Priyanovich | Jure Shimaz, Dora ... [~] |

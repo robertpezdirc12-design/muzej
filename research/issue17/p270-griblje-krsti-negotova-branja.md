@@ -6,12 +6,12 @@ Pregled je izpeljan iz registra `p269-griblje-krsti-register.csv` (prepis p268, 
 
 | Knjiga | Vpisov | Vpisov z vsaj enim [~] | [~] pri očetu | [~] pri materi | [~] pri botrih | [~] pri otroku/datumu |
 |---|---:|---:|---:|---:|---:|---:|
-| 01729 | 516 | 101 | 12 | 20 | 83 | 8 |
+| 01729 | 516 | 101 | 9 | 20 | 83 | 8 |
 | 01730 | 352 | 81 | 30 | 42 | 72 | 4 |
 | 01731 | 425 | 154 | 26 | 42 | 139 | 1 |
 | 04104 | 293 | 2 | 1 | 0 | 1 | 0 |
 
-Kontrolni seznam (očetov ali materin priimek negotov/manjka): **175 vpisov**. Pri preverbi ima prednost očetov priimek, ker nosi družinsko pripadnost otroka v poznejših virih.
+Kontrolni seznam (očetov ali materin priimek negotov/manjka): **174 vpisov**. Pri preverbi ima prednost očetov priimek, ker nosi družinsko pripadnost otroka v poznejših virih.
 
 ## Kontrolni seznam
 
@@ -26,11 +26,10 @@ Kontrolni seznam (očetov ali materin priimek negotov/manjka): **175 vpisov**. P
 | 01729 / b009 | 11. 11. 1797 | Maria | 22 | Nicolaus Križan | (samo priimek) Felich | materin priimek |
 | 01729 / b010 | 13. 1. 1798 | Marcus | 10 | Mathias Filak | Anna Post... [~] | materin priimek |
 | 01729 / b012 | 30. 3. 1798 | Catharina | 19 | Paulus Maletich [~] | Catharina Križan | očetov priimek |
-| 01729 / b015 | 29. 7. 1798 | Anna | 5 | Michael Jorgevchich [~] | Barbara, roj. Brincz | očetov priimek |
 | 01729 / b020 | 15. 1. 1799 | Maria | 42 | Marco Pederz | Dora Chomitsch [~] | materin priimek |
 | 01729 / b020 | 29. 1. 1799 | Mathe | 4 | Mathe Josefchich | Dora Burlovich [~] | materin priimek |
-| 01729 / b020 | 24. 2. 1799 | Anna | 6 | Joannes Vith [~] | Maria, roj. ... [~] | očetov priimek, materin priimek |
-| 01729 / b023 | 22. 5. 1799 | Catharina | 38 | Ivan Bonda Pederz [~] | Marinna ... [~] | očetov priimek, materin priimek |
+| 01729 / b020 | 24. 2. 1799 | Anna | 6 | Joannes Vith | Maria, roj. ... [~] | materin priimek |
+| 01729 / b023 | 22. 5. 1799 | Catharina | 38 | Ivan Besderz | Marinna ... [~] | materin priimek |
 | 01729 / b024 | 20. 8. 1799 | Anna | 12 | Mico Postheg | Catharina ... [~] | materin priimek |
 | 01729 / b035 | 20. 7. 1801 | Peter | 12 | Johan Milek | Barbara ... [~] | materin priimek |
 | 01729 / b043 | 16. 10. 1802 | Joannes | 24 | Georgius Klobučar | Catharina | materin priimek |
