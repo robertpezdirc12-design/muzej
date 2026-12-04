@@ -2573,3 +2573,9 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 - V `p271` dodan del 3: slike b104–b106 (avgust 1799 – junij 1800), 15 gribljskih vpisov; skupaj zdaj 49 vpisov.
 - Omembi vredno: Chatharina Pezdirc (25. 12. 1799, Griblje 38, 80 let, senectus).
 - Naslednji korak: b107 naprej.
+
+### §442 (P888): Mrliški prepis 01734 b107–b109
+
+- V `p271` dodan del 4: slike b107–b109 (avgust 1800 – julij 1801), 17 gribljskih vpisov; skupaj zdaj 66 vpisov.
+- Ugotovitev o obrazcu: v tem delu zadnji stolpec navaja duhovnika (pogosto Joan Kokall, coop.), ne vzroka smrti; to je zdaj izrecno zapisano v opombi dela 4.
+- Naslednji korak: b110 naprej.

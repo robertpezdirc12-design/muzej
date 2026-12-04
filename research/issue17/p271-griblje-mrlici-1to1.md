@@ -75,3 +75,29 @@ Opomba: obrazec je tabelaričen (»Sterb-Buch«): datum pokopa, kraj, hišna št
 | b106 | 2. 6. 1800 | Mare Shimez | 17 | ž | 1 |  |
 
 **Opažanja dela 3 (01734):** 15 gribljskih vpisov; med njimi Chatharina Pezdirc (25. 12. 1799, h. 38, 80 let, »senectus«) — samo prepis, brez sklepov. Pri več vpisih tega pisca stolpca spola nista skladna z imenom; spol je povzet po imenu in označen le v tabeli.
+
+## Knjiga 01734, del 4: slike b107–b109 (avgust 1800 – julij 1801)
+
+Opomba: v tem delu knjige zadnji stolpec ne navaja vzroka smrti, temveč duhovnika, ki je pokopal (najpogosteje »Joan Kokall Coop.«); v stolpcu »Vzrok / opomba« je zato vpisan duhovnik.
+
+| Slika | Datum | Pokojni/-a | Hiša | Spol | Starost | Vzrok / opomba |
+|---|---|---|---|---|---|---|
+| b107 | 19. 8. 1800 | Georgius Krissan | 3 | m | ½ | Joan Kokall, coop. |
+| b107 | 22. 8. 1800 | Maria Maletsh [~] | 19 | ž | 60 | Joan Kokall, coop. |
+| b107 | 18. 10. 1800 | Ana Krishan | 2 | ž | 71 | Mich. Ost... [~] |
+| b107 | 21. 11. 1800 | Mathia Malesitsch [~] | 19 | m | 70 | Joan Kokall, coop. |
+| b107 | 23. 1. 1801 | Mathe Loporoz [~] | 27 | m | 53¾ [~] | Joan Kokall, coop. |
+| b108 | 6. 2. 1801 | Ana Grisin [~] | 7 | ž | 15 | Mich. Ost... [~] |
+| b108 | 9. 2. 1801 | Marko Krisan | 36 | m | 40 [~] | Joan Kokall, coop. |
+| b108 | 20. 2. 1801 | Dorothea Brinz | 38 [~] | ž | 40 |  |
+| b108 | 9. 3. 1801 | Maria Kraal | 10 | ž | 56 |  |
+| b108 | 10. 3. 1801 | Anna Simez | 11 | ž | 36 |  |
+| b109 | 14. 6. 1801 | Maria Feliak [~] | 9 | ž | 1 | Joan Kokall, coop. |
+| b109 | 23. 6. 1801 [~] | Georg Febiak [~] | 9 | m | 1 | »eodem die« |
+| b109 | 23. 6. 1801 [~] | Joan Jakofschich [~] | 8 | m | ½ | »eodem die« |
+| b109 | 24. 6. 1801 | Mathe Brinz | 18 | m | 3 |  |
+| b109 | 27. 6. 1801 | Anna Vukamich [~] | 40 | ž | 5 |  |
+| b109 | 2. 7. 1801 | Joanes Shimez | 39 | m | 4 |  |
+| b109 | 9. 7. 1801 | Ana [~] | 30 | ž | 4 |  |
+
+**Opažanja dela 4 (01734):** 17 gribljskih vpisov. Pri dveh vpisih na b109 je datum zapisan samo z »eodem die«, zato je dan označen `[~]`.
