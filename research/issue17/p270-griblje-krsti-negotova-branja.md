@@ -8,10 +8,10 @@ Pregled je izpeljan iz registra `p269-griblje-krsti-register.csv` (prepis p268, 
 |---|---:|---:|---:|---:|---:|---:|
 | 01729 | 516 | 101 | 12 | 20 | 83 | 8 |
 | 01730 | 352 | 81 | 30 | 42 | 72 | 4 |
-| 01731 | 425 | 202 | 65 | 84 | 168 | 2 |
+| 01731 | 425 | 197 | 64 | 81 | 162 | 2 |
 | 04104 | 293 | 6 | 2 | 0 | 4 | 0 |
 
-Kontrolni seznam (očetov ali materin priimek negotov/manjka): **234 vpisov**. Pri preverbi ima prednost očetov priimek, ker nosi družinsko pripadnost otroka v poznejših virih.
+Kontrolni seznam (očetov ali materin priimek negotov/manjka): **231 vpisov**. Pri preverbi ima prednost očetov priimek, ker nosi družinsko pripadnost otroka v poznejših virih.
 
 ## Kontrolni seznam
 
@@ -163,12 +163,9 @@ Kontrolni seznam (očetov ali materin priimek negotov/manjka): **234 vpisov**. P
 | 01731 / b030 | 12. 7. 1851 | Anna | 11 | [~] | Maria [~] | očetov priimek, materin priimek |
 | 01731 / b031 | 10. 9. 1851 | Johann | 6 | Johann [~] | Maria Michalič | očetov priimek |
 | 01731 / b032 | 5. 1. 1852 | Markus | 48 | Markus Strauß | Barbara [~] | materin priimek |
-| 01731 / b032 | 10. 1. 1852 | Markus | 36 | Markus Krischan | Anna [~] | materin priimek |
-| 01731 / b033 | 16. 3. 1852 | Anna | 9 | Johann Jakoščič | Maria [~] | materin priimek |
 | 01731 / b035 | 25. 6. 1852 | Katharina | 9 | Jakob Klobučar | [~] | materin priimek |
 | 01731 / b036 | 15. 8. 1852 | Anna | 24 | Jakob [~] | Maria [~] | očetov priimek, materin priimek |
-| 01731 / b036 | 16. 9. 1852 | Maria | 25 | Michael [~] | Maria [~] | očetov priimek, materin priimek |
-| 01731 / b037 | 28. 10. 1852 | Maria | 41 | Johann Strauß | Anna [~] | materin priimek |
+| 01731 / b036 | 16. 9. 1852 | Maria | 25 | Michael Jurajščič | Maria [~] | materin priimek |
 | 01731 / b037 | 22. 11. 1852 | Katharina | 10 | Markus [~] | Anna Bala | očetov priimek |
 | 01731 / b037 | 5. 1. 1853 | Markus | 68 | Markus [~] | Maria Tomašič | očetov priimek |
 | 01731 / b038 | 7. 1. 1853 | Nikolaus | 15 | Nikolaus Milch | Maria [~] | materin priimek |

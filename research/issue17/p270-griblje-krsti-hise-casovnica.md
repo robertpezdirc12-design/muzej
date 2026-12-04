@@ -286,7 +286,7 @@ Skupaj 1586 vpisov; 81 različnih hišnih številk (1–88, ne vse so zasedene);
 | 10. 2. 1847 | Katharina | Andreas Jakoščič | Maria Krischan | 01730 / b132 |
 | 11. 9. 1848 | Michael | Anton Jakoščič | Maria Krischan | 01731 / b006 |
 | 1. 10. 1848 | Michael | Jakob Klobučar | [~] Kovač [~] | 01731 / b006 |
-| 16. 3. 1852 | Anna | Johann Jakoščič | Maria [~] | 01731 / b033 |
+| 16. 3. 1852 | Anna | Johann Jakoščič | Maria Krischan | 01731 / b033 |
 | 25. 6. 1852 | Katharina | Jakob Klobučar | [~] | 01731 / b035 |
 | 21. 10. 1852 | Johann | Johann Krischan | Katharina Tonc | 01731 / b036 |
 | 25. 11. 1853 | Barbara | Anton Jakoščič | Maria Krischan | 01731 / b043 |
@@ -793,7 +793,7 @@ Skupaj 1586 vpisov; 81 različnih hišnih številk (1–88, ne vse so zasedene);
 | 29. 11. 1841 | Nicolaus | Nicolaus Krischan | Katharina Filak | 01730 / b085 |
 | 6. 12. 1842 | Nicolaus | Peter Brinc | Maria Jakoščič | 01730 / b093 |
 | 4. 1. 1845 | Michael | Michael Jurajčič | Maria Jaklevič | 01730 / b108 |
-| 16. 9. 1852 | Maria | Michael [~] | Maria [~] | 01731 / b036 |
+| 16. 9. 1852 | Maria | Michael Jurajščič | Maria [~] | 01731 / b036 |
 | 3. 3. 1858 | Catharina | Michael Jurjefčič | Maria Jaklovčič | 01731 / b073 |
 | 14. 10. 1859 | Markus | Markus Strauß | Barbara [~] | 01731 / b086 |
 | 17. 2. 1874 | Anna | Mathias Brinc | Maria Muvrin | 04104 / b038 |
@@ -1108,7 +1108,7 @@ Skupaj 1586 vpisov; 81 različnih hišnih številk (1–88, ne vse so zasedene);
 | 10. 1. 1848 | Maria | Joseph Šimic | Maria Jakoščič | 01731 / b003 |
 | 25. 10. 1849 | Maria | Markus Krischan | Anna [~] | 01731 / b015 |
 | 2. 8. 1850 | Anna | Johann Šimic | Maria Jakoščič | 01731 / b024 |
-| 10. 1. 1852 | Markus | Markus Krischan | Anna [~] | 01731 / b032 |
+| 10. 1. 1852 | Markus | Markus Krischan | Anna Štegina | 01731 / b032 |
 | 24. 5. 1855 | Katharina | Johann Šimic | Maria Jakoščič | 01731 / b053 |
 | 29. 3. 1856 | Georg | Markus [~] | Anna [~] | 01731 / b058 |
 | 15. 2. 1858 | Mathias | Markus Krizan | Anna Štegina | 01731 / b073 |
@@ -1238,7 +1238,7 @@ Skupaj 1586 vpisov; 81 različnih hišnih številk (1–88, ne vse so zasedene);
 | 15. 2. 1847 | Markus | Martin Husič | Maria [~] | 01730 / b132 |
 | 24. 5. 1850 | Johann | **Georg Pedirz** | Anna [~] | 01731 / b020 |
 | 6. 2. 1851 | Anna | Markus Husič | Maria Stubler | 01731 / b027 |
-| 28. 10. 1852 | Maria | Johann Strauß | Anna [~] | 01731 / b037 |
+| 28. 10. 1852 | Maria | Johann Strauß | Anna Stubler | 01731 / b037 |
 | 10. 5. 1854 | Katharina | Markus [~] | Maria [~] | 01731 / b047 |
 | 1. 5. 1855 | Johann | Johann Strauß | Anna Wablen | 01731 / b053 |
 | 3. 7. 1856 | Maria | **Georg Pedirz** | Anna [~] | 01731 / b059 |

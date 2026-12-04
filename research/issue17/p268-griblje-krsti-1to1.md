@@ -701,14 +701,14 @@ Slika b001 je platnica, b002 naslovni list (»Podzemelj R 1848–1870«). Nova k
 | Slika | Datum | Otrok | Hiša | Oče | Mati | Botra / boter |
 |---|---|---|---|---|---|---|
 | b031 | 10. 9. 1851 | Johann | Griblje 6 | Johann [~] | Maria Michalič | Mathias Novak, Anna Michalič |
-| b031 | 10. 10. 1851 | Nikolaus | Griblje 33 | Markus Strauß | Maria Filak | Anton [~], Katharina [~] |
-| b031 | 11. 10. 1851 | Maria | Griblje 6 | Johann Jakoščič | Anna Dragoš | Mathias [~], Anna [~] |
-| b032 | 5. 1. 1852 | Markus | Griblje 48 | Markus Strauß | Barbara [~] | Michael [~], Katharina [~] |
-| b032 | 10. 1. 1852 | Markus | Griblje 36 | Markus Krischan | Anna [~] | Mathias Klobučar, **Maria Pedirz** |
+| b031 | 10. 10. 1851 | Nikolaus | Griblje 33 | Markus Strauß | Maria Filak | Anton Šimic, Katharina [~] |
+| b031 | 11. 10. 1851 | Maria | Griblje 6 | Johann Jakoščič | Anna Dragoš | Mathias Dragoš, Anna Dragoš |
+| b032 | 5. 1. 1852 | Markus | Griblje 48 | Markus Strauß | Barbara [~] | Michael Husič, Katharina [~] |
+| b032 | 10. 1. 1852 | Markus | Griblje 36 | Markus Krischan | Anna Štegina | Mathias Klobučar, **Maria Pedirz** |
 | b033 | 25. 2. 1852 | Barbara | Griblje 63 | Nikolaus Milch | Margaretha Lodarič | **Markus Pedirz**, Anna [~] |
 | b033 | 28. 2. 1852 | Maria | Griblje 33 | Anton Šimic | Maria Pošek | Mathias [~], Barbara [~] |
-| b033 | 16. 3. 1852 | Anna | Griblje 9 | Johann Jakoščič | Maria [~] | Georg [~], Eva Dragoš |
-| b033 | 16. 3. 1852 | Anna | Griblje 48 | Johann Klobučar | **Maria Pedirz** | Markus [~], Barbara [~] |
+| b033 | 16. 3. 1852 | Anna | Griblje 9 | Johann Jakoščič | Maria Krischan | Georg Šunič, Eva Dragoš |
+| b033 | 16. 3. 1852 | Anna | Griblje 48 | Johann Klobučar | **Maria Pedirz** | Markus Krischan, Barbara [~] |
 | b034 | 16. 3. 1852 | Anna | Griblje 20 | **Markus Pedirz** | Anna Krischan | Nikolaus Milch, Katharina Klobučar |
 
 **Opažanja dela 8 (01731):** 10 vpisov; v tej knjigi skupaj 121, v obeh knjigah 473.
@@ -718,16 +718,16 @@ Slika b001 je platnica, b002 naslovni list (»Podzemelj R 1848–1870«). Nova k
 | Slika | Datum | Otrok | Hiša | Oče | Mati | Botra / boter |
 |---|---|---|---|---|---|---|
 | b035 | 19. 5. 1852 | Peter | Griblje 1 | Georg Šimic | Katharina Pošek | Anton Jakoščič, Katharina Jakoščič |
-| b035 | 6. 6. 1852 | Peter | Griblje 21 | Johann Pošek | Barbara Dragoš | Mathias Milch, Maria [~] |
+| b035 | 6. 6. 1852 | Peter | Griblje 21 | Johann Pošek | Barbara Dragoš | Mathias Milch, Maria Weiß |
 | b035 | 25. 6. 1852 | Katharina | Griblje 9 | Jakob Klobučar | [~] | Joseph Kovač, Eva [~] |
 | b035 | 29. 7. 1852 | Anna | Griblje 26 | Johann Leisig | Maria Šimic | Anton Weiß, Katharina [~] |
 | b035 | 1. 8. 1852 | Anna | Griblje 28 | Georg Pošek | Maria Strucelj | Nikolaus Milch, Eva Milch |
 | b036 | 15. 8. 1852 | Anna | Griblje 24 | Jakob [~] | Maria [~] | Jakob Klobučar, Anna [~] |
-| b036 | 16. 9. 1852 | Maria | Griblje 25 | Michael [~] | Maria [~] | Mathias Milch, Anna [~] |
+| b036 | 16. 9. 1852 | Maria | Griblje 25 | Michael Jurajščič | Maria [~] | Mathias Milch, Anna Pošek |
 | b036 | 21. 10. 1852 | Johann | Griblje 9 | Johann Krischan | Katharina Tonc | Georg [~], Barbara [~] |
 | b036 | 24. 10. 1852 | Barbara | Griblje 40 | Hieronymus von Thianich | Anna Strauß | Jakob [~], Katharina [~] |
-| b037 | 28. 10. 1852 | Maria | Griblje 41 | Johann Strauß | Anna [~] | Johann [~], Maria [~] |
-| b037 | 22. 11. 1852 | Katharina | Griblje 10 | Markus [~] | Anna Bala | Johann Paul, Katharina [~] |
+| b037 | 28. 10. 1852 | Maria | Griblje 41 | Johann Strauß | Anna Stubler | Johann Husič, Maria Husič |
+| b037 | 22. 11. 1852 | Katharina | Griblje 10 | Markus [~] | Anna Bala | Johann Paul, Katharina Šunič |
 | b037 | 5. 1. 1853 | Markus | Griblje 68 | Markus [~] | Maria Tomašič | Johann Pošek, Maria Šimic |
 | b038 | 7. 1. 1853 | Nikolaus | Griblje 15 | Nikolaus Milch | Maria [~] | Johann Paul, Maria Šimic |
 | b038 | 25. 1. 1853 | Katharina | Griblje 31 | Anton Weiß | Maria Filak | Mathias [~], Maria [~] |

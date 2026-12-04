@@ -2046,3 +2046,13 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 
 - b027: mati Anna-e (h. 41) **Maria Stubler** (vir »Stubler«). Mati Georga (h. 45) Barbara tudi v tesnem izrezu neenolična.
 - b028–b030: pregledani pasovi; oče Josepha (h. 19, b029), starša Margaretha-e (h. 21) in Anna-e (h. 11, b030) ter botri neenolični — brez vnosov.
+
+## Nadaljevanje 358: Ponovna preverba 01731 b031–b037 (P762–P763)
+
+- b031: boter Nikolausa (h. 33) **Anton Šimic**; botra Maria-e (h. 6) **Mathias in Anna Dragoš** (vir »Mathias und Anna Dragoš«).
+- b032: boter Markusa (h. 48) **Michael Husič**; mati Markusa (h. 36) **Anna Štegina** (vir »Schegina«).
+- b033: mati Anna-e (h. 9) **Maria Krischan**, boter **Georg Šunič**; boter Anna-e (h. 48) **Markus Krischan**.
+- b035: botra Petra (h. 21) **Maria Weiß**.
+- b036: oče Maria-e (h. 25) **Michael Jurajščič**, botra **Anna Pošek**; mati ostaja [~].
+- b037: mati Maria-e (h. 41) **Anna Stubler**, botra **Johann in Maria Husič**; botra Katharina-e (h. 10) **Katharina Šunič**.
+- Brez vnosov: oče Johanna (h. 6, b031), mati Barbara (h. 48, b032), mati Katharina-e (h. 9, b035), starša Anna-e (h. 24, b036) in Katharina-e (h. 31, b038) — tudi v tesnih izrezih neenolični.
