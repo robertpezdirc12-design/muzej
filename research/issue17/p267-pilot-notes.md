@@ -3031,3 +3031,8 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 - V `p271` dodan del 3 knjige 04106: slike b008–b010 (februar – oktober 1858), 10 gribljskih vpisov; skupaj zdaj 964 vpisov.
 - Prvi obliki »Pezdirc« [~] v 04106 (Maria h. 44; Markus h. 50; 1858).
 - Naslednji korak: 04106 b011 naprej.
+
+### §519 (P965): Mrliški prepis 04106 b011–b013
+
+- V `p271` dodan del 4 knjige 04106: slike b011–b013 (oktober 1858 – maj 1859), 8 gribljskih vpisov; skupaj zdaj 972 vpisov.
+- Naslednji korak: 04106 b014 naprej.

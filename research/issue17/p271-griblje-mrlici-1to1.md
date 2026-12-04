@@ -1552,3 +1552,18 @@ Nov tiskan obrazec »Sterb-Buch«: datum smrti/pokopa, kraj, hišna št., ime in
 | b010 | 30. 9. 1858 | Markus Pezdirc [~] | 50 | m | 8 | Durchfall; v viru branje priimka »Pezdirc« [~] |
 
 **Opažanja dela 3 (04106):** 10 gribljskih vpisov. Prvi v tej knjigi prepoznani obliki »Pezdirc« [~] (Maria h. 44; Markus h. 50; 1858) — dobesedno, brez sklepa o istovetnosti z oblikami Pedvirz/Pezdirc iz starejših knjig.
+
+## Knjiga 04106, del 4: slike b011–b013 (oktober 1858 – maj 1859)
+
+| Slika | Datum smrti | Pokojni/-a | Hiša | Spol | Starost | Vzrok / opomba |
+|---|---|---|---|---|---|---|
+| b011 | 27. 1. 1859 | Mathias [priimek ~] | 67 | m | 1 | Fraisen |
+| b012 | 13. 2. 1859 | Barbara Dragač [~] | 21 | ž | 30 | Gallenfieber |
+| b012 | 7. 3. 1859 | N. [priimek ~] (nedonošen otrok) | 47 | [~] | ½ ure | Frühgeburt |
+| b012 | 23. 3. 1859 | Mathias [priimek ~] | 30 | m | 10 mes. | Fraisen |
+| b013 | 16. 4. 1859 | Nikolaus [priimek ~] | 45 | m | 2 | Abzehrung |
+| b013 | 19. 4. 1859 | Ana Križan [~] | 51 | ž | 63 | Gallenfieber |
+| b013 | 11. 5. 1859 | Georg [priimek ~] | 5 | m | 1 | Fraisen |
+| b013 | 21. 5. 1859 | Ana [priimek ~] | 19 | ž | [~] | Frühgeburt [~] |
+
+**Opažanja dela 4 (04106):** 8 gribljskih vpisov; slike b011 večinoma brez gribljskih vpisov.
