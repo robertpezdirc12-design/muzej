@@ -1729,3 +1729,8 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 - Preverjene slike 1849–1850 (deli 4–6); popravki v p268 in izpeljanih datotekah.
 - Popravki: b016 botra Maria Strauß; oče Georg-a (h. 11) Mathias Šimic; b017 oče Johann-a (h. 21) Johann Pošek; b023 starša mrtvorojenega (h. 74) Markus Leisig in Anna Maria Ludwig; Nikolaus Krischan (h. 35); mati Peter-a (h. 3) Maria Šulbe; starša Peter-a (h. 53) Anton Šimic in Maria Pošek; b024 oče Anna-e (h. 36) Johann Šimic; mati Anna-e (h. 18) Katharina Tonc; b025 mati Maria-e (h. 32) Anna Pošek; mati Nikolaus-a (h. 50) Maria Leisig; družina Michalič (h. 83: Martin, Katharina in botra Maria); b026 oče Maria-e (h. 18) Michael Michalič; starša Barbara-e (h. 14) Johann Tomašič in Margaretha Gregorič; mati Maria-e (h. 2) Katharina Pedirz; boter Dorothea-e (h. 72) Michael Jakoščič.
 - Več delnih branj (npr. matere pri b015, b018 in b020) ostaja negotovih in so še naprej na kontrolnem seznamu.
+
+## Nadaljevanje 297: Preverba negotovih branj 01731, slike b027–b034 (P642–P643)
+
+- Preverjene slike 1850–1852 (dela 7–8); popravki v p268 in izpeljanih datotekah.
+- Popravki: b027 Markus Strauß (h. 45), Markus Husič (h. 41); b028 mati Johann-a (h. 48) Maria Jakoščič; starša Katharina-e (h. 28) Georg Pošek in Maria Strucelj; mati Anna-e (h. 17) Margaretha Jakoščič; b029 mati Georg-a (h. 24) Anna Štegina; b030 oče Anna-e (h. 1) Peter Wablen; b031 mati Johann-a (h. 6) Maria Michalič in botra Anna Michalič; Markus Strauß (h. 33); b032 Markus Strauß (h. 48); b033 mati Barbara-e (h. 63) Margaretha Lodarič; starša Maria-e (h. 33) Anton Šimic in Maria Pošek; b034 mati Anna-e (h. 20) Anna Krischan.
