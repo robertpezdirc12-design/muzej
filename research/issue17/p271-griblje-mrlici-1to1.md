@@ -805,3 +805,17 @@ V tem delu knjige so vzroki smrti deloma vpisani nemško (v kurzivi); prepisani 
 | b046 | 14. 2. 1837 | Maria Shimiz | 56 | ž | 68 | Altersschwäche [~] |
 
 **Opažanja dela 15 (01735):** 7 gribljskih vpisov. Izpuščen (ni Griblje): Georg Peddirz iz Boršta (22. 8. 1836, h. 25, 38) — zabeležen le tu, brez sklepov.
+
+## Knjiga 01735, del 16: slike b047–b049 (marec 1837 – september 1837)
+
+| Slika | Datum | Pokojni/-a | Hiša | Spol | Starost | Vzrok / opomba |
+|---|---|---|---|---|---|---|
+| b047 | 17. 3. 1837 | Mathias Pesdirz | 49 | m | 1 mes. | Schwäche [~]; v viru »Mathias Pesdirz« |
+| b047 | 3. 4. 1837 | Barbara Pesdirz | 41 | ž | 70 | Abzehrung [~]; v viru »Barbara Pesdirz« |
+| b048 | 8. 7. 1837 | Dorothea Brinz | 65 | ž | 54 | Abzehrung [~] |
+| b048 | 10. 7. 1837 | Joseph Krishan | 20 | m | 16 | Keuchhusten [~] |
+| b048 | 12. 8. 1837 | Maria Pesdirz | 20 | ž | 16 | Abzehrung [~]; v viru »Maria Pesdirz« |
+| b049 | 15. 9. 1837 | Margareth Brinz | 26 | ž | 1 | Abzehrung [~] |
+| b049 | 24. 9. 1837 | Michael Pesdirz | 50 | m | 4 ure | Schwäche [~]; v viru »Michael Pesdirz« |
+
+**Opažanja dela 16 (01735):** 7 gribljskih vpisov.
