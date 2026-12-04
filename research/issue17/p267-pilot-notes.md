@@ -3060,3 +3060,9 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 - V `p271` dodan del 8 knjige 04106: slike b023–b025 (julij – december 1860), 4 gribljski vpisi; skupaj zdaj 996 vpisov.
 - »Pezdirc«: Mathias (h. 40, nov. 1860).
 - Naslednji korak: 04106 b026 naprej.
+
+### §524 (P970): Mrliški prepis 04106 b026–b028
+
+- V `p271` dodan del 9 knjige 04106: slike b026–b028 (marec – julij 1861), 7 gribljskih vpisov; skupaj zdaj 1003 vpisi.
+- b027 = ista stran kot b026 z vložki (brez podvojitve). »Pezdirc« ×3 v h. 42 (apr. 1861).
+- Naslednji korak: 04106 b029 naprej.

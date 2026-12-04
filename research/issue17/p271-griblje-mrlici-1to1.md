@@ -1619,3 +1619,17 @@ Nov tiskan obrazec »Sterb-Buch«: datum smrti/pokopa, kraj, hišna št., ime in
 | b025 | 13. 12. 1860 | Katharina [priimek ~] | 57 | ž | 37 | Kindbettfieber |
 
 **Opažanja dela 8 (04106):** 4 gribljski vpisi; slika b023 brez gribljskih vpisov. Oblika »Pezdirc«: Mathias (nov. 1860, h. 40). Vpisa b025 (otrok 10. 12. in ženska 13. 12., ista hiša 57) sta v viru ločeni vrstici — šteta oba, brez sklepa o sorodstvu.
+
+## Knjiga 04106, del 9: slike b026–b028 (marec 1861 – julij 1861)
+
+| Slika | Datum smrti | Pokojni/-a | Hiša | Spol | Starost | Vzrok / opomba |
+|---|---|---|---|---|---|---|
+| b026 | 15. 3. 1861 | Georg [priimek ~] | 1 | m | 47 | Wassersucht |
+| b026 | 27. 3. 1861 | Markus [priimek ~] | 68 | m | 46 | Lungenentzündung |
+| b026 | 19. 4. 1861 | Katharina Pezdirc | 42 | ž | 74½ | Altersschwäche [~]; v viru priimek zapisan »Pezdirc« |
+| b026 | 20. 4. 1861 | Michael Pezdirc | 42 | m | 2 dni | Schwäche; v viru priimek zapisan »Pezdirc« |
+| b026 | 23. 4. 1861 | Markus Pezdirc | 42 | m | 5 dni | Schwäche; v viru priimek zapisan »Pezdirc« |
+| b028 | 13. 7. 1861 | Mathias [priimek ~] | 26 | m | 57 | Abzehrung |
+| b028 | 24. 7. 1861 | Katharina Klobučar [~] | 48 | ž | 15 | Abzehrung |
+
+**Opažanja dela 9 (04106):** 7 gribljskih vpisov. Slika b027 prikazuje isto stran kot b026, delno prekrit z vloženima mrliškima listoma (Todtenbeschau-Schein) in pismom (1864) — ni novih vpisov, ni podvojitve. Oblika »Pezdirc« trikrat v hiši 42 (apr. 1861) — dobesedno, brez sklepa o sorodstvu.
