@@ -9,9 +9,9 @@ Pregled je izpeljan iz registra `p269-griblje-krsti-register.csv` (prepis p268, 
 | 01729 | 516 | 115 | 26 | 43 | 86 | 8 |
 | 01730 | 352 | 82 | 33 | 43 | 74 | 4 |
 | 01731 | 425 | 208 | 86 | 100 | 168 | 2 |
-| 04104 | 293 | 60 | 21 | 22 | 29 | 0 |
+| 04104 | 293 | 53 | 19 | 21 | 25 | 0 |
 
-Kontrolni seznam (očetov ali materin priimek negotov/manjka): **317 vpisov**. Pri preverbi ima prednost očetov priimek, ker nosi družinsko pripadnost otroka v poznejših virih.
+Kontrolni seznam (očetov ali materin priimek negotov/manjka): **314 vpisov**. Pri preverbi ima prednost očetov priimek, ker nosi družinsko pripadnost otroka v poznejših virih.
 
 ## Kontrolni seznam
 
@@ -288,9 +288,6 @@ Kontrolni seznam (očetov ali materin priimek negotov/manjka): **317 vpisov**. P
 | 01731 / b160 | 12. 5. 1868 | Anna | 33 | Mathias [~] | Maria Husić | očetov priimek |
 | 04104 / b047 | 7./9. 1. 1875 | Nicolaus (Mirko) | 30 | — (oče ni vpisan) | Theresia Perkovac | očetov priimek |
 | 04104 / b048 | 13. 1. 1875 | Mathias | 45 | — (oče ni vpisan) | Anna Štraus | očetov priimek |
-| 04104 / b049 | 11./12. 2. 1875 | Michael | 37 | Michael Flušič [~] | Katharina Kambič | očetov priimek |
-| 04104 / b050 | 24. 3. 1875 | Johann | 33 | Mathias Pehlič | Maria Huščič [~] | materin priimek |
-| 04104 / b052 | 22./23. 5. 1875 | Catharina | 64 | Mathias Verbžar [~] | Anna Pezdirec | očetov priimek |
 | 04104 / b070 | 3. 7. 1876 | Anna | 7 | Joannes Totter [~] | Catharina Križan | očetov priimek |
 | 04104 / b072 | 25. 8. 1876 | (brez imena, »Nothgetauft« ni vpisan — vpis brez krsta) | 55 | — (oče ni vpisan) | Agnes Marin [~] | očetov priimek, materin priimek |
 | 04104 / b081 | 23. 3. 1877 | Maria | 56 | Daniel [~] | Anna Tomec | očetov priimek |

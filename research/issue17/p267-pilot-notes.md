@@ -1862,3 +1862,8 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 
 - Preverjene slike 1874–1875 (dela 10–12); popravki v p268 in izpeljanih datotekah.
 - Popravki: b043 oče Dorothea-e (h. 60) Georg Želko (ne Töstel); b047 mati Nicolaus-a (h. 30) potrjena Theresia Perkovac; b048 mati/botra Mathias-a (h. 45) Anna Štraus (ne Strand), Mathias Ulrih (ne Urik) in Agnes Štrucelj; oče/botra Ana-e (h. 5) potrjen Johann Štrucelj, Andrej Totter (ne Tobler) in potrjena Neža Štrucelj; starša Maria-e (h. 28) Georg Požek in Margaretha Kukar (ne Hužar).
+
+## Nadaljevanje 323: Preverba negotovih branj 04104, slike b051–b058 (P694–P695)
+
+- Preverjene slike 1875 (dela 12–14); popravki v p268 in izpeljanih datotekah. Sliki b055 in b056 brez gribljskih vpisov, prav tako b057 in b058.
+- Popravki: b049 boter Catharina-e (h. 34) potrjen Georg Željko, mati Anna Dehlič (ne Pehlič); oče Michaela (h. 37) Michael Husič (ne Flušič); botra Maria-e (h. 74) potrjena Barbara Popovac; b050 starša Johanna (h. 33) Mathias Dehlič (ne Pehlič) in Maria Husič (ne Huščič); b051 boter Ana-e (h. 29) Johann Adlešič (ne Milešič); b052 oče Catharina-e (h. 64) Mathias Verbičar; b054 boter Margaretha-e (h. 38) Jakob Totter (ne Tobler).

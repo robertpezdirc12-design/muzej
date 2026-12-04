@@ -1442,12 +1442,12 @@ Opomba: na b041 ni gribljskih vpisov.
 
 | Slika | Datum | Otrok | Hiša | Oče | Mati | Botra / boter |
 |---|---|---|---|---|---|---|
-| b049 | 7./8. 2. 1875 | Catharina | Griblje 34 | Johann Filak | Anna Pehlič | Georg Željko [~], Maria Straus |
-| b049 | 11./12. 2. 1875 | Michael | Griblje 37 | Michael Flušič [~] | Katharina Kambič | Mathias Urh, Anna Pezdirec |
-| b049 | 12. 2. 1875 | Maria | Griblje 74 | Mathias Kambič | Katharina Brinc | Johann Milek, Barbara Popovac [~] |
-| b050 | 24. 3. 1875 | Johann | Griblje 33 | Mathias Pehlič | Maria Huščič [~] | Johann Pezdirec, Barbara Brodarič |
-| b051 | 28. 4. 1875 | Anna | Griblje 29 | Peter Milek | Anna Križan | Johann Milešič [~], Anna Požek |
-| b052 | 22./23. 5. 1875 | Catharina | Griblje 64 | Mathias Verbžar [~] | Anna Pezdirec | Markus Požek, Maria Jakoščič |
+| b049 | 7./8. 2. 1875 | Catharina | Griblje 34 | Johann Filak | Anna Dehlič | Georg Željko, Maria Straus |
+| b049 | 11./12. 2. 1875 | Michael | Griblje 37 | Michael Husič | Katharina Kambič | Mathias Urh, Anna Pezdirec |
+| b049 | 12. 2. 1875 | Maria | Griblje 74 | Mathias Kambič | Katharina Brinc | Johann Milek, Barbara Popovac |
+| b050 | 24. 3. 1875 | Johann | Griblje 33 | Mathias Dehlič | Maria Husič | Johann Pezdirec, Barbara Brodarič |
+| b051 | 28. 4. 1875 | Anna | Griblje 29 | Peter Milek | Anna Križan | Johann Adlešič, Anna Požek |
+| b052 | 22./23. 5. 1875 | Catharina | Griblje 64 | Mathias Verbičar | Anna Pezdirec | Markus Požek, Maria Jakoščič |
 
 **Opažanja dela 12 (04104):** 6 vpisov; v tej knjigi skupaj 82, v vseh knjigah 859.
 
@@ -1458,7 +1458,7 @@ Opomba: na b055 in b056 ni gribljskih vpisov.
 | Slika | Datum | Otrok | Hiša | Oče | Mati | Botra / boter |
 |---|---|---|---|---|---|---|
 | b053 | 14./15. 6. 1875 | Johann | Griblje 72 | Marcus Strand | Katharina Dragoš | Georg Straus, Agnes Strucelj |
-| b054 | 22./23. 7. 1875 | Margaretha | Griblje 38 | Georg Šimec | Anna Križan | Jakob Tobler [~], Anna Dragoš |
+| b054 | 22./23. 7. 1875 | Margaretha | Griblje 38 | Georg Šimec | Anna Križan | Jakob Totter, Anna Dragoš |
 | b054 | 28. 7. 1875 | Johann | Griblje 57 | Michael Lozar | Barbara Starašinič | Johann Klobučar, Barbara Brodarič |
 
 **Opažanja dela 13 (04104):** 3 vpisi; v tej knjigi skupaj 85, v vseh knjigah 862.

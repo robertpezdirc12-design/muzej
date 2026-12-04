@@ -1021,7 +1021,7 @@ Skupaj 1586 vpisov; 81 različnih hišnih številk (1–88, ne vse so zasedene);
 | 15. 10. 1864 | Maria | Mathias Dehlić | Maria Husič | 01731 / b124 |
 | 12. 5. 1868 | Anna | Mathias [~] | Maria Husić | 01731 / b160 |
 | 14. 7. 1872 | Mathias | Mathias Dehlič | Maria Husić | 04104 / b020 |
-| 24. 3. 1875 | Johann | Mathias Pehlič | Maria Huščič [~] | 04104 / b050 |
+| 24. 3. 1875 | Johann | Mathias Dehlič | Maria Husič | 04104 / b050 |
 | 18. 12. 1877 | Nicolaus | Mathias Pehlič | Maria Hušič | 04104 / b092 |
 | 23./24. 10. 1880 | Katharina | Mathias Pehlić | Maria, roj. Hušič | 04104 / b132 |
 
@@ -1053,7 +1053,7 @@ Skupaj 1586 vpisov; 81 različnih hišnih številk (1–88, ne vse so zasedene);
 | 20. 7. 1867 | Margarita | Janez Filak | Ana Dehlič | 01731 / b149 |
 | 12. 9. 1869 | Dora († 24. 7. 1940) | Janez Filak | Anna Dehlič | 01731 / b173 |
 | 2. 4. 1873 | Mathias | Johann Filak | Anna Pehlič | 04104 / b028 |
-| 7./8. 2. 1875 | Catharina | Johann Filak | Anna Pehlič | 04104 / b049 |
+| 7./8. 2. 1875 | Catharina | Johann Filak | Anna Dehlič | 04104 / b049 |
 | 8. 12. 1877 | Nikolaus | Johann Filak | Anna, roj. Pehlič | 04104 / b091 |
 | 19./20. 4. 1879 | Georg | — (oče ni vpisan) | Anna Filak | 04104 / b109 |
 | 23. 2. 1880 | Maria | Miko Šimec | Katharina Jakoščič | 04104 / b121 |
@@ -1146,7 +1146,7 @@ Skupaj 1586 vpisov; 81 različnih hišnih številk (1–88, ne vse so zasedene);
 | 17. 9. 1868 | Anna | Michael Husić | Katharina Kambič | 01731 / b163 |
 | 3. 9. 1870 | Katharina | Mihael Husić | Katharina Kambič | 01731 / b182 |
 | 3./4. 4. 1873 | Maria | Michael Husić | Katharina Kambič | 04104 / b028 |
-| 11./12. 2. 1875 | Michael | Michael Flušič [~] | Katharina Kambič | 04104 / b049 |
+| 11./12. 2. 1875 | Michael | Michael Husič | Katharina Kambič | 04104 / b049 |
 | 22. 5. 1880 | Maria | Michael Hušič | Katharina, roj. Rambič | 04104 / b126 |
 | 1. 1. 1884 | Johann | Michael Hušič | Katharina, roj. Rambič | 04104 / b173 |
 
@@ -1746,7 +1746,7 @@ Skupaj 1586 vpisov; 81 različnih hišnih številk (1–88, ne vse so zasedene);
 | 22. 12. 1865 | Nicolaus | Mathias Verbiščar | **Anna Pezdirec** | 01731 / b134 |
 | 9. 10. 1868 | Anna | Mathias Verbiščar | Anna Pezdirec | 01731 / b163 |
 | 23. 7. 1872 | Maria | Mathias Verbiščar | Anna Pezdirec | 04104 / b020 |
-| 22./23. 5. 1875 | Catharina | Mathias Verbžar [~] | Anna Pezdirec | 04104 / b052 |
+| 22./23. 5. 1875 | Catharina | Mathias Verbičar | Anna Pezdirec | 04104 / b052 |
 
 ## Griblje 65 — 16 krstov
 
