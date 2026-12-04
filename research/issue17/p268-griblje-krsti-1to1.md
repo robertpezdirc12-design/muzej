@@ -578,7 +578,7 @@ Slika b001 je platnica, b002 naslovni list (»Podzemelj R 1848–1870«). Nova k
 | b007 | 24. 11. 1848 | Agnes | Griblje 43 | Hieronymus von Thianich | Anna Strauss | Joseph [~], Maria [~] |
 | b007 | 25. 11. 1848 | Nikolaus | Griblje 7 | Georg Jakoščič | Anna Husič | Anton Jakoščič, Anna [~] |
 | b008 | 4. 1. 1849 | Katharina | Griblje 1 | Georg Šunič | Katharina Pošek | Anton Jakoščič, Katharina Jakoščič |
-| b008 | 5. 1. 1849 | Dorothea | Griblje 24 | Mathias [~] | Anna [~] | Michael [~], Barbara [~] |
+| b008 | 5. 1. 1849 | Dorothea | Griblje 24 | Mathias Filak | Anna Strauß | Michael [~], Barbara [~] |
 | b008 | 25. 1. 1849 | Gregor | Griblje 51 | Anton Tonc | Maria Filak | **Markus Pedirz**, Maria Krischan |
 | b008 | 26. 1. 1849 | Anna | Griblje 37 | Michael Husič | Katharina Krischan | **Markus Pedirz**, Eva Milch |
 | b008 | 27. 1. 1849 | Joseph | Griblje 14 | Mathias [~] | Maria Gregorič | Jakob Klobučar, Anna [~] |
@@ -587,8 +587,8 @@ Slika b001 je platnica, b002 naslovni list (»Podzemelj R 1848–1870«). Nova k
 | b009 | 27. 3. 1849 | Georg | Griblje 17 | Johann Paul | Margaretha Jakoščič | Mathias [~], Eva Milch |
 | b009 | 2. 4. 1849 | Anna (nezakonska) | Griblje 26 | — (nezakonski) | Barbara [~] | Georg [~], Barbara [~] |
 | b009 | 14. 4. 1849 | Anna | Griblje 2 | Anton Jakoščič | Katharina Jakoščič | Anton [~], Margaretha [~] |
-| b009 | 14. 4. 1849 | Markus in Georg (dvojčka) | Griblje 74 | Martin [~] | [~] Ludwig [~] | Georg [~], Eva [~] |
-| b009 | 18. 4. 1849 | Anna | Griblje 43 | Markus [~] | Barbara [~] | Mathias [~], Katharina **Padirz** |
+| b009 | 14. 4. 1849 | Markus in Georg (dvojčka) | Griblje 74 | Markus Lirič | Dorothea Ludwig | Georg [~], Eva [~] |
+| b009 | 18. 4. 1849 | Anna | Griblje 43 | Markus Strauß | Barbara [~] | Mathias [~], Katharina **Padirz** |
 | b010 | 24. 4. 1849 | Johann | Griblje 63 | Johann Krischan | Anna Filak | **Markus Padirz**, Eva Milch |
 | b010 | 7. 5. 1849 | Johann | Griblje 6 | Johann Jakoščič | Anna Dragoš | Michael Jakoščič, Anna Dragoš |
 | b010 | 16. 5. 1849 | Katharina | Griblje 11 | Mathias [~] | Katharina [~] | Markus Jakoščič, Maria Jakoščič |

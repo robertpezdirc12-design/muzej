@@ -10,9 +10,9 @@ Izpeljano programsko iz imenskega prepisa `p268-griblje-krsti-1to1.md` (skripta 
 |---|---|---:|---:|---:|
 | 01729 | 1797–1828 | 516 | 11 | 70 |
 | 01730 | 1829–1847 | 352 | 40 | 71 |
-| 01731 | 1848–1870 | 425 | 89 | 75 |
+| 01731 | 1848–1870 | 425 | 86 | 75 |
 | 04104 | 1871–1885 | 293 | 13 | 74 |
-| **Skupaj** | **1797–1885** | **1586** | **153** | — |
+| **Skupaj** | **1797–1885** | **1586** | **150** | — |
 
 ## Najpogostejši priimki očetov (v vseh knjigah, oblike ločeno)
 
@@ -22,7 +22,7 @@ Izpeljano programsko iz imenskega prepisa `p268-griblje-krsti-1to1.md` (skripta 
 | Jakoščič | 77 |
 | Križan | 68 |
 | Klobučar | 58 |
-| Filak | 56 |
+| Filak | 57 |
 | Šimec | 54 |
 | Pedirz | 51 |
 | Pezdirec | 51 |
@@ -95,13 +95,13 @@ Izpeljano programsko iz imenskega prepisa `p268-griblje-krsti-1to1.md` (skripta 
 | Peček | 16 |
 | Brinc | 12 |
 | Pošek | 11 |
+| Strauß | 11 |
 | Šimic | 10 |
 | Krischan | 10 |
-| Strauß | 10 |
+| Filak | 10 |
 | Simić | 10 |
 | Husič | 9 |
 | Milch | 9 |
-| Filak | 9 |
 | Želko | 7 |
 
 ### Knjiga 04104 (1871–1885) — očetje
@@ -134,7 +134,7 @@ Izpeljano programsko iz imenskega prepisa `p268-griblje-krsti-1to1.md` (skripta 
 | Brinc | 202 |
 | Pedirz | 198 |
 | Pezdirec | 195 |
-| Filak | 180 |
+| Filak | 181 |
 | Šimec | 171 |
 | Pezdirc | 130 |
 | Dragoš | 123 |

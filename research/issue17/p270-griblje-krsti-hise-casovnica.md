@@ -761,7 +761,7 @@ Skupaj 1586 vpisov; 81 različnih hišnih številk (1–88, ne vse so zasedene);
 | 28. 12. 1846 | Kaspar (nezakonski) [~] | — (nezakonski) | Anna Leljak | 01730 / b130 |
 | 11. 1. 1848 | Maria | Jakob Starc [~] | Maria Leljak [~] | 01731 / b003 |
 | 28. 1. 1848 | Katharina | Jakob Anders | Anna [~] | 01731 / b003 |
-| 5. 1. 1849 | Dorothea | Mathias [~] | Anna [~] | 01731 / b008 |
+| 5. 1. 1849 | Dorothea | Mathias Filak | Anna Strauß | 01731 / b008 |
 | 11. 9. 1849 | Michael | [~] | Anna Leljak | 01731 / b014 |
 | 20. 1. 1850 | Maria | Mathias [~] | Katharina [~] | 01731 / b017 |
 | 21. 3. 1850 | Maria | Johann [~] | Anna [~] | 01731 / b018 |
@@ -1288,7 +1288,7 @@ Skupaj 1586 vpisov; 81 različnih hišnih številk (1–88, ne vse so zasedene);
 | 31. 8. 1846 | Josepha | Hijeronimus von Thianich | Anna Strauss | 01730 / b124 |
 | 24. 11. 1848 | Agnes | Hieronymus von Thianich | Anna Strauss | 01731 / b007 |
 | 13. 3. 1849 | Katharina | Nikolaus [~] | Katharina Milch | 01731 / b009 |
-| 18. 4. 1849 | Anna | Markus [~] | Barbara [~] | 01731 / b009 |
+| 18. 4. 1849 | Anna | Markus Strauß | Barbara [~] | 01731 / b009 |
 | 21. 12. 1853 | Anna | Mathias Strauß | Anna [~] | 01731 / b043 |
 | 1. 11. 1856 | Nicolaus | Markus [~] | Barbara [~] | 01731 / b062 |
 | 1. 5. 1878 | Maria | Johann Vlašič | Maria, roj. Brula | 04104 / b097 |
@@ -1930,7 +1930,7 @@ Skupaj 1586 vpisov; 81 različnih hišnih številk (1–88, ne vse so zasedene);
 | 26. 6. 1841 | Margareth | Marcus Brinc | Dorothea Bukovec | 01730 / b081 |
 | 4. 3. 1844 | Maria | Marcus Brinc | Dorothea Bukovz | 01730 / b102 |
 | 17. 11. 1845 | Katharina | Martin Brinc | Dorothea Lieberig | 01730 / b116 |
-| 14. 4. 1849 | Markus in Georg (dvojčka) | Martin [~] | [~] Ludwig [~] | 01731 / b009 |
+| 14. 4. 1849 | Markus in Georg (dvojčka) | Markus Lirič | Dorothea Ludwig | 01731 / b009 |
 | 15. 6. 1850 | N. (mrtvorojen) | Markus Leisig | Anna Maria Ludwig | 01731 / b023 |
 | 9. 8. 1873 | Mathias | Mathias Kambič | Katharina Brinc | 04104 / b032 |
 | 12. 2. 1875 | Maria | Mathias Kambič | Katharina Brinc | 04104 / b049 |

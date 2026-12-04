@@ -8,10 +8,10 @@ Pregled je izpeljan iz registra `p269-griblje-krsti-register.csv` (prepis p268, 
 |---|---:|---:|---:|---:|---:|---:|
 | 01729 | 516 | 101 | 12 | 20 | 83 | 8 |
 | 01730 | 352 | 81 | 30 | 42 | 72 | 4 |
-| 01731 | 425 | 206 | 78 | 96 | 168 | 2 |
+| 01731 | 425 | 206 | 75 | 94 | 168 | 2 |
 | 04104 | 293 | 6 | 2 | 0 | 4 | 0 |
 
-Kontrolni seznam (očetov ali materin priimek negotov/manjka): **245 vpisov**. Pri preverbi ima prednost očetov priimek, ker nosi družinsko pripadnost otroka v poznejših virih.
+Kontrolni seznam (očetov ali materin priimek negotov/manjka): **243 vpisov**. Pri preverbi ima prednost očetov priimek, ker nosi družinsko pripadnost otroka v poznejših virih.
 
 ## Kontrolni seznam
 
@@ -124,13 +124,11 @@ Kontrolni seznam (očetov ali materin priimek negotov/manjka): **245 vpisov**. P
 | 01731 / b006 | 5. 9. 1848 | Katharina | 12 | Georg [~] | Helena [~] | očetov priimek, materin priimek |
 | 01731 / b006 | 1. 10. 1848 | Michael | 9 | Jakob Klobučar | [~] Kovač [~] | materin priimek |
 | 01731 / b006 | 16. 10. 1848 | Maria | 58 | Markus [~] | Katharina [~] | očetov priimek, materin priimek |
-| 01731 / b008 | 5. 1. 1849 | Dorothea | 24 | Mathias [~] | Anna [~] | očetov priimek, materin priimek |
 | 01731 / b008 | 27. 1. 1849 | Joseph | 14 | Mathias [~] | Maria Gregorič | očetov priimek |
 | 01731 / b008 | 5. 2. 1849 | Mathias (nezakonski) | 6 | — (nezakonski) | Maria [~] | očetov priimek, materin priimek |
 | 01731 / b009 | 13. 3. 1849 | Katharina | 43 | Nikolaus [~] | Katharina Milch | očetov priimek |
 | 01731 / b009 | 2. 4. 1849 | Anna (nezakonska) | 26 | — (nezakonski) | Barbara [~] | očetov priimek, materin priimek |
-| 01731 / b009 | 14. 4. 1849 | Markus in Georg (dvojčka) | 74 | Martin [~] | [~] Ludwig [~] | očetov priimek, materin priimek |
-| 01731 / b009 | 18. 4. 1849 | Anna | 43 | Markus [~] | Barbara [~] | očetov priimek, materin priimek |
+| 01731 / b009 | 18. 4. 1849 | Anna | 43 | Markus Strauß | Barbara [~] | materin priimek |
 | 01731 / b010 | 16. 5. 1849 | Katharina | 11 | Mathias [~] | Katharina [~] | očetov priimek, materin priimek |
 | 01731 / b011 | 24. 5. 1849 | Barbara | 3 | Markus Mihalič | Anna [~] | materin priimek |
 | 01731 / b011 | 24. 5. 1849 | Margaretha | 28 | Mathias Tonc | Margaretha [~] | materin priimek |
