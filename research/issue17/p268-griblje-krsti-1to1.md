@@ -859,7 +859,7 @@ Slika b001 je platnica, b002 naslovni list (»Podzemelj R 1848–1870«). Nova k
 | Slika | Datum | Otrok | Hiša | Oče | Mati | Botra / boter |
 |---|---|---|---|---|---|---|
 | b067 | 14. 5. 1857 | Anna | Griblje 57 | Johann Urik | Maria Filak | Mathias Strucel, Anna Križan |
-| b067 | 5. 6. 1857 | Anna | Griblje 55 | Jakob [~] | Maria Peček | Johann [~], Maria [~] |
+| b067 | 5. 6. 1857 | Anna | Griblje 55 | Jakob Simić | Maria Požek | Johann [~], Maria [~] |
 | b068 | 13. 8. 1857 | Joannes | Griblje 79 | Johann Križe | Katharina Simić | Mathias Jakoščič, Maria Muc |
 | b068 | 15. 8. 1857 | Catharina | Griblje 71 | Johann Štaus | Anna Stubler | Mathias Strucel, Maria [~] |
 | b068 | 21. 8. 1857 | Georg | Griblje 18 | Georg Šimić | Margaretha Klepec | Mathias Peček, Ana Padirca |

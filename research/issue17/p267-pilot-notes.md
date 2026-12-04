@@ -2176,3 +2176,7 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 - b061: mati Katarine (h. 34) **Maria Stubler**.
 - b064: mati Matevža (h. 41) **Anna Stubler**.
 - Brez spremembe: b061 Johann (h. 21) — oče Jakob (R/K…an) tudi na povečavi neenoličen.
+
+## Nadaljevanje 379: Ponovna preverba 01731 b067 (P803)
+
+- b067: starša Ane (h. 55) **Jakob Simić × Maria Požek** (mati v prvem prepisu napačno Peček; v tej pisavi sta obliki Požek in Peček/Pehek jasno razločljivi, prim. botra Lovro Peček na isti strani).

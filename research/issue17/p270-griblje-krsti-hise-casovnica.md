@@ -1569,7 +1569,7 @@ Skupaj 1586 vpisov; 81 različnih hišnih številk (1–88, ne vse so zasedene);
 |---|---|---|---|---|
 | 5. 12. 1822 | Nicolaus | Joannes Šimec | Anna Pesderz | 01729 / b172 |
 | 29. 1. 1825 | Maria | Joannes Šimec | Anna Pesdirz | 01729 / b184 |
-| 5. 6. 1857 | Anna | Jakob [~] | Maria Peček | 01731 / b067 |
+| 5. 6. 1857 | Anna | Jakob Simić | Maria Požek | 01731 / b067 |
 | 27. 4. 1859 | Peter | Anton Simić | Maria Peček | 01731 / b083 |
 | 25. 8. 1876 | (brez imena, »Nothgetauft« ni vpisan — vpis brez krsta) | — (oče ni vpisan) | Agnes Marin | 04104 / b072 |
 | 21. 11. 1876 | Maria | Nikolaus Šimec | Maria, roj. Pezdirec | 04104 / b076 |
