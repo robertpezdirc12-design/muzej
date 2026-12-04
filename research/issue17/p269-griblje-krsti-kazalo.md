@@ -10,16 +10,16 @@ Izpeljano programsko iz imenskega prepisa `p268-griblje-krsti-1to1.md` (skripta 
 |---|---|---:|---:|---:|
 | 01729 | 1797–1828 | 516 | 11 | 70 |
 | 01730 | 1829–1847 | 352 | 40 | 71 |
-| 01731 | 1848–1870 | 425 | 69 | 75 |
+| 01731 | 1848–1870 | 425 | 65 | 75 |
 | 04104 | 1871–1885 | 293 | 13 | 74 |
-| **Skupaj** | **1797–1885** | **1586** | **133** | — |
+| **Skupaj** | **1797–1885** | **1586** | **129** | — |
 
 ## Najpogostejši priimki očetov (v vseh knjigah, oblike ločeno)
 
 | Priimek (kot zapisan) | Vpisov |
 |---|---:|
 | Brinc | 99 |
-| Jakoščič | 78 |
+| Jakoščič | 79 |
 | Križan | 68 |
 | Klobučar | 58 |
 | Filak | 57 |
@@ -42,7 +42,7 @@ Izpeljano programsko iz imenskega prepisa `p268-griblje-krsti-1to1.md` (skripta 
 | Urh | 15 |
 | Strucelj | 15 |
 | Kure | 15 |
-| Urik | 13 |
+| Strauß | 14 |
 
 ### Knjiga 01729 (1797–1828) — očetje
 
@@ -88,12 +88,12 @@ Izpeljano programsko iz imenskega prepisa `p268-griblje-krsti-1to1.md` (skripta 
 
 | Priimek (kot zapisan) | Vpisov |
 |---|---:|
-| Jakoščič | 33 |
+| Jakoščič | 34 |
 | Pezdirec | 24 |
 | Pedirz | 19 |
 | Klobučar | 18 |
 | Peček | 16 |
-| Strauß | 12 |
+| Strauß | 14 |
 | Brinc | 12 |
 | Krischan | 11 |
 | Pošek | 11 |
@@ -128,28 +128,28 @@ Izpeljano programsko iz imenskega prepisa `p268-griblje-krsti-1to1.md` (skripta 
 
 | Priimek (kot zapisan) | Omemb |
 |---|---:|
-| Jakoščič | 323 |
+| Jakoščič | 326 |
 | Križan | 268 |
-| Klobučar | 244 |
+| Klobučar | 245 |
 | Brinc | 202 |
 | Pedirz | 200 |
 | Pezdirec | 195 |
-| Filak | 181 |
+| Filak | 182 |
 | Šimec | 171 |
 | Pezdirc | 130 |
-| Dragoš | 128 |
+| Dragoš | 129 |
 | Jakovčič | 113 |
 | Pesdirz | 108 |
 | Milch | 104 |
 | Strucelj | 102 |
-| Šimic | 92 |
+| Šimic | 94 |
 | Krischan | 80 |
 | Požek | 79 |
 | Pošek | 73 |
 | Milek | 71 |
 | Malešič | 71 |
 | Brodarič | 70 |
-| Husič | 67 |
+| Husič | 68 |
 | Urik | 66 |
 | Strauss | 53 |
 | Peček | 52 |

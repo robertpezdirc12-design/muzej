@@ -253,7 +253,7 @@ Skupaj 1586 vpisov; 81 različnih hišnih številk (1–88, ne vse so zasedene);
 | 28. 12. 1847 | Maria | Nicolaus [~] | Maria [~] | 01730 / b142 |
 | 1. 1. 1850 | Katharina | Michael Jakoščič | Katharina Jurajščič | 01731 / b016 |
 | 9. 8. 1854 | Katharina | Georg Jakoščič | Anna [~] | 01731 / b048 |
-| 31. 12. 1855 | Maria | Michael [~] | Katharina [~] | 01731 / b057 |
+| 31. 12. 1855 | Maria | Michael Jakoščič | Katharina [~] | 01731 / b057 |
 | 27. 1. 1862 | Agnes | Michael Jakoščič | Katarina [~] | 01731 / b104 |
 | 25. 4. 1866 | Anna | Michael Jakoščič | Katarina Jurajefčič | 01731 / b138 |
 | 8. 9. 1873 | Maria | Johann Jakoščič | Anna Brodarič | 04104 / b033 |
@@ -968,7 +968,7 @@ Skupaj 1586 vpisov; 81 različnih hišnih številk (1–88, ne vse so zasedene);
 | 1. 10. 1850 | Maria | Anton Weiß | Maria Filak | 01731 / b025 |
 | 25. 1. 1853 | Katharina | Anton Weiß | Maria Filak | 01731 / b038 |
 | 13. 9. 1854 | Maria | Mathias [~] | Maria Jakoščič | 01731 / b049 |
-| 8. 12. 1855 | Johann | Peter [~] | Maria [~] | 01731 / b057 |
+| 8. 12. 1855 | Johann | Peter Weiß | Maria Filak | 01731 / b057 |
 | 17. 12. 1857 | Anna | Johann Filak | Anna Dehlič | 01731 / b071 |
 | 1. 12. 1876 | Nikolaus | Nikolaus Županić | Katharina, roj. Pezdirec | 04104 / b077 |
 | 23. 11. 1879 | Johann | Miko Županič | Katharina Perdirec | 04104 / b118 |
@@ -1110,7 +1110,7 @@ Skupaj 1586 vpisov; 81 različnih hišnih številk (1–88, ne vse so zasedene);
 | 2. 8. 1850 | Anna | Johann Šimic | Maria Jakoščič | 01731 / b024 |
 | 10. 1. 1852 | Markus | Markus Krischan | Anna Štegina | 01731 / b032 |
 | 24. 5. 1855 | Katharina | Johann Šimic | Maria Jakoščič | 01731 / b053 |
-| 29. 3. 1856 | Georg | Markus [~] | Anna [~] | 01731 / b058 |
+| 29. 3. 1856 | Georg | Markus Strauß | Anna Šimic | 01731 / b058 |
 | 15. 2. 1858 | Mathias | Markus Krizan | Anna Štegina | 01731 / b073 |
 | 11. 1. 1861 | Johann | Markus Krizan | Anna Štegina | 01731 / b096 |
 | 26. 2. 1864 | Peter | Markus Krizan | Anna Štegina | 01731 / b119 |
@@ -1290,7 +1290,7 @@ Skupaj 1586 vpisov; 81 različnih hišnih številk (1–88, ne vse so zasedene);
 | 13. 3. 1849 | Katharina | Nikolaus [~] | Katharina Milch | 01731 / b009 |
 | 18. 4. 1849 | Anna | Markus Strauß | Barbara [~] | 01731 / b009 |
 | 21. 12. 1853 | Anna | Mathias Strauß | Anna [~] | 01731 / b043 |
-| 1. 11. 1856 | Nicolaus | Markus [~] | Barbara [~] | 01731 / b062 |
+| 1. 11. 1856 | Nicolaus | Markus Strauß | Barbara Rambich | 01731 / b062 |
 | 1. 5. 1878 | Maria | Johann Vlašič | Maria, roj. Brula | 04104 / b097 |
 | 24. 9. 1880 | Anna | Johann Lasič | Maria, roj. Brula | 04104 / b131 |
 | 1. 12. 1882 | Johann | Johann Lasič | Maria Brula | 04104 / b159 |
@@ -1971,7 +1971,7 @@ Skupaj 1586 vpisov; 81 različnih hišnih številk (1–88, ne vse so zasedene);
 
 | Datum | Otrok | Oče | Mati | Knjiga / slika |
 |---|---|---|---|---|
-| 14. 4. 1856 | Anna | **Markus Pedirz** | Margaretha [~] | 01731 / b058 |
+| 14. 4. 1856 | Anna | **Markus Pedirz** | Margaretha Klebec | 01731 / b058 |
 
 ## Griblje 83 — 1 krstov
 

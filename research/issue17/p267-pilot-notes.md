@@ -2081,3 +2081,12 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 
 - b057: starša Josepha (h. 6) **Johann Jakoščič × Eva Dragoš** (popravek prvega branja matere »Anna«), botra **Mathias in Anna Dragoš**.
 - b055–b056, b058–b062: pregledani pasovi; tesni izrezi so pokazali premike poravnave vrstic med stranema, zato brez vnosov (npr. Maria h. 8 na b057, Katharina h. 34 na b055) — ostaja za naslednji krog s poravnavo po celotnih pasovih.
+
+## Nadaljevanje 363: Ponovna preverba 01731 b057–b062 s poravnavo po zaporedju vrstic (P772–P773)
+
+- Metoda: leva in desna stran poravnani po zaporednem vrstnem redu vseh vpisov na strani (ne le gribljskih), sidra pa že znana imena iz prvega prepisa.
+- b057: starša Johann-a (h. 31) **Peter Weiß × Maria Filak**, boter **Markus Husič** (botrina priimek ostaja [~]); starša Maria-e (h. 8) **Michael Jakoščič × Katharina [~]**, botra **Johann Dragoš, Katharina Klobučar** (popravek prvega branja botre).
+- b058: starša Georga (h. 36) **Markus Strauß × Anna Šimic**, botra **Katharina Šimic**; mati Anna-e (h. 80) **Margaretha Klebec** (par Markus Pedirz).
+- b060: botra Maria-e (h. 10) **Peter in Katharina Jakoščič**.
+- b062: starša Nicolaus-a (h. 43) **Markus Strauß × Barbara Rambich** (par potrjen že večkrat).
+- Brez vnosov (še vedno neenolično): b055 Maria h. 34, b056 Maria h. 18, b057 Anna h. 38, b058 Franziska h. 63 (oče), b059–b062 preostala [~] mesta.

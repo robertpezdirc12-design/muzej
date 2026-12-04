@@ -8,10 +8,10 @@ Pregled je izpeljan iz registra `p269-griblje-krsti-register.csv` (prepis p268, 
 |---|---:|---:|---:|---:|---:|---:|
 | 01729 | 516 | 101 | 12 | 20 | 83 | 8 |
 | 01730 | 352 | 81 | 30 | 42 | 72 | 4 |
-| 01731 | 425 | 189 | 56 | 72 | 155 | 2 |
+| 01731 | 425 | 185 | 52 | 68 | 152 | 2 |
 | 04104 | 293 | 6 | 2 | 0 | 4 | 0 |
 
-Kontrolni seznam (očetov ali materin priimek negotov/manjka): **220 vpisov**. Pri preverbi ima prednost očetov priimek, ker nosi družinsko pripadnost otroka v poznejših virih.
+Kontrolni seznam (očetov ali materin priimek negotov/manjka): **216 vpisov**. Pri preverbi ima prednost očetov priimek, ker nosi družinsko pripadnost otroka v poznejših virih.
 
 ## Kontrolni seznam
 
@@ -189,16 +189,12 @@ Kontrolni seznam (očetov ali materin priimek negotov/manjka): **220 vpisov**. P
 | 01731 / b050 | 22. 1. 1855 | Mathias | 34 | Michael Husič | Maria [~] | materin priimek |
 | 01731 / b052 | 21. 4. 1855 | Georg | 23 | Michael Jurajščič | Maria [~] | materin priimek |
 | 01731 / b056 | 15. 10. 1855 | Maria | 18 | Georg [~] | Theresia [~] | očetov priimek, materin priimek |
-| 01731 / b057 | 8. 12. 1855 | Johann | 31 | Peter [~] | Maria [~] | očetov priimek, materin priimek |
-| 01731 / b057 | 31. 12. 1855 | Maria | 8 | Michael [~] | Katharina [~] | očetov priimek, materin priimek |
+| 01731 / b057 | 31. 12. 1855 | Maria | 8 | Michael Jakoščič | Katharina [~] | materin priimek |
 | 01731 / b057 | 24. 2. 1856 | Anna | 38 | Markus [~] | Anna [~] | očetov priimek, materin priimek |
 | 01731 / b058 | 18. 3. 1856 | Franziska | 63 | Johann [~] | Maria [~] | očetov priimek, materin priimek |
-| 01731 / b058 | 29. 3. 1856 | Georg | 36 | Markus [~] | Anna [~] | očetov priimek, materin priimek |
-| 01731 / b058 | 14. 4. 1856 | Anna | 80 | **Markus Pedirz** | Margaretha [~] | materin priimek |
 | 01731 / b059 | 3. 7. 1856 | Maria | 41 | **Georg Pedirz** | Anna [~] | materin priimek |
 | 01731 / b061 | 20. 9. 1856 | Katharina | 34 | Michael Husič | Maria [~] | materin priimek |
 | 01731 / b061 | 4. 10. 1856 | Johann | 21 | Jakob [~] | Maria Tomašič | očetov priimek |
-| 01731 / b062 | 1. 11. 1856 | Nicolaus | 43 | Markus [~] | Barbara [~] | očetov priimek, materin priimek |
 | 01731 / b063 | 5. 12. 1856 | Katharina | 29 | Mathias Milch | Katharina [~] | materin priimek |
 | 01731 / b064 | 2. 1. 1857 | Mathias | 41 | Markus [~] | Anna [~] | očetov priimek, materin priimek |
 | 01731 / b067 | 5. 6. 1857 | Anna | 55 | Jakob [~] | Maria Peček | očetov priimek |
