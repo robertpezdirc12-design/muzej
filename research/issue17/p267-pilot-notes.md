@@ -1831,3 +1831,9 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 - Preverjene zadnje slike 1870 (dela 45–46); popravki v p268 in izpeljanih datotekah. Slika b179 brez gribljskega vpisa, b184 brez gribljskega vpisa, b185 z zaključkom knjige, b186 zadnja platnica.
 - Popravki: b181 oče Mathias-a (h. 62) potrjen Anton Kure; b185 botra Petra (h. 29) Ana Jurajefčič.
 - S tem so preverjene vse slike knjige 01731 (b003–b186). Odprti ostajata le posamezni negotovi branji, označeni v kontrolnem seznamu (npr. priimek očeta na b160, h. 33).
+
+## Nadaljevanje 317: Preverba negotovih branj 04104, slike b003–b010 (P682–P683)
+
+- Za knjigo 04104 izdelani povečani izrezi /tmp/crops41/ (400 datotek, L/R 1,5×). Preverjene slike 1871 (del 1 in začetek dela 2); popravki v p268 in izpeljanih datotekah. Sliki b003–b004 brez gribljskih vpisov (b004 z vloženim krstnim listom), b009 brez gribljskega vpisa.
+- Popravki: b006 oče/boter Josepha (h. 5) potrjen Johann Štrucelj in Mathias Žugelj; b007 mati Maria-e (h. 46) Katharina Milik (ne Oblak); b008 botra Petra (h. 12) Peter Jakoščič in Katarina Jakoščič (ne Jakoščević).
+- Odprto: priimek botra Josepha (h. 5) na b006 ostaja negotov in se ohranja z oznako [~].

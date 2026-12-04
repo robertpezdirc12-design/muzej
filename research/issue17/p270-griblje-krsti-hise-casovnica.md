@@ -151,7 +151,7 @@ Skupaj 1586 vpisov; 81 različnih hišnih številk (1–88, ne vse so zasedene);
 | 18. 7. 1864 | Joanes | Joanes Krucelj | Maria Harasinić | 01731 / b123 |
 | 26. 12. 1865 | Stefan | Johann Krucelj | Maria Harasinić | 01731 / b134 |
 | 25./26. 3. 1869 | Georg | Janez Štrucelj | Maria Starašinić | 01731 / b169 |
-| 17. 3. 1871 | Joseph | Johann Štrucelj [~] | Maria Starašinić | 04104 / b006 |
+| 17. 3. 1871 | Joseph | Johann Štrucelj | Maria Starašinić | 04104 / b006 |
 | 18. 1. 1873 | Mathias | Johann Štrucelj | Maria Starašinić | 04104 / b026 |
 | 24./25. 1. 1875 | Anna | Johann Strucelj [~] | Maria Starašinič | 04104 / b048 |
 | 1./2. 12. 1880 | Barbara | — (oče ni vpisan) | Maria Strucelj [~] | 04104 / b134 |
@@ -1361,7 +1361,7 @@ Skupaj 1586 vpisov; 81 različnih hišnih številk (1–88, ne vse so zasedene);
 | 5. 11. 1843 | Johann | Mathias Klobučar | Katharina Jakoščič | 01730 / b099 |
 | 8. 6. 1848 | Anna | Mathias Klobučar | Katharina Jakoščič | 01731 / b005 |
 | 27. 12. 1868 | Joanes | Marko Klobučar | Katharina Melih | 01731 / b166 |
-| 18. 4. 1871 | Maria | Marko Klobučar | Katharina Oblak [~] | 04104 / b007 |
+| 18. 4. 1871 | Maria | Marko Klobučar | Katharina Milik | 04104 / b007 |
 | 7./8. 2. 1874 | Anna | Marcus Klobučar | Katharina Milek | 04104 / b038 |
 | 23./24. 7. 1877 | Katharina | Markus Klobučar | Katharina, roj. Milek | 04104 / b085 |
 | 4. 8. 1879 | Margaretha | Markus Klobučar | Katharina, roj. Strucelj | 04104 / b113 |

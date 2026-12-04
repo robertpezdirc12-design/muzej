@@ -9,9 +9,9 @@ Pregled je izpeljan iz registra `p269-griblje-krsti-register.csv` (prepis p268, 
 | 01729 | 516 | 115 | 26 | 43 | 86 | 8 |
 | 01730 | 352 | 82 | 33 | 43 | 74 | 4 |
 | 01731 | 425 | 208 | 86 | 100 | 168 | 2 |
-| 04104 | 293 | 78 | 34 | 28 | 36 | 0 |
+| 04104 | 293 | 76 | 33 | 27 | 35 | 0 |
 
-Kontrolni seznam (očetov ali materin priimek negotov/manjka): **331 vpisov**. Pri preverbi ima prednost očetov priimek, ker nosi družinsko pripadnost otroka v poznejših virih.
+Kontrolni seznam (očetov ali materin priimek negotov/manjka): **329 vpisov**. Pri preverbi ima prednost očetov priimek, ker nosi družinsko pripadnost otroka v poznejših virih.
 
 ## Kontrolni seznam
 
@@ -286,8 +286,6 @@ Kontrolni seznam (očetov ali materin priimek negotov/manjka): **331 vpisov**. P
 | 01731 / b144 | 1. 11. 1866 | mrtvorojeni otrok (Todtgeboren) | 58 | Markus Peček [~] | Anna Brinc | očetov priimek |
 | 01731 / b148 | 16./17. 5. 1867 | Maria (nezakonska [~]) | 70 | — | Maria Rom | očetov priimek |
 | 01731 / b160 | 12. 5. 1868 | Anna | 33 | Mathias [~] | Maria Husić | očetov priimek |
-| 04104 / b006 | 17. 3. 1871 | Joseph | 5 | Johann Štrucelj [~] | Maria Starašinić | očetov priimek |
-| 04104 / b007 | 18. 4. 1871 | Maria | 46 | Marko Klobučar | Katharina Oblak [~] | materin priimek |
 | 04104 / b013 | 22. 12. 1871 | Barbara | 10 | Marius Kure [~] | Anna Skala | očetov priimek |
 | 04104 / b017 | 17. 4. 1872 | Georg | 9 | Johan Jakoščič [~] | Maria Jakoščič | očetov priimek |
 | 04104 / b017 | 2. 5. 1872 | Anna († 16. 3. 1935) | 38 | Georg Šimić [~] | Anna Križan | očetov priimek |
