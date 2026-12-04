@@ -591,7 +591,7 @@ Slika b001 je platnica, b002 naslovni list (»Podzemelj R 1848–1870«). Nova k
 | b009 | 18. 4. 1849 | Anna | Griblje 43 | Markus Strauß | Barbara [~] | Mathias [~], Katharina **Padirz** |
 | b010 | 24. 4. 1849 | Johann | Griblje 63 | Johann Krischan | Anna Filak | **Markus Padirz**, Eva Milch |
 | b010 | 7. 5. 1849 | Johann | Griblje 6 | Johann Jakoščič | Anna Dragoš | Michael Jakoščič, Anna Dragoš |
-| b010 | 16. 5. 1849 | Katharina | Griblje 11 | Mathias [~] | Katharina [~] | Markus Jakoščič, Maria Jakoščič |
+| b010 | 16. 5. 1849 | Katharina | Griblje 11 | Mathias Ludwig | Katharina Pošek | Markus Jakoščič, Maria Jakoščič |
 
 **Opažanja dela 2 (01731):** 20 vpisov; v tej knjigi skupaj 45, v obeh knjigah 397. Oblika priimka zdaj tudi »Padirz« (b009, b010).
 

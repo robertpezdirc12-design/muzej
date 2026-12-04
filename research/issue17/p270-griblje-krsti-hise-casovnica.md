@@ -350,7 +350,7 @@ Skupaj 1586 vpisov; 81 različnih hišnih številk (1–88, ne vse so zasedene);
 | 31. 10. 1838 | Nicolaus | Mathias Munič | Catharina Jakoščič | 01730 / b060 |
 | 7. 12. 1840 | Maria | Mathias Šunič | Catharina Jakoščič | 01730 / b077 |
 | 26. 10. 1842 | Mathias | Mathias Šunič | **Katharina Pedirz** | 01730 / b092 |
-| 16. 5. 1849 | Katharina | Mathias [~] | Katharina [~] | 01731 / b010 |
+| 16. 5. 1849 | Katharina | Mathias Ludwig | Katharina Pošek | 01731 / b010 |
 | 16. 12. 1849 | Georg | Mathias Šimic | **Katharina Pedirz** | 01731 / b016 |
 | 12. 7. 1851 | Anna | [~] | Maria [~] | 01731 / b030 |
 | 23. 1. 1854 | Margaretha | Anton [~] | Maria [~] | 01731 / b044 |

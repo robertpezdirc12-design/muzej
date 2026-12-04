@@ -2018,3 +2018,7 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 - b008 (1849): starša Dorothea-e (h. 24) **Mathias Filak × Anna Strauß** (sidra na strani: Georg Šunič, Anton Tonc, Michael Husič).
 - b009: dvojčka Markus in Georg (h. 74) — starša sta **Markus Lirič × Dorothea Ludwig** (vir »Markus Liring / Dorothea Ludwig«; prejšnji prepis »Martin [~] / [~] Ludwig« je bil pri manjši povečavi napačen); oče Anna-e (18. 4., h. 43) **Markus Strauß**.
 - Brez spremembe: oče Katharina-e (h. 43) na b009 (»Nikolaus L…«) in oče Josepha (h. 14) na b008 — priimka tudi pri 4× nista enolična.
+
+## Nadaljevanje 353: Ponovna preverba 01731 b010 (P753)
+
+- b010 (1849): starša Katharina-e (h. 11) **Mathias Ludwig × Katharina Pošek** (zadnja vrstica strani; sidri: Johann Krischan × Anna Filak, Johann Jakoščič × Anna Dragoš). Pri b011 materini priimki (Barbara h. 3, Margaretha h. 28) tudi pri 4× nista enolična — brez spremembe.
