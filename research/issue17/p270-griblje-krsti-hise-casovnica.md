@@ -193,7 +193,7 @@ Skupaj 1586 vpisov; 81 različnih hišnih številk (1–88, ne vse so zasedene);
 | 20. 3. 1853 | Johann (nezakonski) | — (nezakonski) | Katharina [~] | 01731 / b039 |
 | 12. 5. 1853 | Barbara | Johann Jakoščič | Anna Dragoš | 01731 / b040 |
 | 1. 1. 1856 | Joseph | Johann Jakoščič | Eva Dragoš | 01731 / b057 |
-| 4. 3. 1858 | Maria | Georg [~] | Katharina Krizman | 01731 / b074 |
+| 4. 3. 1858 | Maria | Georg Zilko | Katharina Krizman | 01731 / b074 |
 | 10. 6. 1859 | Margareth | Josip Jakoščič | Anna Dragos | 01731 / b084 |
 | 23. 11. 1865 | Katarina | Mathias Jakoščič | Anna Želko | 01731 / b133 |
 | 7./8. 8. 1867 | Maria | Janez Štrucelj | Maria Harasinić | 01731 / b150 |
@@ -383,7 +383,7 @@ Skupaj 1586 vpisov; 81 različnih hišnih številk (1–88, ne vse so zasedene);
 | 17. 12. 1850 | Joseph | Georg Skala | Helena [~] | 01731 / b026 |
 | 8. 8. 1853 | Johann | Joseph [~] | Maria Jakoščič | 01731 / b041 |
 | 14. 3. 1855 | Maria | Georg Bala | Katharina Gregorič | 01731 / b052 |
-| 5. 4. 1858 | Anna | Mathias [~] | Helena Tome | 01731 / b074 |
+| 5. 4. 1858 | Anna | Mathias Milik | Helena Tome | 01731 / b074 |
 | 17. 3. 1861 | Barbara | Johann Dragos | Anna Dragos | 01731 / b097 |
 | 3. 1. 1864 | Joanes | Joanes Dragos | Anna Dragos | 01731 / b118 |
 | 28. 2. 1866 | Jožef | Joan Dragos | Anna Dragos | 01731 / b136 |

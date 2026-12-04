@@ -8,10 +8,10 @@ Pregled je izpeljan iz registra `p269-griblje-krsti-register.csv` (prepis p268, 
 |---|---:|---:|---:|---:|---:|---:|
 | 01729 | 516 | 101 | 12 | 20 | 83 | 8 |
 | 01730 | 352 | 81 | 30 | 42 | 72 | 4 |
-| 01731 | 425 | 182 | 51 | 67 | 149 | 2 |
+| 01731 | 425 | 178 | 49 | 67 | 146 | 2 |
 | 04104 | 293 | 6 | 2 | 0 | 4 | 0 |
 
-Kontrolni seznam (očetov ali materin priimek negotov/manjka): **215 vpisov**. Pri preverbi ima prednost očetov priimek, ker nosi družinsko pripadnost otroka v poznejših virih.
+Kontrolni seznam (očetov ali materin priimek negotov/manjka): **213 vpisov**. Pri preverbi ima prednost očetov priimek, ker nosi družinsko pripadnost otroka v poznejših virih.
 
 ## Kontrolni seznam
 
@@ -200,8 +200,6 @@ Kontrolni seznam (očetov ali materin priimek negotov/manjka): **215 vpisov**. P
 | 01731 / b070 | 3. 11. 1857 | Andreas | 28 | — | Maria [~] | očetov priimek, materin priimek |
 | 01731 / b073 | 19. 2. 1858 | Anna | 19 | — | Maria Simić | očetov priimek |
 | 01731 / b073 | 19. 2. 1858 | Maria | 19 | — | Maria Simić | očetov priimek |
-| 01731 / b074 | 4. 3. 1858 | Maria | 6 | Georg [~] | Katharina Krizman | očetov priimek |
-| 01731 / b074 | 5. 4. 1858 | Anna | 12 | Mathias [~] | Helena Tome | očetov priimek |
 | 01731 / b078 | 19. 9. 1858 | Anna | 44 | [~] | Anna [~] | očetov priimek, materin priimek |
 | 01731 / b081 | 7. 3. 1859 | N. [~] | 37 | Michael [~] | Maria [~] | očetov priimek, materin priimek |
 | 01731 / b082 | 15. 4. 1859 | Georg | 5 | — | Katharina Strucel | očetov priimek |

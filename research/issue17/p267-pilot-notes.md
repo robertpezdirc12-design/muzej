@@ -2106,3 +2106,9 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 
 - b068: botra Joannes-a (h. 79) **Maria Muc** (boter Mathias Jakoščič, par Johann Križe × Katharina Simić).
 - b069–b070: sidra za preostala [~] mesta (Catharina h. 71, Matthias h. 21, Nicolaus h. 20 Eva, Andreas h. 28) v pregledanih pasovih niso enolična — brez vnosov.
+
+## Nadaljevanje 367: Ponovna preverba 01731 b071–b074 (P780–P781)
+
+- b071: botra Anna-e (h. 31) **Katharina Zilko** (boter Johann Štraus; okrajšava »Kath.« je bila v prvem branju napačno prebrana kot ime Urša).
+- b073: boter Mathias-a (h. 36) **Anton Urik** (boter Stefan Klobučar); botra Catharina-e (h. 25) **Katharina Milik** (boter Markus Padirec — enako popravljena okrajšava).
+- b074: oče Maria-e (h. 6) **Georg Zilko** (mati Katharina Krizman); oče Anna-e (h. 12) **Mathias Milik**, boter **Nikola Jaklič** (botrina priimek še [~]).
