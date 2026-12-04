@@ -953,7 +953,7 @@ Slika b001 je platnica, b002 naslovni list (»Podzemelj R 1848–1870«). Nova k
 | b093 | 11. 9. 1860 | Anna | Griblje 14 | **Michael Perdirec** | Anna Brinc | Mathias Peček, Maria Jakoščič |
 | b094 | 22. 9. 1860 | Anna | Griblje 47 | Johann Klobučar | Maria Jakoščič | Johann Pezdirec, Agnes Strucel |
 | b094 | 25. 9. 1860 | Catharina | Griblje 19 | Johann Križe | Katharina Jahlič | Nikolaus Muc, Anna Kralj |
-| b094 | 28. 9. 1860 | Peter | Griblje 24 | Johann Brinc | Barbara Gabrijan | Mathias Stubler, Maria [~] |
+| b094 | 28. 9. 1860 | Peter | Griblje 24 | Johann Brinc | Barbara Gabrijan | Mathias Stubler, Maria Strucelj |
 | b094 | 18. 10. 1860 | Georg | Griblje 60 | Georg Želko | Katharina Krizan | Johann Filak, **Margaretha Pedirec** |
 
 **Opažanja dela 23 (01731):** 8 vpisov; v tej knjigi skupaj 261, v obeh knjigah 613. Oče Michael Perdirec h. 14.

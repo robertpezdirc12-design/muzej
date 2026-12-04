@@ -2441,3 +2441,9 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 - b069: botra Matthiasa (13. 9. 1857) **Mathias Stubler in Maria Urih** (starša Johann Brinc × Barbara Gabrijan).
 - b074: botra Anne (5. 4. 1858) Nikola Jaklič in **Anna Kurc**.
 - Brez spremembe: b068 Maria, b069 Nicolaus (Eva), b070 Andreas, b073 Barbara — niso enolično berljivi oz. poravnava negotova.
+
+## Nadaljevanje 422: Pregled botrov 01731 b094–b130 — zaključek knjige (P865)
+
+- b094: Petra (28. 9. 1860) Mathias Stubler in **Maria Strucelj**.
+- b108 Jacobus in b130 Margareta (starša Andreas Totter × Margaretha): botri v viru zapisani kot plemiška/proksi omemba z latinskimi opombami — brez enoličnega vnosa, ostane `[~]`.
+- S tem je pregled botrov knjige 01731 (b003–b186) zaključen; odprti ostanejo le v dnevniku sproti zabeleženi neenolični primeri.

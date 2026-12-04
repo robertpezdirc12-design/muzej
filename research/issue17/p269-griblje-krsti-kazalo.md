@@ -142,7 +142,7 @@ Izpeljano programsko iz imenskega prepisa `p268-griblje-krsti-1to1.md` (skripta 
 | Pesdirz | 108 |
 | Šimic | 105 |
 | Milch | 104 |
-| Strucelj | 102 |
+| Strucelj | 103 |
 | Krischan | 82 |
 | Požek | 82 |
 | Pošek | 80 |
