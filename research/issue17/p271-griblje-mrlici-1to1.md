@@ -1012,3 +1012,19 @@ V tem delu knjige so vzroki smrti deloma vpisani nemško (v kurzivi); prepisani 
 | b085 | 5. 12. 1844 | Nicol. Brinz | 25 | m | 2½ | Zehrfieber [~] |
 
 **Opažanja dela 28 (01735):** 12 gribljskih vpisov. V viru spet »Pedvirz« (Math., 22. 7. 1844, h. 53). Izpuščena (ni Griblje): Maria Pedvirz iz Boršta (11. 1. 1845, h. 23, 62⅓) — zabeležena le tu, brez sklepov.
+
+## Knjiga 01735, del 29: slike b086–b088 (februar 1845 – avgust 1845)
+
+| Slika | Datum | Pokojni/-a | Hiša | Spol | Starost | Vzrok / opomba |
+|---|---|---|---|---|---|---|
+| b086 | 4. 2. 1845 | Matthias Jakofzhizh | 8 | m | 58 | Gedärmbrand [~] |
+| b086 | 10. 2. 1845 | Johann Klobuzhar | 46 | m | 1¼ | Fraisen [~] |
+| b086 | 28. 2. 1845 [~] | Anna Shimiz | 35 | ž | 60 | Wassersucht [~] |
+| b087 | 30. 4. 1845 | hči Math. [priimek ~] (brez imena) | 10 | ž | — | todtgeboren |
+| b087 | 15. 5. 1845 | [ime ~] | 36 | [~] | 0 [~] | [~]; rokopis na tej strani zelo težko berljiv |
+| b087 | 8. 6. 1845 | Ignaz [priimek ~] | 58 | m | 3 mes. | Schwäche [~] |
+| b088 | 24. 7. 1845 | Mihael [priimek ~] | 28 | m | ½ [~] | Keuchhusten [~] |
+| b088 | 25. 7. 1845 [~] | Nikolas Filak | 61 | m | 1 | Nervenfieber [~] |
+| b088 | 8. 8. 1845 | Anna [priimek ~] | 5 | ž | 1 | [~] |
+
+**Opažanja dela 29 (01735):** 9 gribljskih vpisov. Rokopis se od b087 močno poslabša (mešana pisava, dvojno številčenje vpisov/dni) — več branj je označenih `[~]` in jih je treba v zaključnem QA ponovno pregledati z izrezi. Na b088 je tudi vpis Matthias Pedvirz (29. 8. 1845, h. 52, 1), a kraj ni zanesljivo »Griblje«, zato ni štet med gribljske (le tu, brez sklepa).
