@@ -2428,3 +2428,8 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 - b047: boter Markusa (18. 6.) **Mathias Šunič** (Maria Jakoščič).
 - b048: botra Katharina (9. 8.) Anton (negotov) in **Margaretha Starašinič**.
 - Brez spremembe: b044 Margaretha, b046 Anna, b047 Markus (23. 4.) in Katharina, b048 Michael, b050 Nikolaus in Maria — priimki v izrezih niso enolično berljivi (poravnava otežena zaradi negribljskih vpisov na istih straneh).
+
+## Nadaljevanje 420: Pregled botrov 01731 b052–b060 (P863)
+
+- b056: boter Marie (15. 10.) **Mathias Pošek** (Anna Pedirz) — starša Georg Šimic × Theresia Klepec v izrezu enolično prepoznana.
+- Brez spremembe: b052 Maria in Mathias (Maria »Gob…«), b053 Johann, b055 Maria (Katharina), b057 Johann in Anna, b059 Maria in Anna, b060 Georg — priimki v izrezih niso enolično berljivi.
