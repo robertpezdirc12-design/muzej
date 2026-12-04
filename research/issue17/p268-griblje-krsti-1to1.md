@@ -1687,9 +1687,9 @@ Opomba: na b120 ni gribljskih vpisov (začetek leta 1880).
 | b121 | 23. 2. 1880 | Maria | Griblje 34 | Miko Šimec | Katharina Jakoščič | Anton Brodarič, Katharina Klobučar |
 | b122 | 10. 3. 1880 | Anna | Griblje 13 | Mathias Jakoščič | Maria, roj. Križan | Mathias Kambič, Anna Pezdirec |
 | b123 | 19. 3. 1880 | Barbara | Griblje 60 | Georg Željko | Katharina Križan | Mathias Križan, Maria Željko |
-| b123 | 29. 3. 1880 | Katharina | Griblje 1 | Johann Jalšič [~] | Barbara, roj. Milek | Mathias Milek, Katharina Klobučar |
+| b123 | 29. 3. 1880 | Katharina | Griblje 1 | Johann Adlešič | Barbara, roj. Milek | Mathias Milek, Katharina Klobučar |
 | b124 | 29. 3. 1880 | Georg | Griblje 53 | Joannes Pezdirec | Anna, roj. Terdič | Anton Brodarič, Anna Dragoš |
-| b124 | 31. 3. 1880 | Anna | Griblje 35 | Mathias Križan | Anna, roj. Požek | Georg Koško [~], Maria Urh |
+| b124 | 31. 3. 1880 | Anna | Griblje 35 | Mathias Križan | Anna, roj. Požek | Georg Željko, Maria Urh |
 
 **Opažanja dela 30 (04104):** 8 vpisov; v tej knjigi skupaj 172, v vseh knjigah 949.
 
@@ -1697,12 +1697,12 @@ Opomba: na b120 ni gribljskih vpisov (začetek leta 1880).
 
 | Slika | Datum | Otrok | Hiša | Oče | Mati | Botra / boter |
 |---|---|---|---|---|---|---|
-| b125 | 2. 5. 1880 | Anna | Griblje 74 | Mathias Rambič [~] | Katharina, roj. Borine [~] | Joannes Milek, Barbara Brodarič |
-| b126 | 13. 5. 1880 | Anna | Griblje 19 | Johann Križe [~] | Maria Šodec [~] | Georg Šimec, Katharina Milek |
-| b126 | 22. 5. 1880 | Maria | Griblje 37 | Michael Hušič | Katharina, roj. Rambič | Mathias Urh, Katharina Jakoščič |
-| b127 | 29./30. 5. 1880 | Peter | Griblje 7 | Andreas Foster [~] | Margaretha, roj. Strucelj | Georg Šimec, Maria Strucelj |
-| b127 | 11. 6. 1880 | Joannes | Griblje 31 | Johann Požek | Maria, roj. Pinc [~] | Johann Kuhar, Barbara Brodarič |
-| b128 | 22. 6. 1880 | Joannes | Griblje 24 | Mathias Porin [~] | Barbara, roj. Jakoščič | Georg Kralj, Maria Stibler [~] |
+| b125 | 2. 5. 1880 | Anna | Griblje 74 | Mathias Kambič | Katharina, roj. Brinc | Joannes Milek, Barbara Brodarič |
+| b126 | 13. 5. 1880 | Anna | Griblje 19 | Johann Križe | Maria Sodec | Georg Šimec, Katharina Milek |
+| b126 | 22. 5. 1880 | Maria | Griblje 37 | Michael Husič | Katharina, roj. Kambič | Mathias Urh, Katharina Jakoščič |
+| b127 | 29./30. 5. 1880 | Peter | Griblje 7 | Andreas Totter | Margaretha, roj. Strucelj | Georg Šimec, Maria Strucelj |
+| b127 | 11. 6. 1880 | Joannes | Griblje 31 | Johann Požek | Maria, roj. Brinc | Johann Kuhar, Barbara Brodarič |
+| b128 | 22. 6. 1880 | Joannes | Griblje 24 | Mathias Porin | Barbara, roj. Jakoščič | Georg Kralj, Maria Stubler |
 | b128 | 9. 7. 1880 | Anna | Griblje 42 | Georg Pezdirec | Dorothea Križan | Miko Križan, Maria Pezdirec |
 
 **Opažanja dela 31 (04104):** 7 vpisov; v tej knjigi skupaj 179, v vseh knjigah 956.

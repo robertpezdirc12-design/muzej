@@ -31,7 +31,7 @@ Izpeljano programsko iz imenskega prepisa `p268-griblje-krsti-1to1.md` (skripta 
 | Krischan | 26 |
 | Požek | 24 |
 | Pošek | 22 |
-| Husič | 21 |
+| Husič | 22 |
 | Milch | 21 |
 | Millek | 20 |
 | Strauss | 20 |
@@ -121,8 +121,8 @@ Izpeljano programsko iz imenskega prepisa `p268-griblje-krsti-1to1.md` (skripta 
 | Filak | 8 |
 | Željko | 7 |
 | Žunič | 6 |
+| Totter | 6 |
 | Lozar | 6 |
-| Totter | 5 |
 
 ## Najpogosteje omenjene osebe po priimku (očetje + matere + botri)
 
@@ -131,7 +131,7 @@ Izpeljano programsko iz imenskega prepisa `p268-griblje-krsti-1to1.md` (skripta 
 | Jakoščič | 321 |
 | Križan | 268 |
 | Klobučar | 243 |
-| Brinc | 197 |
+| Brinc | 199 |
 | Pedirz | 195 |
 | Pezdirec | 195 |
 | Filak | 180 |
@@ -150,7 +150,7 @@ Izpeljano programsko iz imenskega prepisa `p268-griblje-krsti-1to1.md` (skripta 
 | Pošek | 71 |
 | Brodarič | 71 |
 | Urik | 66 |
-| Husič | 57 |
+| Husič | 58 |
 | Strauss | 53 |
 | Peček | 52 |
 

@@ -47,7 +47,7 @@ Skupaj 1586 vpisov; 81 različnih hišnih številk (1–88, ne vse so zasedene);
 | 26. 11. 1875 | Josef | Nicolaus Željko | Anna Jakoščič | 04104 / b063 |
 | 28./29. 4. 1878 | Anna | Nicolaus Željko | Anna, roj. Jakoščič | 04104 / b097 |
 | 17. 7. 1879 | Maria | Nikolaus Željko | Maria, roj. Križan | 04104 / b113 |
-| 29. 3. 1880 | Katharina | Johann Jalšič [~] | Barbara, roj. Milek | 04104 / b123 |
+| 29. 3. 1880 | Katharina | Johann Adlešič | Barbara, roj. Milek | 04104 / b123 |
 | 15./16. 3. 1882 | Katharina | Nikolaus Željko | Maria Križan | 04104 / b151 |
 | 5. 9. 1883 | Barbara | Miko Željko | Catharina Kure | 04104 / b169 |
 | 6. 5. 1885 | Mathias | Miko Željko | Katharina, roj. Kure | 04104 / b190 |
@@ -227,7 +227,7 @@ Skupaj 1586 vpisov; 81 različnih hišnih številk (1–88, ne vse so zasedene);
 | 7. 2. 1873 | Mathias | Andreas Totter | Margareta Štrucelj | 04104 / b027 |
 | 3. 7. 1876 | Anna | Joannes Totter | Catharina Križan | 04104 / b070 |
 | 15. 8. 1877 | Johann | Andreas Totter | Margaretha Strucelj | 04104 / b086 |
-| 29./30. 5. 1880 | Peter | Andreas Foster [~] | Margaretha, roj. Strucelj | 04104 / b127 |
+| 29./30. 5. 1880 | Peter | Andreas Totter | Margaretha, roj. Strucelj | 04104 / b127 |
 | 26. 2. 1883 | Josef | Andreas Totter | Margaretha Strucelj | 04104 / b163 |
 
 ## Griblje 8 — 27 krstov
@@ -585,7 +585,7 @@ Skupaj 1586 vpisov; 81 različnih hišnih številk (1–88, ne vse so zasedene);
 | 29. 11. 1868 | Joanes | Janez Križan | Katharina Jaklić | 01731 / b165 |
 | 4./5. 4. 1878 | Anton | Johann Križ | Maria Sodec | 04104 / b096 |
 | 16. 6. 1879 | Nikolaus | Johann Husič | Barbara Prijanović | 04104 / b111 |
-| 13. 5. 1880 | Anna | Johann Križe [~] | Maria Šodec [~] | 04104 / b126 |
+| 13. 5. 1880 | Anna | Johann Križe | Maria Sodec | 04104 / b126 |
 | 7. 7. 1883 | Barbara | Johann Križe [~] | Maria Šodec | 04104 / b167 |
 
 ## Griblje 20 — 38 krstov
@@ -776,7 +776,7 @@ Skupaj 1586 vpisov; 81 različnih hišnih številk (1–88, ne vse so zasedene);
 | 6. 3. 1870 | Maria | Peter Brinc | Anna Štrans | 01731 / b177 |
 | 12./13. 2. 1871 | Katharina | Mathias Kambič | Katarina Brinc | 04104 / b005 |
 | 29. 5. 1872 | Barbara | Peter Brinc | Anna Štrans | 04104 / b018 |
-| 22. 6. 1880 | Joannes | Mathias Porin [~] | Barbara, roj. Jakoščič | 04104 / b128 |
+| 22. 6. 1880 | Joannes | Mathias Porin | Barbara, roj. Jakoščič | 04104 / b128 |
 | 30. 10. 1881 | Catharina | Mathias Brinc | Barbara Jakoščič | 04104 / b145 |
 | 13./16. 7. 1883 | Mathias | Mathias Brinc | Barbara, roj. Jakoščič | 04104 / b168 |
 | 2. 8. 1885 | Michael | Mathias Brinec | Barbara, roj. Jaklevič [~] | 04104 / b193 |
@@ -972,7 +972,7 @@ Skupaj 1586 vpisov; 81 različnih hišnih številk (1–88, ne vse so zasedene);
 | 17. 12. 1857 | Anna | Johann Filak | Anna Dehlič | 01731 / b071 |
 | 1. 12. 1876 | Nikolaus | Nikolaus Županić | Katharina, roj. Pezdirec | 04104 / b077 |
 | 23. 11. 1879 | Johann | Miko Županič | Katharina Perdirec | 04104 / b118 |
-| 11. 6. 1880 | Joannes | Johann Požek | Maria, roj. Pinc [~] | 04104 / b127 |
+| 11. 6. 1880 | Joannes | Johann Požek | Maria, roj. Brinc | 04104 / b127 |
 | 13./14. 6. 1882 | Maria | Joannes Požek | Maria, roj. Borine [~] | 04104 / b153 |
 | 29. 1. 1885 | Martin (dvojček) | Martin Papič | Maria, roj. Totar | 04104 / b187 |
 | 29. 1. 1885 | Anna (dvojčica) | Martin Papič | Maria, roj. Totar | 04104 / b187 |
@@ -1147,7 +1147,7 @@ Skupaj 1586 vpisov; 81 različnih hišnih številk (1–88, ne vse so zasedene);
 | 3. 9. 1870 | Katharina | Mihael Husić | Katharina Kambič | 01731 / b182 |
 | 3./4. 4. 1873 | Maria | Michael Husić | Katharina Kambič | 04104 / b028 |
 | 11./12. 2. 1875 | Michael | Michael Husič | Katharina Kambič | 04104 / b049 |
-| 22. 5. 1880 | Maria | Michael Hušič | Katharina, roj. Rambič | 04104 / b126 |
+| 22. 5. 1880 | Maria | Michael Husič | Katharina, roj. Kambič | 04104 / b126 |
 | 1. 1. 1884 | Johann | Michael Hušič | Katharina, roj. Rambič | 04104 / b173 |
 
 ## Griblje 38 — 19 krstov
@@ -1935,7 +1935,7 @@ Skupaj 1586 vpisov; 81 različnih hišnih številk (1–88, ne vse so zasedene);
 | 9. 8. 1873 | Mathias | Mathias Kambič | Katharina Brinc | 04104 / b032 |
 | 12. 2. 1875 | Maria | Mathias Kambič | Katharina Brinc | 04104 / b049 |
 | 30. 4. 1877 | Johann | Mathias Kambič | Catharina Brinc | 04104 / b082 |
-| 2. 5. 1880 | Anna | Mathias Rambič [~] | Katharina, roj. Borine [~] | 04104 / b125 |
+| 2. 5. 1880 | Anna | Mathias Kambič | Katharina, roj. Brinc | 04104 / b125 |
 | 27. 11. 1882 | Nikolaus | Mathias Rambič | Ana Perdirec | 04104 / b159 |
 
 ## Griblje 75 — 1 krstov

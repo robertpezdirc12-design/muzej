@@ -9,9 +9,9 @@ Pregled je izpeljan iz registra `p269-griblje-krsti-register.csv` (prepis p268, 
 | 01729 | 516 | 115 | 26 | 43 | 86 | 8 |
 | 01730 | 352 | 82 | 33 | 43 | 74 | 4 |
 | 01731 | 425 | 208 | 86 | 100 | 168 | 2 |
-| 04104 | 293 | 39 | 13 | 14 | 21 | 0 |
+| 04104 | 293 | 32 | 8 | 11 | 19 | 0 |
 
-Kontrolni seznam (očetov ali materin priimek negotov/manjka): **304 vpisov**. Pri preverbi ima prednost očetov priimek, ker nosi družinsko pripadnost otroka v poznejših virih.
+Kontrolni seznam (očetov ali materin priimek negotov/manjka): **298 vpisov**. Pri preverbi ima prednost očetov priimek, ker nosi družinsko pripadnost otroka v poznejših virih.
 
 ## Kontrolni seznam
 
@@ -292,12 +292,6 @@ Kontrolni seznam (očetov ali materin priimek negotov/manjka): **304 vpisov**. P
 | 04104 / b081 | 23. 3. 1877 | Maria | 56 | Daniel [~] | Anna Tomec | očetov priimek |
 | 04104 / b102 | 2./3. 10. 1878 | Johann | 6 | — (oče ni vpisan) | Maria Jakoščič | očetov priimek |
 | 04104 / b109 | 19./20. 4. 1879 | Georg | 34 | — (oče ni vpisan) | Anna Filak | očetov priimek |
-| 04104 / b123 | 29. 3. 1880 | Katharina | 1 | Johann Jalšič [~] | Barbara, roj. Milek | očetov priimek |
-| 04104 / b125 | 2. 5. 1880 | Anna | 74 | Mathias Rambič [~] | Katharina, roj. Borine [~] | očetov priimek, materin priimek |
-| 04104 / b126 | 13. 5. 1880 | Anna | 19 | Johann Križe [~] | Maria Šodec [~] | očetov priimek, materin priimek |
-| 04104 / b127 | 29./30. 5. 1880 | Peter | 7 | Andreas Foster [~] | Margaretha, roj. Strucelj | očetov priimek |
-| 04104 / b127 | 11. 6. 1880 | Joannes | 31 | Johann Požek | Maria, roj. Pinc [~] | materin priimek |
-| 04104 / b128 | 22. 6. 1880 | Joannes | 24 | Mathias Porin [~] | Barbara, roj. Jakoščič | očetov priimek |
 | 04104 / b134 | 1./2. 12. 1880 | Barbara | 5 | — (oče ni vpisan) | Maria Strucelj [~] | očetov priimek, materin priimek |
 | 04104 / b138 | 17. 4. 1881 | Mathias | 27 | — (oče ni vpisan) | Anna Hušič | očetov priimek |
 | 04104 / b148 | 8. 1. 1882 | Anna | 45 | — (oče ni vpisan) | Anna Straus | očetov priimek |
