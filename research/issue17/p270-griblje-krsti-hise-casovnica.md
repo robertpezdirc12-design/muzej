@@ -653,7 +653,7 @@ Skupaj 1586 vpisov; 81 različnih hišnih številk (1–88, ne vse so zasedene);
 | 4. 10. 1856 | Johann | Jakob [~] | Maria Tomašič | 01731 / b061 |
 | 13. 9. 1857 | Matthias | Johann Brinc | Barbara Gabrijan | 01731 / b069 |
 | 18. 8. 1858 | Michael | Johann Pošek | Barbara Dragos | 01731 / b076 |
-| 29. 1. 1862 | Maria | Johann Peček | Barbara [~] | 01731 / b104 |
+| 29. 1. 1862 | Maria | Johann Peček | Barbara Verbiščar | 01731 / b104 |
 | 10. 8. 1864 | Mathias | Johann Peček | Barbara Verbiščar | 01731 / b123 |
 | 10. 8. 1864 | Barbara | Johann Peček | Barbara Verbiščar | 01731 / b123 |
 | 24. 11. 1867 | Andreas | Janez Peček | Bara [~] | 01731 / b153 |
@@ -1047,7 +1047,7 @@ Skupaj 1586 vpisov; 81 različnih hišnih številk (1–88, ne vse so zasedene);
 | 10. 10. 1855 | Maria | Georg Šimic | **Anna Pedirz** | 01731 / b055 |
 | 20. 9. 1856 | Katharina | Michael Husič | Maria [~] | 01731 / b061 |
 | 6. 10. 1859 | Catharina | Johann Filak | Anna Dohlić | 01731 / b086 |
-| 30. 10. 1861 | Maria | Ivan Filak | Anna [~] | 01731 / b102 |
+| 30. 10. 1861 | Maria | Ivan Filak | Anna Dehlič | 01731 / b102 |
 | 4. 9. 1863 | Barbara | Johann Filak | Anna Dehlić | 01731 / b115 |
 | 28. 8. 1865 | Johann | Johann Filak | Anna Dehlić | 01731 / b131 |
 | 20. 7. 1867 | Margarita | Janez Filak | Ana Pehlič | 01731 / b149 |
@@ -1900,7 +1900,7 @@ Skupaj 1586 vpisov; 81 različnih hišnih številk (1–88, ne vse so zasedene);
 | 15. 12. 1838 | Maria | Marcus Strauss | Maria Malešič | 01730 / b061 |
 | 17. 7. 1847 | Anna | Lorenz [~] | Agnes [~] | 01730 / b136 |
 | 24. 12. 1850 | Dorothea | Markus Dragoš | Katharina Dragoš | 01731 / b026 |
-| 1. 1. 1862 | Mathias | Marko Kraus | Katarina Dragos | 01731 / b104 |
+| 1. 1. 1862 | Mathias | Marko Kraus | Katharina Dragos | 01731 / b104 |
 | 11. 10. 1863 | Markus | Markus Kraus | Katarina Dragos | 01731 / b116 |
 | 12. 9. 1865 | Michael | Markus Kraus | Katarina Dragos | 01731 / b132 |
 | 28. 11. 1866 | Bara († 27. 5. 1919 [~]) | Markus Štraus [~] | Katarina Dragos [~] | 01731 / b144 |

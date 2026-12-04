@@ -1774,3 +1774,8 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 
 - Preverjene slike 1860–1861 (dela 23–24); popravki v p268 in izpeljanih datotekah.
 - Popravki: b092 starša/boter Nicolaus-a (h. 37) Michael Husič in Maria Stubler, boter Johann Milik; b093 oče Catharina-e (h. 51) Peter Urik (prej Anton), boter Mathias Strucel; b094 botra Anna-e (h. 47) Johann Pezdirec in Agnes Strucel; starša Catharina-e (h. 19) Johann Križe in Katharina Jahlič; boter Petra (h. 24) Mathias Stubler; oče Georg-a (h. 60) Georg Želko; b095 oče Catharina-e (h. 57) Mathias Strauß; b096 mati/botra Johann-a (h. 36) Anna Štegina, Mathias Klobučar in Maria Jakše; b098 mati dvojčkov Markus/Michael (h. 42) Katharina Starasinić (dekliški priimek namesto negotovega zapisa); botra Markus-a (h. 50) Anna Husič.
+
+## Nadaljevanje 306: Preverba negotovih branj 01731, slike b099–b106 (P660–P661)
+
+- Preverjene slike 1861–1862 (dela 25–26); popravki v p268 in izpeljanih datotekah. Slika b099 je duplikat b098 z vloženo sodno razglasitvijo (kot že zabeleženo); b100, b101 in b106 brez gribljskih vpisov.
+- Popravki: b102 mati/botra Maria-e (h. 34) Anna Dehlič in potrjena Anna Kraus; b104 boter Mathias-a (h. 72) in Katharina-e (h. 33) obakrat Mathias Krucel; mati Maria-e (h. 21) Barbara Verbiščar.

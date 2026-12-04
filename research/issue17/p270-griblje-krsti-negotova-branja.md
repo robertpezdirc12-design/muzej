@@ -8,10 +8,10 @@ Pregled je izpeljan iz registra `p269-griblje-krsti-register.csv` (prepis p268, 
 |---|---:|---:|---:|---:|---:|---:|
 | 01729 | 516 | 115 | 26 | 43 | 86 | 8 |
 | 01730 | 352 | 82 | 33 | 43 | 74 | 4 |
-| 01731 | 425 | 279 | 112 | 132 | 210 | 3 |
+| 01731 | 425 | 275 | 112 | 130 | 207 | 3 |
 | 04104 | 293 | 78 | 34 | 28 | 36 | 0 |
 
-Kontrolni seznam (očetov ali materin priimek negotov/manjka): **381 vpisov**. Pri preverbi ima prednost očetov priimek, ker nosi družinsko pripadnost otroka v poznejših virih.
+Kontrolni seznam (očetov ali materin priimek negotov/manjka): **379 vpisov**. Pri preverbi ima prednost očetov priimek, ker nosi družinsko pripadnost otroka v poznejših virih.
 
 ## Kontrolni seznam
 
@@ -276,9 +276,7 @@ Kontrolni seznam (očetov ali materin priimek negotov/manjka): **381 vpisov**. P
 | 01731 / b088 | 6. 12. 1859 | Maria | 1 | Andreas [~] | Margaretha [~] | očetov priimek, materin priimek |
 | 01731 / b097 | 25. 2. 1861 | Maria | 44 | [~] Krucel | Agnes Klobučar | očetov priimek |
 | 01731 / b097 | 14. 3. 1861 | Mathias | 64 | Mathias [~] | **Anna Pezdirec** | očetov priimek |
-| 01731 / b102 | 30. 10. 1861 | Maria | 34 | Ivan Filak | Anna [~] | materin priimek |
 | 01731 / b104 | 27. 1. 1862 | Agnes | 8 | Michael Jakoščič | Katarina [~] | materin priimek |
-| 01731 / b104 | 29. 1. 1862 | Maria | 21 | Johann Peček | Barbara [~] | materin priimek |
 | 01731 / b105 | 13. 2. 1862 | Maria | 1 | Miko [~] | Anna Žunič | očetov priimek |
 | 01731 / b108 | 12. 7. 1862 | Anna | 44 | Mathias [~] | Agnes Klobučar | očetov priimek |
 | 01731 / b109 | 12. 9. 1862 | Mathias | 37 | Michael [~] | Anna Filak | očetov priimek |
