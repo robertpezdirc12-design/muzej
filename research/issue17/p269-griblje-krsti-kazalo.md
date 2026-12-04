@@ -151,7 +151,7 @@ Izpeljano programsko iz imenskega prepisa `p268-griblje-krsti-1to1.md` (skripta 
 | Malešič | 71 |
 | Brodarič | 70 |
 | Urik | 68 |
-| Stubler | 57 |
+| Stubler | 58 |
 | Strauss | 53 |
 
 ## Oblike zapisa priimka Pezdir* — omembe oseb po knjigah

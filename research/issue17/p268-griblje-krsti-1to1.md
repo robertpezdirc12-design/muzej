@@ -682,10 +682,10 @@ Slika b001 je platnica, b002 naslovni list (»Podzemelj R 1848–1870«). Nova k
 
 | Slika | Datum | Otrok | Hiša | Oče | Mati | Botra / boter |
 |---|---|---|---|---|---|---|
-| b027 | 27. 12. 1850 | Georg | Griblje 45 | Markus Strauß | Barbara Rambich | **Georg Pedirz**, Barbara [~] |
+| b027 | 27. 12. 1850 | Georg | Griblje 45 | Markus Strauß | Barbara Rambich | **Georg Pedirz**, Barbara Štrucelj |
 | b027 | 6. 2. 1851 | Anna | Griblje 41 | Markus Husič | Maria Stubler | Johann Klobučar, Eva [~] |
 | b028 | 12. 2. 1851 | Johann | Griblje 48 | Anton Klobučar | Maria Jakoščič | **Johann Pedirz**, Eva [~] |
-| b028 | 3. 3. 1851 | Katharina | Griblje 28 | Georg Pošek | Maria Strucelj | Mathias Milch, Maria [~] |
+| b028 | 3. 3. 1851 | Katharina | Griblje 28 | Georg Pošek | Maria Strucelj | Mathias Milch, Maria Stubler |
 | b028 | 20. 3. 1851 | Anna | Griblje 17 | Johann Paul | Margaretha Jakoščič | Anton [~], Anna Milch |
 | b029 | 20. 4. 1851 | Georg | Griblje 24 | Jakob Ruban | Anna Štegina | Mathias [~], Margaretha Milch |
 | b029 | 1. 5. 1851 | Joseph | Griblje 19 | Mathias [~] | Maria Novak | Mathias Plat, Anna [~] |

@@ -2392,3 +2392,9 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 - b025: boter Maria (1. 10.) **Markus Pedirz** (Eva negotova); botra Maria (16. 10.) **Mathias Stubler in Maria Šimic**.
 - b026: boter Katharina (17. 12.) **Nikolaus Tonc** (Eva negotova).
 - Brez spremembe: b026 Jakob (Anna »Romop…«), Maria, Barbara (Katharina »Moj…«), Maria (6. 12.) in Joseph.
+
+## Nadaljevanje 415: Pregled botrov 01731 b027–b028 (P858)
+
+- b027: botra Georga (27. 12.) Georg Pedirz in **Barbara Štrucelj**.
+- b028: botra Katharina (3. 3.) Mathias Milch in **Maria Stubler**.
+- Brez spremembe: b027 Anna (Eva), b028 Johann (Eva) in Anna (Anton).
