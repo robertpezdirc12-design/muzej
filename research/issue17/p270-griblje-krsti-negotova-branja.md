@@ -6,12 +6,12 @@ Pregled je izpeljan iz registra `p269-griblje-krsti-register.csv` (prepis p268, 
 
 | Knjiga | Vpisov | Vpisov z vsaj enim [~] | [~] pri očetu | [~] pri materi | [~] pri botrih | [~] pri otroku/datumu |
 |---|---:|---:|---:|---:|---:|---:|
-| 01729 | 516 | 113 | 25 | 37 | 85 | 8 |
+| 01729 | 516 | 111 | 24 | 33 | 85 | 8 |
 | 01730 | 352 | 81 | 30 | 42 | 72 | 4 |
 | 01731 | 425 | 206 | 83 | 98 | 168 | 2 |
 | 04104 | 293 | 6 | 2 | 0 | 4 | 0 |
 
-Kontrolni seznam (očetov ali materin priimek negotov/manjka): **273 vpisov**. Pri preverbi ima prednost očetov priimek, ker nosi družinsko pripadnost otroka v poznejših virih.
+Kontrolni seznam (očetov ali materin priimek negotov/manjka): **268 vpisov**. Pri preverbi ima prednost očetov priimek, ker nosi družinsko pripadnost otroka v poznejših virih.
 
 ## Kontrolni seznam
 
@@ -26,12 +26,7 @@ Kontrolni seznam (očetov ali materin priimek negotov/manjka): **273 vpisov**. P
 | 01729 / b009 | 11. 11. 1797 | Maria | 22 | Nicolaus Križan | (samo priimek) Felich | materin priimek |
 | 01729 / b010 | 13. 1. 1798 | Marcus | 10 | Mathias Filak | Anna Post... [~] | materin priimek |
 | 01729 / b012 | 30. 3. 1798 | Catharina | 19 | Paulus Maletich [~] | Catharina Križan | očetov priimek |
-| 01729 / b013 | 24. 4. 1798 | Petrus | 23 | Joannes Krishan | Catharina, roj. Musz [~] | materin priimek |
-| 01729 / b014 | 11. 6. 1798 | Petrus | 30 | Michael Jasovchich [~] | Anna, roj. Horvatchich | očetov priimek |
 | 01729 / b015 | 29. 7. 1798 | Anna | 5 | Michael Jorgevchich [~] | Barbara, roj. Brincz | očetov priimek |
-| 01729 / b017 | 22. 9. 1798 | Catharina | 28 | Mathe Dehlich | Catharina Maletich [~] | materin priimek |
-| 01729 / b019 | 20. 11. 1798 | Georgius |  | Stanez Pederz | Barbara Bosheg [~] | materin priimek |
-| 01729 / b019 | 30. 11. 1798 | Nicolaus | 16 | Michael Krijchan | Catharina Strube [~] | materin priimek |
 | 01729 / b020 | 15. 1. 1799 | Maria | 42 | Marco Pederz | Dora Chomitsch [~] | materin priimek |
 | 01729 / b020 | 29. 1. 1799 | Mathe | 4 | Mathe Josefchich | Dora Burlovich [~] | materin priimek |
 | 01729 / b020 | 24. 2. 1799 | Anna | 6 | Joannes Vith [~] | Maria, roj. ... [~] | očetov priimek, materin priimek |

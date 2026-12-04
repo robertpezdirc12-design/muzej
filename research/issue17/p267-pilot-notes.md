@@ -1976,3 +1976,8 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 
 - Na izvirnih slikah v polni ločljivosti ponovno prebrani stolpci staršev b004–b012. Nova zanesljiva branja: b004 mati Georgiusa (h. 4) Ana Vranesich; b005 mati Dorothee (h. 13) Maria Jastovshich; b006 mati Anna-e (h. 12) Catharina Posseg (botra Mathias Križan, Maria Rus); b008 mati obeh vpisov potrjeni — Anna, roj. Vefastitich, ter Mathias Jastovshich × Dora, roj. Luzovich; b010 mati Anna-e (h. 9) Anna Staresinich.
 - Pri Johanna-i (b004, mati Margaretha), Marcus-u (b010, mati Anna) in Catharina-i (b012, oče) branja tudi na povečavi ostajajo negotova, zato [~] ostane.
+
+## Nadaljevanje 346: Ponovna preverba 01729 b013–b024 (1798–1799) (P739–P740)
+
+- Nova zanesljiva branja s povečav stolpcev staršev: b013 mati Petra (h. 23) Catharina, roj. Musz; b014 oče Petra (h. 30) potrjen Michael Jasovchich; b017 mati Catharina-e (h. 28) Catharina Maleshich (ne Maletich); b019 mati Georgiusa Barbara Posheg (ne Bosheg), mati Nicolausa (h. 16) Catharina Strube.
+- Pri b015 (oče Anna-e h. 5), b020 (obe materi), b023 (starša Catharina-e h. 38) in b024 (mati Anna-e h. 12) branja ostajajo negotova.
