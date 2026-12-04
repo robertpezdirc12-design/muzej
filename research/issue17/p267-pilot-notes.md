@@ -2546,3 +2546,10 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 - Preostali `[~]` po poljih (vrstice): datum 8, otrok 2, oče 46, mati 84, botri 193 — vsi so bili pregledani v P732–P879; ostanejo le branja brez enolične razrešitve v viru ter vpisi, kjer podatek v viru manjka (npr. oče ni vpisan, mati samo z imenom).
 - Kontrolni seznam staršev (p270) ostaja 149 vpisov kot dokumentirano stanje po zaključenih ponovnih preverjah.
 - Krstna serija Podzemelj/Griblje 1797–1885 je s tem zaključena (prepis + register + kazalo + časovnica hiš + pregledi negotovih branj).
+
+## Nadaljevanje 438: Nova serija — mrliške knjige Podzemelj (P881)
+
+- Po zaključeni krstni seriji odpiram vzporedno mrliško serijo za Griblje, isto obdobje: **01734 (1771–1828), 01735 (1829–1856), 04106 (1857–1885)**.
+- Dodan workflow `fetch-death.yml` (za dispatch bo uporaben po združitvi na `main`; do takrat prenos teče prek obstoječega `fetch-baptism`, ki sprejme poljubno signaturo, izhod pa prestavim v `death-work/`).
+- Inventarji (Matricula): 01734 = **184 slik**, 01735 = **146 slik**, 04106 = **208 slik** (skupaj 538).
+- Sledi: prenos skenov po knjigah, nato pilotni prepis gribljskih vpisov (samo Griblje, 1:1, brez sklepov o istovetnosti).
