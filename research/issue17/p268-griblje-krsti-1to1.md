@@ -1083,7 +1083,7 @@ Slika b001 je platnica, b002 naslovni list (»Podzemelj R 1848–1870«). Nova k
 | b127 | 13. 1. 1865 | Anna | Griblje 37 | Michael Husič | Anna Filak | Mathias Urik, Maria Dehlić |
 | b127 | 12. 2. 1865 | Anna | Griblje 26 | Johann Brinc | Maria Simić | Mathias Stabler, **Anna Pezdirec** |
 | b127 | 3. 3. 1865 | Mathias | Griblje 14 | **Michael Pezdirec** | Anna Brinc | Mathias Jakoščič, Maria Peček |
-| b128 | 26. 3. 1865 | Anna | Griblje 53 | **Joanes Pezdirec** | Anna [~] | **Jure Pezdirec**, Maria Klobučar |
+| b128 | 26. 3. 1865 | Anna | Griblje 53 | **Joanes Pezdirec** | Anna Perdic | **Jure Pezdirec**, Maria Klobučar |
 | b128 | 27. 3. 1865 | Nicolaus | Griblje 18 | Georg Simić | Theresia Klepec | Mathias Žunič, Maria Peček |
 | b130 | 28. 6. 1865 | Margareta | Griblje 7 | Andreas Totter | Margaretha Krucelj | Josip [~], [~] |
 
@@ -1094,7 +1094,7 @@ Slika b001 je platnica, b002 naslovni list (»Podzemelj R 1848–1870«). Nova k
 | Slika | Datum | Otrok | Hiša | Oče | Mati | Botra / boter |
 |---|---|---|---|---|---|---|
 | b131 | 15. 8. 1865 | Anna | Griblje 54 | Georg Simić | **Anna Pezdirec** | **Georg Pezdirec**, Katarina Novak |
-| b131 | 28. 8. 1865 | Johann | Griblje 34 | Johann Filak | Anna Dehlić | Franz [~], Anna Kraus |
+| b131 | 28. 8. 1865 | Johann | Griblje 34 | Johann Filak | Anna Dehlić | Georg Željko, Anna Štraus |
 | b131 | 5. 9. 1865 | Katarina | Griblje 67 | Mathias Peček | **Maria Pezdirec** | **Jure Pezdirec**, Katarina Novak |
 | b132 | 12. 9. 1865 | Michael | Griblje 72 | Markus Kraus | Katarina Dragos | Mathias Krucel, Maria Dragos |
 | b132 | 18. 9. 1865 | Nicolaus | Griblje 49 | Anton Brodarič | **Barbara Pezdirec** | **Peter Pezdirec**, Mara Dehlić |

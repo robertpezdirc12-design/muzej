@@ -1532,7 +1532,7 @@ Skupaj 1586 vpisov; 81 različnih hišnih številk (1–88, ne vse so zasedene);
 | 12. 7. 1850 | Peter | Anton Šimic | Maria Pošek | 01731 / b023 |
 | 17. 10. 1857 | Michael | **Johann Padirec** | Maria Brinc | 01731 / b069 |
 | 4. 11. 1860 | Catharina | **Josip Perdirec** | Maria Brinc | 01731 / b095 |
-| 26. 3. 1865 | Anna | **Joanes Pezdirec** | Anna [~] | 01731 / b128 |
+| 26. 3. 1865 | Anna | **Joanes Pezdirec** | Anna Perdic | 01731 / b128 |
 | 25. 11. 1866 | otrok, krščen v sili (Nothgetauft) | Janez Pezdirec | Anna Perdirec | 01731 / b144 |
 | 23. 11. 1867 | Marko | Janez Pezdirec | Ana Judič | 01731 / b152 |
 | 30. 9. 1870 | Joanes | Joanes Pezdirec | Anna Perdirec | 01731 / b183 |

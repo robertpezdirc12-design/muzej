@@ -2139,3 +2139,8 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 - b112: botra Anna-e (h. 71) **Maria Husič** (par Johann Štraus × Anna Stubler).
 - b117: starša Maria-e (h. 41) **Georg Jaklevič × Maria Totter** — sidro botra Georg in Margaretha Klepec; prvo branje »Franz« je bilo očitno iz sosednje vrstice (Franz Marentič).
 - b119: oče mrtvorojenega otroka (h. 63) **Ivan Križan** (mati Maria Simić, brez botrov).
+
+## Nadaljevanje 373: Ponovna preverba 01731 b128–b131 (P792–P793)
+
+- b128: mati Anna-e (h. 53) **Anna Perdic** (par Joanes Pezdirec; zapis v viru »Perdic«).
+- b131: botra Johann-a (h. 34) **Georg Željko, Anna Štraus** (par Johann Filak × Anna Dehlić) — prvo branje »Franz …, Anna Kraus« je bilo iz sosednje vrstice (Josef Taksa).

@@ -183,8 +183,9 @@ Izpeljano programsko iz imenskega prepisa `p268-griblje-krsti-1to1.md` (skripta 
 | Pezderka | 1 | 0 | 0 | 0 | 1 |
 | Padirca | 0 | 0 | 1 | 0 | 1 |
 | Pedice | 0 | 0 | 1 | 0 | 1 |
+| Perdic | 0 | 0 | 1 | 0 | 1 |
 | Perdič | 0 | 0 | 0 | 1 | 1 |
-| **Skupaj** | **298** | **191** | **202** | **127** | **818** |
+| **Skupaj** | **298** | **191** | **203** | **127** | **819** |
 
 ## Opombe
 
