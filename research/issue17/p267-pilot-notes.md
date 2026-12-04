@@ -2273,3 +2273,11 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 - b134: oče Georga (†1925, h. 4) **Georg Lustik** (mati Katharina Puja); oče Antona (20. 5. 1847) **Martin Rogančič**.
 - b135: mati Ane (21. 6. 1847, Nikolaus Milch) **Margaretha Ludwig**; starša Ane (7. 7. 1847, h. 4) **Mathias Ludwig × Katharina Pošek**.
 - Brez spremembe: b129 Maria (Mathias »Sten…« × Margaretha »Jedliz«), b131 Katharina (Marcus × Katharina »Du…izop«, h. 45), b133 Maria 14. 3. (mati Anna »Schwen…«), b134 Anton 15. 5. (oče Johann »Tschal…«), b135 Maria (Markus »Schlag…« × Anna »Gal…«).
+
+## Nadaljevanje 395: Ponovna preverba 01730 b136–b138 (P834–P835)
+
+- Popravek k §394: »Martin Rogančič« pripada Antonu (b134, 20. 5. 1847), ne Ani b125 (P833).
+- b136: mati Ane (h. 72, 1847) **Agnes Strauß**; oče Lorenz »Lej…« neenoličen.
+- b137: starša Johanna (16. 8. 1847) **Georg Stubler × Anna Stubler**.
+- b138: oče Katharine (h. 6, 29. 10. 1847) **Johann Jakoščič** (mati Anna Dragoš).
+- Brez spremembe: b137 Mathias (mati Maria »Ama…«, Markus Krischan), b138 Thomas (Jakob »Schwen…« × Maria), Mathias (mati Katharina »Per…«, Georg Pedirz), Johann 19. 10. (Joseph »Pejan« × Anna) in Nikolaus 21. 10. (mati Katharina »Jadlo…«, Nicolaus Milch).

@@ -183,7 +183,7 @@ Skupaj 1586 vpisov; 81 različnih hišnih številk (1–88, ne vse so zasedene);
 | 29. 9. 1844 | Johann | Johann Jakoščič | Anna Dragoš | 01730 / b106 |
 | 22. 1. 1846 | Georg | Johann Jakoščič | Anna Dragoš | 01730 / b118 |
 | 4. 10. 1846 | Maria | Johann Bull | Margaretha [~] | 01730 / b126 |
-| 29. 10. 1847 | Katharina | Johann [~] | Anna Dragoš | 01730 / b138 |
+| 29. 10. 1847 | Katharina | Johann Jakoščič | Anna Dragoš | 01730 / b138 |
 | 9. 4. 1848 | Markus | Georg [~] | Anna Tonc | 01731 / b004 |
 | 5. 2. 1849 | Mathias (nezakonski) | — (nezakonski) | Maria [~] | 01731 / b008 |
 | 7. 5. 1849 | Johann | Johann Jakoščič | Anna Dragoš | 01731 / b010 |
@@ -1898,7 +1898,7 @@ Skupaj 1586 vpisov; 81 različnih hišnih številk (1–88, ne vse so zasedene);
 | 26. 12. 1830 | Catharina | Marcus Strac | Maria Malešič | 01730 / b015 |
 | 1. 12. 1832 | Barbara | Marcus Strauss | Maria Malešič | 01730 / b024 |
 | 15. 12. 1838 | Maria | Marcus Strauss | Maria Malešič | 01730 / b061 |
-| 17. 7. 1847 | Anna | Lorenz [~] | Agnes [~] | 01730 / b136 |
+| 17. 7. 1847 | Anna | Lorenz [~] | Agnes Strauß | 01730 / b136 |
 | 24. 12. 1850 | Dorothea | Markus Dragoš | Katharina Dragoš | 01731 / b026 |
 | 1. 1. 1862 | Mathias | Marko Kraus | Katharina Dragos | 01731 / b104 |
 | 11. 10. 1863 | Markus | Markus Kraus | Katarina Dragos | 01731 / b116 |

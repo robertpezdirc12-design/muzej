@@ -497,7 +497,7 @@ Na b025 ni gribljskih vpisov.
 | b135 | 3. 6. 1847 | Maria | Griblje 13 | Markus [~] | Anna [~] | Anton [~], Maria [~] |
 | b135 | 21. 6. 1847 | Anna | Griblje 68 | Nicolaus Milch | Margaretha Ludwig | **Markus Pedirz**, Anna [~] |
 | b135 | 7. 7. 1847 | Anna | Griblje 4 | Mathias Ludwig | Katharina Pošek | Markus Jakoščič, Maria [~] |
-| b136 | 17. 7. 1847 | Anna | Griblje 72 | Lorenz [~] | Agnes [~] | Johann [~], [~] |
+| b136 | 17. 7. 1847 | Anna | Griblje 72 | Lorenz [~] | Agnes Strauß | Johann [~], [~] |
 
 **Opažanja dela 22:** Skupaj: **339 vpisov**.
 
@@ -511,7 +511,7 @@ Na b025 ni gribljskih vpisov.
 | b138 | 14. 10. 1847 | Mathias | Griblje 42 | Georg Pedirz | Katharina [~] | Mathias [~], Maria Pedirz |
 | b138 | 19. 10. 1847 | Johann | Griblje 31 [~] | Joseph [~] | Anna [~] | Jakob [~], Katharina [~] |
 | b138 | 21. 10. 1847 | Nikolaus | Griblje 18 | Nicolaus Milch | Katharina [~] | Anton [~], Katharina [~] |
-| b138 | 29. 10. 1847 | Katharina | Griblje 6 | Johann [~] | Anna Dragoš | Johann [~], Katharina [~] |
+| b138 | 29. 10. 1847 | Katharina | Griblje 6 | Johann Jakoščič | Anna Dragoš | Johann [~], Katharina [~] |
 | b140 | 15. 11. 1847 | Katharina | Griblje 53 | Johann [~] | Katharina [~] | Joseph **Plat**, Katharina [~] |
 
 **Opažanja dela 23:** slika b139 brez gribljskega vpisa. Skupaj: **347 vpisov**.

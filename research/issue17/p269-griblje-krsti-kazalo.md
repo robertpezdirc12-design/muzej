@@ -9,17 +9,17 @@ Izpeljano programsko iz imenskega prepisa `p268-griblje-krsti-1to1.md` (skripta 
 | Knjiga | Obdobje | Vpisov | Vpisov brez berljivega očetovega priimka | Različnih hišnih številk |
 |---|---|---:|---:|---:|
 | 01729 | 1797–1828 | 516 | 11 | 70 |
-| 01730 | 1829–1847 | 352 | 30 | 71 |
+| 01730 | 1829–1847 | 352 | 29 | 71 |
 | 01731 | 1848–1870 | 425 | 41 | 75 |
 | 04104 | 1871–1885 | 293 | 12 | 74 |
-| **Skupaj** | **1797–1885** | **1586** | **94** | — |
+| **Skupaj** | **1797–1885** | **1586** | **93** | — |
 
 ## Najpogostejši priimki očetov (v vseh knjigah, oblike ločeno)
 
 | Priimek (kot zapisan) | Vpisov |
 |---|---:|
 | Brinc | 99 |
-| Jakoščič | 79 |
+| Jakoščič | 80 |
 | Križan | 69 |
 | Klobučar | 58 |
 | Filak | 57 |
@@ -71,7 +71,7 @@ Izpeljano programsko iz imenskega prepisa `p268-griblje-krsti-1to1.md` (skripta 
 | Brinc | 32 |
 | Pedirz | 32 |
 | Šimic | 22 |
-| Jakoščič | 20 |
+| Jakoščič | 21 |
 | Filak | 17 |
 | Krischan | 16 |
 | Klobučar | 15 |
@@ -128,7 +128,7 @@ Izpeljano programsko iz imenskega prepisa `p268-griblje-krsti-1to1.md` (skripta 
 
 | Priimek (kot zapisan) | Omemb |
 |---|---:|
-| Jakoščič | 327 |
+| Jakoščič | 328 |
 | Križan | 270 |
 | Klobučar | 246 |
 | Brinc | 204 |
