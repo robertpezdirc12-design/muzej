@@ -2404,3 +2404,11 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 - b029: boter Georga (20. 4.) **Mathias Pošek** (Margaretha Milch).
 - b030: botra Margarethe (21. 6.) **Markus Mihalič in Maria Gregorič**; botra Ane (3. 8.) Mathias Jakoščič in **Maria Šulbe**.
 - Brez spremembe: b029 Joseph (Anna »Romop…«) in Maria, b030 Anna (12. 7.).
+
+## Nadaljevanje 417: Pregled botrov 01731 b032–b036 (P860)
+
+- b032: botra Markusa (5. 1.) Michael Husič in **Katharina Pedirz**.
+- b033: botra Barbare (25. 2.) Markus Pedirz in **Anna Ruban**; Maria (28. 2.) **Mathias Stubler in Barbara Štrucelj**; Ane (16. 3.) Markus Krischan in **Barbara Štrucelj**.
+- b035: botra Ane (29. 7.) Anton Weiß in **Katharina Pedirz**.
+- b036: botra Johanna (21. 10.) **Georg in Barbara Jakoščič**; botra Barbare (24. 10.) **Katharina Štrucelj** (Jakob negotov).
+- Brez spremembe: b031 Nikolaus, b035 Katharina (Eva »Romop…«), b036 Anna (Anna »Romop…«).
