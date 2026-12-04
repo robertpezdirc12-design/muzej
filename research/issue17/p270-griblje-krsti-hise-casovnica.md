@@ -182,7 +182,7 @@ Skupaj 1586 vpisov; 81 različnih hišnih številk (1–88, ne vse so zasedene);
 | 5. 9. 1839 | Anna | Johann Jakoščič | Katharina Šimic | 01730 / b067 |
 | 29. 9. 1844 | Johann | Johann Jakoščič | Anna Dragoš | 01730 / b106 |
 | 22. 1. 1846 | Georg | Johann Jakoščič | Anna Dragoš | 01730 / b118 |
-| 4. 10. 1846 | Maria | Johann Bull [~] | Margaretha [~] | 01730 / b126 |
+| 4. 10. 1846 | Maria | Johann Bull | Margaretha [~] | 01730 / b126 |
 | 29. 10. 1847 | Katharina | Johann [~] | Anna Dragoš | 01730 / b138 |
 | 9. 4. 1848 | Markus | Georg [~] | Anna Tonc | 01731 / b004 |
 | 5. 2. 1849 | Mathias (nezakonski) | — (nezakonski) | Maria [~] | 01731 / b008 |
@@ -873,7 +873,7 @@ Skupaj 1586 vpisov; 81 različnih hišnih številk (1–88, ne vse so zasedene);
 | 13. 8. 1836 | Bartholomaeus | Georg Brinc | Anna Filak | 01730 / b044 |
 | 19. 12. 1838 | Maria | Georg Brinc | Anna Filak | 01730 / b061 |
 | 31. 10. 1845 | Nikolaus | Georg Brinc | Anna Filak | 01730 / b115 |
-| 6. 10. 1846 | Maria | Michael [~] | Maria [~] | 01730 / b126 |
+| 6. 10. 1846 | Maria | Michael Jurajščič | Maria [~] | 01730 / b126 |
 | 8. 12. 1846 | Maria | Mathias [~] | Margaretha [~] | 01730 / b129 |
 | 24. 5. 1849 | Margaretha | Mathias Tonc | Margaretha [~] | 01731 / b011 |
 | 30. 5. 1849 | Markus in Anna (dvojčka) | Georg Pošek | Maria Šunič | 01731 / b011 |
@@ -915,7 +915,7 @@ Skupaj 1586 vpisov; 81 različnih hišnih številk (1–88, ne vse so zasedene);
 | 30. 10. 1839 | Mathias | Mathias Milch | Maria Šimic | 01730 / b068 |
 | 12. 1. 1845 | Peter | Mathias Milch | Maria Šimic | 01730 / b108 |
 | 18. 10. 1846 | Lukas (nezakonski) | — (nezakonski) | Anna [~] | 01730 / b126 |
-| 16. 11. 1846 | Nikolaus | Anton [~] | Anna Milch | 01730 / b127 |
+| 16. 11. 1846 | Nikolaus | Anton Šimic | Anna Milch | 01730 / b127 |
 | 18. 4. 1854 | Maria | Mathias Milch | Maria [~] | 01731 / b046 |
 | 5. 12. 1856 | Katharina | Mathias Milch | Katharina Šimic | 01731 / b063 |
 | 28. 11. 1858 | Nicolaus | Mathias Mihelič | Katharina Simić | 01731 / b079 |

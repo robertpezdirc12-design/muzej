@@ -459,12 +459,12 @@ Na b025 ni gribljskih vpisov.
 | b125 | 1. 9. 1846 | Michael | Griblje 88 | **Marcus Pedirz** | Katharina [~] | Mathias Milch, [~] |
 | b125 | 13. 9. 1846 | Katharina | Griblje 48 | Johann [~] | Maria [~] | **Marcus Pedirz**, [~] |
 | b125 | 17. 9. 1846 | Anna | Griblje 23 [~] | Martin [~] | Katharina [~] | [~], [~] |
-| b126 | 4. 10. 1846 | Maria | Griblje 6 [~] | Johann Bull [~] | Margaretha [~] | Peter [~], Anna Milch |
-| b126 | 6. 10. 1846 | Maria | Griblje 28 | Michael [~] | Maria [~] | Mathias Milch, Anna [~] |
+| b126 | 4. 10. 1846 | Maria | Griblje 6 [~] | Johann Bull | Margaretha [~] | Peter [~], Anna Milch |
+| b126 | 6. 10. 1846 | Maria | Griblje 28 | Michael Jurajščič | Maria [~] | Mathias Milch, Anna [~] |
 | b126 | 18. 10. 1846 | Lukas (nezakonski) | Griblje 29 | — (nezakonski) | Anna [~] | Georg [~], Katharina [~] |
 | b127 | 7. 11. 1846 | Anna | Griblje 19 | Mathias **Šimic** | Anna Jaklevič | Mathias Milch, Barbara Jakoščič |
 | b127 | 15. 11. 1846 | Nikolaus (nezakonski) | Griblje 67 | — (nezakonski) | Katharina [~] | [~], Maria [~] |
-| b127 | 16. 11. 1846 | Nikolaus | Griblje 29 | Anton [~] | Anna Milch | Mathias [~], Maria [~] |
+| b127 | 16. 11. 1846 | Nikolaus | Griblje 29 | Anton Šimic | Anna Milch | Mathias [~], Maria [~] |
 | b127 | 20. 11. 1846 | Katharina | Griblje 32 | Mathias [~] | Maria [~] | Mathias [~], [~] |
 | b128 | 8. 12. 1846 | Anna | Griblje 34 | Martin Filak | Anna [~] | **Mathias Pedirz** [~], [~] |
 

@@ -2257,3 +2257,9 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 - b116 (popravek): oče Johanna (h. 17, 1845) ni Martin, ampak **Mathias Šimic**; mati **Catharina Pedirz** potrjena.
 - b119: oče Marie (h. 3, 1846) **Georg Ludwig**; materin priimek (»Jer…loviz«) tudi na 4× povečavi neenoličen.
 - Brez spremembe: b121 (Mathias »Lu…ig« × Maria »Du…liz«), b122 (Barbara pri Michaelu Jakoščiču, h. 8 — zapis se ne ujema enolično s Šimic iz 1842, ne silim istovetnosti), b125 (Marcus »Po…« × Katharina »Lin…viz«, h. 88).
+
+## Nadaljevanje 393: Ponovna preverba 01730 b125–b127 (P828–P829)
+
+- b126: oče Marie (4. 10. 1846) **Johann Bull** potrjen; oče Marie (6. 10. 1846, h. 28) **Michael Jurajščič** (boter Mathias Milch).
+- b127: oče Nikolausa (16. 11. 1846, h. 29) **Anton Šimic** (»Anton Schimicz«, mati Anna Milch).
+- Brez spremembe: b125 Katharina (Johann »Klabuz…« × Maria »Ho…diz«, h. 48) in Anna (Martin × Katharina, oba s priimkom »Peziz« — branje med Pecic/Pedirz neenolično, h. 23); b126 Lukas (mati Anna »Döl…«, nezakonski); b127 Nikolaus nezakonski (vrstica/prečrtano v stolpcu očeta) in Katharina (Mathias »Schwen…« × Maria »Rog…«, 20. 11. 1846).

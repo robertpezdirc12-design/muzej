@@ -7,11 +7,11 @@ Pregled je izpeljan iz registra `p269-griblje-krsti-register.csv` (prepis p268, 
 | Knjiga | Vpisov | Vpisov z vsaj enim [~] | [~] pri očetu | [~] pri materi | [~] pri botrih | [~] pri otroku/datumu |
 |---|---:|---:|---:|---:|---:|---:|
 | 01729 | 516 | 99 | 9 | 18 | 83 | 8 |
-| 01730 | 352 | 80 | 26 | 38 | 72 | 4 |
+| 01730 | 352 | 80 | 23 | 38 | 72 | 4 |
 | 01731 | 425 | 154 | 26 | 42 | 139 | 1 |
 | 04104 | 293 | 2 | 1 | 0 | 1 | 0 |
 
-Kontrolni seznam (očetov ali materin priimek negotov/manjka): **167 vpisov**. Pri preverbi ima prednost očetov priimek, ker nosi družinsko pripadnost otroka v poznejših virih.
+Kontrolni seznam (očetov ali materin priimek negotov/manjka): **166 vpisov**. Pri preverbi ima prednost očetov priimek, ker nosi družinsko pripadnost otroka v poznejših virih.
 
 ## Kontrolni seznam
 
@@ -72,11 +72,10 @@ Kontrolni seznam (očetov ali materin priimek negotov/manjka): **167 vpisov**. P
 | 01730 / b125 | 1. 9. 1846 | Michael | 88 | **Marcus Pedirz** | Katharina [~] | materin priimek |
 | 01730 / b125 | 13. 9. 1846 | Katharina | 48 | Johann [~] | Maria [~] | očetov priimek, materin priimek |
 | 01730 / b125 | 17. 9. 1846 | Anna | 23 | Martin [~] | Katharina [~] | očetov priimek, materin priimek |
-| 01730 / b126 | 4. 10. 1846 | Maria | 6 | Johann Bull [~] | Margaretha [~] | očetov priimek, materin priimek |
-| 01730 / b126 | 6. 10. 1846 | Maria | 28 | Michael [~] | Maria [~] | očetov priimek, materin priimek |
+| 01730 / b126 | 4. 10. 1846 | Maria | 6 | Johann Bull | Margaretha [~] | materin priimek |
+| 01730 / b126 | 6. 10. 1846 | Maria | 28 | Michael Jurajščič | Maria [~] | materin priimek |
 | 01730 / b126 | 18. 10. 1846 | Lukas (nezakonski) | 29 | — (nezakonski) | Anna [~] | očetov priimek, materin priimek |
 | 01730 / b127 | 15. 11. 1846 | Nikolaus (nezakonski) | 67 | — (nezakonski) | Katharina [~] | očetov priimek, materin priimek |
-| 01730 / b127 | 16. 11. 1846 | Nikolaus | 29 | Anton [~] | Anna Milch | očetov priimek |
 | 01730 / b127 | 20. 11. 1846 | Katharina | 32 | Mathias [~] | Maria [~] | očetov priimek, materin priimek |
 | 01730 / b128 | 8. 12. 1846 | Anna | 34 | Martin Filak | Anna [~] | materin priimek |
 | 01730 / b129 | 8. 12. 1846 | Maria | 28 | Mathias [~] | Margaretha [~] | očetov priimek, materin priimek |
