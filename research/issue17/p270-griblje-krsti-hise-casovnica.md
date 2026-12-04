@@ -30,7 +30,7 @@ Skupaj 1586 vpisov; 81 različnih hišnih številk (1–88, ne vse so zasedene);
 | 7. 7. 1842 | Anna | Georg Šimonig | Katharina Pošek | 01730 / b090 |
 | 25. 3. 1844 | Maria | Georg Šimonig | Katharina Pošek | 01730 / b102 |
 | 24. 12. 1846 | Johann | Georg [~] | Katharina [~] | 01730 / b129 |
-| 4. 1. 1849 | Katharina | Georg [~] | Katharina [~] | 01731 / b008 |
+| 4. 1. 1849 | Katharina | Georg Šunič | Katharina Pošek | 01731 / b008 |
 | 3. 8. 1851 | Anna | Peter [~] | Anna Klobučar | 01731 / b030 |
 | 19. 5. 1852 | Peter | Georg [~] | Katharina [~] | 01731 / b035 |
 | 11. 3. 1853 | Joseph (nezakonski) | — (nezakonski) | [~] | 01731 / b039 |
@@ -217,7 +217,7 @@ Skupaj 1586 vpisov; 81 različnih hišnih številk (1–88, ne vse so zasedene);
 | 19. 4. 1837 | Johann | Johann Tošer | Hellena Strauss | 01730 / b049 |
 | 28. 1. 1840 | Hellena | Johann Tošer | Hellena Strauss | 01730 / b070 |
 | 15. 12. 1845 | Anton | Johann Tošer | Helena Strauss | 01730 / b117 |
-| 25. 11. 1848 | Nikolaus | Georg Jakoščič [~] | Anna [~] | 01731 / b007 |
+| 25. 11. 1848 | Nikolaus | Georg Jakoščič | Anna Husič | 01731 / b007 |
 | 31. 7. 1862 | Jacobus | Andreas Totter | Margaretha Krucelj | 01731 / b108 |
 | 28. 6. 1865 | Margareta | Andreas Totter | Margaretha Krucelj | 01731 / b130 |
 | 26. 10. 1867 | Andreas | Andreas Totter | Margareta Štrucelj | 01731 / b152 |
@@ -502,7 +502,7 @@ Skupaj 1586 vpisov; 81 različnih hišnih številk (1–88, ne vse so zasedene);
 | 7./8. 4. 1842 | Anna | Johann Kralj | Margaretha Jakša | 01730 / b088 |
 | 28. 5. 1844 | Johann | Johann Kralj | Margaretha Jakša | 01730 / b103 |
 | 2. 12. 1845 | Johann | Martin [~] | **Catharina Pedirz** [~] | 01730 / b116 |
-| 1. 11. 1848 | Johann | Anton Jakoščič | Anna [~] | 01731 / b007 |
+| 1. 11. 1848 | Johann | Anton Jakoščič | Anna Štegina | 01731 / b007 |
 | 27. 3. 1849 | Georg | Johann Paul | Margaretha Jakoščič | 01731 / b009 |
 | 20. 3. 1851 | Anna | Johann Paul | Margaretha [~] | 01731 / b028 |
 | 12./13. 5. 1879 | Johann | Johann Kralj | Anna Jakoščič | 04104 / b110 |
@@ -846,7 +846,7 @@ Skupaj 1586 vpisov; 81 različnih hišnih številk (1–88, ne vse so zasedene);
 | 3. 5. 1811 | Maria | Georgius Malešič | Catharina Muorin | 01729 / b104 |
 | 15. 9. 1811 | Anna | Nicolaus Leparec | Maria Brinc | 01729 / b106 |
 | 2. 7. 1818 | Joannes | Joannes Malešič | Catharina Sajovitz | 01729 / b144 |
-| 7. 4. 1841 | Maria | Johann Malešič | Anna Štefan [~] | 01730 / b079 |
+| 7. 4. 1841 | Maria | Johann Malešič | Anna Štegina | 01730 / b079 |
 | 12. 10. 1864 | Maria | Johann Stabler | Maria [~] | 01731 / b124 |
 | 20. 7. 1880 | Anna | Jakob Kuhar | Anna, roj. Križan | 04104 / b129 |
 | 17. 4. 1881 | Mathias | — (oče ni vpisan) | Anna Hušič | 04104 / b138 |
@@ -1136,7 +1136,7 @@ Skupaj 1586 vpisov; 81 različnih hišnih številk (1–88, ne vse so zasedene);
 | 9. 9. 1838 | Catharina | Michael Husič | Catharina Krischan | 01730 / b059 |
 | 27. 11. 1839 | Maria | Michael Husič | Katharina Krischan | 01730 / b069 |
 | 17. 9. 1842 | Nicolaus | Michael Husič | Katharina Krischan | 01730 / b091 |
-| 26. 1. 1849 | Anna | Michael Husič | Katharina [~] | 01731 / b008 |
+| 26. 1. 1849 | Anna | Michael Husič | Katharina Krischan | 01731 / b008 |
 | 30. 3. 1854 | Joseph | Joseph [~] | Anna [~] | 01731 / b046 |
 | 7. 3. 1859 | N. [~] | Michael [~] | Maria [~] | 01731 / b081 |
 | 3. 8. 1860 | Nicolaus | Michael [~] | Maria Stabler | 01731 / b092 |
@@ -1492,7 +1492,7 @@ Skupaj 1586 vpisov; 81 različnih hišnih številk (1–88, ne vse so zasedene);
 | 17. 11. 1839 | Nicolaus | Peter Vuk | **Dorothea Pedirz** | 01730 / b069 |
 | 10. 10. 1840 | Katharina | Peter Krischan | Anna Šimic | 01730 / b075 |
 | 20. 7. 1845 | Andreas | **Andreas Pedirz** [~] | Maria Filak | 01730 / b112 |
-| 25. 1. 1849 | Gregor | Anton [~] | Maria Filak | 01731 / b008 |
+| 25. 1. 1849 | Gregor | Anton Tonc | Maria Filak | 01731 / b008 |
 | 19. 8. 1860 | Catharina | Anton [~] | Maria Filak | 01731 / b093 |
 | 7. 11. 1863 | Nicolaus | Peter [~] | Maria Filak | 01731 / b117 |
 | 4. 5. 1866 | Marko | Peter [~] | Maria Filak | 01731 / b139 |
@@ -1957,7 +1957,7 @@ Skupaj 1586 vpisov; 81 različnih hišnih številk (1–88, ne vse so zasedene);
 
 | Datum | Otrok | Oče | Mati | Knjiga / slika |
 |---|---|---|---|---|
-| 12. 11. 1848 | Katharina | Markus Jakoščič | Katharina [~] | 01731 / b007 |
+| 12. 11. 1848 | Katharina | Markus Jakoščič | Katharina Pošek | 01731 / b007 |
 | 23. 3. 1882 | Josef | Michael Lozar | Barbara, roj. Starašinič | 04104 / b151 |
 | 28. 10. 1884 | (v sili krščen, brez imena) | Michael Lozar | Barbara, roj. Starašinič | 04104 / b184 |
 

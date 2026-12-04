@@ -309,7 +309,7 @@ Na b025 ni gribljskih vpisov.
 | b078 | 22. 2. 1841 | Dorothea | Griblje 19 | Mathias Jakoščič | Barbara Šimic | **Mathias Pedirz**, Anna Šimic |
 | b079 | 12. 3. 1841 | Margareth | Griblje 46 | Mathias Klobučar | Katharina Jakoščič | **Peter Pedirz**, Barbara Strucelj |
 | b079 | 21. 3. 1841 | Maria | Griblje 52 | **Johann Pedirz** | Katharina Milch | Mathias Strucelj, Anna Vuk |
-| b079 | 7. 4. 1841 | Maria | Griblje 27 | Johann Malešič | Anna Štefan [~] | Georg Krischan, Margaretha Milch |
+| b079 | 7. 4. 1841 | Maria | Griblje 27 | Johann Malešič | Anna Štegina | Georg Krischan, Margaretha Milch |
 | b080 | 22. 4. 1841 | Anna | Griblje 41 | **Georg Pedirz** | Anna Brinc | Mathias Strauss, Barbara Strucelj |
 | b080 | 25. 4. 1841 | Anna | Griblje 48 | Johann Klobučar | Anna Klepec | Mathias Strucelj, **Katharina Pedirz** |
 
@@ -572,15 +572,15 @@ Slika b001 je platnica, b002 naslovni list (»Podzemelj R 1848–1870«). Nova k
 
 | Slika | Datum | Otrok | Hiša | Oče | Mati | Botra / boter |
 |---|---|---|---|---|---|---|
-| b007 | 1. 11. 1848 | Johann | Griblje 17 | Anton Jakoščič | Anna [~] | Georg Jakoščič, Anna Jakoščič |
-| b007 | 12. 11. 1848 | Katharina | Griblje 78/9 [~] | Markus Jakoščič | Katharina [~] | Johann [~], Katharina [~] |
+| b007 | 1. 11. 1848 | Johann | Griblje 17 | Anton Jakoščič | Anna Štegina | Georg Jakoščič, Anna Jakoščič |
+| b007 | 12. 11. 1848 | Katharina | Griblje 78/9 [~] | Markus Jakoščič | Katharina Pošek | Johann [~], Katharina [~] |
 | b007 | 20. 11. 1848 | Nikolaus | Griblje 20 | **Markus Pedirz** | Anna Jakoščič | Nikolaus Milch, Katharina Klobučar |
 | b007 | 24. 11. 1848 | Agnes | Griblje 43 | Hieronymus von Thianich | Anna Strauss | Joseph [~], Maria [~] |
-| b007 | 25. 11. 1848 | Nikolaus | Griblje 7 | Georg Jakoščič [~] | Anna [~] | Anton Jakoščič, Anna [~] |
-| b008 | 4. 1. 1849 | Katharina | Griblje 1 | Georg [~] | Katharina [~] | Anton Jakoščič, Katharina Jakoščič |
+| b007 | 25. 11. 1848 | Nikolaus | Griblje 7 | Georg Jakoščič | Anna Husič | Anton Jakoščič, Anna [~] |
+| b008 | 4. 1. 1849 | Katharina | Griblje 1 | Georg Šunič | Katharina Pošek | Anton Jakoščič, Katharina Jakoščič |
 | b008 | 5. 1. 1849 | Dorothea | Griblje 24 | Mathias [~] | Anna [~] | Michael [~], Barbara [~] |
-| b008 | 25. 1. 1849 | Gregor | Griblje 51 | Anton [~] | Maria Filak | **Markus Pedirz**, Maria [~] |
-| b008 | 26. 1. 1849 | Anna | Griblje 37 | Michael Husič | Katharina [~] | **Markus Pedirz**, Eva Milch |
+| b008 | 25. 1. 1849 | Gregor | Griblje 51 | Anton Tonc | Maria Filak | **Markus Pedirz**, Maria Krischan |
+| b008 | 26. 1. 1849 | Anna | Griblje 37 | Michael Husič | Katharina Krischan | **Markus Pedirz**, Eva Milch |
 | b008 | 27. 1. 1849 | Joseph | Griblje 14 | Mathias [~] | Maria Gregorič | Jakob Klobučar, Anna [~] |
 | b008 | 5. 2. 1849 | Mathias (nezakonski) | Griblje 6 | — (nezakonski) | Maria [~] | Martin [~], Anna Novak |
 | b009 | 13. 3. 1849 | Katharina | Griblje 43 | Nikolaus [~] | Katharina Milch | Peter [~], Katharina Filak |
@@ -588,8 +588,8 @@ Slika b001 je platnica, b002 naslovni list (»Podzemelj R 1848–1870«). Nova k
 | b009 | 2. 4. 1849 | Anna (nezakonska) | Griblje 26 | — (nezakonski) | Barbara [~] | Georg [~], Barbara [~] |
 | b009 | 14. 4. 1849 | Anna | Griblje 2 | Anton Jakoščič | Katharina Jakoščič | Anton [~], Margaretha [~] |
 | b009 | 14. 4. 1849 | Markus in Georg (dvojčka) | Griblje 74 | Martin [~] | [~] Ludwig [~] | Georg [~], Eva [~] |
-| b009 | 18. 4. 1849 | Anna | Griblje 43 | Markus [~] | Barbara [~] | Mathias [~], Katharina **Padirz** [~] |
-| b010 | 24. 4. 1849 | Johann | Griblje 63 | Johann Krischan | Anna Filak | **Markus Padirz**, Eva [~] |
+| b009 | 18. 4. 1849 | Anna | Griblje 43 | Markus [~] | Barbara [~] | Mathias [~], Katharina **Padirz** |
+| b010 | 24. 4. 1849 | Johann | Griblje 63 | Johann Krischan | Anna Filak | **Markus Padirz**, Eva Milch |
 | b010 | 7. 5. 1849 | Johann | Griblje 6 | Johann Jakoščič | Anna Dragoš | Michael Jakoščič, Anna Dragoš |
 | b010 | 16. 5. 1849 | Katharina | Griblje 11 | Mathias [~] | Katharina [~] | Markus Jakoščič, Maria Jakoščič |
 

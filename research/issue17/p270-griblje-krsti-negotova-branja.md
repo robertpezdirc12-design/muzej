@@ -7,11 +7,11 @@ Pregled je izpeljan iz registra `p269-griblje-krsti-register.csv` (prepis p268, 
 | Knjiga | Vpisov | Vpisov z vsaj enim [~] | [~] pri očetu | [~] pri materi | [~] pri botrih | [~] pri otroku/datumu |
 |---|---:|---:|---:|---:|---:|---:|
 | 01729 | 516 | 115 | 26 | 43 | 86 | 8 |
-| 01730 | 352 | 83 | 33 | 44 | 74 | 4 |
-| 01731 | 425 | 336 | 183 | 202 | 254 | 3 |
+| 01730 | 352 | 82 | 33 | 43 | 74 | 4 |
+| 01731 | 425 | 331 | 180 | 197 | 252 | 3 |
 | 04104 | 293 | 78 | 34 | 28 | 36 | 0 |
 
-Kontrolni seznam (očetov ali materin priimek negotov/manjka): **470 vpisov**. Pri preverbi ima prednost očetov priimek, ker nosi družinsko pripadnost otroka v poznejših virih.
+Kontrolni seznam (očetov ali materin priimek negotov/manjka): **463 vpisov**. Pri preverbi ima prednost očetov priimek, ker nosi družinsko pripadnost otroka v poznejših virih.
 
 ## Kontrolni seznam
 
@@ -97,7 +97,6 @@ Kontrolni seznam (očetov ali materin priimek negotov/manjka): **470 vpisov**. P
 | 01730 / b063 | 7. 4. 1839 | Georg (nezakonski) | 67 | (oče ni vpisan) | Anna [~] | očetov priimek, materin priimek |
 | 01730 / b064 | 20. 4. 1839 | Anna | 24 | Marcus Brinc | Dorothea [~] | materin priimek |
 | 01730 / b076 | 9. 11. 1840 | Josepha (nezakonska) | 64 | Christian [~] | Theresia Ziegler | očetov priimek |
-| 01730 / b079 | 7. 4. 1841 | Maria | 27 | Johann Malešič | Anna Štefan [~] | materin priimek |
 | 01730 / b087 | 23. 1. 1842 | Michael (nezakonski) | 60 | (oče ni vpisan) | Katharina Kralj | očetov priimek |
 | 01730 / b103 | 2. 5. 1844 | Maria (nezakonska) | 60 | (oče ni vpisan) | Katharina Kralj | očetov priimek |
 | 01730 / b108 | 10. 1. 1845 | Maria | 66 | (oče ni vpisan) | Anna Krischan | očetov priimek |
@@ -161,13 +160,7 @@ Kontrolni seznam (očetov ali materin priimek negotov/manjka): **470 vpisov**. P
 | 01731 / b006 | 5. 9. 1848 | Katharina | 12 | Georg [~] | Helena [~] | očetov priimek, materin priimek |
 | 01731 / b006 | 1. 10. 1848 | Michael | 9 | Jakob Klobučar | [~] Kovač [~] | materin priimek |
 | 01731 / b006 | 16. 10. 1848 | Maria | 58 | Markus [~] | Katharina [~] | očetov priimek, materin priimek |
-| 01731 / b007 | 1. 11. 1848 | Johann | 17 | Anton Jakoščič | Anna [~] | materin priimek |
-| 01731 / b007 | 12. 11. 1848 | Katharina | 78 | Markus Jakoščič | Katharina [~] | materin priimek |
-| 01731 / b007 | 25. 11. 1848 | Nikolaus | 7 | Georg Jakoščič [~] | Anna [~] | očetov priimek, materin priimek |
-| 01731 / b008 | 4. 1. 1849 | Katharina | 1 | Georg [~] | Katharina [~] | očetov priimek, materin priimek |
 | 01731 / b008 | 5. 1. 1849 | Dorothea | 24 | Mathias [~] | Anna [~] | očetov priimek, materin priimek |
-| 01731 / b008 | 25. 1. 1849 | Gregor | 51 | Anton [~] | Maria Filak | očetov priimek |
-| 01731 / b008 | 26. 1. 1849 | Anna | 37 | Michael Husič | Katharina [~] | materin priimek |
 | 01731 / b008 | 27. 1. 1849 | Joseph | 14 | Mathias [~] | Maria Gregorič | očetov priimek |
 | 01731 / b008 | 5. 2. 1849 | Mathias (nezakonski) | 6 | — (nezakonski) | Maria [~] | očetov priimek, materin priimek |
 | 01731 / b009 | 13. 3. 1849 | Katharina | 43 | Nikolaus [~] | Katharina Milch | očetov priimek |

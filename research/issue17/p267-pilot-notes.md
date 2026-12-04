@@ -1713,3 +1713,8 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 - Izdelani izrezi za celo knjigo 01731 v /tmp/crops31/ (372 datotek); preverjen del 1 (1848); popravki v p268 in izpeljanih datotekah.
 - Popravki: b003 Peter Klobučar potrjen, mati Dorothea Dragoš, botra Katharina Pošek; Joseph Šimic potrjen; starša Katharina-e (h. 14) Mathias Pedirz in Maria Husič; b004 mati Markus-a (h. 6) Anna Tonc, boter Michael Pedirz; oče Dorothea-e (h. 23) Nikolaus Krischan; b005 botra Dorothea Klobučar, starša Maria-e (h. 21) Johann Pošek in Barbara Dragoš, Anna Pedirz potrjena, mati Ana-e (h. 52) Anna Pošek; b006 oče Michaela (h. 23) Georg Jakoščič.
 - Negotovo ostaja: posamezni botri/starši v delu 1 — zbrano v kontrolnem seznamu.
+
+## Nadaljevanje 294: Preverba negotovih branj 01731, slike b007–b010 (P638)
+
+- Preverjene slike 1848–1849 (del 2); popravki v p268 in izpeljanih datotekah.
+- Popravki: b007 mati Johanna (h. 17) Anna **Štegina** (enako popravljena tudi mati Maria-e pri b079 v knjigi 01730, prej »Štefan«); Katharina Pošek; Georg Jakoščič potrjen, mati Anna Husič; b008 starša Katharina-e (h. 1) Georg **Šunič** in Katharina Pošek; oče Gregor-ja (h. 51) Anton Tonc, botra Maria Krischan; mati Ana-e (h. 37) Katharina Krischan; b009 Katharina Padirz potrjena; b010 botra Eva Milch.
