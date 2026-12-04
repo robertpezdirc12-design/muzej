@@ -607,11 +607,11 @@ Slika b001 je platnica, b002 naslovni list (»Podzemelj R 1848–1870«). Nova k
 | b012 | 11. 7. 1849 | Georg | Griblje 68 | Markus Urik | Maria Tomašič | **Markus Pedirz**, Barbara Pošek |
 | b012 | 13. 7. 1849 | Anton | Griblje 49 | **Johann Pedirz** | Maria Jakoščič | Johann Klobučar, Maria Šulbe |
 | b012 | 29. 7. 1849 | Maria | Griblje 60 | — (nezakonski) | Maria Šulbe | Joseph **Pedirz**, Eva Jakoščič |
-| b013 | 29. 8. 1849 | Barbara | Griblje 65 | Nikolaus Milch | Margaretha Prodarič | Jakob [~], Eva **Pedirz** |
-| b013 | 1. 9. 1849 | Peter (nezakonski) | Griblje 6 [~] | — (nezakonski) | Katharina Libong | Georg [~], Anna [~] |
+| b013 | 29. 8. 1849 | Barbara | Griblje 65 | Nikolaus Milch | Margaretha Prodarič | Jakob Ruban, Eva **Pedirz** |
+| b013 | 1. 9. 1849 | Peter (nezakonski) | Griblje 6 [~] | — (nezakonski) | Katharina Libong | Georg Husič, Anna Stubler |
 | b013 | 3. 9. 1849 | Michael | Griblje 48 | Johann Klobučar | **Maria Pedirz** | Mathias [~], Maria Pedirz |
 | b013 | 4. 9. 1849 | Mathias | Griblje 15 | Georg [~] | Anna Milch | Joseph [~], Katharina Jakoščič |
-| b014 | 11. 9. 1849 | Michael | Griblje 24 [~] | — (nezakonski) | Anna Leljak | Mathias [~], Maria [~] |
+| b014 | 11. 9. 1849 | Michael | Griblje 24 [~] | — (nezakonski) | Anna Leljak | Mathias Švenig, Maria Mihalič |
 | b014 | 25. 9. 1849 | Mathias | Griblje 23 | Martin Rogančič | Katharina Leisig | Jakob Klobučar, Eva [~] |
 | b014 | 28. 9. 1849 | Barbara | Griblje 2 | Martin Plažič | Katharina Šugelj | Markus [~], Katharina [~] |
 | b014 | 17. 10. 1849 | N. Klobučar (mrtvorojen) | Griblje 47 | [~] Klobučar | [~] | — (mrtvorojen) |

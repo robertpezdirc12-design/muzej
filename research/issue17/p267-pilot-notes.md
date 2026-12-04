@@ -2368,3 +2368,9 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 - b009: boter Katharine (13. 3.) **Peter Šimic**; boter Georga (27. 3.) **Mathias Pošek**; boter nezakonske Ane (2. 4.) **Georg Šimic**; botra dvojčka (14. 4.) **Eva Pošek**.
 - b011: boter Margarethe (24. 5.) **Johann Tomašič**.
 - Brez spremembe: b008 Dorothea/Joseph (priimek »Romop…« se v tej roki ponavlja, a ni enolično razberljiv), b009 Anna (h. 2, h. 43), b011 Eva pri Barbari.
+
+## Nadaljevanje 411: Pregled botrov 01731 b013–b014 (P853)
+
+- b013: boter Barbare (29. 8.) **Jakob Ruban**; botra nezakonskega Petra (1. 9.) **Georg Husič in Anna Stubler**.
+- b014: botra nezakonskega Michaela (11. 9.) **Mathias Švenig in Maria Mihalič**.
+- Brez spremembe: b013 Michael/Mathias, b014 Mathias (Eva »Romop…«) in Barbara.
