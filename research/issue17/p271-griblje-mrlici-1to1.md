@@ -1583,3 +1583,16 @@ Nov tiskan obrazec »Sterb-Buch«: datum smrti/pokopa, kraj, hišna št., ime in
 | b016 | 28. 8. 1859 | Maria [priimek ~] | 29 | ž | 5 | Nervenfieber |
 
 **Opažanja dela 5 (04106):** 9 gribljskih vpisov. Oblika »Pezdirc« brez `[~]` pri priimku: Johan (9. 7. 1859, h. 52, 47 let) — dobesedno, brez sklepa o istovetnosti.
+
+## Knjiga 04106, del 6: slike b017–b019 (september 1859 – december 1859)
+
+| Slika | Datum smrti | Pokojni/-a | Hiša | Spol | Starost | Vzrok / opomba |
+|---|---|---|---|---|---|---|
+| b017 | 30. 9. 1859 | Clara Pezdirc | 20 | ž | 23 | Lungensucht; v viru priimek zapisan »Pezdirc« |
+| b017 | 10. 10. 1859 | Katharina [priimek ~] | 29 | ž | 3 | Magenentzündung [~] |
+| b018 | 24. 10. 1859 | Peter Pezdirc | 52 | m | 58 | [~]; v viru priimek zapisan »Pezdirc« |
+| b018 | 12. 11. 1859 | Katharina [priimek ~] | 21 | ž | 69 | Altersschwäche |
+| b019 | 5. 12. 1859 | Johan Pezdirc | 49 | m | 18 | Nervenfieber; v viru priimek zapisan »Pezdirc« |
+| b019 | 14. 12. 1859 | Katharina [priimek ~] | 65 | ž | 58 | Magenkrampf |
+
+**Opažanja dela 6 (04106):** 6 gribljskih vpisov. Oblika »Pezdirc« trikrat jasno zapisana (Clara h. 20; Peter h. 52; Johan h. 49; 1859) — dobesedno, brez sklepa o istovetnosti.
