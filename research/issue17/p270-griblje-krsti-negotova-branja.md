@@ -7,11 +7,11 @@ Pregled je izpeljan iz registra `p269-griblje-krsti-register.csv` (prepis p268, 
 | Knjiga | Vpisov | Vpisov z vsaj enim [~] | [~] pri očetu | [~] pri materi | [~] pri botrih | [~] pri otroku/datumu |
 |---|---:|---:|---:|---:|---:|---:|
 | 01729 | 516 | 99 | 9 | 18 | 83 | 8 |
-| 01730 | 352 | 81 | 30 | 42 | 72 | 4 |
+| 01730 | 352 | 80 | 28 | 39 | 72 | 4 |
 | 01731 | 425 | 154 | 26 | 42 | 139 | 1 |
 | 04104 | 293 | 2 | 1 | 0 | 1 | 0 |
 
-Kontrolni seznam (očetov ali materin priimek negotov/manjka): **172 vpisov**. Pri preverbi ima prednost očetov priimek, ker nosi družinsko pripadnost otroka v poznejših virih.
+Kontrolni seznam (očetov ali materin priimek negotov/manjka): **168 vpisov**. Pri preverbi ima prednost očetov priimek, ker nosi družinsko pripadnost otroka v poznejših virih.
 
 ## Kontrolni seznam
 
@@ -55,20 +55,16 @@ Kontrolni seznam (očetov ali materin priimek negotov/manjka): **172 vpisov**. P
 | 01729 / b198 | 23. 4. 1827 | Anna | 62 | Miko Križan | Catharina (brez priimka v viru) | materin priimek |
 | 01729 / b198 | 19. 5. 1827 | Anna | 60 | Johann Ziegler | Ursula ... [~] | materin priimek |
 | 01730 / b005 | 17. 6. 1829 | (brez imena — mrtvorojen [~]) | 22 | — | — | očetov priimek, materin priimek |
-| 01730 / b013 | 25. 6. 1830 | Catharina | 1 | [~] | Margaretha Jurajščič [~] | očetov priimek, materin priimek |
+| 01730 / b013 | 25. 6. 1830 | Catharina | 1 | Marcus Jurajščič | Margaretha Jurajščič [~] | materin priimek |
 | 01730 / b021 | 17. 2. 1832 | Mathias | 6 | Joseph Jakoščič | Katharina [~] | materin priimek |
 | 01730 / b029 | 9. 3. 1834 | Maria | 4 | — | Hellena [~] | očetov priimek, materin priimek |
-| 01730 / b042 | 15. 3. 1836 | Margaretha | 20 | Mathias Kubleš [~] | Anna Malešič | očetov priimek |
 | 01730 / b044 | 5. 7. 1836 | Anna | 19 | (oče ni vpisan) | Anna Šimič | očetov priimek |
 | 01730 / b063 | 7. 4. 1839 | Georg (nezakonski) | 67 | (oče ni vpisan) | Anna [~] | očetov priimek, materin priimek |
-| 01730 / b064 | 20. 4. 1839 | Anna | 24 | Marcus Brinc | Dorothea [~] | materin priimek |
 | 01730 / b076 | 9. 11. 1840 | Josepha (nezakonska) | 64 | Christian [~] | Theresia Ziegler | očetov priimek |
 | 01730 / b087 | 23. 1. 1842 | Michael (nezakonski) | 60 | (oče ni vpisan) | Katharina Kralj | očetov priimek |
 | 01730 / b103 | 2. 5. 1844 | Maria (nezakonska) | 60 | (oče ni vpisan) | Katharina Kralj | očetov priimek |
 | 01730 / b108 | 10. 1. 1845 | Maria | 66 | (oče ni vpisan) | Anna Krischan | očetov priimek |
-| 01730 / b109 | 31. 1. 1845 | Mathias (nezakonski) | 67 | N. N. (neznan) | Maria [~] | materin priimek |
 | 01730 / b113 | 4. 8. 1845 | Jakob | 26 | — (oče ni vpisan) | Barbara Lirič | očetov priimek |
-| 01730 / b113 | 12. 8. 1845 | Maria | 9 | Johann Jakoščič | Maria [~] | materin priimek |
 | 01730 / b113 | 31. 8. 1845 | Anna |  | [~] | Anna [~] | očetov priimek, materin priimek |
 | 01730 / b116 | 2. 12. 1845 | Johann | 17 | Martin [~] | **Catharina Pedirz** [~] | očetov priimek, materin priimek |
 | 01730 / b119 | 24. 1. 1846 | Maria | 3 | Georg [~] | Maria [~] | očetov priimek, materin priimek |

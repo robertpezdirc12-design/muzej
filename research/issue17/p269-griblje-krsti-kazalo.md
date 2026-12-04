@@ -9,10 +9,10 @@ Izpeljano programsko iz imenskega prepisa `p268-griblje-krsti-1to1.md` (skripta 
 | Knjiga | Obdobje | Vpisov | Vpisov brez berljivega očetovega priimka | Različnih hišnih številk |
 |---|---|---:|---:|---:|
 | 01729 | 1797–1828 | 516 | 11 | 70 |
-| 01730 | 1829–1847 | 352 | 40 | 71 |
+| 01730 | 1829–1847 | 352 | 39 | 71 |
 | 01731 | 1848–1870 | 425 | 41 | 75 |
 | 04104 | 1871–1885 | 293 | 12 | 74 |
-| **Skupaj** | **1797–1885** | **1586** | **104** | — |
+| **Skupaj** | **1797–1885** | **1586** | **103** | — |
 
 ## Najpogostejši priimki očetov (v vseh knjigah, oblike ločeno)
 

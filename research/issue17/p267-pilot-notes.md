@@ -2242,3 +2242,12 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 - b068: mati Ane (h. 5, 1806) **Dorothea Bukovsen** (zapis v viru »Bukovsen«; v prvem prepisu Bukoverz).
 - b084: mati Michaela (h. 1, 1808) **Maria Jamcinich** (zapis v viru).
 - Brez spremembe: b086 in b109 (krstna imena očetov ob levem robu stolpca zbledela tudi po kontrastni obdelavi izrezov), b195 (mati Carla h. 51 ima v viru samo ime Maria z opombo), b198 Ursula (priimek pod imenom zbledel, »Rauhf…?« neenolično); pri b198 Anna h. 62 ima mati v viru samo ime Catharina (preverjeno).
+
+## Nadaljevanje 391: Ponovna preverba 01730 b013–b113 (P824–P825)
+
+- b013: oče Catharine (h. 1, 1830) **Marcus Jurajščič** (»Marcus Jurajschitsch«); materin priimek ostaja negotov.
+- b042 (popravek): oče Margarethe (h. 20, 1836) ni Kubleš, ampak **Mathias Stubler** (ujemata se tudi botra Mathias Krišan in Anna Šimic).
+- b064: mati Ane (h. 24, 1839) **Dorothea Bukovz** (Marcus Brinc; prim. Dorothea Bukovz pri istem možu 1844).
+- b109: mati Mathias (nezakonski, h. 67, 1845) **Maria Ochwalt** (v viru z opombo, da je služkinja iz Suche v kočevski okolici »in Gottschee«).
+- b113: mati Marie (h. 9, 1845) **Maria Weiß** (zapis »Weißin«, Johann Jakoščič).
+- Brez spremembe: b021 Katharina »Schinen…« (1832), b076 (oče Josepha naveden z daljšo nemško izjavo v stolpcu očeta; ime tudi na povečavi neenolično).

@@ -26,7 +26,7 @@ Skupaj 1586 vpisov; 81 različnih hišnih številk (1–88, ne vse so zasedene);
 | 2. 11. 1822 | Maria | Mathias Šunič | Barbara Gerdešič | 01729 / b172 |
 | 18. 9. 1825 | (ime neberljivo) | Mathe Šunič | Barbara Križan | 01729 / b187 |
 | 20. 4. 1827 | Marko | Mathe Šunič | Barbara Gerdešič | 01729 / b198 |
-| 25. 6. 1830 | Catharina | [~] | Margaretha Jurajščič [~] | 01730 / b013 |
+| 25. 6. 1830 | Catharina | Marcus Jurajščič | Margaretha Jurajščič [~] | 01730 / b013 |
 | 7. 7. 1842 | Anna | Georg Šimonig | Katharina Pošek | 01730 / b090 |
 | 25. 3. 1844 | Maria | Georg Šimonig | Katharina Pošek | 01730 / b102 |
 | 24. 12. 1846 | Johann | Georg [~] | Katharina [~] | 01730 / b129 |
@@ -282,7 +282,7 @@ Skupaj 1586 vpisov; 81 različnih hišnih številk (1–88, ne vse so zasedene);
 | 6. 8. 1840 | Maria | Peter Jakoščič | Maria Krischan | 01730 / b074 |
 | 10. 12. 1841 | Nicolaus | Peter Jakoščič | Maria Krischan | 01730 / b085 |
 | 1. 5. 1843 | Anna | Peter Jakoščič | Maria Krischan | 01730 / b096 |
-| 12. 8. 1845 | Maria | Johann Jakoščič | Maria [~] | 01730 / b113 |
+| 12. 8. 1845 | Maria | Johann Jakoščič | Maria Weiß | 01730 / b113 |
 | 10. 2. 1847 | Katharina | Andreas Jakoščič | Maria Krischan | 01730 / b132 |
 | 11. 9. 1848 | Michael | Anton Jakoščič | Maria Krischan | 01731 / b006 |
 | 1. 10. 1848 | Michael | Jakob Klobučar | [~] Kovač [~] | 01731 / b006 |
@@ -607,7 +607,7 @@ Skupaj 1586 vpisov; 81 različnih hišnih številk (1–88, ne vse so zasedene);
 | 5. 1. 1828 | Anna | Marko Peddirz | Anna Pošek | 01729 / b202 |
 | 20./21. 3. 1830 | Marcus | **Marcus Pidirz** | Anna Pinko | 01730 / b012 |
 | 14./15. 10. 1835 | Maria | **Marcus Pesdirz** | Anna Malešič | 01730 / b039 |
-| 15. 3. 1836 | Margaretha | Mathias Kubleš [~] | Anna Malešič | 01730 / b042 |
+| 15. 3. 1836 | Margaretha | Mathias Stubler | Anna Malešič | 01730 / b042 |
 | 4. 3. 1837 | Joseph | Mathias Krišan | Anna Jakoščič | 01730 / b048 |
 | 30. 6. 1838 | Peter | **Marcus Pedirz** | Anna Jakoščič | 01730 / b058 |
 | 15. 3. 1840 | Maria | **Marcus Pedirz** | Anna Krischan | 01730 / b071 |
@@ -751,7 +751,7 @@ Skupaj 1586 vpisov; 81 različnih hišnih številk (1–88, ne vse so zasedene);
 | 20. 12. 1835 | Maria | Mathias Brinc | Maria Deklič | 01730 / b040 |
 | 11. 11. 1837 | Martin | Mathias Brinc | Maria Deklič | 01730 / b054 |
 | 31. 10. 1838 | Catharina | Mathias Filak | **Catharina Pedirz** | 01730 / b060 |
-| 20. 4. 1839 | Anna | Marcus Brinc | Dorothea [~] | 01730 / b064 |
+| 20. 4. 1839 | Anna | Marcus Brinc | Dorothea Bukovz | 01730 / b064 |
 | 13. 9. 1839 | Michael | Mathias Brinc | Maria Deklič | 01730 / b067 |
 | 11. 6. 1840 | Peter | Mathias Filak | **Katharina Pedirz** | 01730 / b072 |
 | 9. 10. 1841 | Nicolaus | Mathias Brinc | Maria Deklič | 01730 / b084 |
@@ -1803,7 +1803,7 @@ Skupaj 1586 vpisov; 81 različnih hišnih številk (1–88, ne vse so zasedene);
 | 7. 4. 1839 | Georg (nezakonski) | (oče ni vpisan) | Anna [~] | 01730 / b063 |
 | 27. 11. 1840 | Maria | Georg Pošek | Maria Šmajgl | 01730 / b076 |
 | 15. 3. 1844 | Maria | Wenzel Prajs | Barbara Batinick | 01730 / b102 |
-| 31. 1. 1845 | Mathias (nezakonski) | N. N. (neznan) | Maria [~] | 01730 / b109 |
+| 31. 1. 1845 | Mathias (nezakonski) | N. N. (neznan) | Maria Ochwalt | 01730 / b109 |
 | 27. 4. 1845 | Georg | Georg Pošek | Maria Šmajgl | 01730 / b111 |
 | 15. 11. 1846 | Nikolaus (nezakonski) | — (nezakonski) | Katharina [~] | 01730 / b127 |
 | 19. 7. 1856 | Anna | Mathias Pošek | **Maria Pedirz** | 01731 / b059 |

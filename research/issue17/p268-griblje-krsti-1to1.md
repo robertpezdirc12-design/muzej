@@ -54,7 +54,7 @@ b001 = platnica (»Liber Baptismalis … 1829–1847«). b002 = str. 1 (januar�
 | b013 | 28. 5. 1830 | Anna | Griblje 2 | Georgius Cvitkovič | Katharina Rosmann | **Andreas Pidirz** (boter), Anna Tomz |
 | b013 | 13. 6. 1830 | Johann Baptist | Griblje 26 | Johann Brinc | Maria Strauss | Nicolaus Krišan, Catharina Kambič |
 | b013 | 15. 6. 1830 | Johann Baptist | Griblje 60 | Johann Wittrich | Josepha Vetahnik | [~] |
-| b013 | 25. 6. 1830 | Catharina | Griblje 1 | [~] | Margaretha Jurajščič [~] | [~] |
+| b013 | 25. 6. 1830 | Catharina | Griblje 1 | Marcus Jurajščič | Margaretha Jurajščič [~] | [~] |
 | b014 | 30. 7./1. 8. 1830 | Catharina | Griblje 24 | Michael Brinc | Barbara Stojer | Georg Krišan, Anna Milk |
 | b014 | 27. 8. 1830 | Dorothea | Griblje 45 | Georg Strauss | Anna Dragoš | Mathias Strucelj, Dorothea Vuk |
 | b014 | 1. 9. 1830 | Mathias | Griblje 23 | Mathias Brinc | Maria Veselič | Mathias Strucelj, Anna Loparz |
@@ -188,7 +188,7 @@ Na b025 ni gribljskih vpisov.
 | Slika | Datum | Otrok | Hiša | Oče | Mati | Botra / boter |
 |---|---|---|---|---|---|---|
 | b041 | 23. 1. 1836 | Anna | Griblje 54 | **Georg Pedirz** | Anna Loparz | **Mathias Pedirz**, Dorothea Vuk |
-| b042 | 15. 3. 1836 | Margaretha | Griblje 20 | Mathias Kubleš [~] | Anna Malešič | Mathias Krišan [~], Anna Tomšič [~] |
+| b042 | 15. 3. 1836 | Margaretha | Griblje 20 | Mathias Stubler | Anna Malešič | Mathias Krišan [~], Anna Tomšič [~] |
 | b043 | 6. 5. 1836 | Katharina | Griblje 35 | Nicolaus Krišan | Katharina Filak | Mathias Strucelj, Anna Milich |
 | b043 | 29. 5. 1836 | Margaretha | Griblje 64 | Mathias Verbičar | Anna Rožman | Mathias Strucelj, Maria Šelko |
 | b043 | 11. 6. 1836 | Anna | Griblje 62 | Mathias Krišan | Maria Milich | Johann Brinc, Dorothea Vuk |
@@ -255,7 +255,7 @@ Na b025 ni gribljskih vpisov.
 | b063 | 7. 4. 1839 | Georg (nezakonski) | Griblje 67 | (oče ni vpisan) | Anna [~] | Johann Malešič, Katharina Malešič |
 | b063 | 16. 4. 1839 | Margareth | Griblje 5 | Johann Strucelj | Katharina Agnič | Mathias Filak, Anna Klebec |
 | b063 | 17. 4. 1839 | Anna | Griblje 71 | Nicolaus Strauss | Anna Brinc | Marcus Strucelj, Dorothea Vuk |
-| b064 | 20. 4. 1839 | Anna | Griblje 24 | Marcus Brinc | Dorothea [~] | Georg Munič, **Anna Pedirz** |
+| b064 | 20. 4. 1839 | Anna | Griblje 24 | Marcus Brinc | Dorothea Bukovz | Georg Munič, **Anna Pedirz** |
 
 **Opažanja dela 12 (samo prepis):** hiša 49 (Johann Pedirz × Maria Jakoščič) se pojavi 1834, 1837 in zdaj 7. 3. 1838; hiša 24 izmenično z očetoma Mathias Brinc in Mathias Filak (ženi Maria Deklič oz. Catharina Pedirz). Skupaj: **167 vpisov**.
 
@@ -412,7 +412,7 @@ Na b025 ni gribljskih vpisov.
 
 | Slika | Datum | Otrok | Hiša | Oče | Mati | Botra / boter |
 |---|---|---|---|---|---|---|
-| b109 | 31. 1. 1845 | Mathias (nezakonski) | Griblje 67 | N. N. (neznan) | Maria [~] | [~], [~] |
+| b109 | 31. 1. 1845 | Mathias (nezakonski) | Griblje 67 | N. N. (neznan) | Maria Ochwalt | [~], [~] |
 | b109 | 31. 1. 1845 | Georg | Griblje 42 | **Georg Pedirz** | Catharina Starošinič | **Mathias Pedirz**, **Maria Pedirz** |
 | b109 | 20. 2. 1845 | Catharina | Griblje 65 | Nicolaus Milch | Margaretha Brodarec | **Marcus Pedirz**, Catharina Malešič |
 | b110 | 5. 3. 1845 | Georg | Griblje 58 | Marcus Pošek | Catharina Brodarec | Mathias Milch, Dorothea Klobučar |
@@ -424,7 +424,7 @@ Na b025 ni gribljskih vpisov.
 | b112 | 17. 6. 1845 | Andreas [~] | Griblje 26 | Johann Lirič | Maria Klobučar | Mathias Krischan, Anna Lirič |
 | b112 | 20. 7. 1845 | Andreas | Griblje 51 | **Andreas Pedirz** | Maria Filak | **Markus Pedirz**, Martin Krischan |
 | b113 | 4. 8. 1845 | Jakob | Griblje 26 | — (oče ni vpisan) | Barbara Lirič | Joseph [~], Maria Klobučar |
-| b113 | 12. 8. 1845 | Maria | Griblje 9 | Johann Jakoščič | Maria [~] | Marcus Dragoš, Katharina [~] |
+| b113 | 12. 8. 1845 | Maria | Griblje 9 | Johann Jakoščič | Maria Weiß | Marcus Dragoš, Katharina [~] |
 | b113 | 31. 8. 1845 | Anna | Griblje [~] | [~] | Anna [~] | Georg [~], Maria [~] |
 | b115 | 25. 10. 1845 | Martin | Griblje 20 | **Marcus Pedirz** | Anna Krischan | Michael Milch [~], [~] |
 | b115 | 31. 10. 1845 | Nikolaus | Griblje 28 | Georg Brinc | Anna Filak | Georg [~], Maria [~] |
