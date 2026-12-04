@@ -1765,3 +1765,14 @@ Nov tiskan obrazec »Sterb-Buch«: datum smrti/pokopa, kraj, hišna št., ime in
 | b058 | 17. 9. 1866 | Johan [priimek ~] | 34 | m | 3 | Fraisen |
 
 **Opažanja dela 19 (04106):** 8 gribljskih vpisov. Nešteta sorodna vpisa zunaj Griblje (le tu, brez sklepa): Georg Pezdirc (8. 6. 1866, Prelože/Boršt [~], h. 23, 39 let) in Ana Pezdirc (27. 8. 1866, Krasinec, h. 3, 3 leta).
+
+## Knjiga 04106, del 20: slike b059–b061 (oktober 1866 – januar 1867)
+
+| Slika | Datum smrti | Pokojni/-a | Hiša | Spol | Starost | Vzrok / opomba |
+|---|---|---|---|---|---|---|
+| b059 | [~] 1866 (pokop 2. 11. 1866) | N. [priimek ~] (mrtvorojeni otrok) | 58 | [~] | — | v viru »todtgeborenes Kind« |
+| b060 | 25. 11. 1866 | N. Pezdirc (v sili krščen otrok brez imena) | 33 | [~] | — | Frühgeburt; priimek iz očetovega imena v viru (Janez Pezdirc) — dobesedno, brez sklepa |
+| b061 | 9. 1. 1867 | Georg [priimek ~] | 60 | m | 6 | Fraisen |
+| b061 | 19. 1. 1867 | Anna [priimek ~] | 2 | ž | 57 | Asthma |
+
+**Opažanja dela 20 (04106):** 4 gribljski vpisi. Neštet sorodni vpis: Anton Pezdirc (4. 1. 1867, kraj Boršt, h. 28, 2½ leti) — le tu, brez sklepa.

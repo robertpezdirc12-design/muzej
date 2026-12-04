@@ -3123,3 +3123,9 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 - V `p271` dodan del 19 knjige 04106: slike b056–b058 (junij – september 1866), 8 gribljskih vpisov; skupaj zdaj 1065 vpisov.
 - Nešteta Pezdirc: Prelože/Boršt in Krasinec (1866).
 - Naslednji korak: 04106 b059 naprej.
+
+### §535 (P981): Mrliški prepis 04106 b059–b061
+
+- V `p271` dodan del 20 knjige 04106: slike b059–b061 (oktober 1866 – januar 1867), 4 gribljski vpisi; skupaj zdaj 1069 vpisov.
+- Neštet Anton Pezdirc (Boršt, jan. 1867).
+- Naslednji korak: 04106 b062 naprej.
