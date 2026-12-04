@@ -631,7 +631,7 @@ Slika b001 je platnica, b002 naslovni list (»Podzemelj R 1848–1870«). Nova k
 | b016 | 1. 1. 1850 | Katharina | Griblje 8 | Michael Jakoščič | Katharina Jurajščič | Johann Jakoščič, Anna Dragoš |
 | b017 | 14. 1. 1850 | Johann | Griblje 21 | Johann Pošek | Barbara Dragoš | Markus [~], Margaretha Milch |
 | b017 | 20. 1. 1850 | Maria | Griblje 24 | Mathias Lirič | Katharina [~] | Georg [~], Katharina Milch |
-| b017 | 6. 2. 1850 | Georg | Griblje 10 | Georg Jakoščič | Katharina [~] | Georg [~], Katharina [~] |
+| b017 | 6. 2. 1850 | Georg | Griblje 10 | Georg Jakoščič | Katharina Lubrinc | Georg [~], Katharina [~] |
 | b018 | 10. 3. 1850 | Joseph | Griblje 4 | Georg Lustik | Katharina Puja | Joseph Kovač, Maria Novak |
 | b018 | 21. 3. 1850 | Maria | Griblje 24 | Johann Michalič | Anna Rambich | Georg Jakoščič, [~] |
 | b018 | 22. 3. 1850 | Maria | Griblje 42 | **Georg Pedirz** | Katharina Starašinič | **Markus Pedirz**, **Maria Pedirz** |
@@ -689,7 +689,7 @@ Slika b001 je platnica, b002 naslovni list (»Podzemelj R 1848–1870«). Nova k
 | b028 | 20. 3. 1851 | Anna | Griblje 17 | Johann Paul | Margaretha Jakoščič | Anton [~], Anna Milch |
 | b029 | 20. 4. 1851 | Georg | Griblje 24 | Jakob Ruban | Anna Štegina | Mathias [~], Margaretha Milch |
 | b029 | 1. 5. 1851 | Joseph | Griblje 19 | Mathias [~] | Maria Novak | Mathias Plat, Anna [~] |
-| b029 | 2. 6. 1851 | Maria | Griblje 10 | Georg Jakoščič | Katharina [~] | Georg [~], Katharina [~] |
+| b029 | 2. 6. 1851 | Maria | Griblje 10 | Georg Jakoščič | Katharina Lubrinc | Georg [~], Katharina [~] |
 | b030 | 21. 6. 1851 | Margaretha | Griblje 21 | Mathias [~] | Maria [~] | Markus [~], Maria [~] |
 | b030 | 12. 7. 1851 | Anna | Griblje 11 | [~] | Maria [~] | Joseph [~], Eva [~] |
 | b030 | 3. 8. 1851 | Anna | Griblje 1 | Peter Wablen | Anna Klobučar | Mathias Jakoščič, Maria [~] |

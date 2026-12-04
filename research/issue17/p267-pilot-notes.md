@@ -2324,3 +2324,8 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 - b016 Katharina (21. 12. 1849, h. 32): oče Mathias »Schw…«, mati Maria »Ro…čič« — neenolično, ne siliti (prim. potrjeni Maria Švenig pri b003 ni isti vpis).
 - b024 Maria (h. 39): oče Joseph »Al…inz« (Inwohner) — neenolično.
 - b026: mati Marie (Michael Michalič) Anna »…brinz«, mati Katharine (Mathias Filak) Katharina »…ap…in«, mati Josepha (Georg Skala) Helena »…oitzel« — vse tudi na 3× celicah neenolično.
+
+## Nadaljevanje 403: Ponovna preverba 01731 b029–b031 (P845)
+
+- Mati Georga (b017, 1850) in Marie (b029, 1851), obe h. 10, oče Georg Jakoščič: **Katharina Lubrinc** (vir obakrat »Lubrinz«).
+- Brez spremembe: b029 oče Josepha (Mathias »La…ala«, mati Maria Novak), b030 Margaretha (Mathias »Li…ziz« × Maria »Jak…«) in Anna (oče v celici prazen/neenoličen, mati Maria »Sch…be«), b031 oče Johanna »…rinz« (mati Maria Michalič).

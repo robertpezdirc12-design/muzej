@@ -8,10 +8,10 @@ Pregled je izpeljan iz registra `p269-griblje-krsti-register.csv` (prepis p268, 
 |---|---:|---:|---:|---:|---:|---:|
 | 01729 | 516 | 99 | 9 | 18 | 83 | 8 |
 | 01730 | 352 | 79 | 15 | 31 | 72 | 4 |
-| 01731 | 425 | 152 | 22 | 39 | 139 | 1 |
+| 01731 | 425 | 152 | 22 | 37 | 139 | 1 |
 | 04104 | 293 | 2 | 1 | 0 | 1 | 0 |
 
-Kontrolni seznam (očetov ali materin priimek negotov/manjka): **152 vpisov**. Pri preverbi ima prednost očetov priimek, ker nosi družinsko pripadnost otroka v poznejših virih.
+Kontrolni seznam (očetov ali materin priimek negotov/manjka): **150 vpisov**. Pri preverbi ima prednost očetov priimek, ker nosi družinsko pripadnost otroka v poznejših virih.
 
 ## Kontrolni seznam
 
@@ -120,7 +120,6 @@ Kontrolni seznam (očetov ali materin priimek negotov/manjka): **152 vpisov**. P
 | 01731 / b015 | 17. 11. 1849 | Anna | 23 | Michael Jurajščič | Maria [~] | materin priimek |
 | 01731 / b016 | 21. 12. 1849 | Katharina | 32 | Mathias [~] | Maria [~] | očetov priimek, materin priimek |
 | 01731 / b017 | 20. 1. 1850 | Maria | 24 | Mathias Lirič | Katharina [~] | materin priimek |
-| 01731 / b017 | 6. 2. 1850 | Georg | 10 | Georg Jakoščič | Katharina [~] | materin priimek |
 | 01731 / b019 | 20. 4. 1850 | N. Milch (mrtvorojen) | 22 | [~] Milch | [~] | očetov priimek, materin priimek |
 | 01731 / b020 | 16. 5. 1850 | Jakob | 20 | Martin Simonič | Agnes [~] | materin priimek |
 | 01731 / b024 | 24. 8. 1850 | Maria | 39 | Joseph [~] | Maria Krischan | očetov priimek |
@@ -128,7 +127,6 @@ Kontrolni seznam (očetov ali materin priimek negotov/manjka): **152 vpisov**. P
 | 01731 / b026 | 17. 12. 1850 | Katharina | 20 | Mathias Filak | Katharina [~] | materin priimek |
 | 01731 / b026 | 17. 12. 1850 | Joseph | 12 | Georg Skala | Helena [~] | materin priimek |
 | 01731 / b029 | 1. 5. 1851 | Joseph | 19 | Mathias [~] | Maria Novak | očetov priimek |
-| 01731 / b029 | 2. 6. 1851 | Maria | 10 | Georg Jakoščič | Katharina [~] | materin priimek |
 | 01731 / b030 | 21. 6. 1851 | Margaretha | 21 | Mathias [~] | Maria [~] | očetov priimek, materin priimek |
 | 01731 / b030 | 12. 7. 1851 | Anna | 11 | [~] | Maria [~] | očetov priimek, materin priimek |
 | 01731 / b031 | 10. 9. 1851 | Johann | 6 | Johann [~] | Maria Michalič | očetov priimek |

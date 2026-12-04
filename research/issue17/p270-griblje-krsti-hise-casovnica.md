@@ -323,8 +323,8 @@ Skupaj 1586 vpisov; 81 različnih hišnih številk (1–88, ne vse so zasedene);
 | 19. 10. 1837 | Martin | Mathias Mrasing | **Catharina Pedirz** | 01730 / b053 |
 | 5. 10. 1839 | Katharina | Mathias Mrasing | **Katharina Pedirz** | 01730 / b067 |
 | 19. 5. 1841 | Anna | Mathias Mrasing | Catharina Jakoščič | 01730 / b081 |
-| 6. 2. 1850 | Georg | Georg Jakoščič | Katharina [~] | 01731 / b017 |
-| 2. 6. 1851 | Maria | Georg Jakoščič | Katharina [~] | 01731 / b029 |
+| 6. 2. 1850 | Georg | Georg Jakoščič | Katharina Lubrinc | 01731 / b017 |
+| 2. 6. 1851 | Maria | Georg Jakoščič | Katharina Lubrinc | 01731 / b029 |
 | 22. 11. 1852 | Katharina | Markus Ruman | Anna Bala | 01731 / b037 |
 | 18. 8. 1856 | Maria | Johann Dragoš | Anna Dragoš | 01731 / b060 |
 | 14. 3. 1860 | Maria | Markus Kure | Anna Skala | 01731 / b089 |
