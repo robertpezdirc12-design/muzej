@@ -2709,3 +2709,9 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 
 - V `p271` dodan del 25: slike b170–b172 (maj 1825 – marec 1826), 12 gribljskih vpisov; skupaj zdaj 308 vpisov.
 - Naslednji korak: b173 naprej (do b184).
+
+### §464 (P910): Mrliški prepis 01734 b173–b175
+
+- V `p271` dodan del 26: slike b173–b175 (marec 1826 – november 1826), 14 gribljskih vpisov; skupaj zdaj 322 vpisov.
+- Marko Pezdirc (28. 7. 1826, h. 52, 4 mes.).
+- Naslednji korak: b176 naprej (do b184).

@@ -498,3 +498,24 @@ V tem delu knjige so vzroki smrti deloma vpisani nemško (v kurzivi); prepisani 
 | b172 | 9. 2. 1826 | Georg Klobushar | 48 | m | 49 | vzrok (nem.) [~] |
 
 **Opažanja dela 25 (01734):** 12 gribljskih vpisov. Pisava vzrokov je v tem delu težko berljiva nemška kurziva, zato so vzroki večinoma označeni `[~]`.
+
+## Knjiga 01734, del 26: slike b173–b175 (marec 1826 – november 1826)
+
+| Slika | Datum | Pokojni/-a | Hiša | Spol | Starost | Vzrok / opomba |
+|---|---|---|---|---|---|---|
+| b173 | 4. 4. 1826 | Anna Wurich [~] | 72 | ž | 1 | Auszehrung [~] |
+| b173 | 3. 5. 1826 [~] | mrtvorojeno dete (brez imena) | 38 | m | — | v viru »tott geboren« |
+| b173 | 6. 5. 1826 | Maria Mernukitsch [~] | 38 | ž | 28 | vzrok (nem.) [~] |
+| b173 | 2. 6. 1826 | Mathias Laissen [~] | 66 | m | 17 [~] | vzrok (nem.) [~] |
+| b173 | 18. 6. 1826 | Peter Krishan | 37 | m | 42 [~] | vzrok (nem.) [~] |
+| b173 | 21. 6. 1826 | Johann Rinn [~] | 10 | m | 9 mes. | Auszehrung [~] |
+| b173 | 30. 6. 1826 | Catharina Joschek [~] | 21 | ž | 36 | Auszehrung [~] |
+| b174 | 17. 7. 1826 | Georg Schinitz [~] | 38 | m | 2½ | vzrok (nem.) [~] |
+| b174 | 28. 7. 1826 | Marko Pezdirc | 52 | m | 4 mes. | Auszehrung [~]; v viru »Marko Pezdirc«; spol po imenu |
+| b174 | 2. 9. 1826 | Anna Imbischitsch [~] | 60 | ž | 35 | Auszehrung [~] |
+| b174 | 15. 9. 1826 | Catharina Hlebez | 2 | ž | 10 | Schwäche [~] |
+| b174 | 20. 9. 1826 | Bare Kurre | 10 | ž | 45 | Auszehrung [~]; ime »Bare« kot v viru |
+| b175 | 23. 10. 1826 | Georg Urich | 32 | m | 11 mes. | vzrok (nem.) [~] |
+| b175 | 6. 11. 1826 | Georg Krishan | 37 | m | 2½ | Wassersucht [~] |
+
+**Opažanja dela 26 (01734):** 14 gribljskih vpisov.
