@@ -590,3 +590,19 @@ V tem delu knjige so vzroki smrti deloma vpisani nemško (v kurzivi); prepisani 
 | b007 | 19. 5. 1830 | Nicolaus Peddirz | 11 | m | 25 | Auszehrung [~]; v viru »Nicolaus Peddirz« |
 
 **Opažanja dela 2 (01735):** 9 gribljskih vpisov.
+
+## Knjiga 01735, del 3: slike b008–b010 (maj 1830 – februar 1831)
+
+| Slika | Datum | Pokojni/-a | Hiša | Spol | Starost | Vzrok / opomba |
+|---|---|---|---|---|---|---|
+| b008 | 30. 5. 1830 | Anna Kashan [~] | 62 | ž | 32 | Fraisen [~] |
+| b008 | 2. 6. 1830 | Nicolaus Flok [~] | 61 | m | 2½ | Fraisen [~] |
+| b008 | 4. 6. 1830 | Anna Poshek | 67 | ž | 32 | Ruhr [~] |
+| b008 | 10. 6. 1830 | Maria Strauss | 72 | ž | 3 | Fraisen [~] |
+| b008 | 8. 7. 1830 | Anna Brinz | 23 | ž | 3 | Ruhr [~] |
+| b009 | 5. 8. 1830 | Matthias Poshek | 21 | m | 2 | Fraisen [~] |
+| b010 | 14. 12. 1830 | Anna Pesdirz | 20 | ž | 24 | Brand [~]; v viru »Anna Pesdirz« |
+| b010 | 12. 2. 1831 | Michael Kurre | 10 | m | 37 | vzrok (nem.) [~] |
+| b010 | 18. 2. 1831 | Michael Krishan | 66 | m | 61 | Altersschwäche [~] |
+
+**Opažanja dela 3 (01735):** 9 gribljskih vpisov.

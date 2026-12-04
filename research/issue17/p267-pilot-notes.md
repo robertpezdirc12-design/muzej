@@ -2746,3 +2746,9 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 - V `p271` dodan del 2 knjige 01735: slike b005–b007 (september 1829 – maj 1830), 9 gribljskih vpisov; skupaj zdaj 356 vpisov.
 - Nicolaus Peddirz (19. 5. 1830, h. 11, 25).
 - Naslednji korak: 01735 b008 naprej.
+
+### §470 (P916): Mrliški prepis 01735 b008–b010
+
+- V `p271` dodan del 3 knjige 01735: slike b008–b010 (maj 1830 – februar 1831), 9 gribljskih vpisov; skupaj zdaj 365 vpisov.
+- Anna Pesdirz (14. 12. 1830, h. 20, 24, Brand).
+- Naslednji korak: 01735 b011 naprej.
