@@ -2816,3 +2816,9 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 - V `p271` dodan del 14 knjige 01735: slike b041–b043 (maj – avgust 1836), 13 gribljskih vpisov; skupaj zdaj 473 vpisov.
 - Pesdirz: Anna (h. 40), Anna (h. 20), Cath. (h. 41), Anna (h. 49); izpuščeni dve negribljski Pesdirz (7. 8. 1836).
 - Naslednji korak: 01735 b044 naprej.
+
+### §482 (P928): Mrliški prepis 01735 b044–b046
+
+- V `p271` dodan del 15 knjige 01735: slike b044–b046 (avgust 1836 – februar 1837), 7 gribljskih vpisov; skupaj zdaj 480 vpisov.
+- Maria Perdirz (31. 8. 1836, h. 41, 7); trojčki Stukler (5. 12. 1836) šteti kot 3 vpisi. Izpuščen Georg Peddirz (Boršt).
+- Naslednji korak: 01735 b047 naprej.

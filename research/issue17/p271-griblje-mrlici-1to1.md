@@ -791,3 +791,17 @@ V tem delu knjige so vzroki smrti deloma vpisani nemško (v kurzivi); prepisani 
 | b043 | 19. 8. 1836 | Cath. Strauss | 7 [~] | ž | 48 | vzrok (nem.) [~] |
 
 **Opažanja dela 14 (01735):** 13 gribljskih vpisov. V avgustu 1836 se v viru pri številnih vpisih vseh vasi ponavlja isti zapis vzroka (berba negotova, povsod `[~]`) — zgolj opažanje zapisa, brez sklepa o bolezni. Izpuščeni (nista Griblje): Anna Pesdirz (Krasinec, 7. 8. 1836, h. 3, 29) in Catharina Pesdirz (Kaplišče, 7. 8. 1836, h. 4, 11 mes.) — zabeleženi le tu, brez sklepov.
+
+## Knjiga 01735, del 15: slike b044–b046 (avgust 1836 – februar 1837)
+
+| Slika | Datum | Pokojni/-a | Hiša | Spol | Starost | Vzrok / opomba |
+|---|---|---|---|---|---|---|
+| b044 | 20. 8. 1836 | Mathias Filak | 34 | m | 71 | vzrok (nem.) [~] |
+| b044 | 31. 8. 1836 | Maria Perdirz | 41 | ž | 7 | vzrok (nem.) [~]; v viru »Maria Perdirz« |
+| b045 | 14. 10. 1836 | Mathias Shimiz | 19 | m | 1½ | Würmer [~] |
+| b046 | 5. 12. 1836 | Nicolaus Stukler | 30 | m | ½ ure | »Frühzeitige Geburt« [~]; v viru v enem zapisu tri imena (Nicolaus, Joseph, Maria) Stukler, šteto kot trije vpisi |
+| b046 | 5. 12. 1836 | Joseph Stukler | 30 | m | ½ ure | »Frühzeitige Geburt« [~] |
+| b046 | 5. 12. 1836 | Maria Stukler | 30 | ž | ½ ure | »Frühzeitige Geburt« [~] |
+| b046 | 14. 2. 1837 | Maria Shimiz | 56 | ž | 68 | Altersschwäche [~] |
+
+**Opažanja dela 15 (01735):** 7 gribljskih vpisov. Izpuščen (ni Griblje): Georg Peddirz iz Boršta (22. 8. 1836, h. 25, 38) — zabeležen le tu, brez sklepov.
