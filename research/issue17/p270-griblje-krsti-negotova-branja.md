@@ -8,10 +8,10 @@ Pregled je izpeljan iz registra `p269-griblje-krsti-register.csv` (prepis p268, 
 |---|---:|---:|---:|---:|---:|---:|
 | 01729 | 516 | 99 | 9 | 18 | 83 | 8 |
 | 01730 | 352 | 79 | 15 | 31 | 72 | 4 |
-| 01731 | 425 | 154 | 26 | 42 | 139 | 1 |
+| 01731 | 425 | 154 | 26 | 41 | 139 | 1 |
 | 04104 | 293 | 2 | 1 | 0 | 1 | 0 |
 
-Kontrolni seznam (očetov ali materin priimek negotov/manjka): **158 vpisov**. Pri preverbi ima prednost očetov priimek, ker nosi družinsko pripadnost otroka v poznejših virih.
+Kontrolni seznam (očetov ali materin priimek negotov/manjka): **157 vpisov**. Pri preverbi ima prednost očetov priimek, ker nosi družinsko pripadnost otroka v poznejših virih.
 
 ## Kontrolni seznam
 
@@ -96,7 +96,6 @@ Kontrolni seznam (očetov ali materin priimek negotov/manjka): **158 vpisov**. P
 | 01730 / b141 | 8. 12. 1847 | Agnes | 20 | Markus Simonič | Maria [~] | materin priimek |
 | 01730 / b142 | 25. 12. 1847 | Johann | 33 | Michael [~] | Maria [~] | očetov priimek, materin priimek |
 | 01730 / b142 | 28. 12. 1847 | Maria | 8 | Nicolaus [~] | Maria [~] | očetov priimek, materin priimek |
-| 01731 / b003 | 3. 1. 1848 | Katharina | 18 | Georg Šulbe | Maria [~] | materin priimek |
 | 01731 / b003 | 28. 1. 1848 | Katharina | 24 | Jakob Anders | Anna [~] | materin priimek |
 | 01731 / b003 | 9. 2. 1848 | Mathias | 23 | Peter Novak | Anna [~] | materin priimek |
 | 01731 / b004 | 9. 3. 1848 | Katharina | 2 | Mathias Novak | Katharina [~] | materin priimek |

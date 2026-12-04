@@ -2287,3 +2287,9 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 - b141: oče Agnes (h. 20, 1847) **Markus Simonič** (»Simoniz«); materin priimek »Jadlo…« neenoličen.
 - Brez spremembe: b140 Katharina (Johann »Schwen…« × Katharina »Sandel«, h. 53), b142 Johann (Michael »Duschliz« × Maria »Maller…«, h. 33) in Maria (Nikolaus »…goviz« × Maria »Nova…«, h. 8).
 - S tem so pregledana vsa odprta mesta knjige 01730; preostali vpisi na kontrolnem seznamu iz te knjige so nezakonski brez očeta ali tudi na 4× povečavi neenolični.
+
+## Nadaljevanje 397: 04104 b183 in 01731 b003–b004 (P838)
+
+- 04104 b183: očetov priimek (Georg, h. 32, 1884) tudi na 3× izrezu le »Sustovii« — brez zanesljive normalizacije, brez spremembe.
+- 01731 b003: mati Katharine (h. 18, 1848) **Maria Švenig** (»Maria Schwenigna«, Georg Šulbe). Priimek Schwenig/Švenig se v tej knjigi ponavlja (prim. b133, b138, b140 v 01730/01731 zapisih).
+- Brez spremembe: 01731 b003 Katharina h. 24 (mati Anna »Sch…«, Jakob Anders) in Mathias h. 23, b004 Katharina h. 2, Markus h. 6 ter Johann h. 21 (oče Mathias »Lellin…«, mati Maria Jakoščič) — tudi na 4× izrezih neenolični oz. zdrsnjena poravnava vrstic.

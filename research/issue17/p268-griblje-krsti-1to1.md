@@ -540,7 +540,7 @@ Slika b001 je platnica, b002 naslovni list (»Podzemelj R 1848–1870«). Nova k
 
 | Slika | Datum | Otrok | Hiša | Oče | Mati | Botra / boter |
 |---|---|---|---|---|---|---|
-| b003 | 3. 1. 1848 | Katharina | Griblje 18 | Georg Šulbe | Maria [~] | Markus Jakoščič, Maria [~] |
+| b003 | 3. 1. 1848 | Katharina | Griblje 18 | Georg Šulbe | Maria Švenig | Markus Jakoščič, Maria [~] |
 | b003 | 3. 1. 1848 | Mathias | Griblje 47 | Peter Klobučar | Dorothea Dragoš | Joseph [~], Katharina Pošek |
 | b003 | 10. 1. 1848 | Maria | Griblje 36 | Joseph Šimic | Maria Jakoščič | Johann Krischan, Maria [~] |
 | b003 | 11. 1. 1848 | Maria | Griblje 24 | Jakob Ruban | Maria Leljak | Jakob Klobučar, Anna [~] |

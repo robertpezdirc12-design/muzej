@@ -535,7 +535,7 @@ Skupaj 1586 vpisov; 81 različnih hišnih številk (1–88, ne vse so zasedene);
 | 25. 5. 1841 | Margareth | Peter Šimic | Maria Sterbenc | 01730 / b081 |
 | 2. 4. 1845 | Peter | Peter Šimic | Maria Sterbenc | 01730 / b110 |
 | 21. 10. 1847 | Nikolaus | Nicolaus Milch | Katharina [~] | 01730 / b138 |
-| 3. 1. 1848 | Katharina | Georg Šulbe | Maria [~] | 01731 / b003 |
+| 3. 1. 1848 | Katharina | Georg Šulbe | Maria Švenig | 01731 / b003 |
 | 12. 8. 1850 | Anna | Nikolaus Milch | Katharina Tonc | 01731 / b024 |
 | 25. 11. 1850 | Maria | Michael Michalič | Anna [~] | 01731 / b026 |
 | 23. 4. 1854 | Markus | Georg Šulbe | Maria Šunič | 01731 / b047 |
