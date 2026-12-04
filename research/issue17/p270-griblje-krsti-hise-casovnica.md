@@ -538,7 +538,7 @@ Skupaj 1586 vpisov; 81 različnih hišnih številk (1–88, ne vse so zasedene);
 | 3. 1. 1848 | Katharina | Georg Šulbe | Maria [~] | 01731 / b003 |
 | 12. 8. 1850 | Anna | Nikolaus Milch | Katharina Tonc | 01731 / b024 |
 | 25. 11. 1850 | Maria | Michael Michalič | Anna [~] | 01731 / b026 |
-| 23. 4. 1854 | Markus | Georg [~] | Maria [~] | 01731 / b047 |
+| 23. 4. 1854 | Markus | Georg Šulbe | Maria [~] | 01731 / b047 |
 | 23. 8. 1854 | Michael | Michael Michalič | Anna [~] | 01731 / b048 |
 | 15. 10. 1855 | Maria | Georg [~] | Theresia [~] | 01731 / b056 |
 | 21. 8. 1857 | Georg | Georg Šimić | Margaretha Klepec | 01731 / b068 |
@@ -574,7 +574,7 @@ Skupaj 1586 vpisov; 81 različnih hišnih številk (1–88, ne vse so zasedene);
 | 7. 11. 1846 | Anna | Mathias **Šimic** | Anna Jaklevič | 01730 / b127 |
 | 1. 5. 1851 | Joseph | Mathias [~] | Maria Novak | 01731 / b029 |
 | 30. 8. 1853 | Rosalia (nezakonska) | — (nezakonski) | Anna [~] | 01731 / b042 |
-| 24. 2. 1854 | Maria | Johann [~] | Katharina Šimic | 01731 / b045 |
+| 24. 2. 1854 | Maria | Johann Krischan | Katharina Šimic | 01731 / b045 |
 | 9. 5. 1854 | Jakob | Mathias Tomašič | Maria Novak | 01731 / b047 |
 | 19. 2. 1858 | Anna | — | Maria Simić | 01731 / b073 |
 | 19. 2. 1858 | Maria | — | Maria Simić | 01731 / b073 |
@@ -1239,7 +1239,7 @@ Skupaj 1586 vpisov; 81 različnih hišnih številk (1–88, ne vse so zasedene);
 | 24. 5. 1850 | Johann | **Georg Pedirz** | Anna [~] | 01731 / b020 |
 | 6. 2. 1851 | Anna | Markus Husič | Maria Stubler | 01731 / b027 |
 | 28. 10. 1852 | Maria | Johann Strauß | Anna Stubler | 01731 / b037 |
-| 10. 5. 1854 | Katharina | Markus [~] | Maria [~] | 01731 / b047 |
+| 10. 5. 1854 | Katharina | Markus Husič | Maria Stubler | 01731 / b047 |
 | 1. 5. 1855 | Johann | Johann Strauß | Anna Wablen | 01731 / b053 |
 | 3. 7. 1856 | Maria | **Georg Pedirz** | Anna [~] | 01731 / b059 |
 | 2. 1. 1857 | Mathias | Markus [~] | Anna [~] | 01731 / b064 |
@@ -1407,9 +1407,9 @@ Skupaj 1586 vpisov; 81 različnih hišnih številk (1–88, ne vse so zasedene);
 | 13. 9. 1846 | Katharina | Johann [~] | Maria [~] | 01730 / b125 |
 | 3. 9. 1849 | Michael | Johann Klobučar | **Maria Pedirz** | 01731 / b013 |
 | 12. 2. 1851 | Johann | Anton Klobučar | Maria Jakoščič | 01731 / b028 |
-| 5. 1. 1852 | Markus | Markus Strauß | Barbara [~] | 01731 / b032 |
+| 5. 1. 1852 | Markus | Markus Strauß | Barbara Rambich | 01731 / b032 |
 | 16. 3. 1852 | Anna | Johann Klobučar | **Maria Pedirz** | 01731 / b033 |
-| 19. 2. 1854 | Maria | Markus Strauß | Barbara [~] | 01731 / b045 |
+| 19. 2. 1854 | Maria | Markus Strauß | Barbara Rambich | 01731 / b045 |
 | 29. 8. 1855 | Barbara | Johann Klobučar | **Maria Pedirz** | 01731 / b055 |
 | 1. 4. 1859 | Georg | Johann Klobučar | **Maria Perdirec** | 01731 / b082 |
 | 12. 8. 1869 | Joanes | Janez Klobučar | Bara Pezdirec | 01731 / b173 |

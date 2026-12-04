@@ -8,10 +8,10 @@ Pregled je izpeljan iz registra `p269-griblje-krsti-register.csv` (prepis p268, 
 |---|---:|---:|---:|---:|---:|---:|
 | 01729 | 516 | 101 | 12 | 20 | 83 | 8 |
 | 01730 | 352 | 81 | 30 | 42 | 72 | 4 |
-| 01731 | 425 | 195 | 63 | 79 | 160 | 2 |
+| 01731 | 425 | 193 | 60 | 76 | 159 | 2 |
 | 04104 | 293 | 6 | 2 | 0 | 4 | 0 |
 
-Kontrolni seznam (očetov ali materin priimek negotov/manjka): **228 vpisov**. Pri preverbi ima prednost očetov priimek, ker nosi družinsko pripadnost otroka v poznejših virih.
+Kontrolni seznam (očetov ali materin priimek negotov/manjka): **224 vpisov**. Pri preverbi ima prednost očetov priimek, ker nosi družinsko pripadnost otroka v poznejših virih.
 
 ## Kontrolni seznam
 
@@ -162,7 +162,6 @@ Kontrolni seznam (očetov ali materin priimek negotov/manjka): **228 vpisov**. P
 | 01731 / b030 | 21. 6. 1851 | Margaretha | 21 | Mathias [~] | Maria [~] | očetov priimek, materin priimek |
 | 01731 / b030 | 12. 7. 1851 | Anna | 11 | [~] | Maria [~] | očetov priimek, materin priimek |
 | 01731 / b031 | 10. 9. 1851 | Johann | 6 | Johann [~] | Maria Michalič | očetov priimek |
-| 01731 / b032 | 5. 1. 1852 | Markus | 48 | Markus Strauß | Barbara [~] | materin priimek |
 | 01731 / b035 | 25. 6. 1852 | Katharina | 9 | Jakob Klobučar | [~] | materin priimek |
 | 01731 / b036 | 15. 8. 1852 | Anna | 24 | Jakob [~] | Maria [~] | očetov priimek, materin priimek |
 | 01731 / b036 | 16. 9. 1852 | Maria | 25 | Michael Jurajščič | Maria [~] | materin priimek |
@@ -177,13 +176,10 @@ Kontrolni seznam (očetov ali materin priimek negotov/manjka): **228 vpisov**. P
 | 01731 / b042 | 30. 8. 1853 | Rosalia (nezakonska) | 19 | — (nezakonski) | Anna [~] | očetov priimek, materin priimek |
 | 01731 / b043 | 21. 12. 1853 | Anna | 43 | Mathias Strauß | Anna [~] | materin priimek |
 | 01731 / b044 | 23. 1. 1854 | Margaretha | 11 | Anton [~] | Maria [~] | očetov priimek, materin priimek |
-| 01731 / b045 | 19. 2. 1854 | Maria | 48 | Markus Strauß | Barbara [~] | materin priimek |
-| 01731 / b045 | 24. 2. 1854 | Maria | 19 | Johann [~] | Katharina Šimic | očetov priimek |
 | 01731 / b046 | 30. 3. 1854 | Joseph | 37 | Joseph [~] | Anna Strucelj | očetov priimek |
 | 01731 / b046 | 12. 4. 1854 | Anna | 1 | [~] | Maria Klobučar [~] | očetov priimek, materin priimek |
 | 01731 / b046 | 18. 4. 1854 | Maria | 29 | Mathias Milch | Maria [~] | materin priimek |
-| 01731 / b047 | 23. 4. 1854 | Markus | 18 | Georg [~] | Maria [~] | očetov priimek, materin priimek |
-| 01731 / b047 | 10. 5. 1854 | Katharina | 41 | Markus [~] | Maria [~] | očetov priimek, materin priimek |
+| 01731 / b047 | 23. 4. 1854 | Markus | 18 | Georg Šulbe | Maria [~] | materin priimek |
 | 01731 / b047 | 18. 6. 1854 | Markus | 2 | Johann [~] | **Anna Pedirz** | očetov priimek |
 | 01731 / b048 | 9. 8. 1854 | Katharina | 8 | Georg Jakoščič | Anna [~] | materin priimek |
 | 01731 / b048 | 23. 8. 1854 | Nikolaus | 3 | Nikolaus [~] | Katharina [~] | očetov priimek, materin priimek |

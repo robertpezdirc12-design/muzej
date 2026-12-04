@@ -2063,3 +2063,10 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 - b040: botra Anna-e (h. 16) **Johann in Katharina Leisig**; boter Barbara (h. 69) **Markus Pedirz**.
 - b041: oče Petra (h. 3) **Martin Strauß**; mati Barbara (dvojčice) **Katharina Šugelj**, botra **Maria Gregorič**.
 - Brez vnosov: oče Georg (h. 4, par Georg × Katharina Puja, 1847/1850/1853) — priimek berljiv kot »Luschis«, a tudi v tesnem izrezu neenoličen; starša Anna-e (h. 20, b041) in botri b039/b042 neenolični.
+
+## Nadaljevanje 360: Ponovna preverba 01731 b043–b050 (P766–P767)
+
+- b032/b045 (isti par, h. 48): mati **Barbara Rambich** (Markus Strauß); boter Maria-e (b045) **Michael Husič**.
+- b045: oče Maria-e (h. 19) **Johann Krischan**.
+- b047: oče Markusa (h. 18) **Georg Šulbe**; starša Katharina-e (h. 41) **Markus Husič × Maria Stubler**.
+- Brez vnosov: b043 (botra Mathias-a h. 35, starša Anna-e h. 43), b044, b046, b048–b050 pregledani pasovi — branja tudi v tem pregledu neenolična.

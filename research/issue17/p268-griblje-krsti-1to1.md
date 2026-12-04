@@ -703,7 +703,7 @@ Slika b001 je platnica, b002 naslovni list (»Podzemelj R 1848–1870«). Nova k
 | b031 | 10. 9. 1851 | Johann | Griblje 6 | Johann [~] | Maria Michalič | Mathias Novak, Anna Michalič |
 | b031 | 10. 10. 1851 | Nikolaus | Griblje 33 | Markus Strauß | Maria Filak | Anton Šimic, Katharina [~] |
 | b031 | 11. 10. 1851 | Maria | Griblje 6 | Johann Jakoščič | Anna Dragoš | Mathias Dragoš, Anna Dragoš |
-| b032 | 5. 1. 1852 | Markus | Griblje 48 | Markus Strauß | Barbara [~] | Michael Husič, Katharina [~] |
+| b032 | 5. 1. 1852 | Markus | Griblje 48 | Markus Strauß | Barbara Rambich | Michael Husič, Katharina [~] |
 | b032 | 10. 1. 1852 | Markus | Griblje 36 | Markus Krischan | Anna Štegina | Mathias Klobučar, **Maria Pedirz** |
 | b033 | 25. 2. 1852 | Barbara | Griblje 63 | Nikolaus Milch | Margaretha Lodarič | **Markus Pedirz**, Anna [~] |
 | b033 | 28. 2. 1852 | Maria | Griblje 33 | Anton Šimic | Maria Pošek | Mathias [~], Barbara [~] |
@@ -766,8 +766,8 @@ Slika b001 je platnica, b002 naslovni list (»Podzemelj R 1848–1870«). Nova k
 | b043 | 25. 11. 1853 | Barbara | Griblje 9 | Anton Jakoščič | Maria Krischan | Johann Dragoš, Katharina Šimic |
 | b043 | 21. 12. 1853 | Anna | Griblje 43 | Mathias Strauß | Anna [~] | [~], Margaretha [~] |
 | b044 | 23. 1. 1854 | Margaretha | Griblje 11 | Anton [~] | Maria [~] | Michael [~], Eva [~] |
-| b045 | 19. 2. 1854 | Maria | Griblje 48 | Markus Strauß | Barbara [~] | Michael [~], **Katharina Pedirz** |
-| b045 | 24. 2. 1854 | Maria | Griblje 19 | Johann [~] | Katharina Šimic | Anton Krischan, Maria Milch |
+| b045 | 19. 2. 1854 | Maria | Griblje 48 | Markus Strauß | Barbara Rambich | Michael Husič, **Katharina Pedirz** |
+| b045 | 24. 2. 1854 | Maria | Griblje 19 | Johann Krischan | Katharina Šimic | Anton Krischan, Maria Milch |
 | b045 | 3. 3. 1854 | Markus | Griblje 28 | Georg Pošek | Maria Strucelj | Nikolaus Milch, Maria Milch |
 | b046 | 30. 3. 1854 | Joseph | Griblje 37 | Joseph [~] | Anna Strucelj | Mathias Plat, Anna [~] |
 | b046 | 12. 4. 1854 | Anna | Griblje 1 | [~] | Maria Klobučar [~] | Joseph [~], Anna [~] |
@@ -779,9 +779,9 @@ Slika b001 je platnica, b002 naslovni list (»Podzemelj R 1848–1870«). Nova k
 
 | Slika | Datum | Otrok | Hiša | Oče | Mati | Botra / boter |
 |---|---|---|---|---|---|---|
-| b047 | 23. 4. 1854 | Markus | Griblje 18 | Georg [~] | Maria [~] | Anton [~], Anna [~] |
+| b047 | 23. 4. 1854 | Markus | Griblje 18 | Georg Šulbe | Maria [~] | Anton [~], Anna [~] |
 | b047 | 9. 5. 1854 | Jakob | Griblje 19 | Mathias Tomašič | Maria Novak | Mathias Plat, Anna Tomašič |
-| b047 | 10. 5. 1854 | Katharina | Griblje 41 | Markus [~] | Maria [~] | Johann [~], Eva [~] |
+| b047 | 10. 5. 1854 | Katharina | Griblje 41 | Markus Husič | Maria Stubler | Johann [~], Eva [~] |
 | b047 | 23. 5. 1854 | Peter | Griblje 33 | **Johann Pedirz** | Maria Leisig | **Georg Pedirz**, Maria Klobučar |
 | b047 | 18. 6. 1854 | Markus | Griblje 2 | Johann [~] | **Anna Pedirz** | Mathias [~], Maria Jakoščič |
 | b048 | 9. 8. 1854 | Katharina | Griblje 8 | Georg Jakoščič | Anna [~] | Anton [~], Margaretha [~] |
