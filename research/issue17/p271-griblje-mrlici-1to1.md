@@ -1776,3 +1776,18 @@ Nov tiskan obrazec »Sterb-Buch«: datum smrti/pokopa, kraj, hišna št., ime in
 | b061 | 19. 1. 1867 | Anna [priimek ~] | 2 | ž | 57 | Asthma |
 
 **Opažanja dela 20 (04106):** 4 gribljski vpisi. Neštet sorodni vpis: Anton Pezdirc (4. 1. 1867, kraj Boršt, h. 28, 2½ leti) — le tu, brez sklepa.
+
+## Knjiga 04106, del 21: slike b062–b064 (januar–junij 1867)
+
+| Slika | Datum smrti | Pokojni/-a | Hiša | Spol | Starost | Vzrok / opomba |
+|---|---|---|---|---|---|---|
+| b062 | 19. 1. 1867 | Ana Pezdirc | 40 | ž | 1 | Schwäche [~] |
+| b062 | 28. 1. 1867 | Barbara [priimek ~] | 44 | ž | 68 | Asthma |
+| b062 | 3. 2. 1867 | Katarina Pezdirc | 40 | ž | 27 | Lungensucht [~] |
+| b063 | 17. 2. 1867 | Marcus [~] Brinz [~] | 74 | m | 36 | Asthma |
+| b063 | 18. 4. 1867 | Janez Klobučar | 48 | m | 64 | Asthma |
+| b064 | 29. 5. 1867 | Mathias [priimek ~] | 13 | m | 66 | Asthma |
+| b064 | 3. 6. 1867 | Matias [priimek ~] | 44 | m | 1½ | Fraisen |
+| b064 | 14. 6. 1867 | Anna [priimek ~] | 56 | ž | 57 | Asthma |
+
+**Opažanja dela 21 (04106):** 8 gribljskih vpisov. Oblika »Pezdirc«: Ana (19. 1. 1867, h. 40, 1 leto) in Katarina (3. 2. 1867, h. 40, 27 let) — dobesedno, brez sklepa.

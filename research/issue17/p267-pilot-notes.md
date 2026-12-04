@@ -3129,3 +3129,9 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 - V `p271` dodan del 20 knjige 04106: slike b059–b061 (oktober 1866 – januar 1867), 4 gribljski vpisi; skupaj zdaj 1069 vpisov.
 - Neštet Anton Pezdirc (Boršt, jan. 1867).
 - Naslednji korak: 04106 b062 naprej.
+
+### §536 (P982): Mrliški prepis 04106 b062–b064
+
+- V `p271` dodan del 21 knjige 04106: slike b062–b064 (januar–junij 1867), 8 gribljskih vpisov; skupaj zdaj 1077 vpisov.
+- Obliki »Pezdirc«: Ana in Katarina, obe h. 40 (jan./feb. 1867).
+- Naslednji korak: 04106 b065 naprej.
