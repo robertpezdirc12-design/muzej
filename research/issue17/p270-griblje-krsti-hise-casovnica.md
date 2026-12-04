@@ -586,7 +586,7 @@ Skupaj 1586 vpisov; 81 različnih hišnih številk (1–88, ne vse so zasedene);
 | 4./5. 4. 1878 | Anton | Johann Križ | Maria Sodec | 04104 / b096 |
 | 16. 6. 1879 | Nikolaus | Johann Husič | Barbara Prijanović | 04104 / b111 |
 | 13. 5. 1880 | Anna | Johann Križe | Maria Sodec | 04104 / b126 |
-| 7. 7. 1883 | Barbara | Johann Križe [~] | Maria Šodec | 04104 / b167 |
+| 7. 7. 1883 | Barbara | Johann Križe | Maria Šodec | 04104 / b167 |
 
 ## Griblje 20 — 38 krstov
 

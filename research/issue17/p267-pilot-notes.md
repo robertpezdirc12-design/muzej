@@ -1931,3 +1931,8 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 
 - Preverjene slike 1882–1883 (dela 38–40); popravki v p268 in izpeljanih datotekah.
 - Popravki: b157 boter Georg-a (h. 40) Mathias Dehlič (ne Pehlić); b158 mati Barbara-e (h. 16) potrjena Anna, roj. Nemanič; b159 oče Nikolaus-a (h. 74) Mathias Kambič (ne Rambič) in oče Jozefa (h. 11) potrjen Mathias Strucelj; b160 boter Maria-e (h. 13) Mathias Dehlič (ne Pehlić); b161 mati Katharina-e (h. 28) potrjena Margaretha, roj. Pilkovič; b162 mati Barbara-e (h. 20) Katharina Dehlič (ne Pehlić).
+
+## Nadaljevanje 337: Preverba negotovih branj 04104, slike b163–b170 (P722–P723)
+
+- Preverjene slike 1883 (dela 40–42); popravki v p268 in izpeljanih datotekah.
+- Popravki: b165 botra Maria-e (h. 73) potrjena Katharina Cajner; b167 oče Barbara-e (h. 19) potrjen Johann Križe. Botra Petra (h. 57, b164, »Kucelj«) in boter Katharina-e (h. 51, b170, Johann [~]) tudi po povečavi ostajata negotova.
