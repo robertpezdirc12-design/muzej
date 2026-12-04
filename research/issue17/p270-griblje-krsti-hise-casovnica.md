@@ -622,7 +622,7 @@ Skupaj 1586 vpisov; 81 različnih hišnih številk (1–88, ne vse so zasedene);
 | 24. 6. 1853 | Anna | Martin [~] | Maria [~] | 01731 / b041 |
 | 11. 10. 1857 | Nicolaus | Mathias Stubler | **Anna Pedice** | 01731 / b069 |
 | 23. 10. 1866 | Peter | Peter Perdirec | Katarina Dehlič | 01731 / b143 |
-| 16. 9. 1869 | Maria | Peter Pezdirec | Katarina Pehlič | 01731 / b173 |
+| 16. 9. 1869 | Maria | Peter Pezdirec | Katarina Dehlič | 01731 / b173 |
 | 19. 9. 1871 | Joanes | Peter Pezdirec | Katarina Pehlič | 04104 / b011 |
 | 22. 7. 1873 | Georg († 12. 3. 1938) | Peter Pezdirec | Katharina Pehlič | 04104 / b031 |
 | 1./2. 5. 1876 | Mathias | Peter Perdirec | Katarina Pehlič | 04104 / b068 |
@@ -773,7 +773,7 @@ Skupaj 1586 vpisov; 81 različnih hišnih številk (1–88, ne vse so zasedene);
 | 20. 3. 1862 | Johann | Peter Brinc | Anna Kraus | 01731 / b105 |
 | 16. 12. 1864 | Nicolaus | Peter Brinc | Anna Štraus | 01731 / b126 |
 | 21. 2. 1868 | Anna | Johann Brinc | Anna Štraus | 01731 / b155 |
-| 6. 3. 1870 | Maria | Peter Brinc | Anna Štrans [~] | 01731 / b177 |
+| 6. 3. 1870 | Maria | Peter Brinc | Anna Štrans | 01731 / b177 |
 | 12./13. 2. 1871 | Katharina | Mathias Kambič | Katarina Brinc | 04104 / b005 |
 | 29. 5. 1872 | Barbara | Peter Brinc | Anna Štrans | 04104 / b018 |
 | 22. 6. 1880 | Joannes | Mathias Porin [~] | Barbara, roj. Jakoščič | 04104 / b128 |
@@ -882,7 +882,7 @@ Skupaj 1586 vpisov; 81 različnih hišnih številk (1–88, ne vse so zasedene);
 | 3. 3. 1854 | Markus | Georg Pošek | Maria Strucelj | 01731 / b045 |
 | 3. 11. 1857 | Andreas | — | Maria [~] | 01731 / b070 |
 | 12. 8. 1866 | Georg | Georg Peček | Ana Kuthar | 01731 / b141 |
-| 19. 5. 1869 | Anna | Jure Peček | Anna Kukar [~] | 01731 / b171 |
+| 19. 5. 1869 | Anna | Jure Peček | Anna Kukar | 01731 / b171 |
 | 19. 8. 1870 | Johann | Jure Peček | Anna Kukar | 01731 / b182 |
 | 25. 9. 1871 | Maria | Georg Peček | Anna Kukar | 04104 / b011 |
 | 26. 1. 1875 | Maria | Georg Požek [~] | Margaretha Hužar [~] | 04104 / b048 |
@@ -1051,7 +1051,7 @@ Skupaj 1586 vpisov; 81 različnih hišnih številk (1–88, ne vse so zasedene);
 | 4. 9. 1863 | Barbara | Johann Filak | Anna Dehlić | 01731 / b115 |
 | 28. 8. 1865 | Johann | Johann Filak | Anna Dehlić | 01731 / b131 |
 | 20. 7. 1867 | Margarita | Janez Filak | Ana Dehlič | 01731 / b149 |
-| 12. 9. 1869 | Dora († 24. 7. 1940) | Janez Filak | Anna Pehlič | 01731 / b173 |
+| 12. 9. 1869 | Dora († 24. 7. 1940) | Janez Filak | Anna Dehlič | 01731 / b173 |
 | 2. 4. 1873 | Mathias | Johann Filak | Anna Pehlič | 04104 / b028 |
 | 7./8. 2. 1875 | Catharina | Johann Filak | Anna Pehlič | 04104 / b049 |
 | 8. 12. 1877 | Nikolaus | Johann Filak | Anna, roj. Pehlič | 04104 / b091 |
@@ -1496,7 +1496,7 @@ Skupaj 1586 vpisov; 81 različnih hišnih številk (1–88, ne vse so zasedene);
 | 19. 8. 1860 | Catharina | Peter Urik | Maria Filak | 01731 / b093 |
 | 7. 11. 1863 | Nicolaus | Peter Urik | Maria Filak | 01731 / b117 |
 | 4. 5. 1866 | Marko | Peter Urh | Maria Filak | 01731 / b139 |
-| 8. 5. 1869 | Georgius | Peter Urh | Maria Filak [~] | 01731 / b171 |
+| 8. 5. 1869 | Georgius | Peter Urh | Maria Filak | 01731 / b171 |
 | 8./9. 1. 1879 | Mathias | Mathias Urh | Maria Brodarič | 04104 / b106 |
 | 10. 9. 1881 | Maria | Mathias Urh | Maria Brodarič | 04104 / b143 |
 | 7. 10. 1883 | Katharina | — (oče ni vpisan) | Barbara Šimec | 04104 / b170 |

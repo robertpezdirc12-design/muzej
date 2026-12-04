@@ -1820,3 +1820,8 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 
 - Preverjene slike 1868–1869 (dela 41–42); popravki v p268 in izpeljanih datotekah. Slika b170 brez gribljskega vpisa (začetek dela 43).
 - Popravki: b163 mati/botra Ana-e (h. 37) potrjena Katharina Kambič, botra Mathe Ulrih (ne Urlih) in Mare Dehlič (ne Maria Pehlič); oče Ana-e (h. 64) potrjen Mathias Verbiščar; b164 mati Andreas-a (h. 7) potrjena Margareta Štrucelj; b165 botra Joanes-a (h. 19) potrjena Peter Klebec in Marjeta Muc; b166 oče dvojčic (h. 62) potrjen Anton Kure, boter Mathe Millik; b168 botra Barbara-e (h. 50) Ana Husič; b169 mati Georg-a (h. 5) potrjena Maria Starašinić.
+
+## Nadaljevanje 315: Preverba negotovih branj 01731, slike b171–b178 (P678–P679)
+
+- Preverjene slike 1869–1870 (dela 43–44); popravki v p268 in izpeljanih datotekah. Sliki b170 in b172 brez gribljskih vpisov.
+- Popravki: b171 materi Georgius-a (h. 51) in Ana-e (h. 28) potrjeni Maria Filak in Anna Kukar; b173 mati/botra Dora-e (h. 34) Anna Dehlič (ne Pehlič) in potrjena Ana Štrans; mati/boter Maria-e (h. 20) Katarina Dehlič (ne Pehlič) in potrjen Mathe Millik; b177 boter Margareth-e (h. 15) Ive Kralj (ne Jure Kralj); mati Maria-e (h. 24) potrjena Anna Štrans.
