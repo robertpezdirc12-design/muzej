@@ -645,10 +645,10 @@ Slika b001 je platnica, b002 naslovni list (»Podzemelj R 1848–1870«). Nova k
 | b019 | 1. 4. 1850 | Georg | Griblje 2 | Johann Klebec | Anna Pedirz | Anton Jakoščič, Katharina [~] |
 | b019 | 20. 4. 1850 | N. Milch (mrtvorojen) | Griblje 22 | [~] Milch | [~] | — (mrtvorojen) |
 | b019 | 23. 4. 1850 | Georg | Griblje 16 | Mathias Klobučar | Margaretha Šulbe | Markus Milch, Katharina [~] |
-| b019 | 28. 4. 1850 | Markus | Griblje 30 | **Markus Pedirz** | Anna Šunič | Georg [~], Katharina [~] |
-| b020 | 15. 5. 1850 | Peter | Griblje 20 | Georg Husič | Anna Pedirz | Markus Jakoščič, [~] |
+| b019 | 28. 4. 1850 | Markus | Griblje 30 | **Markus Pedirz** | Anna Šunič | Georg Pedirz, Katharina Husič |
+| b020 | 15. 5. 1850 | Peter | Griblje 20 | Georg Husič | Anna Pedirz | Markus Jakoščič, Anna Mihalič |
 | b020 | 16. 5. 1850 | Jakob | Griblje 20 | Martin Simonič | Agnes [~] | Georg [~], Maria [~] |
-| b020 | 24. 5. 1850 | Johann | Griblje 41 | **Georg Pedirz** | Anna Brinc | Nikolaus [~], Maria [~] |
+| b020 | 24. 5. 1850 | Johann | Griblje 41 | **Georg Pedirz** | Anna Brinc | Nikolaus Strauß, Maria Strauß |
 | b020 | 6. 6. 1850 | Katharina | Griblje 34 | **Georg Pedirz** | Anna Loparz | **Georg Pedirz**, Katharina Novak |
 
 **Opažanja dela 5 (01731):** slike b021 in b022 sta ponovni posnetki istega odprtja (str. 35–36) z vloženima listinama (mrliško potrdilo 1901 in krstni list 1931 za Gradac št. 68), ki del vpisov prekrivata — gribljski vpisi so že zajeti z b020. 8 vpisov; v tej knjigi skupaj 82, v obeh knjigah 434.

@@ -2374,3 +2374,9 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 - b013: boter Barbare (29. 8.) **Jakob Ruban**; botra nezakonskega Petra (1. 9.) **Georg Husič in Anna Stubler**.
 - b014: botra nezakonskega Michaela (11. 9.) **Mathias Švenig in Maria Mihalič**.
 - Brez spremembe: b013 Michael/Mathias, b014 Mathias (Eva »Romop…«) in Barbara.
+
+## Nadaljevanje 412: Pregled botrov 01731 b015–b020 (P854)
+
+- b019: botra Markusa (28. 4.) **Georg Pedirz in Katharina Husič**.
+- b020: botra Petra (15. 5.) Markus Jakoščič in **Anna Mihalič**; botra Johanna (24. 5.) **Nikolaus in Maria Strauß**.
+- Brez spremembe: b015 Agnes, b016 Katharina, b017 Johann/Maria/Georg, b018 Maria (Katharina »Moj…«), b019 Georga, b020 Jakob.
