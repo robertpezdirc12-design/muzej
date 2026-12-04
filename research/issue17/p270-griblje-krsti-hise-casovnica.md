@@ -18,7 +18,7 @@ Skupaj 1586 vpisov; 81 različnih hišnih številk (1–88, ne vse so zasedene);
 | 4. 12. 1805 | Marcus | Joannes Vov... [~] | Margaritha Klepec | 01729 / b065 |
 | 20. 8. 1808 | Michael | Nicolaus Sunich | Maria Jameinich [~] | 01729 / b084 |
 | 28. 11. 1810 | Catharina | Nicolaus Šimec | Maria Horvath | 01729 / b100 |
-| 26. 12. 1810 | Mathias | Matheus ... [~] | Barbara ... [~] | 01729 / b101 |
+| 26. 12. 1810 | Mathias | Matheus ... [~] | Barbara Gerdeschitsch | 01729 / b101 |
 | 9. 5. 1812 | Petrus | Nicolaus Šunič | Maria Horvat | 01729 / b110 |
 | 7. 1. 1814 | Georgius | Matheus Šunič | Dora Gerdešič | 01729 / b122 |
 | 19. 2. 1818 | Maria | Matheus Šunič | Barbara Jenderšič | 01729 / b142 |
@@ -58,7 +58,7 @@ Skupaj 1586 vpisov; 81 različnih hišnih številk (1–88, ne vse so zasedene);
 |---|---|---|---|---|
 | 2. 5. 1807 | Anna | Joannes Klebez | Maria Brinc | 01729 / b074 |
 | 22. 6. 1810 | Joannes | Joannes Millek | Maria Brinc | 01729 / b097 |
-| 5. 10. 1810 | Catharina | Georgius ... [~] | Maria ... [~] | 01729 / b099 |
+| 5. 10. 1810 | Catharina | Georgius Zwitkovitsch | Maria Schona | 01729 / b099 |
 | 30. 5. 1813 | Barbara | Georgius Cvitkovič | Maria Šunič | 01729 / b118 |
 | 17. 2. 1814 | Maria | Joannes Klebec | Maria Brinc | 01729 / b122 |
 | 11. 2. 1829 | Georgius | Jure Cvitkovič | Catharina Rosmann | 01730 / b002 |
@@ -456,7 +456,7 @@ Skupaj 1586 vpisov; 81 različnih hišnih številk (1–88, ne vse so zasedene);
 | 30. 12. 1803 | Johann | Juri Šimec | Katharina Filak | 01729 / b052 |
 | 17. 10. 1804 | Maria | Michael Brinc | Anna Jurajevčič | 01729 / b058 |
 | 8. 2. 1805 | Catharina | Joannes Millek | Ana Malešič | 01729 / b061 |
-| 16. 9. 1811 | Catharina | Josephus ... [~] | Maria ... [~] | 01729 / b106 |
+| 16. 9. 1811 | Catharina | Josephus Shupkitsch | Maria ... [~] | 01729 / b106 |
 | 5. 2. 1813 | Anna | Georgius Šimec | Catharina Filak | 01729 / b115 |
 | 22. 4. 1819 | Margaretha | Nicolaus Kral | Anna Filak | 01729 / b150 |
 | 7. 8. 1844 | Maria | Nicolaus Muz | Catharina Tomz | 01730 / b105 |
@@ -1548,7 +1548,7 @@ Skupaj 1586 vpisov; 81 različnih hišnih številk (1–88, ne vse so zasedene);
 |---|---|---|---|---|
 | 25. 7. 1806 | Georgius | Nicolaus Malešič | Catharina Križan | 01729 / b070 |
 | 15. 10. 1809 | Anna | Nicolaus Malešič | Maria Filak | 01729 / b093 |
-| 28. 12. 1810 | Mathias | Martinus ... [~] | Maria Ott | 01729 / b101 |
+| 28. 12. 1810 | Mathias | Martinus Galathin | Maria Ott | 01729 / b101 |
 | 12. 6. 1816 | Maria | Nicolaus Leparec | Maria Brinc | 01729 / b132 |
 | 29. 2. 1820 | Catharina | Nicolaus Leparec | Maria Brinc | 01729 / b155 |
 | 17. 8. 1823 | Dorothea | Nicolaus Loparz | Maria Brinc | 01729 / b175 |
@@ -1686,7 +1686,7 @@ Skupaj 1586 vpisov; 81 različnih hišnih številk (1–88, ne vse so zasedene);
 | Datum | Otrok | Oče | Mati | Knjiga / slika |
 |---|---|---|---|---|
 | 15. 9. 1809 | Mathias | Petrus Križan | Maria Millek | 01729 / b092 |
-| 7. 11. 1810 | Catharina | Petrus Križan | Maria ... [~] | 01729 / b100 |
+| 7. 11. 1810 | Catharina | Petrus Križan | Maria Adleritsch | 01729 / b100 |
 | 10. 2. 1818 | Marcus | Nicolaus Križan | Catharina Mihelčič | 01729 / b142 |
 | 1. 10. 1819 | Catharina | Nicolaus Križan | Catharina Malešič | 01729 / b152 |
 | 25. 5. 1821 | Joannes Bapt. | Nicolaus Križan | Catharina Malešič | 01729 / b163 |

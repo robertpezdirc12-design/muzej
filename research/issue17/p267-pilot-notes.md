@@ -1991,3 +1991,8 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 
 - Nova branja: b077 mati Mathaeusa (h. 37) Maria Porhey (ne Perley); b087 oče Nicolausa (h. 40) Peter Seselirz potrjen; b089 oče Anna-e (h. 40) Marco Felezh (ne Felesk).
 - Samo ime v viru: b074 mati Joannes-a (h. 35) Anna; b095 mati Anna-e (h. 32) Catharina. Negotova ostajajo očetova imena na b077 (obeh vpisov), b084 mati, b086 oče Mathias-a (h. 14).
+
+## Nadaljevanje 349: Ponovna preverba 01729 b099–b109 (1810–1812) s poravnavo leve in desne strani (P745–P746)
+
+- Poravnava po zaporedju vrstic med levo (datum/hiša) in desno (starši/botri) stranjo iste slike: b099 starša Catharina-e (h. 2) Georgius Zwitkovitsch × Maria Schona (boter Joannes Jurajevčič); b100 mati Catharina-e (h. 62) Maria Adleritsch; b101 mati Mathias-a (h. 1) Barbara Gerdeschitsch (oče ostaja [~]) in oče Mathias-a (h. 54) Martinus Galathin; b106 oče Catharina-e (h. 15) Josephus Shupkitsch.
+- Pri b108/b109 so krstna imena očetov na robu slike odrezana (priimki Križan, Jakovčič, Tillak, Millek berljivi), zato [~] pri imenu ostane.

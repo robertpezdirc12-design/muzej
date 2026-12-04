@@ -6,12 +6,12 @@ Pregled je izpeljan iz registra `p269-griblje-krsti-register.csv` (prepis p268, 
 
 | Knjiga | Vpisov | Vpisov z vsaj enim [~] | [~] pri očetu | [~] pri materi | [~] pri botrih | [~] pri otroku/datumu |
 |---|---:|---:|---:|---:|---:|---:|
-| 01729 | 516 | 106 | 18 | 25 | 85 | 8 |
+| 01729 | 516 | 104 | 15 | 22 | 84 | 8 |
 | 01730 | 352 | 81 | 30 | 42 | 72 | 4 |
 | 01731 | 425 | 206 | 83 | 98 | 168 | 2 |
 | 04104 | 293 | 6 | 2 | 0 | 4 | 0 |
 
-Kontrolni seznam (očetov ali materin priimek negotov/manjka): **256 vpisov**. Pri preverbi ima prednost očetov priimek, ker nosi družinsko pripadnost otroka v poznejših virih.
+Kontrolni seznam (očetov ali materin priimek negotov/manjka): **253 vpisov**. Pri preverbi ima prednost očetov priimek, ker nosi družinsko pripadnost otroka v poznejših virih.
 
 ## Kontrolni seznam
 
@@ -46,11 +46,8 @@ Kontrolni seznam (očetov ali materin priimek negotov/manjka): **256 vpisov**. P
 | 01729 / b086 | 17. 10. 1808 | Mathias | 14 | ... Šimec [~] | Anna Pezdirc | očetov priimek |
 | 01729 / b095 | 23. 2. 1810 | Anna | 32 | Georgius Milach | Catharina | materin priimek |
 | 01729 / b097 | 20. 6. 1810 [~] | Joannes |  | Joannes ... [~] | Anna ... [~] | očetov priimek, materin priimek |
-| 01729 / b099 | 5. 10. 1810 | Catharina | 2 | Georgius ... [~] | Maria ... [~] | očetov priimek, materin priimek |
-| 01729 / b100 | 7. 11. 1810 | Catharina | 62 | Petrus Križan | Maria ... [~] | materin priimek |
-| 01729 / b101 | 26. 12. 1810 | Mathias | 1 | Matheus ... [~] | Barbara ... [~] | očetov priimek, materin priimek |
-| 01729 / b101 | 28. 12. 1810 | Mathias | 54 | Martinus ... [~] | Maria Ott | očetov priimek |
-| 01729 / b106 | 16. 9. 1811 | Catharina | 15 | Josephus ... [~] | Maria ... [~] | očetov priimek, materin priimek |
+| 01729 / b101 | 26. 12. 1810 | Mathias | 1 | Matheus ... [~] | Barbara Gerdeschitsch | očetov priimek |
+| 01729 / b106 | 16. 9. 1811 | Catharina | 15 | Josephus Shupkitsch | Maria ... [~] | materin priimek |
 | 01729 / b108 | 1. 12. 1811 | Joannes | 21 | ... Križan | Anna Križan | očetov priimek |
 | 01729 / b108 | 28. 12. 1811 | Anna | 6 | ... Jakovčič | Dora Dragoš | očetov priimek |
 | 01729 / b108 | 27. 1. 1812 | Marcus | 22 | ... Brinc | Dorothea Jurajevčič | očetov priimek |
