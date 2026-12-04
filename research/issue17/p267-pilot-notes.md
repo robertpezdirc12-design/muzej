@@ -2454,3 +2454,8 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 - b031: botra Johanna (7. 9. 1834) Michael Husič in **Maria Pošek**.
 - b042: botra Margarethe (15. 3. 1836) **Mathias Krišan in Anna Šimic** (v p268 predhodno negotovo »Tomšič« — v viru »Shimiz«).
 - Brez spremembe: b013 oba vpisa (plemiški/negotovi botri), b021 Mathias.
+
+## Nadaljevanje 424: Pregled botrov 01730 b049–b096 (P867)
+
+- b067: bater Katharina (5. 10. 1839) **Anton Lušar** (Dorothea Jakoščič; starša Mathias Mrasing × Katharina Pedirz).
+- Brez spremembe: b049/b070 Johann Tošer (botri v kurentu), b057/b074/b096 von Thianich (plemiški botri), b076 Josepha, b093 Andreas (drugi boter v kurentu).

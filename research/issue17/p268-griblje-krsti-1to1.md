@@ -269,7 +269,7 @@ Na b025 ni gribljskih vpisov.
 | b067 | 13. 9. 1839 | Michael | Griblje 24 | Mathias Brinc | Maria Deklič | Mathias Munic, Anna Krischan |
 | b067 | 14. 9. 1839 | Michael | Griblje 66 | Johann Krischan | Anna Krischan | **Johann Pedirz**, Katharina Klobučar |
 | b067 | 26. 9. 1839 | Katharina | Griblje 40 | **Mathias Pedirz** | Maria Filak | Mathias Krischan, Anna Klobučar |
-| b067 | 5. 10. 1839 | Katharina | Griblje 10 | Mathias Mrasing | **Katharina Pedirz** | Anton [~], Dorothea Jakoščič |
+| b067 | 5. 10. 1839 | Katharina | Griblje 10 | Mathias Mrasing | **Katharina Pedirz** | Anton Lušar, Dorothea Jakoščič |
 | b068 | 19. 10. 1839 | Nicolaus | Griblje 65 | Nicolaus Milch | Margaretha Brodarec | **Marcus Pedirz**, Catharina Malešič |
 | b068 | 28. 10. 1839 | Maria | Griblje 54 | **Georg Pedirz** | Anna Lopary | Peter Vuk, **Maria Pedirz** |
 | b068 | 30. 10. 1839 | Mathias | Griblje 29 | Mathias Milch | Maria Šimic | Georg Pošek, Maria Brinc |
