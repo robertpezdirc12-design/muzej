@@ -101,3 +101,33 @@ Opomba: v tem delu knjige zadnji stolpec ne navaja vzroka smrti, temveč duhovni
 | b109 | 9. 7. 1801 | Ana [~] | 30 | ž | 4 |  |
 
 **Opažanja dela 4 (01734):** 17 gribljskih vpisov. Pri dveh vpisih na b109 je datum zapisan samo z »eodem die«, zato je dan označen `[~]`.
+
+## Knjiga 01734, del 5: slike b110–b112 (julij 1801 – december 1803)
+
+| Slika | Datum | Pokojni/-a | Hiša | Spol | Starost | Vzrok / opomba |
+|---|---|---|---|---|---|---|
+| b110 | 15. 7. 1801 [~] | Georg Brulla [~] | 28 | m | 7 | Mich. Ostronich [~] |
+| b110 | 19. 7. 1801 | Anna Jakofschich [~] | 36 | ž | 3 | »eodem die« |
+| b110 | 19. 7. 1801 | Catharina Brulia [~] | 37 | ž | 1½ | »eodem die« |
+| b110 | 23. 7. 1801 | Mathe Maletsich [~] | 19 | m | 3½ | »ut supra« |
+| b110 | 23. 7. 1801 | Anna Brinz | 14 | ž | 4 | »eodem die« |
+| b110 | 23. 7. 1801 | Johan Brinz | 14 | m | ½ | »eodem die« |
+| b110 | 26. 7. 1801 | Joanes Straus [~] | 5 | m | 5 | Johan Kokall, coop. |
+| b110 | 1. 8. 1801 | Johan Brinz | 14 | m | 70 |  |
+| b110 | 6. 8. 1801 | Barbara Millek | 20 | ž | 2 [~] | Michal Ostronich [~] |
+| b110 | 12. 8. 1801 | Maria Brinz | 14 | ž | 7 | Johan Kokall, coop. |
+| b110 | 23. 8. 1801 | Ana Pezdirc | 27 | ž | 11 | Joanes Kokall, coop. |
+| b110 | 27. 8. 1801 | Cath. Deklarich [~] | 28 | ž | 2½ |  |
+| b110 | 11. 9. 1801 | Joanes Kirishan [~] | 23 | m | 7 |  |
+| b111 | 8. 2. 1802 | Chatarina Pezdirc | 35 | ž | 60 |  |
+| b111 | 12. 11. 1802 [~] | Ana Brintz | 14 | ž | 60 [~] |  |
+| b111 | 12. 12. 1802 | Georgius Lukanitsch | 40 | m | 60 | Michael Ostronitsch |
+| b111 | 24. 12. 1802 | Ana Pozderz [~] |  | ž | 1½ |  |
+| b111 | 20. 1. 1803 | Georgig Krishan | 44 | m | 55 |  |
+| b112 | 5. 3. 1803 | Mathias Lukinirk [~] | 40 | m | 2 |  |
+| b112 | 15. 3. 1803 | Ana Pezdirc | 40 | ž | 60 | M. Starika, parochus |
+| b112 | 30. 8. 1803 | Dorothea Fillak | 9 | ž | 2 |  |
+| b112 | 27. 10./11. 1803 [~] | Mathias Strebz [~] | 2 | m | 5½ | Mich. Ostronich [~] |
+| b112 | 12. 12. 1803 | Mathias Brintz | 14 | m | 25 |  |
+
+**Opažanja dela 5 (01734):** 23 gribljskih vpisov; tri omembe oblike Pezdirc (Ana, 23. 8. 1801, h. 27, 11 let; Chatarina, 8. 2. 1802, h. 35, 60 let; Ana, 15. 3. 1803, h. 40, 60 let) — samo prepis, brez sklepov o istovetnosti. Pri b111 je mesečna oznaka pri Ani Brintz (12.) težko berljiva, pri b112 pri Mathiasu Strebzu mesec ni enoličen.

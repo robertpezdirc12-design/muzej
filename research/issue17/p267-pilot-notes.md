@@ -2579,3 +2579,9 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 - V `p271` dodan del 4: slike b107–b109 (avgust 1800 – julij 1801), 17 gribljskih vpisov; skupaj zdaj 66 vpisov.
 - Ugotovitev o obrazcu: v tem delu zadnji stolpec navaja duhovnika (pogosto Joan Kokall, coop.), ne vzroka smrti; to je zdaj izrecno zapisano v opombi dela 4.
 - Naslednji korak: b110 naprej.
+
+### §443 (P889): Mrliški prepis 01734 b110–b112
+
+- V `p271` dodan del 5: slike b110–b112 (julij 1801 – december 1803), 23 gribljskih vpisov; skupaj zdaj 89 vpisov.
+- Tri omembe Pezdirc: Ana (1801, h. 27), Chatarina (1802, h. 35), Ana (1803, h. 40).
+- Naslednji korak: b113 naprej.
