@@ -648,8 +648,8 @@ Slika b001 je platnica, b002 naslovni list (»Podzemelj R 1848–1870«). Nova k
 | b019 | 28. 4. 1850 | Markus | Griblje 30 | **Markus Pedirz** | Anna [~] | Georg [~], Katharina [~] |
 | b020 | 15. 5. 1850 | Peter | Griblje 20 | Georg Husič | Anna Pedirz | Markus Jakoščič, [~] |
 | b020 | 16. 5. 1850 | Jakob | Griblje 20 | Martin Simonič | Agnes [~] | Georg [~], Maria [~] |
-| b020 | 24. 5. 1850 | Johann | Griblje 41 | **Georg Pedirz** | Anna [~] | Nikolaus [~], Maria [~] |
-| b020 | 6. 6. 1850 | Katharina | Griblje 34 | **Georg Pedirz** | Anna [~] | **Georg Pedirz**, Katharina Novak |
+| b020 | 24. 5. 1850 | Johann | Griblje 41 | **Georg Pedirz** | Anna Brinc | Nikolaus [~], Maria [~] |
+| b020 | 6. 6. 1850 | Katharina | Griblje 34 | **Georg Pedirz** | Anna Loparz | **Georg Pedirz**, Katharina Novak |
 
 **Opažanja dela 5 (01731):** slike b021 in b022 sta ponovni posnetki istega odprtja (str. 35–36) z vloženima listinama (mrliško potrdilo 1901 in krstni list 1931 za Gradac št. 68), ki del vpisov prekrivata — gribljski vpisi so že zajeti z b020. 8 vpisov; v tej knjigi skupaj 82, v obeh knjigah 434.
 

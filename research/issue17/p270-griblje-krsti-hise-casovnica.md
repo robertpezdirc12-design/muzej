@@ -1042,7 +1042,7 @@ Skupaj 1586 vpisov; 81 različnih hišnih številk (1–88, ne vse so zasedene);
 | 18. 7. 1846 | Anna | Michael Husič | Katharina Krischan | 01730 / b124 |
 | 8. 12. 1846 | Anna | Martin Filak | Anna [~] | 01730 / b128 |
 | 17. 2. 1848 | Mathias | Markus Mihelič | Katharina Mihelič | 01731 / b003 |
-| 6. 6. 1850 | Katharina | **Georg Pedirz** | Anna [~] | 01731 / b020 |
+| 6. 6. 1850 | Katharina | **Georg Pedirz** | Anna Loparz | 01731 / b020 |
 | 22. 1. 1855 | Mathias | Michael Husič | Maria [~] | 01731 / b050 |
 | 10. 10. 1855 | Maria | Georg Šimic | **Anna Pedirz** | 01731 / b055 |
 | 20. 9. 1856 | Katharina | Michael Husič | Maria Stubler | 01731 / b061 |
@@ -1236,7 +1236,7 @@ Skupaj 1586 vpisov; 81 različnih hišnih številk (1–88, ne vse so zasedene);
 | 4. 1. 1844 | Maria | Marcus Husič | Maria Stubler | 01730 / b100 |
 | 30. 1. 1844 | Georg | **Georg Pedirz** | Anna Brinc | 01730 / b101 |
 | 15. 2. 1847 | Markus | Martin Husič | Maria [~] | 01730 / b132 |
-| 24. 5. 1850 | Johann | **Georg Pedirz** | Anna [~] | 01731 / b020 |
+| 24. 5. 1850 | Johann | **Georg Pedirz** | Anna Brinc | 01731 / b020 |
 | 6. 2. 1851 | Anna | Markus Husič | Maria Stubler | 01731 / b027 |
 | 28. 10. 1852 | Maria | Johann Strauß | Anna Stubler | 01731 / b037 |
 | 10. 5. 1854 | Katharina | Markus Husič | Maria Stubler | 01731 / b047 |

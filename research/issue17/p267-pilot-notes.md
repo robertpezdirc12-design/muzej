@@ -2180,3 +2180,8 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 ## Nadaljevanje 379: Ponovna preverba 01731 b067 (P803)
 
 - b067: starša Ane (h. 55) **Jakob Simić × Maria Požek** (mati v prvem prepisu napačno Peček; v tej pisavi sta obliki Požek in Peček/Pehek jasno razločljivi, prim. botra Lovro Peček na isti strani).
+
+## Nadaljevanje 380: Ponovna preverba 01731 b020 (P804–P805)
+
+- b020: mati Johanna (h. 41) **Anna Brinc** (»Anna Brinz«); mati Katarine (h. 34) **Anna Loparz** (»Anna Loparz«).
+- Brez spremembe: b020 Jakob (h. 20) — materin priimek (Agnes J…) neenoličen.
