@@ -135,9 +135,9 @@ Izpeljano programsko iz imenskega prepisa `p268-griblje-krsti-1to1.md` (skripta 
 | Brinc | 204 |
 | Pezdirec | 195 |
 | Filak | 183 |
-| Šimec | 171 |
+| Šimec | 172 |
+| Pezdirc | 131 |
 | Dragoš | 131 |
-| Pezdirc | 130 |
 | Jakovčič | 113 |
 | Pesdirz | 108 |
 | Šimic | 107 |
@@ -162,7 +162,7 @@ Izpeljano programsko iz imenskega prepisa `p268-griblje-krsti-1to1.md` (skripta 
 |---|---:|---:|---:|---:|---:|
 | Pedirz | 0 | 128 | 80 | 0 | 208 |
 | Pezdirec | 0 | 0 | 90 | 105 | 195 |
-| Pezdirc | 130 | 0 | 0 | 0 | 130 |
+| Pezdirc | 131 | 0 | 0 | 0 | 131 |
 | Pesdirz | 77 | 31 | 0 | 0 | 108 |
 | Pederz | 47 | 0 | 0 | 0 | 47 |
 | Perdirec | 0 | 0 | 24 | 20 | 44 |
@@ -187,7 +187,7 @@ Izpeljano programsko iz imenskega prepisa `p268-griblje-krsti-1to1.md` (skripta 
 | Pedice | 0 | 0 | 1 | 0 | 1 |
 | Perdic | 0 | 0 | 1 | 0 | 1 |
 | Perdič | 0 | 0 | 0 | 1 | 1 |
-| **Skupaj** | **300** | **194** | **208** | **127** | **829** |
+| **Skupaj** | **301** | **194** | **208** | **127** | **830** |
 
 ## Opombe
 

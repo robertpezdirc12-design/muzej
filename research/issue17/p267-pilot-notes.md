@@ -2518,3 +2518,10 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 - b070: Maria — Maria Jurih. b071: Marcus — Margaritha Urih. b074: Joannes — Maria Rus.
 - b077: Mathaeus — Anna Grisin. b079: Dorothea — Maria Pezderz (Stanislaus ostane `[~]`).
 - Brez enoličnega branja: b065 Barbara, b068 Joannes (prečrtana botra), b070 Michael, b072 oba vpisa, b085 oba vpisa.
+
+## Nadaljevanje 434: Pregled botrov 01729 b090–b100 (P877)
+
+- b092: Mathias — Mathias Dechlitsch (ob Dori Pezdirc).
+- b097: Joannes (h. 35) — Nicolaus Šimec, Dorothea Pezdirc; Joannes (h. 17) — Maria Mileg.
+- b099: Catharina (Brula) — Georgius Lapauz (ob Maria Šimec).
+- Brez enoličnega branja: b090 Catharina, b097 Joannes (h. —, Marcus), b100 Catharina (Matheus).

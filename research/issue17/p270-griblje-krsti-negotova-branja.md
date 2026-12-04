@@ -6,7 +6,7 @@ Pregled je izpeljan iz registra `p269-griblje-krsti-register.csv` (prepis p268, 
 
 | Knjiga | Vpisov | Vpisov z vsaj enim [~] | [~] pri očetu | [~] pri materi | [~] pri botrih | [~] pri otroku/datumu |
 |---|---:|---:|---:|---:|---:|---:|
-| 01729 | 516 | 68 | 9 | 18 | 46 | 8 |
+| 01729 | 516 | 64 | 9 | 18 | 42 | 8 |
 | 01730 | 352 | 69 | 15 | 31 | 57 | 4 |
 | 01731 | 425 | 115 | 21 | 35 | 95 | 1 |
 | 04104 | 293 | 2 | 1 | 0 | 1 | 0 |
