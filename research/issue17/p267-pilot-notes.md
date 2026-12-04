@@ -2487,3 +2487,10 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 - b007: Joannes — Georgius Šimec, Maria Poseg. b008: Joannes — Catharina Shimez; Marcus — Michael Jakovchich.
 - b009: Anna — Dorothea Simec. b010: Anna — Nicolaus Jakovchich, Maria Jurich; Marcus — Georgius Post, Anna Simez.
 - Brez enoličnega branja: b004 Johanna (prečrtan plemiški boter), b009 Martinus, b010 Joannes Evangelista (Marina).
+
+## Nadaljevanje 429: Pregled botrov 01729 b012–b021 (P872)
+
+- b012: Margaretha Olich. b014: Mathias — Michael Boscheg; Peter — Catharina Klobuchar. b015: Mathias Jastovshich.
+- b017: Stane Klepez, Maria Klepez (dto). b018: Joannes Vith, Anna Jakovchich. b019: Maria Posheg.
+- b020: Martinus Prodan. b021: Mathias Vith, Dora Stareshimez; Ivan Pestan, Ana Pestan (dto).
+- Brez enoličnega branja: b013 Margaretha, b014 Joannes (Petrus), b019 Mathias Jaslichich, b020 Maria.

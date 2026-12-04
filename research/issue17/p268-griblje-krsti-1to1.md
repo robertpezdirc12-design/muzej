@@ -2016,7 +2016,7 @@ Opomba: branje stare kurzive je pogosto negotovo [~].
 | b010 | 29. 12. 1797 | Anna | Griblje 9 | Nicolaus Filak | Anna Staresinich | Nicolaus Jakovchich, Maria Jurich |
 | b010 | 13. 1. 1798 | Marcus | Griblje 10 | Mathias Filak | Anna Post... [~] | Georgius Post, Anna Simez |
 | b011 | 12. 2. 1798 | Marcus | Griblje 24 | Joannes Shimez | Maria Poteg | Joanes Pederez, Ana Pederez |
-| b012 | 22. 3. 1798 | Dorothea | Griblje 31 | Joanes Pederz | Maria Simonich | Marcus Rust, Margaretha Olich [~] |
+| b012 | 22. 3. 1798 | Dorothea | Griblje 31 | Joanes Pederz | Maria Simonich | Marcus Rust, Margaretha Olich |
 | b012 | 30. 3. 1798 | Catharina | Griblje 19 | Paulus Maletich [~] | Catharina Križan | Marcus Pederz, Catharina Križan |
 
 **Opažanja dela 3 (01729):** 9 vpisov; v tej knjigi skupaj 25, v vseh knjigah 1095.
@@ -2029,9 +2029,9 @@ Opomba: branje stare kurzive je pogosto negotovo [~].
 |---|---|---|---|---|---|---|
 | b013 | 24. 4. 1798 | Petrus | Griblje 23 | Joannes Krishan | Catharina, roj. Musz | Nicolaus Brincz, Margaretha ... [~] |
 | b014 | 11. 6. 1798 | Petrus | Griblje 30 | Michael Jasovchich | Anna, roj. Horvatchich | Joannes ... [~], Anna Krishan |
-| b014 | 17. 7. 1798 | Mathias | Griblje 18 | Nicolaus Brincz | Dora Klepez | Michael Boch... [~], Catharina Krishan |
-| b014 | 17. 7. 1798 | Peter | Griblje 38 | Jure Pederz | Ana Šimec | Mathias Filak, Catharina ... [~] |
-| b015 | 29. 7. 1798 | Anna | Griblje 5 | Michael Jorgevchich | Barbara, roj. Brincz | Mathias ... [~], Barbara Stareshinich |
+| b014 | 17. 7. 1798 | Mathias | Griblje 18 | Nicolaus Brincz | Dora Klepez | Michael Boscheg, Catharina Krishan |
+| b014 | 17. 7. 1798 | Peter | Griblje 38 | Jure Pederz | Ana Šimec | Mathias Filak, Catharina Klobuchar |
+| b015 | 29. 7. 1798 | Anna | Griblje 5 | Michael Jorgevchich | Barbara, roj. Brincz | Mathias Jastovshich, Barbara Stareshinich |
 | b016 | 28. 8. 1798 | Mathias | Griblje 1 | Ivan Hlebez | Catharina Krijchan | Jure Shimez, Mare Kral |
 
 **Opažanja dela 4 (01729):** 6 vpisov; v tej knjigi skupaj 31, v vseh knjigah 1101.
@@ -2043,15 +2043,15 @@ Opomba: branje stare kurzive je pogosto negotovo [~].
 | Slika | Datum | Otrok | Hiša | Oče | Mati | Botra / boter |
 |---|---|---|---|---|---|---|
 | b017 | 22. 9. 1798 | Catharina | Griblje 28 | Mathe Dehlich | Catharina Maleshich | Mathe Krishan, Maria Russ |
-| b017 | 27. 9. 1798 | Jure | Griblje 3 | Mathe Jaslevich | Ana Pederz | Stane Klepez, Maria ... [~] |
-| b018 | 7. 11. 1798 | Georgius | Griblje 9 | Joannes Filič | Maria, roj. Križan | Joannes Vissich [~], Anna Jakovchich [~] |
-| b019 | 20. 11. 1798 | Georgius | Griblje [~] | Stanez Pederz | Barbara Posheg | Ivan Pewenz [~], Maria Postheg [~] |
+| b017 | 27. 9. 1798 | Jure | Griblje 3 | Mathe Jaslevich | Ana Pederz | Stane Klepez, Maria Klepez |
+| b018 | 7. 11. 1798 | Georgius | Griblje 9 | Joannes Filič | Maria, roj. Križan | Joannes Vith, Anna Jakovchich |
+| b019 | 20. 11. 1798 | Georgius | Griblje [~] | Stanez Pederz | Barbara Posheg | Ivan Pewenz [~], Maria Posheg |
 | b019 | 30. 11. 1798 | Nicolaus | Griblje 16 | Michael Krijchan | Catharina Strube | Nicolaus Fillak, Catharina Pederz |
 | b019 | 4. 12. 1798 | Mathias | Griblje 24 | Nicolaus Shimaz | Maria Klepez | Gregorius Pederz, Ana Krijchan |
 | b019 | 26./27. 12. 1798 | Catharina | Griblje 26/9 [~] | Nicolaus Jurojevchich | Catharina Krijchan | Mathias Jaslichich [~], Dora Kral |
 | b020 | 15. 1. 1799 | Maria | Griblje 42 | Marco Pederz | Dora Chomitsch [~] | Jure Krijchan, Ana Urich |
 | b020 | 29. 1. 1799 | Mathe | Griblje 4 | Mathe Josefchich | Dora Burlovich [~] | Michael Josefchich, Ana Fillak |
-| b020 | 24. 2. 1799 | Anna | Griblje 6 | Joannes Vith | Maria, roj. ... [~] | Martinus Prodan [~], Maria ... [~] |
+| b020 | 24. 2. 1799 | Anna | Griblje 6 | Joannes Vith | Maria, roj. ... [~] | Martinus Prodan, Maria ... [~] |
 
 **Opažanja dela 5 (01729):** 10 vpisov; v tej knjigi skupaj 41, v vseh knjigah 1111.
 
@@ -2061,9 +2061,9 @@ Opomba: branje stare kurzive je pogosto negotovo [~].
 
 | Slika | Datum | Otrok | Hiša | Oče | Mati | Botra / boter |
 |---|---|---|---|---|---|---|
-| b021 | 24. 2. 1799 [~] | Georgius | Griblje 21 | Nicolaus Filak | Catharina, roj. Pederz | Mathias ... [~], Dora Stareshimez [~] |
+| b021 | 24. 2. 1799 [~] | Georgius | Griblje 21 | Nicolaus Filak | Catharina, roj. Pederz | Mathias Vith, Dora Stareshimez |
 | b021 | 10. 3. 1799 | Marcus | Griblje 35 | Jure Strufs | Dora Pederz | Marco Rufs, Mare Pederz |
-| b021 | 22. 3. 1799 | Georgius | Griblje 9 | Ivan Schimez | Mare Bosheg | Ivan Postan [~], Ana ... [~] |
+| b021 | 22. 3. 1799 | Georgius | Griblje 9 | Ivan Schimez | Mare Bosheg | Ivan Pestan, Ana Pestan |
 | b022 | 18. 5. 1799 | Maria | Griblje 11 | Moriz Shimez | Ana Kambitch | Nicloy Jarofchich, Catharina Fillak |
 | b023 | 22. 5. 1799 | Catharina | Griblje 38 | Ivan Besderz | Marinna ... [~] | Ivan ... [~], Dora ... [~] |
 | b023 | 23. 5. 1799 | Maria | Griblje 29 | Mathe Tillak | Ana Josefchich | Nicola Josefchich, Mare Vurh [~] |
