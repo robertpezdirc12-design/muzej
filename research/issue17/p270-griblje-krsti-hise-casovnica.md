@@ -772,7 +772,7 @@ Skupaj 1586 vpisov; 81 različnih hišnih številk (1–88, ne vse so zasedene);
 | 28. 9. 1860 | Peter | Johann Brinc | Barbara Gabrijan | 01731 / b094 |
 | 20. 3. 1862 | Johann | Peter Brinc | Anna Kraus | 01731 / b105 |
 | 16. 12. 1864 | Nicolaus | Peter Brinc | Anna Štraus | 01731 / b126 |
-| 21. 2. 1868 | Anna | Johann Brinc | Anna Kraus [~] | 01731 / b155 |
+| 21. 2. 1868 | Anna | Johann Brinc | Anna Štraus | 01731 / b155 |
 | 6. 3. 1870 | Maria | Peter Brinc | Anna Štrans [~] | 01731 / b177 |
 | 12./13. 2. 1871 | Katharina | Mathias Kambič | Katarina Brinc | 04104 / b005 |
 | 29. 5. 1872 | Barbara | Peter Brinc | Anna Štrans | 04104 / b018 |
@@ -1762,7 +1762,7 @@ Skupaj 1586 vpisov; 81 različnih hišnih številk (1–88, ne vse so zasedene);
 | 20. 2. 1845 | Catharina | Nicolaus Milch | Margaretha Brodarec | 01730 / b109 |
 | 29. 8. 1849 | Barbara | Nikolaus Milch | Margaretha Prodarič | 01731 / b013 |
 | 9. 10. 1859 | Nicolaus | Johann Krizan | Maria Simić | 01731 / b086 |
-| 17. 8. 1868 | Maria | Mathias Milih [~] | Margaretha Klobučar | 01731 / b162 |
+| 17. 8. 1868 | Maria | Mathias Milik | Margaretha Klobučar | 01731 / b162 |
 | 21. 12. 1869 | otrok, krščen v sili (Nothgetauft) | Martin Millik | Marjeta Klobučar | 01731 / b175 |
 | 18. 10. 1871 | otrok, krščen v sili (Nothgetauft) | Mathias Milih | Margareta Klobučar | 04104 / b012 |
 | 28./29. 12. 1874 | Maria | Mathias Milek | Katharina Starašinič | 04104 / b047 |

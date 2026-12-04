@@ -1809,3 +1809,9 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 
 - Preverjene slike 1867–1868 (dela 37–38); popravki v p268 in izpeljanih datotekah. Slika b154 brez gribljskega vpisa (kot že zabeleženo).
 - Popravki: b147 mati Jure-ta (h. 1) potrjena Anna Jakoščič; b148 mati/boter nezakonske Maria-e (h. 70) potrjena Maria Rom in Anton Brodarič; b149 mati Margarita-e (h. 34) Ana Dehlič (ne Pehlič), botra Ana Štraus (ne Kraus); b150 mati Maria-e (h. 6) Maria Harasinić; b151 mati Katarina-e (h. 23) Maria Milek; oče Ana-e (h. 10) potrjen Marko Kure; b152 mati/boter Marka (h. 53) Ana Judič in potrjen Matija Dragoš; b153 starša/botra Andreas-a (h. 21) Bara Verbiščar, Mathias Milek in Mara Kukar; boter Maria-e (h. 70) potrjen Mathias Stubler.
+
+## Nadaljevanje 313: Preverba negotovih branj 01731, slike b155–b162 (P674–P675)
+
+- Preverjene slike 1868 (dela 39–41); popravki v p268 in izpeljanih datotekah. Slike b156/b157 in b158 so ponovni posnetki iste strani (b158 z vstavljenim listkom 1941), b159 brez gribljskega vpisa.
+- Popravki: b155 mati/boter Ana-e (h. 24) Anna Štraus (ne Kraus) in Markus Pošek (ne Mathias); boter Margaritha-e (h. 12) potrjen Johann Jakoščič; b162 botra Marjeta-e (h. 47) potrjena Neža Štrucelj; oče/boter Maria-e (h. 65) Mathias Milik in potrjen Jakob Kukar.
+- Odprto: priimek očeta Ana-e (h. 33) na b160 ostaja negotov in se ohranja z oznako [~].

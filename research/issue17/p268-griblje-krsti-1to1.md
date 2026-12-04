@@ -1178,8 +1178,8 @@ Slika b001 je platnica, b002 naslovni list (»Podzemelj R 1848–1870«). Nova k
 
 | Slika | Datum | Otrok | Hiša | Oče | Mati | Botra / boter |
 |---|---|---|---|---|---|---|
-| b155 | 21. 2. 1868 | Anna | Griblje 24 | Johann Brinc | Anna Kraus [~] | Mathias [~], Maria Štrucelj |
-| b155 | 6./7. 3. 1868 | Margaritha († 27. 11. 1938) | Griblje 12 | Johann Dragos | Anna Dragos | Johann Jakoščič [~], Katarina Jakoščič |
+| b155 | 21. 2. 1868 | Anna | Griblje 24 | Johann Brinc | Anna Štraus | Markus Pošek, Maria Štrucelj |
+| b155 | 6./7. 3. 1868 | Margaritha († 27. 11. 1938) | Griblje 12 | Johann Dragos | Anna Dragos | Johann Jakoščič, Katarina Jakoščič |
 
 **Opažanja dela 39 (01731):** 2 vpisa; v tej knjigi skupaj 374, v obeh knjigah 726. Slika b156 brez gribljskih vpisov; b157 je ponovni posnetek iste strani kot b156 z vstavljenim listkom župnijskega urada (1941).
 
@@ -1198,8 +1198,8 @@ Slika b001 je platnica, b002 naslovni list (»Podzemelj R 1848–1870«). Nova k
 
 | Slika | Datum | Otrok | Hiša | Oče | Mati | Botra / boter |
 |---|---|---|---|---|---|---|
-| b162 | 22. 7. 1868 | Marjeta | Griblje 47 | Peter Klobučar | Mare Jakoščič | Miko Šimić, Neža Štrucelj [~] |
-| b162 | 17. 8. 1868 | Maria | Griblje 65 | Mathias Milih [~] | Margaretha Klobučar | Jakob Kukar [~], Katharina Pezdirec |
+| b162 | 22. 7. 1868 | Marjeta | Griblje 47 | Peter Klobučar | Mare Jakoščič | Miko Šimić, Neža Štrucelj |
+| b162 | 17. 8. 1868 | Maria | Griblje 65 | Mathias Milik | Margaretha Klobučar | Jakob Kukar, Katharina Pezdirec |
 | b162 | 1. 9. 1868 | Katharina | Griblje 72 | Marko Štraus | Katharina Dragoš | Mathias Štrucelj, Mare Dragoš |
 | b163 | 17. 9. 1868 | Anna | Griblje 37 | Michael Husić | Katharina Kambič [~] | Mathe Urlih [~], Maria Pehlič [~] |
 | b163 | 9. 10. 1868 | Anna | Griblje 64 | Mathias Verbiščar [~] | Anna Pezdirec | Mathe Pezdirec, Mara Jakoščič |
