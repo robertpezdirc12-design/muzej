@@ -9,9 +9,9 @@ Pregled je izpeljan iz registra `p269-griblje-krsti-register.csv` (prepis p268, 
 | 01729 | 516 | 115 | 26 | 43 | 86 | 8 |
 | 01730 | 352 | 82 | 33 | 43 | 74 | 4 |
 | 01731 | 425 | 208 | 86 | 100 | 168 | 2 |
-| 04104 | 293 | 51 | 18 | 20 | 25 | 0 |
+| 04104 | 293 | 50 | 18 | 19 | 25 | 0 |
 
-Kontrolni seznam (očetov ali materin priimek negotov/manjka): **313 vpisov**. Pri preverbi ima prednost očetov priimek, ker nosi družinsko pripadnost otroka v poznejših virih.
+Kontrolni seznam (očetov ali materin priimek negotov/manjka): **312 vpisov**. Pri preverbi ima prednost očetov priimek, ker nosi družinsko pripadnost otroka v poznejših virih.
 
 ## Kontrolni seznam
 
@@ -290,7 +290,6 @@ Kontrolni seznam (očetov ali materin priimek negotov/manjka): **313 vpisov**. P
 | 04104 / b048 | 13. 1. 1875 | Mathias | 45 | — (oče ni vpisan) | Anna Štraus | očetov priimek |
 | 04104 / b072 | 25. 8. 1876 | (brez imena, »Nothgetauft« ni vpisan — vpis brez krsta) | 55 | — (oče ni vpisan) | Agnes Marin | očetov priimek |
 | 04104 / b081 | 23. 3. 1877 | Maria | 56 | Daniel [~] | Anna Tomec | očetov priimek |
-| 04104 / b083 | 8. 5. 1877 | Markus | 28 | Georg Požek | Margaretha, roj. Kuthar [~] | materin priimek |
 | 04104 / b096 | 4./5. 4. 1878 | Anton | 19 | Johann Križ [~] | Maria Sotec [~] | očetov priimek, materin priimek |
 | 04104 / b097 | 1. 5. 1878 | Maria | 43 | Johann Ulešič [~] | Maria, roj. Brula [~] | očetov priimek, materin priimek |
 | 04104 / b101 | 28./29. 9. 1878 | Michael | 77 | Johann Duktar [~] | Katharina, roj. Križan | očetov priimek |

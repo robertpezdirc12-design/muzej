@@ -1545,7 +1545,7 @@ Opomba: na b084 ni gribljskih vpisov.
 | b081 | 23. 3. 1877 | Maria | Griblje 56 | Daniel [~] | Anna Tomec | Mathias Urh, Barbara Brodarič |
 | b081 | 29./30. 3. 1877 | Mathias | Griblje 65 | Mathias Milek | Katharina, roj. Starašinić | Peter Pezdirec, Anna Hustar |
 | b082 | 30. 4. 1877 | Johann | Griblje 74 | Mathias Kambič | Catharina Brinc | Anton Brodarič, Maria Milek |
-| b083 | 8. 5. 1877 | Markus | Griblje 28 | Georg Požek | Margaretha, roj. Kuthar [~] | Mathias Milek, Barbara Kure |
+| b083 | 8. 5. 1877 | Markus | Griblje 28 | Georg Požek | Margaretha, roj. Kuhar | Mathias Milek, Barbara Kure |
 
 **Opažanja dela 20 (04104):** 4 vpisi; v tej knjigi skupaj 112, v vseh knjigah 889.
 
@@ -1568,9 +1568,9 @@ Opomba: na b087 ni gribljskih vpisov.
 
 | Slika | Datum | Otrok | Hiša | Oče | Mati | Botra / boter |
 |---|---|---|---|---|---|---|
-| b089 | 22./23. 10. 1877 | Catharina | Griblje 20 | Peter Pezdirec | Catharina Pehlič | Anton Brodarič, Catharina Milek |
+| b089 | 22./23. 10. 1877 | Catharina | Griblje 20 | Peter Pezdirec | Catharina Dehlič | Anton Brodarič, Catharina Milek |
 | b089 | 23./24. 10. 1877 | Nicolaus | Griblje 9 | Johann Jakoščič | Maria, roj. Jakoščič | Nicolaus Željko, Anna Dragoš |
-| b089 | 31. 10./1. 11. 1877 | Johann | Griblje 40 | Johann Pezdirec | Anna, roj. Jakoščič | Mathias Pehlič, Barbara Klobučar |
+| b089 | 31. 10./1. 11. 1877 | Johann | Griblje 40 | Johann Pezdirec | Anna, roj. Jakoščič | Mathias Dehlič, Barbara Klobučar |
 | b090 | 18. 11. 1877 | Katharina | Griblje 49 | Anton Brodarič | Barbara Pezdirec | Peter Pezdirec, Anna Hušič |
 | b090 | 27. 11. 1877 | Maria | Griblje 75 | Michael Lozar | Barbara Starašinič | Anton Brodarič, Barbara Klobučar |
 | b091 | 3. 12. 1877 | Johann | Griblje 3 | Peter Križan | Dorothea, roj. Križan | Georg Šimec, Maria Strucelj |

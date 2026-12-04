@@ -626,7 +626,7 @@ Skupaj 1586 vpisov; 81 različnih hišnih številk (1–88, ne vse so zasedene);
 | 19. 9. 1871 | Joanes | Peter Pezdirec | Katarina Pehlič | 04104 / b011 |
 | 22. 7. 1873 | Georg († 12. 3. 1938) | Peter Pezdirec | Katharina Pehlič | 04104 / b031 |
 | 1./2. 5. 1876 | Mathias | Peter Perdirec | Katarina Dehlič | 04104 / b068 |
-| 22./23. 10. 1877 | Catharina | Peter Pezdirec | Catharina Pehlič | 04104 / b089 |
+| 22./23. 10. 1877 | Catharina | Peter Pezdirec | Catharina Dehlič | 04104 / b089 |
 | 1. 8. 1881 | Anna | Peter Pezdirec | Katharina, roj. Pehlić | 04104 / b141 |
 | 26. 1. 1883 | Barbara | Peter Perdirec | Katharina Pehlić | 04104 / b162 |
 | 3./4. 9. 1884 | Johann | Peter Pezdirec | Katharina, roj. Pehlić | 04104 / b182 |
@@ -886,7 +886,7 @@ Skupaj 1586 vpisov; 81 različnih hišnih številk (1–88, ne vse so zasedene);
 | 19. 8. 1870 | Johann | Jure Peček | Anna Kukar | 01731 / b182 |
 | 25. 9. 1871 | Maria | Georg Peček | Anna Kukar | 04104 / b011 |
 | 26. 1. 1875 | Maria | Georg Požek | Margaretha Kukar | 04104 / b048 |
-| 8. 5. 1877 | Markus | Georg Požek | Margaretha, roj. Kuthar [~] | 04104 / b083 |
+| 8. 5. 1877 | Markus | Georg Požek | Margaretha, roj. Kuhar | 04104 / b083 |
 | 17. 12. 1879 | Anna | Georg Pijek [~] | Margaretha Kuhar | 04104 / b119 |
 | 22./23. 1. 1883 | Katharina | Georg Požek | Margaretha, roj. Pilkovič [~] | 04104 / b161 |
 | 29. 4. 1885 | Margaretha | Georg Požek | Margaretha, roj. Milkovič [~] | 04104 / b189 |
