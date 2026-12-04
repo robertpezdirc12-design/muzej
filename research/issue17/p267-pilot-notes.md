@@ -2686,3 +2686,9 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 - Izpuščen: Mathaeus Pezdirc (Krasinec, 28. 7. 1821).
 - Opažen preskok b159 (sep. 1817) → b160 (jul. 1821); obdobje 1817–1821 je v knjigi očitno vpisano na več mestih — za zaključni QA, brez sklepov.
 - Naslednji korak: b161 naprej.
+
+### §460 (P906): Mrliški prepis 01734 b161–b163
+
+- V `p271` dodan del 22: slike b161–b163 (september 1821 – december 1822), 7 gribljskih vpisov; skupaj zdaj 266 vpisov.
+- Izpuščena: Catharina Pesdirz (Podzemelj, 12. 10. 1821).
+- Naslednji korak: b164 naprej.

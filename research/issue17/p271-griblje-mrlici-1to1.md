@@ -421,3 +421,17 @@ V tem delu knjige so vzroki smrti deloma vpisani nemško (v kurzivi); prepisani 
 | b160 | 11. 8. 1821 | Barbara Strauss | 41 | ž | ⅔ [~] | »fraiß« [~] |
 
 **Opažanja dela 21 (01734):** 9 gribljskih vpisov. Izpuščen (ni Griblje): Mathaeus Pezdirc iz Krasinca (28. 7. 1821, h. 3, 48 tednov [~]) — zabeležen le tu, brez sklepov. Pozor: zaporedje slik po b159 (september 1817) na b160 preskoči na julij 1821; isto obdobje se v knjigi pojavlja tudi drugod (gl. dela 14–17), zato datumi sledijo izključno napisu na posamezni sliki; podvajanje obdobja 1817–1821 je odprto vprašanje za zaključni QA knjige.
+
+## Knjiga 01734, del 22: slike b161–b163 (september 1821 – december 1822)
+
+| Slika | Datum | Pokojni/-a | Hiša | Spol | Starost | Vzrok / opomba |
+|---|---|---|---|---|---|---|
+| b161 | 13. 10. 1821 | Maria Strauss | 42 | ž | 2 | vzrok (nem.) [~] |
+| b161 | 5. 1. 1822 | Dorothea Krishan | 63 | ž | 78 | vzrok (nem.) [~]; spol po imenu |
+| b162 | 12. 2. 1822 | Catharina Brinz | 24 | ž | 26 | vzrok (nem.) [~] |
+| b162 | 10. 3. 1822 [~] | Nicolaus Jakoftschitsch | 8 | m | 6½ | vzrok (nem.) [~] |
+| b163 | 27. 7. 1822 | Marcus Strauss | 41 | m | 8 dni | vzrok (nem.) [~] |
+| b163 | 16. 8. 1822 | Dorothea Krissann | 37 | ž | 5 | vzrok (nem.) [~] |
+| b163 | 18. 8. 1822 | Catharina Krischam | 66 | ž | 1½ | vzrok (nem.) [~] |
+
+**Opažanja dela 22 (01734):** 7 gribljskih vpisov. Izpuščena (ni Griblje): Catharina Pesdirz iz Podzemlja (12. 10. 1821, h. 10, 60) — zabeležena le tu, brez sklepov.
