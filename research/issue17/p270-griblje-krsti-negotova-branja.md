@@ -8,10 +8,10 @@ Pregled je izpeljan iz registra `p269-griblje-krsti-register.csv` (prepis p268, 
 |---|---:|---:|---:|---:|---:|---:|
 | 01729 | 516 | 115 | 26 | 43 | 86 | 8 |
 | 01730 | 352 | 82 | 33 | 43 | 74 | 4 |
-| 01731 | 425 | 275 | 112 | 130 | 207 | 3 |
+| 01731 | 425 | 265 | 107 | 126 | 202 | 3 |
 | 04104 | 293 | 78 | 34 | 28 | 36 | 0 |
 
-Kontrolni seznam (očetov ali materin priimek negotov/manjka): **379 vpisov**. Pri preverbi ima prednost očetov priimek, ker nosi družinsko pripadnost otroka v poznejših virih.
+Kontrolni seznam (očetov ali materin priimek negotov/manjka): **373 vpisov**. Pri preverbi ima prednost očetov priimek, ker nosi družinsko pripadnost otroka v poznejših virih.
 
 ## Kontrolni seznam
 
@@ -278,14 +278,8 @@ Kontrolni seznam (očetov ali materin priimek negotov/manjka): **379 vpisov**. P
 | 01731 / b097 | 14. 3. 1861 | Mathias | 64 | Mathias [~] | **Anna Pezdirec** | očetov priimek |
 | 01731 / b104 | 27. 1. 1862 | Agnes | 8 | Michael Jakoščič | Katarina [~] | materin priimek |
 | 01731 / b105 | 13. 2. 1862 | Maria | 1 | Miko [~] | Anna Žunič | očetov priimek |
-| 01731 / b108 | 12. 7. 1862 | Anna | 44 | Mathias [~] | Agnes Klobučar | očetov priimek |
-| 01731 / b109 | 12. 9. 1862 | Mathias | 37 | Michael [~] | Anna Filak | očetov priimek |
-| 01731 / b109 | 6. 10. 1862 | N. (mrtvorojen) | 64 | Mathias [~] | **Anna Pezdirec** | očetov priimek |
-| 01731 / b110 | 16. 11. 1862 | Martin | 45 | Marko Kraus | Sara [~] | materin priimek |
-| 01731 / b112 | 18. 3. 1863 | Maria | 49 | — | Maria [~] | očetov priimek, materin priimek |
-| 01731 / b114 | 18. 6. 1863 | Anna | 39 | — | Anna [~] | očetov priimek, materin priimek |
-| 01731 / b114 | 29. 6. 1863 | Peter | 1 | Nikola [~] | Anna Žunič | očetov priimek |
-| 01731 / b114 | 29. 7. 1863 | Anna | 19 | Johann [~] | Katarina [~] | očetov priimek, materin priimek |
+| 01731 / b112 | 18. 3. 1863 | Maria | 49 | — | Maria Stipanič | očetov priimek |
+| 01731 / b114 | 18. 6. 1863 | Anna | 39 | — | Anna Černič | očetov priimek |
 | 01731 / b117 | 7. 11. 1863 | Nicolaus | 51 | Peter [~] | Maria Filak | očetov priimek |
 | 01731 / b117 | 18. 11. 1863 | Maria | 41 | Franz [~] | Maria [~] | očetov priimek, materin priimek |
 | 01731 / b117 | 25. 11. 1863 | Maria | 29 | Michael [~] | Maria Stabler | očetov priimek |

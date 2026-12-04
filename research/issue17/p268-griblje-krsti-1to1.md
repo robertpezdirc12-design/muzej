@@ -1005,14 +1005,14 @@ Slika b001 je platnica, b002 naslovni list (»Podzemelj R 1848–1870«). Nova k
 
 | Slika | Datum | Otrok | Hiša | Oče | Mati | Botra / boter |
 |---|---|---|---|---|---|---|
-| b108 | 12. 7. 1862 | Anna | Griblje 44 | Mathias [~] | Agnes Klobučar | Peter Klobučar, Katarina Štraus |
+| b108 | 12. 7. 1862 | Anna | Griblje 44 | Mathias Strucel | Agnes Klobučar | Peter Klobučar, Katarina Štraus |
 | b108 | 31. 7. 1862 | Jacobus | Griblje 7 | Andreas Totter | Margaretha Krucelj | [~] |
 | b108 | 10. 8. 1862 | Georg | Griblje 26 | Johann Brinc | Maria Simić | **Marko Pezdirec**, Maria Stabler |
 | b109 | 9. 9. 1862 | Michael | Griblje 13 | Mathias Jakoščič | **Maria Pezdirec** | **Michael Pezdirec**, Maria Peček |
-| b109 | 12. 9. 1862 | Mathias | Griblje 37 | Michael [~] | Anna Filak | Mathias [~], Maria [~] |
-| b109 | 6. 10. 1862 | N. (mrtvorojen) | Griblje 64 | Mathias [~] | **Anna Pezdirec** | — |
-| b110 | 16. 11. 1862 | Martin | Griblje 45 | Marko Kraus | Sara [~] | Michael [~], **Katharina Pezdirec** |
-| b110 | 24. 12. 1862 | Barbara | Griblje 29 | Mathias Milch | Katarina Simić | Michael [~], Barbara Peček |
+| b109 | 12. 9. 1862 | Mathias | Griblje 37 | Michael Husič | Anna Filak | Mathias Dehlič, Maria Urik |
+| b109 | 6. 10. 1862 | N. (mrtvorojen) | Griblje 64 | Mathias Verbiščar | **Anna Pezdirec** | — |
+| b110 | 16. 11. 1862 | Martin | Griblje 45 | Marko Kraus | Barbara Žarkovič | Michael Husič, **Katharina Pezdirec** |
+| b110 | 24. 12. 1862 | Barbara | Griblje 29 | Mathias Milch | Katarina Simić | Michael Jurjefčič, Barbara Peček |
 
 **Opažanja dela 27 (01731):** 8 vpisov; v tej knjigi skupaj 291, v obeh knjigah 643. Slika b107 brez gribljskega vpisa. Oblika priimka zdaj dosledno »Pezdirec«.
 
@@ -1020,12 +1020,12 @@ Slika b001 je platnica, b002 naslovni list (»Podzemelj R 1848–1870«). Nova k
 
 | Slika | Datum | Otrok | Hiša | Oče | Mati | Botra / boter |
 |---|---|---|---|---|---|---|
-| b112 | 18. 3. 1863 | Maria | Griblje 49 | — | Maria [~] | **Georg Pezdirec**, Maria Peček |
-| b112 | 10. 4. 1863 | Anna | Griblje 71 | Johann Štraus | Anna Stubler | Mathias [~], Maria [~] |
-| b114 | 15. 6. 1863 | Maria | Griblje 47 | Peter Klobučar | Maria Jakoščič | **Johann Pezdirec**, Agnes [~] |
-| b114 | 18. 6. 1863 | Anna | Griblje 39 | — | Anna [~] | **Johann Pezdirec**, Anna [~] |
-| b114 | 29. 6. 1863 | Peter | Griblje 1 | Nikola [~] | Anna Žunič | Peter Jakoščič, Katarina Jakoščič |
-| b114 | 29. 7. 1863 | Anna | Griblje 19 | Johann [~] | Katarina [~] | Nikolaus Muc, Maria Krucel |
+| b112 | 18. 3. 1863 | Maria | Griblje 49 | — | Maria Stipanič | **Georg Pezdirec**, Maria Peček |
+| b112 | 10. 4. 1863 | Anna | Griblje 71 | Johann Štraus | Anna Stubler | Mathias Kugelj, Maria [~] |
+| b114 | 15. 6. 1863 | Maria | Griblje 47 | Peter Klobučar | Maria Jakoščič | **Johann Pezdirec**, Agnes Strucel |
+| b114 | 18. 6. 1863 | Anna | Griblje 39 | — | Anna Černič | **Johann Pezdirec**, Anna Husič |
+| b114 | 29. 6. 1863 | Peter | Griblje 1 | Nikolaus Želko | Anna Žunič | Peter Jakoščič, Katarina Jakoščič |
+| b114 | 29. 7. 1863 | Anna | Griblje 19 | Johann Križe | Katharina Jahlič | Nikolaus Muc, Maria Krucel |
 
 **Opažanja dela 28 (01731):** 6 vpisov; v tej knjigi skupaj 297, v obeh knjigah 649. Sliki b111 in b113 brez gribljskih vpisov.
 

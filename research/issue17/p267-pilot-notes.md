@@ -1779,3 +1779,8 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 
 - Preverjene slike 1861–1862 (dela 25–26); popravki v p268 in izpeljanih datotekah. Slika b099 je duplikat b098 z vloženo sodno razglasitvijo (kot že zabeleženo); b100, b101 in b106 brez gribljskih vpisov.
 - Popravki: b102 mati/botra Maria-e (h. 34) Anna Dehlič in potrjena Anna Kraus; b104 boter Mathias-a (h. 72) in Katharina-e (h. 33) obakrat Mathias Krucel; mati Maria-e (h. 21) Barbara Verbiščar.
+
+## Nadaljevanje 307: Preverba negotovih branj 01731, slike b107–b114 (P662–P663)
+
+- Preverjene slike 1862–1863 (dela 27–28); popravki v p268 in izpeljanih datotekah. Slika b107 ter b111 in b113 brez gribljskih vpisov (kot že zabeleženo).
+- Popravki: b108 oče Anna-e (h. 44) Mathias Strucel; b109 starša/botra Mathias-a (h. 37) Michael Husič, Mathias Dehlič in Maria Urik; oče mrtvorojenega (h. 64) Mathias Verbiščar; b110 mati Martina (h. 45) Barbara Žarkovič (prej Sara), boter Michael Husič; boter Barbara-e (h. 29) Michael Jurjefčič; b112 mati Maria-e (h. 49) Maria Stipanič; boter Anna-e (h. 71) Mathias Kugelj; b114 botra Maria-e (h. 47) Agnes Strucel; mati/botra Anna-e (h. 39) Anna Černič in Anna Husič; oče Petra (h. 1) Nikolaus Želko; starša Anna-e (h. 19) Johann Križe in Katharina Jahlič.
