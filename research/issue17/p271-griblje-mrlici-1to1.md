@@ -1713,3 +1713,20 @@ Nov tiskan obrazec »Sterb-Buch«: datum smrti/pokopa, kraj, hišna št., ime in
 | b046 | 16. 1. 1865 | Maria Križan [~] | 3 | ž | 81 | Marasmus senilis |
 
 **Opažanja dela 15 (04106):** 5 gribljskih vpisov. Oblika »Pezdirc«: Anna (dec. 1864, h. 14). Neštet sorodni vpis: Michael Pezdirc (26. 12. 1864, h. 3, 63 let, Lungenentzündung) s krajem »Podzemelj« — le tu, brez sklepa.
+
+## Knjiga 04106, del 16: slike b047–b049 (januar 1865 – maj 1865)
+
+| Slika | Datum smrti | Pokojni/-a | Hiša | Spol | Starost | Vzrok / opomba |
+|---|---|---|---|---|---|---|
+| b047 | 29. 1. 1865 | Katarina [priimek ~] | 68 | ž | 51 | Abzehrung |
+| b047 | 2. 2. 1865 | Anna [priimek ~] | 23 | ž | 56 | Asthma |
+| b047 | 10. 2. 1865 | Barbara Pezdirc [~] | 50 | ž | 1 | [~]; branje priimka »Pezdirc« negotovo [~] |
+| b047 | 15. 2. 1865 | Anna [priimek ~] | 37 | ž | 27 | Wassersucht |
+| b047 | 10. 3. 1865 | Maria [priimek ~] | 15 | ž | 43 | Lungensucht [~] |
+| b047 | 11. 3. 1865 | Anna [priimek ~] | 37 | ž | 2 mes. | [~] |
+| b047 | 19. 3. 1865 | Jernej [priimek ~] | 28 | m | 25 | Lungensucht |
+| b048 | 6. 4. 1865 | Nikolaus [priimek ~] | 70 | m | 46 | Typhus |
+| b048 | 24. 4. 1865 | Barbara [priimek ~] | 2 | ž | 3 dni | Schwäche |
+| b049 | 25. 5. 1865 | Mathias [priimek ~] | 67 | m | 26 | Abzehrung |
+
+**Opažanja dela 16 (04106):** 10 gribljskih vpisov. Nešteta sorodna vpisa zunaj Griblje (le tu, brez sklepa): Katarina Pezdirc (28. 4. 1865, kraj Krasinec, h. 28, 7 let) in Mathias Pezdirc (31. 7. 1865, kraj Podzemelj, h. 10, 44 let).

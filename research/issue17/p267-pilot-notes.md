@@ -3099,3 +3099,9 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 - V `p271` dodan del 15 knjige 04106: slike b044–b046 (september 1864 – januar 1865), 5 gribljskih vpisov; skupaj zdaj 1041 vpisov.
 - »Pezdirc«: Anna (h. 14, dec. 1864); neštet Michael Pezdirc (Podzemelj, dec. 1864).
 - Naslednji korak: 04106 b047 naprej.
+
+### §531 (P977): Mrliški prepis 04106 b047–b049
+
+- V `p271` dodan del 16 knjige 04106: slike b047–b049 (januar – maj 1865), 10 gribljskih vpisov; skupaj zdaj 1051 vpisov.
+- Nešteta Pezdirc: Krasinec (apr. 1865) in Podzemelj (jul. 1865) — le opombi.
+- Naslednji korak: 04106 b050 naprej.
