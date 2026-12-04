@@ -364,7 +364,7 @@ Skupaj 1586 vpisov; 81 različnih hišnih številk (1–88, ne vse so zasedene);
 | 27./28. 2. 1882 | Agnes | Mathias Žunič | Katharina, roj. Dragoš | 04104 / b150 |
 | 30. 11. 1882 | Josef | Mathias Strucelj | Agnes, roj. Klobučar | 04104 / b159 |
 | 17. 12. 1883 | Nikolaus | Mathias Žunič | Katharina, roj. Dragoš | 04104 / b172 |
-| 2. 3. 1885 | Mathias | Mathias Hušič | Agnes, roj. Jaklevič [~] | 04104 / b188 |
+| 2. 3. 1885 | Mathias | Mathias Hušič | Agnes, roj. Jakobčič | 04104 / b188 |
 
 ## Griblje 12 — 20 krstov
 
@@ -657,7 +657,7 @@ Skupaj 1586 vpisov; 81 različnih hišnih številk (1–88, ne vse so zasedene);
 | 10. 8. 1864 | Mathias | Johann Peček | Barbara Verbiščar | 01731 / b123 |
 | 10. 8. 1864 | Barbara | Johann Peček | Barbara Verbiščar | 01731 / b123 |
 | 24. 11. 1867 | Andreas | Janez Peček | Bara Verbiščar | 01731 / b153 |
-| 1. 1. 1885 | Mathias | Johann Požek | Maria, roj. Prime [~] | 04104 / b186 |
+| 1. 1. 1885 | Mathias | Johann Požek | Maria, roj. Brinc | 04104 / b186 |
 
 ## Griblje 22 — 27 krstov
 
@@ -889,7 +889,7 @@ Skupaj 1586 vpisov; 81 različnih hišnih številk (1–88, ne vse so zasedene);
 | 8. 5. 1877 | Markus | Georg Požek | Margaretha, roj. Kuhar | 04104 / b083 |
 | 17. 12. 1879 | Anna | Georg Pijek | Margaretha Kuhar | 04104 / b119 |
 | 22./23. 1. 1883 | Katharina | Georg Požek | Margaretha, roj. Pilkovič | 04104 / b161 |
-| 29. 4. 1885 | Margaretha | Georg Požek | Margaretha, roj. Milkovič [~] | 04104 / b189 |
+| 29. 4. 1885 | Margaretha | Georg Požek | Margaretha, roj. Milkovič | 04104 / b189 |
 
 ## Griblje 29 — 32 krstov
 

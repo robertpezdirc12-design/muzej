@@ -1946,3 +1946,8 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 
 - Preverjene slike 1884 (dela 44–45); na b185 se leto 1885 začne; popravki v p268 in izpeljanih datotekah.
 - Popravki: b180 mati Ana-e (h. 36) potrjena Anna, roj. Milavec, botra Barbara Margaretha (h. 68) Maria Jakobčič (ne Jakoščič); b181 boter Ana-e (h. 13) Mathias Dehlič (ne Pehlić); b182 mati Johanna (h. 20) Katharina, roj. Dehlič (ne Pehlić); b183 botra Georg-a (h. 32) potrjena Georg Segina in Maria Jaklevič (očetov priimek Sušteršič ostaja negotov); b184 boter Mathias-a (h. 49) Mathias Dehlič (ne Pehlić) in oče Johanna (h. 32) Johann Jaklić (ne Jakšič).
+
+## Nadaljevanje 340: Preverba negotovih branj 04104, slike b187–b194 (P728–P729)
+
+- Preverjene slike 1885 (dela 46–47; pregled sega do b194); na b191 ni gribljskih vpisov; popravki v p268 in izpeljanih datotekah.
+- Popravki: b186 mati Mathias-a (h. 21) Maria, roj. Brinc (ne Prime); b188 mati Mathias-a (h. 11) Agnes, roj. Jakobčič (ne Jaklevič) in boter Janez Jakoščič (ne Brodarič); b189 mati Margaretha-e (h. 28) potrjena Margaretha, roj. Milkovič; b190 boter Johanna (h. 55) Mathias Dehlič (ne Pehlić).

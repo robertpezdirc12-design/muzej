@@ -1915,11 +1915,11 @@ Opomba: na b186 se leto 1884 zaključi (št. 112) in začne 1885.
 | b185 | 8./9. 12. 1884 | Johann | Griblje 62 | Anton Kure | Barbara, roj. Križan | Mathias Milek, Margaretha Brodarič |
 | b185 | 18. 12. 1884 | Agnes | Griblje 5 | Johann Jakoščič | Maria, roj. Urh | Marko Klobučar, Margaretha Dragoš |
 | b186 | 30. 12. 1884 | Mathias | Griblje 43 | Johann Lasič | Maria, roj. Brula | Peter Klobučar, Katharina Straus |
-| b186 | 1. 1. 1885 | Mathias | Griblje 21 | Johann Požek | Maria, roj. Prime [~] | Anton Brodarič, Katharina Kuhar |
+| b186 | 1. 1. 1885 | Mathias | Griblje 21 | Johann Požek | Maria, roj. Brinc | Anton Brodarič, Katharina Kuhar |
 | b187 | 29. 1. 1885 | Martin (dvojček) | Griblje 31 | Martin Papič | Maria, roj. Totar | Jakob Totar, Katharina Požek |
 | b187 | 29. 1. 1885 | Anna (dvojčica) | Griblje 31 | Martin Papič | Maria, roj. Totar | Jakob Totar, Katharina Požek |
 | b188 | 28. 2. 1885 | Marija | Griblje 61 | Nikolaus Požek | Barbara, roj. Filak | Peter Pezdirec, Ana Pezdirec |
-| b188 | 2. 3. 1885 | Mathias | Griblje 11 | Mathias Hušič | Agnes, roj. Jaklevič [~] | Janez Brodarič [~], Anna Pezdirec |
+| b188 | 2. 3. 1885 | Mathias | Griblje 11 | Mathias Hušič | Agnes, roj. Jakobčič | Janez Jakoščič, Anna Pezdirec |
 | b188 | 14. 3. 1885 | Johan | Griblje 63 | Nikolaus Križan | Katharina, roj. Pezdirec | Markus Pezdirec, Barbara Brodarič |
 
 **Opažanja dela 46 (04104):** 9 vpisov (med njimi dvojčka h.31); v tej knjigi skupaj 275, v vseh knjigah 1052.
@@ -1931,10 +1931,10 @@ Opomba: na b191 ni gribljskih vpisov.
 | Slika | Datum | Otrok | Hiša | Oče | Mati | Botra / boter |
 |---|---|---|---|---|---|---|
 | b189 | 17. 4. 1885 | Maria | Griblje 47 | Peter Klobučar | Maria, roj. Filak | Johann Vlašič, Katharina Straus |
-| b189 | 29. 4. 1885 | Margaretha | Griblje 28 | Georg Požek | Margaretha, roj. Milkovič [~] | Peter Milek, Katharina Milek |
+| b189 | 29. 4. 1885 | Margaretha | Griblje 28 | Georg Požek | Margaretha, roj. Milkovič | Peter Milek, Katharina Milek |
 | b190 | 2. 5. 1885 | Georg | Griblje 42 | Georg Pezdirec | Dorothea, roj. Križan | Mathias Urh, Barbara Lozar |
 | b190 | 6. 5. 1885 | Mathias | Griblje 1 | Miko Željko | Katharina, roj. Kure | Georg Željko, Katharina Željko |
-| b190 | 12. 5. 1885 | Johann | Griblje 55 | — (oče ni vpisan) | Anna Šimec | Mathias Pehlić, Margaretha Šimec |
+| b190 | 12. 5. 1885 | Johann | Griblje 55 | — (oče ni vpisan) | Anna Šimec | Mathias Dehlič, Margaretha Šimec |
 | b192 | 20. 6. 1885 | Katharina | Griblje 53 | Johann Pezdirec | Anna, roj. Terdič | Anton Brodarič, Barbara Požek |
 | b192 | 24. 6. 1885 | Mathias | Griblje 35 | Mathias Križan | Anna, roj. Požek | Mathias Urh, Maria Željko |
 
