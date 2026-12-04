@@ -1123,10 +1123,10 @@ Slika b001 je platnica, b002 naslovni list (»Podzemelj R 1848–1870«). Nova k
 
 | Slika | Datum | Otrok | Hiša | Oče | Mati | Botra / boter |
 |---|---|---|---|---|---|---|
-| b139 | 4. 5. 1866 | Marko | Griblje 51 | Peter [~] | Maria Filak | Mathias Krucel, Anna Krizan |
+| b139 | 4. 5. 1866 | Marko | Griblje 51 | Peter Urh | Maria Filak | Mathias Strucel, Anna Krizan |
 | b139 | 15. 6. 1866 | Joanes | Griblje 18 | Nikolaus Muc | Margareta Jaklić | Johann Kralj, Mara Peček |
-| b141 | 26. 7. 1866 | Ana | Griblje 69 | Janez [~] | Barbara [~] | Janez Brinc, **Ana Pezdirec** |
-| b141 | 12. 8. 1866 | Georg | Griblje 28 | Georg Peček | Ana [~] | Nikolaus Milch, Katarina Novak |
+| b141 | 26. 7. 1866 | Ana | Griblje 69 | Janez Hušić | Barbara Prijanovič | Janez Brinc, **Ana Pezdirec** |
+| b141 | 12. 8. 1866 | Georg | Griblje 28 | Georg Peček | Ana Kuthar | Nikolaus Milch, Katarina Novak |
 
 **Opažanja dela 35 (01731):** 4 vpisi; v tej knjigi skupaj 349, v obeh knjigah 701. Sliki b140 in b142 brez gribljskih vpisov.
 
@@ -1134,12 +1134,12 @@ Slika b001 je platnica, b002 naslovni list (»Podzemelj R 1848–1870«). Nova k
 
 | Slika | Datum | Otrok | Hiša | Oče | Mati | Botra / boter |
 |---|---|---|---|---|---|---|
-| b143 | 12. 10. 1866 | Margareta | Griblje 42 | Jure Pezdirec | Katarina Starašinčič [~] | Ivan Pezdirec, Margareta Pezdirec |
-| b143 | 23. 10. 1866 | Peter | Griblje 20 | Peter Perdirec | Katarina Pehlič [~] | Matija Meleh [~], Margareta Klobučar |
+| b143 | 12. 10. 1866 | Margareta | Griblje 42 | Jure Pezdirec | Katarina Starasinić | Ivan Pezdirec, Margareta Pezdirec |
+| b143 | 23. 10. 1866 | Peter | Griblje 20 | Peter Perdirec | Katarina Dehlič | Matija Milek, Margareta Klobučar |
 | b144 | 1. 11. 1866 | mrtvorojeni otrok (Todtgeboren) | Griblje 58 | Markus Peček [~] | Anna Brinc | — (brez krsta) |
 | b144 | 25. 11. 1866 | otrok, krščen v sili (Nothgetauft) | Griblje 53 | Janez Pezdirec | Anna Perdirec | — |
-| b144 | 28. 11. 1866 | Bara († 27. 5. 1919 [~]) | Griblje 72 | Markus Štraus [~] | Katarina Dragos [~] | Jure Dragos, Agnes Štrucelj [~] |
-| b144 | 15. 12. 1866 | Barbara | Griblje 37 | Miha Husič [~] | Katarina Štambur [~] | Matija [~], Maria Urh |
+| b144 | 28. 11. 1866 | Bara († 27. 5. 1919) | Griblje 72 | Markus Štraus | Katarina Dragos | Jure Dragos, Agnes Štrucelj |
+| b144 | 15. 12. 1866 | Barbara | Griblje 37 | Miha Husič | Katarina Kambič | Matija Dehlič, Maria Urh |
 | b145 | 14. 1. 1867 | Maria | Griblje 40 | Janez Perdirec | Ana Jakoščič | Janez Klobučar, Maria Šimić |
 | b145 | 20. 1. 1867 | Agnes | Griblje 13 | Mathias Jakoščič | Maria Pezdirec | Mih. Pezdirec, Mara Jakoščič |
 

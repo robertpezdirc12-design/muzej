@@ -621,7 +621,7 @@ Skupaj 1586 vpisov; 81 različnih hišnih številk (1–88, ne vse so zasedene);
 | 16. 3. 1852 | Anna | **Markus Pedirz** | Anna Krischan | 01731 / b034 |
 | 24. 6. 1853 | Anna | Martin [~] | Maria [~] | 01731 / b041 |
 | 11. 10. 1857 | Nicolaus | Mathias Stubler | **Anna Pedice** | 01731 / b069 |
-| 23. 10. 1866 | Peter | Peter Perdirec | Katarina Pehlič [~] | 01731 / b143 |
+| 23. 10. 1866 | Peter | Peter Perdirec | Katarina Dehlič | 01731 / b143 |
 | 16. 9. 1869 | Maria | Peter Pezdirec | Katarina Pehlič | 01731 / b173 |
 | 19. 9. 1871 | Joanes | Peter Pezdirec | Katarina Pehlič | 04104 / b011 |
 | 22. 7. 1873 | Georg († 12. 3. 1938) | Peter Pezdirec | Katharina Pehlič | 04104 / b031 |
@@ -881,7 +881,7 @@ Skupaj 1586 vpisov; 81 različnih hišnih številk (1–88, ne vse so zasedene);
 | 1. 8. 1852 | Anna | Georg Pošek | Maria Strucelj | 01731 / b035 |
 | 3. 3. 1854 | Markus | Georg Pošek | Maria Strucelj | 01731 / b045 |
 | 3. 11. 1857 | Andreas | — | Maria [~] | 01731 / b070 |
-| 12. 8. 1866 | Georg | Georg Peček | Ana [~] | 01731 / b141 |
+| 12. 8. 1866 | Georg | Georg Peček | Ana Kuthar | 01731 / b141 |
 | 19. 5. 1869 | Anna | Jure Peček | Anna Kukar [~] | 01731 / b171 |
 | 19. 8. 1870 | Johann | Jure Peček | Anna Kukar | 01731 / b182 |
 | 25. 9. 1871 | Maria | Georg Peček | Anna Kukar | 04104 / b011 |
@@ -1142,7 +1142,7 @@ Skupaj 1586 vpisov; 81 različnih hišnih številk (1–88, ne vse so zasedene);
 | 3. 8. 1860 | Nicolaus | Michael Husič | Maria Stubler | 01731 / b092 |
 | 12. 9. 1862 | Mathias | Michael Husič | Anna Filak | 01731 / b109 |
 | 13. 1. 1865 | Anna | Michael Husič | Anna Filak | 01731 / b127 |
-| 15. 12. 1866 | Barbara | Miha Husič [~] | Katarina Štambur [~] | 01731 / b144 |
+| 15. 12. 1866 | Barbara | Miha Husič | Katarina Kambič | 01731 / b144 |
 | 17. 9. 1868 | Anna | Michael Husić | Katharina Kambič [~] | 01731 / b163 |
 | 3. 9. 1870 | Katharina | Mihael Husić | Katharina Kambič | 01731 / b182 |
 | 3./4. 4. 1873 | Maria | Michael Husić | Katharina Kambič | 04104 / b028 |
@@ -1268,7 +1268,7 @@ Skupaj 1586 vpisov; 81 različnih hišnih številk (1–88, ne vse so zasedene);
 | 23. 5. 1858 | Joannes | **Georg Perdirec** | Katharina Starasinić | 01731 / b075 |
 | 18. 4. 1861 | Marcus | **Georg Pezdirec** | Katharina Starasinić | 01731 / b098 |
 | 18. 4. 1861 | Michael | **Georg Pezdirec** | Katharina Starasinić | 01731 / b098 |
-| 12. 10. 1866 | Margareta | Jure Pezdirec | Katarina Starašinčič [~] | 01731 / b143 |
+| 12. 10. 1866 | Margareta | Jure Pezdirec | Katarina Starasinić | 01731 / b143 |
 | 9. 7. 1880 | Anna | Georg Pezdirec | Dorothea Križan | 04104 / b128 |
 | 29. 11. 1881 | Maria | Georg Pezdirec | Dorothea, roj. Križan | 04104 / b146 |
 | 2. 5. 1885 | Georg | Georg Pezdirec | Dorothea, roj. Križan | 04104 / b190 |
@@ -1495,7 +1495,7 @@ Skupaj 1586 vpisov; 81 različnih hišnih številk (1–88, ne vse so zasedene);
 | 25. 1. 1849 | Gregor | Anton Tonc | Maria Filak | 01731 / b008 |
 | 19. 8. 1860 | Catharina | Peter Urik | Maria Filak | 01731 / b093 |
 | 7. 11. 1863 | Nicolaus | Peter Urik | Maria Filak | 01731 / b117 |
-| 4. 5. 1866 | Marko | Peter [~] | Maria Filak | 01731 / b139 |
+| 4. 5. 1866 | Marko | Peter Urh | Maria Filak | 01731 / b139 |
 | 8. 5. 1869 | Georgius | Peter Urh | Maria Filak [~] | 01731 / b171 |
 | 8./9. 1. 1879 | Mathias | Mathias Urh | Maria Brodarič | 04104 / b106 |
 | 10. 9. 1881 | Maria | Mathias Urh | Maria Brodarič | 04104 / b143 |
@@ -1850,7 +1850,7 @@ Skupaj 1586 vpisov; 81 različnih hišnih številk (1–88, ne vse so zasedene);
 |---|---|---|---|---|
 | 8. 11. 1849 | Agnes | [~] | Maria [~] | 01731 / b015 |
 | 16. 6. 1853 | Barbara | Johann Krischan | Maria Šimic | 01731 / b040 |
-| 26. 7. 1866 | Ana | Janez [~] | Barbara [~] | 01731 / b141 |
+| 26. 7. 1866 | Ana | Janez Hušić | Barbara Prijanovič | 01731 / b141 |
 | 4. 6. 1868 | Peter | Janez Husić | Bara Prijanović | 01731 / b160 |
 | 8./9. 5. 1871 | Mathias | Johann Husić | Bara Prijanović | 04104 / b008 |
 | 9./10. 11. 1872 | Barbara | Johann [~] | Katharina Adlesič [~] | 04104 / b023 |
@@ -1903,7 +1903,7 @@ Skupaj 1586 vpisov; 81 različnih hišnih številk (1–88, ne vse so zasedene);
 | 1. 1. 1862 | Mathias | Marko Kraus | Katharina Dragos | 01731 / b104 |
 | 11. 10. 1863 | Markus | Markus Kraus | Katarina Dragos | 01731 / b116 |
 | 12. 9. 1865 | Michael | Markus Kraus | Katarina Dragos | 01731 / b132 |
-| 28. 11. 1866 | Bara († 27. 5. 1919 [~]) | Markus Štraus [~] | Katarina Dragos [~] | 01731 / b144 |
+| 28. 11. 1866 | Bara († 27. 5. 1919) | Markus Štraus | Katarina Dragos | 01731 / b144 |
 | 1. 9. 1868 | Katharina | Marko Štraus | Katharina Dragoš | 01731 / b162 |
 | 23. 7. 1870 | mrtvorojeni otrok | Marko Štraus | Katerina Dragoš | 01731 / b181 |
 | 20. 10. 1871 | Nicolaus | Marcus Štraus | Katharina Dragoš | 04104 / b012 |

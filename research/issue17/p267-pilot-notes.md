@@ -1799,3 +1799,8 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 
 - Preverjene slike 1865–1866 (dela 33–34); popravki v p268 in izpeljanih datotekah. Slika b137 brez gribljskega vpisa (kot že zabeleženo).
 - Popravki: b132 oče Nicolaus-a (h. 49) je Anton Brodarič (ne Pezdirec; Pezdirec je dekliški priimek matere Barbara-e); b133 starša/boter Nicolaus-a (h. 19) Joanes Križe in Katarina Jahlič, boter Josef Strucel; b134 oče Nicolaus-a (h. 64) Mathias Verbiščar; mati Stefan-a (h. 5) Maria Harasinić; b135 botra Margarita-e (h. 50) Maria Husič; b138 mati Anna-e (h. 8) Katarina Jurajefčič; oče Maria-e (h. 68) Ivan Urik.
+
+## Nadaljevanje 311: Preverba negotovih branj 01731, slike b139–b146 (P670–P671)
+
+- Preverjene slike 1866–1867 (dela 35–36); popravki v p268 in izpeljanih datotekah. Slika b140, b142 in b146 brez gribljskih vpisov (kot že zabeleženo).
+- Popravki: b139 oče Marka (h. 51) Peter Urh, boter Mathias Strucel; b141 starša Ana-e (h. 69) Janez Hušić in Barbara Prijanovič; mati Georg-a (h. 28) Ana Kuthar; b143 mati Margareta-e (h. 42) potrjena kot Katarina Starasinić; mati/boter Petra (h. 20) Katarina Dehlič in Matija Milek; b144 pri Bara-i (h. 72) potrjeni starša Markus Štraus × Katarina Dragos in botra Jure Dragos × Agnes Štrucelj (opomba o smrti brez negotovosti); starša/boter Barbara-e (h. 37) Miha Husič × Katarina Kambič, boter Matija Dehlič.

@@ -8,10 +8,10 @@ Pregled je izpeljan iz registra `p269-griblje-krsti-register.csv` (prepis p268, 
 |---|---:|---:|---:|---:|---:|---:|
 | 01729 | 516 | 115 | 26 | 43 | 86 | 8 |
 | 01730 | 352 | 82 | 33 | 43 | 74 | 4 |
-| 01731 | 425 | 242 | 96 | 119 | 188 | 3 |
+| 01731 | 425 | 235 | 92 | 113 | 185 | 2 |
 | 04104 | 293 | 78 | 34 | 28 | 36 | 0 |
 
-Kontrolni seznam (očetov ali materin priimek negotov/manjka): **356 vpisov**. Pri preverbi ima prednost očetov priimek, ker nosi družinsko pripadnost otroka v poznejših virih.
+Kontrolni seznam (očetov ali materin priimek negotov/manjka): **349 vpisov**. Pri preverbi ima prednost očetov priimek, ker nosi družinsko pripadnost otroka v poznejših virih.
 
 ## Kontrolni seznam
 
@@ -283,14 +283,7 @@ Kontrolni seznam (očetov ali materin priimek negotov/manjka): **356 vpisov**. P
 | 01731 / b117 | 18. 11. 1863 | Maria | 41 | Franz [~] | Maria [~] | očetov priimek, materin priimek |
 | 01731 / b119 | 24. 2. 1864 | N. (mrtvorojen) | 63 | Johann [~] | Maria Simić | očetov priimek |
 | 01731 / b128 | 26. 3. 1865 | Anna | 53 | **Joanes Pezdirec** | Anna [~] | materin priimek |
-| 01731 / b139 | 4. 5. 1866 | Marko | 51 | Peter [~] | Maria Filak | očetov priimek |
-| 01731 / b141 | 26. 7. 1866 | Ana | 69 | Janez [~] | Barbara [~] | očetov priimek, materin priimek |
-| 01731 / b141 | 12. 8. 1866 | Georg | 28 | Georg Peček | Ana [~] | materin priimek |
-| 01731 / b143 | 12. 10. 1866 | Margareta | 42 | Jure Pezdirec | Katarina Starašinčič [~] | materin priimek |
-| 01731 / b143 | 23. 10. 1866 | Peter | 20 | Peter Perdirec | Katarina Pehlič [~] | materin priimek |
 | 01731 / b144 | 1. 11. 1866 | mrtvorojeni otrok (Todtgeboren) | 58 | Markus Peček [~] | Anna Brinc | očetov priimek |
-| 01731 / b144 | 28. 11. 1866 | Bara († 27. 5. 1919 [~]) | 72 | Markus Štraus [~] | Katarina Dragos [~] | očetov priimek, materin priimek |
-| 01731 / b144 | 15. 12. 1866 | Barbara | 37 | Miha Husič [~] | Katarina Štambur [~] | očetov priimek, materin priimek |
 | 01731 / b147 | 22. 4. 1867 | Jure | 1 | Nicol Želko | Anna Jakoščič [~] | materin priimek |
 | 01731 / b148 | 16./17. 5. 1867 | Maria (nezakonska [~]) | 70 | — | Maria Rom [~] | očetov priimek, materin priimek |
 | 01731 / b150 | 7./8. 8. 1867 | Maria | 6 | Janez Štrucelj | Maria Karašinič [~] | materin priimek |
