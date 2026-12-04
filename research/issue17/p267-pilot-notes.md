@@ -2190,3 +2190,8 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 
 - b019: mati Markusa (h. 30) **Anna Šunič** (kurentno »Anna Schonig«; isti par Markus Pedirz × Anna Šunič na h. 30 tudi 1853).
 - Brez spremembe: b024 Maria (h. 39) — oče Joseph (A…schitsch, prebivalec) tudi na povečavi neenoličen.
+
+## Nadaljevanje 382: Ponovna preverba 01731 b026–b027 (P807)
+
+- b027: mati Jurija (h. 45) **Barbara Rambich** (kurentno »Barbara Rambitsch«; Markus Strauß × Barbara Rambich tudi pri poznejših otrocih).
+- Brez spremembe: b026 (Jakob h. 24 in Maria h. 18) — priimka v kurentu tudi na povečavi neenolična (Jakob R/Starz…, Anna St…itsch).

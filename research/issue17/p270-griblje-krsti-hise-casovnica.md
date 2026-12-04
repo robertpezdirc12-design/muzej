@@ -1339,7 +1339,7 @@ Skupaj 1586 vpisov; 81 različnih hišnih številk (1–88, ne vse so zasedene);
 | 27. 8. 1830 | Dorothea | Georg Strauss | Anna Dragoš | 01730 / b014 |
 | 7. 3. 1834 | Mathias | Georg Strauss | Anna Dragoš | 01730 / b029 |
 | 7. 2. 1847 | Katharina | **Marcus Pedirz** | Katharina [~] | 01730 / b131 |
-| 27. 12. 1850 | Georg | Markus Strauß | Barbara [~] | 01731 / b027 |
+| 27. 12. 1850 | Georg | Markus Strauß | Barbara Rambich | 01731 / b027 |
 | 22. 4. 1855 | Markus | Markus Strauß | Barbara Rambich | 01731 / b052 |
 | 16. 11. 1862 | Martin | Marko Kraus | Barbara Žarkovič | 01731 / b110 |
 | 13. 1. 1875 | Mathias | — (oče ni vpisan) | Anna Štraus | 04104 / b048 |
