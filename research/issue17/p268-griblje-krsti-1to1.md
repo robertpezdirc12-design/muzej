@@ -558,13 +558,13 @@ Slika b001 je platnica, b002 naslovni list (»Podzemelj R 1848–1870«). Nova k
 | b005 | 21. 5. 1848 | Georg | Griblje 32 | **Johann Pedirz** | Maria Lerinc | **Georg Pedirz**, Dorothea Klobučar |
 | b005 | 28. 5. 1848 | Maria | Griblje 21 | Johann Pošek | Barbara Dragoš | Mathias Milch, Eva [~] |
 | b005 | 8. 6. 1848 | Anna | Griblje 46 | Mathias Klobučar | Katharina Jakoščič | Mathias [~], **Anna Pedirz** |
-| b005 | 9. 6. 1848 | Anna | Griblje 52 | **Johann Pedirz** | Anna Pošek | Mathias [~], Maria [~] |
-| b005 | 24. 6. 1848 | Mathias | Griblje 26 | Johann Lirič | Maria Klobučar | Mathias [~], Maria [~] |
+| b005 | 9. 6. 1848 | Anna | Griblje 52 | **Johann Pedirz** | Anna Pošek | Mathias Schwab, Maria Šimic |
+| b005 | 24. 6. 1848 | Mathias | Griblje 26 | Johann Lirič | Maria Klobučar | Mathias Krischan, Maria Pedirz |
 | b006 | 5. 9. 1848 | Katharina | Griblje 12 | Georg [~] | Helena [~] | Anton [~], Anna [~] |
-| b006 | 9. 9. 1848 | Michael | Griblje 23 | Georg Jakoščič | Barbara Jakoščič | Markus Jakoščič, Anna [~] |
-| b006 | 11. 9. 1848 | Michael | Griblje 9 | Anton Jakoščič | Maria Krischan | Georg [~], Katharina [~] |
+| b006 | 9. 9. 1848 | Michael | Griblje 23 | Georg Jakoščič | Barbara Jakoščič | Markus Jakoščič, Anna Mihalič |
+| b006 | 11. 9. 1848 | Michael | Griblje 9 | Anton Jakoščič | Maria Krischan | Georg Švenig, Katharina Dragoš |
 | b006 | 1. 10. 1848 | Michael | Griblje 9 | Jakob Klobučar | [~] Kovač [~] | Joseph Kovač, Regina [~] |
-| b006 | 16. 10. 1848 | Maria | Griblje 58 | Markus [~] | Katharina [~] | Mathias Milch, [~] Klobučar |
+| b006 | 16. 10. 1848 | Maria | Griblje 58 | Markus [~] | Katharina [~] | Mathias Milch, Dorothea Klobučar |
 
 **Opažanja dela 1 (01731):** 25 vpisov; v tej knjigi skupaj 25, v obeh knjigah 377. Pisava 1848 je spet preglednejša od pozne kurzive 1845–1847, a posamezna imena ostajajo negotova [~].
 

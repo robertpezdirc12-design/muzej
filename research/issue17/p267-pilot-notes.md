@@ -2355,3 +2355,9 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 - b003: botra Marie (10. 1.) **Maria Stubler**; boter Mathiasa (9. 2.) **Mathias Mamutič**; botra Katharine (13. 2.) **Barbara Jakoščič**.
 - b004: botra Katharine (9. 3.) **Mathias Mamutič in Maria Gregorič**; botra Georga (3. 4.) **Maria Strauß**; botra dvojčka (9. 4.) **Maria Šulbe**; botra Johanna (9. 5.) **Nikolaus Gregorič in Katharina Mihalič**.
 - Brez spremembe: preostali botri b003–b004 (»Rof…inz«, »Wra…«, »Romop…«, »Airinz«, »Str…«) — neenolično.
+
+## Nadaljevanje 409: Pregled botrov 01731 b005–b006 (P851)
+
+- b005: botra Ane (9. 6.) **Mathias Schwab in Maria Šimic**; botra Mathiasa (24. 6.) **Mathias Krischan in Maria Pedirz**.
+- b006: botra Michaela (9. 9.) **Anna Mihalič**; botra Michaela (11. 9.) **Georg Švenig in Katharina Dragoš**; botra Marie (16. 10.) **Dorothea Klobučar**.
+- Brez spremembe: b005 Maria/Eva in Anna (8. 6.), b006 Katharina (Anton/Anna) in Regina — poravnava vrstic med levo in desno stranjo tu ni dovolj zanesljiva, ne siliti.
