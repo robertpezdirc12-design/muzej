@@ -10,9 +10,9 @@ Izpeljano programsko iz imenskega prepisa `p268-griblje-krsti-1to1.md` (skripta 
 |---|---|---:|---:|---:|
 | 01729 | 1797–1828 | 516 | 11 | 70 |
 | 01730 | 1829–1847 | 352 | 40 | 71 |
-| 01731 | 1848–1870 | 425 | 52 | 75 |
+| 01731 | 1848–1870 | 425 | 48 | 75 |
 | 04104 | 1871–1885 | 293 | 12 | 74 |
-| **Skupaj** | **1797–1885** | **1586** | **115** | — |
+| **Skupaj** | **1797–1885** | **1586** | **111** | — |
 
 ## Najpogostejši priimki očetov (v vseh knjigah, oblike ločeno)
 
@@ -42,7 +42,7 @@ Izpeljano programsko iz imenskega prepisa `p268-griblje-krsti-1to1.md` (skripta 
 | Urh | 15 |
 | Strucelj | 15 |
 | Kure | 15 |
-| Strauß | 14 |
+| Urik | 14 |
 
 ### Knjiga 01729 (1797–1828) — očetje
 
@@ -102,7 +102,7 @@ Izpeljano programsko iz imenskega prepisa `p268-griblje-krsti-1to1.md` (skripta 
 | Šimic | 10 |
 | Filak | 10 |
 | Milch | 9 |
-| Želko | 7 |
+| Urik | 7 |
 
 ### Knjiga 04104 (1871–1885) — očetje
 
@@ -150,7 +150,7 @@ Izpeljano programsko iz imenskega prepisa `p268-griblje-krsti-1to1.md` (skripta 
 | Malešič | 71 |
 | Husič | 71 |
 | Brodarič | 70 |
-| Urik | 67 |
+| Urik | 68 |
 | Strauss | 53 |
 | Peček | 50 |
 

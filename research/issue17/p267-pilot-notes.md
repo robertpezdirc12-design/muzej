@@ -2195,3 +2195,10 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 
 - b027: mati Jurija (h. 45) **Barbara Rambich** (kurentno »Barbara Rambitsch«; Markus Strauß × Barbara Rambich tudi pri poznejših otrocih).
 - Brez spremembe: b026 (Jakob h. 24 in Maria h. 18) — priimka v kurentu tudi na povečavi neenolična (Jakob R/Starz…, Anna St…itsch).
+
+## Nadaljevanje 383: Ponovna preverba 01731 b035–b038 (P808–P809)
+
+- b037: oče Katarine (h. 10) **Markus Ruman**; oče Markusa (h. 68) **Markus Urik** (isti par Markus Urik × Maria Tomašič na h. 68 že 1849).
+- Par na h. 24 potrjen v treh vpisih (b003, b026, b036): **Jakob Starc × Maria Leljak** (kurentni zapisi »Starz/Leljak« so v vseh treh vpisih enaki).
+- b036: mati Maria-e (h. 25) **Maria Jaklič**; b038: mati Miklavža (h. 15) **Maria Jaklič** (v obeh »Jabliz/Jaklitsch«).
+- Brez spremembe: b035 Katharina (h. 9) — materino ime tudi na povečavi ni enolično berljivo.

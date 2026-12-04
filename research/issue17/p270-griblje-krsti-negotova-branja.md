@@ -8,10 +8,10 @@ Pregled je izpeljan iz registra `p269-griblje-krsti-register.csv` (prepis p268, 
 |---|---:|---:|---:|---:|---:|---:|
 | 01729 | 516 | 101 | 12 | 20 | 83 | 8 |
 | 01730 | 352 | 81 | 30 | 42 | 72 | 4 |
-| 01731 | 425 | 160 | 38 | 50 | 139 | 1 |
+| 01731 | 425 | 156 | 33 | 46 | 139 | 1 |
 | 04104 | 293 | 2 | 1 | 0 | 1 | 0 |
 
-Kontrolni seznam (očetov ali materin priimek negotov/manjka): **190 vpisov**. Pri preverbi ima prednost očetov priimek, ker nosi družinsko pripadnost otroka v poznejših virih.
+Kontrolni seznam (očetov ali materin priimek negotov/manjka): **183 vpisov**. Pri preverbi ima prednost očetov priimek, ker nosi družinsko pripadnost otroka v poznejših virih.
 
 ## Kontrolni seznam
 
@@ -114,7 +114,6 @@ Kontrolni seznam (očetov ali materin priimek negotov/manjka): **190 vpisov**. P
 | 01730 / b142 | 25. 12. 1847 | Johann | 33 | Michael [~] | Maria [~] | očetov priimek, materin priimek |
 | 01730 / b142 | 28. 12. 1847 | Maria | 8 | Nicolaus [~] | Maria [~] | očetov priimek, materin priimek |
 | 01731 / b003 | 3. 1. 1848 | Katharina | 18 | Georg Šulbe | Maria [~] | materin priimek |
-| 01731 / b003 | 11. 1. 1848 | Maria | 24 | Jakob Starc [~] | Maria Leljak [~] | očetov priimek, materin priimek |
 | 01731 / b003 | 28. 1. 1848 | Katharina | 24 | Jakob Anders | Anna [~] | materin priimek |
 | 01731 / b003 | 9. 2. 1848 | Mathias | 23 | Peter Novak | Anna [~] | materin priimek |
 | 01731 / b004 | 9. 3. 1848 | Katharina | 2 | Mathias Novak | Katharina [~] | materin priimek |
@@ -148,7 +147,6 @@ Kontrolni seznam (očetov ali materin priimek negotov/manjka): **190 vpisov**. P
 | 01731 / b019 | 20. 4. 1850 | N. Milch (mrtvorojen) | 22 | [~] Milch | [~] | očetov priimek, materin priimek |
 | 01731 / b020 | 16. 5. 1850 | Jakob | 20 | Martin Simonič | Agnes [~] | materin priimek |
 | 01731 / b024 | 24. 8. 1850 | Maria | 39 | Joseph [~] | Maria Krischan | očetov priimek |
-| 01731 / b026 | 22. 11. 1850 | Jakob | 24 | Jakob [~] | Maria Leljak | očetov priimek |
 | 01731 / b026 | 25. 11. 1850 | Maria | 18 | Michael Michalič | Anna [~] | materin priimek |
 | 01731 / b026 | 17. 12. 1850 | Katharina | 20 | Mathias Filak | Katharina [~] | materin priimek |
 | 01731 / b026 | 17. 12. 1850 | Joseph | 12 | Georg Skala | Helena [~] | materin priimek |
@@ -159,11 +157,6 @@ Kontrolni seznam (očetov ali materin priimek negotov/manjka): **190 vpisov**. P
 | 01731 / b030 | 12. 7. 1851 | Anna | 11 | [~] | Maria [~] | očetov priimek, materin priimek |
 | 01731 / b031 | 10. 9. 1851 | Johann | 6 | Johann [~] | Maria Michalič | očetov priimek |
 | 01731 / b035 | 25. 6. 1852 | Katharina | 9 | Jakob Klobučar | [~] | materin priimek |
-| 01731 / b036 | 15. 8. 1852 | Anna | 24 | Jakob [~] | Maria [~] | očetov priimek, materin priimek |
-| 01731 / b036 | 16. 9. 1852 | Maria | 25 | Michael Jurajščič | Maria [~] | materin priimek |
-| 01731 / b037 | 22. 11. 1852 | Katharina | 10 | Markus [~] | Anna Bala | očetov priimek |
-| 01731 / b037 | 5. 1. 1853 | Markus | 68 | Markus [~] | Maria Tomašič | očetov priimek |
-| 01731 / b038 | 7. 1. 1853 | Nikolaus | 15 | Nikolaus Milch | Maria [~] | materin priimek |
 | 01731 / b039 | 11. 3. 1853 | Joseph (nezakonski) | 1 | — (nezakonski) | [~] | očetov priimek, materin priimek |
 | 01731 / b039 | 20. 3. 1853 | Johann (nezakonski) | 6 | — (nezakonski) | Katharina [~] | očetov priimek, materin priimek |
 | 01731 / b041 | 24. 6. 1853 | Anna | 20 | Martin [~] | Maria [~] | očetov priimek, materin priimek |

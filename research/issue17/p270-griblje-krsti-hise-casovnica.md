@@ -325,7 +325,7 @@ Skupaj 1586 vpisov; 81 različnih hišnih številk (1–88, ne vse so zasedene);
 | 19. 5. 1841 | Anna | Mathias Mrasing | Catharina Jakoščič | 01730 / b081 |
 | 6. 2. 1850 | Georg | Georg Jakoščič | Katharina [~] | 01731 / b017 |
 | 2. 6. 1851 | Maria | Georg Jakoščič | Katharina [~] | 01731 / b029 |
-| 22. 11. 1852 | Katharina | Markus [~] | Anna Bala | 01731 / b037 |
+| 22. 11. 1852 | Katharina | Markus Ruman | Anna Bala | 01731 / b037 |
 | 18. 8. 1856 | Maria | Johann Dragoš | Anna Dragoš | 01731 / b060 |
 | 14. 3. 1860 | Maria | Markus Kure | Anna Skala | 01731 / b089 |
 | 16. 11. 1864 | Markus | Markus Kure | Anna Skala | 01731 / b125 |
@@ -461,7 +461,7 @@ Skupaj 1586 vpisov; 81 različnih hišnih številk (1–88, ne vse so zasedene);
 | 22. 4. 1819 | Margaretha | Nicolaus Kral | Anna Filak | 01729 / b150 |
 | 7. 8. 1844 | Maria | Nicolaus Muz | Catharina Tomz | 01730 / b105 |
 | 4. 9. 1849 | Mathias | Georg [~] | Anna Milch | 01731 / b013 |
-| 7. 1. 1853 | Nikolaus | Nikolaus Milch | Maria [~] | 01731 / b038 |
+| 7. 1. 1853 | Nikolaus | Nikolaus Milch | Maria Jaklič | 01731 / b038 |
 | 8. 10. 1868 | otrok, krščen v sili (Nothgetauft) | Miko Muc | Margareta Jaklić | 01731 / b163 |
 | 15. 2. 1870 | Margareth | Nikolaus Muc | Margareta Jaklić | 01731 / b177 |
 | 15. 1. 1873 | Anna | Nicolaus Muc | Margareta Jaklić | 04104 / b026 |
@@ -759,15 +759,15 @@ Skupaj 1586 vpisov; 81 različnih hišnih številk (1–88, ne vse so zasedene);
 | 24. 10. 1843 | Johann | Mathias Brinc | Maria Deklič | 01730 / b099 |
 | 10. 11. 1844 | Maria | Mathias Filak | Anna Strauss | 01730 / b107 |
 | 28. 12. 1846 | Kaspar (nezakonski) [~] | — (nezakonski) | Anna Leljak | 01730 / b130 |
-| 11. 1. 1848 | Maria | Jakob Starc [~] | Maria Leljak [~] | 01731 / b003 |
+| 11. 1. 1848 | Maria | Jakob Starc | Maria Leljak | 01731 / b003 |
 | 28. 1. 1848 | Katharina | Jakob Anders | Anna [~] | 01731 / b003 |
 | 5. 1. 1849 | Dorothea | Mathias Filak | Anna Strauß | 01731 / b008 |
 | 11. 9. 1849 | Michael | — (nezakonski) | Anna Leljak | 01731 / b014 |
 | 20. 1. 1850 | Maria | Mathias Lirič | Katharina [~] | 01731 / b017 |
 | 21. 3. 1850 | Maria | Johann Michalič | Anna Rambich | 01731 / b018 |
-| 22. 11. 1850 | Jakob | Jakob [~] | Maria Leljak | 01731 / b026 |
+| 22. 11. 1850 | Jakob | Jakob Starc | Maria Leljak | 01731 / b026 |
 | 20. 4. 1851 | Georg | Jakob [~] | Anna Štegina | 01731 / b029 |
-| 15. 8. 1852 | Anna | Jakob [~] | Maria [~] | 01731 / b036 |
+| 15. 8. 1852 | Anna | Jakob Starc | Maria Leljak | 01731 / b036 |
 | 23. 9. 1853 | Johann | Johann Michalič | Anna Rambich | 01731 / b042 |
 | 28. 9. 1860 | Peter | Johann Brinc | Barbara Gabrijan | 01731 / b094 |
 | 20. 3. 1862 | Johann | Peter Brinc | Anna Kraus | 01731 / b105 |
@@ -793,7 +793,7 @@ Skupaj 1586 vpisov; 81 različnih hišnih številk (1–88, ne vse so zasedene);
 | 29. 11. 1841 | Nicolaus | Nicolaus Krischan | Katharina Filak | 01730 / b085 |
 | 6. 12. 1842 | Nicolaus | Peter Brinc | Maria Jakoščič | 01730 / b093 |
 | 4. 1. 1845 | Michael | Michael Jurajčič | Maria Jaklevič | 01730 / b108 |
-| 16. 9. 1852 | Maria | Michael Jurajščič | Maria [~] | 01731 / b036 |
+| 16. 9. 1852 | Maria | Michael Jurajščič | Maria Jaklič | 01731 / b036 |
 | 3. 3. 1858 | Catharina | Michael Jurjefčič | Maria Jaklovčič | 01731 / b073 |
 | 14. 10. 1859 | Markus | Markus Strauß | Barbara Žarkovič | 01731 / b086 |
 | 17. 2. 1874 | Anna | Mathias Brinc | Maria Muvrin | 04104 / b038 |
@@ -1833,7 +1833,7 @@ Skupaj 1586 vpisov; 81 različnih hišnih številk (1–88, ne vse so zasedene);
 | 3. 3. 1846 | Anna | Marcus Vuk | Maria Starošinič | 01730 / b121 |
 | 21. 6. 1847 | Anna | Nicolaus Milch | Margaretha [~] | 01730 / b135 |
 | 11. 7. 1849 | Georg | Markus Urik | Maria Tomašič | 01731 / b012 |
-| 5. 1. 1853 | Markus | Markus [~] | Maria Tomašič | 01731 / b037 |
+| 5. 1. 1853 | Markus | Markus Urik | Maria Tomašič | 01731 / b037 |
 | 20. 2. 1864 | Katharina | Johann Urh | Maria Peček | 01731 / b119 |
 | 27. 4. 1866 | Maria | Ivan Urik | Maria Peček | 01731 / b138 |
 | 20. 5. 1869 | Janez | Ivan Urh | Mare Peček | 01731 / b171 |

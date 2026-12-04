@@ -543,7 +543,7 @@ Slika b001 je platnica, b002 naslovni list (»Podzemelj R 1848–1870«). Nova k
 | b003 | 3. 1. 1848 | Katharina | Griblje 18 | Georg Šulbe | Maria [~] | Markus Jakoščič, Maria [~] |
 | b003 | 3. 1. 1848 | Mathias | Griblje 47 | Peter Klobučar | Dorothea Dragoš | Joseph [~], Katharina Pošek |
 | b003 | 10. 1. 1848 | Maria | Griblje 36 | Joseph Šimic | Maria Jakoščič | Johann Krischan, Maria [~] |
-| b003 | 11. 1. 1848 | Maria | Griblje 24 | Jakob Starc [~] | Maria Leljak [~] | Jakob Klobučar, Anna [~] |
+| b003 | 11. 1. 1848 | Maria | Griblje 24 | Jakob Starc | Maria Leljak | Jakob Klobučar, Anna [~] |
 | b003 | 24. 1. 1848 | Maria | Griblje 16 | Mathias Klobučar | Maria Šulbe | Georg [~], Katharina [~] |
 | b003 | 28. 1. 1848 | Katharina | Griblje 24 | Jakob Anders | Anna [~] | Johann Krischan, Margaretha Milch |
 | b003 | 9. 2. 1848 | Mathias | Griblje 23 | Peter Novak | Anna [~] | Mathias [~], Maria [~] |
@@ -668,7 +668,7 @@ Slika b001 je platnica, b002 naslovni list (»Podzemelj R 1848–1870«). Nova k
 | b025 | 16. 10. 1850 | Maria | Griblje 32 | **Johann Pedirz** | Anna Pošek | Mathias [~], Maria [~] |
 | b025 | 26. 10. 1850 | Nikolaus | Griblje 50 | **Johann Pedirz** | Maria Leisig | Anton Klobučar, **Katharina Pedirz** |
 | b025 | 3. 11. 1850 | Markus | Griblje 83 | Martin Michalič | Katharina Michalič | Joseph Plat, Maria Michalič |
-| b026 | 22. 11. 1850 | Jakob | Griblje 24 | Jakob [~] | Maria Leljak | Jakob Klobučar, Anna [~] |
+| b026 | 22. 11. 1850 | Jakob | Griblje 24 | Jakob Starc | Maria Leljak | Jakob Klobučar, Anna [~] |
 | b026 | 25. 11. 1850 | Maria | Griblje 18 | Michael Michalič | Anna [~] | Mathias Novak, Maria [~] |
 | b026 | 29. 11. 1850 | Barbara | Griblje 14 | Johann Tomašič | Margaretha Gregorič | Georg Jakoščič, Katharina [~] |
 | b026 | 6. 12. 1850 | Maria | Griblje 2 | Anton Jakoščič | Katharina Pedirz | Anton [~], Margaretha [~] |
@@ -722,14 +722,14 @@ Slika b001 je platnica, b002 naslovni list (»Podzemelj R 1848–1870«). Nova k
 | b035 | 25. 6. 1852 | Katharina | Griblje 9 | Jakob Klobučar | [~] | Joseph Kovač, Eva [~] |
 | b035 | 29. 7. 1852 | Anna | Griblje 26 | Johann Leisig | Maria Šimic | Anton Weiß, Katharina [~] |
 | b035 | 1. 8. 1852 | Anna | Griblje 28 | Georg Pošek | Maria Strucelj | Nikolaus Milch, Eva Milch |
-| b036 | 15. 8. 1852 | Anna | Griblje 24 | Jakob [~] | Maria [~] | Jakob Klobučar, Anna [~] |
-| b036 | 16. 9. 1852 | Maria | Griblje 25 | Michael Jurajščič | Maria [~] | Mathias Milch, Anna Pošek |
+| b036 | 15. 8. 1852 | Anna | Griblje 24 | Jakob Starc | Maria Leljak | Jakob Klobučar, Anna [~] |
+| b036 | 16. 9. 1852 | Maria | Griblje 25 | Michael Jurajščič | Maria Jaklič | Mathias Milch, Anna Pošek |
 | b036 | 21. 10. 1852 | Johann | Griblje 9 | Johann Krischan | Katharina Tonc | Georg [~], Barbara [~] |
 | b036 | 24. 10. 1852 | Barbara | Griblje 40 | Hieronymus von Thianich | Anna Strauß | Jakob [~], Katharina [~] |
 | b037 | 28. 10. 1852 | Maria | Griblje 41 | Johann Strauß | Anna Stubler | Johann Husič, Maria Husič |
-| b037 | 22. 11. 1852 | Katharina | Griblje 10 | Markus [~] | Anna Bala | Johann Paul, Katharina Šunič |
-| b037 | 5. 1. 1853 | Markus | Griblje 68 | Markus [~] | Maria Tomašič | Johann Pošek, Maria Šimic |
-| b038 | 7. 1. 1853 | Nikolaus | Griblje 15 | Nikolaus Milch | Maria [~] | Johann Paul, Maria Šimic |
+| b037 | 22. 11. 1852 | Katharina | Griblje 10 | Markus Ruman | Anna Bala | Johann Paul, Katharina Šunič |
+| b037 | 5. 1. 1853 | Markus | Griblje 68 | Markus Urik | Maria Tomašič | Johann Pošek, Maria Šimic |
+| b038 | 7. 1. 1853 | Nikolaus | Griblje 15 | Nikolaus Milch | Maria Jaklič | Johann Paul, Maria Šimic |
 | b038 | 25. 1. 1853 | Katharina | Griblje 31 | Anton Weiß | Maria Filak | Mathias Starašinič, Maria [~] |
 | b038 | 5. 2. 1853 | Anna | Griblje 42 | **Georg Pedirz** | Katharina Tomašič | **Markus Pedirz**, **Maria Pedirz** |
 | b038 | 19. 2. 1853 | Mathias | Griblje 30 | **Markus Pedirz** | Anna Šunič | **Georg Pedirz**, Katharina Husič |
