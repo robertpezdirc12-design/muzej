@@ -2844,5 +2844,10 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 ### §486 (P932): Mrliški prepis 01735 b056–b058
 
 - V `p271` dodan del 19 knjige 01735: slike b056–b058 (julij 1839 – februar 1840), 4 gribljski vpisi; skupaj zdaj 508 vpisov.
-- Pesdirz: Marcus (6. 2. 1842 [prav 1840], h. 50, 70).
+- Pesdirz: Marcus (6. 2. 1840, h. 50, 70).
 - Naslednji korak: 01735 b059 naprej.
+
+### §487 (P933): Mrliški prepis 01735 b059–b061
+
+- V `p271` dodan del 20 knjige 01735: slike b059–b061 (marec – julij 1840), 8 gribljskih vpisov; skupaj zdaj 516 vpisov.
+- Naslednji korak: 01735 b062 naprej.

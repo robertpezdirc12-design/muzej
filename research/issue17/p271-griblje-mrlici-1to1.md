@@ -861,3 +861,18 @@ V tem delu knjige so vzroki smrti deloma vpisani nemško (v kurzivi); prepisani 
 | b058 | 6. 2. 1840 | Marcus Pesdirz | 50 | m | 70 | Altersschwäche [~]; v viru »Marcus Pesdirz« |
 
 **Opažanja dela 19 (01735):** 4 gribljski vpisi.
+
+## Knjiga 01735, del 20: slike b059–b061 (marec 1840 – julij 1840)
+
+| Slika | Datum | Pokojni/-a | Hiša | Spol | Starost | Vzrok / opomba |
+|---|---|---|---|---|---|---|
+| b059 | 27. 3. 1840 | Michael Shimiz | 49 | m | 61 | Lungenentzündung [~] |
+| b060 | 15. 4. 1840 | Maria Rush [~] | 44 | ž | 64 | Lungenentzündung [~] |
+| b060 | 20. 4. 1840 | Katharina Kral [~] | 17 | ž | 55 | Wassersucht [~] |
+| b060 | 21. 5. 1840 | Maria Petriz [~] | 20 | ž | 2 mes. | Fraisen [~] |
+| b061 | 1. 7. 1840 | Martin Zhizhek [~] | 64 | m | 28 [~] | Entzündliche Kolik [~] |
+| b061 | 3. 7. 1840 | Katharina Filak | 34 | ž | 39 | Kindbettfieber [~] |
+| b061 | 9. 7. 1840 | Maria Brinz | 24 | ž | 5 | Abzehrung [~] |
+| b061 | 19. 7. 1840 | Anna Dragoshe [~] | 3 | ž | 81 | Altersschwäche [~] |
+
+**Opažanja dela 20 (01735):** 8 gribljskih vpisov.
