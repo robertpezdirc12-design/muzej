@@ -1028,3 +1028,25 @@ V tem delu knjige so vzroki smrti deloma vpisani nemško (v kurzivi); prepisani 
 | b088 | 8. 8. 1845 | Anna [priimek ~] | 5 | ž | 1 | [~] |
 
 **Opažanja dela 29 (01735):** 9 gribljskih vpisov. Rokopis se od b087 močno poslabša (mešana pisava, dvojno številčenje vpisov/dni) — več branj je označenih `[~]` in jih je treba v zaključnem QA ponovno pregledati z izrezi. Na b088 je tudi vpis Matthias Pedvirz (29. 8. 1845, h. 52, 1), a kraj ni zanesljivo »Griblje«, zato ni štet med gribljske (le tu, brez sklepa).
+
+## Knjiga 01735, del 30: slike b089–b091 (oktober 1845 – maj 1846)
+
+| Slika | Datum | Pokojni/-a | Hiša | Spol | Starost | Vzrok / opomba |
+|---|---|---|---|---|---|---|
+| b089 | 18. 10. 1845 [~] | Martin Maloshizh [~] | 28 | m | 66 | Lungenentzündung [~] |
+| b089 | 8. 11. 1845 [~] | Katharina [priimek ~] | 31 | ž | 60 | Gallenfieber [~] |
+| b089 | 21. 12. 1845 [~] | Maria [priimek ~] | 26 | ž | 14 dni | Auszehrung [~] |
+| b089 | 29. 12. 1845 [~] | Jakob [priimek ~] | 51 | m | ½ [~] | Fraisen [~] |
+| b089 | 3. 1. 1846 [~] | Dorothea [priimek ~] | 9 | ž | 28 | Lungenbrand [~] |
+| b090 | 24. 1. 1846 [~] | Eva [priimek ~] | 16 | ž | 43 | Brustkrebs [~] |
+| b090 | 18. 3. 1846 [~] | Maria [priimek ~] | 29 | ž | 3½ | Lungenauszehrung [~] |
+| b090 | 7. 4. 1846 [~] | Maria [priimek ~] | 37 | ž | 24 | Magenfieber [~] |
+| b090 | 13. 4. 1846 [~] | Mihael [priimek ~] | 39 | m | 2½ | Zehrfieber [~] |
+| b090 | 21. 4. 1846 [~] | Maria [priimek ~] | 34 | ž | 4 | Keuchhusten [~] |
+| b091 | 10. 5. 1846 [~] | Nikolaus Pedvirz | 32 | m | ½ | Zehrfieber [~]; v viru »Niklas Pedvirz« [~] |
+| b091 | 12. 5. 1846 [~] | Barbara Jakofzhizh [~] | 8 | ž | 24 | Kindbettfieber [~] |
+| b091 | 15. 5. 1846 [~] | Matthias [priimek ~] | 24 | m | 60 | Schlagfluss [~] |
+| b091 | 20. 5. 1846 [~] | Joseph [priimek ~] | 33 | m | [~] | Fraisen [~] |
+| b091 | 23. 5. 1846 [~] | Anna [priimek ~] | 6 | ž | 2 dni | Schwäche [~] |
+
+**Opažanja dela 30 (01735):** 15 gribljskih vpisov. Rokopis je v tem obdobju izrazito kurziven, datumi so dvojno številčeni — branja so pretežno `[~]` in označena za ponovni pregled z izrezi v zaključnem QA. V viru »Pedvirz« (Nikolaus, maj 1846, h. 32) — dobesedno, brez sklepa.

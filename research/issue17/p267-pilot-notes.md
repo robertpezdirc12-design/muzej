@@ -2904,3 +2904,9 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 - V `p271` dodan del 29 knjige 01735: slike b086–b088 (februar – avgust 1845), 9 gribljskih vpisov; skupaj zdaj 605 vpisov.
 - Od b087 slabši rokopis — več `[~]`, označeno za ponovni pregled v QA.
 - Naslednji korak: 01735 b089 naprej.
+
+### §497 (P943): Mrliški prepis 01735 b089–b091
+
+- V `p271` dodan del 30 knjige 01735: slike b089–b091 (oktober 1845 – maj 1846), 15 gribljskih vpisov; skupaj zdaj 620 vpisov.
+- Kurzivni rokopis 1845–46: pretežno `[~]`, za QA z izrezi. V viru »Pedvirz«: Nikolaus (maj 1846, h. 32).
+- Naslednji korak: 01735 b092 naprej.
