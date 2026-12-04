@@ -2216,3 +2216,9 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 
 - Brez spremembe: b043 (mati Ane h. 43 in Margarethe h. 11 na b044 tudi na povečavah neenolični), b046 Joseph h. 37 (priimek »Mannu…«, krojač, tudi na 3× povečavi neenoličen), b046 Maria h. 29 (materin priimek neenoličen), b046 Anna h. 1.
 - b047: mati Markusa (h. 18) **Maria Šunič** (»Maria Schonig«, Georg Šulbe); oče Markusa (h. 2) **Johann Klebec** (»Johann Klebetz«; isti par Johann Klebec × Anna Pedirz na h. 2 že 1842/1850).
+
+## Nadaljevanje 387: Ponovna preverba 01731 b048–b050 (P816–P817)
+
+- b048: starša Nikolausa (h. 3) **Nikolaus Ludwig × Katharina Šulbe** (»Katharina Schulbe«). Brez spremembe: mati Katharine h. 8 in Anna h. 18 — tudi na 3× povečavah neenolični.
+- b049: priimek očeta Marie (h. 31) v obliki »Lilli…itsch« tudi na povečavi neenoličen — brez spremembe.
+- b050: starša Nikolausa (h. 35) **Anton Šimic × Maria Pošek** (»Schimitz / Poßek«); mati Mathias (h. 34) **Maria Stubler** (Michael Husič; isti par na h. 34 tudi 1856).

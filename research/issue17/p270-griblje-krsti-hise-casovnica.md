@@ -101,7 +101,7 @@ Skupaj 1586 vpisov; 81 različnih hišnih številk (1–88, ne vse so zasedene);
 | 9. 7. 1850 | Peter | Anton Jakoščič | Maria Šulbe | 01731 / b023 |
 | 29. 6. 1853 | Peter | Martin Strauß | Maria Filak | 01731 / b041 |
 | 25. 7. 1853 | Maria | Nikolaus Ludwig | Katharina Šulbe | 01731 / b041 |
-| 23. 8. 1854 | Nikolaus | Nikolaus [~] | Katharina [~] | 01731 / b048 |
+| 23. 8. 1854 | Nikolaus | Nikolaus Ludwig | Katharina Šulbe | 01731 / b048 |
 | 9. 7. 1858 | N. N. | Johann Krizan | Anna Filak | 01731 / b076 |
 | 11. 3. 1872 | Maria | Peter Križan | Dora Križan | 04104 / b016 |
 | 23./24. 11. 1874 | Nicolaus | Peter Križan | Dorothea Križan | 04104 / b046 |
@@ -1043,7 +1043,7 @@ Skupaj 1586 vpisov; 81 različnih hišnih številk (1–88, ne vse so zasedene);
 | 8. 12. 1846 | Anna | Martin Filak | Anna [~] | 01730 / b128 |
 | 17. 2. 1848 | Mathias | Markus Mihelič | Katharina Mihelič | 01731 / b003 |
 | 6. 6. 1850 | Katharina | **Georg Pedirz** | Anna Loparz | 01731 / b020 |
-| 22. 1. 1855 | Mathias | Michael Husič | Maria [~] | 01731 / b050 |
+| 22. 1. 1855 | Mathias | Michael Husič | Maria Stubler | 01731 / b050 |
 | 10. 10. 1855 | Maria | Georg Šimic | **Anna Pedirz** | 01731 / b055 |
 | 20. 9. 1856 | Katharina | Michael Husič | Maria Stubler | 01731 / b061 |
 | 6. 10. 1859 | Catharina | Johann Filak | Anna Dohlić | 01731 / b086 |
@@ -1083,7 +1083,7 @@ Skupaj 1586 vpisov; 81 različnih hišnih številk (1–88, ne vse so zasedene);
 | 7. 3. 1845 | Maria | Nicolaus Krischan | Catharina Filak | 01730 / b110 |
 | 18. 6. 1850 | Maria | Nikolaus Krischan | Katharina Filak | 01731 / b023 |
 | 4. 11. 1853 | Mathias | Nikolaus Krischan | Katharina Filak | 01731 / b043 |
-| 10. 11. 1854 | Nikolaus | Anton [~] | Maria [~] | 01731 / b050 |
+| 10. 11. 1854 | Nikolaus | Anton Šimic | Maria Pošek | 01731 / b050 |
 | 11. 10. 1877 | Maria | Mathias Križan | Anna Požek | 04104 / b088 |
 | 31. 3. 1880 | Anna | Mathias Križan | Anna, roj. Požek | 04104 / b124 |
 | 16. 12. 1882 | Barbara | Mathias Križan | Anna, roj. Požek | 04104 / b159 |
