@@ -1852,3 +1852,8 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 
 - Preverjene slike 1873 (dela 6–7 in začetek dela 8); popravki v p268 in izpeljanih datotekah.
 - Popravki: b027 botra Mathias-a (h. 7) Anna Šimić; b028 oče/boter Ana-e (h. 16) potrjen Mathias Filak, boter Georg Želko (ne Filak).
+
+## Nadaljevanje 321: Preverba negotovih branj 04104, slike b035–b042 (P690–P691)
+
+- Preverjene slike 1873–1874 (dela 8–10); popravki v p268 in izpeljanih datotekah.
+- Popravki: b035 oče Michaela (h. 57) potrjen Michael Lozar; b038 boter Anna-e (h. 46) Mathias Štrucelj (ne Šulić).

@@ -1386,7 +1386,7 @@ Slika b001 je platnica, b002 naslovni list (»Podzemelj R 1848–1870«). Nova k
 | b033 | 8. 9. 1873 | Maria | Griblje 8 | Johann Jakoščič | Anna Brodarič | Markus Klobučar, Anna Dragoš |
 | b033 | 20. 9. 1873 | Michael | Griblje 22 | Johann Milek | Maria Križan | Anton Brodarič, Anna Križan |
 | b034 | 3. 10. 1873 | Nicolaus | Griblje 53 | Johann Pezdirec | Anna Perdirec | Georg Pezdirec, Anna Dragoš |
-| b035 | 27./28. 10. 1873 | Michael | Griblje 57 | Michael Lozar [~] | Barbara Starašinić | Anton Brodarič, Barbara Klobučar |
+| b035 | 27./28. 10. 1873 | Michael | Griblje 57 | Michael Lozar | Barbara Starašinić | Anton Brodarič, Barbara Klobučar |
 | b036 | 20. 12. 1873 | Anna | Griblje 6 | Mathias Jakoščič | Anna Želko | Mathias Žunič, Anna Dragoš |
 | b036 | 21. 12. 1873 | Barbara | Griblje 62 | Anton Kure | Barbara Križan | Mathias Milek, Maria Stubler |
 | b036 | 25./26. 12. 1873 | Katharina | Griblje 11 | Mathias Žunič | Katharina Dragoš | Georg Šimić, Katharina Jakoščič |
@@ -1398,7 +1398,7 @@ Slika b001 je platnica, b002 naslovni list (»Podzemelj R 1848–1870«). Nova k
 | Slika | Datum | Otrok | Hiša | Oče | Mati | Botra / boter |
 |---|---|---|---|---|---|---|
 | b037 | 14. 1. 1874 | Anton | Griblje 12 | Johann Dragoš | Anna Dragoš | Johann Jakoščič, Anna Jakoščič |
-| b038 | 7./8. 2. 1874 | Anna | Griblje 46 | Marcus Klobučar | Katharina Milek | Mathias Šulić, Anna Milek |
+| b038 | 7./8. 2. 1874 | Anna | Griblje 46 | Marcus Klobučar | Katharina Milek | Mathias Štrucelj, Anna Milek |
 | b038 | 17. 2. 1874 | Anna | Griblje 25 | Mathias Brinc | Maria Muvrin | Peter Milek, Anna Hustar |
 | b039 | 13. 3. 1874 | Katharina | Griblje 44 | Mathias Strucelj | Agnes Klobučar | Markus Strucelj, Maria Klobučar |
 | b039 | 15./16. 3. 1874 | Mathias | Griblje 18 | Georg Šimić | Theresia Klepec | Mathias Žunič, Anna Jakoščič |

@@ -1601,7 +1601,7 @@ Skupaj 1586 vpisov; 81 različnih hišnih številk (1–88, ne vse so zasedene);
 | 20. 10. 1829 | Georgius | Joseph Šelko | Maria Jurajevčič | 01730 / b009 |
 | 14. 5. 1857 | Anna | Johann Urik | Maria Filak | 01731 / b067 |
 | 4. 12. 1860 | Catharina | Mathias Strauß | Katharina Klobučar | 01731 / b095 |
-| 27./28. 10. 1873 | Michael | Michael Lozar [~] | Barbara Starašinić | 04104 / b035 |
+| 27./28. 10. 1873 | Michael | Michael Lozar | Barbara Starašinić | 04104 / b035 |
 | 28. 7. 1875 | Johann | Michael Lozar | Barbara Starašinič | 04104 / b054 |
 | 9. 10. 1879 | Anna | Mihael Lozar | Barbara Starašinič | 04104 / b116 |
 | 17./18. 10. 1881 | Nikolaus | Peter Pezdirec | Maria, roj. Županič | 04104 / b144 |
