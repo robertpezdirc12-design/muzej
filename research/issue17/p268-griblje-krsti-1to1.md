@@ -1574,8 +1574,8 @@ Opomba: na b087 ni gribljskih vpisov.
 | b090 | 18. 11. 1877 | Katharina | Griblje 49 | Anton Brodarič | Barbara Pezdirec | Peter Pezdirec, Anna Hušič |
 | b090 | 27. 11. 1877 | Maria | Griblje 75 | Michael Lozar | Barbara Starašinič | Anton Brodarič, Barbara Klobučar |
 | b091 | 3. 12. 1877 | Johann | Griblje 3 | Peter Križan | Dorothea, roj. Križan | Georg Šimec, Maria Strucelj |
-| b091 | 8. 12. 1877 | Nikolaus | Griblje 34 | Johann Filak | Anna, roj. Pehlič | Georg Željko, Maria Straus |
-| b092 | 18. 12. 1877 | Nicolaus | Griblje 33 | Mathias Pehlič | Maria Hušič | Anton Brodarič, Anna Pezdirec |
+| b091 | 8. 12. 1877 | Nikolaus | Griblje 34 | Johann Filak | Anna, roj. Dehlič | Georg Željko, Maria Straus |
+| b092 | 18. 12. 1877 | Nicolaus | Griblje 33 | Mathias Dehlič | Maria Husič | Anton Brodarič, Anna Pezdirec |
 
 **Opažanja dela 22 (04104):** 8 vpisov; v tej knjigi skupaj 126, v vseh knjigah 903.
 
@@ -1586,7 +1586,7 @@ Opomba: na b093–b095 ni gribljskih vpisov (začetek leta 1878).
 | Slika | Datum | Otrok | Hiša | Oče | Mati | Botra / boter |
 |---|---|---|---|---|---|---|
 | b096 | 4. 4. 1878 | Georg | Griblje 73 | Nicolaus Županić | Catharina, roj. Pezdirec | Nicolaus Starašinić, Margaretha Županić |
-| b096 | 4./5. 4. 1878 | Anton | Griblje 19 | Johann Križ [~] | Maria Sotec [~] | Peter Klebec, Catharina Jakoščič |
+| b096 | 4./5. 4. 1878 | Anton | Griblje 19 | Johann Križ | Maria Sodec | Peter Klebec, Catharina Jakoščič |
 | b096 | 25. 4. 1878 | Johann | Griblje 29 | Peter Milek | Anna Križan | Johann Požek, Barbara Adlešič |
 
 **Opažanja dela 23 (04104):** 3 vpisi; v tej knjigi skupaj 129, v vseh knjigah 906.
@@ -1600,7 +1600,7 @@ Opomba: na b098 ni gribljskih vpisov.
 | b097 | 25. 4. 1878 | (brez imena, vpis brez botrov) | Griblje 44 | Mathias Strucelj | Agnes, roj. Klobučar | — |
 | b097 | 26. 4. 1878 | Joannes | Griblje 11 | Mathias Žunič | Katharina, roj. Jakoščič | Mathias Jakoščič, Anna Šimec |
 | b097 | 28./29. 4. 1878 | Anna | Griblje 1 | Nicolaus Željko | Anna, roj. Jakoščič | Johann Jakoščič, Agnes Jakoščič |
-| b097 | 1. 5. 1878 | Maria | Griblje 43 | Johann Ulešič [~] | Maria, roj. Brula [~] | Marcus Straus, Catharina Klobučar |
+| b097 | 1. 5. 1878 | Maria | Griblje 43 | Johann Vlašič | Maria, roj. Brula | Marcus Straus, Catharina Klobučar |
 | b099 | 30. 6./1. 7. 1878 | Margaretha | Griblje 69 | Nicolaus Perdič | Katharina, roj. Adlešič | Johann Pezdirec, Katharina Kambič |
 | b099 | 9. 7. 1878 | Nicolaus | Griblje 55 | Nicolaus Šimec | Maria Pezdirec | Marko Straus, Ana Kukar |
 | b100 | 7. 8. 1878 | Catharina | Griblje 8 | Johann Jakoščič | Maria Urh | Ive Dragoš, Catharina Klobučar |

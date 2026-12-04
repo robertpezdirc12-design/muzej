@@ -1886,3 +1886,8 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 
 - Preverjene slike 1877 (dela 20–22); popravki v p268 in izpeljanih datotekah. Na b084 in b087 ni gribljskih vpisov.
 - Popravki: b083 mati Markusa (h. 28) Margaretha, roj. Kuhar (ne Kuthar); b089 mati Catharina-e (h. 20) Catharina Dehlič (ne Pehlič) in boter Johanna (h. 40) Mathias Dehlič (ne Pehlič).
+
+## Nadaljevanje 328: Preverba negotovih branj 04104, slike b091–b098 (P704–P705)
+
+- Preverjene slike 1877–1878 (dela 22–24); popravki v p268 in izpeljanih datotekah. Na b093–b095 in b098 ni gribljskih vpisov.
+- Popravki: b091 mati Nikolaus-a (h. 34) Anna, roj. Dehlič (ne Pehlič); b092 oče Nikolaus-a (h. 33) Mathias Dehlič (ne Pehlič); b096 starša Anton-a (h. 19) potrjen Johann Križ in Maria Sodec (ne Sotec); b097 starša Maria-e (h. 43) Johann Vlašič (ne Ulešič) in potrjena Maria, roj. Brula.

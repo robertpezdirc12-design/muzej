@@ -150,7 +150,7 @@ Izpeljano programsko iz imenskega prepisa `p268-griblje-krsti-1to1.md` (skripta 
 | Pošek | 71 |
 | Brodarič | 71 |
 | Urik | 66 |
-| Husič | 54 |
+| Husič | 55 |
 | Strauss | 53 |
 | Peček | 52 |
 

@@ -583,7 +583,7 @@ Skupaj 1586 vpisov; 81 različnih hišnih številk (1–88, ne vse so zasedene);
 | 29. 7. 1863 | Anna | Johann Križe | Katharina Jahlič | 01731 / b114 |
 | 10. 11. 1865 | Nicolaus | Joanes Križe | Katarina Jahlič | 01731 / b133 |
 | 29. 11. 1868 | Joanes | Janez Križan | Katharina Jaklić | 01731 / b165 |
-| 4./5. 4. 1878 | Anton | Johann Križ [~] | Maria Sotec [~] | 04104 / b096 |
+| 4./5. 4. 1878 | Anton | Johann Križ | Maria Sodec | 04104 / b096 |
 | 16. 6. 1879 | Nikolaus | Johann Hušič | Barbara Prijanović [~] | 04104 / b111 |
 | 13. 5. 1880 | Anna | Johann Križe [~] | Maria Šodec [~] | 04104 / b126 |
 | 7. 7. 1883 | Barbara | Johann Križe [~] | Maria Šodec | 04104 / b167 |
@@ -1022,7 +1022,7 @@ Skupaj 1586 vpisov; 81 različnih hišnih številk (1–88, ne vse so zasedene);
 | 12. 5. 1868 | Anna | Mathias [~] | Maria Husić | 01731 / b160 |
 | 14. 7. 1872 | Mathias | Mathias Dehlič | Maria Husić | 04104 / b020 |
 | 24. 3. 1875 | Johann | Mathias Dehlič | Maria Husič | 04104 / b050 |
-| 18. 12. 1877 | Nicolaus | Mathias Pehlič | Maria Hušič | 04104 / b092 |
+| 18. 12. 1877 | Nicolaus | Mathias Dehlič | Maria Husič | 04104 / b092 |
 | 23./24. 10. 1880 | Katharina | Mathias Pehlić | Maria, roj. Hušič | 04104 / b132 |
 
 ## Griblje 34 — 28 krstov
@@ -1054,7 +1054,7 @@ Skupaj 1586 vpisov; 81 različnih hišnih številk (1–88, ne vse so zasedene);
 | 12. 9. 1869 | Dora († 24. 7. 1940) | Janez Filak | Anna Dehlič | 01731 / b173 |
 | 2. 4. 1873 | Mathias | Johann Filak | Anna Pehlič | 04104 / b028 |
 | 7./8. 2. 1875 | Catharina | Johann Filak | Anna Dehlič | 04104 / b049 |
-| 8. 12. 1877 | Nikolaus | Johann Filak | Anna, roj. Pehlič | 04104 / b091 |
+| 8. 12. 1877 | Nikolaus | Johann Filak | Anna, roj. Dehlič | 04104 / b091 |
 | 19./20. 4. 1879 | Georg | — (oče ni vpisan) | Anna Filak | 04104 / b109 |
 | 23. 2. 1880 | Maria | Miko Šimec | Katharina Jakoščič | 04104 / b121 |
 
@@ -1291,7 +1291,7 @@ Skupaj 1586 vpisov; 81 različnih hišnih številk (1–88, ne vse so zasedene);
 | 18. 4. 1849 | Anna | Markus [~] | Barbara [~] | 01731 / b009 |
 | 21. 12. 1853 | Anna | Mathias Strauß | Anna [~] | 01731 / b043 |
 | 1. 11. 1856 | Nicolaus | Markus [~] | Barbara [~] | 01731 / b062 |
-| 1. 5. 1878 | Maria | Johann Ulešič [~] | Maria, roj. Brula [~] | 04104 / b097 |
+| 1. 5. 1878 | Maria | Johann Vlašič | Maria, roj. Brula | 04104 / b097 |
 | 24. 9. 1880 | Anna | Johann Lasič | Maria, roj. Brula | 04104 / b131 |
 | 1. 12. 1882 | Johann | Johann Lasič | Maria Brula | 04104 / b159 |
 | 30. 12. 1884 | Mathias | Johann Lasič | Maria, roj. Brula | 04104 / b186 |
