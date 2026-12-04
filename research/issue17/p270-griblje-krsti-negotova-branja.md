@@ -8,7 +8,7 @@ Pregled je izpeljan iz registra `p269-griblje-krsti-register.csv` (prepis p268, 
 |---|---:|---:|---:|---:|---:|---:|
 | 01729 | 516 | 99 | 9 | 18 | 83 | 8 |
 | 01730 | 352 | 79 | 15 | 31 | 72 | 4 |
-| 01731 | 425 | 151 | 21 | 36 | 139 | 1 |
+| 01731 | 425 | 151 | 21 | 35 | 139 | 1 |
 | 04104 | 293 | 2 | 1 | 0 | 1 | 0 |
 
 Kontrolni seznam (očetov ali materin priimek negotov/manjka): **149 vpisov**. Pri preverbi ima prednost očetov priimek, ker nosi družinsko pripadnost otroka v poznejših virih.
@@ -146,7 +146,7 @@ Kontrolni seznam (očetov ali materin priimek negotov/manjka): **149 vpisov**. P
 | 01731 / b052 | 21. 4. 1855 | Georg | 23 | Michael Jurajščič | Maria [~] | materin priimek |
 | 01731 / b057 | 24. 2. 1856 | Anna | 38 | Markus [~] | Anna [~] | očetov priimek, materin priimek |
 | 01731 / b058 | 18. 3. 1856 | Franziska | 63 | Johann [~] | Maria Šimic | očetov priimek |
-| 01731 / b070 | 3. 11. 1857 | Andreas | 28 | — | Maria [~] | očetov priimek, materin priimek |
+| 01731 / b070 | 3. 11. 1857 | Andreas | 28 | — | Maria Starašinič | očetov priimek |
 | 01731 / b073 | 19. 2. 1858 | Anna | 19 | — | Maria Simić | očetov priimek |
 | 01731 / b073 | 19. 2. 1858 | Maria | 19 | — | Maria Simić | očetov priimek |
 | 01731 / b082 | 15. 4. 1859 | Georg | 5 | — | Katharina Strucel | očetov priimek |

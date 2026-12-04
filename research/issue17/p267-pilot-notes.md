@@ -2344,3 +2344,8 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 - b061: oče Johanna (4. 10. 1856, h. 21) **Jakob Ruban** (mati Maria Tomašič).
 - Brez spremembe: b052 mati Georga (Michael Jurajščič) Maria »Jablan…ziz«; b057 starša Ane (h. 38) Markus »Por…« in Anna »Li…inz«; b058 oče Franziske (h. 63) Johann »…ni« (mati Maria Šimic). Tudi na 3–4× celicah neenolično.
 - Opomba: preostala mesta seznama z očetom »—« (b070, b073, b082, b112, b114, b148) so vpisi brez vpisanega očeta v viru; preverljiva je le mati, kjer je [~].
+
+## Nadaljevanje 407: Ponovna preverba 01731 b070 (P849) — zaključek knjige 01731
+
+- b070: mati Andreasa (nezakonski, 3. 11. 1857, h. 28) **Maria Starašinič** (poznejša roka, latinični zapis v celici jasno berljiv; oče v viru ni vpisan).
+- S tem so v tem krogu preverjena vsa preostala mesta knjige 01731 s [~] pri starših. Preostale postavke celotnega seznama (149) so: starejši neenolični primeri 01729/01730 iz prejšnjih krogov ter vpisi 04104/01731, kjer oče v viru sploh ni vpisan (»— (oče ni vpisan)«) — tam ni kaj prebrati.

@@ -866,7 +866,7 @@ Slika b001 je platnica, b002 naslovni list (»Podzemelj R 1848–1870«). Nova k
 | b069 | 13. 9. 1857 | Matthias | Griblje 21 | Johann Brinc | Barbara Gabrijan | Mathias [~], Maria [~] |
 | b069 | 11. 10. 1857 | Nicolaus | Griblje 20 | Mathias Stubler | **Anna Pedice** | Georg Jakoščič, Eva [~] |
 | b069 | 17. 10. 1857 | Michael | Griblje 53 | **Johann Padirec** | Maria Brinc | **Georg Padirec**, Maria Klobučar |
-| b070 | 3. 11. 1857 | Andreas | Griblje 28 | — | Maria [~] | Janko [~], Maria [~] |
+| b070 | 3. 11. 1857 | Andreas | Griblje 28 | — | Maria Starašinič | Janko [~], Maria [~] |
 
 **Opažanja dela 17 (01731):** 9 vpisov; v tej knjigi skupaj 215, v obeh knjigah 567. Pojavita se obliki »Pedice« (mati, h. 20) in »Padirec« (oče Johann, boter Georg, h. 53).
 

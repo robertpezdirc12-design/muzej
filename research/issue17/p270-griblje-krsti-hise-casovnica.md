@@ -880,7 +880,7 @@ Skupaj 1586 vpisov; 81 različnih hišnih številk (1–88, ne vse so zasedene);
 | 3. 3. 1851 | Katharina | Georg Pošek | Maria Strucelj | 01731 / b028 |
 | 1. 8. 1852 | Anna | Georg Pošek | Maria Strucelj | 01731 / b035 |
 | 3. 3. 1854 | Markus | Georg Pošek | Maria Strucelj | 01731 / b045 |
-| 3. 11. 1857 | Andreas | — | Maria [~] | 01731 / b070 |
+| 3. 11. 1857 | Andreas | — | Maria Starašinič | 01731 / b070 |
 | 12. 8. 1866 | Georg | Georg Peček | Ana Kuthar | 01731 / b141 |
 | 19. 5. 1869 | Anna | Jure Peček | Anna Kukar | 01731 / b171 |
 | 19. 8. 1870 | Johann | Jure Peček | Anna Kukar | 01731 / b182 |
