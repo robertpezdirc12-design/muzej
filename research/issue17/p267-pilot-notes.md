@@ -2991,3 +2991,9 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 - V `p271` dodan del 44 knjige 01735: slike b131–b133 (januar – julij 1854), 18 gribljskih vpisov; skupaj zdaj 887 vpisov.
 - V viru »Pedvirz« [~]: Eva (maj 1854, h. 50).
 - Naslednji korak: 01735 b134 naprej.
+
+### §512 (P958): Mrliški prepis 01735 b134–b136
+
+- V `p271` dodan del 45 knjige 01735: slike b134–b136 (avgust 1854 – april 1855), 10 gribljskih vpisov; skupaj zdaj 897 vpisov.
+- V viru »Pedvirz« [~]: Georg (h. 34) in Johan (h. 41), 1855.
+- Naslednji korak: 01735 b137 naprej.
