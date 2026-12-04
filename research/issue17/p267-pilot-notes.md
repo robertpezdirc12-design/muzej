@@ -2281,3 +2281,9 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 - b137: starša Johanna (16. 8. 1847) **Georg Stubler × Anna Stubler**.
 - b138: oče Katharine (h. 6, 29. 10. 1847) **Johann Jakoščič** (mati Anna Dragoš).
 - Brez spremembe: b137 Mathias (mati Maria »Ama…«, Markus Krischan), b138 Thomas (Jakob »Schwen…« × Maria), Mathias (mati Katharina »Per…«, Georg Pedirz), Johann 19. 10. (Joseph »Pejan« × Anna) in Nikolaus 21. 10. (mati Katharina »Jadlo…«, Nicolaus Milch).
+
+## Nadaljevanje 396: Ponovna preverba 01730 b140–b142 — knjiga 01730 zaključena (P837)
+
+- b141: oče Agnes (h. 20, 1847) **Markus Simonič** (»Simoniz«); materin priimek »Jadlo…« neenoličen.
+- Brez spremembe: b140 Katharina (Johann »Schwen…« × Katharina »Sandel«, h. 53), b142 Johann (Michael »Duschliz« × Maria »Maller…«, h. 33) in Maria (Nikolaus »…goviz« × Maria »Nova…«, h. 8).
+- S tem so pregledana vsa odprta mesta knjige 01730; preostali vpisi na kontrolnem seznamu iz te knjige so nezakonski brez očeta ali tudi na 4× povečavi neenolični.

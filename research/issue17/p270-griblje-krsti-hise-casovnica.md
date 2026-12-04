@@ -613,7 +613,7 @@ Skupaj 1586 vpisov; 81 različnih hišnih številk (1–88, ne vse so zasedene);
 | 15. 3. 1840 | Maria | **Marcus Pedirz** | Anna Krischan | 01730 / b071 |
 | 4. 9. 1843 | Maria | **Marcus Pedirz** | Anna Krischan | 01730 / b098 |
 | 25. 10. 1845 | Martin | **Marcus Pedirz** | Anna Krischan | 01730 / b115 |
-| 8. 12. 1847 | Agnes | Markus [~] | Maria [~] | 01730 / b141 |
+| 8. 12. 1847 | Agnes | Markus Simonič | Maria [~] | 01730 / b141 |
 | 20. 11. 1848 | Nikolaus | **Markus Pedirz** | Anna Jakoščič | 01731 / b007 |
 | 15. 5. 1850 | Peter | Georg Husič | Anna Pedirz | 01731 / b020 |
 | 16. 5. 1850 | Jakob | Martin Simonič | Agnes [~] | 01731 / b020 |

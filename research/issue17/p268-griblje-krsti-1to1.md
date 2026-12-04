@@ -521,7 +521,7 @@ Na b025 ni gribljskih vpisov.
 | Slika | Datum | Otrok | Hiša | Oče | Mati | Botra / boter |
 |---|---|---|---|---|---|---|
 | b141 | 27. 11. 1847 | Johann | Griblje 52 | Mathias **Šimic** | Katharina **Pedirz** | Johann **Plat**, Aloysia [~] |
-| b141 | 8. 12. 1847 | Agnes | Griblje 20 | Markus [~] | Maria [~] | Jakob [~], Maria [~] |
+| b141 | 8. 12. 1847 | Agnes | Griblje 20 | Markus Simonič | Maria [~] | Jakob [~], Maria [~] |
 | b141 | 15. 12. 1847 | Katharina | Griblje 62 | Johann Krischan | Anna Filak | Johann [~], Katharina [~] |
 | b142 | 25. 12. 1847 | Johann | Griblje 33 | Michael [~] | Maria [~] | Johann [~], Katharina [~] |
 | b142 | 28. 12. 1847 | Maria | Griblje 8 | Nicolaus [~] | Maria [~] | Mathias Novak, Maria [~] |

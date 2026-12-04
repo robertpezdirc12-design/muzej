@@ -7,7 +7,7 @@ Pregled je izpeljan iz registra `p269-griblje-krsti-register.csv` (prepis p268, 
 | Knjiga | Vpisov | Vpisov z vsaj enim [~] | [~] pri očetu | [~] pri materi | [~] pri botrih | [~] pri otroku/datumu |
 |---|---:|---:|---:|---:|---:|---:|
 | 01729 | 516 | 99 | 9 | 18 | 83 | 8 |
-| 01730 | 352 | 79 | 16 | 31 | 72 | 4 |
+| 01730 | 352 | 79 | 15 | 31 | 72 | 4 |
 | 01731 | 425 | 154 | 26 | 42 | 139 | 1 |
 | 04104 | 293 | 2 | 1 | 0 | 1 | 0 |
 
@@ -93,7 +93,7 @@ Kontrolni seznam (očetov ali materin priimek negotov/manjka): **158 vpisov**. P
 | 01730 / b138 | 19. 10. 1847 | Johann | 31 | Joseph [~] | Anna [~] | očetov priimek, materin priimek |
 | 01730 / b138 | 21. 10. 1847 | Nikolaus | 18 | Nicolaus Milch | Katharina [~] | materin priimek |
 | 01730 / b140 | 15. 11. 1847 | Katharina | 53 | Johann [~] | Katharina [~] | očetov priimek, materin priimek |
-| 01730 / b141 | 8. 12. 1847 | Agnes | 20 | Markus [~] | Maria [~] | očetov priimek, materin priimek |
+| 01730 / b141 | 8. 12. 1847 | Agnes | 20 | Markus Simonič | Maria [~] | materin priimek |
 | 01730 / b142 | 25. 12. 1847 | Johann | 33 | Michael [~] | Maria [~] | očetov priimek, materin priimek |
 | 01730 / b142 | 28. 12. 1847 | Maria | 8 | Nicolaus [~] | Maria [~] | očetov priimek, materin priimek |
 | 01731 / b003 | 3. 1. 1848 | Katharina | 18 | Georg Šulbe | Maria [~] | materin priimek |
