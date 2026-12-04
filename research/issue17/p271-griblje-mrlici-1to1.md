@@ -629,3 +629,15 @@ V tem delu knjige so vzroki smrti deloma vpisani nemško (v kurzivi); prepisani 
 | b013 | 31. 8. 1831 | Nicol. Peddirz | 11 | m | 22 | vzrok (nem.) [~]; v viru »Nicol. Peddirz« |
 
 **Opažanja dela 4 (01735):** 16 gribljskih vpisov; med njimi pet Pezdirc/Peddirz (h. 42, 20, 50, 51, 11) — prepisano dobesedno, brez sklepov o sorodstvu.
+
+## Knjiga 01735, del 5: slike b014–b016 (september 1831 – november 1831)
+
+| Slika | Datum | Pokojni/-a | Hiša | Spol | Starost | Vzrok / opomba |
+|---|---|---|---|---|---|---|
+| b014 | 26. 9. 1831 | Georg Pesdirz | 11 | m | 54 | Wassersucht [~]; v viru »Georg Pesdirz« |
+| b014 | 2. 10. 1831 | Dorothea Lopanz [~] | 54 | ž | 7 | Scharlachfieber [~] |
+| b016 | 3. 11. 1831 | Barbara Strauss | 45 | ž | 62 | Altersschwäche [~] |
+| b016 | 13. 11. 1831 | Catharina Strauss | 45 | ž | 11 | Wassersucht [~] |
+| b016 | 20. 11. 1831 | Maria Shunizh | 1 | ž | 62 | Schwäche [~] |
+
+**Opažanja dela 5 (01735):** 5 gribljskih vpisov; na sliki b015 gribljskih vpisov ni. Izpuščen (ni Griblje): Georg Pesdirz iz Krasinca (8. 10. 1831, h. 3, 2 dni) — zabeležen le tu, brez sklepov.

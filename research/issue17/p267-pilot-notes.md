@@ -2758,3 +2758,9 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 - V `p271` dodan del 4 knjige 01735: slike b011–b013 (marec – avgust 1831), 16 gribljskih vpisov; skupaj zdaj 381 vpisov.
 - Pezdirc/Peddirz: Johann (h. 42), Marco (h. 20), Georg (h. 50), Johann (h. 51, 79), Nicol. Peddirz (h. 11).
 - Naslednji korak: 01735 b014 naprej.
+
+### §472 (P918): Mrliški prepis 01735 b014–b016
+
+- V `p271` dodan del 5 knjige 01735: slike b014–b016 (september – november 1831), 5 gribljskih vpisov; skupaj zdaj 386 vpisov. Na b015 gribljskih vpisov ni.
+- Georg Pesdirz (26. 9. 1831, h. 11, 54). Izpuščen: Georg Pesdirz (Krasinec, 8. 10. 1831).
+- Naslednji korak: 01735 b017 naprej.
