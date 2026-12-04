@@ -2465,3 +2465,11 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 - 01730 b102–b118: pregledani izrezi; vpisi so večinoma v kurentu (1844–1845) — brez enoličnih vnosov (b106 Barbara ima v viru le ime brez jasno zapisanega priimka).
 - 04104 b170: botra Katharina (7. 10. 1883) Johann in Maria Pezdirec; priimek Johanna je tudi v povečavi bled/neenoličen — ostane `[~]`. S tem je pregledan tudi edini negotovi boter v knjigi 04104.
 - Naslednji korak: 01730 b119–b142, nato 01729.
+
+## Nadaljevanje 426: Pregled botrov 01730 b119–b126 (P869)
+
+- b119: botra Dorothee (3. 2. 1846) **Andreas Pedirz in Anna Pošek**.
+- b121: botra Anne (3. 3. 1846) Mathias Pedirz in **Anna Pošek**.
+- b125: botra Michaela (1. 9. 1846) Mathias Milch in **Dorothea Klobučar**.
+- b126: botra prve Marie (4. 10. 1846) **Peter Šimic** (Anna Milch); druge Marie (6. 10. 1846) Mathias Milch in **Anna Pedirz**.
+- Brez spremembe: b119 Maria, b121 Georg, b122 dvojčici, b123 obe Anni, b124 Josepha (von Thianich), b125 Katharina in Anna.

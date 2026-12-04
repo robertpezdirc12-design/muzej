@@ -441,8 +441,8 @@ Na b025 ni gribljskih vpisov.
 | b118 | 6. 1. 1846 | Maria | Griblje 16 | Mathias Filak | Anna Gregorič | Mathias [~], [~] |
 | b118 | 22. 1. 1846 | Georg | Griblje 6 | Johann Jakoščič | Anna Dragoš | Johann [~], Katharina [~] |
 | b119 | 24. 1. 1846 | Maria | Griblje 3 | Georg Ludwig | Maria [~] | [~], [~] |
-| b119 | 3. 2. 1846 | Dorothea | Griblje 16 | Mathias Klobučar | Katharina Jakoščič | Andreas [~], Anna [~] |
-| b121 | 3. 3. 1846 | Anna | Griblje 68 | Marcus Vuk | Maria Starošinič | **Mathias Pedirz**, [~] |
+| b119 | 3. 2. 1846 | Dorothea | Griblje 16 | Mathias Klobučar | Katharina Jakoščič | Andreas Pedirz, Anna Pošek |
+| b121 | 3. 3. 1846 | Anna | Griblje 68 | Marcus Vuk | Maria Starošinič | **Mathias Pedirz**, Anna Pošek |
 | b121 | 18. 3. 1846 | Georg | Griblje 26 | Mathias [~] | Maria [~] | Nicolaus Milch, [~] |
 | b122 | 31. 5. 1846 | Maria in Anna (dvojčici) | Griblje 8 | Michael Jakoščič | Barbara [~] | Johann Jakoščič, [~] |
 | b123 | 19. 6. 1846 | Anna | Griblje 5 | Johann Strucelj | Katharina Agnič | Michael [~], Katharina [~] |
@@ -456,11 +456,11 @@ Na b025 ni gribljskih vpisov.
 
 | Slika | Datum | Otrok | Hiša | Oče | Mati | Botra / boter |
 |---|---|---|---|---|---|---|
-| b125 | 1. 9. 1846 | Michael | Griblje 88 | **Marcus Pedirz** | Katharina [~] | Mathias Milch, [~] |
+| b125 | 1. 9. 1846 | Michael | Griblje 88 | **Marcus Pedirz** | Katharina [~] | Mathias Milch, Dorothea Klobučar |
 | b125 | 13. 9. 1846 | Katharina | Griblje 48 | Johann [~] | Maria [~] | **Marcus Pedirz**, [~] |
 | b125 | 17. 9. 1846 | Anna | Griblje 23 [~] | Martin [~] | Katharina [~] | [~], [~] |
-| b126 | 4. 10. 1846 | Maria | Griblje 6 [~] | Johann Bull | Margaretha [~] | Peter [~], Anna Milch |
-| b126 | 6. 10. 1846 | Maria | Griblje 28 | Michael Jurajščič | Maria [~] | Mathias Milch, Anna [~] |
+| b126 | 4. 10. 1846 | Maria | Griblje 6 [~] | Johann Bull | Margaretha [~] | Peter Šimic, Anna Milch |
+| b126 | 6. 10. 1846 | Maria | Griblje 28 | Michael Jurajščič | Maria [~] | Mathias Milch, Anna Pedirz |
 | b126 | 18. 10. 1846 | Lukas (nezakonski) | Griblje 29 | — (nezakonski) | Anna [~] | Georg [~], Katharina [~] |
 | b127 | 7. 11. 1846 | Anna | Griblje 19 | Mathias **Šimic** | Anna Jaklevič | Mathias Milch, Barbara Jakoščič |
 | b127 | 15. 11. 1846 | Nikolaus (nezakonski) | Griblje 67 | — (nezakonski) | Katharina [~] | [~], Maria [~] |
