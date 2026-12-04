@@ -30,7 +30,7 @@ Izpeljano programsko iz imenskega prepisa `p268-griblje-krsti-1to1.md` (skripta 
 | Jakovčič | 28 |
 | Krischan | 27 |
 | Husič | 26 |
-| Požek | 24 |
+| Požek | 25 |
 | Pošek | 22 |
 | Milch | 21 |
 | Millek | 20 |
@@ -38,7 +38,7 @@ Izpeljano programsko iz imenskega prepisa `p268-griblje-krsti-1to1.md` (skripta 
 | Pesdirz | 20 |
 | Pezdirc | 19 |
 | Milek | 17 |
-| Peček | 17 |
+| Peček | 16 |
 | Urh | 15 |
 | Strucelj | 15 |
 | Kure | 15 |
@@ -92,7 +92,7 @@ Izpeljano programsko iz imenskega prepisa `p268-griblje-krsti-1to1.md` (skripta 
 | Pezdirec | 24 |
 | Pedirz | 19 |
 | Klobučar | 18 |
-| Peček | 16 |
+| Peček | 15 |
 | Strauß | 14 |
 | Husič | 13 |
 | Brinc | 12 |
@@ -143,8 +143,8 @@ Izpeljano programsko iz imenskega prepisa `p268-griblje-krsti-1to1.md` (skripta 
 | Milch | 104 |
 | Strucelj | 102 |
 | Šimic | 95 |
+| Požek | 81 |
 | Krischan | 80 |
-| Požek | 80 |
 | Pošek | 73 |
 | Milek | 71 |
 | Malešič | 71 |
@@ -152,7 +152,7 @@ Izpeljano programsko iz imenskega prepisa `p268-griblje-krsti-1to1.md` (skripta 
 | Brodarič | 70 |
 | Urik | 67 |
 | Strauss | 53 |
-| Peček | 52 |
+| Peček | 51 |
 
 ## Oblike zapisa priimka Pezdir* — omembe oseb po knjigah
 

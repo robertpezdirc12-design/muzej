@@ -8,10 +8,10 @@ Pregled je izpeljan iz registra `p269-griblje-krsti-register.csv` (prepis p268, 
 |---|---:|---:|---:|---:|---:|---:|
 | 01729 | 516 | 101 | 12 | 20 | 83 | 8 |
 | 01730 | 352 | 81 | 30 | 42 | 72 | 4 |
-| 01731 | 425 | 165 | 41 | 60 | 140 | 2 |
+| 01731 | 425 | 162 | 40 | 60 | 139 | 1 |
 | 04104 | 293 | 6 | 2 | 0 | 4 | 0 |
 
-Kontrolni seznam (očetov ali materin priimek negotov/manjka): **202 vpisov**. Pri preverbi ima prednost očetov priimek, ker nosi družinsko pripadnost otroka v poznejših virih.
+Kontrolni seznam (očetov ali materin priimek negotov/manjka): **201 vpisov**. Pri preverbi ima prednost očetov priimek, ker nosi družinsko pripadnost otroka v poznejših virih.
 
 ## Kontrolni seznam
 
@@ -203,8 +203,7 @@ Kontrolni seznam (očetov ali materin priimek negotov/manjka): **202 vpisov**. P
 | 01731 / b082 | 15. 4. 1859 | Georg | 5 | — | Katharina Strucel | očetov priimek |
 | 01731 / b112 | 18. 3. 1863 | Maria | 49 | — | Maria Stipanič | očetov priimek |
 | 01731 / b114 | 18. 6. 1863 | Anna | 39 | — | Anna Černič | očetov priimek |
-| 01731 / b144 | 1. 11. 1866 | mrtvorojeni otrok (Todtgeboren) | 58 | Markus Peček [~] | Anna Brinc | očetov priimek |
-| 01731 / b148 | 16./17. 5. 1867 | Maria (nezakonska [~]) | 70 | — | Maria Rom | očetov priimek |
+| 01731 / b148 | 16./17. 5. 1867 | Maria (nezakonska) | 70 | — | Maria Rom | očetov priimek |
 | 04104 / b047 | 7./9. 1. 1875 | Nicolaus (Mirko) | 30 | — (oče ni vpisan) | Theresia Perkovac | očetov priimek |
 | 04104 / b048 | 13. 1. 1875 | Mathias | 45 | — (oče ni vpisan) | Anna Štraus | očetov priimek |
 | 04104 / b072 | 25. 8. 1876 | (brez imena, »Nothgetauft« ni vpisan — vpis brez krsta) | 55 | — (oče ni vpisan) | Agnes Marin | očetov priimek |

@@ -1625,7 +1625,7 @@ Skupaj 1586 vpisov; 81 različnih hišnih številk (1–88, ne vse so zasedene);
 | 19. 9. 1859 | Catharina | Markus Peček | Anna Brinc | 01731 / b086 |
 | 16. 5. 1861 | Nicolaus | Markus Peček | Anna Brinc | 01731 / b098 |
 | 17. 10. 1863 | Barbara | Markus Peček | Anna Brinc | 01731 / b116 |
-| 1. 11. 1866 | mrtvorojeni otrok (Todtgeboren) | Markus Peček [~] | Anna Brinc | 01731 / b144 |
+| 1. 11. 1866 | mrtvorojeni otrok (Todtgeboren) | Markus Požek | Anna Brinc | 01731 / b144 |
 | 20. 11. 1882 | Maria | Johann Požek | Anna, roj. Dragoš | 04104 / b158 |
 | 24./25. 3. 1884 | Anna | Johann Požek | Anna, roj. Dragoš | 04104 / b176 |
 | 15. 8. 1885 | Janez | Janez Poček | Anna, roj. Dragoš | 04104 / b194 |
@@ -1865,7 +1865,7 @@ Skupaj 1586 vpisov; 81 različnih hišnih številk (1–88, ne vse so zasedene);
 | 3. 7. 1822 | Hellena | Franz Dichner | Hellena Jankiel | 01729 / b170 |
 | 18. 3. 1835 | Marcus | Marcus Strauss | Maria Malešič | 01730 / b035 |
 | 28. 5. 1859 | N. | Mathias Štraus | Anna Pausic | 01731 / b084 |
-| 16./17. 5. 1867 | Maria (nezakonska [~]) | — | Maria Rom | 01731 / b148 |
+| 16./17. 5. 1867 | Maria (nezakonska) | — | Maria Rom | 01731 / b148 |
 | 17. 12. 1867 | Maria | Mathias Pezdirec | Dora Jakoščič | 01731 / b153 |
 | 2. 10. 1869 | Katharina | Mathe Pezdirec | Dora Jakoščič | 01731 / b174 |
 | 16. 2. 1872 | Mathias | Mathias Pezdirec | Dora Jakoščič | 04104 / b015 |

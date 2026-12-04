@@ -2144,3 +2144,10 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 
 - b128: mati Anna-e (h. 53) **Anna Perdic** (par Joanes Pezdirec; zapis v viru »Perdic«).
 - b131: botra Johann-a (h. 34) **Georg Željko, Anna Štraus** (par Johann Filak × Anna Dehlić) — prvo branje »Franz …, Anna Kraus« je bilo iz sosednje vrstice (Josef Taksa).
+
+## Nadaljevanje 374: Ponovna preverba 01731 b144–b150 (P794–P795)
+
+- b144: oče mrtvorojenega otroka (h. 58) v viru jasno »Markus **Požek**« (ne Peček). Pozor: isti par (Markus × Anna Brinc, h. 58) je pri b086/b098 prepisan kot Peček — v b098 se zapis prav tako bere Požek; sistematični pregled oblike Peček/Požek v 01731 ostaja odprt, zato brez množične zamenjave.
+- b148: pri Maria-i (h. 70) je očetovo polje prazno, vpisana le mati Maria Rom z opombo o izvoru — oznaka »nezakonska« brez [~].
+- b150: botra Maria-e (h. 6) **Margarita Voltak** (v viru »Margareta Voltakova«).
+- S tem so v 01731 obdelana vsa mesta z [~] iz prvega prepisa; preostala [~] v tej knjigi so le še posamezna neenolična mesta (botrini priimki ipd.).

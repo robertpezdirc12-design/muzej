@@ -1136,7 +1136,7 @@ Slika b001 je platnica, b002 naslovni list (»Podzemelj R 1848–1870«). Nova k
 |---|---|---|---|---|---|---|
 | b143 | 12. 10. 1866 | Margareta | Griblje 42 | Jure Pezdirec | Katarina Starasinić | Ivan Pezdirec, Margareta Pezdirec |
 | b143 | 23. 10. 1866 | Peter | Griblje 20 | Peter Perdirec | Katarina Dehlič | Matija Milek, Margareta Klobučar |
-| b144 | 1. 11. 1866 | mrtvorojeni otrok (Todtgeboren) | Griblje 58 | Markus Peček [~] | Anna Brinc | — (brez krsta) |
+| b144 | 1. 11. 1866 | mrtvorojeni otrok (Todtgeboren) | Griblje 58 | Markus Požek | Anna Brinc | — (brez krsta) |
 | b144 | 25. 11. 1866 | otrok, krščen v sili (Nothgetauft) | Griblje 53 | Janez Pezdirec | Anna Perdirec | — |
 | b144 | 28. 11. 1866 | Bara († 27. 5. 1919) | Griblje 72 | Markus Štraus | Katarina Dragos | Jure Dragos, Agnes Štrucelj |
 | b144 | 15. 12. 1866 | Barbara | Griblje 37 | Miha Husič | Katarina Kambič | Matija Dehlič, Maria Urh |
@@ -1150,10 +1150,10 @@ Slika b001 je platnica, b002 naslovni list (»Podzemelj R 1848–1870«). Nova k
 | Slika | Datum | Otrok | Hiša | Oče | Mati | Botra / boter |
 |---|---|---|---|---|---|---|
 | b147 | 22. 4. 1867 | Jure | Griblje 1 | Nicol Želko | Anna Jakoščič | Mih. Jakoščič, Mara Jakoščič |
-| b148 | 16./17. 5. 1867 | Maria (nezakonska [~]) | Griblje 70 | — | Maria Rom | Anton Brodarič, Dora Pezdirec |
+| b148 | 16./17. 5. 1867 | Maria (nezakonska) | Griblje 70 | — | Maria Rom | Anton Brodarič, Dora Pezdirec |
 | b148 | 3. 6. 1867 | Maria | Griblje 14 | Mich. Pezdirec | Anna Brinc | Mathe Jakoščič, Mara Jakoščič |
 | b149 | 20. 7. 1867 | Margarita | Griblje 34 | Janez Filak | Ana Dehlič | Jure Želko, Ana Štraus |
-| b150 | 7./8. 8. 1867 | Maria | Griblje 6 | Janez Štrucelj | Maria Harasinić | Matija Štrucelj, Margarita [~] |
+| b150 | 7./8. 8. 1867 | Maria | Griblje 6 | Janez Štrucelj | Maria Harasinić | Matija Štrucelj, Margarita Voltak |
 | b150 | 2. 9. 1867 | Janez | Griblje 9 | Janez Jakoščič | Maria Jakoščič | Miko Želko, Ana Dragos |
 
 **Opažanja dela 37 (01731):** 6 vpisov; v tej knjigi skupaj 363, v obeh knjigah 715. Michael Pezdirec × Anna Brinc (h.14) nadaljujeta serijo otrok (1860, 1863, 1865, 1867).
