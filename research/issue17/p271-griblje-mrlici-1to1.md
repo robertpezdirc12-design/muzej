@@ -329,3 +329,19 @@ V tem delu knjige so vzroki smrti deloma vpisani nemško (v kurzivi); prepisani 
 | b139 | 5. 9. 1818 | Georgius Klobutshar | 48 | m | 6 | vzrok nemško [~] |
 
 **Opažanja dela 14 (01734):** 10 gribljskih vpisov. Zadnji vpis na b137 (Joan Burgharth, Griblje 55, 23. 1. 1818) je v viru prečrtan; namesto njega je na b138 vpisan Joan Burghart (29. 1. 1818, h. 55, 67, Senectus) — prečrtani vpis ni štet, podobnost je le zabeležena, brez sklepa o istovetnosti.
+
+## Knjiga 01734, del 15: slike b140–b142 (november 1818 – december 1819)
+
+| Slika | Datum | Pokojni/-a | Hiša | Spol | Starost | Vzrok / opomba |
+|---|---|---|---|---|---|---|
+| b140 | 19. 11. 1818 | Mathias Lukanitsch | 7 | m | 9 | vzrok nemško [~] |
+| b140 | 9. 1. 1819 | Jochan Milley | 29 | m | 13 dni | »Frais« (nem.) |
+| b141 | 9. 2. 1819 | Mathe Shimitz | 60 | m | 84 | vzrok nemško [~] |
+| b141 | 20. 2. 1819 | Catharina Brinz | 24 | ž | 78 | vzrok nemško [~] |
+| b141 | 26. 2. 1819 | Catharina Pilla | 44 | ž | 40 | »Ex Vet… Parochio Podzemelj« [~]; vzrok nemško [~] |
+| b141 | 26. 3. 1819 | Maria Philak | 14 | ž | 56 | vzrok nemško [~] |
+| b142 | 22. 5. 1819 | Anna Brinz | 24 | ž | 10 | vzrok nemško [~] |
+| b142 | 17. 7. 1819 | Georg Malleshitsch | 30 | m | 40 | vzrok nemško (pljučna bolezen) [~] |
+| b142 | 4. 12. 1819 | [brez imena] | 31 |  |  | v viru »Von Marko … ein Kind« [~]; »tott geboren« (mrtvorojen) |
+
+**Opažanja dela 15 (01734):** 9 gribljskih vpisov. Nemški vzroki smrti v kurzivi so v tem delu večinoma težko berljivi in so označeni `[~]`. Zadnji vpis na b142 je mrtvorojen otrok brez imena.
