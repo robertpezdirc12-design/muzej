@@ -630,10 +630,10 @@ Slika b001 je platnica, b002 naslovni list (»Podzemelj R 1848–1870«). Nova k
 | b016 | 21. 12. 1849 | Katharina | Griblje 32 | Mathias [~] | Maria [~] | Mathias [~], Eva [~] |
 | b016 | 1. 1. 1850 | Katharina | Griblje 8 | Michael Jakoščič | Katharina Jurajščič | Johann Jakoščič, Anna Dragoš |
 | b017 | 14. 1. 1850 | Johann | Griblje 21 | Johann Pošek | Barbara Dragoš | Markus [~], Margaretha Milch |
-| b017 | 20. 1. 1850 | Maria | Griblje 24 | Mathias [~] | Katharina [~] | Georg [~], Katharina Milch |
+| b017 | 20. 1. 1850 | Maria | Griblje 24 | Mathias Lirič | Katharina [~] | Georg [~], Katharina Milch |
 | b017 | 6. 2. 1850 | Georg | Griblje 10 | Georg Jakoščič | Katharina [~] | Georg [~], Katharina [~] |
 | b018 | 10. 3. 1850 | Joseph | Griblje 4 | Georg [~] | Katharina Puja | Joseph Kovač, Maria Novak |
-| b018 | 21. 3. 1850 | Maria | Griblje 24 | Johann [~] | Anna [~] | Georg Jakoščič, [~] |
+| b018 | 21. 3. 1850 | Maria | Griblje 24 | Johann Michalič | Anna Rambich | Georg Jakoščič, [~] |
 | b018 | 22. 3. 1850 | Maria | Griblje 42 | **Georg Pedirz** | Katharina Starašinič | **Markus Pedirz**, **Maria Pedirz** |
 
 **Opažanja dela 4 (01731):** 13 vpisov; v tej knjigi skupaj 74, v obeh knjigah 426.
@@ -642,11 +642,11 @@ Slika b001 je platnica, b002 naslovni list (»Podzemelj R 1848–1870«). Nova k
 
 | Slika | Datum | Otrok | Hiša | Oče | Mati | Botra / boter |
 |---|---|---|---|---|---|---|
-| b019 | 1. 4. 1850 | Georg | Griblje 2 | Johann [~] | Anna [~] | Anton Jakoščič, Katharina [~] |
+| b019 | 1. 4. 1850 | Georg | Griblje 2 | Johann Klebec | Anna Pedirz | Anton Jakoščič, Katharina [~] |
 | b019 | 20. 4. 1850 | N. Milch (mrtvorojen) | Griblje 22 | [~] Milch | [~] | — (mrtvorojen) |
-| b019 | 23. 4. 1850 | Georg | Griblje 16 | Mathias Klobučar | Margaretha [~] | Markus Milch, Katharina [~] |
+| b019 | 23. 4. 1850 | Georg | Griblje 16 | Mathias Klobučar | Margaretha Šulbe | Markus Milch, Katharina [~] |
 | b019 | 28. 4. 1850 | Markus | Griblje 30 | **Markus Pedirz** | Anna [~] | Georg [~], Katharina [~] |
-| b020 | 15. 5. 1850 | Peter | Griblje 20 | Georg [~] | Anna Pedirz | Markus Jakoščič, [~] |
+| b020 | 15. 5. 1850 | Peter | Griblje 20 | Georg Husič | Anna Pedirz | Markus Jakoščič, [~] |
 | b020 | 16. 5. 1850 | Jakob | Griblje 20 | Martin Simonič | Agnes [~] | Georg [~], Maria [~] |
 | b020 | 24. 5. 1850 | Johann | Griblje 41 | **Georg Pedirz** | Anna [~] | Nikolaus [~], Maria [~] |
 | b020 | 6. 6. 1850 | Katharina | Griblje 34 | **Georg Pedirz** | Anna [~] | **Georg Pedirz**, Katharina Novak |

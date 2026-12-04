@@ -2029,3 +2029,10 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 - b014: Michael (h. 24) je nezakonski (oče ni vpisan); mati Mathias-a (h. 23) **Katharina Leisig**, mati Barbara (h. 2) **Katharina Šugelj** (vir »Schugel«). Očeta obeh Martinov ostajata [~].
 - b015: oče Anna-e (h. 23) **Michael Jurajščič**; Agnes (h. 69) in mati Maria-e (h. 36) tudi pri 4× neenolični.
 - b016: mati Katharina-e (h. 8, 1. 1. 1850) **Katharina Jurajščič**; starša Katharina-e (h. 32) neenolična.
+
+## Nadaljevanje 355: Ponovna preverba 01731 b017–b020 (P756–P757)
+
+- b017: oče Maria-e (h. 24) **Mathias Lirič** (vir »Lirinz«); mati ostaja [~].
+- b018: starša Maria-e (h. 24) **Johann Michalič × Anna Rambich** (isti par in boter Georg Jakoščič kot 1853 pri h. 24); oče Josepha (h. 4) tudi pri 4× neenoličen.
+- b019: starša Georga (h. 2) **Johann Klebec × Anna Pedirz** (vir »Klebetz/Pedirz«); mati Georga (h. 16) **Margaretha Šulbe** (vir »Schulbe«); mati Markusa (h. 30) neenolična.
+- b020: oče Petra (h. 20) **Georg Husič**; mati Jakoba (h. 20) ter starša Johanna (h. 41) in Katharina-e (h. 34) neenolični.

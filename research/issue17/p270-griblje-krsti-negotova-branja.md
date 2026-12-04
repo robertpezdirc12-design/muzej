@@ -8,10 +8,10 @@ Pregled je izpeljan iz registra `p269-griblje-krsti-register.csv` (prepis p268, 
 |---|---:|---:|---:|---:|---:|---:|
 | 01729 | 516 | 101 | 12 | 20 | 83 | 8 |
 | 01730 | 352 | 81 | 30 | 42 | 72 | 4 |
-| 01731 | 425 | 202 | 71 | 88 | 168 | 2 |
+| 01731 | 425 | 202 | 67 | 85 | 168 | 2 |
 | 04104 | 293 | 6 | 2 | 0 | 4 | 0 |
 
-Kontrolni seznam (očetov ali materin priimek negotov/manjka): **240 vpisov**. Pri preverbi ima prednost očetov priimek, ker nosi družinsko pripadnost otroka v poznejših virih.
+Kontrolni seznam (očetov ali materin priimek negotov/manjka): **236 vpisov**. Pri preverbi ima prednost očetov priimek, ker nosi družinsko pripadnost otroka v poznejših virih.
 
 ## Kontrolni seznam
 
@@ -142,15 +142,11 @@ Kontrolni seznam (očetov ali materin priimek negotov/manjka): **240 vpisov**. P
 | 01731 / b015 | 8. 11. 1849 | Agnes | 69 | [~] | Maria [~] | očetov priimek, materin priimek |
 | 01731 / b015 | 17. 11. 1849 | Anna | 23 | Michael Jurajščič | Maria [~] | materin priimek |
 | 01731 / b016 | 21. 12. 1849 | Katharina | 32 | Mathias [~] | Maria [~] | očetov priimek, materin priimek |
-| 01731 / b017 | 20. 1. 1850 | Maria | 24 | Mathias [~] | Katharina [~] | očetov priimek, materin priimek |
+| 01731 / b017 | 20. 1. 1850 | Maria | 24 | Mathias Lirič | Katharina [~] | materin priimek |
 | 01731 / b017 | 6. 2. 1850 | Georg | 10 | Georg Jakoščič | Katharina [~] | materin priimek |
 | 01731 / b018 | 10. 3. 1850 | Joseph | 4 | Georg [~] | Katharina Puja | očetov priimek |
-| 01731 / b018 | 21. 3. 1850 | Maria | 24 | Johann [~] | Anna [~] | očetov priimek, materin priimek |
-| 01731 / b019 | 1. 4. 1850 | Georg | 2 | Johann [~] | Anna [~] | očetov priimek, materin priimek |
 | 01731 / b019 | 20. 4. 1850 | N. Milch (mrtvorojen) | 22 | [~] Milch | [~] | očetov priimek, materin priimek |
-| 01731 / b019 | 23. 4. 1850 | Georg | 16 | Mathias Klobučar | Margaretha [~] | materin priimek |
 | 01731 / b019 | 28. 4. 1850 | Markus | 30 | **Markus Pedirz** | Anna [~] | materin priimek |
-| 01731 / b020 | 15. 5. 1850 | Peter | 20 | Georg [~] | Anna Pedirz | očetov priimek |
 | 01731 / b020 | 16. 5. 1850 | Jakob | 20 | Martin Simonič | Agnes [~] | materin priimek |
 | 01731 / b020 | 24. 5. 1850 | Johann | 41 | **Georg Pedirz** | Anna [~] | materin priimek |
 | 01731 / b020 | 6. 6. 1850 | Katharina | 34 | **Georg Pedirz** | Anna [~] | materin priimek |

@@ -10,9 +10,9 @@ Izpeljano programsko iz imenskega prepisa `p268-griblje-krsti-1to1.md` (skripta 
 |---|---|---:|---:|---:|
 | 01729 | 1797–1828 | 516 | 11 | 70 |
 | 01730 | 1829–1847 | 352 | 40 | 71 |
-| 01731 | 1848–1870 | 425 | 84 | 75 |
+| 01731 | 1848–1870 | 425 | 80 | 75 |
 | 04104 | 1871–1885 | 293 | 13 | 74 |
-| **Skupaj** | **1797–1885** | **1586** | **148** | — |
+| **Skupaj** | **1797–1885** | **1586** | **144** | — |
 
 ## Najpogostejši priimki očetov (v vseh knjigah, oblike ločeno)
 
@@ -30,8 +30,8 @@ Izpeljano programsko iz imenskega prepisa `p268-griblje-krsti-1to1.md` (skripta 
 | Jakovčič | 28 |
 | Krischan | 26 |
 | Požek | 24 |
+| Husič | 23 |
 | Pošek | 22 |
-| Husič | 22 |
 | Milch | 21 |
 | Millek | 20 |
 | Strauss | 20 |
@@ -99,8 +99,8 @@ Izpeljano programsko iz imenskega prepisa `p268-griblje-krsti-1to1.md` (skripta 
 | Šimic | 10 |
 | Krischan | 10 |
 | Filak | 10 |
+| Husič | 10 |
 | Simić | 10 |
-| Husič | 9 |
 | Milch | 9 |
 | Želko | 7 |
 
@@ -132,7 +132,7 @@ Izpeljano programsko iz imenskega prepisa `p268-griblje-krsti-1to1.md` (skripta 
 | Križan | 268 |
 | Klobučar | 244 |
 | Brinc | 202 |
-| Pedirz | 198 |
+| Pedirz | 199 |
 | Pezdirec | 195 |
 | Filak | 181 |
 | Šimec | 171 |
@@ -150,7 +150,7 @@ Izpeljano programsko iz imenskega prepisa `p268-griblje-krsti-1to1.md` (skripta 
 | Malešič | 71 |
 | Brodarič | 70 |
 | Urik | 66 |
-| Husič | 59 |
+| Husič | 60 |
 | Strauss | 53 |
 | Peček | 52 |
 
@@ -160,7 +160,7 @@ Izpeljano programsko iz imenskega prepisa `p268-griblje-krsti-1to1.md` (skripta 
 
 | Oblika | 01729 | 01730 | 01731 | 04104 | Skupaj |
 |---|---:|---:|---:|---:|---:|
-| Pedirz | 0 | 125 | 73 | 0 | 198 |
+| Pedirz | 0 | 125 | 74 | 0 | 199 |
 | Pezdirec | 0 | 0 | 90 | 105 | 195 |
 | Pezdirc | 130 | 0 | 0 | 0 | 130 |
 | Pesdirz | 77 | 31 | 0 | 0 | 108 |
@@ -184,7 +184,7 @@ Izpeljano programsko iz imenskega prepisa `p268-griblje-krsti-1to1.md` (skripta 
 | Padirca | 0 | 0 | 1 | 0 | 1 |
 | Pedice | 0 | 0 | 1 | 0 | 1 |
 | Perdič | 0 | 0 | 0 | 1 | 1 |
-| **Skupaj** | **298** | **191** | **200** | **127** | **816** |
+| **Skupaj** | **298** | **191** | **201** | **127** | **817** |
 
 ## Opombe
 

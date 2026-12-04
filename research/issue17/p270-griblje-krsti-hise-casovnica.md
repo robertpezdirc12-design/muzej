@@ -69,7 +69,7 @@ Skupaj 1586 vpisov; 81 različnih hišnih številk (1–88, ne vse so zasedene);
 | 9. 3. 1848 | Katharina | Mathias Novak | Katharina [~] | 01731 / b004 |
 | 14. 4. 1849 | Anna | Anton Jakoščič | Katharina Jakoščič | 01731 / b009 |
 | 28. 9. 1849 | Barbara | Martin [~] | Katharina Šugelj | 01731 / b014 |
-| 1. 4. 1850 | Georg | Johann [~] | Anna [~] | 01731 / b019 |
+| 1. 4. 1850 | Georg | Johann Klebec | Anna Pedirz | 01731 / b019 |
 | 6. 12. 1850 | Maria | Anton Jakoščič | Katharina Pedirz | 01731 / b026 |
 | 18. 6. 1854 | Markus | Johann [~] | **Anna Pedirz** | 01731 / b047 |
 | 5./6. 10. 1877 | Johann | Peter Klebec | Maria Jakoščič | 04104 / b088 |
@@ -479,7 +479,7 @@ Skupaj 1586 vpisov; 81 različnih hišnih številk (1–88, ne vse so zasedene);
 | 6. 1. 1846 | Maria | Mathias Filak | Anna Gregorič | 01730 / b118 |
 | 3. 2. 1846 | Dorothea | Mathias Klobučar | Katharina Jakoščič | 01730 / b119 |
 | 24. 1. 1848 | Maria | Mathias Klobučar | Maria Šulbe | 01731 / b003 |
-| 23. 4. 1850 | Georg | Mathias Klobučar | Margaretha [~] | 01731 / b019 |
+| 23. 4. 1850 | Georg | Mathias Klobučar | Margaretha Šulbe | 01731 / b019 |
 | 9. 6. 1853 | Anna | Mathias Filak | Anna Gregorič | 01731 / b040 |
 | 10. 3. 1873 | Anna | Mathias Filak | Anna Nemanič | 04104 / b028 |
 | 19./20. 5. 1876 | Joannes | Mathias Filak | Anna Nemanić | 04104 / b069 |
@@ -615,7 +615,7 @@ Skupaj 1586 vpisov; 81 različnih hišnih številk (1–88, ne vse so zasedene);
 | 25. 10. 1845 | Martin | **Marcus Pedirz** | Anna Krischan | 01730 / b115 |
 | 8. 12. 1847 | Agnes | Markus [~] | Maria [~] | 01730 / b141 |
 | 20. 11. 1848 | Nikolaus | **Markus Pedirz** | Anna Jakoščič | 01731 / b007 |
-| 15. 5. 1850 | Peter | Georg [~] | Anna Pedirz | 01731 / b020 |
+| 15. 5. 1850 | Peter | Georg Husič | Anna Pedirz | 01731 / b020 |
 | 16. 5. 1850 | Jakob | Martin Simonič | Agnes [~] | 01731 / b020 |
 | 17. 12. 1850 | Katharina | Mathias Filak | Katharina [~] | 01731 / b026 |
 | 16. 3. 1852 | Anna | **Markus Pedirz** | Anna Krischan | 01731 / b034 |
@@ -763,8 +763,8 @@ Skupaj 1586 vpisov; 81 različnih hišnih številk (1–88, ne vse so zasedene);
 | 28. 1. 1848 | Katharina | Jakob Anders | Anna [~] | 01731 / b003 |
 | 5. 1. 1849 | Dorothea | Mathias Filak | Anna Strauß | 01731 / b008 |
 | 11. 9. 1849 | Michael | — (nezakonski) | Anna Leljak | 01731 / b014 |
-| 20. 1. 1850 | Maria | Mathias [~] | Katharina [~] | 01731 / b017 |
-| 21. 3. 1850 | Maria | Johann [~] | Anna [~] | 01731 / b018 |
+| 20. 1. 1850 | Maria | Mathias Lirič | Katharina [~] | 01731 / b017 |
+| 21. 3. 1850 | Maria | Johann Michalič | Anna Rambich | 01731 / b018 |
 | 22. 11. 1850 | Jakob | Jakob [~] | Maria Leljak | 01731 / b026 |
 | 20. 4. 1851 | Georg | Jakob [~] | Anna Štegina | 01731 / b029 |
 | 15. 8. 1852 | Anna | Jakob [~] | Maria [~] | 01731 / b036 |
