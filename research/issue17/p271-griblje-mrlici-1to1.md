@@ -1685,3 +1685,19 @@ Nov tiskan obrazec »Sterb-Buch«: datum smrti/pokopa, kraj, hišna št., ime in
 | b040 | 26. 3. 1864 | Georg [priimek ~] | 45 | m | 73 | Altersschwäche |
 
 **Opažanja dela 13 (04106):** 5 gribljskih vpisov; sliki b038 in b039 brez gribljskih vpisov.
+
+## Knjiga 04106, del 14: slike b041–b043 (april 1864 – avgust 1864)
+
+| Slika | Datum smrti | Pokojni/-a | Hiša | Spol | Starost | Vzrok / opomba |
+|---|---|---|---|---|---|---|
+| b041 | 9. 4. 1864 | Michael Pezdirc | 14 | m | 6 mes. | Schwäche [~]; v viru priimek zapisan »Pezdirc« |
+| b041 | 24. 4. 1864 | Georg [priimek ~] | 5 | m | 70 | Altersschwäche |
+| b041 | 4. 5. 1864 | Anna [priimek ~] | 1 | ž | 22 | Abzehrung |
+| b042 | 7. 5. 1864 | Mathias [priimek ~] | 16 | m | 56 | Gehirnentzündung |
+| b042 | 16. 5. 1864 | Mathias [priimek ~] | 34 | m | 63 | Altersschwäche |
+| b042 | 16. 5. 1864 | Peter [priimek ~] | 18 | m | 64 | Altersschwäche |
+| b042 | 17. 5. 1864 | Peter [priimek ~] | 1 | m | 1 | Fraisen |
+| b042 | 22. 5. 1864 | Maria [priimek ~] | 67 | ž | 6 mes. | Fraisen |
+| b042 | 22. 6. 1864 | Anna [priimek ~] | 71 | ž | 1 | Abzehrung |
+
+**Opažanja dela 14 (04106):** 9 gribljskih vpisov; slika b043 brez gribljskih vpisov. Oblika »Pezdirc«: Michael (apr. 1864, h. 14, 6 mes.).

@@ -3087,3 +3087,9 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 
 - V `p271` dodan del 13 knjige 04106: slike b038–b040 (julij 1863 – marec 1864), 5 gribljskih vpisov; skupaj zdaj 1027 vpisov.
 - Naslednji korak: 04106 b041 naprej.
+
+### §529 (P975): Mrliški prepis 04106 b041–b043
+
+- V `p271` dodan del 14 knjige 04106: slike b041–b043 (april – avgust 1864), 9 gribljskih vpisov; skupaj zdaj 1036 vpisov.
+- »Pezdirc«: Michael (h. 14, apr. 1864).
+- Naslednji korak: 04106 b044 naprej.
