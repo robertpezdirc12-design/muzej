@@ -3054,3 +3054,9 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 - V `p271` dodan del 7 knjige 04106: slike b020–b022 (januar – maj 1860), 5 gribljskih vpisov; skupaj zdaj 992 vpisov.
 - »Pezdirc«: Mathias (h. 50, 64 let, maj 1860).
 - Naslednji korak: 04106 b023 naprej.
+
+### §523 (P969): Mrliški prepis 04106 b023–b025
+
+- V `p271` dodan del 8 knjige 04106: slike b023–b025 (julij – december 1860), 4 gribljski vpisi; skupaj zdaj 996 vpisov.
+- »Pezdirc«: Mathias (h. 40, nov. 1860).
+- Naslednji korak: 04106 b026 naprej.

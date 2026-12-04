@@ -1608,3 +1608,14 @@ Nov tiskan obrazec »Sterb-Buch«: datum smrti/pokopa, kraj, hišna št., ime in
 | b022 | 16. 5. 1860 | Katharina [priimek ~] | 58 | ž | 8 mes. | Würmer |
 
 **Opažanja dela 7 (04106):** 5 gribljskih vpisov. Oblika »Pezdirc«: Mathias (1. 5. 1860, h. 50, 64 let).
+
+## Knjiga 04106, del 8: slike b023–b025 (julij 1860 – december 1860)
+
+| Slika | Datum smrti | Pokojni/-a | Hiša | Spol | Starost | Vzrok / opomba |
+|---|---|---|---|---|---|---|
+| b024 | 10. 10. 1860 | Barbara [priimek ~] | 24 | ž | 23 | Kindbettfieber |
+| b024 | 9. 11. 1860 | Mathias Pezdirc | 40 | m | 54 | Abzehrung [~]; v viru priimek zapisan »Pezdirc« |
+| b025 | 10. 12. 1860 | Katharina [priimek ~] | 57 | ž | 6 dni | Convulsionen |
+| b025 | 13. 12. 1860 | Katharina [priimek ~] | 57 | ž | 37 | Kindbettfieber |
+
+**Opažanja dela 8 (04106):** 4 gribljski vpisi; slika b023 brez gribljskih vpisov. Oblika »Pezdirc«: Mathias (nov. 1860, h. 40). Vpisa b025 (otrok 10. 12. in ženska 13. 12., ista hiša 57) sta v viru ločeni vrstici — šteta oba, brez sklepa o sorodstvu.
