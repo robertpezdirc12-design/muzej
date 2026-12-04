@@ -658,7 +658,7 @@ Slika b001 je platnica, b002 naslovni list (»Podzemelj R 1848–1870«). Nova k
 | Slika | Datum | Otrok | Hiša | Oče | Mati | Botra / boter |
 |---|---|---|---|---|---|---|
 | b023 | 15. 6. 1850 | N. (mrtvorojen) | Griblje 74 | Markus Leisig | Anna Maria Ludwig | — (mrtvorojen) |
-| b023 | 18. 6. 1850 | Maria | Griblje 35 | Nikolaus Krischan | Katharina Filak | Nikolaus [~], Barbara [~] |
+| b023 | 18. 6. 1850 | Maria | Griblje 35 | Nikolaus Krischan | Katharina Filak | Nikolaus [~], Barbara Štrucelj |
 | b023 | 9. 7. 1850 | Peter | Griblje 3 | Anton Jakoščič | Maria Šulbe | Mathias Husič, Margaretha Starašinič |
 | b023 | 12. 7. 1850 | Peter | Griblje 53 | Anton Šimic | Maria Pošek | Markus Husič, Maria Stubler |
 | b024 | 2. 8. 1850 | Anna | Griblje 36 | Johann Šimic | Maria Jakoščič | Johann Krischan, Maria Stubler |
@@ -730,7 +730,7 @@ Slika b001 je platnica, b002 naslovni list (»Podzemelj R 1848–1870«). Nova k
 | b037 | 22. 11. 1852 | Katharina | Griblje 10 | Markus Ruman | Anna Bala | Johann Paul, Katharina Šunič |
 | b037 | 5. 1. 1853 | Markus | Griblje 68 | Markus Urik | Maria Tomašič | Johann Pošek, Maria Šimic |
 | b038 | 7. 1. 1853 | Nikolaus | Griblje 15 | Nikolaus Milch | Maria Jaklič | Johann Paul, Maria Šimic |
-| b038 | 25. 1. 1853 | Katharina | Griblje 31 | Anton Weiß | Maria Filak | Mathias Starašinič, Maria [~] |
+| b038 | 25. 1. 1853 | Katharina | Griblje 31 | Anton Weiß | Maria Filak | Mathias Starašinič, Maria Husič |
 | b038 | 5. 2. 1853 | Anna | Griblje 42 | **Georg Pedirz** | Katharina Tomašič | **Markus Pedirz**, **Maria Pedirz** |
 | b038 | 19. 2. 1853 | Mathias | Griblje 30 | **Markus Pedirz** | Anna Šunič | **Georg Pedirz**, Katharina Husič |
 
@@ -745,15 +745,15 @@ Slika b001 je platnica, b002 naslovni list (»Podzemelj R 1848–1870«). Nova k
 | b039 | 17. 4. 1853 | Barbara | Griblje 13 | Mathias Jakoščič | Maria Pedirz | **Anton Pedirz**, Maria Pošek |
 | b040 | 12. 5. 1853 | Barbara | Griblje 6 | Johann Jakoščič | Anna Dragoš | Johann Dragoš, Anna Dragoš |
 | b040 | 9. 6. 1853 | Anna | Griblje 16 | Mathias Filak | Anna Gregorič | Johann Leisig, Katharina Leisig |
-| b040 | 16. 6. 1853 | Barbara | Griblje 69 | Johann Krischan | Maria Šimic | Markus Pedirz, Maria [~] |
+| b040 | 16. 6. 1853 | Barbara | Griblje 69 | Johann Krischan | Maria Šimic | Markus Pedirz, Maria Šimic |
 | b041 | 24. 6. 1853 | Anna | Griblje 20 | Martin Simonič | Agnes [~] | Georg [~], Maria [~] |
 | b041 | 29. 6. 1853 | Peter | Griblje 3 | Martin Strauß | Maria Filak | Martin [~], Eva [~] |
 | b041 | 25. 7. 1853 | Maria | Griblje 3 | Nikolaus Ludwig | Katharina Šulbe | Anton Jakoščič, Maria Jakoščič |
 | b041 | 26. 7. 1853 | Jakob | Griblje 4 | Georg Lustik | Katharina Puja | Joseph [~], Maria Novak |
-| b041 | 8. 8. 1853 | Johann | Griblje 12 | Joseph Janežič | Maria Jakoščič | Mathias [~], Margaretha [~] |
-| b041 | 12. 8. 1853 | Barbara (dvojčica) | Griblje [~] | Mathias Novak | Katharina Šugelj | Mathias [~], Maria Gregorič |
+| b041 | 8. 8. 1853 | Johann | Griblje 12 | Joseph Janežič | Maria Jakoščič | Mathias Husič, Margaretha Starašinič |
+| b041 | 12. 8. 1853 | Barbara (dvojčica) | Griblje [~] | Mathias Novak | Katharina Šugelj | Mathias Mamutič, Maria Gregorič |
 | b042 | 30. 8. 1853 | Rosalia (nezakonska) | Griblje 19 | — (nezakonski) | Anna [~] | Joseph [~], Margaretha [~] |
-| b042 | 12. 9. 1853 | Mathias | Griblje 4 | Mathias Ludwig | Katharina Pošek | Johann [~], Maria [~] |
+| b042 | 12. 9. 1853 | Mathias | Griblje 4 | Mathias Ludwig | Katharina Pošek | Johann Mihalič, Maria Jakoščič |
 | b042 | 23. 9. 1853 | Johann | Griblje 24 | Johann Michalič | Anna Rambich | Georg Jakoščič, Katharina [~] |
 
 **Opažanja dela 10 (01731):** 15 vpisov; v tej knjigi skupaj 152, v obeh knjigah 504.

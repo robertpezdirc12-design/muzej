@@ -2412,3 +2412,12 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 - b035: botra Ane (29. 7.) Anton Weiß in **Katharina Pedirz**.
 - b036: botra Johanna (21. 10.) **Georg in Barbara Jakoščič**; botra Barbare (24. 10.) **Katharina Štrucelj** (Jakob negotov).
 - Brez spremembe: b031 Nikolaus, b035 Katharina (Eva »Romop…«), b036 Anna (Anna »Romop…«).
+
+## Nadaljevanje 418: Pregled botrov 01731 b038–b043 (P861)
+
+- b038: botra Katharina (25. 1.) Mathias Starašinič in **Maria Husič**.
+- b040: botra Barbare (16. 6.) Markus Pedirz in **Maria Šimic**.
+- b041: botra Johanna (8. 8.) **Mathias Husič in Margaretha Starašinič**; dvojčice Barbare **Mathias Mamutič** (Maria Gregorič).
+- b042: botra Mathiasa (12. 9.) **Johann Mihalič in Maria Jakoščič**.
+- b043: botra Mathiasa (4. 11.) **Barbara Štrucelj** (Nikolaus negotov).
+- Brez spremembe: b039 nezakonska Joseph in Johann, b041 Anna/Peter/Jakob, b042 Rosalia in Johann (Katharina »Moj…«), b043 Anna, b044 še v pregledu.
