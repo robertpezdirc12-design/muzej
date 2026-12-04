@@ -2293,3 +2293,9 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 - 04104 b183: očetov priimek (Georg, h. 32, 1884) tudi na 3× izrezu le »Sustovii« — brez zanesljive normalizacije, brez spremembe.
 - 01731 b003: mati Katharine (h. 18, 1848) **Maria Švenig** (»Maria Schwenigna«, Georg Šulbe). Priimek Schwenig/Švenig se v tej knjigi ponavlja (prim. b133, b138, b140 v 01730/01731 zapisih).
 - Brez spremembe: 01731 b003 Katharina h. 24 (mati Anna »Sch…«, Jakob Anders) in Mathias h. 23, b004 Katharina h. 2, Markus h. 6 ter Johann h. 21 (oče Mathias »Lellin…«, mati Maria Jakoščič) — tudi na 4× izrezih neenolični oz. zdrsnjena poravnava vrstic.
+
+## Nadaljevanje 398: 01731 b005, b006, b020 brez sprememb (P839)
+
+- b005: mati Georga (h. 32, 1848, Johann Pedirz) »Maria Lerinz« — med Lerinc/Lorenc neenolično.
+- b006: Katharina h. 12, Michael h. 9 (Jakob Klobučar) in Maria h. 58 — materini priimki tudi na 2× tretjinah neenolični; poravnava vrstic med levo in desno stranjo ni zanesljiva.
+- b020: mati Jacoba (h. 20, 1850, Martin Simonič) »Agnes Jadl…« — neenolično, ostane [~].
