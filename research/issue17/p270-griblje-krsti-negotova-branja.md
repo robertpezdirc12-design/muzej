@@ -7,11 +7,11 @@ Pregled je izpeljan iz registra `p269-griblje-krsti-register.csv` (prepis p268, 
 | Knjiga | Vpisov | Vpisov z vsaj enim [~] | [~] pri očetu | [~] pri materi | [~] pri botrih | [~] pri otroku/datumu |
 |---|---:|---:|---:|---:|---:|---:|
 | 01729 | 516 | 115 | 26 | 43 | 86 | 8 |
-| 01730 | 352 | 82 | 33 | 43 | 74 | 4 |
+| 01730 | 352 | 81 | 30 | 42 | 72 | 4 |
 | 01731 | 425 | 206 | 83 | 98 | 168 | 2 |
 | 04104 | 293 | 6 | 2 | 0 | 4 | 0 |
 
-Kontrolni seznam (očetov ali materin priimek negotov/manjka): **281 vpisov**. Pri preverbi ima prednost očetov priimek, ker nosi družinsko pripadnost otroka v poznejših virih.
+Kontrolni seznam (očetov ali materin priimek negotov/manjka): **279 vpisov**. Pri preverbi ima prednost očetov priimek, ker nosi družinsko pripadnost otroka v poznejših virih.
 
 ## Kontrolni seznam
 
@@ -101,9 +101,7 @@ Kontrolni seznam (očetov ali materin priimek negotov/manjka): **281 vpisov**. P
 | 01730 / b103 | 2. 5. 1844 | Maria (nezakonska) | 60 | (oče ni vpisan) | Katharina Kralj | očetov priimek |
 | 01730 / b108 | 10. 1. 1845 | Maria | 66 | (oče ni vpisan) | Anna Krischan | očetov priimek |
 | 01730 / b109 | 31. 1. 1845 | Mathias (nezakonski) | 67 | N. N. (neznan) | Maria [~] | materin priimek |
-| 01730 / b112 | 17. 6. 1845 | Andreas [~] | 26 | [~] | Maria Klobučar | očetov priimek |
-| 01730 / b112 | 20. 7. 1845 | Andreas | 51 | **Andreas Pedirz** [~] | Maria Filak | očetov priimek |
-| 01730 / b113 | 4. 8. 1845 | Jakob | 26 | [~] | [~] | očetov priimek, materin priimek |
+| 01730 / b113 | 4. 8. 1845 | Jakob | 26 | — (oče ni vpisan) | Barbara Lirič | očetov priimek |
 | 01730 / b113 | 12. 8. 1845 | Maria | 9 | Johann Jakoščič | Maria [~] | materin priimek |
 | 01730 / b113 | 31. 8. 1845 | Anna |  | [~] | Anna [~] | očetov priimek, materin priimek |
 | 01730 / b116 | 2. 12. 1845 | Johann | 17 | Martin [~] | **Catharina Pedirz** [~] | očetov priimek, materin priimek |

@@ -1961,3 +1961,8 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 
 - Popravki: b160 oče Ana-e (h. 33) Mathias Dehlič (v viru »Deslisch«; isti par Mathias Dehlič × Maria Husić, h. 33, tudi 1872 v 04104 b020); b018 mati Maria-e (h. 42) Katharina Starašinič; b020 mati Petra (h. 20) Anna Pedirz, oče Jakoba (h. 20) Martin Simonič in oče Katharina-e (h. 34) Georg Pedirz.
 - Ostala mesta na b015 (Agnes h. 69, Anna h. 23, mati Maria-e h. 36) ter več botrov na b018/b020 tudi na 2× povečavi ostajajo negotova in obdržijo [~].
+
+## Nadaljevanje 343: Ponovna preverba težke kurzive 01730, b112–b113 (1845) na 2× izrezih (P734–P735)
+
+- Popravki: b112 oče (h. 26) Johann Lirič (mati Maria Klobučar potrjena), botra Mathias Krischan in Anna Lirič; oče Andreas-a (h. 51) potrjen Andreas Pedirz, botra Markus Pedirz in Martin Krischan; b113 pri Jakobu (h. 26) oče v viru ni vpisan, mati Barbara Lirič, botra Maria Klobučar (boter Joseph ostaja [~]).
+- Ime otroka na b112 (h. 26) in več priimkov na b113 (mati Maria-e h. 9, Anna 31. 8.) tudi na povečavi ostajajo negotovi.

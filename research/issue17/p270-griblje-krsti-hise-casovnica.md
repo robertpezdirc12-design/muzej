@@ -823,8 +823,8 @@ Skupaj 1586 vpisov; 81 različnih hišnih številk (1–88, ne vse so zasedene);
 | 20. 11. 1833 | Katarina | Johann Brinc | Maria Strauss | 01730 / b027 |
 | 1. 8. 1836 | Margareth | Johann Brinc | Maria Franz | 01730 / b044 |
 | 1. 12. 1838 | Margareth | Johann Brinc | Maria Strauss | 01730 / b061 |
-| 17. 6. 1845 | Andreas [~] | [~] | Maria Klobučar | 01730 / b112 |
-| 4. 8. 1845 | Jakob | [~] | [~] | 01730 / b113 |
+| 17. 6. 1845 | Andreas [~] | Johann Lirič | Maria Klobučar | 01730 / b112 |
+| 4. 8. 1845 | Jakob | — (oče ni vpisan) | Barbara Lirič | 01730 / b113 |
 | 18. 3. 1846 | Georg | Mathias [~] | Maria [~] | 01730 / b121 |
 | 12. 10. 1847 | Thomas | Jakob [~] | Maria [~] | 01730 / b138 |
 | 24. 6. 1848 | Mathias | Johann [~] | Maria Klobučar | 01731 / b005 |
@@ -1491,7 +1491,7 @@ Skupaj 1586 vpisov; 81 različnih hišnih številk (1–88, ne vse so zasedene);
 | 3. 7. 1835 | Anna | Peter Vrik | **Dorothea Pesdirz** | 01730 / b037 |
 | 17. 11. 1839 | Nicolaus | Peter Vuk | **Dorothea Pedirz** | 01730 / b069 |
 | 10. 10. 1840 | Katharina | Peter Krischan | Anna Šimic | 01730 / b075 |
-| 20. 7. 1845 | Andreas | **Andreas Pedirz** [~] | Maria Filak | 01730 / b112 |
+| 20. 7. 1845 | Andreas | **Andreas Pedirz** | Maria Filak | 01730 / b112 |
 | 25. 1. 1849 | Gregor | Anton Tonc | Maria Filak | 01731 / b008 |
 | 19. 8. 1860 | Catharina | Peter Urik | Maria Filak | 01731 / b093 |
 | 7. 11. 1863 | Nicolaus | Peter Urik | Maria Filak | 01731 / b117 |

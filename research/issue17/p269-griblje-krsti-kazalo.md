@@ -9,10 +9,10 @@ Izpeljano programsko iz imenskega prepisa `p268-griblje-krsti-1to1.md` (skripta 
 | Knjiga | Obdobje | Vpisov | Vpisov brez berljivega očetovega priimka | Različnih hišnih številk |
 |---|---|---:|---:|---:|
 | 01729 | 1797–1828 | 516 | 15 | 70 |
-| 01730 | 1829–1847 | 352 | 41 | 71 |
+| 01730 | 1829–1847 | 352 | 40 | 71 |
 | 01731 | 1848–1870 | 425 | 94 | 75 |
 | 04104 | 1871–1885 | 293 | 13 | 74 |
-| **Skupaj** | **1797–1885** | **1586** | **163** | — |
+| **Skupaj** | **1797–1885** | **1586** | **162** | — |
 
 ## Najpogostejši priimki očetov (v vseh knjigah, oblike ločeno)
 
@@ -130,9 +130,9 @@ Izpeljano programsko iz imenskega prepisa `p268-griblje-krsti-1to1.md` (skripta 
 |---|---:|
 | Jakoščič | 322 |
 | Križan | 268 |
-| Klobučar | 243 |
+| Klobučar | 244 |
 | Brinc | 202 |
-| Pedirz | 197 |
+| Pedirz | 198 |
 | Pezdirec | 195 |
 | Filak | 180 |
 | Šimec | 171 |
@@ -144,7 +144,7 @@ Izpeljano programsko iz imenskega prepisa `p268-griblje-krsti-1to1.md` (skripta 
 | Strucelj | 102 |
 | Šimic | 91 |
 | Požek | 79 |
-| Krischan | 74 |
+| Krischan | 76 |
 | Milek | 71 |
 | Malešič | 71 |
 | Pošek | 71 |
@@ -160,7 +160,7 @@ Izpeljano programsko iz imenskega prepisa `p268-griblje-krsti-1to1.md` (skripta 
 
 | Oblika | 01729 | 01730 | 01731 | 04104 | Skupaj |
 |---|---:|---:|---:|---:|---:|
-| Pedirz | 0 | 124 | 73 | 0 | 197 |
+| Pedirz | 0 | 125 | 73 | 0 | 198 |
 | Pezdirec | 0 | 0 | 90 | 105 | 195 |
 | Pezdirc | 130 | 0 | 0 | 0 | 130 |
 | Pesdirz | 77 | 31 | 0 | 0 | 108 |
@@ -184,7 +184,7 @@ Izpeljano programsko iz imenskega prepisa `p268-griblje-krsti-1to1.md` (skripta 
 | Padirca | 0 | 0 | 1 | 0 | 1 |
 | Pedice | 0 | 0 | 1 | 0 | 1 |
 | Perdič | 0 | 0 | 0 | 1 | 1 |
-| **Skupaj** | **298** | **190** | **200** | **127** | **815** |
+| **Skupaj** | **298** | **191** | **200** | **127** | **816** |
 
 ## Opombe
 

@@ -421,9 +421,9 @@ Na b025 ni gribljskih vpisov.
 | b110 | 2. 4. 1845 | Peter | Griblje 18 | Peter Šimic | Maria Sterbenc | **Johann Pedirz**, Barbara Jakoščič |
 | b111 | 27. 4. 1845 | Georg | Griblje 67 | Georg Pošek | Maria Šmajgl | Mathias Klobučar, Margaretha Milch |
 | b111 | 9. 5. 1845 | Johann | Griblje 52 | **Johann Pedirz** | Anna Pošek | Mathias Strucelj, Catharina Pošek |
-| b112 | 17. 6. 1845 | Andreas [~] | Griblje 26 | [~] | Maria Klobučar | [~], [~] |
-| b112 | 20. 7. 1845 | Andreas | Griblje 51 | **Andreas Pedirz** [~] | Maria Filak | [~], [~] |
-| b113 | 4. 8. 1845 | Jakob | Griblje 26 | [~] | [~] | [~], [~] |
+| b112 | 17. 6. 1845 | Andreas [~] | Griblje 26 | Johann Lirič | Maria Klobučar | Mathias Krischan, Anna Lirič |
+| b112 | 20. 7. 1845 | Andreas | Griblje 51 | **Andreas Pedirz** | Maria Filak | **Markus Pedirz**, Martin Krischan |
+| b113 | 4. 8. 1845 | Jakob | Griblje 26 | — (oče ni vpisan) | Barbara Lirič | Joseph [~], Maria Klobučar |
 | b113 | 12. 8. 1845 | Maria | Griblje 9 | Johann Jakoščič | Maria [~] | Marcus Dragoš, Katharina [~] |
 | b113 | 31. 8. 1845 | Anna | Griblje [~] | [~] | Anna [~] | Georg [~], Maria [~] |
 | b115 | 25. 10. 1845 | Martin | Griblje 20 | **Marcus Pedirz** | Anna Krischan | Michael Milch [~], [~] |
