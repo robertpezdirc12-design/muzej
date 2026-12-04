@@ -192,7 +192,7 @@ Skupaj 1586 vpisov; 81 različnih hišnih številk (1–88, ne vse so zasedene);
 | 11. 10. 1851 | Maria | Johann Jakoščič | Anna Dragoš | 01731 / b031 |
 | 20. 3. 1853 | Johann (nezakonski) | — (nezakonski) | Katharina [~] | 01731 / b039 |
 | 12. 5. 1853 | Barbara | Johann Jakoščič | Anna Dragoš | 01731 / b040 |
-| 1. 1. 1856 | Joseph | Johann [~] | Anna [~] | 01731 / b057 |
+| 1. 1. 1856 | Joseph | Johann Jakoščič | Eva Dragoš | 01731 / b057 |
 | 4. 3. 1858 | Maria | Georg [~] | Katharina Krizman | 01731 / b074 |
 | 10. 6. 1859 | Margareth | Josip Jakoščič | Anna Dragos | 01731 / b084 |
 | 23. 11. 1865 | Katarina | Mathias Jakoščič | Anna Želko | 01731 / b133 |

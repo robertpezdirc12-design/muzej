@@ -8,10 +8,10 @@ Pregled je izpeljan iz registra `p269-griblje-krsti-register.csv` (prepis p268, 
 |---|---:|---:|---:|---:|---:|---:|
 | 01729 | 516 | 101 | 12 | 20 | 83 | 8 |
 | 01730 | 352 | 81 | 30 | 42 | 72 | 4 |
-| 01731 | 425 | 190 | 57 | 73 | 156 | 2 |
+| 01731 | 425 | 189 | 56 | 72 | 155 | 2 |
 | 04104 | 293 | 6 | 2 | 0 | 4 | 0 |
 
-Kontrolni seznam (očetov ali materin priimek negotov/manjka): **221 vpisov**. Pri preverbi ima prednost očetov priimek, ker nosi družinsko pripadnost otroka v poznejših virih.
+Kontrolni seznam (očetov ali materin priimek negotov/manjka): **220 vpisov**. Pri preverbi ima prednost očetov priimek, ker nosi družinsko pripadnost otroka v poznejših virih.
 
 ## Kontrolni seznam
 
@@ -191,7 +191,6 @@ Kontrolni seznam (očetov ali materin priimek negotov/manjka): **221 vpisov**. P
 | 01731 / b056 | 15. 10. 1855 | Maria | 18 | Georg [~] | Theresia [~] | očetov priimek, materin priimek |
 | 01731 / b057 | 8. 12. 1855 | Johann | 31 | Peter [~] | Maria [~] | očetov priimek, materin priimek |
 | 01731 / b057 | 31. 12. 1855 | Maria | 8 | Michael [~] | Katharina [~] | očetov priimek, materin priimek |
-| 01731 / b057 | 1. 1. 1856 | Joseph | 6 | Johann [~] | Anna [~] | očetov priimek, materin priimek |
 | 01731 / b057 | 24. 2. 1856 | Anna | 38 | Markus [~] | Anna [~] | očetov priimek, materin priimek |
 | 01731 / b058 | 18. 3. 1856 | Franziska | 63 | Johann [~] | Maria [~] | očetov priimek, materin priimek |
 | 01731 / b058 | 29. 3. 1856 | Georg | 36 | Markus [~] | Anna [~] | očetov priimek, materin priimek |

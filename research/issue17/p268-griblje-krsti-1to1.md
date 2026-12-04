@@ -818,7 +818,7 @@ Slika b001 je platnica, b002 naslovni list (»Podzemelj R 1848–1870«). Nova k
 | b056 | 15. 10. 1855 | Maria | Griblje 18 | Georg [~] | Theresia [~] | Mathias [~], **Anna Pedirz** |
 | b057 | 8. 12. 1855 | Johann | Griblje 31 | Peter [~] | Maria [~] | Markus [~], Barbara [~] |
 | b057 | 31. 12. 1855 | Maria | Griblje 8 | Michael [~] | Katharina [~] | Johann [~], Barbara [~] |
-| b057 | 1. 1. 1856 | Joseph | Griblje 6 | Johann [~] | Anna [~] | Mathias [~], Anna [~] |
+| b057 | 1. 1. 1856 | Joseph | Griblje 6 | Johann Jakoščič | Eva Dragoš | Mathias Dragoš, Anna Dragoš |
 | b057 | 24. 2. 1856 | Anna | Griblje 38 | Markus [~] | Anna [~] | Nikolaus Milch, Katharina [~] |
 | b058 | 18. 3. 1856 | Franziska | Griblje 63 | Johann [~] | Maria [~] | Johann Šimic, **Margaretha Pedirz** |
 | b058 | 29. 3. 1856 | Georg | Griblje 36 | Markus [~] | Anna [~] | Mathias Klobučar, Katharina [~] |

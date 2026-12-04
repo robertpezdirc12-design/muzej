@@ -2076,3 +2076,8 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 - b052: oče Georga (h. 23) **Michael Jurajščič**; mati Markusa (h. 45) **Barbara Rambich** (par Markus Strauß, tretjič), botra **Maria Husič**; starša Mathias-a (h. 11) **Mathias Klebec × Gertrud Golob** (vir »Hlebetz/Gollobiz«).
 - b053: botra Katharina-e (h. 36) **Mathias Stubler, Maria Krischan**.
 - b054: starša Maria-e (h. 26) **Johann Lirič × Maria Šunič**, botra **Katharina Šunič**.
+
+## Nadaljevanje 362: Ponovna preverba 01731 b055–b062 (P770–P771)
+
+- b057: starša Josepha (h. 6) **Johann Jakoščič × Eva Dragoš** (popravek prvega branja matere »Anna«), botra **Mathias in Anna Dragoš**.
+- b055–b056, b058–b062: pregledani pasovi; tesni izrezi so pokazali premike poravnave vrstic med stranema, zato brez vnosov (npr. Maria h. 8 na b057, Katharina h. 34 na b055) — ostaja za naslednji krog s poravnavo po celotnih pasovih.
