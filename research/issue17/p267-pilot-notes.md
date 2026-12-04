@@ -2511,3 +2511,10 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 
 - b054: Georgius — Maria Mellek. b058: Marcus Jaglitsch. b063: Anna — Joanes Simec, Maria Fielak.
 - Brez enoličnega branja: b054 Ana Teresia Lohner/Lokner, b060 oba vpisa, b063 Michael (»Joan. Milleg et uxor«).
+
+## Nadaljevanje 433: Pregled botrov 01729 b065–b079 (P876)
+
+- b066: Anna — Dorothea Simon. b068: Georgius — Margaritha Rust.
+- b070: Maria — Maria Jurih. b071: Marcus — Margaritha Urih. b074: Joannes — Maria Rus.
+- b077: Mathaeus — Anna Grisin. b079: Dorothea — Maria Pezderz (Stanislaus ostane `[~]`).
+- Brez enoličnega branja: b065 Barbara, b068 Joannes (prečrtana botra), b070 Michael, b072 oba vpisa, b085 oba vpisa.

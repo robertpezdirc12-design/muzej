@@ -180,13 +180,14 @@ Izpeljano programsko iz imenskega prepisa `p268-griblje-krsti-1to1.md` (skripta 
 | Besderz | 1 | 0 | 0 | 0 | 1 |
 | Poderzau | 1 | 0 | 0 | 0 | 1 |
 | Pedersou | 1 | 0 | 0 | 0 | 1 |
+| Pezderz | 1 | 0 | 0 | 0 | 1 |
 | Pasdirz | 1 | 0 | 0 | 0 | 1 |
 | Pezderka | 1 | 0 | 0 | 0 | 1 |
 | Padirca | 0 | 0 | 1 | 0 | 1 |
 | Pedice | 0 | 0 | 1 | 0 | 1 |
 | Perdic | 0 | 0 | 1 | 0 | 1 |
 | Perdič | 0 | 0 | 0 | 1 | 1 |
-| **Skupaj** | **299** | **194** | **208** | **127** | **828** |
+| **Skupaj** | **300** | **194** | **208** | **127** | **829** |
 
 ## Opombe
 
