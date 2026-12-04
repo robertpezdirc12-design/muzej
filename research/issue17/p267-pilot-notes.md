@@ -2499,3 +2499,10 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 
 - b023: Maria — Mare Vurh; Maria (Brincz) — Michael Postheg. b024: Maria — Ana Josefchich (dto).
 - Brez enoličnega branja: b023 Catharina in Peter (Dora), b024 Anna, dvojčka b027 (Maria Vasej/Vosej), b028 Joan Buzlia, b030 Joan Vuteri in Peter (Nicolaus Jalovchich).
+
+## Nadaljevanje 431: Pregled botrov 01729 b031–b045 (P874)
+
+- b031: Ana Krishan (dto). b032: Ana Shimec. b034: Stanislaus Krisan in Dorothea Pederz (dva botra).
+- b035: Anna Jakovchich. b041: Michael Poschek. b043: Michael Posheg.
+- b045: druga botra je Ana Jakovchich (ne Joana Schovchich).
+- Brez enoličnega branja: b038 Anna Jepat/Jefat.

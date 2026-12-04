@@ -164,7 +164,7 @@ Izpeljano programsko iz imenskega prepisa `p268-griblje-krsti-1to1.md` (skripta 
 | Pezdirec | 0 | 0 | 90 | 105 | 195 |
 | Pezdirc | 130 | 0 | 0 | 0 | 130 |
 | Pesdirz | 77 | 31 | 0 | 0 | 108 |
-| Pederz | 46 | 0 | 0 | 0 | 46 |
+| Pederz | 47 | 0 | 0 | 0 | 47 |
 | Perdirec | 0 | 0 | 24 | 20 | 44 |
 | Pidirz | 0 | 33 | 0 | 0 | 33 |
 | Peddirz | 14 | 2 | 0 | 0 | 16 |
@@ -186,7 +186,7 @@ Izpeljano programsko iz imenskega prepisa `p268-griblje-krsti-1to1.md` (skripta 
 | Pedice | 0 | 0 | 1 | 0 | 1 |
 | Perdic | 0 | 0 | 1 | 0 | 1 |
 | Perdič | 0 | 0 | 0 | 1 | 1 |
-| **Skupaj** | **298** | **194** | **208** | **127** | **827** |
+| **Skupaj** | **299** | **194** | **208** | **127** | **828** |
 
 ## Opombe
 
