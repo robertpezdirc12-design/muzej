@@ -2329,3 +2329,8 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 
 - Mati Georga (b017, 1850) in Marie (b029, 1851), obe h. 10, oče Georg Jakoščič: **Katharina Lubrinc** (vir obakrat »Lubrinz«).
 - Brez spremembe: b029 oče Josepha (Mathias »La…ala«, mati Maria Novak), b030 Margaretha (Mathias »Li…ziz« × Maria »Jak…«) in Anna (oče v celici prazen/neenoličen, mati Maria »Sch…be«), b031 oče Johanna »…rinz« (mati Maria Michalič).
+
+## Nadaljevanje 404: Ponovna preverba 01731 b035/b039/b041 (P846)
+
+- b039: mati Johanna (nezakonski, 20. 3. 1853, h. 6) **Katharina Lubrinc** (vir »Lubrinz«, prim. §403).
+- Brez spremembe: b035 mati Katharine (Jakob Klobučar) — ime/priimek v celici neenolična; b039 mati Josepha (nezakonski) Katharina »Publ…«; b041 mati Ane (Martin Simonič) Agnes »J…« — tudi po ponovitvi pri istem paru (b020, h. 20) neenolično.

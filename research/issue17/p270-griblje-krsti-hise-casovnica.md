@@ -190,7 +190,7 @@ Skupaj 1586 vpisov; 81 različnih hišnih številk (1–88, ne vse so zasedene);
 | 1. 9. 1849 | Peter (nezakonski) | — (nezakonski) | Katharina Libong | 01731 / b013 |
 | 10. 9. 1851 | Johann | Johann [~] | Maria Michalič | 01731 / b031 |
 | 11. 10. 1851 | Maria | Johann Jakoščič | Anna Dragoš | 01731 / b031 |
-| 20. 3. 1853 | Johann (nezakonski) | — (nezakonski) | Katharina [~] | 01731 / b039 |
+| 20. 3. 1853 | Johann (nezakonski) | — (nezakonski) | Katharina Lubrinc | 01731 / b039 |
 | 12. 5. 1853 | Barbara | Johann Jakoščič | Anna Dragoš | 01731 / b040 |
 | 1. 1. 1856 | Joseph | Johann Jakoščič | Eva Dragoš | 01731 / b057 |
 | 4. 3. 1858 | Maria | Georg Zilko | Katharina Krizman | 01731 / b074 |

@@ -741,7 +741,7 @@ Slika b001 je platnica, b002 naslovni list (»Podzemelj R 1848–1870«). Nova k
 | Slika | Datum | Otrok | Hiša | Oče | Mati | Botra / boter |
 |---|---|---|---|---|---|---|
 | b039 | 11. 3. 1853 | Joseph (nezakonski) | Griblje 1 | — (nezakonski) | [~] | Joseph [~], Maria [~] |
-| b039 | 20. 3. 1853 | Johann (nezakonski) | Griblje 6 | — (nezakonski) | Katharina [~] | Anton [~], Anna [~] |
+| b039 | 20. 3. 1853 | Johann (nezakonski) | Griblje 6 | — (nezakonski) | Katharina Lubrinc | Anton [~], Anna [~] |
 | b039 | 17. 4. 1853 | Barbara | Griblje 13 | Mathias Jakoščič | Maria Pedirz | **Anton Pedirz**, Maria Pošek |
 | b040 | 12. 5. 1853 | Barbara | Griblje 6 | Johann Jakoščič | Anna Dragoš | Johann Dragoš, Anna Dragoš |
 | b040 | 9. 6. 1853 | Anna | Griblje 16 | Mathias Filak | Anna Gregorič | Johann Leisig, Katharina Leisig |

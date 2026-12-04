@@ -8,7 +8,7 @@ Pregled je izpeljan iz registra `p269-griblje-krsti-register.csv` (prepis p268, 
 |---|---:|---:|---:|---:|---:|---:|
 | 01729 | 516 | 99 | 9 | 18 | 83 | 8 |
 | 01730 | 352 | 79 | 15 | 31 | 72 | 4 |
-| 01731 | 425 | 152 | 22 | 37 | 139 | 1 |
+| 01731 | 425 | 152 | 22 | 36 | 139 | 1 |
 | 04104 | 293 | 2 | 1 | 0 | 1 | 0 |
 
 Kontrolni seznam (očetov ali materin priimek negotov/manjka): **150 vpisov**. Pri preverbi ima prednost očetov priimek, ker nosi družinsko pripadnost otroka v poznejših virih.
@@ -132,7 +132,7 @@ Kontrolni seznam (očetov ali materin priimek negotov/manjka): **150 vpisov**. P
 | 01731 / b031 | 10. 9. 1851 | Johann | 6 | Johann [~] | Maria Michalič | očetov priimek |
 | 01731 / b035 | 25. 6. 1852 | Katharina | 9 | Jakob Klobučar | [~] | materin priimek |
 | 01731 / b039 | 11. 3. 1853 | Joseph (nezakonski) | 1 | — (nezakonski) | [~] | očetov priimek, materin priimek |
-| 01731 / b039 | 20. 3. 1853 | Johann (nezakonski) | 6 | — (nezakonski) | Katharina [~] | očetov priimek, materin priimek |
+| 01731 / b039 | 20. 3. 1853 | Johann (nezakonski) | 6 | — (nezakonski) | Katharina Lubrinc | očetov priimek |
 | 01731 / b041 | 24. 6. 1853 | Anna | 20 | Martin Simonič | Agnes [~] | materin priimek |
 | 01731 / b042 | 30. 8. 1853 | Rosalia (nezakonska) | 19 | — (nezakonski) | Anna [~] | očetov priimek, materin priimek |
 | 01731 / b043 | 21. 12. 1853 | Anna | 43 | Mathias Strauß | Anna [~] | materin priimek |
