@@ -123,7 +123,7 @@ Skupaj 1586 vpisov; 81 različnih hišnih številk (1–88, ne vse so zasedene);
 | 16. 11. 1820 | Georgius | Martin Novak | Anna Stubler | 01729 / b160 |
 | 9. 3. 1834 | Maria | — | Hellena [~] | 01730 / b029 |
 | 21. 4. 1847 | Georg (pripis: †14. 8. 1925) | Georg Lustik | Katharina Puja | 01730 / b134 |
-| 7. 7. 1847 | Anna | Mathias [~] | Katharina [~] | 01730 / b135 |
+| 7. 7. 1847 | Anna | Mathias Ludwig | Katharina Pošek | 01730 / b135 |
 | 10. 3. 1850 | Joseph | Georg [~] | Katharina Puja | 01731 / b018 |
 | 26. 7. 1853 | Jakob | Georg Lustik | Katharina Puja | 01731 / b041 |
 | 12. 9. 1853 | Mathias | Mathias Ludwig | Katharina Pošek | 01731 / b042 |

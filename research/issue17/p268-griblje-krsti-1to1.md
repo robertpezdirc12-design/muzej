@@ -496,7 +496,7 @@ Na b025 ni gribljskih vpisov.
 | b134 | 20. 5. 1847 | Anton | Griblje 22 | Martin [~] | Katharina [~] | Georg [~], [~] |
 | b135 | 3. 6. 1847 | Maria | Griblje 13 | Markus [~] | Anna [~] | Anton [~], Maria [~] |
 | b135 | 21. 6. 1847 | Anna | Griblje 68 | Nicolaus Milch | Margaretha Ludwig | **Markus Pedirz**, Anna [~] |
-| b135 | 7. 7. 1847 | Anna | Griblje 4 | Mathias [~] | Katharina [~] | Markus Jakoščič, Maria [~] |
+| b135 | 7. 7. 1847 | Anna | Griblje 4 | Mathias Ludwig | Katharina Pošek | Markus Jakoščič, Maria [~] |
 | b136 | 17. 7. 1847 | Anna | Griblje 72 | Lorenz [~] | Agnes [~] | Johann [~], [~] |
 
 **Opažanja dela 22:** Skupaj: **339 vpisov**.

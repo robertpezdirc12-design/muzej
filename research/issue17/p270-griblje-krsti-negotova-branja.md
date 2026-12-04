@@ -7,11 +7,11 @@ Pregled je izpeljan iz registra `p269-griblje-krsti-register.csv` (prepis p268, 
 | Knjiga | Vpisov | Vpisov z vsaj enim [~] | [~] pri očetu | [~] pri materi | [~] pri botrih | [~] pri otroku/datumu |
 |---|---:|---:|---:|---:|---:|---:|
 | 01729 | 516 | 99 | 9 | 18 | 83 | 8 |
-| 01730 | 352 | 79 | 19 | 34 | 72 | 4 |
+| 01730 | 352 | 79 | 18 | 33 | 72 | 4 |
 | 01731 | 425 | 154 | 26 | 42 | 139 | 1 |
 | 04104 | 293 | 2 | 1 | 0 | 1 | 0 |
 
-Kontrolni seznam (očetov ali materin priimek negotov/manjka): **161 vpisov**. Pri preverbi ima prednost očetov priimek, ker nosi družinsko pripadnost otroka v poznejših virih.
+Kontrolni seznam (očetov ali materin priimek negotov/manjka): **160 vpisov**. Pri preverbi ima prednost očetov priimek, ker nosi družinsko pripadnost otroka v poznejših virih.
 
 ## Kontrolni seznam
 
@@ -86,7 +86,6 @@ Kontrolni seznam (očetov ali materin priimek negotov/manjka): **161 vpisov**. P
 | 01730 / b134 | 15. 5. 1847 | Anton | 2 | Johann [~] | Anna Pedirz | očetov priimek |
 | 01730 / b134 | 20. 5. 1847 | Anton | 22 | Martin [~] | Katharina [~] | očetov priimek, materin priimek |
 | 01730 / b135 | 3. 6. 1847 | Maria | 13 | Markus [~] | Anna [~] | očetov priimek, materin priimek |
-| 01730 / b135 | 7. 7. 1847 | Anna | 4 | Mathias [~] | Katharina [~] | očetov priimek, materin priimek |
 | 01730 / b136 | 17. 7. 1847 | Anna | 72 | Lorenz [~] | Agnes [~] | očetov priimek, materin priimek |
 | 01730 / b137 | 16. 8. 1847 | Johann |  | Georg [~] | Anna [~] | očetov priimek, materin priimek |
 | 01730 / b137 | 27. 8. 1847 | Mathias | 56 | Markus Krischan | Maria [~] | materin priimek |
