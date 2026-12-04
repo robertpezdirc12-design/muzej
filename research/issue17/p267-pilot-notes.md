@@ -2955,3 +2955,9 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 
 - V `p271` dodan del 38 knjige 01735: slike b113–b115 (januar – avgust 1850), 19 gribljskih vpisov; skupaj zdaj 767 vpisov.
 - Naslednji korak: 01735 b116 naprej.
+
+### §506 (P952): Mrliški prepis 01735 b116–b118
+
+- V `p271` dodan del 39 knjige 01735: slike b116–b118 (september 1850 – februar 1851), 19 gribljskih vpisov; skupaj zdaj 786 vpisov.
+- V viru »Pedvirz« [~]: Nikolaus (jan. 1851, h. 20). Prečrtan vpis z vzrokom Cholera (nov. 1850).
+- Naslednji korak: 01735 b119 naprej.

@@ -1253,3 +1253,29 @@ V tem delu knjige so vzroki smrti deloma vpisani nemško (v kurzivi); prepisani 
 | b115 | 12. 8. 1850 [~] | Johan [priimek ~] | 2 | m | 67 | Leberentzündung [~] |
 
 **Opažanja dela 38 (01735):** 19 gribljskih vpisov; branja pretežno `[~]` (QA z izrezi).
+
+## Knjiga 01735, del 39: slike b116–b118 (september 1850 – februar 1851)
+
+| Slika | Datum | Pokojni/-a | Hiša | Spol | Starost | Vzrok / opomba |
+|---|---|---|---|---|---|---|
+| b116 | 23. 9. 1850 [~] | Eva [priimek ~] | 24 | ž | 23 | Lungensucht [~] |
+| b116 | 14. 10. 1850 [~] | Anton [priimek ~] | 39 | m | 8 | Zehrfieber [~] |
+| b116 | 18. 10. 1850 [~] | Nikolaus [priimek ~] | 66 | m | 1 | Nervenfieber [~] |
+| b116 | 21. 10. 1850 [~] | Anton [priimek ~] | 4 | m | 11 | Zehrfieber [~] |
+| b116 | 29. 10. 1850 [~] | Anton [priimek ~] | 8 | m | 66 | [~] |
+| b116 | 29. 10. 1850 [~] | Mathias [priimek ~] | 6 | m | 1½ | Nervenfieber [~] |
+| b116 | 31. 10. 1850 [~] | Markus [priimek ~] | 39 | m | 29 | Brustsucht [~] |
+| b116 | 1. 11. 1850 [~] | Michel [priimek ~] | 19 | m | 12 | Auszehrung [~] |
+| b116 | 1. 11. 1850 [~] | Maria [priimek ~] | 13 | ž | 3 | Nervenfieber [~] |
+| b117 | 10. 11. 1850 [~] | Katharina [priimek ~] | 52 | ž | 41 | Cholera; vpis v viru prečrtan [~] |
+| b117 | 11. 11. 1850 [~] | Martin [priimek ~] | 21 | m | 53 | Lungenentzündung [~] |
+| b117 | 18. 11. 1850 [~] | Mathias [priimek ~] | 52 | m | ⅓ | Schwäche [~] |
+| b117 | 11. 12. 1850 [~] | Dorothea [priimek ~] | 9 | ž | 66 | Entkräftung [~] |
+| b117 | 13. 12. 1850 [~] | Katharina [priimek ~] | 32 | ž | 23 | Wassersucht [~] |
+| b118 | 21. 12. 1850 [~] | Nikolaus [priimek ~] | 41 | m | 58 | Gallenfieber [~] |
+| b118 | 1. 1. 1851 [~] | Georg [priimek ~] | 60 | m | 47 | Altersschwäche [~] |
+| b118 | 16. 1. 1851 [~] | Nikolaus Pedvirz [~] | 20 | m | 2 | Nervenfieber [~]; v viru »Nikolaus Pedvirz« [~] |
+| b118 | 26. 1. 1851 [~] | Georg [priimek ~] | 48 | m | 4 ted. | [~] |
+| b118 | 20. 2. 1851 [~] | Maria [priimek ~] | 32 | ž | 39 | Magenfieber [~] |
+
+**Opažanja dela 39 (01735):** 19 gribljskih vpisov; branja pretežno `[~]` (QA z izrezi). V viru »Pedvirz« [~] (Nikolaus, jan. 1851, h. 20); en vpis z vzrokom »Cholera« (nov. 1850) je v viru prečrtan — oboje le prepisano, brez sklepa.
