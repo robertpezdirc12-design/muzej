@@ -2804,3 +2804,9 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 - V `p271` dodan del 12 knjige 01735: slike b035–b037 (april – avgust 1835), 5 gribljskih vpisov; skupaj zdaj 453 vpisov.
 - Sliki b035/b036 sta dvojnik iste strani — šteto enkrat.
 - Naslednji korak: 01735 b038 naprej.
+
+### §480 (P926): Mrliški prepis 01735 b038–b040
+
+- V `p271` dodan del 13 knjige 01735: slike b038–b040 (avgust 1835 – marec 1836), 7 gribljskih vpisov; skupaj zdaj 460 vpisov.
+- Matthias Peddirz (24. 8. 1835, h. 40, 1½). Izpuščena Maria Pesdirz (Kaplišče, 5. 2. 1836).
+- Naslednji korak: 01735 b041 naprej.

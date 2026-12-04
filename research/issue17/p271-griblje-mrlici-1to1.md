@@ -757,3 +757,17 @@ V tem delu knjige so vzroki smrti deloma vpisani nemško (v kurzivi); prepisani 
 | b037 | 31. 7. 1835 | Kath. Jakofzhizh | 6 | ž | 2½ | Fraisen [~] |
 
 **Opažanja dela 12 (01735):** 5 gribljskih vpisov. Sliki b035 in b036 kažeta isto odprto stran (str. 35); vpisi so šteti enkrat, pod b035.
+
+## Knjiga 01735, del 13: slike b038–b040 (avgust 1835 – marec 1836)
+
+| Slika | Datum | Pokojni/-a | Hiša | Spol | Starost | Vzrok / opomba |
+|---|---|---|---|---|---|---|
+| b038 | 24. 8. 1835 | Matthias Peddirz | 40 | m | 1½ | Ruhr [~]; v viru »Matthias Peddirz« |
+| b038 | 11. 10. 1835 | Nicolaus Poshek | 21 | m | 56 | Abzehrung [~] |
+| b038 | 28. 10. 1835 | Katharina Shimiz | 60 | ž | 60 | Schwäche [~] |
+| b038 | 18. 11. 1835 | Kath. Jakofzhizh | 13 | ž | 17 | Auszehrung [~] |
+| b039 | 16. 1. 1836 | Maria Brinz | 23 | ž | 26 | Kindbettfieber [~] |
+| b040 | 18. 2. 1836 | Nicolaus Brinz | 28 | m | 74 | Altersschwäche [~] |
+| b040 | 16. 3. 1836 | Margareth Stukler [~] | 30 | ž | 1 dan | Schwäche [~] |
+
+**Opažanja dela 13 (01735):** 7 gribljskih vpisov. Izpuščena (ni Griblje): Maria Pesdirz iz Kaplišča (5. 2. 1836, h. 4, 14) — zabeležena le tu, brez sklepov.
