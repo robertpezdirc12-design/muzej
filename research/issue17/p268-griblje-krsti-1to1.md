@@ -140,7 +140,7 @@ Na b025 ni gribljskih vpisov.
 | b030 | 4. 6. 1834 | Maria | Griblje 50 | **Johann Pesdirz** | Maria Brinc | **Mathias Pidirz**, Catharina Klobučar |
 | b030 | 7. 6. 1834 | Anna | Griblje 33 | Michael Deklič | Maria Malešič | Michael Husič, Maria Russ |
 | b031 | 19. 7. 1834 | Nicolaus | Griblje 10 | Mathias Mrasing | **Catharina Pidirz** | Johann Malešič, Dorothea Jakoščič |
-| b031 | 24. 8. 1834 | Matarias [~] | Griblje 5 | Johann Strucelj | Anna Jakoščič | Mathias Strucelj, Anna Klebec |
+| b031 | 24. 8. 1834 | Mathias | Griblje 5 | Johann Strucelj | Anna Jakoščič | Mathias Strucelj, Anna Klebec |
 | b031 | 7. 9. 1834 | Johann | Griblje 22 | Johann Milič | Anna Šimic | Michael Husič, Maria Pošek |
 | b031 | 19. 9. 1834 | Marcus | Griblje 28 | Georg Brinc | Anna Filak | Mathias Krišan, **Maria Pidirz** |
 | b032 | 12. 10. 1834 | Mathias | Griblje 14 | Mathias Pesdirz | Maria Husič | Georg Vuk, Bartolomej Strucelj |
@@ -421,7 +421,7 @@ Na b025 ni gribljskih vpisov.
 | b110 | 2. 4. 1845 | Peter | Griblje 18 | Peter Šimic | Maria Sterbenc | **Johann Pedirz**, Barbara Jakoščič |
 | b111 | 27. 4. 1845 | Georg | Griblje 67 | Georg Pošek | Maria Šmajgl | Mathias Klobučar, Margaretha Milch |
 | b111 | 9. 5. 1845 | Johann | Griblje 52 | **Johann Pedirz** | Anna Pošek | Mathias Strucelj, Catharina Pošek |
-| b112 | 17. 6. 1845 | Andreas [~] | Griblje 26 | Johann Lirič | Maria Klobučar | Mathias Krischan, Anna Lirič |
+| b112 | 17. 6. 1845 | Anton | Griblje 26 | Johann Lirič | Maria Klobučar | Mathias Krischan, Anna Lirič |
 | b112 | 20. 7. 1845 | Andreas | Griblje 51 | **Andreas Pedirz** | Maria Filak | **Markus Pedirz**, Martin Krischan |
 | b113 | 4. 8. 1845 | Jakob | Griblje 26 | — (oče ni vpisan) | Barbara Lirič | Joseph [~], Maria Klobučar |
 | b113 | 12. 8. 1845 | Maria | Griblje 9 | Johann Jakoščič | Maria Weiß | Marcus Dragoš, Katharina [~] |
@@ -905,7 +905,7 @@ Slika b001 je platnica, b002 naslovni list (»Podzemelj R 1848–1870«). Nova k
 | Slika | Datum | Otrok | Hiša | Oče | Mati | Botra / boter |
 |---|---|---|---|---|---|---|
 | b079 | 28. 11. 1858 | Nicolaus | Griblje 29 | Mathias Mihelič | Katharina Simić | Johann Peček, Maria Brinc |
-| b081 | 7. 3. 1859 | N. [~] | Griblje 37 | Michael Husič | Maria Stubler | — |
+| b081 | 7. 3. 1859 | N. Husič | Griblje 37 | Michael Husič | Maria Stubler | — |
 | b081 | 7. 3. 1859 | Johann | Griblje 54 | Georg Simić | **Anna Perdirec** | Mathias Novak, **Katharina Perdirec** |
 | b082 | 1. 4. 1859 | Georg | Griblje 48 | Johann Klobučar | **Maria Perdirec** | Mathias Strucel, Anna Hlebec |
 | b082 | 15. 4. 1859 | Georg | Griblje 5 | — | Katharina Strucel | Mathias Žunič, Maria Brinc |

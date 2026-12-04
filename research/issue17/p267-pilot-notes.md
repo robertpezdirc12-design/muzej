@@ -2532,3 +2532,10 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 - b191: Marko — Barbara Struzel. b198: Maria — Barbara Struzel.
 - Brez enoličnega branja: b106 Paulus (prečrtan), b151 Magdalena, b182 Stanislaus, b185 Marcus, b187 Ivan, b207 Johanna, b208 Ivan.
 - S tem je pregled negotovih botrov `[~]` zaključen za vse štiri knjige (01729, 01730, 01731, 04104); preostali `[~]` pri botrih ostanejo brez enoličnega branja.
+
+## Nadaljevanje 436: Pregled negotovih imen otrok in datumov (P879)
+
+- 01730 b031: otrok je **Mathias** (ne »Matarias«). 01730 b112: otrok je **Anton** (ne »Andreas«).
+- 01731 b081: v stolpcu imena piše **»N. Husič«** (neimenovan otrok, priimek po očetu).
+- Brez enoličnega branja ostanejo: 01730 b005 (mrtvorojen, brez imena), b130 (Kaspar/Lazar), ter negotovi datumi 01729 b003, b008, b009, b021, b032, b097 (2×) — tudi v povečavah letnica/dan nista enolična.
+- S tem so pregledane vse kategorije `[~]` v krstnem korpusu (starši, botri, otroci/datumi).

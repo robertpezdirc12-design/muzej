@@ -141,7 +141,7 @@ Skupaj 1586 vpisov; 81 različnih hišnih številk (1–88, ne vse so zasedene);
 | 13. 10. 1824 | Maria | Joannes Strucelj | Anna Jakovčič | 01729 / b182 |
 | 20. 12. 1828 | Anna | Ivan Strucelj | Anna Jakovčič | 01729 / b208 |
 | 17. 10. 1831 | Catharina | Josue Munzal | Anna Jakoščič | 01730 / b019 |
-| 24. 8. 1834 | Matarias [~] | Johann Strucelj | Anna Jakoščič | 01730 / b031 |
+| 24. 8. 1834 | Mathias | Johann Strucelj | Anna Jakoščič | 01730 / b031 |
 | 15. 4. 1837 | Johann | Johann Strucelj | Katharina Agnič | 01730 / b049 |
 | 16. 4. 1839 | Margareth | Johann Strucelj | Katharina Agnič | 01730 / b063 |
 | 12. 11. 1841 | Johann | Johann Strucelj | Katharina Agnič | 01730 / b084 |
@@ -823,7 +823,7 @@ Skupaj 1586 vpisov; 81 različnih hišnih številk (1–88, ne vse so zasedene);
 | 20. 11. 1833 | Katarina | Johann Brinc | Maria Strauss | 01730 / b027 |
 | 1. 8. 1836 | Margareth | Johann Brinc | Maria Franz | 01730 / b044 |
 | 1. 12. 1838 | Margareth | Johann Brinc | Maria Strauss | 01730 / b061 |
-| 17. 6. 1845 | Andreas [~] | Johann Lirič | Maria Klobučar | 01730 / b112 |
+| 17. 6. 1845 | Anton | Johann Lirič | Maria Klobučar | 01730 / b112 |
 | 4. 8. 1845 | Jakob | — (oče ni vpisan) | Barbara Lirič | 01730 / b113 |
 | 18. 3. 1846 | Georg | Mathias [~] | Maria [~] | 01730 / b121 |
 | 12. 10. 1847 | Thomas | Jakob [~] | Maria [~] | 01730 / b138 |
@@ -1138,7 +1138,7 @@ Skupaj 1586 vpisov; 81 različnih hišnih številk (1–88, ne vse so zasedene);
 | 17. 9. 1842 | Nicolaus | Michael Husič | Katharina Krischan | 01730 / b091 |
 | 26. 1. 1849 | Anna | Michael Husič | Katharina Krischan | 01731 / b008 |
 | 30. 3. 1854 | Joseph | Joseph [~] | Anna Strucelj | 01731 / b046 |
-| 7. 3. 1859 | N. [~] | Michael Husič | Maria Stubler | 01731 / b081 |
+| 7. 3. 1859 | N. Husič | Michael Husič | Maria Stubler | 01731 / b081 |
 | 3. 8. 1860 | Nicolaus | Michael Husič | Maria Stubler | 01731 / b092 |
 | 12. 9. 1862 | Mathias | Michael Husič | Anna Filak | 01731 / b109 |
 | 13. 1. 1865 | Anna | Michael Husič | Anna Filak | 01731 / b127 |
