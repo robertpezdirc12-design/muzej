@@ -2922,3 +2922,8 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 - V `p271` dodan del 32 knjige 01735: slike b095–b097 (december 1846 – marec 1847), 11 gribljskih vpisov; skupaj zdaj 644 vpisov.
 - Obdobje 1845–47 skoraj v celoti `[~]`; označeno kot prednostni QA-izrezni pregled.
 - Naslednji korak: 01735 b098 naprej.
+
+### §500 (P946): Mrliški prepis 01735 b098–b100
+
+- V `p271` dodan del 33 knjige 01735: slike b098–b100 (marec – november 1847), 21 gribljskih vpisov; skupaj zdaj 665 vpisov.
+- Naslednji korak: 01735 b101 naprej.
