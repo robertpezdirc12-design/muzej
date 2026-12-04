@@ -474,7 +474,7 @@ Na b025 ni gribljskih vpisov.
 
 | Slika | Datum | Otrok | Hiša | Oče | Mati | Botra / boter |
 |---|---|---|---|---|---|---|
-| b129 | 8. 12. 1846 | Maria | Griblje 28 | Mathias [~] | Margaretha [~] | **Michael Pedirz**, Maria [~] |
+| b129 | 8. 12. 1846 | Maria | Griblje 28 | Mathias [~] | Margaretha [~] | **Michael Pedirz**, Maria Starašinič |
 | b129 | 24. 12. 1846 | Johann | Griblje 1 | Georg Šimic | Katharina Pošek | Johann [~], Katharina [~] |
 | b130 | 28. 12. 1846 | Kaspar (nezakonski) [~] | Griblje 24 | — (nezakonski) | Anna Leljak | Jakob [~], Anna [~] |
 | b131 | 25. 1. 1847 | Mathias | Griblje 61 | Anton Pštirč | Maria Filak | **Marcus Pedirz**, Maria Krischan |
@@ -508,7 +508,7 @@ Na b025 ni gribljskih vpisov.
 | b137 | 16. 8. 1847 | Johann | Griblje [~] | Georg Stubler | Anna Stubler | Johann [~], Katharina [~] |
 | b137 | 27. 8. 1847 | Mathias | Griblje 56 | Markus Krischan | Maria [~] | Mathias Klobučar, Katharina Pošek |
 | b138 | 12. 10. 1847 | Thomas | Griblje 26 | Jakob [~] | Maria [~] | Georg [~], Maria [~] |
-| b138 | 14. 10. 1847 | Mathias | Griblje 42 | Georg Pedirz | Katharina [~] | Mathias [~], Maria Pedirz |
+| b138 | 14. 10. 1847 | Mathias | Griblje 42 | Georg Pedirz | Katharina [~] | Mathias Pedirz, Maria Pedirz |
 | b138 | 19. 10. 1847 | Johann | Griblje 31 [~] | Joseph [~] | Anna [~] | Jakob [~], Katharina Štrucelj |
 | b138 | 21. 10. 1847 | Nikolaus | Griblje 18 | Nicolaus Milch | Katharina [~] | Anton [~], Katharina [~] |
 | b138 | 29. 10. 1847 | Katharina | Griblje 6 | Johann Jakoščič | Anna Dragoš | Johann [~], Katharina [~] |

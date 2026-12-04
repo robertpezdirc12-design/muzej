@@ -2473,3 +2473,9 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 - b125: botra Michaela (1. 9. 1846) Mathias Milch in **Dorothea Klobučar**.
 - b126: botra prve Marie (4. 10. 1846) **Peter Šimic** (Anna Milch); druge Marie (6. 10. 1846) Mathias Milch in **Anna Pedirz**.
 - Brez spremembe: b119 Maria, b121 Georg, b122 dvojčici, b123 obe Anni, b124 Josepha (von Thianich), b125 Katharina in Anna.
+
+## Nadaljevanje 427: Pregled botrov 01730 b129–b142 (P870)
+
+- b129: botra Marie (8. 12. 1846) Michael Pedirz in **Maria Starašinič**.
+- b138: botra Mathiasa (14. 10. 1847) **Mathias Pedirz** in Maria Pedirz (v viru skupni priimek).
+- Ostali kandidati b129–b142 (Johann/Katharina, Kaspar, Katharina, Markus, obe Marii, Joseph/Maria, Michael, Anton, Johann ter vpisi b134–b142) v kurentu 1846–1847 brez enoličnega branja — ostanejo `[~]`. S tem je pregled botrov knjige 01730 zaključen.
