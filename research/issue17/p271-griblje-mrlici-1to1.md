@@ -290,3 +290,13 @@ Od slike b128 je v uporabi nov tiskan nemški obrazec, raztegnjen čez dve stran
 | b130 | 1. 8. 1813 | Georgius Brinz | 20 | m | 6 mes. | Debilitas |
 
 **Opažanja dela 11 (01734):** 12 gribljskih vpisov. Izstopa vzrok pri Marii Schimez (20. 10. 1812): latinski zapis o padcu pri nošenju vode. Obliki Pezdirc (1812) in Pezdirc (1813) prepisani dobesedno, brez sklepov.
+
+## Knjiga 01734, del 12: slike b131–b133 (november 1813 – junij 1814)
+
+| Slika | Datum | Pokojni/-a | Hiša | Spol | Starost | Vzrok / opomba |
+|---|---|---|---|---|---|---|
+| b132 | 26. 1. 1814 | Georgius Millek | 18 | m | 4 | hydropi; Michael Mallitsch, coop. |
+| b133 | 20. 5. 1814 | Maria Dehlitsch | 11 | ž | 32 | hectica |
+| b133 | 10. 6. 1814 | Mathias Keishan | 3 | m | 60 | Senectus |
+
+**Opažanja dela 12 (01734):** le 3 gribljski vpisi; na sliki b131 (november 1813 – januar 1814) gribljskih vpisov ni. Na b133 je 9. 5. 1814 vpisana Barbara Pezdirc iz Krasinca (h. 12, 1 leto, debilitas) — ker ni iz Griblje, je v ta prepis ni; zabeležena je le tu, dobesedno, brez sklepov.
