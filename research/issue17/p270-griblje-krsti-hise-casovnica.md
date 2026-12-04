@@ -36,7 +36,7 @@ Skupaj 1586 vpisov; 81 različnih hišnih številk (1–88, ne vse so zasedene);
 | 11. 3. 1853 | Joseph (nezakonski) | — (nezakonski) | [~] | 01731 / b039 |
 | 12. 4. 1854 | Anna | [~] | Maria Klobučar [~] | 01731 / b046 |
 | 7. 11. 1859 | Joanes | Georg Žunič | Katarina Peček | 01731 / b087 |
-| 6. 12. 1859 | Maria | Andreas [~] | Margaretha [~] | 01731 / b088 |
+| 6. 12. 1859 | Maria | Andreas Totter | Margaretha Strucel | 01731 / b088 |
 | 13. 2. 1862 | Maria | Miko [~] | Anna Žunič | 01731 / b105 |
 | 29. 6. 1863 | Peter | Nikolaus Želko | Anna Žunič | 01731 / b114 |
 | 21. 2. 1866 | Maria | Nikola Želko | Anna Jakoščič | 01731 / b136 |
@@ -795,7 +795,7 @@ Skupaj 1586 vpisov; 81 različnih hišnih številk (1–88, ne vse so zasedene);
 | 4. 1. 1845 | Michael | Michael Jurajčič | Maria Jaklevič | 01730 / b108 |
 | 16. 9. 1852 | Maria | Michael Jurajščič | Maria [~] | 01731 / b036 |
 | 3. 3. 1858 | Catharina | Michael Jurjefčič | Maria Jaklovčič | 01731 / b073 |
-| 14. 10. 1859 | Markus | Markus Strauß | Barbara [~] | 01731 / b086 |
+| 14. 10. 1859 | Markus | Markus Strauß | Barbara Žarkovič | 01731 / b086 |
 | 17. 2. 1874 | Anna | Mathias Brinc | Maria Muvrin | 04104 / b038 |
 | 18./19. 9. 1876 | Mathias | Mathias Brinc | Maria Mavrin | 04104 / b074 |
 | 1. 6. 1879 | Maria | Mathias Brinc | Maria, roj. Mavrin | 04104 / b110 |
@@ -1138,7 +1138,7 @@ Skupaj 1586 vpisov; 81 različnih hišnih številk (1–88, ne vse so zasedene);
 | 17. 9. 1842 | Nicolaus | Michael Husič | Katharina Krischan | 01730 / b091 |
 | 26. 1. 1849 | Anna | Michael Husič | Katharina Krischan | 01731 / b008 |
 | 30. 3. 1854 | Joseph | Joseph [~] | Anna Strucelj | 01731 / b046 |
-| 7. 3. 1859 | N. [~] | Michael [~] | Maria [~] | 01731 / b081 |
+| 7. 3. 1859 | N. [~] | Michael Husič | Maria Stubler | 01731 / b081 |
 | 3. 8. 1860 | Nicolaus | Michael Husič | Maria Stubler | 01731 / b092 |
 | 12. 9. 1862 | Mathias | Michael Husič | Anna Filak | 01731 / b109 |
 | 13. 1. 1865 | Anna | Michael Husič | Anna Filak | 01731 / b127 |

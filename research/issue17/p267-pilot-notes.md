@@ -2116,3 +2116,9 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 ## Nadaljevanje 368: Ponovna preverba 01731 b078 (P782–P783)
 
 - b078: starša Anna-e (h. 44) **Mathias Strucel × Anna Krizan** (sidro: botra Anton in Agnes Klobučar, v viru »1/3 Griblje«).
+
+## Nadaljevanje 369: Ponovna preverba 01731 b081–b088 (P784–P785)
+
+- b081: starša neimenovanega otroka (h. 37) **Michael Husič × Maria Stubler** (v stolpcu botrov opomba o krstu v sili, zato botrov ni; isti par kot Nicolaus h. 37, 1860).
+- b086: mati Markusa (h. 25) **Barbara Žarkovič** (par Markus Strauß — druga Barbara kot pri paru h. 43/48, kjer je Rambich).
+- b088: starša Maria-e (h. 1) **Andreas Totter × Margaretha Strucel**, botra **Wenzel in Paula Jäger** (zapis z nazivi/poklicem gozdarskega uradnika).
