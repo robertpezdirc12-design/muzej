@@ -746,11 +746,11 @@ Slika b001 je platnica, b002 naslovni list (»Podzemelj R 1848–1870«). Nova k
 | b040 | 12. 5. 1853 | Barbara | Griblje 6 | Johann Jakoščič | Anna Dragoš | Johann Dragoš, Anna Dragoš |
 | b040 | 9. 6. 1853 | Anna | Griblje 16 | Mathias Filak | Anna Gregorič | Johann Leisig, Katharina Leisig |
 | b040 | 16. 6. 1853 | Barbara | Griblje 69 | Johann Krischan | Maria Šimic | Markus Pedirz, Maria [~] |
-| b041 | 24. 6. 1853 | Anna | Griblje 20 | Martin [~] | Maria [~] | Georg [~], Maria [~] |
+| b041 | 24. 6. 1853 | Anna | Griblje 20 | Martin Simonič | Agnes [~] | Georg [~], Maria [~] |
 | b041 | 29. 6. 1853 | Peter | Griblje 3 | Martin Strauß | Maria Filak | Martin [~], Eva [~] |
 | b041 | 25. 7. 1853 | Maria | Griblje 3 | Nikolaus Ludwig | Katharina Šulbe | Anton Jakoščič, Maria Jakoščič |
-| b041 | 26. 7. 1853 | Jakob | Griblje 4 | Georg [~] | Katharina Puja | Joseph [~], Maria Novak |
-| b041 | 8. 8. 1853 | Johann | Griblje 12 | Joseph [~] | Maria Jakoščič | Mathias [~], Margaretha [~] |
+| b041 | 26. 7. 1853 | Jakob | Griblje 4 | Georg Lustik | Katharina Puja | Joseph [~], Maria Novak |
+| b041 | 8. 8. 1853 | Johann | Griblje 12 | Joseph Janežič | Maria Jakoščič | Mathias [~], Margaretha [~] |
 | b041 | 12. 8. 1853 | Barbara (dvojčica) | Griblje [~] | Mathias Novak | Katharina Šugelj | Mathias [~], Maria Gregorič |
 | b042 | 30. 8. 1853 | Rosalia (nezakonska) | Griblje 19 | — (nezakonski) | Anna [~] | Joseph [~], Margaretha [~] |
 | b042 | 12. 9. 1853 | Mathias | Griblje 4 | Mathias Ludwig | Katharina Pošek | Johann [~], Maria [~] |

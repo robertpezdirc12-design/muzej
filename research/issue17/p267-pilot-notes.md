@@ -2207,3 +2207,7 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 
 - **Popravek k P808:** priimek Jakoba na h. 24 ni Starc, ampak **Ruban** — na b029 je zapisan v latinici »Jakob Ruban« (h. 24, mati Anna Štegina), kurentne oblike na b003/b026/b036 pa se berejo enako (R-u-b-a-n). Popravljeno v vseh štirih vpisih.
 - Brez spremembe: b029 Joseph (h. 19), b030 Margaretha/Anna, b031 Johann (h. 6) — priimki tudi na povečavi neenolični.
+
+## Nadaljevanje 385: Ponovna preverba 01731 b041 (P812–P813)
+
+- b041: oče Ane (h. 20) **Martin Simonič**, mati **Agnes** (priimek J… še neenoličen; v prvem prepisu ime matere napačno Maria); oče Jakoba (h. 4) **Georg Lustik** (»Georg Lußik«); oče Johanna (h. 12) **Joseph Janežič** (»Joseph Janzitsch«).

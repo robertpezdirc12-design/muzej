@@ -8,10 +8,10 @@ Pregled je izpeljan iz registra `p269-griblje-krsti-register.csv` (prepis p268, 
 |---|---:|---:|---:|---:|---:|---:|
 | 01729 | 516 | 101 | 12 | 20 | 83 | 8 |
 | 01730 | 352 | 81 | 30 | 42 | 72 | 4 |
-| 01731 | 425 | 156 | 32 | 46 | 139 | 1 |
+| 01731 | 425 | 156 | 29 | 46 | 139 | 1 |
 | 04104 | 293 | 2 | 1 | 0 | 1 | 0 |
 
-Kontrolni seznam (očetov ali materin priimek negotov/manjka): **182 vpisov**. Pri preverbi ima prednost očetov priimek, ker nosi družinsko pripadnost otroka v poznejših virih.
+Kontrolni seznam (očetov ali materin priimek negotov/manjka): **180 vpisov**. Pri preverbi ima prednost očetov priimek, ker nosi družinsko pripadnost otroka v poznejših virih.
 
 ## Kontrolni seznam
 
@@ -158,9 +158,7 @@ Kontrolni seznam (očetov ali materin priimek negotov/manjka): **182 vpisov**. P
 | 01731 / b035 | 25. 6. 1852 | Katharina | 9 | Jakob Klobučar | [~] | materin priimek |
 | 01731 / b039 | 11. 3. 1853 | Joseph (nezakonski) | 1 | — (nezakonski) | [~] | očetov priimek, materin priimek |
 | 01731 / b039 | 20. 3. 1853 | Johann (nezakonski) | 6 | — (nezakonski) | Katharina [~] | očetov priimek, materin priimek |
-| 01731 / b041 | 24. 6. 1853 | Anna | 20 | Martin [~] | Maria [~] | očetov priimek, materin priimek |
-| 01731 / b041 | 26. 7. 1853 | Jakob | 4 | Georg [~] | Katharina Puja | očetov priimek |
-| 01731 / b041 | 8. 8. 1853 | Johann | 12 | Joseph [~] | Maria Jakoščič | očetov priimek |
+| 01731 / b041 | 24. 6. 1853 | Anna | 20 | Martin Simonič | Agnes [~] | materin priimek |
 | 01731 / b042 | 30. 8. 1853 | Rosalia (nezakonska) | 19 | — (nezakonski) | Anna [~] | očetov priimek, materin priimek |
 | 01731 / b043 | 21. 12. 1853 | Anna | 43 | Mathias Strauß | Anna [~] | materin priimek |
 | 01731 / b044 | 23. 1. 1854 | Margaretha | 11 | Anton [~] | Maria [~] | očetov priimek, materin priimek |

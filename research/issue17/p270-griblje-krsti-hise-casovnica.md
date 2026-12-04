@@ -125,7 +125,7 @@ Skupaj 1586 vpisov; 81 različnih hišnih številk (1–88, ne vse so zasedene);
 | 21. 4. 1847 | Georg (pripis: †14. 8. 1925) | Georg [~] | Katharina Puja | 01730 / b134 |
 | 7. 7. 1847 | Anna | Mathias [~] | Katharina [~] | 01730 / b135 |
 | 10. 3. 1850 | Joseph | Georg [~] | Katharina Puja | 01731 / b018 |
-| 26. 7. 1853 | Jakob | Georg [~] | Katharina Puja | 01731 / b041 |
+| 26. 7. 1853 | Jakob | Georg Lustik | Katharina Puja | 01731 / b041 |
 | 12. 9. 1853 | Mathias | Mathias Ludwig | Katharina Pošek | 01731 / b042 |
 
 ## Griblje 5 — 26 krstov
@@ -381,7 +381,7 @@ Skupaj 1586 vpisov; 81 različnih hišnih številk (1–88, ne vse so zasedene);
 | 13. 8. 1841 | Michael | Marcus Dragoš | Katharina Dragoš | 01730 / b082 |
 | 5. 9. 1848 | Katharina | Georg [~] | Helena [~] | 01731 / b006 |
 | 17. 12. 1850 | Joseph | Georg Skala | Helena [~] | 01731 / b026 |
-| 8. 8. 1853 | Johann | Joseph [~] | Maria Jakoščič | 01731 / b041 |
+| 8. 8. 1853 | Johann | Joseph Janežič | Maria Jakoščič | 01731 / b041 |
 | 14. 3. 1855 | Maria | Georg Bala | Katharina Gregorič | 01731 / b052 |
 | 5. 4. 1858 | Anna | Mathias Milik | Helena Tome | 01731 / b074 |
 | 17. 3. 1861 | Barbara | Johann Dragos | Anna Dragos | 01731 / b097 |
@@ -619,7 +619,7 @@ Skupaj 1586 vpisov; 81 različnih hišnih številk (1–88, ne vse so zasedene);
 | 16. 5. 1850 | Jakob | Martin Simonič | Agnes [~] | 01731 / b020 |
 | 17. 12. 1850 | Katharina | Mathias Filak | Katharina [~] | 01731 / b026 |
 | 16. 3. 1852 | Anna | **Markus Pedirz** | Anna Krischan | 01731 / b034 |
-| 24. 6. 1853 | Anna | Martin [~] | Maria [~] | 01731 / b041 |
+| 24. 6. 1853 | Anna | Martin Simonič | Agnes [~] | 01731 / b041 |
 | 11. 10. 1857 | Nicolaus | Mathias Stubler | **Anna Pedice** | 01731 / b069 |
 | 23. 10. 1866 | Peter | Peter Perdirec | Katarina Dehlič | 01731 / b143 |
 | 16. 9. 1869 | Maria | Peter Pezdirec | Katarina Dehlič | 01731 / b173 |
