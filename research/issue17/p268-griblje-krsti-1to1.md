@@ -1332,8 +1332,8 @@ Slika b001 je platnica, b002 naslovni list (»Podzemelj R 1848–1870«). Nova k
 | b017 | 2. 5. 1872 | Anna († 16. 3. 1935) | Griblje 38 | Georg Šimić | Anna Križan | Andreas Totter, Anna Dragoš |
 | b018 | 29. 5. 1872 | Barbara | Griblje 24 | Peter Brinc | Anna Štrans | Marcus Peček, Maria Štrucelj |
 | b019 | 11. 7. 1872 | Johann | Griblje 52 | Johann Pezdirec | Maria Novak | Marko Klobučar, Maria Križan |
-| b020 | 14. 7. 1872 | Mathias | Griblje 33 | Mathias Pehlič [~] | Maria Husić | Anton Brodarič, Maria [~] |
-| b020 | 23. 7. 1872 | Maria | Griblje 64 | Mathias Verbiščar [~] | Anna Pezdirec | Michael Pezdirec, Maria Jakoščič |
+| b020 | 14. 7. 1872 | Mathias | Griblje 33 | Mathias Dehlič | Maria Husić | Anton Brodarič, Maria Stubler |
+| b020 | 23. 7. 1872 | Maria | Griblje 64 | Mathias Verbiščar | Anna Pezdirec | Michael Pezdirec, Maria Jakoščič |
 
 **Opažanja dela 4 (04104):** 7 vpisov; v tej knjigi skupaj 26, v vseh knjigah 803.
 
@@ -1343,7 +1343,7 @@ Slika b001 je platnica, b002 naslovni list (»Podzemelj R 1848–1870«). Nova k
 |---|---|---|---|---|---|---|
 | b021 | 3./4. 9. 1872 | Katharina | Griblje 40 | Johann Pezdirec | Anna Jakoščič | Mitko Tomec, Mare Klobučar |
 | b023 | 14. 10. 1872 | Georg | Griblje 68 | Johann Urh | Maria Peček | Miklo Muc, Maria Jakoščič |
-| b023 | 9./10. 11. 1872 | Barbara | Griblje 69 | Johann [~] | Katharina Adlesič [~] | Miho Pezdirec, Katharina Kambič |
+| b023 | 9./10. 11. 1872 | Barbara | Griblje 69 | Johann Brinc | Katharina Adlešič | Miho Pezdirec, Katharina Kambič |
 | b023 | 13. 11. 1872 | Katharina | Griblje 7 | Janez Totter | Maria Brinc | Mathias Stubler, Anna Pezdirec |
 | b024 | 22. 11. 1872 | Katharina | Griblje 39 | Nicolaus Šimić | Katharina Jakoščič | Peter Klobučar, Barbara Brodarič |
 
@@ -1353,7 +1353,7 @@ Slika b001 je platnica, b002 naslovni list (»Podzemelj R 1848–1870«). Nova k
 
 | Slika | Datum | Otrok | Hiša | Oče | Mati | Botra / boter |
 |---|---|---|---|---|---|---|
-| b025 | 26./27. 12. 1872 | Maria | Griblje 66 | Johan [~] | Mathias Milik [~] | Peter Brinc, Katharina Pezdirec |
+| b025 | 26./27. 12. 1872 | Maria | Griblje 66 | Johann Križan | Katharina Milik | Peter Brinc, Katharina Pezdirec |
 | b025 | 29. 12. 1872 | Maria | Griblje 29 | Peter Millik | Anna Križan | Matthias Brinc, Barbara Peček |
 | b026 | 5. 1. 1873 | Johann | Griblje 67 | Mathias Jakoščič | Maria Pezdirec | Jure Pezdirec, Katharina Novak |
 | b026 | 15. 1. 1873 | Anna | Griblje 15 | Nicolaus Muc | Margareta Jaklić | Georg Kralj, Maria Peček |

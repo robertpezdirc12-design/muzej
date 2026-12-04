@@ -1842,3 +1842,8 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 
 - Preverjene slike 1871–1872 (dela 2–4); popravki v p268 in izpeljanih datotekah.
 - Popravki: b013 oče Barbara-e (h. 10) potrjen Marius Kure; b016 botra Maria-e (h. 3) potrjena Jure Šimić in Maria Štrucelj; b017 očeta Georg-a (h. 9) in Ana-e (h. 38) potrjena Johan Jakoščič in Georg Šimić.
+
+## Nadaljevanje 319: Preverba negotovih branj 04104, slike b019–b026 (P686–P687)
+
+- Preverjene slike 1872–1873 (dela 4–6); popravki v p268 in izpeljanih datotekah. Slika b022 brez gribljskega vpisa; na b024 ponovljeni in prečrtani vpis (Šimić, h. 39) štet enkrat.
+- Popravki: b020 oče/botra Mathias-a (h. 33) Mathias Dehlič (ne Pehlič) in Maria Stubler; oče Maria-e (h. 64) potrjen Mathias Verbiščar; b023 starša Barbara-e (h. 69) Johann Brinc in Katharina Adlešič; b025 starša Maria-e (h. 66) Johann Križan in Katharina Milik (prvotni prepis je v stolpcu matere zmotno imel »Mathias Milik«).

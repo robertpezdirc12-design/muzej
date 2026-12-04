@@ -11,16 +11,16 @@ Izpeljano programsko iz imenskega prepisa `p268-griblje-krsti-1to1.md` (skripta 
 | 01729 | 1797–1828 | 516 | 15 | 70 |
 | 01730 | 1829–1847 | 352 | 41 | 71 |
 | 01731 | 1848–1870 | 425 | 97 | 75 |
-| 04104 | 1871–1885 | 293 | 15 | 74 |
-| **Skupaj** | **1797–1885** | **1586** | **168** | — |
+| 04104 | 1871–1885 | 293 | 13 | 74 |
+| **Skupaj** | **1797–1885** | **1586** | **166** | — |
 
 ## Najpogostejši priimki očetov (v vseh knjigah, oblike ločeno)
 
 | Priimek (kot zapisan) | Vpisov |
 |---|---:|
-| Brinc | 98 |
+| Brinc | 99 |
 | Jakoščič | 77 |
-| Križan | 67 |
+| Križan | 68 |
 | Klobučar | 58 |
 | Filak | 56 |
 | Šimec | 54 |
@@ -110,11 +110,11 @@ Izpeljano programsko iz imenskega prepisa `p268-griblje-krsti-1to1.md` (skripta 
 |---|---:|
 | Pezdirec | 27 |
 | Jakoščič | 25 |
-| Križan | 14 |
+| Križan | 15 |
 | Milek | 14 |
 | Požek | 13 |
+| Brinc | 12 |
 | Klobučar | 12 |
-| Brinc | 11 |
 | Šimec | 11 |
 | Urh | 9 |
 | Kure | 8 |
@@ -129,9 +129,9 @@ Izpeljano programsko iz imenskega prepisa `p268-griblje-krsti-1to1.md` (skripta 
 | Priimek (kot zapisan) | Omemb |
 |---|---:|
 | Jakoščič | 321 |
-| Križan | 267 |
+| Križan | 268 |
 | Klobučar | 243 |
-| Brinc | 196 |
+| Brinc | 197 |
 | Pedirz | 195 |
 | Pezdirec | 195 |
 | Filak | 181 |

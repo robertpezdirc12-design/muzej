@@ -1020,7 +1020,7 @@ Skupaj 1586 vpisov; 81 različnih hišnih številk (1–88, ne vse so zasedene);
 | 6. 1. 1862 | Katharina | Peter Simić | Maria Peček | 01731 / b104 |
 | 15. 10. 1864 | Maria | Mathias Dehlić | Maria Husič | 01731 / b124 |
 | 12. 5. 1868 | Anna | Mathias [~] | Maria Husić | 01731 / b160 |
-| 14. 7. 1872 | Mathias | Mathias Pehlič [~] | Maria Husić | 04104 / b020 |
+| 14. 7. 1872 | Mathias | Mathias Dehlič | Maria Husić | 04104 / b020 |
 | 24. 3. 1875 | Johann | Mathias Pehlič | Maria Huščič [~] | 04104 / b050 |
 | 18. 12. 1877 | Nicolaus | Mathias Pehlič | Maria Hušič | 04104 / b092 |
 | 23./24. 10. 1880 | Katharina | Mathias Pehlić | Maria, roj. Hušič | 04104 / b132 |
@@ -1745,7 +1745,7 @@ Skupaj 1586 vpisov; 81 različnih hišnih številk (1–88, ne vse so zasedene);
 | 16. 2. 1864 | Johann | Mathias Verbiščar | **Anna Pezdirec** | 01731 / b119 |
 | 22. 12. 1865 | Nicolaus | Mathias Verbiščar | **Anna Pezdirec** | 01731 / b134 |
 | 9. 10. 1868 | Anna | Mathias Verbiščar | Anna Pezdirec | 01731 / b163 |
-| 23. 7. 1872 | Maria | Mathias Verbiščar [~] | Anna Pezdirec | 04104 / b020 |
+| 23. 7. 1872 | Maria | Mathias Verbiščar | Anna Pezdirec | 04104 / b020 |
 | 22./23. 5. 1875 | Catharina | Mathias Verbžar [~] | Anna Pezdirec | 04104 / b052 |
 
 ## Griblje 65 — 16 krstov
@@ -1785,7 +1785,7 @@ Skupaj 1586 vpisov; 81 različnih hišnih številk (1–88, ne vse so zasedene);
 | 10. 1. 1845 | Maria | (oče ni vpisan) | Anna Krischan | 01730 / b108 |
 | 11. 7. 1846 | Anna | Johann Krischan | Anna Krischan | 01730 / b123 |
 | 9. 6. 1849 | Nikolaus | Johann Krischan | Anna Krischan | 01731 / b011 |
-| 26./27. 12. 1872 | Maria | Johan [~] | Mathias Milik [~] | 04104 / b025 |
+| 26./27. 12. 1872 | Maria | Johann Križan | Katharina Milik | 04104 / b025 |
 | 1. 11. 1874 | Katharina | Johann Križan | Katharina Milek | 04104 / b045 |
 
 ## Griblje 67 — 25 krstov
@@ -1853,7 +1853,7 @@ Skupaj 1586 vpisov; 81 različnih hišnih številk (1–88, ne vse so zasedene);
 | 26. 7. 1866 | Ana | Janez Hušić | Barbara Prijanovič | 01731 / b141 |
 | 4. 6. 1868 | Peter | Janez Husić | Bara Prijanović | 01731 / b160 |
 | 8./9. 5. 1871 | Mathias | Johann Husić | Bara Prijanović | 04104 / b008 |
-| 9./10. 11. 1872 | Barbara | Johann [~] | Katharina Adlesič [~] | 04104 / b023 |
+| 9./10. 11. 1872 | Barbara | Johann Brinc | Katharina Adlešič | 04104 / b023 |
 | 1. 8. 1873 | Georgius | Joanes Husić | Barbara Prijanović | 04104 / b032 |
 | 30. 6./1. 7. 1878 | Margaretha | Nicolaus Perdič | Katharina, roj. Adlešič | 04104 / b099 |
 | 1. 8. 1884 | Maria | — (oče ni vpisan) | Maria Brinc | 04104 / b180 |

@@ -9,9 +9,9 @@ Pregled je izpeljan iz registra `p269-griblje-krsti-register.csv` (prepis p268, 
 | 01729 | 516 | 115 | 26 | 43 | 86 | 8 |
 | 01730 | 352 | 82 | 33 | 43 | 74 | 4 |
 | 01731 | 425 | 208 | 86 | 100 | 168 | 2 |
-| 04104 | 293 | 72 | 30 | 27 | 34 | 0 |
+| 04104 | 293 | 68 | 26 | 25 | 33 | 0 |
 
-Kontrolni seznam (očetov ali materin priimek negotov/manjka): **326 vpisov**. Pri preverbi ima prednost očetov priimek, ker nosi družinsko pripadnost otroka v poznejših virih.
+Kontrolni seznam (očetov ali materin priimek negotov/manjka): **322 vpisov**. Pri preverbi ima prednost očetov priimek, ker nosi družinsko pripadnost otroka v poznejših virih.
 
 ## Kontrolni seznam
 
@@ -286,10 +286,6 @@ Kontrolni seznam (očetov ali materin priimek negotov/manjka): **326 vpisov**. P
 | 01731 / b144 | 1. 11. 1866 | mrtvorojeni otrok (Todtgeboren) | 58 | Markus Peček [~] | Anna Brinc | očetov priimek |
 | 01731 / b148 | 16./17. 5. 1867 | Maria (nezakonska [~]) | 70 | — | Maria Rom | očetov priimek |
 | 01731 / b160 | 12. 5. 1868 | Anna | 33 | Mathias [~] | Maria Husić | očetov priimek |
-| 04104 / b020 | 14. 7. 1872 | Mathias | 33 | Mathias Pehlič [~] | Maria Husić | očetov priimek |
-| 04104 / b020 | 23. 7. 1872 | Maria | 64 | Mathias Verbiščar [~] | Anna Pezdirec | očetov priimek |
-| 04104 / b023 | 9./10. 11. 1872 | Barbara | 69 | Johann [~] | Katharina Adlesič [~] | očetov priimek, materin priimek |
-| 04104 / b025 | 26./27. 12. 1872 | Maria | 66 | Johan [~] | Mathias Milik [~] | očetov priimek, materin priimek |
 | 04104 / b028 | 10. 3. 1873 | Anna | 16 | Mathias Filak [~] | Anna Nemanič | očetov priimek |
 | 04104 / b035 | 27./28. 10. 1873 | Michael | 57 | Michael Lozar [~] | Barbara Starašinić | očetov priimek |
 | 04104 / b043 | 4. 9. 1874 | Dorothea | 60 | Georg Töstel [~] | Katharina Križan | očetov priimek |
