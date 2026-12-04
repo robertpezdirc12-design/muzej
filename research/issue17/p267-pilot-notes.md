@@ -2629,3 +2629,8 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 - V `p271` dodan del 12: slike b131–b133 (november 1813 – junij 1814), 3 gribljski vpisi; skupaj zdaj 205 vpisov. Na b131 gribljskih vpisov ni.
 - Izpuščena (ni Griblje): Barbara Pezdirc, Krasinec, 9. 5. 1814 — zabeležena v opombi dela 12.
 - Naslednji korak: b134 naprej.
+
+### §451 (P897): Mrliški prepis 01734 b134–b136
+
+- V `p271` dodan del 13: slike b134–b136 (avgust 1814 – januar 1815), 3 gribljski vpisi; skupaj zdaj 208 vpisov. Na b136 gribljskih vpisov ni.
+- Naslednji korak: b137 naprej.

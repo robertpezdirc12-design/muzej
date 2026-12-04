@@ -300,3 +300,13 @@ Od slike b128 je v uporabi nov tiskan nemški obrazec, raztegnjen čez dve stran
 | b133 | 10. 6. 1814 | Mathias Keishan | 3 | m | 60 | Senectus |
 
 **Opažanja dela 12 (01734):** le 3 gribljski vpisi; na sliki b131 (november 1813 – januar 1814) gribljskih vpisov ni. Na b133 je 9. 5. 1814 vpisana Barbara Pezdirc iz Krasinca (h. 12, 1 leto, debilitas) — ker ni iz Griblje, je v ta prepis ni; zabeležena je le tu, dobesedno, brez sklepov.
+
+## Knjiga 01734, del 13: slike b134–b136 (avgust 1814 – januar 1815)
+
+| Slika | Datum | Pokojni/-a | Hiša | Spol | Starost | Vzrok / opomba |
+|---|---|---|---|---|---|---|
+| b134 | 24. 8. 1814 | Maria Wurich | 7 | ž | 47 | Calores |
+| b134 | 7. 10. 1814 | Anna Krischan | 27 | ž | 28 | in partu |
+| b135 | 9. 10. 1814 | Nicolaus Shunitsch [~] | 1 | m | 50 | febres; Michael Mallitsch, coop. |
+
+**Opažanja dela 13 (01734):** 3 gribljski vpisi; na sliki b136 (december 1814 – januar 1815) gribljskih vpisov ni. Pri Anni Krischan je kot vzrok smrti vpisano »in partu« (ob porodu).
