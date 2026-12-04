@@ -2349,3 +2349,9 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 
 - b070: mati Andreasa (nezakonski, 3. 11. 1857, h. 28) **Maria Starašinič** (poznejša roka, latinični zapis v celici jasno berljiv; oče v viru ni vpisan).
 - S tem so v tem krogu preverjena vsa preostala mesta knjige 01731 s [~] pri starših. Preostale postavke celotnega seznama (149) so: starejši neenolični primeri 01729/01730 iz prejšnjih krogov ter vpisi 04104/01731, kjer oče v viru sploh ni vpisan (»— (oče ni vpisan)«) — tam ni kaj prebrati.
+
+## Nadaljevanje 408: Pregled botrov 01731 b003–b004 (P850)
+
+- b003: botra Marie (10. 1.) **Maria Stubler**; boter Mathiasa (9. 2.) **Mathias Mamutič**; botra Katharine (13. 2.) **Barbara Jakoščič**.
+- b004: botra Katharine (9. 3.) **Mathias Mamutič in Maria Gregorič**; botra Georga (3. 4.) **Maria Strauß**; botra dvojčka (9. 4.) **Maria Šulbe**; botra Johanna (9. 5.) **Nikolaus Gregorič in Katharina Mihalič**.
+- Brez spremembe: preostali botri b003–b004 (»Rof…inz«, »Wra…«, »Romop…«, »Airinz«, »Str…«) — neenolično.

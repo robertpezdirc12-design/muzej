@@ -7,8 +7,8 @@ Pregled je izpeljan iz registra `p269-griblje-krsti-register.csv` (prepis p268, 
 | Knjiga | Vpisov | Vpisov z vsaj enim [~] | [~] pri očetu | [~] pri materi | [~] pri botrih | [~] pri otroku/datumu |
 |---|---:|---:|---:|---:|---:|---:|
 | 01729 | 516 | 99 | 9 | 18 | 83 | 8 |
-| 01730 | 352 | 79 | 15 | 31 | 72 | 4 |
-| 01731 | 425 | 151 | 21 | 35 | 139 | 1 |
+| 01730 | 352 | 78 | 15 | 31 | 71 | 4 |
+| 01731 | 425 | 149 | 21 | 35 | 135 | 1 |
 | 04104 | 293 | 2 | 1 | 0 | 1 | 0 |
 
 Kontrolni seznam (očetov ali materin priimek negotov/manjka): **149 vpisov**. Pri preverbi ima prednost očetov priimek, ker nosi družinsko pripadnost otroka v poznejših virih.

@@ -496,7 +496,7 @@ Na b025 ni gribljskih vpisov.
 | b134 | 20. 5. 1847 | Anton | Griblje 22 | Martin Rogančič | Katharina [~] | Georg [~], [~] |
 | b135 | 3. 6. 1847 | Maria | Griblje 13 | Markus [~] | Anna [~] | Anton [~], Maria [~] |
 | b135 | 21. 6. 1847 | Anna | Griblje 68 | Nicolaus Milch | Margaretha Ludwig | **Markus Pedirz**, Anna [~] |
-| b135 | 7. 7. 1847 | Anna | Griblje 4 | Mathias Ludwig | Katharina Pošek | Markus Jakoščič, Maria [~] |
+| b135 | 7. 7. 1847 | Anna | Griblje 4 | Mathias Ludwig | Katharina Pošek | Markus Jakoščič, Maria Stubler |
 | b136 | 17. 7. 1847 | Anna | Griblje 72 | Lorenz [~] | Agnes Strauß | Johann [~], [~] |
 
 **Opažanja dela 22:** Skupaj: **339 vpisov**.
@@ -546,15 +546,15 @@ Slika b001 je platnica, b002 naslovni list (»Podzemelj R 1848–1870«). Nova k
 | b003 | 11. 1. 1848 | Maria | Griblje 24 | Jakob Ruban | Maria Leljak | Jakob Klobučar, Anna [~] |
 | b003 | 24. 1. 1848 | Maria | Griblje 16 | Mathias Klobučar | Maria Šulbe | Georg [~], Katharina [~] |
 | b003 | 28. 1. 1848 | Katharina | Griblje 24 | Jakob Anders | Anna [~] | Johann Krischan, Margaretha Milch |
-| b003 | 9. 2. 1848 | Mathias | Griblje 23 | Peter Novak | Anna [~] | Mathias [~], Maria [~] |
-| b003 | 13. 2. 1848 | Katharina | Griblje 14 | **Mathias Pedirz** | Maria Husič | Mathias [~], Barbara [~] |
+| b003 | 9. 2. 1848 | Mathias | Griblje 23 | Peter Novak | Anna [~] | Mathias Mamutič, Maria [~] |
+| b003 | 13. 2. 1848 | Katharina | Griblje 14 | **Mathias Pedirz** | Maria Husič | Mathias [~], Barbara Jakoščič |
 | b003 | 17. 2. 1848 | Mathias | Griblje 34 | Markus Mihelič | Katharina Mihelič | Georg [~], Maria [~] |
-| b004 | 9. 3. 1848 | Katharina | Griblje 2 | Mathias Novak | Katharina [~] | Mathias [~], Maria [~] |
-| b004 | 3. 4. 1848 | Georg | Griblje 39 | Anton Šimic | Anna Milch | Mathias Klobučar, Maria [~] |
+| b004 | 9. 3. 1848 | Katharina | Griblje 2 | Mathias Novak | Katharina [~] | Mathias Mamutič, Maria Gregorič |
+| b004 | 3. 4. 1848 | Georg | Griblje 39 | Anton Šimic | Anna Milch | Mathias Klobučar, Maria Strauß |
 | b004 | 9. 4. 1848 | Markus | Griblje 6 | Georg [~] | Anna Tonc | Michael Pedirz, Eva Milch |
-| b004 | 9. 4. 1848 | Georg in Markus (dvojčka) | Griblje 49 | **Johann Pedirz** | Maria Jakoščič | Johann Klobučar, Maria [~] |
+| b004 | 9. 4. 1848 | Georg in Markus (dvojčka) | Griblje 49 | **Johann Pedirz** | Maria Jakoščič | Johann Klobučar, Maria Šulbe |
 | b004 | 5. 5. 1848 | Dorothea | Griblje 23 | Nikolaus Krischan | Katharina Filak | Mathias [~], Maria Milch |
-| b004 | 9. 5. 1848 | Johann | Griblje 21 | Mathias [~] | Maria Jakoščič | Nikolaus [~], Katharina [~] |
+| b004 | 9. 5. 1848 | Johann | Griblje 21 | Mathias [~] | Maria Jakoščič | Nikolaus Gregorič, Katharina Mihalič |
 | b005 | 21. 5. 1848 | Georg | Griblje 32 | **Johann Pedirz** | Maria Lerinc | **Georg Pedirz**, Dorothea Klobučar |
 | b005 | 28. 5. 1848 | Maria | Griblje 21 | Johann Pošek | Barbara Dragoš | Mathias Milch, Eva [~] |
 | b005 | 8. 6. 1848 | Anna | Griblje 46 | Mathias Klobučar | Katharina Jakoščič | Mathias [~], **Anna Pedirz** |

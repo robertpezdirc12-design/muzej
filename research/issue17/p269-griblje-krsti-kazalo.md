@@ -128,7 +128,7 @@ Izpeljano programsko iz imenskega prepisa `p268-griblje-krsti-1to1.md` (skripta 
 
 | Priimek (kot zapisan) | Omemb |
 |---|---:|
-| Jakoščič | 328 |
+| Jakoščič | 329 |
 | Križan | 270 |
 | Klobučar | 246 |
 | Brinc | 204 |
@@ -152,7 +152,7 @@ Izpeljano programsko iz imenskega prepisa `p268-griblje-krsti-1to1.md` (skripta 
 | Brodarič | 70 |
 | Urik | 68 |
 | Strauss | 53 |
-| Stubler | 52 |
+| Stubler | 53 |
 
 ## Oblike zapisa priimka Pezdir* — omembe oseb po knjigah
 
