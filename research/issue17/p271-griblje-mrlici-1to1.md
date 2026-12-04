@@ -1535,3 +1535,20 @@ Nov tiskan obrazec »Sterb-Buch«: datum smrti/pokopa, kraj, hišna št., ime in
 | b007 | 10. 12. 1857 | Lorenza Križan [~] | 36 | ž | 73 | Lungenentzündung |
 
 **Opažanja dela 2 (04106):** 6 gribljskih vpisov.
+
+## Knjiga 04106, del 3: slike b008–b010 (februar 1858 – oktober 1858)
+
+| Slika | Datum smrti | Pokojni/-a | Hiša | Spol | Starost | Vzrok / opomba |
+|---|---|---|---|---|---|---|
+| b008 | 20. 2. 1858 | Maria Pezdirc [~] | 44 | ž | 49 | Zehrfieber; v viru branje priimka »Pezdirc« [~], vdova |
+| b008 | 21. 2. 1858 | Anna [priimek ~] | 19 | ž | 2 dni | Frühgeburt |
+| b008 | 21. 2. 1858 | Maria [priimek ~] | 19 | ž | [~] | [~]; ločena vrstica iste hiše in datuma — šteta posebej, brez sklepa |
+| b009 | 9. 4. 1858 | Johann [priimek ~] | 19 | m | 7 mes. | Fraisen |
+| b009 | 13. 6. 1858 | Jakob [priimek ~] | 60 | m | 60 | Abzehrung |
+| b009 | 21. 6. 1858 | N. [priimek ~] (otrok brez imena) | 60 | [~] | 0 | Frühgeburt |
+| b010 | 9. 7. 1858 | N. Križan [~] (otrok brez imena) | 3 | [~] | 0 | težek porod (v viru »schwere Entbindung«) |
+| b010 | 1. 8. 1858 | Margareth [priimek ~] | 2 | ž | 3½ | Fraisen |
+| b010 | 26. 9. 1858 | Anna [priimek ~] | 44 | ž | 18 | Kindbettfieber |
+| b010 | 30. 9. 1858 | Markus Pezdirc [~] | 50 | m | 8 | Durchfall; v viru branje priimka »Pezdirc« [~] |
+
+**Opažanja dela 3 (04106):** 10 gribljskih vpisov. Prvi v tej knjigi prepoznani obliki »Pezdirc« [~] (Maria h. 44; Markus h. 50; 1858) — dobesedno, brez sklepa o istovetnosti z oblikami Pedvirz/Pezdirc iz starejših knjig.
