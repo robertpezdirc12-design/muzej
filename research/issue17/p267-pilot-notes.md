@@ -2338,3 +2338,9 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 ## Nadaljevanje 405: Ponovna preverba 01731 b042–b049 (P847) — brez sprememb
 
 - Pregledane obstoječe in nove celice za b042 (mati Anna), b043 (mati Anna, Mathias Strauß), b044 (Anton × Maria), b046 (Joseph; Anna h. 1; Maria, Mathias Milch), b048 (Anna pri Georgu Jakoščiču h. 8 in Anna pri Michaelu Michaliču h. 18 »Sti…inz«) ter b049 (oče Mathias »Lilli…ziz«, mati Maria Jakoščič). Vsa branja tudi na 3× povečanih celicah neenolična ali poravnava vrstic nezanesljiva — brez vnosov, ne siliti.
+
+## Nadaljevanje 406: Ponovna preverba 01731 b052/b057/b058/b061 (P848)
+
+- b061: oče Johanna (4. 10. 1856, h. 21) **Jakob Ruban** (mati Maria Tomašič).
+- Brez spremembe: b052 mati Georga (Michael Jurajščič) Maria »Jablan…ziz«; b057 starša Ane (h. 38) Markus »Por…« in Anna »Li…inz«; b058 oče Franziske (h. 63) Johann »…ni« (mati Maria Šimic). Tudi na 3–4× celicah neenolično.
+- Opomba: preostala mesta seznama z očetom »—« (b070, b073, b082, b112, b114, b148) so vpisi brez vpisanega očeta v viru; preverljiva je le mati, kjer je [~].

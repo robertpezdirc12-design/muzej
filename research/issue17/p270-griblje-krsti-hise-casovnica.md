@@ -650,7 +650,7 @@ Skupaj 1586 vpisov; 81 različnih hišnih številk (1–88, ne vse so zasedene);
 | 14. 1. 1850 | Johann | Johann Pošek | Barbara Dragoš | 01731 / b017 |
 | 21. 6. 1851 | Margaretha | Mathias [~] | Maria [~] | 01731 / b030 |
 | 6. 6. 1852 | Peter | Johann Pošek | Barbara Dragoš | 01731 / b035 |
-| 4. 10. 1856 | Johann | Jakob [~] | Maria Tomašič | 01731 / b061 |
+| 4. 10. 1856 | Johann | Jakob Ruban | Maria Tomašič | 01731 / b061 |
 | 13. 9. 1857 | Matthias | Johann Brinc | Barbara Gabrijan | 01731 / b069 |
 | 18. 8. 1858 | Michael | Johann Pošek | Barbara Dragos | 01731 / b076 |
 | 29. 1. 1862 | Maria | Johann Peček | Barbara Verbiščar | 01731 / b104 |
