@@ -73,7 +73,7 @@ Skupaj 1586 vpisov; 81 različnih hišnih številk (1–88, ne vse so zasedene);
 | 6. 12. 1850 | Maria | Anton Jakoščič | Katharina Pedirz | 01731 / b026 |
 | 18. 6. 1854 | Markus | Johann [~] | **Anna Pedirz** | 01731 / b047 |
 | 5./6. 10. 1877 | Johann | Peter Klebec | Maria Jakoščič | 04104 / b088 |
-| 6./7. 2. 1880 | Anna | Peter Hlebec [~] | Maria Jakoščič | 04104 / b121 |
+| 6./7. 2. 1880 | Anna | Peter Hlebec | Maria Jakoščič | 04104 / b121 |
 | 24./25. 5. 1884 | Anna | Peter Hlebec | Anna Jakoščič | 04104 / b178 |
 | 26. 10. 1885 | Katharina | Peter Hlebec | Anna, roj. Jakoševič [~] | 04104 / b196 |
 
@@ -296,7 +296,7 @@ Skupaj 1586 vpisov; 81 različnih hišnih številk (1–88, ne vse so zasedene);
 | 17. 4. 1872 | Georg | Johan Jakoščič | Maria Jakoščič | 04104 / b017 |
 | 20./21. 9. 1874 | Michael | Johann Jakoščič | Maria Jakoščič | 04104 / b044 |
 | 23./24. 10. 1877 | Nicolaus | Johann Jakoščič | Maria, roj. Jakoščič | 04104 / b089 |
-| 9. 2. 1880 | Maria | Johann Jakoščič | Maria, roj. Jakoščič [~] | 04104 / b121 |
+| 9. 2. 1880 | Maria | Johann Jakoščič | Maria, roj. Jakoščič | 04104 / b121 |
 | 17./18. 8. 1885 | Janez | Janez Jaklevič | Maria, roj. Jaklevič | 04104 / b194 |
 
 ## Griblje 10 — 29 krstov
@@ -887,7 +887,7 @@ Skupaj 1586 vpisov; 81 različnih hišnih številk (1–88, ne vse so zasedene);
 | 25. 9. 1871 | Maria | Georg Peček | Anna Kukar | 04104 / b011 |
 | 26. 1. 1875 | Maria | Georg Požek | Margaretha Kukar | 04104 / b048 |
 | 8. 5. 1877 | Markus | Georg Požek | Margaretha, roj. Kuhar | 04104 / b083 |
-| 17. 12. 1879 | Anna | Georg Pijek [~] | Margaretha Kuhar | 04104 / b119 |
+| 17. 12. 1879 | Anna | Georg Pijek | Margaretha Kuhar | 04104 / b119 |
 | 22./23. 1. 1883 | Katharina | Georg Požek | Margaretha, roj. Pilkovič [~] | 04104 / b161 |
 | 29. 4. 1885 | Margaretha | Georg Požek | Margaretha, roj. Milkovič [~] | 04104 / b189 |
 
@@ -1382,7 +1382,7 @@ Skupaj 1586 vpisov; 81 različnih hišnih številk (1–88, ne vse so zasedene);
 | 22. 9. 1860 | Anna | Johann Klobučar | Maria Jakoščič | 01731 / b094 |
 | 15. 6. 1863 | Maria | Peter Klobučar | Maria Jakoščič | 01731 / b114 |
 | 22. 7. 1868 | Marjeta | Peter Klobučar | Mare Jakoščič | 01731 / b162 |
-| 26. 9. 1879 | Johann | Peter Klobučar | Katharina, roj. Brula [~] | 04104 / b116 |
+| 26. 9. 1879 | Johann | Peter Klobučar | Katharina, roj. Brula | 04104 / b116 |
 | 16. 12. 1882 | Catharina | Peter Klobučar | Catharina Brula | 04104 / b160 |
 | 17. 4. 1885 | Maria | Peter Klobučar | Maria, roj. Filak | 04104 / b189 |
 

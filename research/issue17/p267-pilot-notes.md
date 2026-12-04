@@ -1901,3 +1901,8 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 
 - Preverjene slike 1879 (dela 26–28); popravki v p268 in izpeljanih datotekah. Na b107 in b114 ni gribljskih vpisov.
 - Popravki: b108 botra Ana-e (h. 68) potrjena Katharina Leitković; b111 mati Nikolaus-a (h. 19) potrjena Barbara Prijanović.
+
+## Nadaljevanje 331: Preverba negotovih branj 04104, slike b115–b122 (P710–P711)
+
+- Preverjene slike 1879–1880 (dela 28–30); popravki v p268 in izpeljanih datotekah. Na b120 ni gribljskih vpisov (začetek leta 1880).
+- Popravki: b116 starša/botra Johanna (h. 47) potrjeni Katharina, roj. Brula, in Maria Lasič; b119 oče Ana-e (h. 28) potrjen Georg Pijek in boter Josefa (h. 40) Mathias Dehlič (ne Pehlić); b121 oče Ana-e (h. 2) potrjen Peter Hlebec in mati Maria-e (h. 9) potrjena Maria, roj. Jakoščič; b122 boter Ana-e (h. 13) Mathias Kambič (ne Rambič).

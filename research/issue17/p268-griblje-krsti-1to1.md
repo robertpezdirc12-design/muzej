@@ -1659,7 +1659,7 @@ Opomba: na b114 ni gribljskih vpisov.
 | b113 | 4. 8. 1879 | Margaretha | Griblje 46 | Markus Klobučar | Katharina, roj. Strucelj | Mathias Strucelj, Maria Jakoščič |
 | b115 | 29. 8. 1879 | Maria | Griblje 72 | Marco Straus | Katharina Dragoš | Jure Dragoš, Agnes Strucelj |
 | b115 | 1. 9. 1879 | Catharina | Griblje 62 | Anton Kure | Barbara, roj. Križan | Mathias Milek, Barbara Brodarič |
-| b116 | 26. 9. 1879 | Johann | Griblje 47 | Peter Klobučar | Katharina, roj. Brula [~] | Markus Straus, Maria Lasič [~] |
+| b116 | 26. 9. 1879 | Johann | Griblje 47 | Peter Klobučar | Katharina, roj. Brula | Markus Straus, Maria Lasič |
 | b116 | 9. 10. 1879 | Anna | Griblje 57 | Mihael Lozar | Barbara Starašinič | Anton Brodarič, Barbara Klobučar |
 
 **Opažanja dela 28 (04104):** 6 vpisov; v tej knjigi skupaj 159, v vseh knjigah 936.
@@ -1673,8 +1673,8 @@ Opomba: na b120 ni gribljskih vpisov (začetek leta 1880).
 | b117 | 19. 10. 1879 | Katharina | Griblje 63 | Mathias Milek | Katharina, roj. Starašinič | Peter Pezdirec, Anna Kuhar |
 | b118 | 3. 11. 1879 | Margaretha | Griblje 11 | Mathias Žunič | Katharina Dragoš | Mathias Jakoščič, Anna Šimec |
 | b118 | 23. 11. 1879 | Johann | Griblje 31 | Miko Županič | Katharina Perdirec | Johann Županič, Maria Starašinič |
-| b119 | 17. 12. 1879 | Anna | Griblje 28 | Georg Pijek [~] | Margaretha Kuhar | Mathias Milek, Barbara Kure |
-| b119 | 28. 12. 1879 | Josef | Griblje 40 | Johann Pezdirec | Anna, roj. Jakoščič | Mathias Pehlić, Barbara Klobučar |
+| b119 | 17. 12. 1879 | Anna | Griblje 28 | Georg Pijek | Margaretha Kuhar | Mathias Milek, Barbara Kure |
+| b119 | 28. 12. 1879 | Josef | Griblje 40 | Johann Pezdirec | Anna, roj. Jakoščič | Mathias Dehlič, Barbara Klobučar |
 
 **Opažanja dela 29 (04104):** 5 vpisov; v tej knjigi skupaj 164, v vseh knjigah 941. Na b119 se leto 1879 zaključi (št. 96), na b120 se začne 1880.
 
@@ -1682,10 +1682,10 @@ Opomba: na b120 ni gribljskih vpisov (začetek leta 1880).
 
 | Slika | Datum | Otrok | Hiša | Oče | Mati | Botra / boter |
 |---|---|---|---|---|---|---|
-| b121 | 6./7. 2. 1880 | Anna | Griblje 2 | Peter Hlebec [~] | Maria Jakoščič | Georg Klobučar, Katharina Žunič |
-| b121 | 9. 2. 1880 | Maria | Griblje 9 | Johann Jakoščič | Maria, roj. Jakoščič [~] | Jure Dragoš, Maria Željko |
+| b121 | 6./7. 2. 1880 | Anna | Griblje 2 | Peter Hlebec | Maria Jakoščič | Georg Klobučar, Katharina Žunič |
+| b121 | 9. 2. 1880 | Maria | Griblje 9 | Johann Jakoščič | Maria, roj. Jakoščič | Jure Dragoš, Maria Željko |
 | b121 | 23. 2. 1880 | Maria | Griblje 34 | Miko Šimec | Katharina Jakoščič | Anton Brodarič, Katharina Klobučar |
-| b122 | 10. 3. 1880 | Anna | Griblje 13 | Mathias Jakoščič | Maria, roj. Križan | Mathias Rambič [~], Anna Pezdirec |
+| b122 | 10. 3. 1880 | Anna | Griblje 13 | Mathias Jakoščič | Maria, roj. Križan | Mathias Kambič, Anna Pezdirec |
 | b123 | 19. 3. 1880 | Barbara | Griblje 60 | Georg Željko | Katharina Križan | Mathias Križan, Maria Željko |
 | b123 | 29. 3. 1880 | Katharina | Griblje 1 | Johann Jalšič [~] | Barbara, roj. Milek | Mathias Milek, Katharina Klobučar |
 | b124 | 29. 3. 1880 | Georg | Griblje 53 | Joannes Pezdirec | Anna, roj. Terdič | Anton Brodarič, Anna Dragoš |
