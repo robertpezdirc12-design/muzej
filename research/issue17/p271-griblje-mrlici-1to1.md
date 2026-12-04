@@ -1507,3 +1507,18 @@ V tem delu knjige so vzroki smrti deloma vpisani nemško (v kurzivi); prepisani 
 - Skupaj p271: 342 (01734) + 602 (01735) = **944 vpisov**.
 - Odprto za zaključni QA (skupaj s knjigo 01734): ponovni pregled branj z 2× izrezi predvsem za obdobje 1845–1856 (b086–b143), preverba možne podvojitve Eve (h. 40, avg. 1852) in vseh oblik »Pedvirz« `[~]`.
 - Naslednja knjiga: 04106 (1857–1885), 208 slik v `death-work/04106/`.
+
+# Knjiga 04106 (1857–1885)
+
+Nov tiskan obrazec »Sterb-Buch«: datum smrti/pokopa, kraj, hišna št., ime in stan pokojnega, vera, stan (samski/poročen/vdovel), spol, starost, bolezen/vzrok, duhovnik. Kraj je zapisan »Griblje«. Rokopis je praviloma latiničen in bolje berljiv kot konec knjige 01735; negotova branja so kljub temu označena `[~]`.
+
+## Knjiga 04106, del 1: slike b002–b004 (januar 1857 – avgust 1857)
+
+| Slika | Datum smrti | Pokojni/-a | Hiša | Spol | Starost | Vzrok / opomba |
+|---|---|---|---|---|---|---|
+| b002 | 26. 1. 1857 | Ivan [priimek ~] | 60 | m | 66 | [~] |
+| b002 | 6. 2. 1857 | Mathias [priimek ~] | 64 | m | 60 | Asthma |
+| b002 | 26. 2. 1857 | Johan [priimek ~] | 52 | m | 46 | Asthma; priimek v viru podoben »Pedič« [~] — zapisan kot negotovo branje, brez sklepa |
+| b004 | 11. 8. 1857 | Maria Dragač [~] | 12 | ž | 1 | Keuchhusten |
+
+**Opažanja dela 1 (04106):** 4 gribljski vpisi. Slika b003 brez gribljskih vpisov.

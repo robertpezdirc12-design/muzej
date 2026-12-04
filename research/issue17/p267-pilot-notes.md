@@ -3014,3 +3014,9 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 - V `p271` dodan del 48 (zadnji) knjige 01735: slike b143–b146 (september – december 1856), 7 gribljskih vpisov; b144/b145 vložka brez vpisov, b146 platnica.
 - **Knjiga 01735 ZAKLJUČENA:** 602 gribljska vpisa (1829–1856); skupaj p271 = 944.
 - Naslednji korak: knjiga 04106 (1857–1885) od b002 naprej; vzporedno ostaja odprt zaključni QA 01734/01735 z izrezi.
+
+### §516 (P962): Začetek mrliškega prepisa 04106
+
+- V `p271` odprta knjiga 04106 (1857–1885) z delom 1: slike b002–b004 (januar – avgust 1857), 4 gribljski vpisi; skupaj zdaj 948 vpisov.
+- Nov obrazec »Sterb-Buch« je bolje berljiv; kraj zapisan »Griblje«.
+- Naslednji korak: 04106 b005 naprej.
