@@ -2361,3 +2361,10 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 - b005: botra Ane (9. 6.) **Mathias Schwab in Maria Šimic**; botra Mathiasa (24. 6.) **Mathias Krischan in Maria Pedirz**.
 - b006: botra Michaela (9. 9.) **Anna Mihalič**; botra Michaela (11. 9.) **Georg Švenig in Katharina Dragoš**; botra Marie (16. 10.) **Dorothea Klobučar**.
 - Brez spremembe: b005 Maria/Eva in Anna (8. 6.), b006 Katharina (Anton/Anna) in Regina — poravnava vrstic med levo in desno stranjo tu ni dovolj zanesljiva, ne siliti.
+
+## Nadaljevanje 410: Pregled botrov 01731 b008–b011 (P852)
+
+- b008: boter nezakonskega Mathiasa (5. 2.) **Martin Simonič**.
+- b009: boter Katharine (13. 3.) **Peter Šimic**; boter Georga (27. 3.) **Mathias Pošek**; boter nezakonske Ane (2. 4.) **Georg Šimic**; botra dvojčka (14. 4.) **Eva Pošek**.
+- b011: boter Margarethe (24. 5.) **Johann Tomašič**.
+- Brez spremembe: b008 Dorothea/Joseph (priimek »Romop…« se v tej roki ponavlja, a ni enolično razberljiv), b009 Anna (h. 2, h. 43), b011 Eva pri Barbari.

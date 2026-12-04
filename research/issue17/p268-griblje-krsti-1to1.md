@@ -582,12 +582,12 @@ Slika b001 je platnica, b002 naslovni list (»Podzemelj R 1848–1870«). Nova k
 | b008 | 25. 1. 1849 | Gregor | Griblje 51 | Anton Tonc | Maria Filak | **Markus Pedirz**, Maria Krischan |
 | b008 | 26. 1. 1849 | Anna | Griblje 37 | Michael Husič | Katharina Krischan | **Markus Pedirz**, Eva Milch |
 | b008 | 27. 1. 1849 | Joseph | Griblje 14 | Mathias Lustik | Maria Gregorič | Jakob Klobučar, Anna [~] |
-| b008 | 5. 2. 1849 | Mathias (nezakonski) | Griblje 6 | — (nezakonski) | Maria [~] | Martin [~], Anna Novak |
-| b009 | 13. 3. 1849 | Katharina | Griblje 43 | Nikolaus [~] | Katharina Milch | Peter [~], Katharina Filak |
-| b009 | 27. 3. 1849 | Georg | Griblje 17 | Johann Paul | Margaretha Jakoščič | Mathias [~], Eva Milch |
-| b009 | 2. 4. 1849 | Anna (nezakonska) | Griblje 26 | — (nezakonski) | Barbara Lerinc | Georg [~], Barbara [~] |
+| b008 | 5. 2. 1849 | Mathias (nezakonski) | Griblje 6 | — (nezakonski) | Maria [~] | Martin Simonič, Anna Novak |
+| b009 | 13. 3. 1849 | Katharina | Griblje 43 | Nikolaus [~] | Katharina Milch | Peter Šimic, Katharina Filak |
+| b009 | 27. 3. 1849 | Georg | Griblje 17 | Johann Paul | Margaretha Jakoščič | Mathias Pošek, Eva Milch |
+| b009 | 2. 4. 1849 | Anna (nezakonska) | Griblje 26 | — (nezakonski) | Barbara Lerinc | Georg Šimic, Barbara [~] |
 | b009 | 14. 4. 1849 | Anna | Griblje 2 | Anton Jakoščič | Katharina Jakoščič | Anton [~], Margaretha [~] |
-| b009 | 14. 4. 1849 | Markus in Georg (dvojčka) | Griblje 74 | Markus Lirič | Dorothea Ludwig | Georg [~], Eva [~] |
+| b009 | 14. 4. 1849 | Markus in Georg (dvojčka) | Griblje 74 | Markus Lirič | Dorothea Ludwig | Georg [~], Eva Pošek |
 | b009 | 18. 4. 1849 | Anna | Griblje 43 | Markus Strauß | Barbara [~] | Mathias [~], Katharina **Padirz** |
 | b010 | 24. 4. 1849 | Johann | Griblje 63 | Johann Krischan | Anna Filak | **Markus Padirz**, Eva Milch |
 | b010 | 7. 5. 1849 | Johann | Griblje 6 | Johann Jakoščič | Anna Dragoš | Michael Jakoščič, Anna Dragoš |
@@ -600,7 +600,7 @@ Slika b001 je platnica, b002 naslovni list (»Podzemelj R 1848–1870«). Nova k
 | Slika | Datum | Otrok | Hiša | Oče | Mati | Botra / boter |
 |---|---|---|---|---|---|---|
 | b011 | 24. 5. 1849 | Barbara | Griblje 3 | Markus Mihalič | Anna [~] | Mathias Novak, Eva [~] |
-| b011 | 24. 5. 1849 | Margaretha | Griblje 28 | Mathias Tonc | Margaretha [~] | Johann [~], Eva Milch |
+| b011 | 24. 5. 1849 | Margaretha | Griblje 28 | Mathias Tonc | Margaretha [~] | Johann Tomašič, Eva Milch |
 | b011 | 30. 5. 1849 | Markus in Anna (dvojčka) | Griblje 28 | Georg Pošek | Maria Šunič | Mathias Klobučar, Maria Milch |
 | b011 | 9. 6. 1849 | Nikolaus | Griblje 66 | Johann Krischan | Anna Krischan | **Johann Pedirz**, Katharina Klobučar |
 | b011 | 18. 6. 1849 | Anna | Griblje 21 | Johann Krischan | Anna Paul | Georg Jakoščič, Maria Klobučar |

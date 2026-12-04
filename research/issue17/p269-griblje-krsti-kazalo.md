@@ -141,11 +141,11 @@ Izpeljano programsko iz imenskega prepisa `p268-griblje-krsti-1to1.md` (skripta 
 | Jakovčič | 113 |
 | Pesdirz | 108 |
 | Milch | 104 |
+| Šimic | 103 |
 | Strucelj | 102 |
-| Šimic | 101 |
 | Požek | 82 |
 | Krischan | 81 |
-| Pošek | 76 |
+| Pošek | 78 |
 | Milek | 71 |
 | Malešič | 71 |
 | Husič | 71 |
