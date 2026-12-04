@@ -8,10 +8,10 @@ Pregled je izpeljan iz registra `p269-griblje-krsti-register.csv` (prepis p268, 
 |---|---:|---:|---:|---:|---:|---:|
 | 01729 | 516 | 101 | 12 | 20 | 83 | 8 |
 | 01730 | 352 | 81 | 30 | 42 | 72 | 4 |
-| 01731 | 425 | 156 | 29 | 46 | 139 | 1 |
+| 01731 | 425 | 156 | 28 | 45 | 139 | 1 |
 | 04104 | 293 | 2 | 1 | 0 | 1 | 0 |
 
-Kontrolni seznam (očetov ali materin priimek negotov/manjka): **180 vpisov**. Pri preverbi ima prednost očetov priimek, ker nosi družinsko pripadnost otroka v poznejših virih.
+Kontrolni seznam (očetov ali materin priimek negotov/manjka): **178 vpisov**. Pri preverbi ima prednost očetov priimek, ker nosi družinsko pripadnost otroka v poznejših virih.
 
 ## Kontrolni seznam
 
@@ -165,8 +165,6 @@ Kontrolni seznam (očetov ali materin priimek negotov/manjka): **180 vpisov**. P
 | 01731 / b046 | 30. 3. 1854 | Joseph | 37 | Joseph [~] | Anna Strucelj | očetov priimek |
 | 01731 / b046 | 12. 4. 1854 | Anna | 1 | [~] | Maria Klobučar [~] | očetov priimek, materin priimek |
 | 01731 / b046 | 18. 4. 1854 | Maria | 29 | Mathias Milch | Maria [~] | materin priimek |
-| 01731 / b047 | 23. 4. 1854 | Markus | 18 | Georg Šulbe | Maria [~] | materin priimek |
-| 01731 / b047 | 18. 6. 1854 | Markus | 2 | Johann [~] | **Anna Pedirz** | očetov priimek |
 | 01731 / b048 | 9. 8. 1854 | Katharina | 8 | Georg Jakoščič | Anna [~] | materin priimek |
 | 01731 / b048 | 23. 8. 1854 | Nikolaus | 3 | Nikolaus [~] | Katharina [~] | očetov priimek, materin priimek |
 | 01731 / b048 | 23. 8. 1854 | Michael | 18 | Michael Michalič | Anna [~] | materin priimek |

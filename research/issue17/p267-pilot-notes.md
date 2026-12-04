@@ -2211,3 +2211,8 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 ## Nadaljevanje 385: Ponovna preverba 01731 b041 (P812–P813)
 
 - b041: oče Ane (h. 20) **Martin Simonič**, mati **Agnes** (priimek J… še neenoličen; v prvem prepisu ime matere napačno Maria); oče Jakoba (h. 4) **Georg Lustik** (»Georg Lußik«); oče Johanna (h. 12) **Joseph Janežič** (»Joseph Janzitsch«).
+
+## Nadaljevanje 386: Ponovna preverba 01731 b043–b047 (P814–P815)
+
+- Brez spremembe: b043 (mati Ane h. 43 in Margarethe h. 11 na b044 tudi na povečavah neenolični), b046 Joseph h. 37 (priimek »Mannu…«, krojač, tudi na 3× povečavi neenoličen), b046 Maria h. 29 (materin priimek neenoličen), b046 Anna h. 1.
+- b047: mati Markusa (h. 18) **Maria Šunič** (»Maria Schonig«, Georg Šulbe); oče Markusa (h. 2) **Johann Klebec** (»Johann Klebetz«; isti par Johann Klebec × Anna Pedirz na h. 2 že 1842/1850).

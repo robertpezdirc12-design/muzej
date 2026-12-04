@@ -71,7 +71,7 @@ Skupaj 1586 vpisov; 81 različnih hišnih številk (1–88, ne vse so zasedene);
 | 28. 9. 1849 | Barbara | Martin [~] | Katharina Šugelj | 01731 / b014 |
 | 1. 4. 1850 | Georg | Johann Klebec | Anna Pedirz | 01731 / b019 |
 | 6. 12. 1850 | Maria | Anton Jakoščič | Katharina Pedirz | 01731 / b026 |
-| 18. 6. 1854 | Markus | Johann [~] | **Anna Pedirz** | 01731 / b047 |
+| 18. 6. 1854 | Markus | Johann Klebec | **Anna Pedirz** | 01731 / b047 |
 | 5./6. 10. 1877 | Johann | Peter Klebec | Maria Jakoščič | 04104 / b088 |
 | 6./7. 2. 1880 | Anna | Peter Hlebec | Maria Jakoščič | 04104 / b121 |
 | 24./25. 5. 1884 | Anna | Peter Hlebec | Anna Jakoščič | 04104 / b178 |
@@ -538,7 +538,7 @@ Skupaj 1586 vpisov; 81 različnih hišnih številk (1–88, ne vse so zasedene);
 | 3. 1. 1848 | Katharina | Georg Šulbe | Maria [~] | 01731 / b003 |
 | 12. 8. 1850 | Anna | Nikolaus Milch | Katharina Tonc | 01731 / b024 |
 | 25. 11. 1850 | Maria | Michael Michalič | Anna [~] | 01731 / b026 |
-| 23. 4. 1854 | Markus | Georg Šulbe | Maria [~] | 01731 / b047 |
+| 23. 4. 1854 | Markus | Georg Šulbe | Maria Šunič | 01731 / b047 |
 | 23. 8. 1854 | Michael | Michael Michalič | Anna [~] | 01731 / b048 |
 | 15. 10. 1855 | Maria | Georg Simić | Theresia Klepec | 01731 / b056 |
 | 21. 8. 1857 | Georg | Georg Šimić | Margaretha Klepec | 01731 / b068 |
