@@ -2421,3 +2421,10 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 - b042: botra Mathiasa (12. 9.) **Johann Mihalič in Maria Jakoščič**.
 - b043: botra Mathiasa (4. 11.) **Barbara Štrucelj** (Nikolaus negotov).
 - Brez spremembe: b039 nezakonska Joseph in Johann, b041 Anna/Peter/Jakob, b042 Rosalia in Johann (Katharina »Moj…«), b043 Anna, b044 še v pregledu.
+
+## Nadaljevanje 419: Pregled botrov 01731 b044–b050 (P862)
+
+- b046: botra Josepha (30. 3.) Mathias Plat in **Anna Mamutič**.
+- b047: boter Markusa (18. 6.) **Mathias Šunič** (Maria Jakoščič).
+- b048: botra Katharina (9. 8.) Anton (negotov) in **Margaretha Starašinič**.
+- Brez spremembe: b044 Margaretha, b046 Anna, b047 Markus (23. 4.) in Katharina, b048 Michael, b050 Nikolaus in Maria — priimki v izrezih niso enolično berljivi (poravnava otežena zaradi negribljskih vpisov na istih straneh).
