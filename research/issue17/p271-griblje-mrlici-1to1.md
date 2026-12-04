@@ -1659,3 +1659,17 @@ Nov tiskan obrazec »Sterb-Buch«: datum smrti/pokopa, kraj, hišna št., ime in
 | b034 | 13. 10. 1862 | Johann Štrucelj [~] | 5 | m | 66 | Abzehrung |
 
 **Opažanja dela 11 (04106):** 4 gribljski vpisi; sliki b032 in b033 (ista stran, delno prekrita z vložkom iz 1860) brez gribljskih vpisov.
+
+## Knjiga 04106, del 12: slike b035–b037 (november 1862 – julij 1863)
+
+| Slika | Datum smrti | Pokojni/-a | Hiša | Spol | Starost | Vzrok / opomba |
+|---|---|---|---|---|---|---|
+| b035 | 3. 1. 1863 | Joanes [priimek ~] | 10 | m | 34 | Gehirnentzündung |
+| b036 | 13. 2. 1863 | Johan [priimek ~] | 65 | m | 43 | [~]; v opombi vira pripis, ki se bere »erhängt« [~] — zapisan kot negotovo branje, brez sklepa |
+| b036 | 7. 3. 1863 | Anna [priimek ~] | 37 | ž | 65 | Asthma |
+| b037 | 2. 5. 1863 | Georg [priimek ~] | 53 | m | 5 | Asthma [~] |
+| b037 | 7. 5. 1863 | Joanes [priimek ~] | 71 | m | 33 | Magenbrand [~] |
+| b037 | 13. 6. 1863 | Peter [priimek ~] | 53 | m | 4 | Fraisen |
+| b037 | 8. 7. 1863 | Michael [priimek ~] | 21 | m | 3 | Durchfall |
+
+**Opažanja dela 12 (04106):** 7 gribljskih vpisov.

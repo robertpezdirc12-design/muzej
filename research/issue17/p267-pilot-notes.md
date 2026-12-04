@@ -3077,3 +3077,8 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 
 - V `p271` dodan del 11 knjige 04106: slike b032–b034 (maj – november 1862), 4 gribljski vpisi; skupaj zdaj 1015 vpisov.
 - Naslednji korak: 04106 b035 naprej.
+
+### §527 (P973): Mrliški prepis 04106 b035–b037
+
+- V `p271` dodan del 12 knjige 04106: slike b035–b037 (november 1862 – julij 1863), 7 gribljskih vpisov; skupaj zdaj 1022 vpisov.
+- Naslednji korak: 04106 b038 naprej.
