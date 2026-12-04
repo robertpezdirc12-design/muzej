@@ -10,16 +10,16 @@ Izpeljano programsko iz imenskega prepisa `p268-griblje-krsti-1to1.md` (skripta 
 |---|---|---:|---:|---:|
 | 01729 | 1797–1828 | 516 | 15 | 70 |
 | 01730 | 1829–1847 | 352 | 41 | 71 |
-| 01731 | 1848–1870 | 425 | 134 | 75 |
+| 01731 | 1848–1870 | 425 | 129 | 75 |
 | 04104 | 1871–1885 | 293 | 15 | 74 |
-| **Skupaj** | **1797–1885** | **1586** | **205** | — |
+| **Skupaj** | **1797–1885** | **1586** | **200** | — |
 
 ## Najpogostejši priimki očetov (v vseh knjigah, oblike ločeno)
 
 | Priimek (kot zapisan) | Vpisov |
 |---|---:|
 | Brinc | 97 |
-| Jakoščič | 76 |
+| Jakoščič | 77 |
 | Križan | 67 |
 | Klobučar | 58 |
 | Filak | 56 |
@@ -30,16 +30,16 @@ Izpeljano programsko iz imenskega prepisa `p268-griblje-krsti-1to1.md` (skripta 
 | Jakovčič | 28 |
 | Krischan | 26 |
 | Požek | 24 |
+| Pošek | 21 |
 | Milch | 21 |
 | Millek | 20 |
 | Strauss | 20 |
 | Pesdirz | 20 |
 | Pezdirc | 19 |
-| Pošek | 19 |
 | Milek | 17 |
 | Peček | 17 |
 | Strucelj | 16 |
-| Husič | 14 |
+| Husič | 15 |
 | Urh | 13 |
 | Kure | 13 |
 | Krišan | 13 |
@@ -88,7 +88,7 @@ Izpeljano programsko iz imenskega prepisa `p268-griblje-krsti-1to1.md` (skripta 
 
 | Priimek (kot zapisan) | Vpisov |
 |---|---:|
-| Jakoščič | 31 |
+| Jakoščič | 32 |
 | Pezdirec | 25 |
 | Klobučar | 18 |
 | Pedirz | 18 |
@@ -96,10 +96,10 @@ Izpeljano programsko iz imenskega prepisa `p268-griblje-krsti-1to1.md` (skripta 
 | Brinc | 11 |
 | Šimic | 10 |
 | Krischan | 10 |
+| Pošek | 10 |
 | Simić | 10 |
 | Milch | 9 |
 | Filak | 9 |
-| Pošek | 8 |
 | Strauß | 8 |
 | Perdirec | 6 |
 | Štraus | 6 |
@@ -128,8 +128,8 @@ Izpeljano programsko iz imenskega prepisa `p268-griblje-krsti-1to1.md` (skripta 
 
 | Priimek (kot zapisan) | Omemb |
 |---|---:|
-| Jakoščič | 317 |
-| Križan | 266 |
+| Jakoščič | 319 |
+| Križan | 267 |
 | Klobučar | 243 |
 | Pezdirec | 197 |
 | Brinc | 195 |
@@ -137,17 +137,17 @@ Izpeljano programsko iz imenskega prepisa `p268-griblje-krsti-1to1.md` (skripta 
 | Filak | 181 |
 | Šimec | 170 |
 | Pezdirc | 130 |
-| Dragoš | 121 |
+| Dragoš | 123 |
 | Jakovčič | 114 |
 | Pesdirz | 108 |
 | Strucelj | 104 |
 | Milch | 104 |
-| Šimic | 90 |
+| Šimic | 91 |
 | Požek | 79 |
 | Krischan | 74 |
 | Malešič | 69 |
+| Pošek | 69 |
 | Brodarič | 69 |
-| Pošek | 67 |
 | Milek | 65 |
 | Urik | 59 |
 | Strauss | 53 |

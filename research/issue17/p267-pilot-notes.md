@@ -1749,3 +1749,8 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 
 - Preverjene slike 1855–1856 (dela 13–14); popravki v p268 in izpeljanih datotekah. Slika b051 brez jasno gribljskega vpisa (kot že zabeleženo).
 - Popravki: b052 starša Maria-e (h. 12) Georg Bala in Katharina Gregorič; Markus Strauß (h. 45); b053 starša Johann-a (h. 41) Johann Strauß in Anna Wablen; oče Katharina-e (h. 36) Johann Šimic; b055 botra Barbara-e (h. 48) Markus Husič in Katharina Pedirz; oče Maria-e (h. 34) Georg Šimic; b058 boter Franziska-e (h. 63) Johann Šimic; boter Anna-e (h. 80) Michael Husič.
+
+## Nadaljevanje 301: Preverba negotovih branj 01731, slike b059–b066 (P650–P651)
+
+- Preverjene slike 1856–1857 (dela 15–16); popravki v p268 in izpeljanih datotekah. Slika b066 je duplikat z vloženo listino (Semič, 1870), brez novih vpisov.
+- Popravki: b059 starša Mathias-a (h. 22) Johann Milch in Anna Šimic, boter Michael Husič; oče Anna-e (h. 67) Mathias Pošek; b060 mati Georg-a (h. 63) Margaretha Lodarič; starša Maria-e (h. 10) Johann in Anna Dragoš; oče Mathias-a (h. 13) Mathias Jakoščič; b061 oče Katharina-e (h. 34) Michael Husič; mati Johann-a (h. 21) Maria Tomašič; b062 boter Nicolaus-a (h. 43) Michael Husič; mati Katharina-e (h. 47) Maria Jakoščič (opomba pri botri Maria Pedirz odstranjena kot potrjena); b065 mati Margareth-e (h. 9) Maria Križan; starša/botra Joannes-a (h. 58): oče Markus Pošek, botra Nikolaus Muc in Katharina Cajner.
