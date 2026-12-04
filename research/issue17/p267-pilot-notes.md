@@ -3048,3 +3048,9 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 - V `p271` dodan del 6 knjige 04106: slike b017–b019 (september – december 1859), 6 gribljskih vpisov; skupaj zdaj 987 vpisov.
 - »Pezdirc«: Clara (h. 20), Peter (h. 52), Johan (h. 49) — vsi 1859.
 - Naslednji korak: 04106 b020 naprej.
+
+### §522 (P968): Mrliški prepis 04106 b020–b022
+
+- V `p271` dodan del 7 knjige 04106: slike b020–b022 (januar – maj 1860), 5 gribljskih vpisov; skupaj zdaj 992 vpisov.
+- »Pezdirc«: Mathias (h. 50, 64 let, maj 1860).
+- Naslednji korak: 04106 b023 naprej.

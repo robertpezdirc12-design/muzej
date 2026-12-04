@@ -1596,3 +1596,15 @@ Nov tiskan obrazec »Sterb-Buch«: datum smrti/pokopa, kraj, hišna št., ime in
 | b019 | 14. 12. 1859 | Katharina [priimek ~] | 65 | ž | 58 | Magenkrampf |
 
 **Opažanja dela 6 (04106):** 6 gribljskih vpisov. Oblika »Pezdirc« trikrat jasno zapisana (Clara h. 20; Peter h. 52; Johan h. 49; 1859) — dobesedno, brez sklepa o istovetnosti.
+
+## Knjiga 04106, del 7: slike b020–b022 (januar 1860 – maj 1860)
+
+| Slika | Datum smrti | Pokojni/-a | Hiša | Spol | Starost | Vzrok / opomba |
+|---|---|---|---|---|---|---|
+| b020 | 29. 1. 1860 | Nikolaus [priimek ~] | 55 | m | 27 | Wassersucht |
+| b020 | 24. 2. 1860 | Joseph [priimek ~] | 6 | m | 40 | Brustkrankheit [~] |
+| b021 | 1. 5. 1860 | Barbara [priimek ~] | 13 | ž | 59 | Entkräftung |
+| b021 | 1. 5. 1860 | Mathias Pezdirc | 50 | m | 64 | Lungenlähmung; v viru priimek zapisan »Pezdirc«, stan »Auszügler« |
+| b022 | 16. 5. 1860 | Katharina [priimek ~] | 58 | ž | 8 mes. | Würmer |
+
+**Opažanja dela 7 (04106):** 5 gribljskih vpisov. Oblika »Pezdirc«: Mathias (1. 5. 1860, h. 50, 64 let).
