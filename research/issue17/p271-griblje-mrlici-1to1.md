@@ -1146,3 +1146,28 @@ V tem delu knjige so vzroki smrti deloma vpisani nemško (v kurzivi); prepisani 
 | b103 | 6. 9. 1848 [~] | Agnes [priimek ~] | 24 | ž | ½ | [~] |
 
 **Opažanja dela 34 (01735):** 23 gribljskih vpisov; branja pretežno `[~]` (QA z izrezi). V viru dvakrat »Pedvirz« [~] (Markus in Georg, maj 1848, oba h. 49) — dobesedno, brez sklepa; preveriti v QA.
+
+## Knjiga 01735, del 35: slike b104–b106 (september 1848 – maj 1849)
+
+| Slika | Datum | Pokojni/-a | Hiša | Spol | Starost | Vzrok / opomba |
+|---|---|---|---|---|---|---|
+| b104 | 14. 9. 1848 [~] | Georg [priimek ~] | 43 | m | 6 | Zehrfieber [~] |
+| b104 | 7. 10. 1848 [~] | Peter [priimek ~] | 6 | m | 2 mes. | Schwäche [~] |
+| b104 | 9. 10. 1848 [~] | Johan [priimek ~] | 30 | m | 43 | Delirium tremens [~] |
+| b104 | 24. 11. 1848 [~] | Mathias [priimek ~] | 31 | m | 65 | [~] |
+| b104 | 1. 12. 1848 [~] | Maria [priimek ~] | 11 | ž | 7 | Zehrfieber [~] |
+| b104 | 31. 12. 1848 [~] | Maria [priimek ~] | 43 | ž | 31 | Lungensucht [~] |
+| b104 | 6. 1. 1849 [~] | Maria [priimek ~] | 24 | ž | 44 | Lungenentzündung [~] |
+| b105 | 28. 1. 1849 [~] | Gregor [priimek ~] | 51 | m | 3 dni | Schwäche [~] |
+| b105 | 1. 3. 1849 [~] | Joseph [priimek ~] | 20 | m | 74 | Apoplexie [~] |
+| b105 | 4. 3. 1849 [~] | Agnes [priimek ~] | 70 | ž | 3 | Fraisen [~] |
+| b105 | 15. 3. 1849 [~] | Mathias [priimek ~] | 26 | m | ¾ | Fraisen [~] |
+| b105 | 8. 4. 1849 [~] | Johan [priimek ~] | 9 | m | 64 | [~] |
+| b106 | 14. 4. 1849 [~] | Georg [priimek ~] | 24 | m | 3 dni | Schwäche [~] |
+| b106 | 24. 4. 1849 [~] | Markus [priimek ~] | 43 | m | nekaj dni | Schwäche [~] |
+| b106 | 7. 5. 1849 [~] | Eva [priimek ~] | 63 | ž | 31 | Kindbettfieber [~] |
+| b106 | 11. 5. 1849 [~] | Maria [priimek ~] | 35 | ž | 4 | Masern [~] |
+| b106 | 14. 5. 1849 [~] | Nikolaus [priimek ~] | 35 | m | 1½ | [~] |
+| b106 | 14. 5. 1849 [~] | Stefan [priimek ~] | 2 | m | 1¼ | [~] |
+
+**Opažanja dela 35 (01735):** 18 gribljskih vpisov; branja pretežno `[~]` (QA z izrezi).
