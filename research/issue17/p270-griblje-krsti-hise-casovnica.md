@@ -70,7 +70,7 @@ Skupaj 1586 vpisov; 81 različnih hišnih številk (1–88, ne vse so zasedene);
 | 14. 4. 1849 | Anna | Anton Jakoščič | Katharina Jakoščič | 01731 / b009 |
 | 28. 9. 1849 | Barbara | Martin [~] | Katharina [~] | 01731 / b014 |
 | 1. 4. 1850 | Georg | Johann [~] | Anna [~] | 01731 / b019 |
-| 6. 12. 1850 | Maria | Anton Jakoščič | Katharina [~] | 01731 / b026 |
+| 6. 12. 1850 | Maria | Anton Jakoščič | Katharina Pedirz | 01731 / b026 |
 | 18. 6. 1854 | Markus | Johann [~] | **Anna Pedirz** | 01731 / b047 |
 | 5./6. 10. 1877 | Johann | Peter Klebec | Maria Jakoščič | 04104 / b088 |
 | 6./7. 2. 1880 | Anna | Peter Hlebec [~] | Maria Jakoščič | 04104 / b121 |
@@ -98,7 +98,7 @@ Skupaj 1586 vpisov; 81 različnih hišnih številk (1–88, ne vse so zasedene);
 | 24. 1. 1846 | Maria | Georg [~] | Maria [~] | 01730 / b119 |
 | 2. 3. 1847 | Maria (nezakonska) | — (nezakonski) | Antonia Novak | 01730 / b132 |
 | 24. 5. 1849 | Barbara | Markus Mihalič | Anna [~] | 01731 / b011 |
-| 9. 7. 1850 | Peter | Anton Jakoščič | Maria [~] | 01731 / b023 |
+| 9. 7. 1850 | Peter | Anton Jakoščič | Maria Šulbe | 01731 / b023 |
 | 29. 6. 1853 | Peter | Martin [~] | Maria Filak | 01731 / b041 |
 | 25. 7. 1853 | Maria | Nikolaus [~] | Katharina [~] | 01731 / b041 |
 | 23. 8. 1854 | Nikolaus | Nikolaus [~] | Katharina [~] | 01731 / b048 |
@@ -351,7 +351,7 @@ Skupaj 1586 vpisov; 81 različnih hišnih številk (1–88, ne vse so zasedene);
 | 7. 12. 1840 | Maria | Mathias Šunič | Catharina Jakoščič | 01730 / b077 |
 | 26. 10. 1842 | Mathias | Mathias Šunič | **Katharina Pedirz** | 01730 / b092 |
 | 16. 5. 1849 | Katharina | Mathias [~] | Katharina [~] | 01731 / b010 |
-| 16. 12. 1849 | Georg | Mathias [~] | **Katharina Pedirz** | 01731 / b016 |
+| 16. 12. 1849 | Georg | Mathias Šimic | **Katharina Pedirz** | 01731 / b016 |
 | 12. 7. 1851 | Anna | [~] | Maria [~] | 01731 / b030 |
 | 23. 1. 1854 | Margaretha | Anton [~] | Maria [~] | 01731 / b044 |
 | 1. 5. 1855 | Mathias | Mathias [~] | Gertrud [~] | 01731 / b052 |
@@ -437,7 +437,7 @@ Skupaj 1586 vpisov; 81 različnih hišnih številk (1–88, ne vse so zasedene);
 | 30. 4. 1843 | Maria | **Mathias Pedirz** | Maria Husič | 01730 / b096 |
 | 13. 2. 1848 | Katharina | **Mathias Pedirz** | Maria Husič | 01731 / b003 |
 | 27. 1. 1849 | Joseph | Mathias [~] | Maria Gregorič | 01731 / b008 |
-| 29. 11. 1850 | Barbara | Johann [~] | Margaretha [~] | 01731 / b026 |
+| 29. 11. 1850 | Barbara | Johann Tomašič | Margaretha Gregorič | 01731 / b026 |
 | 11. 9. 1860 | Anna | **Michael Perdirec** | Anna Brinc | 01731 / b093 |
 | 15. 10. 1863 | Michael | **Michael Pezdirec** | Anna Brinc | 01731 / b116 |
 | 3. 3. 1865 | Mathias | **Michael Pezdirec** | Anna Brinc | 01731 / b127 |
@@ -536,8 +536,8 @@ Skupaj 1586 vpisov; 81 različnih hišnih številk (1–88, ne vse so zasedene);
 | 2. 4. 1845 | Peter | Peter Šimic | Maria Sterbenc | 01730 / b110 |
 | 21. 10. 1847 | Nikolaus | Nicolaus Milch | Katharina [~] | 01730 / b138 |
 | 3. 1. 1848 | Katharina | Georg [~] | Maria [~] | 01731 / b003 |
-| 12. 8. 1850 | Anna | Nikolaus Milch | Katharina [~] | 01731 / b024 |
-| 25. 11. 1850 | Maria | Michael [~] | Anna [~] | 01731 / b026 |
+| 12. 8. 1850 | Anna | Nikolaus Milch | Katharina Tonc | 01731 / b024 |
+| 25. 11. 1850 | Maria | Michael Michalič | Anna [~] | 01731 / b026 |
 | 23. 4. 1854 | Markus | Georg [~] | Maria [~] | 01731 / b047 |
 | 23. 8. 1854 | Michael | Michael [~] | Anna [~] | 01731 / b048 |
 | 15. 10. 1855 | Maria | Georg [~] | Theresia [~] | 01731 / b056 |
@@ -647,7 +647,7 @@ Skupaj 1586 vpisov; 81 različnih hišnih številk (1–88, ne vse so zasedene);
 | 9. 5. 1848 | Johann | Mathias [~] | Maria Jakoščič | 01731 / b004 |
 | 28. 5. 1848 | Maria | Johann Pošek | Barbara Dragoš | 01731 / b005 |
 | 18. 6. 1849 | Anna | Johann Krischan | Anna Paul | 01731 / b011 |
-| 14. 1. 1850 | Johann | Johann [~] | Barbara Dragoš | 01731 / b017 |
+| 14. 1. 1850 | Johann | Johann Pošek | Barbara Dragoš | 01731 / b017 |
 | 21. 6. 1851 | Margaretha | Mathias [~] | Maria [~] | 01731 / b030 |
 | 6. 6. 1852 | Peter | Johann [~] | Barbara [~] | 01731 / b035 |
 | 4. 10. 1856 | Johann | Jakob [~] | Maria [~] | 01731 / b061 |
@@ -991,7 +991,7 @@ Skupaj 1586 vpisov; 81 različnih hišnih številk (1–88, ne vse so zasedene);
 | 20. 11. 1846 | Katharina | Mathias [~] | Maria [~] | 01730 / b127 |
 | 21. 5. 1848 | Georg | **Johann Pedirz** | Maria [~] | 01731 / b005 |
 | 21. 12. 1849 | Katharina | Mathias [~] | Maria [~] | 01731 / b016 |
-| 16. 10. 1850 | Maria | **Johann Pedirz** | Anna [~] | 01731 / b025 |
+| 16. 10. 1850 | Maria | **Johann Pedirz** | Anna Pošek | 01731 / b025 |
 | 30. 10. 1854 | Anna | **Johann Pedirz** | Anna [~] | 01731 / b049 |
 | 13. 1. 1865 | Mathias | Mathias [~] | Maria Dehlić | 01731 / b127 |
 | 8./9. 11. 1874 | Katharina | Johann Pezdirec | Maria Novak | 04104 / b045 |
@@ -1081,7 +1081,7 @@ Skupaj 1586 vpisov; 81 različnih hišnih številk (1–88, ne vse so zasedene);
 | 14. 2. 1838 | Mathias | Peter Brinc | Maria Jaklevič | 01730 / b056 |
 | 31. 7. 1839 | Anna | Nicolaus Krischan | Katharina Filak | 01730 / b066 |
 | 7. 3. 1845 | Maria | Nicolaus Krischan | Catharina Filak | 01730 / b110 |
-| 18. 6. 1850 | Maria | Nikolaus [~] | Katharina Filak | 01731 / b023 |
+| 18. 6. 1850 | Maria | Nikolaus Krischan | Katharina Filak | 01731 / b023 |
 | 4. 11. 1853 | Mathias | Nikolaus [~] | Katharina Filak | 01731 / b043 |
 | 10. 11. 1854 | Nikolaus | Anton [~] | Maria [~] | 01731 / b050 |
 | 11. 10. 1877 | Maria | Mathias Križan | Anna Požek | 04104 / b088 |
@@ -1107,7 +1107,7 @@ Skupaj 1586 vpisov; 81 različnih hišnih številk (1–88, ne vse so zasedene);
 | 13. 3. 1847 | Maria | Joseph [~] | Maria [~] | 01730 / b133 |
 | 10. 1. 1848 | Maria | Joseph Šimic | Maria Jakoščič | 01731 / b003 |
 | 25. 10. 1849 | Maria | Markus Krischan | Anna [~] | 01731 / b015 |
-| 2. 8. 1850 | Anna | Johann [~] | Maria Jakoščič | 01731 / b024 |
+| 2. 8. 1850 | Anna | Johann Šimic | Maria Jakoščič | 01731 / b024 |
 | 10. 1. 1852 | Markus | Markus Krischan | Anna [~] | 01731 / b032 |
 | 24. 5. 1855 | Katharina | Johann [~] | Maria Jakoščič | 01731 / b053 |
 | 29. 3. 1856 | Georg | Markus [~] | Anna [~] | 01731 / b058 |
@@ -1465,7 +1465,7 @@ Skupaj 1586 vpisov; 81 različnih hišnih številk (1–88, ne vse so zasedene);
 | 24. 9. 1837 | Michael | **Mathias Pesdirz** | Katharina Muz | 01730 / b052 |
 | 19. 1. 1838 | Johann | **Johann Peddirz** | Maria Brinc | 01730 / b055 |
 | 4. 3. 1842 | Johann | **Mathias Pedirz** | Katharina Muz | 01730 / b088 |
-| 26. 10. 1850 | Nikolaus | **Johann Pedirz** | Maria [~] | 01731 / b025 |
+| 26. 10. 1850 | Nikolaus | **Johann Pedirz** | Maria Leisig | 01731 / b025 |
 | 14. 8. 1858 | Catharina | **Markus Perdirec** | Margaretha Klepec | 01731 / b076 |
 | 19. 5. 1861 | Markus | **Markus Pezdirec** | Margaretha Klepec | 01731 / b098 |
 | 26. 2. 1864 | Barbara | **Markus Pezdirec** | Margaretha Klepec | 01731 / b119 |
@@ -1529,7 +1529,7 @@ Skupaj 1586 vpisov; 81 različnih hišnih številk (1–88, ne vse so zasedene);
 | 18. 2. 1841 | Maria | **Johann Pedirz** | Maria Brinc | 01730 / b078 |
 | 12. 1. 1844 | Mathias | **Johann Pedirz** | Maria Brinc | 01730 / b100 |
 | 15. 11. 1847 | Katharina | Johann [~] | Katharina [~] | 01730 / b140 |
-| 12. 7. 1850 | Peter | Anton [~] | Maria [~] | 01731 / b023 |
+| 12. 7. 1850 | Peter | Anton Šimic | Maria Pošek | 01731 / b023 |
 | 17. 10. 1857 | Michael | **Johann Padirec** | Maria Brinc | 01731 / b069 |
 | 4. 11. 1860 | Catharina | **Josip Perdirec** | Maria Brinc | 01731 / b095 |
 | 26. 3. 1865 | Anna | **Joanes Pezdirec** | Anna [~] | 01731 / b128 |
@@ -1931,7 +1931,7 @@ Skupaj 1586 vpisov; 81 različnih hišnih številk (1–88, ne vse so zasedene);
 | 4. 3. 1844 | Maria | Marcus Brinc | Dorothea Bukovz | 01730 / b102 |
 | 17. 11. 1845 | Katharina | Martin Brinc | Dorothea Lieberig | 01730 / b116 |
 | 14. 4. 1849 | Markus in Georg (dvojčka) | Martin [~] | [~] Ludwig [~] | 01731 / b009 |
-| 15. 6. 1850 | N. (mrtvorojen) | Markus [~] | [~] Ludwig [~] | 01731 / b023 |
+| 15. 6. 1850 | N. (mrtvorojen) | Markus Leisig | Anna Maria Ludwig | 01731 / b023 |
 | 9. 8. 1873 | Mathias | Mathias Kambič | Katharina Brinc | 04104 / b032 |
 | 12. 2. 1875 | Maria | Mathias Kambič | Katharina Brinc | 04104 / b049 |
 | 30. 4. 1877 | Johann | Mathias Kambič | Catharina Brinc | 04104 / b082 |
@@ -1977,7 +1977,7 @@ Skupaj 1586 vpisov; 81 različnih hišnih številk (1–88, ne vse so zasedene);
 
 | Datum | Otrok | Oče | Mati | Knjiga / slika |
 |---|---|---|---|---|
-| 3. 11. 1850 | Markus | Martin [~] | Katharina [~] | 01731 / b025 |
+| 3. 11. 1850 | Markus | Martin Michalič | Katharina Michalič | 01731 / b025 |
 
 ## Griblje 88 — 1 krstov
 

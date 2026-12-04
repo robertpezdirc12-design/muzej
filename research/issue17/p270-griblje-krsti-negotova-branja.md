@@ -8,10 +8,10 @@ Pregled je izpeljan iz registra `p269-griblje-krsti-register.csv` (prepis p268, 
 |---|---:|---:|---:|---:|---:|---:|
 | 01729 | 516 | 115 | 26 | 43 | 86 | 8 |
 | 01730 | 352 | 82 | 33 | 43 | 74 | 4 |
-| 01731 | 425 | 328 | 175 | 194 | 248 | 3 |
+| 01731 | 425 | 322 | 166 | 185 | 245 | 3 |
 | 04104 | 293 | 78 | 34 | 28 | 36 | 0 |
 
-Kontrolni seznam (očetov ali materin priimek negotov/manjka): **460 vpisov**. Pri preverbi ima prednost očetov priimek, ker nosi družinsko pripadnost otroka v poznejših virih.
+Kontrolni seznam (očetov ali materin priimek negotov/manjka): **447 vpisov**. Pri preverbi ima prednost očetov priimek, ker nosi družinsko pripadnost otroka v poznejših virih.
 
 ## Kontrolni seznam
 
@@ -181,10 +181,8 @@ Kontrolni seznam (očetov ali materin priimek negotov/manjka): **460 vpisov**. P
 | 01731 / b015 | 25. 10. 1849 | Maria | 36 | Markus Krischan | Anna [~] | materin priimek |
 | 01731 / b015 | 8. 11. 1849 | Agnes | 69 | [~] | Maria [~] | očetov priimek, materin priimek |
 | 01731 / b015 | 17. 11. 1849 | Anna | 23 | Michael [~] | Maria [~] | očetov priimek, materin priimek |
-| 01731 / b016 | 16. 12. 1849 | Georg | 11 | Mathias [~] | **Katharina Pedirz** | očetov priimek |
 | 01731 / b016 | 21. 12. 1849 | Katharina | 32 | Mathias [~] | Maria [~] | očetov priimek, materin priimek |
 | 01731 / b016 | 1. 1. 1850 | Katharina | 8 | Michael Jakoščič | Katharina [~] | materin priimek |
-| 01731 / b017 | 14. 1. 1850 | Johann | 21 | Johann [~] | Barbara Dragoš | očetov priimek |
 | 01731 / b017 | 20. 1. 1850 | Maria | 24 | Mathias [~] | Katharina [~] | očetov priimek, materin priimek |
 | 01731 / b017 | 6. 2. 1850 | Georg | 10 | Georg Jakoščič | Katharina [~] | materin priimek |
 | 01731 / b018 | 10. 3. 1850 | Joseph | 4 | Georg [~] | Katharina Puja | očetov priimek |
@@ -198,21 +196,10 @@ Kontrolni seznam (očetov ali materin priimek negotov/manjka): **460 vpisov**. P
 | 01731 / b020 | 16. 5. 1850 | Jakob | 20 | Martin [~] | Agnes [~] | očetov priimek, materin priimek |
 | 01731 / b020 | 24. 5. 1850 | Johann | 41 | **Georg Pedirz** | Anna [~] | materin priimek |
 | 01731 / b020 | 6. 6. 1850 | Katharina | 34 | Georg [~] | Anna [~] | očetov priimek, materin priimek |
-| 01731 / b023 | 15. 6. 1850 | N. (mrtvorojen) | 74 | Markus [~] | [~] Ludwig [~] | očetov priimek, materin priimek |
-| 01731 / b023 | 18. 6. 1850 | Maria | 35 | Nikolaus [~] | Katharina Filak | očetov priimek |
-| 01731 / b023 | 9. 7. 1850 | Peter | 3 | Anton Jakoščič | Maria [~] | materin priimek |
-| 01731 / b023 | 12. 7. 1850 | Peter | 53 | Anton [~] | Maria [~] | očetov priimek, materin priimek |
-| 01731 / b024 | 2. 8. 1850 | Anna | 36 | Johann [~] | Maria Jakoščič | očetov priimek |
-| 01731 / b024 | 12. 8. 1850 | Anna | 18 | Nikolaus Milch | Katharina [~] | materin priimek |
 | 01731 / b024 | 24. 8. 1850 | Maria | 39 | Joseph [~] | Maria Krischan | očetov priimek |
 | 01731 / b025 | 1. 10. 1850 | Maria | 31 | Anton [~] | Maria Filak | očetov priimek |
-| 01731 / b025 | 16. 10. 1850 | Maria | 32 | **Johann Pedirz** | Anna [~] | materin priimek |
-| 01731 / b025 | 26. 10. 1850 | Nikolaus | 50 | **Johann Pedirz** | Maria [~] | materin priimek |
-| 01731 / b025 | 3. 11. 1850 | Markus | 83 | Martin [~] | Katharina [~] | očetov priimek, materin priimek |
 | 01731 / b026 | 22. 11. 1850 | Jakob | 24 | Jakob [~] | Maria Leljak | očetov priimek |
-| 01731 / b026 | 25. 11. 1850 | Maria | 18 | Michael [~] | Anna [~] | očetov priimek, materin priimek |
-| 01731 / b026 | 29. 11. 1850 | Barbara | 14 | Johann [~] | Margaretha [~] | očetov priimek, materin priimek |
-| 01731 / b026 | 6. 12. 1850 | Maria | 2 | Anton Jakoščič | Katharina [~] | materin priimek |
+| 01731 / b026 | 25. 11. 1850 | Maria | 18 | Michael Michalič | Anna [~] | materin priimek |
 | 01731 / b026 | 17. 12. 1850 | Katharina | 20 | Mathias Filak | Katharina [~] | materin priimek |
 | 01731 / b026 | 17. 12. 1850 | Joseph | 12 | Georg [~] | Helena [~] | očetov priimek, materin priimek |
 | 01731 / b027 | 27. 12. 1850 | Georg | 45 | Markus [~] | Barbara [~] | očetov priimek, materin priimek |
