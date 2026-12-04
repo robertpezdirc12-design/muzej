@@ -355,3 +355,16 @@ V tem delu knjige so vzroki smrti deloma vpisani nemško (v kurzivi); prepisani 
 | b144 | 21. 7. 1820 | Margaretha Krall | 15 | ž | 1½ | »Frais« (nem.) |
 
 **Opažanja dela 16 (01734):** 3 gribljski vpisi; slika b145 je prazna (le natisnjena glava obrazca za 1820). Izpuščena (nista Griblje): Andreas Pezdirc iz Podsemla (21. 1. 1820, h. 40) in Mathias Pezdirc iz Krasinca (16. 7. 1820, h. 3) — zabeležena le tu, brez sklepov. Vpis 24. 7. 1820 (Mathia Krishan [~]) ima v viru prečrtan kraj Griblje in popravek na drug kraj, zato ni štet.
+
+## Knjiga 01734, del 17: slike b146–b148 (september 1820 – april 1821)
+
+| Slika | Datum | Pokojni/-a | Hiša | Spol | Starost | Vzrok / opomba |
+|---|---|---|---|---|---|---|
+| b146 | 9. 9. 1820 | Marcus Russ | 44 | m | 50 | vzrok nemško [~] |
+| b146 | 28. 9. 1820 | Maria Jakofschitsch | 8 | ž | 7 | »Frais« (nem.) |
+| b147 | 5. 12. 1820 | Georgius Selko | 60 | m | 4 dni | »Frais« (nem.) |
+| b147 | 7. 12. 1820 | Catharina Selko | 60 | ž | 22 | vzrok nemško [~] |
+| b148 | 17. 3. 1821 | Joanes Jankel | 15 | m | ¼ | debilitas |
+| b148 | 21. 4. 1821 | Catarina Malleschitsch | 27 | ž | 51 | febris Catharhalis |
+
+**Opažanja dela 17 (01734):** 6 gribljskih vpisov. Izpuščena (ni Griblje): Anna Pezdirc iz Kaplišča (4. 10. 1820, h. 4, 2 dni) — zabeležena le tu, brez sklepov.

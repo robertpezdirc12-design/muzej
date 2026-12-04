@@ -2654,3 +2654,9 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 - V `p271` dodan del 16: slike b143–b145 (december 1819 – julij 1820), 3 gribljski vpisi; skupaj zdaj 230 vpisov. b145 prazna.
 - Izpuščena Pezdirc iz drugih vasi: Andreas (Podsemel, 21. 1. 1820), Mathias (Krasinec, 16. 7. 1820).
 - Naslednji korak: b146 naprej.
+
+### §455 (P901): Mrliški prepis 01734 b146–b148
+
+- V `p271` dodan del 17: slike b146–b148 (september 1820 – april 1821), 6 gribljskih vpisov; skupaj zdaj 236 vpisov.
+- Izpuščena: Anna Pezdirc (Kaplišče, 4. 10. 1820).
+- Naslednji korak: b149 naprej (še 36 slik knjige 01734).
