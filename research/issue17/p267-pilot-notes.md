@@ -2610,3 +2610,9 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 - Oblike: Dorothea Pezdirc (6. 5. 1809, h. 34, 80), Anna Fesdiz (20. 8. 1810, h. 11, 4), Ivan Pezdirc (20. 3. 1811, h. 37, 2½).
 - Posebnost: 21. 1. 1809 v eni vrstici vpisana Mathia in Catharina Brinz (8 dni).
 - Naslednji korak: b125 naprej.
+
+### §448 (P894): Mrliški prepis 01734 b125–b127
+
+- V `p271` dodan del 10: slike b125–b127 (maj 1811 – julij 1812), 15 gribljskih vpisov; skupaj zdaj 190 vpisov. Na b127 gribljskih vpisov ni.
+- Obliki: Catharina Pezdirc (25. 5. 1811, h. 52, ½), Marko Pezdirc (3. 12. 1811, h. 53, 70).
+- Naslednji korak: b128 naprej.

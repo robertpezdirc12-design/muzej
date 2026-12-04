@@ -247,3 +247,25 @@ Opomba: na b116 (desna stran, januar–februar) ni gribljskih vpisov; na b117 je
 | b124 | 10. 5. 1811 | Mihal Jakouschitsch | 6 | m | 1 |  |
 
 **Opažanja dela 9 (01734):** 33 gribljskih vpisov (vrstica 21. 1. 1809 vsebuje dve imeni — Mathia in Catharina Brinz). V tem delu se pojavljajo oblike priimkov Pezdirc (1809), Pezdirc (1810, zapisano »Fesdiz«) in Pezdirc (1811) — prepis dobesedno, brez sklepov o istovetnosti.
+
+## Knjiga 01734, del 10: slike b125–b127 (maj 1811 – julij 1812)
+
+| Slika | Datum | Pokojni/-a | Hiša | Spol | Starost | Vzrok / opomba |
+|---|---|---|---|---|---|---|
+| b125 | 15. 5. 1811 | Joan Brinz | 20 | m | 6 mes. | Michael Mallitsch, coop. |
+| b125 | 25. 5. 1811 | Catharina Pezdirc | 52 | ž | ½ | v viru »Cathy PesdorZ« |
+| b125 | 25. 5. 1811 | Ivan Kambitsch | 19 | m | ½ |  |
+| b125 | 10. 6. 1811 | Catharina Klobuscheg [~] | 58 | ž | 40 |  |
+| b125 | 29. 7. 1811 | Georg Brinz | 20 | m | 2½ |  |
+| b125 | 7. 9. 1811 | Joannes Tillak | 22 | m | 50 |  |
+| b125 | 3. 12. 1811 | Marko Pezdirc | 53 | m | 70 | v viru »Marko Pezdirc« |
+| b126 | 21. 1. 1812 | Catharina Lubinitz [~] | 19 | ž | 65 |  |
+| b126 | 8. 2. 1812 | Anna Jakofschitsch | 9 | ž | 1½ |  |
+| b126 | 3. 4. 1812 | Dorothea Sakofschitsch | 6 | ž | 80 |  |
+| b126 | 17. 4. 1812 | Georg Krischan | 28 | m | 50 |  |
+| b126 | 5. 6. 1812 | Nicol Posheg | 16 | m | 1 |  |
+| b126 | 14. 6. 1812 | Catharina Krischan | 31 [~] | ž | 2 |  |
+| b126 | 27. 6. 1812 | Maria Krischan | 31 [~] | ž | 70 |  |
+| b126 | 5. 7. 1812 | Anna Jakofschitsch | 6 | ž | ¾ |  |
+
+**Opažanja dela 10 (01734):** 15 gribljskih vpisov; na sliki b127 (julij–avgust 1812) gribljskih vpisov ni (desna stran prazna). Obliki Pezdirc (25. 5. 1811) in Pezdirc (3. 12. 1811) prepisani dobesedno, brez sklepov.
