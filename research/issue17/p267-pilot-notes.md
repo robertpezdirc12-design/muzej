@@ -2567,3 +2567,9 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 - Med njimi prva omemba oblike Pezdirc v mrliški seriji: Peter Pezdirc (29. 7. 1799, h. 26, 1 leto) in Georg Pezdirc (11. 8. 1799, h. 27, 4½ mes.) — samo prepis, brez sklepov.
 - Veliko otroških smrti; številna branja `[~]` (zbledel vpis b102, 21. 11. 1798).
 - Naslednji korak: b104 naprej.
+
+### §441 (P887): Mrliški prepis 01734 b104–b106
+
+- V `p271` dodan del 3: slike b104–b106 (avgust 1799 – junij 1800), 15 gribljskih vpisov; skupaj zdaj 49 vpisov.
+- Omembi vredno: Chatharina Pezdirc (25. 12. 1799, Griblje 38, 80 let, senectus).
+- Naslednji korak: b107 naprej.

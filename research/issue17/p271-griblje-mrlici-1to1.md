@@ -53,3 +53,25 @@ Opomba: obrazec je tabelaričen (»Sterb-Buch«): datum pokopa, kraj, hišna št
 | b103 | 11. 8. 1799 | Georg Pezdirc | 27 | m | 4½ mes. [~] |  |
 
 **Opažanja dela 2 (01734):** 24 gribljskih vpisov; visok delež otrok (starost 1–15 let). Oblike priimkov so prepisane dobesedno (Schimez/Schimegh/Shimaz, Krishan, Pezdirc ipd.) — brez sklepov o istovetnosti. Številna branja ostajajo `[~]` zaradi kurzive in zbledelosti (zlasti b102, vpis z dne 21. 11. 1798).
+
+## Knjiga 01734, del 3: slike b104–b106 (avgust 1799 – junij 1800)
+
+| Slika | Datum | Pokojni/-a | Hiša | Spol | Starost | Vzrok / opomba |
+|---|---|---|---|---|---|---|
+| b104 | 27. 8. 1799 | Dora [~] | 13 | ž | 2 | dysenteria |
+| b104 | 22. 9. 1799 | Mathe Brinz | 15 | m | 24 |  |
+| b104 | 25. 9. 1799 | Mare Schimaz |  | ž | 60 |  |
+| b104 | 28. 10. 1799 | Dora Shimez | 32 | ž | 14 |  |
+| b105 | 14. 12. 1799 | Ana Kralj [~] | 10 | ž | 7 |  |
+| b105 | 14. 12. 1799 | Ivan Krishan | 16 | m | 6 | vermes |
+| b105 | 25. 12. 1799 | Chatharina Pezdirc | 38 | ž | 80 | senectus |
+| b105 | 29. 12. 1799 | Anna Brinz | 30 | ž | 30 | febres |
+| b105 | 12. 1. 1800 | Dorothea Millik [~] | 13 | ž | 63 | senectus |
+| b105 | 13. 2. 1800 | Michael Brinz | 18 | m | 32 | febres |
+| b105 | 3. 3. 1800 | Osvaldus Jerman [~] | 14 | m | 60 | senectus |
+| b105 | 3. 3. 1800 | Anna Simmez | 11 | ž | 6 | febres |
+| b105 | 14. 3. 1800 | Georgius [~] | 38 | m | 56 | hekticus [~] |
+| b106 | 18. 5. 1800 | Maria Brinz | 15 | ž | ½ | vermes |
+| b106 | 2. 6. 1800 | Mare Shimez | 17 | ž | 1 |  |
+
+**Opažanja dela 3 (01734):** 15 gribljskih vpisov; med njimi Chatharina Pezdirc (25. 12. 1799, h. 38, 80 let, »senectus«) — samo prepis, brez sklepov. Pri več vpisih tega pisca stolpca spola nista skladna z imenom; spol je povzet po imenu in označen le v tabeli.
