@@ -3117,3 +3117,9 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 - V `p271` dodan del 18 knjige 04106: slike b053–b055 (marec – maj 1866), 2 gribljska vpisa; skupaj zdaj 1057 vpisov.
 - »Pezdirc«: Mathias (h. 14, maj 1866); nešteta Margareta Pezdirc (Prelože, apr. 1866).
 - Naslednji korak: 04106 b056 naprej.
+
+### §534 (P980): Mrliški prepis 04106 b056–b058
+
+- V `p271` dodan del 19 knjige 04106: slike b056–b058 (junij – september 1866), 8 gribljskih vpisov; skupaj zdaj 1065 vpisov.
+- Nešteta Pezdirc: Prelože/Boršt in Krasinec (1866).
+- Naslednji korak: 04106 b059 naprej.

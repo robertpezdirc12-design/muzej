@@ -1750,3 +1750,18 @@ Nov tiskan obrazec »Sterb-Buch«: datum smrti/pokopa, kraj, hišna št., ime in
 | b055 | 17. 5. 1866 | Mathias Pezdirc | 14 | m | 1 | Fraisen; v viru priimek zapisan »Pezdirc« |
 
 **Opažanja dela 18 (04106):** 2 gribljska vpisa; slika b054 (ista stran kot b053 z vloženim pismom iz 1859) brez novih vpisov. Neštet sorodni vpis: Margareta Pezdirc (3. 4. 1866, kraj Prelože, h. 4, 40 let, Typhus) — le tu, brez sklepa.
+
+## Knjiga 04106, del 19: slike b056–b058 (junij 1866 – september 1866)
+
+| Slika | Datum smrti | Pokojni/-a | Hiša | Spol | Starost | Vzrok / opomba |
+|---|---|---|---|---|---|---|
+| b056 | 6. 6. 1866 | Katarina [priimek ~] | 34 | ž | 6½ | Masern |
+| b056 | 8. 6. 1866 | Štefan [priimek ~] | 3 | m | 3 mes. | Fraisen |
+| b056 | 29. 6. 1866 | Maria [priimek ~] | 1 | ž | 3 mes. | Fraisen |
+| b057 | 12. 7. 1866 | Mathias [priimek ~] | 37 | m | 14 | Abzehrung |
+| b057 | 15. 7. 1866 | Jure [priimek ~] | 13 | m | 2 | Fraisen |
+| b058 | 12. 9. 1866 | Maria Klobučar [~] | 47 | ž | 3½ | Durchfall |
+| b058 | 16. 9. 1866 | Maria Klobučar [~] | 48 | ž | 47½ | Abzehrung |
+| b058 | 17. 9. 1866 | Johan [priimek ~] | 34 | m | 3 | Fraisen |
+
+**Opažanja dela 19 (04106):** 8 gribljskih vpisov. Nešteta sorodna vpisa zunaj Griblje (le tu, brez sklepa): Georg Pezdirc (8. 6. 1866, Prelože/Boršt [~], h. 23, 39 let) in Ana Pezdirc (27. 8. 1866, Krasinec, h. 3, 3 leta).
