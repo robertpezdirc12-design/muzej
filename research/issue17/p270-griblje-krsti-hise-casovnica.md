@@ -1948,7 +1948,7 @@ Skupaj 1586 vpisov; 81 različnih hišnih številk (1–88, ne vse so zasedene);
 
 | Datum | Otrok | Oče | Mati | Knjiga / slika |
 |---|---|---|---|---|
-| 28./29. 9. 1878 | Michael | Johann Duktar [~] | Katharina, roj. Križan | 04104 / b101 |
+| 28./29. 9. 1878 | Michael | Johann Duttar | Katharina, roj. Križan | 04104 / b101 |
 | 4./5. 11. 1880 | Maria | Georg Požek | Katharina, roj. Križan | 04104 / b133 |
 | 6./7. 5. 1883 | Georg | Georg Požek | Katharina, roj. Križan | 04104 / b166 |
 | 7. 10. 1885 | Katharina | Georg Požek | Katharina, roj. Križan | 04104 / b196 |

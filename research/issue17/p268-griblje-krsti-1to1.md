@@ -1615,9 +1615,9 @@ Opomba: na b103 ni gribljskih vpisov.
 
 | Slika | Datum | Otrok | Hiša | Oče | Mati | Botra / boter |
 |---|---|---|---|---|---|---|
-| b101 | 28./29. 9. 1878 | Michael | Griblje 77 | Johann Duktar [~] | Katharina, roj. Križan | Anton Kure, Margaretha Duktar |
+| b101 | 28./29. 9. 1878 | Michael | Griblje 77 | Johann Duttar | Katharina, roj. Križan | Anton Kure, Margaretha Duttar |
 | b102 | 2./3. 10. 1878 | Johann | Griblje 6 | — (oče ni vpisan) | Maria Jakoščič | Mathias Urh, Katharina Pezdirec |
-| b102 | 23. 10. 1878 | Johann | Griblje 38 | Georg Šimec | Anna, roj. Križan | Jakob Tokar [~], Anna Dragoš |
+| b102 | 23. 10. 1878 | Johann | Griblje 38 | Georg Šimec | Anna, roj. Križan | Jakob Totar, Anna Dragoš |
 | b104 | 2. 12. 1878 | Barbara | Griblje 67 | Mathias Jakoščič | Maria Pezdirec | Georg Pezdirec, Katharina Novak |
 
 **Opažanja dela 25 (04104):** 4 vpisi; v tej knjigi skupaj 142, v vseh knjigah 919.

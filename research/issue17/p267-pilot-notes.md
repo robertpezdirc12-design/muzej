@@ -1891,3 +1891,8 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 
 - Preverjene slike 1877–1878 (dela 22–24); popravki v p268 in izpeljanih datotekah. Na b093–b095 in b098 ni gribljskih vpisov.
 - Popravki: b091 mati Nikolaus-a (h. 34) Anna, roj. Dehlič (ne Pehlič); b092 oče Nikolaus-a (h. 33) Mathias Dehlič (ne Pehlič); b096 starša Anton-a (h. 19) potrjen Johann Križ in Maria Sodec (ne Sotec); b097 starša Maria-e (h. 43) Johann Vlašič (ne Ulešič) in potrjena Maria, roj. Brula.
+
+## Nadaljevanje 329: Preverba negotovih branj 04104, slike b099–b106 (P706–P707)
+
+- Preverjene slike 1878–1879 (dela 24–26); popravki v p268 in izpeljanih datotekah. Na b103 ni gribljskih vpisov; b105 je ponovitev strani z b104 (vložen listek 1908), na b106 je prehod v leto 1879.
+- Popravki: b101 oče in botra Michaela (h. 77) Duttar (ne Duktar); b102 boter Johanna (h. 38) Jakob Totar (ne Tokar).
