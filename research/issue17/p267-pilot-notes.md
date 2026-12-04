@@ -2798,3 +2798,9 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 - V `p271` dodan del 11 knjige 01735: slike b032–b034 (avgust 1834 – februar 1835), 9 gribljskih vpisov; skupaj zdaj 448 vpisov.
 - Dorothea Peddirz (30. 8. 1834, h. 40, 64).
 - Naslednji korak: 01735 b035 naprej.
+
+### §479 (P925): Mrliški prepis 01735 b035–b037
+
+- V `p271` dodan del 12 knjige 01735: slike b035–b037 (april – avgust 1835), 5 gribljskih vpisov; skupaj zdaj 453 vpisov.
+- Sliki b035/b036 sta dvojnik iste strani — šteto enkrat.
+- Naslednji korak: 01735 b038 naprej.

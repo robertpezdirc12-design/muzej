@@ -745,3 +745,15 @@ V tem delu knjige so vzroki smrti deloma vpisani nemško (v kurzivi); prepisani 
 | b034 | 15. 2. 1835 | Katharina Strauss | 7 | ž | 61 | Altersschwäche [~] |
 
 **Opažanja dela 11 (01735):** 9 gribljskih vpisov.
+
+## Knjiga 01735, del 12: slike b035–b037 (april 1835 – avgust 1835)
+
+| Slika | Datum | Pokojni/-a | Hiša | Spol | Starost | Vzrok / opomba |
+|---|---|---|---|---|---|---|
+| b035 | 8. 4. 1835 | Michael Brinz | 23 | m | 1½ | Bräune [~] |
+| b035 | 9. 6. 1835 | Michael Shimiz | 24 | m | 20 | Auszehrung [~] |
+| b035 | 14. 6. 1835 | Karl Janeshizh [~] | 67 | m | 50 | vzrok (nem.) [~] |
+| b037 | 25. 7. 1835 | Georg Urih | 32 | m | [~] mes. | Schwäche [~] |
+| b037 | 31. 7. 1835 | Kath. Jakofzhizh | 6 | ž | 2½ | Fraisen [~] |
+
+**Opažanja dela 12 (01735):** 5 gribljskih vpisov. Sliki b035 in b036 kažeta isto odprto stran (str. 35); vpisi so šteti enkrat, pod b035.
