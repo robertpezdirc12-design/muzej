@@ -2721,3 +2721,9 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 - V `p271` dodan del 27: slike b176–b178 (december 1826 – december 1827), 9 gribljskih vpisov; skupaj zdaj 331 vpisov.
 - Ive Peddirz (13. 3. 1827, h. 53, 48). Izpuščena: Dorothea Peddirz (Krasinec, 12. 2. 1827).
 - Naslednji korak: b179 naprej (do b184 = konec knjige).
+
+### §466 (P912): Mrliški prepis 01734 b179–b181
+
+- V `p271` dodan del 28: slike b179–b181 (december 1827 – avgust 1828), 9 gribljskih vpisov; skupaj zdaj 340 vpisov.
+- Maria Peddirz (4. 1. 1828, h. 51, 66).
+- Naslednji korak: b182–b184 (konec knjige 01734).

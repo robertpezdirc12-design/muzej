@@ -535,3 +535,19 @@ V tem delu knjige so vzroki smrti deloma vpisani nemško (v kurzivi); prepisani 
 | b178 | 30. 11. 1827 | Anna Shelko | 60 | ž | 24 | vzrok (nem.) [~] |
 
 **Opažanja dela 27 (01734):** 9 gribljskih vpisov. Izpuščena (ni Griblje): Dorothea Peddirz iz Krasinca (12. 2. 1827, h. 3, 8) — zabeležena le tu, brez sklepov.
+
+## Knjiga 01734, del 28: slike b179–b181 (december 1827 – avgust 1828)
+
+| Slika | Datum | Pokojni/-a | Hiša | Spol | Starost | Vzrok / opomba |
+|---|---|---|---|---|---|---|
+| b179 | 7. 12. 1827 | Peter Kralj | 17 | m | 69 [~] | Auszehrung [~] |
+| b179 | 29. 12. 1827 | Marc Shelko | 60 | m | 3 tedne | Würmer [~] |
+| b179 | 4. 1. 1828 | Maria Peddirz | 51 | ž | 66 [~] | vzrok (nem.) [~]; v viru »Maria Peddirz« |
+| b180 | 22. 1. 1828 | Anne Filak | 64 | ž | 25 | vzrok (nem.) [~] |
+| b180 | 16. 2. 1828 | Johann Milek | 22 | m | 50 | vzrok (nem.) [~] |
+| b180 | 28. 2. 1828 | Agnes Handlinger | 59 | ž | 12 mes. | Schwäche [~] |
+| b181 | 9. 4. 1828 | Mathe Uurech [~] | 68 | m | ½ [~] | vzrok (nem.) [~] |
+| b181 | 1. 7. 1828 | Anna Millek | 29 | ž | 24 | Abzehrung [~] |
+| b181 | 14. 8. 1828 | Catharina Shelko | 60 | ž | 1 dan | Schwäche [~] |
+
+**Opažanja dela 28 (01734):** 9 gribljskih vpisov.
