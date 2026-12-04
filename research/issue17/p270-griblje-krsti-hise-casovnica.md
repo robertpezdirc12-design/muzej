@@ -678,7 +678,7 @@ Skupaj 1586 vpisov; 81 različnih hišnih številk (1–88, ne vse so zasedene);
 | 29. 6. 1839 | Peter | Johann Milch | Anna Šimic | 01730 / b065 |
 | 25. 2. 1842 | Maria | Johann Milch | Anna Šimic | 01730 / b087 |
 | 10. 11. 1843 | Katharina | Johann Milch | Anna Šimic | 01730 / b099 |
-| 20. 5. 1847 | Anton | Martin [~] | Katharina [~] | 01730 / b134 |
+| 20. 5. 1847 | Anton | Martin Rogančič | Katharina [~] | 01730 / b134 |
 | 20. 4. 1850 | N. Milch (mrtvorojen) | [~] Milch | [~] | 01731 / b019 |
 | 11. 7. 1856 | Mathias | Johann Milch | Anna Šimic | 01731 / b059 |
 | 27. 12. 1868 | Joanes | Janez Milich | Anna Papič | 01731 / b166 |
@@ -708,7 +708,7 @@ Skupaj 1586 vpisov; 81 različnih hišnih številk (1–88, ne vse so zasedene);
 | 21. 1. 1838 | Mathias | Mathias Brinc | Anna Šimic | 01730 / b056 |
 | 6. 2. 1840 | Peter | Mathias Brinc | Anna Šimic | 01730 / b070 |
 | 1. 6. 1844 | Johann | Mathias Brinc | Anna Šimic | 01730 / b104 |
-| 17. 9. 1846 | Anna | Martin Rogančič | Katharina [~] | 01730 / b125 |
+| 17. 9. 1846 | Anna | Martin [~] | Katharina [~] | 01730 / b125 |
 | 9. 2. 1848 | Mathias | Peter Novak | Anna [~] | 01731 / b003 |
 | 5. 5. 1848 | Dorothea | Nikolaus Krischan | Katharina Filak | 01731 / b004 |
 | 9. 9. 1848 | Michael | Georg Jakoščič | Barbara Jakoščič | 01731 / b006 |

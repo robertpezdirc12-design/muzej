@@ -458,7 +458,7 @@ Na b025 ni gribljskih vpisov.
 |---|---|---|---|---|---|---|
 | b125 | 1. 9. 1846 | Michael | Griblje 88 | **Marcus Pedirz** | Katharina [~] | Mathias Milch, [~] |
 | b125 | 13. 9. 1846 | Katharina | Griblje 48 | Johann [~] | Maria [~] | **Marcus Pedirz**, [~] |
-| b125 | 17. 9. 1846 | Anna | Griblje 23 [~] | Martin Rogančič | Katharina [~] | [~], [~] |
+| b125 | 17. 9. 1846 | Anna | Griblje 23 [~] | Martin [~] | Katharina [~] | [~], [~] |
 | b126 | 4. 10. 1846 | Maria | Griblje 6 [~] | Johann Bull | Margaretha [~] | Peter [~], Anna Milch |
 | b126 | 6. 10. 1846 | Maria | Griblje 28 | Michael Jurajščič | Maria [~] | Mathias Milch, Anna [~] |
 | b126 | 18. 10. 1846 | Lukas (nezakonski) | Griblje 29 | — (nezakonski) | Anna [~] | Georg [~], Katharina [~] |
@@ -493,7 +493,7 @@ Na b025 ni gribljskih vpisov.
 | b133 | 14. 3. 1847 | Maria | Griblje 60 | **Markus Pedirz** | Anna [~] | Michael [~], Katharina Pedirz |
 | b134 | 21. 4. 1847 | Georg (pripis: †14. 8. 1925) | Griblje 4 | Georg Lustik | Katharina Puja | Joseph Švab, Katharina Novak |
 | b134 | 15. 5. 1847 | Anton | Griblje 2 | Johann [~] | Anna Pedirz | Mathias Šunič, Maria Jakoščič |
-| b134 | 20. 5. 1847 | Anton | Griblje 22 | Martin [~] | Katharina [~] | Georg [~], [~] |
+| b134 | 20. 5. 1847 | Anton | Griblje 22 | Martin Rogančič | Katharina [~] | Georg [~], [~] |
 | b135 | 3. 6. 1847 | Maria | Griblje 13 | Markus [~] | Anna [~] | Anton [~], Maria [~] |
 | b135 | 21. 6. 1847 | Anna | Griblje 68 | Nicolaus Milch | Margaretha Ludwig | **Markus Pedirz**, Anna [~] |
 | b135 | 7. 7. 1847 | Anna | Griblje 4 | Mathias Ludwig | Katharina Pošek | Markus Jakoščič, Maria [~] |

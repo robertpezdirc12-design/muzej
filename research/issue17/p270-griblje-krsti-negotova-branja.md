@@ -71,7 +71,7 @@ Kontrolni seznam (očetov ali materin priimek negotov/manjka): **160 vpisov**. P
 | 01730 / b122 | 31. 5. 1846 | Maria in Anna (dvojčici) | 8 | Michael Jakoščič | Barbara [~] | materin priimek |
 | 01730 / b125 | 1. 9. 1846 | Michael | 88 | **Marcus Pedirz** | Katharina [~] | materin priimek |
 | 01730 / b125 | 13. 9. 1846 | Katharina | 48 | Johann [~] | Maria [~] | očetov priimek, materin priimek |
-| 01730 / b125 | 17. 9. 1846 | Anna | 23 | Martin Rogančič | Katharina [~] | materin priimek |
+| 01730 / b125 | 17. 9. 1846 | Anna | 23 | Martin [~] | Katharina [~] | očetov priimek, materin priimek |
 | 01730 / b126 | 4. 10. 1846 | Maria | 6 | Johann Bull | Margaretha [~] | materin priimek |
 | 01730 / b126 | 6. 10. 1846 | Maria | 28 | Michael Jurajščič | Maria [~] | materin priimek |
 | 01730 / b126 | 18. 10. 1846 | Lukas (nezakonski) | 29 | — (nezakonski) | Anna [~] | očetov priimek, materin priimek |
@@ -84,7 +84,7 @@ Kontrolni seznam (očetov ali materin priimek negotov/manjka): **160 vpisov**. P
 | 01730 / b133 | 13. 3. 1847 | Maria | 36 | Joseph Plut | Maria [~] | materin priimek |
 | 01730 / b133 | 14. 3. 1847 | Maria | 60 | **Markus Pedirz** | Anna [~] | materin priimek |
 | 01730 / b134 | 15. 5. 1847 | Anton | 2 | Johann [~] | Anna Pedirz | očetov priimek |
-| 01730 / b134 | 20. 5. 1847 | Anton | 22 | Martin [~] | Katharina [~] | očetov priimek, materin priimek |
+| 01730 / b134 | 20. 5. 1847 | Anton | 22 | Martin Rogančič | Katharina [~] | materin priimek |
 | 01730 / b135 | 3. 6. 1847 | Maria | 13 | Markus [~] | Anna [~] | očetov priimek, materin priimek |
 | 01730 / b136 | 17. 7. 1847 | Anna | 72 | Lorenz [~] | Agnes [~] | očetov priimek, materin priimek |
 | 01730 / b137 | 16. 8. 1847 | Johann |  | Georg [~] | Anna [~] | očetov priimek, materin priimek |
