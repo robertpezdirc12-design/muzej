@@ -690,3 +690,22 @@ V tem delu knjige so vzroki smrti deloma vpisani nemško (v kurzivi); prepisani 
 | b025 | 6. 2. 1833 | Maria Lopanz | 54 | ž | 41 | Wassersucht [~] |
 
 **Opažanja dela 8 (01735):** 12 gribljskih vpisov.
+
+## Knjiga 01735, del 9: slike b026–b028 (februar 1833 – januar 1834)
+
+| Slika | Datum | Pokojni/-a | Hiša | Spol | Starost | Vzrok / opomba |
+|---|---|---|---|---|---|---|
+| b026 | 1. 3. 1833 | Barbara Lukinigh | 7 | ž | 51 | Auszehrung [~] |
+| b026 | 7. 4. 1833 | Catharina Filak | 61 | ž | 59 | Abzehrung [~] |
+| b026 | 11. 4. 1833 | Johann Dohlig | 33 | m | 64 | Abzehrung [~] |
+| b027 | 19. 7. 1833 | Dorothea Pebdirz | 59 | ž | 62 | Entkräftung [~]; v viru »Dorothea Pebdirz« |
+| b027 | 28. 8. 1833 | Marcus Filak | 16 | m | 21 | Abzehrung [~] |
+| b027 | 1. 9. 1833 | Mathias Pesdirz [~] | 54 | m | 10 dni | Schwäche [~] |
+| b028 | 20. 10. 1833 | Katarina Malezhizh [~] | 30 | ž | 60 | vzrok (nem.) [~] |
+| b028 | 30. 10. 1833 | Nicol. Shimiz | 50 | m | 63 | Entkräftung [~] |
+| b028 | 2. 12. 1833 | Maria Krishan | 3 | ž | 59 | Lungenentzündung [~] |
+| b028 | 6. 12. 1833 | Georg Krishan | 31 | m | 7 tednov [~] | Schwäche [~] |
+| b028 | 30. 12. 1833 | Anna Pebdirz | 41 | ž | 5 mes. | Auszehrung [~]; v viru »Anna Pebdirz« |
+| b028 | 3. 1. 1834 | Nicolaus Kambizh | 23 | m | 52 | Abzehrung [~] |
+
+**Opažanja dela 9 (01735):** 12 gribljskih vpisov. Izpuščen (ni Griblje): Andre Pesdirz iz Podzemlja (5. 12. 1833, h. 3, 63) — zabeležen le tu, brez sklepov.
