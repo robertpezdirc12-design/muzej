@@ -143,15 +143,15 @@ Izpeljano programsko iz imenskega prepisa `p268-griblje-krsti-1to1.md` (skripta 
 | Milch | 104 |
 | Šimic | 103 |
 | Strucelj | 102 |
+| Krischan | 82 |
 | Požek | 82 |
-| Krischan | 81 |
 | Pošek | 78 |
-| Husič | 73 |
+| Husič | 75 |
 | Milek | 71 |
 | Malešič | 71 |
 | Brodarič | 70 |
 | Urik | 68 |
-| Stubler | 54 |
+| Stubler | 56 |
 | Strauss | 53 |
 
 ## Oblike zapisa priimka Pezdir* — omembe oseb po knjigah

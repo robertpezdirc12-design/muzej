@@ -659,10 +659,10 @@ Slika b001 je platnica, b002 naslovni list (»Podzemelj R 1848–1870«). Nova k
 |---|---|---|---|---|---|---|
 | b023 | 15. 6. 1850 | N. (mrtvorojen) | Griblje 74 | Markus Leisig | Anna Maria Ludwig | — (mrtvorojen) |
 | b023 | 18. 6. 1850 | Maria | Griblje 35 | Nikolaus Krischan | Katharina Filak | Nikolaus [~], Barbara [~] |
-| b023 | 9. 7. 1850 | Peter | Griblje 3 | Anton Jakoščič | Maria Šulbe | Mathias [~], Margaretha [~] |
-| b023 | 12. 7. 1850 | Peter | Griblje 53 | Anton Šimic | Maria Pošek | Markus [~], Maria [~] |
-| b024 | 2. 8. 1850 | Anna | Griblje 36 | Johann Šimic | Maria Jakoščič | Johann [~], Maria [~] |
-| b024 | 12. 8. 1850 | Anna | Griblje 18 | Nikolaus Milch | Katharina Tonc | Johann [~], Katharina Milch |
+| b023 | 9. 7. 1850 | Peter | Griblje 3 | Anton Jakoščič | Maria Šulbe | Mathias Husič, Margaretha Starašinič |
+| b023 | 12. 7. 1850 | Peter | Griblje 53 | Anton Šimic | Maria Pošek | Markus Husič, Maria Stubler |
+| b024 | 2. 8. 1850 | Anna | Griblje 36 | Johann Šimic | Maria Jakoščič | Johann Krischan, Maria Stubler |
+| b024 | 12. 8. 1850 | Anna | Griblje 18 | Nikolaus Milch | Katharina Tonc | Johann Novak, Katharina Milch |
 | b024 | 24. 8. 1850 | Maria | Griblje 39 | Joseph [~] | Maria Krischan | Jakob [~], Maria Anna [~] |
 | b025 | 1. 10. 1850 | Maria | Griblje 31 | Anton Weiß | Maria Filak | Markus [~], Eva [~] |
 | b025 | 16. 10. 1850 | Maria | Griblje 32 | **Johann Pedirz** | Anna Pošek | Mathias [~], Maria [~] |

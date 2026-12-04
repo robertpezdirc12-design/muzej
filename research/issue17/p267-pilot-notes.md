@@ -2380,3 +2380,9 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 - b019: botra Markusa (28. 4.) **Georg Pedirz in Katharina Husič**.
 - b020: botra Petra (15. 5.) Markus Jakoščič in **Anna Mihalič**; botra Johanna (24. 5.) **Nikolaus in Maria Strauß**.
 - Brez spremembe: b015 Agnes, b016 Katharina, b017 Johann/Maria/Georg, b018 Maria (Katharina »Moj…«), b019 Georga, b020 Jakob.
+
+## Nadaljevanje 413: Pregled botrov 01731 b023–b024 (P855)
+
+- b023: botra Petra (9. 7.) **Mathias Husič in Margaretha Starašinič**; Petra (12. 7.) **Markus Husič in Maria Stubler**.
+- b024: botra Ane (2. 8.) **Johann Krischan in Maria Stubler**; Ane (12. 8.) boter **Johann Novak**.
+- Brez spremembe: b023 Maria (18. 6.), b024 Maria (24. 8.).
