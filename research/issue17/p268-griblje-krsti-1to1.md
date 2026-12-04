@@ -849,7 +849,7 @@ Slika b001 je platnica, b002 naslovni list (»Podzemelj R 1848–1870«). Nova k
 |---|---|---|---|---|---|---|
 | b063 | 5. 12. 1856 | Katharina | Griblje 29 | Mathias Milch | Katharina Šimic | Michael Jurajščič, Barbara [~] |
 | b064 | 2. 1. 1857 | Mathias | Griblje 41 | Markus Husič | Anna [~] | Johann Klobučar, Anna [~] |
-| b065 | 21. 3. 1857 | Margareth | Griblje 9 | Johann Jakoščič | Maria Križan | Georg [~], Anna [~] |
+| b065 | 21. 3. 1857 | Margareth | Griblje 9 | Johann Jakoščič | Maria Križan | Georg Žunič, Anna Dragoš |
 | b065 | 5. 4. 1857 | Joannes | Griblje 58 | Markus Pošek | Anna Brinc | Nikolaus Muc, Katharina Cajner |
 
 **Opažanja dela 16 (01731):** 4 vpisi; v tej knjigi skupaj 206, v obeh knjigah 558. Slika b066 je duplikat odprtja b065 z vloženo listino iz leta 1870 (Semič), brez novih gribljskih vpisov. Od 1857 se v knjigi pojavlja zapis kraja »Grible«.
@@ -858,7 +858,7 @@ Slika b001 je platnica, b002 naslovni list (»Podzemelj R 1848–1870«). Nova k
 
 | Slika | Datum | Otrok | Hiša | Oče | Mati | Botra / boter |
 |---|---|---|---|---|---|---|
-| b067 | 14. 5. 1857 | Anna | Griblje 57 | Johann Urik | Maria Filak | [~] |
+| b067 | 14. 5. 1857 | Anna | Griblje 57 | Johann Urik | Maria Filak | Mathias Strucel, Anna Križan |
 | b067 | 5. 6. 1857 | Anna | Griblje 55 | Jakob [~] | Maria Peček | Johann [~], Maria [~] |
 | b068 | 13. 8. 1857 | Joannes | Griblje 79 | Johann Križe | Katharina Simić | Mathias Jakoščič, Maria [~] |
 | b068 | 15. 8. 1857 | Catharina | Griblje 71 | Johann Štaus | Anna Stubler | Mathias Strucel, Maria [~] |

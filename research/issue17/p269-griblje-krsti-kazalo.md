@@ -129,7 +129,7 @@ Izpeljano programsko iz imenskega prepisa `p268-griblje-krsti-1to1.md` (skripta 
 | Priimek (kot zapisan) | Omemb |
 |---|---:|
 | Jakoščič | 326 |
-| Križan | 268 |
+| Križan | 269 |
 | Klobučar | 246 |
 | Brinc | 202 |
 | Pedirz | 200 |
@@ -137,7 +137,7 @@ Izpeljano programsko iz imenskega prepisa `p268-griblje-krsti-1to1.md` (skripta 
 | Filak | 182 |
 | Šimec | 171 |
 | Pezdirc | 130 |
-| Dragoš | 129 |
+| Dragoš | 130 |
 | Jakovčič | 113 |
 | Pesdirz | 108 |
 | Milch | 104 |
