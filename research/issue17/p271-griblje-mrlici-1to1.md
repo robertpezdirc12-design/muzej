@@ -177,3 +177,33 @@ Opomba: na b116 (desna stran, januar–februar) ni gribljskih vpisov; na b117 je
 | b116 | 26. 9. 1806 | Anna Schimetz | 24 | ž | 1½ |  |
 
 **Opažanja dela 7 (01734):** 17 gribljskih vpisov. V tem obdobju pisar pogosto dodaja sorodstveno oznako (»f.l.« = filius/filia legitimus/a, npr. »Joannis Pozderz filius«), kar je prepisano v opombah. Vrstice so v tabeli razvrščene po slikah (b116 je kronološko vmes med b117 in b118), datumi pa sledijo viru.
+
+## Knjiga 01734, del 8: slike b119–b121 (marec 1807 – september 1808)
+
+| Slika | Datum | Pokojni/-a | Hiša | Spol | Starost | Vzrok / opomba |
+|---|---|---|---|---|---|---|
+| b119 | 16. 3. 1807 | Marcus Jakovich [~] | 5 | m | 40 | Fran. Bogovich, coop. loci |
+| b119 | 31. 3. 1807 | Joannes Hunich [~] |  | m | 5 | »Joannis Hunich filius« [~] |
+| b119 | 31. 3. 1807 | Anna Hunich [~] |  | ž | 6 | »Joannis Hunich filia« [~] |
+| b119 | 14. 4. 1807 | Mathias Jakovich | 5 | m | 8 | »Mathiae Jakovich f.l.« |
+| b119 | 24. 4. 1807 | Maria Jakovich | 5 | ž | 3 | »Michaelis Jakovich f.l.« |
+| b119 | 10. 5. 1807 | Nicolaus [~] | 1 | m | 8 | »Nicolai … f.l.« |
+| b119 | 13. 5. 1807 | Michael Jakovich | 6 | m | 2 | »Michaelis Jakovich filius legitimus« |
+| b119 | 14. 5. 1807 | Nicolaus Posegh | 16 | m | 1 | »Nicolai Posegh f.l.« |
+| b119 | 30. 8. 1807 | Georgius [~] | 42 | m | 60 | Fran. Bogovich, coop. |
+| b120 | 16. 8. 1807 | Georg Fillak | 12 | m | 8 | Joan. Kure, parochus loci |
+| b120 | 26. 10. 1807 | Catharina Klepaz | 36 | ž | 90 | Fran. Bogovich, coop. loci |
+| b120 | 20. 3. 1808 | Joannes Krisan | 30 | m | 65 |  |
+| b120 | 11. 4. 1808 | Anna Filak | 34 | ž | 4 | »Joannis Filak f.l.« |
+| b121 | 1. 5. 1808 | Dorothea Shimez | 35 | ž | 65 |  |
+| b121 | 27. 5. 1808 | Matheus Krisan | 23 | m | 2 dni | v viru »2 die« |
+| b121 | 31. 5. 1808 | Maria [~] | 29 | ž | 4 | »Nicolai … filia legitima« |
+| b121 | 2. 6. 1808 | Joan Kambisch [~] | 20 | m | 5 dni | v viru »5 dies« |
+| b121 | 4. 6. 1808 | Martin Brinz | 21 | m | nekaj dni [~] |  |
+| b121 | 7. 6. 1808 | Anna Brinz | 29 | ž | 30 | Fran. Bogovich, coop. loci |
+| b121 | 31. 7. 1808 | Maria Krisan | 21 | ž | 100 | Fran. Bogovich, coop. loci |
+| b121 | 11. 9. 1808 | Mathe Vurich | 29 | m | ½ [~] |  |
+| b121 | 13. 9. 1808 | Anna [~] | 46 | ž | ½ | »filia legitima …« [~] |
+| b121 | 24. 9. 1808 | Catharina Jakofschich | 5 | ž | 70 | Joan. Kure, parochus loci |
+
+**Opažanja dela 8 (01734):** 23 gribljskih vpisov; izstopa Maria Krisan (31. 7. 1808, h. 21) z vpisano starostjo 100 let. Pri dojenčkih pisar starost pogosto navaja v dnevih (»2 die«, »5 dies«). Samo prepis, brez sklepov.

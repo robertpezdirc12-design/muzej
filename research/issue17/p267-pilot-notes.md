@@ -2597,3 +2597,9 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 - V `p271` dodan del 7: slike b116–b118 (1806), 17 gribljskih vpisov; skupaj zdaj 119 vpisov.
 - Posebnosti vira: prečrtana prazna vrstica b117 (4. 3. 1806), obratni vrstni red datumov na b118, sorodstvene oznake »f.l.« pri otrocih.
 - Naslednji korak: b119 naprej.
+
+### §446 (P892): Mrliški prepis 01734 b119–b121
+
+- V `p271` dodan del 8: slike b119–b121 (marec 1807 – september 1808), 23 gribljskih vpisov; skupaj zdaj 142 vpisov.
+- Izstopa starost 100 let (Maria Krisan, 31. 7. 1808, Griblje 21).
+- Naslednji korak: b122 naprej.
