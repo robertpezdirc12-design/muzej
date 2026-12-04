@@ -381,3 +381,14 @@ V tem delu knjige so vzroki smrti deloma vpisani nemško (v kurzivi); prepisani 
 | b151 | 24. 6. 1815 | Anna Pesdirz | 52 | ž | 50 | Senectus; v viru »Anna Pesdirz« |
 
 **Opažanja dela 18 (01734):** 4 gribljski vpisi.
+
+## Knjiga 01734, del 19: slike b152–b154 (september 1815 – julij 1816)
+
+| Slika | Datum | Pokojni/-a | Hiša | Spol | Starost | Vzrok / opomba |
+|---|---|---|---|---|---|---|
+| b152 | 17. 9. 1815 | Dorothea Pezdirc | 8 | ž | 73 | Senectus; v viru »Dorothea Pezdirc« |
+| b153 | 31. 1. 1816 | Joannes Strauss | 48 | m | 60 | debilitas |
+| b153 | 8. 3. 1816 | Mathias Gallovez | 58 | m | 14 | »A natura hecticus« [~] |
+| b153 | 21. 3. 1816 | Catharina Jakoftschitsch | 44 | ž | 1 | debilitas |
+
+**Opažanja dela 19 (01734):** 4 gribljski vpisi; na sliki b154 (april – julij 1816) gribljskih vpisov ni.

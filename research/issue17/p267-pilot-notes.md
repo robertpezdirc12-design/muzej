@@ -2667,3 +2667,9 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 - POMEMBNO: na b149 (str. 151) se knjiga po aprilu 1821 (b148) vrne na januar 1815 — kronološki preskok v viru; razrešiti v zaključnem QA knjige 01734 (možno podvajanje 1815–1821).
 - Anna Pesdirz (24. 6. 1815, h. 52, 50, Senectus).
 - Naslednji korak: b152 naprej.
+
+### §457 (P903): Mrliški prepis 01734 b152–b154
+
+- V `p271` dodan del 19: slike b152–b154 (september 1815 – julij 1816), 4 gribljski vpisi; skupaj zdaj 244 vpisov. Na b154 gribljskih vpisov ni.
+- Dorothea Pezdirc (17. 9. 1815, h. 8, 73, Senectus).
+- Naslednji korak: b155 naprej.
