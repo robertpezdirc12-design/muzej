@@ -2334,3 +2334,7 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 
 - b039: mati Johanna (nezakonski, 20. 3. 1853, h. 6) **Katharina Lubrinc** (vir »Lubrinz«, prim. §403).
 - Brez spremembe: b035 mati Katharine (Jakob Klobučar) — ime/priimek v celici neenolična; b039 mati Josepha (nezakonski) Katharina »Publ…«; b041 mati Ane (Martin Simonič) Agnes »J…« — tudi po ponovitvi pri istem paru (b020, h. 20) neenolično.
+
+## Nadaljevanje 405: Ponovna preverba 01731 b042–b049 (P847) — brez sprememb
+
+- Pregledane obstoječe in nove celice za b042 (mati Anna), b043 (mati Anna, Mathias Strauß), b044 (Anton × Maria), b046 (Joseph; Anna h. 1; Maria, Mathias Milch), b048 (Anna pri Georgu Jakoščiču h. 8 in Anna pri Michaelu Michaliču h. 18 »Sti…inz«) ter b049 (oče Mathias »Lilli…ziz«, mati Maria Jakoščič). Vsa branja tudi na 3× povečanih celicah neenolična ali poravnava vrstic nezanesljiva — brez vnosov, ne siliti.
