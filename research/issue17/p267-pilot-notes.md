@@ -2660,3 +2660,10 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 - V `p271` dodan del 17: slike b146–b148 (september 1820 – april 1821), 6 gribljskih vpisov; skupaj zdaj 236 vpisov.
 - Izpuščena: Anna Pezdirc (Kaplišče, 4. 10. 1820).
 - Naslednji korak: b149 naprej (še 36 slik knjige 01734).
+
+### §456 (P902): Mrliški prepis 01734 b149–b151
+
+- V `p271` dodan del 18: slike b149–b151 (januar – junij 1815), 4 gribljski vpisi; skupaj zdaj 240 vpisov.
+- POMEMBNO: na b149 (str. 151) se knjiga po aprilu 1821 (b148) vrne na januar 1815 — kronološki preskok v viru; razrešiti v zaključnem QA knjige 01734 (možno podvajanje 1815–1821).
+- Anna Pesdirz (24. 6. 1815, h. 52, 50, Senectus).
+- Naslednji korak: b152 naprej.

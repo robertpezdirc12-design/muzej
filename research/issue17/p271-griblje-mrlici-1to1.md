@@ -368,3 +368,16 @@ V tem delu knjige so vzroki smrti deloma vpisani nemško (v kurzivi); prepisani 
 | b148 | 21. 4. 1821 | Catarina Malleschitsch | 27 | ž | 51 | febris Catharhalis |
 
 **Opažanja dela 17 (01734):** 6 gribljskih vpisov. Izpuščena (ni Griblje): Anna Pezdirc iz Kaplišča (4. 10. 1820, h. 4, 2 dni) — zabeležena le tu, brez sklepov.
+
+## Knjiga 01734, del 18: slike b149–b151 (januar – junij 1815)
+
+**Pozor — kronologija vira:** po sliki b148 (april 1821) se knjiga na sliki b149 (str. 151) vrne na januar 1815 in teče naprej skozi 1815. Gre za zaporedje, kot je v vezani knjigi/skenu; vpisi so prepisani tako, kot si sledijo na slikah, datumi pa dobesedno po glavi strani. Morebitno podvajanje obdobja 1815–1821 je treba razrešiti v zaključnem QA knjige 01734 (brez sklepov v tej fazi).
+
+| Slika | Datum | Pokojni/-a | Hiša | Spol | Starost | Vzrok / opomba |
+|---|---|---|---|---|---|---|
+| b149 | 19. 1. 1815 | Marcus Millek | 18 | m | 4 | hydropicus |
+| b150 | 8. 2. 1815 | Georgius Wurich | 7 | m | 31½ [~] | hectica |
+| b150 | 17. 2. 1815 | Anna Brinz | 22 | ž | 70 | Senectus |
+| b151 | 24. 6. 1815 | Anna Pesdirz | 52 | ž | 50 | Senectus; v viru »Anna Pesdirz« |
+
+**Opažanja dela 18 (01734):** 4 gribljski vpisi.
