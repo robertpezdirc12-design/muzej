@@ -1633,3 +1633,18 @@ Nov tiskan obrazec »Sterb-Buch«: datum smrti/pokopa, kraj, hišna št., ime in
 | b028 | 24. 7. 1861 | Katharina Klobučar [~] | 48 | ž | 15 | Abzehrung |
 
 **Opažanja dela 9 (04106):** 7 gribljskih vpisov. Slika b027 prikazuje isto stran kot b026, delno prekrit z vloženima mrliškima listoma (Todtenbeschau-Schein) in pismom (1864) — ni novih vpisov, ni podvojitve. Oblika »Pezdirc« trikrat v hiši 42 (apr. 1861) — dobesedno, brez sklepa o sorodstvu.
+
+## Knjiga 04106, del 10: slike b029–b031 (avgust 1861 – april 1862)
+
+| Slika | Datum smrti | Pokojni/-a | Hiša | Spol | Starost | Vzrok / opomba |
+|---|---|---|---|---|---|---|
+| b029 | 15. 8. 1861 | Anna [priimek ~] | 13 | ž | 12 | Abzehrung |
+| b029 | 10. 10. 1861 | Anna [priimek ~] | 44 | ž | 3 | Ruhr |
+| b030 | 16. 12. 1861 | Mathias [priimek ~] | 67 | m | 2 | Fraisen |
+| b030 | 28. 1. 1862 | Markus Križan [~] | 9 | m | 72 | Marasmus senilis |
+| b031 | 14. 3. 1862 | Maria [priimek ~] | 10 | ž | 2 | Wassersucht |
+| b031 | 16. 3. 1862 | Katharina [priimek ~] | 61 | ž | 57 | Lungenlähmung |
+| b031 | 10. 4. 1862 | Nikolaus [priimek ~] | 3 | m | 10 | Zahnfieber [~]; v viru opomba o nezakonskem otroku [~] |
+| b031 | 24. 4. 1862 | Anna Klobučar [~] | 47 | ž | 1½ | Wassersucht [~] |
+
+**Opažanja dela 10 (04106):** 8 gribljskih vpisov. Neštet sorodni vpis: Andreas Pezdirc (6. 1. 1862, h. 10, 36 let, Lungenentzündung) — kraj vpisan »Podzemelj«, ob imenu »in Griblje« [~]; ker kraj bivanja ni Griblje, ni štet med gribljske, zabeležen le tu, brez sklepa.
