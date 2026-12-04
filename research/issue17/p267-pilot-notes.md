@@ -2886,3 +2886,9 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 - V `p271` dodan del 26 knjige 01735: slike b077–b079 (november 1842 – avgust 1843), 11 gribljskih vpisov; skupaj zdaj 577 vpisov.
 - Izpuščena Anna Peddirz (Podsemelj, 30. 12. 1842).
 - Naslednji korak: 01735 b080 naprej.
+
+### §494 (P940): Mrliški prepis 01735 b080–b082
+
+- V `p271` dodan del 27 knjige 01735: slike b080–b082 (avgust 1843 – februar 1844), 7 gribljskih vpisov; b081 brez jasnih gribljskih vpisov; skupaj zdaj 584 vpisov.
+- V viru »Pedvirz«: Anna (23. 9. 1843, h. 52, 72).
+- Naslednji korak: 01735 b083 naprej.

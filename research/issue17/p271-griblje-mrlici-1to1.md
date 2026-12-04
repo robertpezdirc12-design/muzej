@@ -979,3 +979,17 @@ V tem delu knjige so vzroki smrti deloma vpisani nemško (v kurzivi); prepisani 
 | b079 | 1. 8. 1843 | Georg Dohlitsch [~] | 33 | m | ½ [~] | Fraisen [~] |
 
 **Opažanja dela 26 (01735):** 11 gribljskih vpisov. Izpuščena (ni Griblje): Anna Peddirz iz Podsemlja (30. 12. 1842, h. 3, 10½) — zabeležena le tu, brez sklepov.
+
+## Knjiga 01735, del 27: slike b080–b082 (avgust 1843 – februar 1844)
+
+| Slika | Datum | Pokojni/-a | Hiša | Spol | Starost | Vzrok / opomba |
+|---|---|---|---|---|---|---|
+| b080 | 12. 8. 1843 | Bartholome Filak | 61 | m | 7 | Ruhr [~] |
+| b080 | 16. 8. 1843 | Matthias Shunizh | 1 | m | 52 | [~] |
+| b080 | 24. 8. 1843 | Maria Rushe [~] | 41 | ž | 15 | Abzehrung [~] |
+| b080 | 23. 9. 1843 | Anna Pedvirz | 52 | ž | 72 | Altersschwäche [~]; v viru »Anna Pedvirz« |
+| b080 | 5. 10. 1843 | sin Johanna [priimek ~] (brez imena) | 6 | m | — | todtgeboren |
+| b080 | 7. 10. 1843 | Katharina Jakofzhizh | 6 | ž | 29 | Kindbettfieber [~] |
+| b082 | 2. 2. 1844 | Peter Jakofzhizh | 17 | m | 44 | Abzehrung [~] |
+
+**Opažanja dela 27 (01735):** 7 gribljskih vpisov; slika b081 brez jasnih gribljskih vpisov. V viru spet oblika »Pedvirz« (Anna, 23. 9. 1843, h. 52, 72) — dobesedno, brez sklepa.
