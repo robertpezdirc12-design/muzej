@@ -1998,5 +1998,5 @@ Skupaj 1586 vpisov; 81 različnih hišnih številk (1–88, ne vse so zasedene);
 | junij 1812 | Joannes | Ignatius Lipp | Gertrud Magyar | 01729 / b110 |
 | 10. 11. 1813 | Catharina | Nicolaus Požek | Catharina Šimec | 01729 / b120 |
 | 31. 8. 1845 | Anna | [~] | Anna [~] | 01730 / b113 |
-| 16. 8. 1847 | Johann | Georg [~] | Anna [~] | 01730 / b137 |
+| 16. 8. 1847 | Johann | Georg Stubler | Anna Stubler | 01730 / b137 |
 | 12. 8. 1853 | Barbara (dvojčica) | Mathias Novak | Katharina Šugelj | 01731 / b041 |

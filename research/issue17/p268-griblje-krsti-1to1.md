@@ -505,7 +505,7 @@ Na b025 ni gribljskih vpisov.
 
 | Slika | Datum | Otrok | Hiša | Oče | Mati | Botra / boter |
 |---|---|---|---|---|---|---|
-| b137 | 16. 8. 1847 | Johann | Griblje [~] | Georg [~] | Anna [~] | Johann [~], Katharina [~] |
+| b137 | 16. 8. 1847 | Johann | Griblje [~] | Georg Stubler | Anna Stubler | Johann [~], Katharina [~] |
 | b137 | 27. 8. 1847 | Mathias | Griblje 56 | Markus Krischan | Maria [~] | Mathias Klobučar, Katharina Pošek |
 | b138 | 12. 10. 1847 | Thomas | Griblje 26 | Jakob [~] | Maria [~] | Georg [~], Maria [~] |
 | b138 | 14. 10. 1847 | Mathias | Griblje 42 | Georg Pedirz | Katharina [~] | Mathias [~], Maria Pedirz |
