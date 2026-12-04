@@ -1825,3 +1825,18 @@ Nov tiskan obrazec »Sterb-Buch«: datum smrti/pokopa, kraj, hišna št., ime in
 | b073 | 8. 10. 1868 | N. [priimek ~] (v sili krščen otrok) | 15 | m | — | v viru »nothgetauftes Kind« |
 
 **Opažanja dela 24 (04106):** 8 gribljskih vpisov. Oblika »Pezdirc«: Johann (23. 5. 1868, h. 50, 5½ meseca). Neštet sorodni vpis: Nicol. Pezdirc (27. 7. 1868, Krasinec, h. 3) — le tu, brez sklepa.
+
+## Knjiga 04106, del 25: slike b074–b076 (oktober 1868 – marec 1869)
+
+| Slika | Datum smrti | Pokojni/-a | Hiša | Spol | Starost | Vzrok / opomba |
+|---|---|---|---|---|---|---|
+| b074 | 28. 10. 1868 | Anna [priimek ~] | 13 | ž | 63 | Altersschwäche |
+| b074 | 4. 12. 1868 | Maria [priimek ~] | 50 | ž | 1½ | Fraisen |
+| b075 | 13. 12. 1868 | Marko [priimek ~] | 41 | m | 46 | Lungenentzündung |
+| b075 | 13. 12. 1868 | Miklo [~] Križan [~] | 35 | m | 57 | Lungenentzündung |
+| b075 | 26. 12. 1868 | Agnes [priimek ~] | 13 | ž | 1 | [~] |
+| b075 | 1. 1. 1869 | Anna [priimek ~] | 22 | ž | 22 | Gehirnentzündung [~] |
+| b076 | 24. 2. 1869 | Micula [~] [priimek ~] | — | m | 60 | Asthma |
+| b076 | 11. 3. 1869 | Georg [priimek ~] | 13 | m | 62 | Asthma |
+
+**Opažanja dela 25 (04106):** 8 gribljskih vpisov. Neštet sorodni vpis: Katharina Pezdirc (4. 12. 1868, Krasinec, h. 3, 30 let) — le tu, brez sklepa.

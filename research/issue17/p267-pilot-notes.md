@@ -3153,3 +3153,9 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 - V `p271` dodan del 24 knjige 04106: slike b071–b073 (april–oktober 1868), 8 gribljskih vpisov; skupaj zdaj 1090 vpisov.
 - Oblika »Pezdirc«: Johann (maj 1868, h. 50); neštet Nicol. Pezdirc (Krasinec, jul. 1868).
 - Naslednji korak: 04106 b074 naprej.
+
+### §540 (P986): Mrliški prepis 04106 b074–b076
+
+- V `p271` dodan del 25 knjige 04106: slike b074–b076 (oktober 1868 – marec 1869), 8 gribljskih vpisov; skupaj zdaj 1098 vpisov.
+- Nešteta Katharina Pezdirc (Krasinec, dec. 1868).
+- Naslednji korak: 04106 b077 naprej.
