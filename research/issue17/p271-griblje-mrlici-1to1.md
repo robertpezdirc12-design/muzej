@@ -131,3 +131,23 @@ Opomba: v tem delu knjige zadnji stolpec ne navaja vzroka smrti, temveč duhovni
 | b112 | 12. 12. 1803 | Mathias Brintz | 14 | m | 25 |  |
 
 **Opažanja dela 5 (01734):** 23 gribljskih vpisov; tri omembe oblike Pezdirc (Ana, 23. 8. 1801, h. 27, 11 let; Chatarina, 8. 2. 1802, h. 35, 60 let; Ana, 15. 3. 1803, h. 40, 60 let) — samo prepis, brez sklepov o istovetnosti. Pri b111 je mesečna oznaka pri Ani Brintz (12.) težko berljiva, pri b112 pri Mathiasu Strebzu mesec ni enoličen.
+
+## Knjiga 01734, del 6: slike b113–b115 (januar 1804 – januar 1806)
+
+| Slika | Datum | Pokojni/-a | Hiša | Spol | Starost | Vzrok / opomba |
+|---|---|---|---|---|---|---|
+| b113 | 21. 1. 1804 | Anna Millek | 14 | ž | 1 |  |
+| b113 | 7. 2. 1804 | Anna Poscheg | 13 | ž | 1 |  |
+| b113 | 12. 3. 1804 | Catharina Fillak | 11 | ž | 65 | Staricha, parochus [~] |
+| b113 | 21. 4. 1804 | Georgius Shimez | 11 | m | 68 |  |
+| b113 | 19. 6. 1804 | Georgius Jakofzhich [~] | 5 | m | ⅙ [~] |  |
+| b113 | 22. 6. 1804 | Catharina Pezdirc | 7 | ž | 14 dni | v viru starost »14/365« |
+| b114 | 2. 1. 1805 | Anna Trafschich [~] |  | ž | 64 | Dragosevich, cop. [~] |
+| b114 | 17. 9. 1805 | Matheus Suab [~] | 8 | m | 58 | Franciscus Bogovich |
+| b114 | 9. 10. 1805 | Anna Filak | 32 | ž | 11½ | »Nicolai Filak filia« |
+| b115 | 1. 12. 1805 | Nikol Millig [~] | 18 | m | 8 | Joan. Kure, parochus loci |
+| b115 | 1. 12. 1805 | Maria Pehlitz [~] | 42 | ž | 24 | Fran. Bogovich, coop. |
+| b115 | 1. 1. 1806 | Barbara Kass [~] | 55 | ž | 24 | Fran. Bogovich, coop. loci |
+| b115 | 2. 1. 1806 | Georgius Jakovich [~] | 8 | m | 8 |  |
+
+**Opažanja dela 6 (01734):** 13 gribljskih vpisov; med njimi Catharina Pezdirc (22. 6. 1804, h. 7), stara 14 dni — starost je v viru zapisana kot ulomek leta (»14/365«), kar sem izrecno zabeležil. Samo prepis, brez sklepov.

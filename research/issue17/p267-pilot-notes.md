@@ -2585,3 +2585,9 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 - V `p271` dodan del 5: slike b110–b112 (julij 1801 – december 1803), 23 gribljskih vpisov; skupaj zdaj 89 vpisov.
 - Tri omembe Pezdirc: Ana (1801, h. 27), Chatarina (1802, h. 35), Ana (1803, h. 40).
 - Naslednji korak: b113 naprej.
+
+### §444 (P890): Mrliški prepis 01734 b113–b115
+
+- V `p271` dodan del 6: slike b113–b115 (januar 1804 – januar 1806), 13 gribljskih vpisov; skupaj zdaj 102 vpisa — presežena stotica.
+- Catharina Pezdirc (22. 6. 1804, Griblje 7, 14 dni; starost v viru »14/365«).
+- Naslednji korak: b116 naprej.
