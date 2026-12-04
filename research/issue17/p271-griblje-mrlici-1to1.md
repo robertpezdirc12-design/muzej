@@ -405,3 +405,19 @@ V tem delu knjige so vzroki smrti deloma vpisani nemško (v kurzivi); prepisani 
 | b156 | 23. 11. 1816 | Barbara Krishan | 62 | ž | 82 | Senectus |
 
 **Opažanja dela 20 (01734):** 6 gribljskih vpisov; na sliki b157 (januar – april 1817) gribljskih vpisov ni. Izpuščena (ni Griblje): Maria Pesdirz iz Cerknice (5. 1. 1817, h. 12, 70, Senectus) — zabeležena le tu, brez sklepov.
+
+## Knjiga 01734, del 21: slike b158–b160 (maj 1817 – september 1821)
+
+| Slika | Datum | Pokojni/-a | Hiša | Spol | Starost | Vzrok / opomba |
+|---|---|---|---|---|---|---|
+| b158 | 1. 5. 1817 | Joanes Brulla | 45 | m | 56 | Senectus |
+| b158 | 7. 6. 1817 | Marcus Krishan | 3 | m | 20 | Hectic |
+| b158 | 20. 6. 1817 | Maria Deithlbich [~] | 33 | ž | 24 | Ptisis |
+| b158 | 8. 7. 1817 | Maria Krishan | 3 | ž | 24 | Ptisis [~] |
+| b159 | 19. 8. 1817 | Chatarina Schunitsch | 49 | ž | 67 | vzrok (nem.) [~] |
+| b159 | 4. 9. 1817 | Dorothea Dragosh | 3 | ž | 3 dni [~] | vzrok [~] |
+| b159 | 24. 9. 1817 | Nicolaus Krishan | 63 | m | 42 | vzrok (nem.) [~] |
+| b160 | 7. 7. 1821 | Maria Shunitsch | 1 | ž | 3½ | vzrok (nem.) [~] |
+| b160 | 11. 8. 1821 | Barbara Strauss | 41 | ž | ⅔ [~] | »fraiß« [~] |
+
+**Opažanja dela 21 (01734):** 9 gribljskih vpisov. Izpuščen (ni Griblje): Mathaeus Pezdirc iz Krasinca (28. 7. 1821, h. 3, 48 tednov [~]) — zabeležen le tu, brez sklepov. Pozor: zaporedje slik po b159 (september 1817) na b160 preskoči na julij 1821; isto obdobje se v knjigi pojavlja tudi drugod (gl. dela 14–17), zato datumi sledijo izključno napisu na posamezni sliki; podvajanje obdobja 1817–1821 je odprto vprašanje za zaključni QA knjige.

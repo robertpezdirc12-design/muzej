@@ -2679,3 +2679,10 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 - V `p271` dodan del 20: slike b155–b157 (julij 1816 – april 1817), 6 gribljskih vpisov; skupaj zdaj 250 vpisov. Na b157 gribljskih vpisov ni.
 - Izpuščena: Maria Pesdirz (Cerknica, 5. 1. 1817).
 - Naslednji korak: b158 naprej.
+
+### §459 (P905): Mrliški prepis 01734 b158–b160
+
+- V `p271` dodan del 21: slike b158–b160 (maj 1817 – september 1821), 9 gribljskih vpisov; skupaj zdaj 259 vpisov.
+- Izpuščen: Mathaeus Pezdirc (Krasinec, 28. 7. 1821).
+- Opažen preskok b159 (sep. 1817) → b160 (jul. 1821); obdobje 1817–1821 je v knjigi očitno vpisano na več mestih — za zaključni QA, brez sklepov.
+- Naslednji korak: b161 naprej.
