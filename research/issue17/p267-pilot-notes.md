@@ -1871,3 +1871,8 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 ## Nadaljevanje 324: Preverba negotovih branj 04104, slike b059–b066 (P696–P697)
 
 - Preverjene slike 1875–1876 (dela 14–16); popravkov v p268 ni bilo — v teh vpisih ni označenih negotovih branj, branja na slikah se ujemajo s prepisom. Sliki b061 in b062 sta ponovitvi strani z b060 (vložena listka 1937/1938), brez novih gribljskih vpisov.
+
+## Nadaljevanje 325: Preverba negotovih branj 04104, slike b067–b074 (P698–P699)
+
+- Preverjene slike 1876 (dela 16–18); popravki v p268 in izpeljanih datotekah. Na b067 ni gribljskih vpisov.
+- Popravki: b068 boter Maria-e (h. 40) Mathias Dehlič (ne Pehlič) in mati Mathias-a (h. 20) Katarina Dehlič (ne Pehlič); b070 oče Ana-e (h. 7) potrjen Joannes Totter; b072 mati (h. 55) potrjena Agnes Marin. Botra Maria-e (h. 15) na b070 ostaja negotova.

@@ -225,7 +225,7 @@ Skupaj 1586 vpisov; 81 različnih hišnih številk (1–88, ne vse so zasedene);
 | 6. 12. 1870 | Maria | Janez Totter | Maria Brinc | 01731 / b185 |
 | 13. 11. 1872 | Katharina | Janez Totter | Maria Brinc | 04104 / b023 |
 | 7. 2. 1873 | Mathias | Andreas Totter | Margareta Štrucelj | 04104 / b027 |
-| 3. 7. 1876 | Anna | Joannes Totter [~] | Catharina Križan | 04104 / b070 |
+| 3. 7. 1876 | Anna | Joannes Totter | Catharina Križan | 04104 / b070 |
 | 15. 8. 1877 | Johann | Andreas Totter | Margaretha Strucelj | 04104 / b086 |
 | 29./30. 5. 1880 | Peter | Andreas Foster [~] | Margaretha, roj. Strucelj | 04104 / b127 |
 | 26. 2. 1883 | Josef | Andreas Totter | Margaretha Strucelj | 04104 / b163 |
@@ -625,7 +625,7 @@ Skupaj 1586 vpisov; 81 različnih hišnih številk (1–88, ne vse so zasedene);
 | 16. 9. 1869 | Maria | Peter Pezdirec | Katarina Dehlič | 01731 / b173 |
 | 19. 9. 1871 | Joanes | Peter Pezdirec | Katarina Pehlič | 04104 / b011 |
 | 22. 7. 1873 | Georg († 12. 3. 1938) | Peter Pezdirec | Katharina Pehlič | 04104 / b031 |
-| 1./2. 5. 1876 | Mathias | Peter Perdirec | Katarina Pehlič | 04104 / b068 |
+| 1./2. 5. 1876 | Mathias | Peter Perdirec | Katarina Dehlič | 04104 / b068 |
 | 22./23. 10. 1877 | Catharina | Peter Pezdirec | Catharina Pehlič | 04104 / b089 |
 | 1. 8. 1881 | Anna | Peter Pezdirec | Katharina, roj. Pehlić | 04104 / b141 |
 | 26. 1. 1883 | Barbara | Peter Perdirec | Katharina Pehlić | 04104 / b162 |
@@ -1571,7 +1571,7 @@ Skupaj 1586 vpisov; 81 različnih hišnih številk (1–88, ne vse so zasedene);
 | 29. 1. 1825 | Maria | Joannes Šimec | Anna Pesdirz | 01729 / b184 |
 | 5. 6. 1857 | Anna | Jakob [~] | Maria Peček | 01731 / b067 |
 | 27. 4. 1859 | Peter | Anton Simić | Maria Peček | 01731 / b083 |
-| 25. 8. 1876 | (brez imena, »Nothgetauft« ni vpisan — vpis brez krsta) | — (oče ni vpisan) | Agnes Marin [~] | 04104 / b072 |
+| 25. 8. 1876 | (brez imena, »Nothgetauft« ni vpisan — vpis brez krsta) | — (oče ni vpisan) | Agnes Marin | 04104 / b072 |
 | 21. 11. 1876 | Maria | Nikolaus Šimec | Maria, roj. Pezdirec | 04104 / b076 |
 | 9. 7. 1878 | Nicolaus | Nicolaus Šimec | Maria Pezdirec | 04104 / b099 |
 | 1. 1. 1881 | Agnes | Nikolaus Šimec | Maria, roj. Pezdirec | 04104 / b136 |

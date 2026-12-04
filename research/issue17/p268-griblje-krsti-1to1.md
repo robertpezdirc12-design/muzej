@@ -1492,9 +1492,9 @@ Opomba: na b065 in b067 ni vpisov z rojstnim krajem Griblje (na b065 je le opomb
 | Slika | Datum | Otrok | Hiša | Oče | Mati | Botra / boter |
 |---|---|---|---|---|---|---|
 | b066 | 27./28. 1. 1876 | Michael | Griblje 67 | Mathias Jakoščič | Maria Pezdirec | Georg Perdirec, Catharina Novak |
-| b068 | 25. 3. 1876 | Maria | Griblje 40 | Joannes Padirec | Anna Jakoščič | Mathias Pehlič, Barbara Klobučar |
+| b068 | 25. 3. 1876 | Maria | Griblje 40 | Joannes Padirec | Anna Jakoščič | Mathias Dehlič, Barbara Klobučar |
 | b068 | 12./13. 4. 1876 | Georg | Griblje 39 | Nicolaus Šimic | Katarina Jakoščič | Anton Brodarič, Maria Klobučar |
-| b068 | 1./2. 5. 1876 | Mathias | Griblje 20 | Peter Perdirec | Katarina Pehlič | Mathias Milek, Barbara Brodarič |
+| b068 | 1./2. 5. 1876 | Mathias | Griblje 20 | Peter Perdirec | Katarina Dehlič | Mathias Milek, Barbara Brodarič |
 
 **Opažanja dela 16 (04104):** 4 vpisi; v tej knjigi skupaj 93, v vseh knjigah 870. V teh vpisih se spet pojavita obliki Padirec in Perdirec (h.40, h.20).
 
@@ -1503,10 +1503,10 @@ Opomba: na b065 in b067 ni vpisov z rojstnim krajem Griblje (na b065 je le opomb
 | Slika | Datum | Otrok | Hiša | Oče | Mati | Botra / boter |
 |---|---|---|---|---|---|---|
 | b069 | 19./20. 5. 1876 | Joannes | Griblje 16 | Mathias Filak | Anna Nemanić | Georg Željko, Dorothea Križan |
-| b070 | 3. 7. 1876 | Anna | Griblje 7 | Joannes Totter [~] | Catharina Križan | Anton Kure, Maria Totter |
+| b070 | 3. 7. 1876 | Anna | Griblje 7 | Joannes Totter | Catharina Križan | Anton Kure, Maria Totter |
 | b070 | 8. 7. 1876 | Nicolaus | Griblje 15 | Nicolaus Muc | Margaretha Jaklič | Johann Kralj, Maria Skrije [~] |
 | b071 | 1. 8. 1876 | Katharina | Griblje 22 | Johann Milek | Maria Pezdirec | Anton Brodarič, Maria Milek |
-| b072 | 25. 8. 1876 | (brez imena, »Nothgetauft« ni vpisan — vpis brez krsta) | Griblje 55 | — (oče ni vpisan) | Agnes Marin [~] | — |
+| b072 | 25. 8. 1876 | (brez imena, »Nothgetauft« ni vpisan — vpis brez krsta) | Griblje 55 | — (oče ni vpisan) | Agnes Marin | — |
 
 **Opažanja dela 17 (04104):** 5 vpisov; v tej knjigi skupaj 98, v vseh knjigah 875. Zadnji vpis (b072) je brez imena otroka in brez botrov.
 
