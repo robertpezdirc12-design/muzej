@@ -2165,3 +2165,7 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 - b056: starša Maria-e (h. 18) v kurentni obliki »Georg Schimitz × Theresia Klepez« = **Georg Simić × Theresia Klepec** (isti zapis oblike kot pri poznejših vpisih tega para na h. 18).
 - b057: mati Maria-e (h. 8) **Katharina Jurajščič** (v viru »Katharina Jurajschitsch«).
 - Brez spremembe: b057 Anna (h. 38) — očetov priimek (Markus P…) in materin priimek tudi na povečavi neenolična; b003 (1848, kurent) ostaja pri več vpisih neenoličen.
+
+## Nadaljevanje 377: Ponovna preverba 01731 b058 (P800)
+
+- b058: mati Frančiške (h. 63) **Maria Šimic** (v viru »Maria Schimitz«); očetov priimek (Johann B/P…) tudi na povečavi neenoličen, ostaja [~].

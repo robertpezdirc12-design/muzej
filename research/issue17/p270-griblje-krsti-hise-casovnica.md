@@ -1716,7 +1716,7 @@ Skupaj 1586 vpisov; 81 različnih hišnih številk (1–88, ne vse so zasedene);
 | 16. 11. 1840 | Maria | Johann Krischan | Anna Filak | 01730 / b076 |
 | 24. 4. 1849 | Johann | Johann Krischan | Anna Filak | 01731 / b010 |
 | 25. 2. 1852 | Barbara | Nikolaus Milch | Margaretha Lodarič | 01731 / b033 |
-| 18. 3. 1856 | Franziska | Johann [~] | Maria [~] | 01731 / b058 |
+| 18. 3. 1856 | Franziska | Johann [~] | Maria Šimic | 01731 / b058 |
 | 6. 8. 1856 | Georg | Nikolaus Milch | Margaretha Lodarič | 01731 / b060 |
 | 24. 2. 1864 | N. (mrtvorojen) | Ivan Križan | Maria Simić | 01731 / b119 |
 | 10./11. 10. 1874 | Georg | Mathias Jakoščič | Maria Križan | 04104 / b044 |
