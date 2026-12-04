@@ -9,9 +9,9 @@ Pregled je izpeljan iz registra `p269-griblje-krsti-register.csv` (prepis p268, 
 | 01729 | 516 | 115 | 26 | 43 | 86 | 8 |
 | 01730 | 352 | 82 | 33 | 43 | 74 | 4 |
 | 01731 | 425 | 208 | 86 | 100 | 168 | 2 |
-| 04104 | 293 | 15 | 4 | 6 | 9 | 0 |
+| 04104 | 293 | 12 | 3 | 5 | 7 | 0 |
 
-Kontrolni seznam (očetov ali materin priimek negotov/manjka): **291 vpisov**. Pri preverbi ima prednost očetov priimek, ker nosi družinsko pripadnost otroka v poznejših virih.
+Kontrolni seznam (očetov ali materin priimek negotov/manjka): **289 vpisov**. Pri preverbi ima prednost očetov priimek, ker nosi družinsko pripadnost otroka v poznejših virih.
 
 ## Kontrolni seznam
 
@@ -297,10 +297,8 @@ Kontrolni seznam (očetov ali materin priimek negotov/manjka): **291 vpisov**. P
 | 04104 / b148 | 8. 1. 1882 | Anna | 45 | — (oče ni vpisan) | Anna Straus | očetov priimek |
 | 04104 / b170 | 7. 10. 1883 | Katharina | 51 | — (oče ni vpisan) | Barbara Šimec | očetov priimek |
 | 04104 / b179 | 1./2. 7. 1884 | Anna | 56 | — (oče ni vpisan) | Anna Šimec | očetov priimek |
-| 04104 / b180 | 15. 7. 1884 | Anna | 36 | Mathias Križan | Anna, roj. Milavec [~] | materin priimek |
 | 04104 / b180 | 1. 8. 1884 | Maria | 69 | — (oče ni vpisan) | Maria Brinc | očetov priimek |
 | 04104 / b183 | 24./25. 9. 1884 | Georg | 32 | Georg Sušteršič [~] | Anna, roj. Jakoščič | očetov priimek |
-| 04104 / b184 | 20. 11. 1884 | Johann | 32 | Johann Jakšič [~] | Maria Brinc | očetov priimek |
 | 04104 / b186 | 1. 1. 1885 | Mathias | 21 | Johann Požek | Maria, roj. Prime [~] | materin priimek |
 | 04104 / b188 | 2. 3. 1885 | Mathias | 11 | Mathias Hušič | Agnes, roj. Jaklevič [~] | materin priimek |
 | 04104 / b189 | 29. 4. 1885 | Margaretha | 28 | Georg Požek | Margaretha, roj. Milkovič [~] | materin priimek |

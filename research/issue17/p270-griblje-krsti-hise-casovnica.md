@@ -629,7 +629,7 @@ Skupaj 1586 vpisov; 81 različnih hišnih številk (1–88, ne vse so zasedene);
 | 22./23. 10. 1877 | Catharina | Peter Pezdirec | Catharina Dehlič | 04104 / b089 |
 | 1. 8. 1881 | Anna | Peter Pezdirec | Katharina, roj. Dehlič | 04104 / b141 |
 | 26. 1. 1883 | Barbara | Peter Perdirec | Katharina Dehlič | 04104 / b162 |
-| 3./4. 9. 1884 | Johann | Peter Pezdirec | Katharina, roj. Pehlić | 04104 / b182 |
+| 3./4. 9. 1884 | Johann | Peter Pezdirec | Katharina, roj. Dehlič | 04104 / b182 |
 
 ## Griblje 21 — 23 krstov
 
@@ -996,7 +996,7 @@ Skupaj 1586 vpisov; 81 različnih hišnih številk (1–88, ne vse so zasedene);
 | 13. 1. 1865 | Mathias | Mathias Urik | Maria Dehlić | 01731 / b127 |
 | 8./9. 11. 1874 | Katharina | Johann Pezdirec | Maria Novak | 04104 / b045 |
 | 24./25. 9. 1884 | Georg | Georg Sušteršič [~] | Anna, roj. Jakoščič | 04104 / b183 |
-| 20. 11. 1884 | Johann | Johann Jakšič [~] | Maria Brinc | 04104 / b184 |
+| 20. 11. 1884 | Johann | Johann Jaklić | Maria Brinc | 04104 / b184 |
 
 ## Griblje 33 — 22 krstov
 
@@ -1114,7 +1114,7 @@ Skupaj 1586 vpisov; 81 različnih hišnih številk (1–88, ne vse so zasedene);
 | 15. 2. 1858 | Mathias | Markus Krizan | Anna Štegina | 01731 / b073 |
 | 11. 1. 1861 | Johann | Markus Krizan | Anna Štegina | 01731 / b096 |
 | 26. 2. 1864 | Peter | Markus Krizan | Anna Štegina | 01731 / b119 |
-| 15. 7. 1884 | Anna | Mathias Križan | Anna, roj. Milavec [~] | 04104 / b180 |
+| 15. 7. 1884 | Anna | Mathias Križan | Anna, roj. Milavec | 04104 / b180 |
 
 ## Griblje 37 — 29 krstov
 

@@ -128,7 +128,7 @@ Izpeljano programsko iz imenskega prepisa `p268-griblje-krsti-1to1.md` (skripta 
 
 | Priimek (kot zapisan) | Omemb |
 |---|---:|
-| Jakoščič | 321 |
+| Jakoščič | 320 |
 | Križan | 268 |
 | Klobučar | 243 |
 | Brinc | 201 |

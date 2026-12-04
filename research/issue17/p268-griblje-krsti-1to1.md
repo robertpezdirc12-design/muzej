@@ -1884,8 +1884,8 @@ Opomba: na b177 ni gribljskih vpisov.
 |---|---|---|---|---|---|---|
 | b178 | 24./25. 5. 1884 | Anna | Griblje 2 | Peter Hlebec | Anna Jakoščič | Mathias Žunič, Barbara Klobučar |
 | b179 | 1./2. 7. 1884 | Anna | Griblje 56 | — (oče ni vpisan) | Anna Šimec | Mathias Urh, Maria Strucelj |
-| b180 | 15. 7. 1884 | Anna | Griblje 36 | Mathias Križan | Anna, roj. Milavec [~] | Mathias Križan, Barbara Straus |
-| b180 | 18. 7. 1884 | Barbara Margaretha | Griblje 68 | Johann Urh | Maria, roj. Požek | Mathias Križan, Maria Jakoščič [~] |
+| b180 | 15. 7. 1884 | Anna | Griblje 36 | Mathias Križan | Anna, roj. Milavec | Mathias Križan, Barbara Straus |
+| b180 | 18. 7. 1884 | Barbara Margaretha | Griblje 68 | Johann Urh | Maria, roj. Požek | Mathias Križan, Maria Jakobčič |
 | b180 | 1. 8. 1884 | Maria | Griblje 69 | — (oče ni vpisan) | Maria Brinc | Johann Požek, Anna Dragoš |
 
 **Opažanja dela 44 (04104):** 5 vpisov; v tej knjigi skupaj 257, v vseh knjigah 1034.
@@ -1894,15 +1894,15 @@ Opomba: na b177 ni gribljskih vpisov.
 
 | Slika | Datum | Otrok | Hiša | Oče | Mati | Botra / boter |
 |---|---|---|---|---|---|---|
-| b181 | 11./12. 8. 1884 | Anna | Griblje 13 | Mathias Jakoščič | Maria, roj. Pezdirec | Mathias Pehlić, Dorothea Križan |
+| b181 | 11./12. 8. 1884 | Anna | Griblje 13 | Mathias Jakoščič | Maria, roj. Pezdirec | Mathias Dehlič, Dorothea Križan |
 | b181 | 11./12. 8. 1884 | Mathias | Griblje 22 | Johann Milek | Maria, roj. Pezdirec | Johann Milek, Anna Šimec |
-| b182 | 3./4. 9. 1884 | Johann | Griblje 20 | Peter Pezdirec | Katharina, roj. Pehlić | Anton Brodarič, Margaretha Požek |
+| b182 | 3./4. 9. 1884 | Johann | Griblje 20 | Peter Pezdirec | Katharina, roj. Dehlič | Anton Brodarič, Margaretha Požek |
 | b182 | 19. 9. 1884 | Katharina | Griblje 51 | Mathias Urh | Maria Brodarič | Mathias Križan, Anna Pezdirec |
 | b183 | 19. 9. 1884 | Maria | Griblje 57 | Peter Pezdirec | Maria, roj. Županič | Georg Brodarič, Maria Strucelj |
-| b183 | 24./25. 9. 1884 | Georg | Griblje 32 | Georg Sušteršič [~] | Anna, roj. Jakoščič | Georg Šegina [~], Maria Jaklevič [~] |
+| b183 | 24./25. 9. 1884 | Georg | Griblje 32 | Georg Sušteršič [~] | Anna, roj. Jakoščič | Georg Segina, Maria Jaklevič |
 | b184 | 28. 10. 1884 | (v sili krščen, brez imena) | Griblje 78 | Michael Lozar | Barbara, roj. Starašinič | — |
-| b184 | 31. 10./1. 11. 1884 | Mathias | Griblje 49 | Anton Brodarič | Barbara, roj. Pezdirec | Mathias Pehlić, Anna Šimec |
-| b184 | 20. 11. 1884 | Johann | Griblje 32 | Johann Jakšič [~] | Maria Brinc | Marko Klobučar, Barbara Adlešič |
+| b184 | 31. 10./1. 11. 1884 | Mathias | Griblje 49 | Anton Brodarič | Barbara, roj. Pezdirec | Mathias Dehlič, Anna Šimec |
+| b184 | 20. 11. 1884 | Johann | Griblje 32 | Johann Jaklić | Maria Brinc | Marko Klobučar, Barbara Adlešič |
 
 **Opažanja dela 45 (04104):** 9 vpisov; v tej knjigi skupaj 266, v vseh knjigah 1043.
 

@@ -1941,3 +1941,8 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 
 - Preverjene slike 1883–1884 (dela 42–44); na b174 in b177 ni gribljskih vpisov; popravki v p268 in izpeljanih datotekah.
 - Popravki: b173 mati Johanna (h. 37) Katharina, roj. Kambič (ne Rambič); b175 oče Katharina-e (h. 13) Georg Radanovič (ne Badanovič) in mati potrjena Katharina, roj. Milkovič; b178 boter Ana-e (h. 2) potrjen Mathias Žunič.
+
+## Nadaljevanje 339: Preverba negotovih branj 04104, slike b179–b186 (P726–P727)
+
+- Preverjene slike 1884 (dela 44–45); na b185 se leto 1885 začne; popravki v p268 in izpeljanih datotekah.
+- Popravki: b180 mati Ana-e (h. 36) potrjena Anna, roj. Milavec, botra Barbara Margaretha (h. 68) Maria Jakobčič (ne Jakoščič); b181 boter Ana-e (h. 13) Mathias Dehlič (ne Pehlić); b182 mati Johanna (h. 20) Katharina, roj. Dehlič (ne Pehlić); b183 botra Georg-a (h. 32) potrjena Georg Segina in Maria Jaklevič (očetov priimek Sušteršič ostaja negotov); b184 boter Mathias-a (h. 49) Mathias Dehlič (ne Pehlić) in oče Johanna (h. 32) Johann Jaklić (ne Jakšič).
