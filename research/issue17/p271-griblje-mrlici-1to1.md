@@ -1522,3 +1522,16 @@ Nov tiskan obrazec »Sterb-Buch«: datum smrti/pokopa, kraj, hišna št., ime in
 | b004 | 11. 8. 1857 | Maria Dragač [~] | 12 | ž | 1 | Keuchhusten |
 
 **Opažanja dela 1 (04106):** 4 gribljski vpisi. Slika b003 brez gribljskih vpisov.
+
+## Knjiga 04106, del 2: slike b005–b007 (avgust 1857 – december 1857)
+
+| Slika | Datum smrti | Pokojni/-a | Hiša | Spol | Starost | Vzrok / opomba |
+|---|---|---|---|---|---|---|
+| b005 | 24. 8. 1857 | Georg Križan [~] | 36 | m | 1 | Auszehrung |
+| b005 | 31. 8. 1857 | Ana [priimek ~] | 51 | ž | 3 mes. | Keuchhusten |
+| b005 | 3. 9. 1857 | Anna [priimek ~] | 45 | ž | 66 | Magenentzündung |
+| b006 | 15. 9. 1857 | Georg [priimek ~] | 65 | m | 1 | Abzehrung |
+| b006 | 1. 12. 1857 | Maria [priimek ~] | [brez št. ~] | ž | 44 | Magenentzündung [~] |
+| b007 | 10. 12. 1857 | Lorenza Križan [~] | 36 | ž | 73 | Lungenentzündung |
+
+**Opažanja dela 2 (04106):** 6 gribljskih vpisov.

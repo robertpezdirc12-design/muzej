@@ -3020,3 +3020,8 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 - V `p271` odprta knjiga 04106 (1857–1885) z delom 1: slike b002–b004 (januar – avgust 1857), 4 gribljski vpisi; skupaj zdaj 948 vpisov.
 - Nov obrazec »Sterb-Buch« je bolje berljiv; kraj zapisan »Griblje«.
 - Naslednji korak: 04106 b005 naprej.
+
+### §517 (P963): Mrliški prepis 04106 b005–b007
+
+- V `p271` dodan del 2 knjige 04106: slike b005–b007 (avgust – december 1857), 6 gribljskih vpisov; skupaj zdaj 954 vpisov.
+- Naslednji korak: 04106 b008 naprej.
