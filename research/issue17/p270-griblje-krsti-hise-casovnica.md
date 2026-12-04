@@ -148,7 +148,7 @@ Skupaj 1586 vpisov; 81 različnih hišnih številk (1–88, ne vse so zasedene);
 | 30. 8. 1844 | Anna | Johann Strucelj | Catharina Agnič | 01730 / b106 |
 | 19. 6. 1846 | Anna | Johann Strucelj | Katharina Agnič | 01730 / b123 |
 | 15. 4. 1859 | Georg | — | Katharina Strucel | 01731 / b082 |
-| 18. 7. 1864 | Joanes | Joanes Krucelj | Maria [~] | 01731 / b123 |
+| 18. 7. 1864 | Joanes | Joanes Krucelj | Maria Harasinić | 01731 / b123 |
 | 26. 12. 1865 | Stefan | Johann Krucelj | Maria [~] | 01731 / b134 |
 | 25./26. 3. 1869 | Georg | Janez Štrucelj | Maria Starašinić [~] | 01731 / b169 |
 | 17. 3. 1871 | Joseph | Johann Štrucelj [~] | Maria Starašinić | 04104 / b006 |
@@ -328,7 +328,7 @@ Skupaj 1586 vpisov; 81 različnih hišnih številk (1–88, ne vse so zasedene);
 | 22. 11. 1852 | Katharina | Markus [~] | Anna Bala | 01731 / b037 |
 | 18. 8. 1856 | Maria | Johann Dragoš | Anna Dragoš | 01731 / b060 |
 | 14. 3. 1860 | Maria | Markus Kure | Anna Skala | 01731 / b089 |
-| 16. 11. 1864 | Markus | Markus [~] | Anna Skala | 01731 / b125 |
+| 16. 11. 1864 | Markus | Markus Kure | Anna Skala | 01731 / b125 |
 | 24. 9. 1867 | Ana | Marko Kure [~] | Ana Skala | 01731 / b151 |
 | 22. 12. 1871 | Barbara | Marius Kure [~] | Anna Skala | 04104 / b013 |
 | 12./13. 9. 1880 | Nicolaus | Nicolaus Kure | Catharina Hušič | 04104 / b131 |
@@ -847,7 +847,7 @@ Skupaj 1586 vpisov; 81 različnih hišnih številk (1–88, ne vse so zasedene);
 | 15. 9. 1811 | Anna | Nicolaus Leparec | Maria Brinc | 01729 / b106 |
 | 2. 7. 1818 | Joannes | Joannes Malešič | Catharina Sajovitz | 01729 / b144 |
 | 7. 4. 1841 | Maria | Johann Malešič | Anna Štegina | 01730 / b079 |
-| 12. 10. 1864 | Maria | Johann Stabler | Maria [~] | 01731 / b124 |
+| 12. 10. 1864 | Maria | Johann Stabler | Maria Harasinić | 01731 / b124 |
 | 20. 7. 1880 | Anna | Jakob Kuhar | Anna, roj. Križan | 04104 / b129 |
 | 17. 4. 1881 | Mathias | — (oče ni vpisan) | Anna Hušič | 04104 / b138 |
 | 29. 1. 1882 | Johann | Johann Kuhar | Catharina Klobučar | 04104 / b149 |
@@ -993,7 +993,7 @@ Skupaj 1586 vpisov; 81 različnih hišnih številk (1–88, ne vse so zasedene);
 | 21. 12. 1849 | Katharina | Mathias [~] | Maria [~] | 01731 / b016 |
 | 16. 10. 1850 | Maria | **Johann Pedirz** | Anna Pošek | 01731 / b025 |
 | 30. 10. 1854 | Anna | **Johann Pedirz** | Anna Pošek | 01731 / b049 |
-| 13. 1. 1865 | Mathias | Mathias [~] | Maria Dehlić | 01731 / b127 |
+| 13. 1. 1865 | Mathias | Mathias Urik | Maria Dehlić | 01731 / b127 |
 | 8./9. 11. 1874 | Katharina | Johann Pezdirec | Maria Novak | 04104 / b045 |
 | 24./25. 9. 1884 | Georg | Georg Sušteršič [~] | Anna, roj. Jakoščič | 04104 / b183 |
 | 20. 11. 1884 | Johann | Johann Jakšič [~] | Maria Brinc | 04104 / b184 |
@@ -1018,7 +1018,7 @@ Skupaj 1586 vpisov; 81 različnih hišnih številk (1–88, ne vse so zasedene);
 | 28. 2. 1852 | Maria | Anton Šimic | Maria Pošek | 01731 / b033 |
 | 23. 5. 1854 | Peter | **Johann Pedirz** | Maria Leisig | 01731 / b047 |
 | 6. 1. 1862 | Katharina | Peter Simić | Maria Peček | 01731 / b104 |
-| 15. 10. 1864 | Maria | Mathias Dehlić | Maria [~] | 01731 / b124 |
+| 15. 10. 1864 | Maria | Mathias Dehlić | Maria Husič | 01731 / b124 |
 | 12. 5. 1868 | Anna | Mathias [~] | Maria Husić | 01731 / b160 |
 | 14. 7. 1872 | Mathias | Mathias Pehlič [~] | Maria Husić | 04104 / b020 |
 | 24. 3. 1875 | Johann | Mathias Pehlič | Maria Huščič [~] | 04104 / b050 |
@@ -1141,7 +1141,7 @@ Skupaj 1586 vpisov; 81 različnih hišnih številk (1–88, ne vse so zasedene);
 | 7. 3. 1859 | N. [~] | Michael [~] | Maria [~] | 01731 / b081 |
 | 3. 8. 1860 | Nicolaus | Michael Husič | Maria Stubler | 01731 / b092 |
 | 12. 9. 1862 | Mathias | Michael Husič | Anna Filak | 01731 / b109 |
-| 13. 1. 1865 | Anna | Michael [~] | Anna Filak | 01731 / b127 |
+| 13. 1. 1865 | Anna | Michael Husič | Anna Filak | 01731 / b127 |
 | 15. 12. 1866 | Barbara | Miha Husič [~] | Katarina Štambur [~] | 01731 / b144 |
 | 17. 9. 1868 | Anna | Michael Husić | Katharina Kambič [~] | 01731 / b163 |
 | 3. 9. 1870 | Katharina | Mihael Husić | Katharina Kambič | 01731 / b182 |

@@ -8,10 +8,10 @@ Pregled je izpeljan iz registra `p269-griblje-krsti-register.csv` (prepis p268, 
 |---|---:|---:|---:|---:|---:|---:|
 | 01729 | 516 | 115 | 26 | 43 | 86 | 8 |
 | 01730 | 352 | 82 | 33 | 43 | 74 | 4 |
-| 01731 | 425 | 258 | 103 | 125 | 197 | 3 |
+| 01731 | 425 | 249 | 100 | 122 | 189 | 3 |
 | 04104 | 293 | 78 | 34 | 28 | 36 | 0 |
 
-Kontrolni seznam (očetov ali materin priimek negotov/manjka): **368 vpisov**. Pri preverbi ima prednost očetov priimek, ker nosi družinsko pripadnost otroka v poznejših virih.
+Kontrolni seznam (očetov ali materin priimek negotov/manjka): **362 vpisov**. Pri preverbi ima prednost očetov priimek, ker nosi družinsko pripadnost otroka v poznejših virih.
 
 ## Kontrolni seznam
 
@@ -282,12 +282,6 @@ Kontrolni seznam (očetov ali materin priimek negotov/manjka): **368 vpisov**. P
 | 01731 / b114 | 18. 6. 1863 | Anna | 39 | — | Anna Černič | očetov priimek |
 | 01731 / b117 | 18. 11. 1863 | Maria | 41 | Franz [~] | Maria [~] | očetov priimek, materin priimek |
 | 01731 / b119 | 24. 2. 1864 | N. (mrtvorojen) | 63 | Johann [~] | Maria Simić | očetov priimek |
-| 01731 / b123 | 18. 7. 1864 | Joanes | 5 | Joanes Krucelj | Maria [~] | materin priimek |
-| 01731 / b124 | 12. 10. 1864 | Maria | 27 | Johann Stabler | Maria [~] | materin priimek |
-| 01731 / b124 | 15. 10. 1864 | Maria | 33 | Mathias Dehlić | Maria [~] | materin priimek |
-| 01731 / b125 | 16. 11. 1864 | Markus | 10 | Markus [~] | Anna Skala | očetov priimek |
-| 01731 / b127 | 13. 1. 1865 | Mathias | 32 | Mathias [~] | Maria Dehlić | očetov priimek |
-| 01731 / b127 | 13. 1. 1865 | Anna | 37 | Michael [~] | Anna Filak | očetov priimek |
 | 01731 / b128 | 26. 3. 1865 | Anna | 53 | **Joanes Pezdirec** | Anna [~] | materin priimek |
 | 01731 / b132 | 18. 9. 1865 | Nicolaus | 49 | **Anton Pezdirec** [~] | Barbara Pezdirec | očetov priimek |
 | 01731 / b133 | 10. 11. 1865 | Nicolaus | 19 | Joanes [~] | Katarina [~] | očetov priimek, materin priimek |

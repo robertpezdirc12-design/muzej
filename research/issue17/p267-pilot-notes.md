@@ -1789,3 +1789,8 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 
 - Preverjene slike 1863–1864 (dela 29–30); popravki v p268 in izpeljanih datotekah. Slika b120 in b122 brez gribljskih vpisov (kot že zabeleženo).
 - Popravki: b116 botra Barbara-e (h. 58) Anna Želko; b117 oče Nicolaus-a (h. 51) Peter Urik, boter Mathias Strucel; starša/boter Maria-e (h. 29) Michael Husič in Maria Stubler, boter Johann Milek; b119 oče Johann-a (h. 64) Mathias Verbiščar; oče Katharina-e (h. 68) Johann Urh; starša/boter Petra (h. 36) mati Anna Štegina, boter Peter Urik; botra Barbara-e (h. 50) Maria Husič.
+
+## Nadaljevanje 309: Preverba negotovih branj 01731, slike b123–b130 (P666–P667)
+
+- Preverjene slike 1864–1865 (dela 31–32); popravki v p268 in izpeljanih datotekah. Slika b129 brez gribljskega vpisa (kot že zabeleženo).
+- Popravki: b123 mati/boter Joanes-a (h. 5) Maria Harasinić in Mathias Krucelj; boter dvojčkov Mathias/Barbara (h. 21) Mathias Milek; b124 mati Maria-e (h. 27) Maria Harasinić; mati/boter Maria-e (h. 33) Maria Husič in Anton Brodarič; b125 starša/boter Markus-a (h. 10) Markus Kure in Georg Tasić; b126 boter Nicolaus-a (h. 24) Josip Strucel; b127 medsebojno povezana vpisa h. 32/h. 37: oče Mathias-a Mathias Urik, boter Michael Husič; oče Anna-e Michael Husič, boter Mathias Urik.

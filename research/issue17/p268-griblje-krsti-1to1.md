@@ -1064,14 +1064,14 @@ Slika b001 je platnica, b002 naslovni list (»Podzemelj R 1848–1870«). Nova k
 
 | Slika | Datum | Otrok | Hiša | Oče | Mati | Botra / boter |
 |---|---|---|---|---|---|---|
-| b123 | 18. 7. 1864 | Joanes | Griblje 5 | Joanes Krucelj | Maria [~] | Matko [~], Margaretha Totter |
-| b123 | 10. 8. 1864 | Mathias | Griblje 21 | Johann Peček | Barbara Verbiščar | Mathias [~], Margaretha Kralj |
-| b123 | 10. 8. 1864 | Barbara | Griblje 21 | Johann Peček | Barbara Verbiščar | Mathias [~], Margaretha Kralj |
-| b124 | 12. 10. 1864 | Maria | Griblje 27 | Johann Stabler | Maria [~] | Mathias Milch, Maria Stabler |
-| b124 | 15. 10. 1864 | Maria | Griblje 33 | Mathias Dehlić | Maria [~] | Anton [~], Maria Stabler |
-| b125 | 16. 11. 1864 | Markus | Griblje 10 | Markus [~] | Anna Skala | Georg [~], Margaretha Kralj |
+| b123 | 18. 7. 1864 | Joanes | Griblje 5 | Joanes Krucelj | Maria Harasinić | Mathias Krucelj, Margaretha Totter |
+| b123 | 10. 8. 1864 | Mathias | Griblje 21 | Johann Peček | Barbara Verbiščar | Mathias Milek, Margaretha Kralj |
+| b123 | 10. 8. 1864 | Barbara | Griblje 21 | Johann Peček | Barbara Verbiščar | Mathias Milek, Margaretha Kralj |
+| b124 | 12. 10. 1864 | Maria | Griblje 27 | Johann Stabler | Maria Harasinić | Mathias Milch, Maria Stabler |
+| b124 | 15. 10. 1864 | Maria | Griblje 33 | Mathias Dehlić | Maria Husič | Anton Brodarič, Maria Stabler |
+| b125 | 16. 11. 1864 | Markus | Griblje 10 | Markus Kure | Anna Skala | Georg Tasić, Margaretha Kralj |
 | b125 | 26. 11. 1864 | Katharina | Griblje 60 | Georg Želko | Katarina Krizan | Ivan Filak, **Margaretha Pezdirec** |
-| b126 | 16. 12. 1864 | Nicolaus | Griblje 24 | Peter Brinc | Anna Štraus | Josip [~], Anna Peček |
+| b126 | 16. 12. 1864 | Nicolaus | Griblje 24 | Peter Brinc | Anna Štraus | Josip Strucel, Anna Peček |
 
 **Opažanja dela 31 (01731):** 8 vpisov; v tej knjigi skupaj 322, v obeh knjigah 674. Dvojčka (?) Mathias in Barbara, h. 21, 10. 8. 1864.
 
@@ -1079,8 +1079,8 @@ Slika b001 je platnica, b002 naslovni list (»Podzemelj R 1848–1870«). Nova k
 
 | Slika | Datum | Otrok | Hiša | Oče | Mati | Botra / boter |
 |---|---|---|---|---|---|---|
-| b127 | 13. 1. 1865 | Mathias | Griblje 32 | Mathias [~] | Maria Dehlić | Michael [~], Maria Stabler |
-| b127 | 13. 1. 1865 | Anna | Griblje 37 | Michael [~] | Anna Filak | Mathias [~], Maria Dehlić |
+| b127 | 13. 1. 1865 | Mathias | Griblje 32 | Mathias Urik | Maria Dehlić | Michael Husič, Maria Stabler |
+| b127 | 13. 1. 1865 | Anna | Griblje 37 | Michael Husič | Anna Filak | Mathias Urik, Maria Dehlić |
 | b127 | 12. 2. 1865 | Anna | Griblje 26 | Johann Brinc | Maria Simić | Mathias Stabler, **Anna Pezdirec** |
 | b127 | 3. 3. 1865 | Mathias | Griblje 14 | **Michael Pezdirec** | Anna Brinc | Mathias Jakoščič, Maria Peček |
 | b128 | 26. 3. 1865 | Anna | Griblje 53 | **Joanes Pezdirec** | Anna [~] | **Jure Pezdirec**, Maria Klobučar |

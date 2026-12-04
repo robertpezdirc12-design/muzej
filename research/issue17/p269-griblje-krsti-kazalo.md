@@ -10,9 +10,9 @@ Izpeljano programsko iz imenskega prepisa `p268-griblje-krsti-1to1.md` (skripta 
 |---|---|---:|---:|---:|
 | 01729 | 1797–1828 | 516 | 15 | 70 |
 | 01730 | 1829–1847 | 352 | 41 | 71 |
-| 01731 | 1848–1870 | 425 | 105 | 75 |
+| 01731 | 1848–1870 | 425 | 102 | 75 |
 | 04104 | 1871–1885 | 293 | 15 | 74 |
-| **Skupaj** | **1797–1885** | **1586** | **176** | — |
+| **Skupaj** | **1797–1885** | **1586** | **173** | — |
 
 ## Najpogostejši priimki očetov (v vseh knjigah, oblike ločeno)
 
@@ -36,12 +36,12 @@ Izpeljano programsko iz imenskega prepisa `p268-griblje-krsti-1to1.md` (skripta 
 | Strauss | 20 |
 | Pesdirz | 20 |
 | Pezdirc | 19 |
-| Husič | 18 |
+| Husič | 19 |
 | Milek | 17 |
 | Peček | 17 |
 | Strucelj | 16 |
+| Kure | 15 |
 | Urh | 14 |
-| Kure | 14 |
 | Krišan | 13 |
 
 ### Knjiga 01729 (1797–1828) — očetje
@@ -99,9 +99,9 @@ Izpeljano programsko iz imenskega prepisa `p268-griblje-krsti-1to1.md` (skripta 
 | Krischan | 10 |
 | Strauß | 10 |
 | Simić | 10 |
+| Husič | 9 |
 | Milch | 9 |
 | Filak | 9 |
-| Husič | 8 |
 | Želko | 7 |
 
 ### Knjiga 04104 (1871–1885) — očetje
@@ -147,12 +147,12 @@ Izpeljano programsko iz imenskega prepisa `p268-griblje-krsti-1to1.md` (skripta 
 | Krischan | 74 |
 | Malešič | 71 |
 | Pošek | 70 |
-| Brodarič | 69 |
-| Milek | 66 |
-| Urik | 64 |
+| Brodarič | 70 |
+| Milek | 68 |
+| Urik | 66 |
 | Strauss | 53 |
 | Peček | 52 |
-| Millek | 48 |
+| Husič | 50 |
 
 ## Oblike zapisa priimka Pezdir* — omembe oseb po knjigah
 
