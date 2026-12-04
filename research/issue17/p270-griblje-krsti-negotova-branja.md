@@ -8,10 +8,10 @@ Pregled je izpeljan iz registra `p269-griblje-krsti-register.csv` (prepis p268, 
 |---|---:|---:|---:|---:|---:|---:|
 | 01729 | 516 | 101 | 12 | 20 | 83 | 8 |
 | 01730 | 352 | 81 | 30 | 42 | 72 | 4 |
-| 01731 | 425 | 170 | 43 | 62 | 142 | 2 |
+| 01731 | 425 | 167 | 41 | 61 | 141 | 2 |
 | 04104 | 293 | 6 | 2 | 0 | 4 | 0 |
 
-Kontrolni seznam (očetov ali materin priimek negotov/manjka): **205 vpisov**. Pri preverbi ima prednost očetov priimek, ker nosi družinsko pripadnost otroka v poznejših virih.
+Kontrolni seznam (očetov ali materin priimek negotov/manjka): **203 vpisov**. Pri preverbi ima prednost očetov priimek, ker nosi družinsko pripadnost otroka v poznejših virih.
 
 ## Kontrolni seznam
 
@@ -203,8 +203,6 @@ Kontrolni seznam (očetov ali materin priimek negotov/manjka): **205 vpisov**. P
 | 01731 / b082 | 15. 4. 1859 | Georg | 5 | — | Katharina Strucel | očetov priimek |
 | 01731 / b112 | 18. 3. 1863 | Maria | 49 | — | Maria Stipanič | očetov priimek |
 | 01731 / b114 | 18. 6. 1863 | Anna | 39 | — | Anna Černič | očetov priimek |
-| 01731 / b117 | 18. 11. 1863 | Maria | 41 | Franz [~] | Maria [~] | očetov priimek, materin priimek |
-| 01731 / b119 | 24. 2. 1864 | N. (mrtvorojen) | 63 | Johann [~] | Maria Simić | očetov priimek |
 | 01731 / b128 | 26. 3. 1865 | Anna | 53 | **Joanes Pezdirec** | Anna [~] | materin priimek |
 | 01731 / b144 | 1. 11. 1866 | mrtvorojeni otrok (Todtgeboren) | 58 | Markus Peček [~] | Anna Brinc | očetov priimek |
 | 01731 / b148 | 16./17. 5. 1867 | Maria (nezakonska [~]) | 70 | — | Maria Rom | očetov priimek |

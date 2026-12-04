@@ -1244,7 +1244,7 @@ Skupaj 1586 vpisov; 81 različnih hišnih številk (1–88, ne vse so zasedene);
 | 3. 7. 1856 | Maria | **Georg Pedirz** | Anna [~] | 01731 / b059 |
 | 2. 1. 1857 | Mathias | Markus Husič | Anna [~] | 01731 / b064 |
 | 16. 9. 1859 | Johann | Johann Klobučar | Maria Stabler | 01731 / b085 |
-| 18. 11. 1863 | Maria | Franz [~] | Maria [~] | 01731 / b117 |
+| 18. 11. 1863 | Maria | Georg Jaklevič | Maria Totter | 01731 / b117 |
 | 23. 8. 1882 | Maria | Mathias Hušič | Agnes, roj. Jakoščič | 04104 / b155 |
 
 ## Griblje 42 — 21 krstov
@@ -1718,7 +1718,7 @@ Skupaj 1586 vpisov; 81 različnih hišnih številk (1–88, ne vse so zasedene);
 | 25. 2. 1852 | Barbara | Nikolaus Milch | Margaretha Lodarič | 01731 / b033 |
 | 18. 3. 1856 | Franziska | Johann [~] | Maria [~] | 01731 / b058 |
 | 6. 8. 1856 | Georg | Nikolaus Milch | Margaretha Lodarič | 01731 / b060 |
-| 24. 2. 1864 | N. (mrtvorojen) | Johann [~] | Maria Simić | 01731 / b119 |
+| 24. 2. 1864 | N. (mrtvorojen) | Ivan Križan | Maria Simić | 01731 / b119 |
 | 10./11. 10. 1874 | Georg | Mathias Jakoščič | Maria Križan | 04104 / b044 |
 | 19. 10. 1879 | Katharina | Mathias Milek | Katharina, roj. Starašinič | 04104 / b117 |
 | 24. 9. 1881 | Maria | Nikolaus Križan | Katharina Pezdirec | 04104 / b143 |

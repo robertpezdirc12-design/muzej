@@ -2133,3 +2133,9 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 - b104: mati Agnes-e (h. 8) **Katarina Jurajščič** (par Michael Jakoščič; ista botra kot Maria h. 8, 1855).
 - b105: oče Maria-e (h. 1) **Miko Željko**, botra **Katarina Jakoščič**.
 - b108: botra Jacobus-a (h. 7, Andreas Totter × Margaretha Krucelj) sta plemiška (»v. …«, grofica) in tudi zdaj neenolično berljiva — ostaja [~].
+
+## Nadaljevanje 372: Ponovna preverba 01731 b112–b119 (P790–P791)
+
+- b112: botra Anna-e (h. 71) **Maria Husič** (par Johann Štraus × Anna Stubler).
+- b117: starša Maria-e (h. 41) **Georg Jaklevič × Maria Totter** — sidro botra Georg in Margaretha Klepec; prvo branje »Franz« je bilo očitno iz sosednje vrstice (Franz Marentič).
+- b119: oče mrtvorojenega otroka (h. 63) **Ivan Križan** (mati Maria Simić, brez botrov).

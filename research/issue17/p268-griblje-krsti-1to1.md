@@ -1021,7 +1021,7 @@ Slika b001 je platnica, b002 naslovni list (»Podzemelj R 1848–1870«). Nova k
 | Slika | Datum | Otrok | Hiša | Oče | Mati | Botra / boter |
 |---|---|---|---|---|---|---|
 | b112 | 18. 3. 1863 | Maria | Griblje 49 | — | Maria Stipanič | **Georg Pezdirec**, Maria Peček |
-| b112 | 10. 4. 1863 | Anna | Griblje 71 | Johann Štraus | Anna Stubler | Mathias Kugelj, Maria [~] |
+| b112 | 10. 4. 1863 | Anna | Griblje 71 | Johann Štraus | Anna Stubler | Mathias Kugelj, Maria Husič |
 | b114 | 15. 6. 1863 | Maria | Griblje 47 | Peter Klobučar | Maria Jakoščič | **Johann Pezdirec**, Agnes Strucel |
 | b114 | 18. 6. 1863 | Anna | Griblje 39 | — | Anna Černič | **Johann Pezdirec**, Anna Husič |
 | b114 | 29. 6. 1863 | Peter | Griblje 1 | Nikolaus Želko | Anna Žunič | Peter Jakoščič, Katarina Jakoščič |
@@ -1039,7 +1039,7 @@ Slika b001 je platnica, b002 naslovni list (»Podzemelj R 1848–1870«). Nova k
 | b116 | 17. 10. 1863 | Barbara | Griblje 58 | Markus Peček | Anna Brinc | Nikolaus Muc, Anna Želko |
 | b117 | 7. 11. 1863 | Nicolaus | Griblje 51 | Peter Urik | Maria Filak | Mathias Strucel, Anna Krizan |
 | b117 | 15. 11. 1863 | Maria | Griblje 67 | Mathias Peček | **Maria Perdirec** | **Georg Perdirec**, Katarina Novak |
-| b117 | 18. 11. 1863 | Maria | Griblje 41 | Franz [~] | Maria [~] | Georg Klepec, Margaretha Klepec |
+| b117 | 18. 11. 1863 | Maria | Griblje 41 | Georg Jaklevič | Maria Totter | Georg Klepec, Margaretha Klepec |
 | b117 | 25. 11. 1863 | Maria | Griblje 29 | Michael Husič | Maria Stubler | Johann Milek, **Margaretha Pezdirec** |
 | b118 | 3. 1. 1864 | Joanes | Griblje 12 | Joanes Dragos | Anna Dragos | Peter Jakoščič, Katarina Jakoščič |
 | b118 | 3. 1. 1864 | Agnes | Griblje 44 | Mathias Krucel | Agnes Klobučar | Martin Kraus, Maria Klobučar |
@@ -1053,7 +1053,7 @@ Slika b001 je platnica, b002 naslovni list (»Podzemelj R 1848–1870«). Nova k
 |---|---|---|---|---|---|---|
 | b119 | 16. 2. 1864 | Johann | Griblje 64 | Mathias Verbiščar | **Anna Pezdirec** | **Michael Pezdirec**, Maria Peček |
 | b119 | 20. 2. 1864 | Katharina | Griblje 68 | Johann Urh | Maria Peček | Nikolaus Muc, Maria Peček |
-| b119 | 24. 2. 1864 | N. (mrtvorojen) | Griblje 63 | Johann [~] | Maria Simić | — |
+| b119 | 24. 2. 1864 | N. (mrtvorojen) | Griblje 63 | Ivan Križan | Maria Simić | — |
 | b119 | 26. 2. 1864 | Peter | Griblje 36 | Markus Krizan | Anna Štegina | Peter Urik, Margaretha Klobučar |
 | b119 | 26. 2. 1864 | Barbara | Griblje 50 | **Markus Pezdirec** | Margaretha Klepec | **Jure Pezdirec**, Maria Husič |
 | b121 | 23. 4. 1864 | Georg | Griblje 13 | Mathias Jakoščič | **Maria Pezdirec** | **Michael Pezdirec**, Maria Peček |
