@@ -1567,3 +1567,19 @@ Nov tiskan obrazec »Sterb-Buch«: datum smrti/pokopa, kraj, hišna št., ime in
 | b013 | 21. 5. 1859 | Ana [priimek ~] | 19 | ž | [~] | Frühgeburt [~] |
 
 **Opažanja dela 4 (04106):** 8 gribljskih vpisov; slike b011 večinoma brez gribljskih vpisov.
+
+## Knjiga 04106, del 5: slike b014–b016 (maj 1859 – avgust 1859)
+
+| Slika | Datum smrti | Pokojni/-a | Hiša | Spol | Starost | Vzrok / opomba |
+|---|---|---|---|---|---|---|
+| b014 | 18. 5. 1859 | Anna [priimek ~] | 73 | ž | 30 | ob porodu (v viru »an der Entbindung«) |
+| b014 | 28. 5. 1859 | N. [priimek ~] (otrok brez imena) | 75 | [~] | — | Frühgeburt |
+| b015 | 9. 7. 1859 | Johan Pezdirc | 52 | m | 47 | Brustwassersucht [~]; v viru priimek zapisan »Pezdirc« |
+| b015 | 7. 8. 1859 | Johan [priimek ~] | 34 | m | 34 | Typhus [~] |
+| b015 | 8. 8. 1859 | Georg [priimek ~] | 5 | m | 3 mes. | Abmagerung |
+| b016 | 14. 8. 1859 | Katharina [priimek ~] | 19 | ž | 28 | Nervenfieber |
+| b016 | 23. 8. 1859 | Mathias [priimek ~] | 33 | m | [~] | padec z drevesa (v viru »vom Baum gefallen«) |
+| b016 | 27. 8. 1859 | Barbara [priimek ~] | 76 | ž | 76 | Altersschwäche |
+| b016 | 28. 8. 1859 | Maria [priimek ~] | 29 | ž | 5 | Nervenfieber |
+
+**Opažanja dela 5 (04106):** 9 gribljskih vpisov. Oblika »Pezdirc« brez `[~]` pri priimku: Johan (9. 7. 1859, h. 52, 47 let) — dobesedno, brez sklepa o istovetnosti.
