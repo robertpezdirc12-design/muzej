@@ -1791,3 +1791,13 @@ Nov tiskan obrazec »Sterb-Buch«: datum smrti/pokopa, kraj, hišna št., ime in
 | b064 | 14. 6. 1867 | Anna [priimek ~] | 56 | ž | 57 | Asthma |
 
 **Opažanja dela 21 (04106):** 8 gribljskih vpisov. Oblika »Pezdirc«: Ana (19. 1. 1867, h. 40, 1 leto) in Katarina (3. 2. 1867, h. 40, 27 let) — dobesedno, brez sklepa.
+
+## Knjiga 04106, del 22: slike b065–b067 (junij–november 1867)
+
+| Slika | Datum smrti | Pokojni/-a | Hiša | Spol | Starost | Vzrok / opomba |
+|---|---|---|---|---|---|---|
+| b066 | 5. 8. 1867 | Maria Pezdirc | 46 | ž | 6 mes. | Schwäche [~] |
+| b067 | 30. 9. 1867 | Maria [priimek ~] | 68 | ž | 54½ | Nerven- [~] |
+| b067 | 6. 11. 1867 | Nicolaus [priimek ~] | 18 | m | 2½ | Ruhr |
+
+**Opažanja dela 22 (04106):** 3 gribljski vpisi; slika b065 brez gribljskih vpisov. Neštet sorodni vpis: Miko Pezdirc (5. 9. 1867, Krasinec, h. 46, 1½ leta) — le tu, brez sklepa.
