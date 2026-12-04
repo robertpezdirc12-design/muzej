@@ -993,3 +993,22 @@ V tem delu knjige so vzroki smrti deloma vpisani nemško (v kurzivi); prepisani 
 | b082 | 2. 2. 1844 | Peter Jakofzhizh | 17 | m | 44 | Abzehrung [~] |
 
 **Opažanja dela 27 (01735):** 7 gribljskih vpisov; slika b081 brez jasnih gribljskih vpisov. V viru spet oblika »Pedvirz« (Anna, 23. 9. 1843, h. 52, 72) — dobesedno, brez sklepa.
+
+## Knjiga 01735, del 28: slike b083–b085 (marec 1844 – december 1844)
+
+| Slika | Datum | Pokojni/-a | Hiša | Spol | Starost | Vzrok / opomba |
+|---|---|---|---|---|---|---|
+| b083 | 28. 3. 1844 | Dorothea Shimiz | 60 | ž | 72 | Wassersucht [~] |
+| b083 | 10. 4. 1844 | Johann Maloshizh [~] | 27 | m | 26 | Lungengeschwür [~] |
+| b083 | 22. 5. 1844 | Maria Krishan | 24 | ž | 57 | Abzehrung [~] |
+| b084 | 25. 5. 1844 | Anna Krishan | 66 | ž | 4 | Wassersucht [~] |
+| b084 | 26. 6. 1844 | Catharina Filak | 34 | ž | 1 1/6 | Auszehrung [~] |
+| b084 | 22. 7. 1844 | Math. Pedvirz | 53 | m | ½ | Zehrfieber [~]; v viru »Math. Pedvirz« |
+| b084 | 25. 7. 1844 | Ernestine Pirshnizka [~] | 70 | ž | 26½ | [~] |
+| b084 | 5. 8. 1844 | Martin Brinz | 65 | m | 1 9/12 | Fraisen [~] |
+| b085 | 21. 8. 1844 | Dorothea Klobuzhar | 47 | ž | 68 | Zehrfieber [~] |
+| b085 | 26. 8. 1844 | sin Georga Brinza (brez imena) | 28 | m | — | todtgeboren |
+| b085 | 28. 10. 1844 | Nicolaus Musizh [~] | 37 | m | 2½ | Auszehrung [~] |
+| b085 | 5. 12. 1844 | Nicol. Brinz | 25 | m | 2½ | Zehrfieber [~] |
+
+**Opažanja dela 28 (01735):** 12 gribljskih vpisov. V viru spet »Pedvirz« (Math., 22. 7. 1844, h. 53). Izpuščena (ni Griblje): Maria Pedvirz iz Boršta (11. 1. 1845, h. 23, 62⅓) — zabeležena le tu, brez sklepov.
