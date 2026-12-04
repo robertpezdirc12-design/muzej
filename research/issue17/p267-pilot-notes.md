@@ -2525,3 +2525,10 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 - b097: Joannes (h. 35) — Nicolaus Šimec, Dorothea Pezdirc; Joannes (h. 17) — Maria Mileg.
 - b099: Catharina (Brula) — Georgius Lapauz (ob Maria Šimec).
 - Brez enoličnega branja: b090 Catharina, b097 Joannes (h. —, Marcus), b100 Catharina (Matheus).
+
+## Nadaljevanje 435: Pregled botrov 01729 b106–b208 (P878)
+
+- b170: Hellena — Josephus Kromajer potrjen (Hellena ostane `[~]`).
+- b191: Marko — Barbara Struzel. b198: Maria — Barbara Struzel.
+- Brez enoličnega branja: b106 Paulus (prečrtan), b151 Magdalena, b182 Stanislaus, b185 Marcus, b187 Ivan, b207 Johanna, b208 Ivan.
+- S tem je pregled negotovih botrov `[~]` zaključen za vse štiri knjige (01729, 01730, 01731, 04104); preostali `[~]` pri botrih ostanejo brez enoličnega branja.

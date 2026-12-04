@@ -2658,7 +2658,7 @@ Opomba: priimki mater zdaj pogosto z »nata«; oblika priimka »Pesdirz/Pesderz/
 |---|---|---|---|---|---|---|
 | b169 | 24. 5. 1822 | Dorothea | Griblje 26 | Joannes Brinc | Maria Strauss | Nicolaus Križan, Catharina Kambič |
 | b169 | 31. 5. 1822 | Petrus | Griblje 48 | Georgius Klobučar | Katarina Urik | Joannes Pesterz, Barbara Hufič |
-| b170 | 3. 7. 1822 | Hellena | Griblje 70 | Franz Dichner | Hellena Jankiel | Josephus Kromajer [~], Hellena ... [~] |
+| b170 | 3. 7. 1822 | Hellena | Griblje 70 | Franz Dichner | Hellena Jankiel | Josephus Kromajer, Hellena ... [~] |
 | b170 | 19. 7. 1822 | Marcus in Joannes (dvojčka) | Griblje 71 | Nicolaus Strauss | Anna Brinc | Nicolaus Hufič, Dorothea Vurič |
 | b170 | 8. 8. 1822 | Anna | Griblje 37 | Petrus Križan | Maria Millek | Mathias Pesdirz, Catharina Dehlič |
 | b171 | 17. 9. 1822 | Maria | Griblje 32 | Georgius Vurič | Anna Jakovčič | Joannes Pederz, Catharina Pederz |
@@ -2729,7 +2729,7 @@ Opomba: pisava se spremeni (imena pogosto »Jure, Mihael, Mathe«); berljivost s
 | b190 | 27. 12. 1825 | Marko in Michael (dvojčka) | Griblje 48 | Jure Klobučar | Catharina Urik | Peter Urik, Maria Russ |
 | b190 | 1. 1. 1826 | Mathias | Griblje 13 | Mathias Jakovčič | Barbara Šimec | Mathias Pesdirz, Anna Šimec |
 | b191 | 17. 2. 1826 | Dora | Griblje 24 | Peter Filak | Maria Šimec | Joannes Pesdirz, Maria Šugel |
-| b191 | 12. 3. 1826 | Marko | Griblje 52 | Peter Pesdirz | Anna Starešinič | Jure Urik, Barbara ... [~] |
+| b191 | 12. 3. 1826 | Marko | Griblje 52 | Peter Pesdirz | Anna Starešinič | Jure Urik, Barbara Struzel |
 | b192 | 11. 5. 1826 | Anna | Griblje 31 | Peter Krišan | Anna Adlešič | Mathias Šimec, Maria Filak |
 
 **Opažanja dela 33 (01729):** 16 vpisov (dvojčka h.48 27. 12. 1825 v enem vpisu); v tej knjigi skupaj 472, v vseh knjigah 1542.
@@ -2751,7 +2751,7 @@ Opomba: pisava se spremeni (imena pogosto »Jure, Mihael, Mathe«); berljivost s
 | b196 | 20. 11. 1826 | Anna | Griblje 67 | Jure Pošeg | Dora Brinc | Marko Pesdirz, Anna Stubler |
 | b196 | 20. 12. 1826 | Maria | Griblje 49 | Miko Šimec | Maria Jakovčič | Mathe Pesdirz, Maria Šelko |
 | b197 | 26. 2. 1827 | Mathe | Griblje 30 | Mathe Pesdirz | Catharina Muc | Mathe Pesdirz, Barbara Strucelj |
-| b198 | 18. 3. 1827 | Maria | Griblje 67 | Marko Strauss | Maria Malešič | Peter Urik, Barbara ... [~] |
+| b198 | 18. 3. 1827 | Maria | Griblje 67 | Marko Strauss | Maria Malešič | Peter Urik, Barbara Struzel |
 | b198 | 24. 3. 1827 | Anna | Griblje 29 | Pane Milek | Anna Urbas | Miko Pošek, Catharina Malešič |
 | b198 | 20. 4. 1827 | Marko | Griblje 1 | Mathe Šunič | Barbara Gerdešič | Mihal Jakovčič, Dora Jakovčič |
 | b198 | 23. 4. 1827 | Anna | Griblje 62 | Miko Križan | Catharina (brez priimka v viru) | Peter Urik, Maria Brinc |
