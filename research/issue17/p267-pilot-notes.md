@@ -2433,3 +2433,11 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 
 - b056: boter Marie (15. 10.) **Mathias Pošek** (Anna Pedirz) — starša Georg Šimic × Theresia Klepec v izrezu enolično prepoznana.
 - Brez spremembe: b052 Maria in Mathias (Maria »Gob…«), b053 Johann, b055 Maria (Katharina), b057 Johann in Anna, b059 Maria in Anna, b060 Georg — priimki v izrezih niso enolično berljivi.
+
+## Nadaljevanje 421: Pregled botrov 01731 b061–b074 (P864)
+
+- b061–b064: brez enoličnih vnosov (Katharina b061, b062, b063 in Mathias b064 ostanejo odprti).
+- b067: botra Anne (5. 6. 1857) **Johann Husič in Maria Stubler** (starša Jakob Simić × Maria Požek).
+- b069: botra Matthiasa (13. 9. 1857) **Mathias Stubler in Maria Urih** (starša Johann Brinc × Barbara Gabrijan).
+- b074: botra Anne (5. 4. 1858) Nikola Jaklič in **Anna Kurc**.
+- Brez spremembe: b068 Maria, b069 Nicolaus (Eva), b070 Andreas, b073 Barbara — niso enolično berljivi oz. poravnava negotova.

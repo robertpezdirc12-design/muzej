@@ -464,7 +464,7 @@ Na b025 ni gribljskih vpisov.
 | b126 | 18. 10. 1846 | Lukas (nezakonski) | Griblje 29 | — (nezakonski) | Anna [~] | Georg [~], Katharina [~] |
 | b127 | 7. 11. 1846 | Anna | Griblje 19 | Mathias **Šimic** | Anna Jaklevič | Mathias Milch, Barbara Jakoščič |
 | b127 | 15. 11. 1846 | Nikolaus (nezakonski) | Griblje 67 | — (nezakonski) | Katharina [~] | [~], Maria [~] |
-| b127 | 16. 11. 1846 | Nikolaus | Griblje 29 | Anton Šimic | Anna Milch | Mathias [~], Maria [~] |
+| b127 | 16. 11. 1846 | Nikolaus | Griblje 29 | Anton Šimic | Anna Milch | Mathias Stubler, Maria Urih |
 | b127 | 20. 11. 1846 | Katharina | Griblje 32 | Mathias [~] | Maria [~] | Mathias [~], [~] |
 | b128 | 8. 12. 1846 | Anna | Griblje 34 | Martin Filak | Anna Strauß | **Mathias Pedirz** [~], [~] |
 
@@ -859,7 +859,7 @@ Slika b001 je platnica, b002 naslovni list (»Podzemelj R 1848–1870«). Nova k
 | Slika | Datum | Otrok | Hiša | Oče | Mati | Botra / boter |
 |---|---|---|---|---|---|---|
 | b067 | 14. 5. 1857 | Anna | Griblje 57 | Johann Urik | Maria Filak | Mathias Strucel, Anna Križan |
-| b067 | 5. 6. 1857 | Anna | Griblje 55 | Jakob Simić | Maria Požek | Johann [~], Maria [~] |
+| b067 | 5. 6. 1857 | Anna | Griblje 55 | Jakob Simić | Maria Požek | Johann Husič, Maria Stubler |
 | b068 | 13. 8. 1857 | Joannes | Griblje 79 | Johann Križe | Katharina Simić | Mathias Jakoščič, Maria Muc |
 | b068 | 15. 8. 1857 | Catharina | Griblje 71 | Johann Štaus | Anna Stubler | Mathias Strucel, Maria [~] |
 | b068 | 21. 8. 1857 | Georg | Griblje 18 | Georg Šimić | Margaretha Klepec | Mathias Peček, Ana Padirca |
@@ -882,7 +882,7 @@ Slika b001 je platnica, b002 naslovni list (»Podzemelj R 1848–1870«). Nova k
 | b073 | 19. 2. 1858 | Maria | Griblje 19 | — | Maria Simić | Anna Filak |
 | b073 | 3. 3. 1858 | Catharina | Griblje 25 | Michael Jurjefčič | Maria Jaklovčič | **Markus Padirec**, Katharina Milik |
 | b074 | 4. 3. 1858 | Maria | Griblje 6 | Georg Zilko | Katharina Krizman | **Markus Padirec**, Anna Filak |
-| b074 | 5. 4. 1858 | Anna | Griblje 12 | Mathias Milik | Helena Tome | Nikola Jaklič, Anna [~] |
+| b074 | 5. 4. 1858 | Anna | Griblje 12 | Mathias Milik | Helena Tome | Nikola Jaklič, Anna Kurc |
 
 **Opažanja dela 18 (01731):** 9 vpisov; v tej knjigi skupaj 224, v obeh knjigah 576. Mati Maria Padirec h. 67; boter Markus Padirec dvakrat. Dvojčici (?) Anna in Maria, h. 19, 19. 2. 1858.
 
