@@ -1966,3 +1966,8 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 
 - Popravki: b112 oče (h. 26) Johann Lirič (mati Maria Klobučar potrjena), botra Mathias Krischan in Anna Lirič; oče Andreas-a (h. 51) potrjen Andreas Pedirz, botra Markus Pedirz in Martin Krischan; b113 pri Jakobu (h. 26) oče v viru ni vpisan, mati Barbara Lirič, botra Maria Klobučar (boter Joseph ostaja [~]).
 - Ime otroka na b112 (h. 26) in več priimkov na b113 (mati Maria-e h. 9, Anna 31. 8.) tudi na povečavi ostajajo negotovi.
+
+## Nadaljevanje 344: Ponovna preverba težke kurzive 01730, b116–b138 (1845–1847) — brez novih zanesljivih branj (P736)
+
+- Na 2× povečavah ponovno pregledane strani b116, b119, b131, b133, b135 in b138. Pisava je tudi ob povečavi tako zbledela in zgoščena, da nadaljnjih priimkov ni mogoče zanesljivo razbrati; ugibanj v prepis ne vnašamo, zato vpisi na teh straneh obdržijo [~].
+- Enako velja za preostala delna branja na 01731 b015 (Agnes h. 69, Anna h. 23, mati Maria-e h. 36). Kontrolni seznam tako ostaja pri 279 vpisih; preostanek so pretežno mesta, kjer je izvirnik sam neberljiv ali oče v viru ni vpisan.
