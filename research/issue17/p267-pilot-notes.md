@@ -1936,3 +1936,8 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 
 - Preverjene slike 1883 (dela 40–42); popravki v p268 in izpeljanih datotekah.
 - Popravki: b165 botra Maria-e (h. 73) potrjena Katharina Cajner; b167 oče Barbara-e (h. 19) potrjen Johann Križe. Botra Petra (h. 57, b164, »Kucelj«) in boter Katharina-e (h. 51, b170, Johann [~]) tudi po povečavi ostajata negotova.
+
+## Nadaljevanje 338: Preverba negotovih branj 04104, slike b171–b178 (P724–P725)
+
+- Preverjene slike 1883–1884 (dela 42–44); na b174 in b177 ni gribljskih vpisov; popravki v p268 in izpeljanih datotekah.
+- Popravki: b173 mati Johanna (h. 37) Katharina, roj. Kambič (ne Rambič); b175 oče Katharina-e (h. 13) Georg Radanovič (ne Badanovič) in mati potrjena Katharina, roj. Milkovič; b178 boter Ana-e (h. 2) potrjen Mathias Žunič.

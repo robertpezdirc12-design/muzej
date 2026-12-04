@@ -418,7 +418,7 @@ Skupaj 1586 vpisov; 81 različnih hišnih številk (1–88, ne vse so zasedene);
 | 10. 3. 1880 | Anna | Mathias Jakoščič | Maria, roj. Križan | 04104 / b122 |
 | 24. 11. 1882 | Nikolaus | Mathias Jakoščič | Maria, roj. Pezdirec | 04104 / b159 |
 | 23. 12. 1882 | Maria | Mathias Jakoščič | Maria, roj. Pezdirec | 04104 / b160 |
-| 2. 3. 1884 | Katharina | Georg Badanovič [~] | Katharina, roj. Milkovič [~] | 04104 / b175 |
+| 2. 3. 1884 | Katharina | Georg Radanovič | Katharina, roj. Milkovič | 04104 / b175 |
 | 11./12. 8. 1884 | Anna | Mathias Jakoščič | Maria, roj. Pezdirec | 04104 / b181 |
 
 ## Griblje 14 — 21 krstov
@@ -1148,7 +1148,7 @@ Skupaj 1586 vpisov; 81 različnih hišnih številk (1–88, ne vse so zasedene);
 | 3./4. 4. 1873 | Maria | Michael Husić | Katharina Kambič | 04104 / b028 |
 | 11./12. 2. 1875 | Michael | Michael Husič | Katharina Kambič | 04104 / b049 |
 | 22. 5. 1880 | Maria | Michael Husič | Katharina, roj. Kambič | 04104 / b126 |
-| 1. 1. 1884 | Johann | Michael Hušič | Katharina, roj. Rambič | 04104 / b173 |
+| 1. 1. 1884 | Johann | Michael Hušič | Katharina, roj. Kambič | 04104 / b173 |
 
 ## Griblje 38 — 19 krstov
 

@@ -1869,8 +1869,8 @@ Opomba: na b174 ni gribljskih vpisov. Na b173 se leto 1883 zaključi (št. 99) i
 
 | Slika | Datum | Otrok | Hiša | Oče | Mati | Botra / boter |
 |---|---|---|---|---|---|---|
-| b173 | 1. 1. 1884 | Johann | Griblje 37 | Michael Hušič | Katharina, roj. Rambič | Johann Perdirec, Maria Urh |
-| b175 | 2. 3. 1884 | Katharina | Griblje 13 | Georg Badanovič [~] | Katharina, roj. Milkovič [~] | Johann Jakoščič, Katharina Željko |
+| b173 | 1. 1. 1884 | Johann | Griblje 37 | Michael Hušič | Katharina, roj. Kambič | Johann Perdirec, Maria Urh |
+| b175 | 2. 3. 1884 | Katharina | Griblje 13 | Georg Radanovič | Katharina, roj. Milkovič | Johann Jakoščič, Katharina Željko |
 | b175 | 7. 3. 1884 | Peter | Griblje 5 | Peter Brinc | Maria, roj. Starašinič | Peter Križan, Margaretha Totar |
 | b176 | 24./25. 3. 1884 | Anna | Griblje 58 | Johann Požek | Anna, roj. Dragoš | Johann Pezdirec, Katharina Straus |
 
@@ -1882,7 +1882,7 @@ Opomba: na b177 ni gribljskih vpisov.
 
 | Slika | Datum | Otrok | Hiša | Oče | Mati | Botra / boter |
 |---|---|---|---|---|---|---|
-| b178 | 24./25. 5. 1884 | Anna | Griblje 2 | Peter Hlebec | Anna Jakoščič | Mathias Žunič [~], Barbara Klobučar |
+| b178 | 24./25. 5. 1884 | Anna | Griblje 2 | Peter Hlebec | Anna Jakoščič | Mathias Žunič, Barbara Klobučar |
 | b179 | 1./2. 7. 1884 | Anna | Griblje 56 | — (oče ni vpisan) | Anna Šimec | Mathias Urh, Maria Strucelj |
 | b180 | 15. 7. 1884 | Anna | Griblje 36 | Mathias Križan | Anna, roj. Milavec [~] | Mathias Križan, Barbara Straus |
 | b180 | 18. 7. 1884 | Barbara Margaretha | Griblje 68 | Johann Urh | Maria, roj. Požek | Mathias Križan, Maria Jakoščič [~] |
