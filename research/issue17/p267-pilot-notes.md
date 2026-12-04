@@ -2961,3 +2961,9 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 - V `p271` dodan del 39 knjige 01735: slike b116–b118 (september 1850 – februar 1851), 19 gribljskih vpisov; skupaj zdaj 786 vpisov.
 - V viru »Pedvirz« [~]: Nikolaus (jan. 1851, h. 20). Prečrtan vpis z vzrokom Cholera (nov. 1850).
 - Naslednji korak: 01735 b119 naprej.
+
+### §507 (P953): Mrliški prepis 01735 b119–b121
+
+- V `p271` dodan del 40 knjige 01735: slike b119–b121 (februar – november 1851), 23 gribljskih vpisov; skupaj zdaj 809 vpisov.
+- V viru »Pedvirz« [~]: Mathias (mar. 1851, h. 4).
+- Naslednji korak: 01735 b122 naprej.

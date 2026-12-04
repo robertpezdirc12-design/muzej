@@ -1279,3 +1279,33 @@ V tem delu knjige so vzroki smrti deloma vpisani nemško (v kurzivi); prepisani 
 | b118 | 20. 2. 1851 [~] | Maria [priimek ~] | 32 | ž | 39 | Magenfieber [~] |
 
 **Opažanja dela 39 (01735):** 19 gribljskih vpisov; branja pretežno `[~]` (QA z izrezi). V viru »Pedvirz« [~] (Nikolaus, jan. 1851, h. 20); en vpis z vzrokom »Cholera« (nov. 1850) je v viru prečrtan — oboje le prepisano, brez sklepa.
+
+## Knjiga 01735, del 40: slike b119–b121 (februar 1851 – november 1851)
+
+| Slika | Datum | Pokojni/-a | Hiša | Spol | Starost | Vzrok / opomba |
+|---|---|---|---|---|---|---|
+| b119 | 25. 2. 1851 [~] | Maria [priimek ~] | 28 | ž | 80 | Altersschwäche [~] |
+| b119 | 13. 3. 1851 [~] | Johan [priimek ~] | 19 | m | 39 | Nervenfieber [~] |
+| b119 | 16. 3. 1851 [~] | Mathias Pedvirz [~] | 4 | m | [~] | Schwäche [~]; v viru »Mathias Pedvirz« [~] |
+| b119 | 9. 4. 1851 [~] | Joseph [priimek ~] | 19 | m | 30 | Apoplexie [~] |
+| b119 | 22. 4. 1851 [~] | Anna [priimek ~] | 11 | ž | 55 | [~] |
+| b119 | 8. 5. 1851 [~] | Martin [priimek ~] | 10 | m | 70 | Auszehrung [~] |
+| b120 | 11. 5. 1851 [~] | Eva [priimek ~] | 61 | ž | 70 | Auszehrung [~] |
+| b120 | 21. 5. 1851 [~] | Mathias [priimek ~] | 63 | m | 30 | Gedärmbrand [~] |
+| b120 | 3. 6. 1851 [~] | Joseph [priimek ~] | 28 | m | 5 | Brustsucht [~] |
+| b120 | 21. 6. 1851 [~] | Georg [priimek ~] | 3 | m | 1 | Bauchfellentzündung [~] |
+| b120 | 28. 6. 1851 [~] | Jakob [priimek ~] | 24 | m | ½ | Nervenfieber [~] |
+| b120 | 8. 7. 1851 [~] | Georg [priimek ~] | 26 | m | 1 | [~] |
+| b120 | 12. 7. 1851 [~] | Johan [priimek ~] | 47 | m | 3 mes. | [~] |
+| b120 | 19. 7. 1851 [~] | Eva [priimek ~] | 26 | ž | 1 | Nervenfieber [~] |
+| b120 | 22. 7. 1851 [~] | Markus [priimek ~] | 4 | m | 4 | Nervenfieber [~] |
+| b120 | 1. 8. 1851 [~] | Anton [priimek ~] | 37 | m | 38½ | Auszehrung [~] |
+| b121 | 1. 8. 1851 [~] | Katharina [priimek ~] | 28 | ž | ½ | Nervenfieber [~] |
+| b121 | 3. 9. 1851 [~] | Maria [priimek ~] | 4 | ž | 1 | Nervenfieber [~] |
+| b121 | 17. 9. 1851 [~] | Joseph [priimek ~] | 4 | m | 12 | Nervenfieber [~] |
+| b121 | 22. 9. 1851 [~] | Markus [priimek ~] | 43 | m | 53 | Magenfieber [~] |
+| b121 | 30. 9. 1851 [~] | Maria [priimek ~] | 26 | ž | 40 | [~] |
+| b121 | 19. 11. 1851 [~] | Anton [priimek ~] | 7 | m | 49 | Leberentzündung [~] |
+| b121 | 24. 11. 1851 [~] | Eva [priimek ~] | 19 | ž | 48 | [~] |
+
+**Opažanja dela 40 (01735):** 23 gribljskih vpisov; branja pretežno `[~]` (QA z izrezi). V viru »Pedvirz« [~] (Mathias, mar. 1851, h. 4) — dobesedno, brez sklepa.
