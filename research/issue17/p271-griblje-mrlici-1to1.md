@@ -562,3 +562,15 @@ V tem delu knjige so vzroki smrti deloma vpisani nemško (v kurzivi); prepisani 
 **Opažanja dela 29 (01734):** 2 gribljska vpisa. Slika b184 je zadnja platnica knjige (»Podzemelj M 1771–1828«), brez vpisov. S tem je ciljni del knjige 01734 (b100–b183, 1797–1828) v celoti prepisan.
 
 **Odprto za zaključni QA knjige 01734 (brez sklepov):** (1) kronologija slik b134–b136 proti b137 (vmesno obdobje); (2) b149 se po aprilu 1821 (b148) vrne na januar 1815, b160 pa po septembru 1817 preskoči na julij 1821 — obdobje 1815–1821 je v knjigi vpisano na več mestih, možna podvajanja je treba preveriti brez sklepov o istovetnosti; (3) nemški vzroki v kurzivi, v prepisih označeni `[~]`, bi ob zaključnem pregledu veljalo ponovno preveriti ob povečavah.
+
+## Knjiga 01735, del 1: slike b002–b004 (januar 1829 – avgust 1829)
+
+| Slika | Datum | Pokojni/-a | Hiša | Spol | Starost | Vzrok / opomba |
+|---|---|---|---|---|---|---|
+| b002 | 29. 1. 1829 | Johann Millek | 22 | m | 72 [~] | vzrok (nem.) [~] |
+| b003 | 17. 5. 1829 | Mare Jakofzhizh | 13 | m | 1 [~] | Fraisen [~] |
+| b003 | 31. 5. 1829 | Tom Jakofzhizh [~] | 5 | m | 60 [~] | vzrok (nem.) [~] |
+| b004 | 28. 7. 1829 | Peter Krishan | 37 | m | 3 | Auszehrung [~] |
+| b004 | 12. 8. 1829 | Johann Brinz | 26 | m | 1½ | Auszehrung [~] |
+
+**Opažanja dela 1 (01735):** 5 gribljskih vpisov. Knjiga 01735 se začne z letom 1829 (tiskan obrazec »Sterb-Register«); slike b002–b004 so njene prve vpisne strani. Izpuščen (ni Griblje): Jure Pesdirz iz Kaplišča (19. 6. 1829, h. 4, 24) — zabeležen le tu, brez sklepov.
