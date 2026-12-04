@@ -149,7 +149,7 @@ Skupaj 1586 vpisov; 81 različnih hišnih številk (1–88, ne vse so zasedene);
 | 19. 6. 1846 | Anna | Johann Strucelj | Katharina Agnič | 01730 / b123 |
 | 15. 4. 1859 | Georg | — | Katharina Strucel | 01731 / b082 |
 | 18. 7. 1864 | Joanes | Joanes Krucelj | Maria Harasinić | 01731 / b123 |
-| 26. 12. 1865 | Stefan | Johann Krucelj | Maria [~] | 01731 / b134 |
+| 26. 12. 1865 | Stefan | Johann Krucelj | Maria Harasinić | 01731 / b134 |
 | 25./26. 3. 1869 | Georg | Janez Štrucelj | Maria Starašinić [~] | 01731 / b169 |
 | 17. 3. 1871 | Joseph | Johann Štrucelj [~] | Maria Starašinić | 04104 / b006 |
 | 18. 1. 1873 | Mathias | Johann Štrucelj | Maria Starašinić | 04104 / b026 |
@@ -255,7 +255,7 @@ Skupaj 1586 vpisov; 81 različnih hišnih številk (1–88, ne vse so zasedene);
 | 9. 8. 1854 | Katharina | Georg Jakoščič | Anna [~] | 01731 / b048 |
 | 31. 12. 1855 | Maria | Michael [~] | Katharina [~] | 01731 / b057 |
 | 27. 1. 1862 | Agnes | Michael Jakoščič | Katarina [~] | 01731 / b104 |
-| 25. 4. 1866 | Anna | Michael Jakoščič | Katarina [~] | 01731 / b138 |
+| 25. 4. 1866 | Anna | Michael Jakoščič | Katarina Jurajefčič | 01731 / b138 |
 | 8. 9. 1873 | Maria | Johann Jakoščič | Anna Brodarič | 04104 / b033 |
 | 19. 10. 1876 | Catharina | Joannes Jakoščič | Anna Brodarič | 04104 / b075 |
 | 7. 8. 1878 | Catharina | Johann Jakoščič | Maria Urh | 04104 / b100 |
@@ -581,7 +581,7 @@ Skupaj 1586 vpisov; 81 različnih hišnih številk (1–88, ne vse so zasedene);
 | 21. 5. 1859 | Anna | Johann Križe | Katharina Simić | 01731 / b083 |
 | 25. 9. 1860 | Catharina | Johann Križe | Katharina Jahlič | 01731 / b094 |
 | 29. 7. 1863 | Anna | Johann Križe | Katharina Jahlič | 01731 / b114 |
-| 10. 11. 1865 | Nicolaus | Joanes [~] | Katarina [~] | 01731 / b133 |
+| 10. 11. 1865 | Nicolaus | Joanes Križe | Katarina Jahlič | 01731 / b133 |
 | 29. 11. 1868 | Joanes | Janez Križan | Katharina Jaklić | 01731 / b165 |
 | 4./5. 4. 1878 | Anton | Johann Križ [~] | Maria Sotec [~] | 04104 / b096 |
 | 16. 6. 1879 | Nikolaus | Johann Hušič | Barbara Prijanović [~] | 04104 / b111 |
@@ -1441,7 +1441,7 @@ Skupaj 1586 vpisov; 81 različnih hišnih številk (1–88, ne vse so zasedene);
 | 9. 4. 1848 | Georg in Markus (dvojčka) | **Johann Pedirz** | Maria Jakoščič | 01731 / b004 |
 | 13. 7. 1849 | Anton | **Johann Pedirz** | Maria Jakoščič | 01731 / b012 |
 | 18. 3. 1863 | Maria | — | Maria Stipanič | 01731 / b112 |
-| 18. 9. 1865 | Nicolaus | **Anton Pezdirec** [~] | Barbara Pezdirec | 01731 / b132 |
+| 18. 9. 1865 | Nicolaus | Anton Brodarič | **Barbara Pezdirec** | 01731 / b132 |
 | 27. 10. 1868 | Joanes | Anton Brodarič | Bara Pezdirec | 01731 / b163 |
 | 14. 6. 1870 | Peter | Anton Brodarič | Bara Pezdirec | 01731 / b180 |
 | 14. 6. 1873 | Antonius | Antonius Brodarič | Barbara Pezdirec | 04104 / b030 |
@@ -1743,7 +1743,7 @@ Skupaj 1586 vpisov; 81 različnih hišnih številk (1–88, ne vse so zasedene);
 | 14. 3. 1861 | Mathias | Mathias [~] | **Anna Pezdirec** | 01731 / b097 |
 | 6. 10. 1862 | N. (mrtvorojen) | Mathias Verbiščar | **Anna Pezdirec** | 01731 / b109 |
 | 16. 2. 1864 | Johann | Mathias Verbiščar | **Anna Pezdirec** | 01731 / b119 |
-| 22. 12. 1865 | Nicolaus | Mathias [~] | **Anna Pezdirec** | 01731 / b134 |
+| 22. 12. 1865 | Nicolaus | Mathias Verbiščar | **Anna Pezdirec** | 01731 / b134 |
 | 9. 10. 1868 | Anna | Mathias Verbiščar [~] | Anna Pezdirec | 01731 / b163 |
 | 23. 7. 1872 | Maria | Mathias Verbiščar [~] | Anna Pezdirec | 04104 / b020 |
 | 22./23. 5. 1875 | Catharina | Mathias Verbžar [~] | Anna Pezdirec | 04104 / b052 |
@@ -1835,7 +1835,7 @@ Skupaj 1586 vpisov; 81 različnih hišnih številk (1–88, ne vse so zasedene);
 | 11. 7. 1849 | Georg | Markus Urik | Maria [~] | 01731 / b012 |
 | 5. 1. 1853 | Markus | Markus [~] | Maria Tomašič | 01731 / b037 |
 | 20. 2. 1864 | Katharina | Johann Urh | Maria Peček | 01731 / b119 |
-| 27. 4. 1866 | Maria | Ivan [~] | Maria Peček | 01731 / b138 |
+| 27. 4. 1866 | Maria | Ivan Urik | Maria Peček | 01731 / b138 |
 | 20. 5. 1869 | Janez | Ivan Urh | Mare Peček | 01731 / b171 |
 | 14. 10. 1872 | Georg | Johann Urh | Maria Peček | 04104 / b023 |
 | 28. 10. 1875 | Nicolaus | Johann Urh | Maria Požek | 04104 / b059 |

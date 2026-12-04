@@ -8,10 +8,10 @@ Pregled je izpeljan iz registra `p269-griblje-krsti-register.csv` (prepis p268, 
 |---|---:|---:|---:|---:|---:|---:|
 | 01729 | 516 | 115 | 26 | 43 | 86 | 8 |
 | 01730 | 352 | 82 | 33 | 43 | 74 | 4 |
-| 01731 | 425 | 249 | 100 | 122 | 189 | 3 |
+| 01731 | 425 | 242 | 96 | 119 | 188 | 3 |
 | 04104 | 293 | 78 | 34 | 28 | 36 | 0 |
 
-Kontrolni seznam (očetov ali materin priimek negotov/manjka): **362 vpisov**. Pri preverbi ima prednost očetov priimek, ker nosi družinsko pripadnost otroka v poznejših virih.
+Kontrolni seznam (očetov ali materin priimek negotov/manjka): **356 vpisov**. Pri preverbi ima prednost očetov priimek, ker nosi družinsko pripadnost otroka v poznejših virih.
 
 ## Kontrolni seznam
 
@@ -283,12 +283,6 @@ Kontrolni seznam (očetov ali materin priimek negotov/manjka): **362 vpisov**. P
 | 01731 / b117 | 18. 11. 1863 | Maria | 41 | Franz [~] | Maria [~] | očetov priimek, materin priimek |
 | 01731 / b119 | 24. 2. 1864 | N. (mrtvorojen) | 63 | Johann [~] | Maria Simić | očetov priimek |
 | 01731 / b128 | 26. 3. 1865 | Anna | 53 | **Joanes Pezdirec** | Anna [~] | materin priimek |
-| 01731 / b132 | 18. 9. 1865 | Nicolaus | 49 | **Anton Pezdirec** [~] | Barbara Pezdirec | očetov priimek |
-| 01731 / b133 | 10. 11. 1865 | Nicolaus | 19 | Joanes [~] | Katarina [~] | očetov priimek, materin priimek |
-| 01731 / b134 | 22. 12. 1865 | Nicolaus | 64 | Mathias [~] | **Anna Pezdirec** | očetov priimek |
-| 01731 / b134 | 26. 12. 1865 | Stefan | 5 | Johann Krucelj | Maria [~] | materin priimek |
-| 01731 / b138 | 25. 4. 1866 | Anna | 8 | Michael Jakoščič | Katarina [~] | materin priimek |
-| 01731 / b138 | 27. 4. 1866 | Maria | 68 | Ivan [~] | Maria Peček | očetov priimek |
 | 01731 / b139 | 4. 5. 1866 | Marko | 51 | Peter [~] | Maria Filak | očetov priimek |
 | 01731 / b141 | 26. 7. 1866 | Ana | 69 | Janez [~] | Barbara [~] | očetov priimek, materin priimek |
 | 01731 / b141 | 12. 8. 1866 | Georg | 28 | Georg Peček | Ana [~] | materin priimek |

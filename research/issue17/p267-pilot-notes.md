@@ -1794,3 +1794,8 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 
 - Preverjene slike 1864–1865 (dela 31–32); popravki v p268 in izpeljanih datotekah. Slika b129 brez gribljskega vpisa (kot že zabeleženo).
 - Popravki: b123 mati/boter Joanes-a (h. 5) Maria Harasinić in Mathias Krucelj; boter dvojčkov Mathias/Barbara (h. 21) Mathias Milek; b124 mati Maria-e (h. 27) Maria Harasinić; mati/boter Maria-e (h. 33) Maria Husič in Anton Brodarič; b125 starša/boter Markus-a (h. 10) Markus Kure in Georg Tasić; b126 boter Nicolaus-a (h. 24) Josip Strucel; b127 medsebojno povezana vpisa h. 32/h. 37: oče Mathias-a Mathias Urik, boter Michael Husič; oče Anna-e Michael Husič, boter Mathias Urik.
+
+## Nadaljevanje 310: Preverba negotovih branj 01731, slike b131–b138 (P668–P669)
+
+- Preverjene slike 1865–1866 (dela 33–34); popravki v p268 in izpeljanih datotekah. Slika b137 brez gribljskega vpisa (kot že zabeleženo).
+- Popravki: b132 oče Nicolaus-a (h. 49) je Anton Brodarič (ne Pezdirec; Pezdirec je dekliški priimek matere Barbara-e); b133 starša/boter Nicolaus-a (h. 19) Joanes Križe in Katarina Jahlič, boter Josef Strucel; b134 oče Nicolaus-a (h. 64) Mathias Verbiščar; mati Stefan-a (h. 5) Maria Harasinić; b135 botra Margarita-e (h. 50) Maria Husič; b138 mati Anna-e (h. 8) Katarina Jurajefčič; oče Maria-e (h. 68) Ivan Urik.
