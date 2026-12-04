@@ -3003,3 +3003,8 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 - V `p271` dodan del 46 knjige 01735: slike b137–b139 (junij – september 1855), 15 gribljskih vpisov; skupaj zdaj 912 vpisov.
 - Berljiv vzrok »Cholera« (Markus, h. 48, avg. 1855).
 - Naslednji korak: 01735 b140 naprej.
+
+### §514 (P960): Mrliški prepis 01735 b140–b142
+
+- V `p271` dodan del 47 knjige 01735: slike b140–b142 (september 1855 – september 1856), 25 gribljskih vpisov; skupaj zdaj 937 vpisov.
+- Naslednji korak: 01735 b143–b146 (zadnje slike knjige), nato zaključek 01735.

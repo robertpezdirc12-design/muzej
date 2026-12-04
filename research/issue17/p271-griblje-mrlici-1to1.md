@@ -1454,3 +1454,35 @@ V tem delu knjige so vzroki smrti deloma vpisani nemško (v kurzivi); prepisani 
 | b139 | 3. 9. 1855 [~] | Anton [priimek ~] | 9 | m | 40 | Auszehrung [~] |
 
 **Opažanja dela 46 (01735):** 15 gribljskih vpisov; branja pretežno `[~]` (QA z izrezi). Vzrok »Cholera« pri Markusu (h. 48, avg. 1855) v viru berljiv brez `[~]` pri vzroku; priimek ostaja `[~]`.
+
+## Knjiga 01735, del 47: slike b140–b142 (september 1855 – september 1856)
+
+| Slika | Datum | Pokojni/-a | Hiša | Spol | Starost | Vzrok / opomba |
+|---|---|---|---|---|---|---|
+| b140 | 17. 9. 1855 [~] | Eva [priimek ~] | 26 | ž | 2½ | Lungensucht [~] |
+| b140 | 20. 9. 1855 [~] | Maria [priimek ~] | 29 | ž | 28 | Wassersucht [~] |
+| b140 | 17. 10. 1855 [~] | Mathias [priimek ~] | 34 | m | ¾ | Fraisen [~] |
+| b140 | 3. 11. 1855 [~] | Jakob [priimek ~] | 4 | m | 2 | Nervenfieber [~] |
+| b140 | 15. 11. 1855 [~] | Dorothea [priimek ~] | 49 | ž | 17 | Wassersucht [~] |
+| b140 | 18. 12. 1855 [~] | Eva [priimek ~] | 28 | ž | 41 | Altersschwäche [~] |
+| b141 | 27. 1. 1856 [~] | Johan [priimek ~] | 31 | m | 6 ted. | Schwäche [~]; vpis v viru prečrtan [~] |
+| b141 | 21. 2. 1856 [~] | Katharina [priimek ~] | 26 | ž | 62 | Asthma [~] |
+| b141 | 5. 3. 1856 [~] | Eva [priimek ~] | 28 | ž | 6 dni | Schwäche [~] |
+| b141 | 4. 3. 1856 [~] | Georg [priimek ~] | 66 | m | 69 | Entkräftung [~] |
+| b141 | 11. 3. 1856 [~] | Agnes [priimek ~] | 36 | ž | 17 | Lungenentzündung [~] |
+| b141 | 19. 3. 1856 [~] | Mathias [priimek ~] | 39 | m | 42 | Auszehrung [~] |
+| b141 | 30. 3. 1856 [~] | Johan [priimek ~] | 38 | m | 3 | [~] |
+| b141 | 4. 4. 1856 [~] | Eva [priimek ~] | 26 | ž | 3½ | Nervenfieber [~] |
+| b141 | 10. 4. 1856 [~] | [ime ~] | 17 | m | 84 | Altersschwäche [~] |
+| b142 | 20. 5. 1856 [~] | Johan [priimek ~] | 66 | m | 44 | Magenfieber [~] |
+| b142 | 26. 5. 1856 [~] | Margareta [priimek ~] | 18 | ž | 2 dni | Schwäche [~] |
+| b142 | 31. 5. 1856 [~] | Jakob [priimek ~] | 26 | m | 10 | [~] |
+| b142 | 2. 6. 1856 [~] | Anton Posalle [~] | 1 | m | 28 | [~]; priimek v viru tujeroden [~], zapisan dobesedno |
+| b142 | 28. 7. 1856 [~] | Barbara [priimek ~] | 48 | ž | 1 | Fraisen [~] |
+| b142 | 28. 7. 1856 [~] | Katharina [priimek ~] | 4 | ž | 64 | Entkräftung [~] |
+| b142 | 8. 8. 1856 [~] | Anton [priimek ~] | 56 | m | 1 | Fraisen [~] |
+| b142 | 10. 8. 1856 [~] | Eva [priimek ~] | 44 | ž | 4 | [~] |
+| b142 | 2. 9. 1856 [~] | Maria [priimek ~] | 18 | ž | 1 | [~] |
+| b142 | 16. 9. 1856 [~] | Ursula [priimek ~] | 70 | ž | 40 | [~] |
+
+**Opažanja dela 47 (01735):** 25 gribljskih vpisov; branja pretežno `[~]` (QA z izrezi). V tem delu oblika »Pedvirz« med zanesljivo gribljskimi vpisi ni bila prepoznana — to ni dokaz odsotnosti, le stanje branja s celotnih slik.
