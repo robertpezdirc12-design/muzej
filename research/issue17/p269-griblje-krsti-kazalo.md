@@ -120,9 +120,9 @@ Izpeljano programsko iz imenskega prepisa `p268-griblje-krsti-1to1.md` (skripta 
 | Kure | 8 |
 | Filak | 8 |
 | Željko | 7 |
+| Kambič | 6 |
 | Žunič | 6 |
 | Totter | 6 |
-| Lozar | 6 |
 
 ## Najpogosteje omenjene osebe po priimku (očetje + matere + botri)
 

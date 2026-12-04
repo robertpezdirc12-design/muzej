@@ -9,9 +9,9 @@ Pregled je izpeljan iz registra `p269-griblje-krsti-register.csv` (prepis p268, 
 | 01729 | 516 | 115 | 26 | 43 | 86 | 8 |
 | 01730 | 352 | 82 | 33 | 43 | 74 | 4 |
 | 01731 | 425 | 208 | 86 | 100 | 168 | 2 |
-| 04104 | 293 | 22 | 7 | 9 | 11 | 0 |
+| 04104 | 293 | 19 | 6 | 7 | 11 | 0 |
 
-Kontrolni seznam (očetov ali materin priimek negotov/manjka): **296 vpisov**. Pri preverbi ima prednost očetov priimek, ker nosi družinsko pripadnost otroka v poznejših virih.
+Kontrolni seznam (očetov ali materin priimek negotov/manjka): **293 vpisov**. Pri preverbi ima prednost očetov priimek, ker nosi družinsko pripadnost otroka v poznejših virih.
 
 ## Kontrolni seznam
 
@@ -295,9 +295,6 @@ Kontrolni seznam (očetov ali materin priimek negotov/manjka): **296 vpisov**. P
 | 04104 / b134 | 1./2. 12. 1880 | Barbara | 5 | — (oče ni vpisan) | Maria Strucelj | očetov priimek |
 | 04104 / b138 | 17. 4. 1881 | Mathias | 27 | — (oče ni vpisan) | Anna Hušič | očetov priimek |
 | 04104 / b148 | 8. 1. 1882 | Anna | 45 | — (oče ni vpisan) | Anna Straus | očetov priimek |
-| 04104 / b158 | 21. 11. 1882 | Barbara | 16 | Mathias Filak | Anna, roj. Nemanič [~] | materin priimek |
-| 04104 / b159 | 30. 11. 1882 | Josef | 11 | Mathias Strucelj [~] | Agnes, roj. Klobučar | očetov priimek |
-| 04104 / b161 | 22./23. 1. 1883 | Katharina | 28 | Georg Požek | Margaretha, roj. Pilkovič [~] | materin priimek |
 | 04104 / b167 | 7. 7. 1883 | Barbara | 19 | Johann Križe [~] | Maria Šodec | očetov priimek |
 | 04104 / b170 | 7. 10. 1883 | Katharina | 51 | — (oče ni vpisan) | Barbara Šimec | očetov priimek |
 | 04104 / b175 | 2. 3. 1884 | Katharina | 13 | Georg Badanovič [~] | Katharina, roj. Milkovič [~] | očetov priimek, materin priimek |

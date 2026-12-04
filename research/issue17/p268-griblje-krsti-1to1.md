@@ -1805,17 +1805,17 @@ Opomba: na b147 ni gribljskih vpisov; na tej strani se leto 1881 zaključi (»Fi
 
 | Slika | Datum | Otrok | Hiša | Oče | Mati | Botra / boter |
 |---|---|---|---|---|---|---|
-| b157 | 22. 10. 1882 | Georg | Griblje 40 | Johann Perdirec | Anna Jakoščič | Mathias Pehlić, Barbara Klobučar |
+| b157 | 22. 10. 1882 | Georg | Griblje 40 | Johann Perdirec | Anna Jakoščič | Mathias Dehlič, Barbara Klobučar |
 | b157 | 26. 10. 1882 | Anton | Griblje 62 | Anton Kure | Barbara Križan | Markus Milek, Barbara Brodarič |
 | b158 | 20. 11. 1882 | Maria | Griblje 58 | Johann Požek | Anna, roj. Dragoš | Mathias Straus, Anna Pezdirec |
-| b158 | 21. 11. 1882 | Barbara | Griblje 16 | Mathias Filak | Anna, roj. Nemanič [~] | Ivan Jakoščič, Maria Jakoščič |
+| b158 | 21. 11. 1882 | Barbara | Griblje 16 | Mathias Filak | Anna, roj. Nemanič | Ivan Jakoščič, Maria Jakoščič |
 | b159 | 24. 11. 1882 | Nikolaus | Griblje 13 | Mathias Jakoščič | Maria, roj. Pezdirec | Anton Kure, Maria Krasovec |
-| b159 | 27. 11. 1882 | Nikolaus | Griblje 74 | Mathias Rambič | Ana Perdirec | Michael Perdirec, Barbara Brodarič |
-| b159 | 30. 11. 1882 | Josef | Griblje 11 | Mathias Strucelj [~] | Agnes, roj. Klobučar | Markus Straus, Maria Klobučar |
+| b159 | 27. 11. 1882 | Nikolaus | Griblje 74 | Mathias Kambič | Ana Perdirec | Michael Perdirec, Barbara Brodarič |
+| b159 | 30. 11. 1882 | Josef | Griblje 11 | Mathias Strucelj | Agnes, roj. Klobučar | Markus Straus, Maria Klobučar |
 | b159 | 1. 12. 1882 | Johann | Griblje 43 | Johann Lasič | Maria Brula | Peter Klobučar, Katharina Straus |
 | b159 | 16. 12. 1882 | Barbara | Griblje 35 | Mathias Križan | Anna, roj. Požek | Georg Željko, Maria Urh |
 | b160 | 16. 12. 1882 | Catharina | Griblje 47 | Peter Klobučar | Catharina Brula | Johann Vlašič, Catharina Straus |
-| b160 | 23. 12. 1882 | Maria | Griblje 13 | Mathias Jakoščič | Maria, roj. Pezdirec | Mathias Pehlić, Dorothea Križan |
+| b160 | 23. 12. 1882 | Maria | Griblje 13 | Mathias Jakoščič | Maria, roj. Pezdirec | Mathias Dehlič, Dorothea Križan |
 
 **Opažanja dela 39 (04104):** 11 vpisov; v tej knjigi skupaj 227, v vseh knjigah 1004.
 
@@ -1827,8 +1827,8 @@ Opomba: na b161 se leto 1882 zaključi (št. 104–106, »Incipit Annus Domini 1
 |---|---|---|---|---|---|---|
 | b161 | 31. 12. 1882 | Mathias (dvojček) | Griblje 68 | Ivan Urh | Maria Požek | Michael Lozar, Maria Jakoščič |
 | b161 | 31. 12. 1882 | Barbara (dvojčica) | Griblje 68 | Ivan Urh | Maria Požek | Michael Lozar, Maria Jakoščič |
-| b161 | 22./23. 1. 1883 | Katharina | Griblje 28 | Georg Požek | Margaretha, roj. Pilkovič [~] | Anton Kure, Margaretha Kuhar |
-| b162 | 26. 1. 1883 | Barbara | Griblje 20 | Peter Perdirec | Katharina Pehlić | Mathias Milek, Barbara Brodarič |
+| b161 | 22./23. 1. 1883 | Katharina | Griblje 28 | Georg Požek | Margaretha, roj. Pilkovič | Anton Kure, Margaretha Kuhar |
+| b162 | 26. 1. 1883 | Barbara | Griblje 20 | Peter Perdirec | Katharina Dehlič | Mathias Milek, Barbara Brodarič |
 | b163 | 26. 2. 1883 | Josef | Griblje 7 | Andreas Totter | Margaretha Strucelj | Georg Šimec, Maria Strucelj |
 | b163 | 2. 3. 1883 | Anna | Griblje 59 | Nikolaus Šimec | Katharina, roj. Jakoščič | Peter Klobučar, Barbara Brodarič |
 | b164 | 17. 3. 1883 | Margaritha | Griblje 8 | Johann Jakoščič | Maria Urh | Marko Klobučar, Anna Dragoš |

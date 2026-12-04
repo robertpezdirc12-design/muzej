@@ -1926,3 +1926,8 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 
 - Preverjene slike 1881–1882 (dela 36–38); na b147 ni gribljskih vpisov (zaključek leta 1881); popravki v p268 in izpeljanih datotekah.
 - Popravki: b148 botra Ana-e (h. 45) potrjena Anna Milek in oče Maria-e (h. 15) potrjen Johann Krasovec; b149 botra Johanna (h. 27) Maria Šimec (ne Pinc); b153 mati Maria-e (h. 31) Maria, roj. Brinc (ne Borine).
+
+## Nadaljevanje 336: Preverba negotovih branj 04104, slike b155–b162 (P720–P721)
+
+- Preverjene slike 1882–1883 (dela 38–40); popravki v p268 in izpeljanih datotekah.
+- Popravki: b157 boter Georg-a (h. 40) Mathias Dehlič (ne Pehlić); b158 mati Barbara-e (h. 16) potrjena Anna, roj. Nemanič; b159 oče Nikolaus-a (h. 74) Mathias Kambič (ne Rambič) in oče Jozefa (h. 11) potrjen Mathias Strucelj; b160 boter Maria-e (h. 13) Mathias Dehlič (ne Pehlić); b161 mati Katharina-e (h. 28) potrjena Margaretha, roj. Pilkovič; b162 mati Barbara-e (h. 20) Katharina Dehlič (ne Pehlić).
