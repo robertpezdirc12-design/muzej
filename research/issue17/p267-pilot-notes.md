@@ -2979,3 +2979,9 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 - V `p271` dodan del 42 knjige 01735: slike b125–b127 (januar – september 1853), 24 gribljskih vpisov; skupaj zdaj 855 vpisov.
 - V viru »Pedvirz« [~]: Mathias (h. 14) in Eva (h. 34), 1853; negribljska Eva Pedvirz (9. 8. 1853) le v opombi.
 - Naslednji korak: 01735 b128 naprej.
+
+### §510 (P956): Mrliški prepis 01735 b128–b130
+
+- V `p271` dodan del 43 knjige 01735: slike b128–b130 (september 1853 – januar 1854), 14 gribljskih vpisov; skupaj zdaj 869 vpisov.
+- V viru »Pedvirz« [~]: Eva (dec. 1853, h. 28).
+- Naslednji korak: 01735 b131 naprej.

@@ -1369,3 +1369,24 @@ V tem delu knjige so vzroki smrti deloma vpisani nemško (v kurzivi); prepisani 
 | b127 | 1. 9. 1853 [~] | Markus [priimek ~] | 45 | m | 1½ | Nervenfieber [~] |
 
 **Opažanja dela 42 (01735):** 24 gribljskih vpisov; branja pretežno `[~]` (QA z izrezi). V viru »Pedvirz« [~]: Mathias (jan. 1853, h. 14) in Eva (apr. 1853, h. 34). Vpis Eva Pedvirz (9. 8. 1853, h. 4, 61) s krajem, ki ni zanesljivo »Griblje«, ni štet med gribljske — le tu, brez sklepa.
+
+## Knjiga 01735, del 43: slike b128–b130 (september 1853 – januar 1854)
+
+| Slika | Datum | Pokojni/-a | Hiša | Spol | Starost | Vzrok / opomba |
+|---|---|---|---|---|---|---|
+| b128 | 12. 9. 1853 [~] | Katharina [priimek ~] | 10 | ž | 39 | Gallenfieber [~] |
+| b128 | 19. 9. 1853 [~] | Georg [priimek ~] | 64 | m | 2 | Zehrfieber [~] |
+| b128 | 20. 9. 1853 [~] | Mathias [priimek ~] | 36 | m | 55 | Wassersucht [~] |
+| b128 | 20. 9. 1853 [~] | Anton [priimek ~] | 17 | m | 38 | Gallenfieber [~] |
+| b128 | 1. 10. 1853 [~] | Ursula [priimek ~] | 19 | ž | 40 | Altersschwäche [~] |
+| b128 | 12. 10. 1853 [~] | Anton [priimek ~] | 34 | m | 43 | Gallenfieber [~] |
+| b129 | 19. 10. 1853 [~] | Katharina [priimek ~] | 18 | ž | 1 | Nervenfieber [~] |
+| b129 | 21. 10. 1853 [~] | Martin [priimek ~] | 70 | m | 52 | Wassersucht [~] |
+| b129 | 26. 10. 1853 [~] | Maria [priimek ~] | 4 | ž | 17 | [~] |
+| b129 | 17. 11. 1853 [~] | Anton [priimek ~] | 21 | m | 10 | Typhus [~] |
+| b129 | 1. 12. 1853 [~] | Eva [priimek ~] | 24 | ž | 25 | [~] |
+| b129 | 2. 12. 1853 [~] | Anton [priimek ~] | 49 | m | 3 | Fraisen [~] |
+| b130 | 12. 12. 1853 [~] | Markus [priimek ~] | 24 | m | 22 | Auszehrung [~] |
+| b130 | 16. 12. 1853 [~] | Eva Pedvirz [~] | 28 | ž | 48 | [~]; v viru »Eva Pedvirz« [~] |
+
+**Opažanja dela 43 (01735):** 14 gribljskih vpisov; branja pretežno `[~]` (QA z izrezi). V viru »Pedvirz« [~] (Eva, dec. 1853, h. 28) — dobesedno, brez sklepa.
