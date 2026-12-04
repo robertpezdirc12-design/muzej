@@ -207,3 +207,43 @@ Opomba: na b116 (desna stran, januar–februar) ni gribljskih vpisov; na b117 je
 | b121 | 24. 9. 1808 | Catharina Jakofschich | 5 | ž | 70 | Joan. Kure, parochus loci |
 
 **Opažanja dela 8 (01734):** 23 gribljskih vpisov; izstopa Maria Krisan (31. 7. 1808, h. 21) z vpisano starostjo 100 let. Pri dojenčkih pisar starost pogosto navaja v dnevih (»2 die«, »5 dies«). Samo prepis, brez sklepov.
+
+## Knjiga 01734, del 9: slike b122–b124 (januar 1809 – maj 1811)
+
+| Slika | Datum | Pokojni/-a | Hiša | Spol | Starost | Vzrok / opomba |
+|---|---|---|---|---|---|---|
+| b122 | 21. 1. 1809 | Mathia et Catharina Brinz | 26 | m/ž | 8 dni | v eni vrstici vpisana oba (v viru »8 dies«) |
+| b122 | 1. 4. 1809 | Maria Pahor [~] | 32 | ž | 51 | Joan Kure, parochus |
+| b122 | 21. 4. 1809 | Maria Galatia [~] | 12 | ž | 35 |  |
+| b122 | 5. 4. 1809 | Joan Lukinitsch [~] | 4 | m | 5 | v viru datum pred vpisom 10. 4. (Krasinec) |
+| b122 | 6. 5. 1809 | Dorothea Pezdirc | 34 | ž | 80 | v viru »Dorothea Pezdirc« |
+| b122 | 22. 5. 1809 | Catharina Krischann | 28 | ž | 48 |  |
+| b122 | 7. 6. 1809 | Catharina Luxenitsch | 4 | ž | 14 dni | v viru »14 dies« |
+| b122 | 23. 7. 1809 | Michael Boscheg | 16 | m | 80 | Vincenz Brajer, coop. |
+| b122 | 13. 8. 1809 | Marco Desdiz [~] | 37 | m | [~] |  |
+| b122 | 20. 8. 1809 | Mathe Schimetz | 14 | m | 1 |  |
+| b122 | 18. 9. 1809 | Mathia Krischan | 62 | m | 2 dni [~] |  |
+| b122 | 21. 9. 1809 | Jorra Schimetz | 35 | ž | 2 |  |
+| b122 | 7. 11. 1809 | Margaretha Schlager | 32 | ž | 60 |  |
+| b122 | 17. 11. 1809 | Maria Brinz | 26 | ž | 80 |  |
+| b123 | 3. 3. 1810 | Dorothea Schimez | 51 | ž | 45 |  |
+| b123 | 17. 3. 1810 | Catharina Chitleg [~] | 18 | ž | 2 mes. | v viru »2 menses« |
+| b123 | 10. 4. 1810 | Marco Urch |  | m | 2 mes. | v viru »2 menses«; hišna št. ni vpisana |
+| b123 | 13. 5. 1810 | Maria Malleschitsch | 57 | ž | 21 | Vincenz Brajer, coop. |
+| b123 | 22. 6. 1810 | Anna Malleschitsch | 57 | ž | 1½ |  |
+| b123 | 20. 8. 1810 | Anna Fesdiz | 11 | ž | 4 | v viru »Anna Fesdiz«; Vincenz Brajer, coop. |
+| b124 | 23. 10. 1810 | Nicol Fillak | 32 | m | 45 | Michael Mallitsch, coop. |
+| b124 | 25. 10. 1810 | Dorothea Jachlitsch [~] | 43 | ž | 35 | Joan Kure, parochus |
+| b124 | 8. 2. 1811 | Nicolaus Filak | 4 | m | 2½ |  |
+| b124 | 1. 3. 1811 | Marcus Filak | 44 | m | 7 |  |
+| b124 | 4. 3. 1811 | Mare Filak | 44 | ž | ½ |  |
+| b124 | 12. 3. 1811 | Marko Filak | 11 | m | 28 |  |
+| b124 | 20. 3. 1811 | Ivan Pezdirc | 37 | m | 2½ | v viru »Ivan Pezdirc« |
+| b124 | 25. 3. 1811 | Mare Krall | 10 | ž | 1 |  |
+| b124 | 23. 4. 1811 | Ivan Strausch [~] | 48 | m | 1½ | Joan Kure, parochus |
+| b124 | 24. 4. 1811 | Ivan Schimez | 35 | m | 1 |  |
+| b124 | 29. 4. 1811 | Mathe Jakouschitsch | 6 | m | 1½ |  |
+| b124 | 3. 5. 1811 | Mathe Brinz | 26 | m | 6 [~] | enota starosti v viru nečitljiva |
+| b124 | 10. 5. 1811 | Mihal Jakouschitsch | 6 | m | 1 |  |
+
+**Opažanja dela 9 (01734):** 33 gribljskih vpisov (vrstica 21. 1. 1809 vsebuje dve imeni — Mathia in Catharina Brinz). V tem delu se pojavljajo oblike priimkov Pezdirc (1809), Pezdirc (1810, zapisano »Fesdiz«) in Pezdirc (1811) — prepis dobesedno, brez sklepov o istovetnosti.

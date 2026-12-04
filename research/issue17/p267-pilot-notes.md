@@ -2603,3 +2603,10 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 - V `p271` dodan del 8: slike b119–b121 (marec 1807 – september 1808), 23 gribljskih vpisov; skupaj zdaj 142 vpisov.
 - Izstopa starost 100 let (Maria Krisan, 31. 7. 1808, Griblje 21).
 - Naslednji korak: b122 naprej.
+
+### §447 (P893): Mrliški prepis 01734 b122–b124
+
+- V `p271` dodan del 9: slike b122–b124 (januar 1809 – maj 1811), 33 gribljskih vpisov; skupaj zdaj 175 vpisov.
+- Oblike: Dorothea Pezdirc (6. 5. 1809, h. 34, 80), Anna Fesdiz (20. 8. 1810, h. 11, 4), Ivan Pezdirc (20. 3. 1811, h. 37, 2½).
+- Posebnost: 21. 1. 1809 v eni vrstici vpisana Mathia in Catharina Brinz (8 dni).
+- Naslednji korak: b125 naprej.
