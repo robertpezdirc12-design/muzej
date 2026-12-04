@@ -2022,3 +2022,10 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 ## Nadaljevanje 353: Ponovna preverba 01731 b010 (P753)
 
 - b010 (1849): starša Katharina-e (h. 11) **Mathias Ludwig × Katharina Pošek** (zadnja vrstica strani; sidri: Johann Krischan × Anna Filak, Johann Jakoščič × Anna Dragoš). Pri b011 materini priimki (Barbara h. 3, Margaretha h. 28) tudi pri 4× nista enolična — brez spremembe.
+
+## Nadaljevanje 354: Ponovna preverba 01731 b012–b016 (P754–P755)
+
+- b012: mati Georga (h. 68) **Maria Tomašič**; Maria (h. 60) je nezakonska — oče v viru ni vpisan, mati **Maria Šulbe**.
+- b014: Michael (h. 24) je nezakonski (oče ni vpisan); mati Mathias-a (h. 23) **Katharina Leisig**, mati Barbara (h. 2) **Katharina Šugelj** (vir »Schugel«). Očeta obeh Martinov ostajata [~].
+- b015: oče Anna-e (h. 23) **Michael Jurajščič**; Agnes (h. 69) in mati Maria-e (h. 36) tudi pri 4× neenolični.
+- b016: mati Katharina-e (h. 8, 1. 1. 1850) **Katharina Jurajščič**; starša Katharina-e (h. 32) neenolična.

@@ -8,10 +8,10 @@ Pregled je izpeljan iz registra `p269-griblje-krsti-register.csv` (prepis p268, 
 |---|---:|---:|---:|---:|---:|---:|
 | 01729 | 516 | 101 | 12 | 20 | 83 | 8 |
 | 01730 | 352 | 81 | 30 | 42 | 72 | 4 |
-| 01731 | 425 | 205 | 74 | 93 | 168 | 2 |
+| 01731 | 425 | 202 | 71 | 88 | 168 | 2 |
 | 04104 | 293 | 6 | 2 | 0 | 4 | 0 |
 
-Kontrolni seznam (očetov ali materin priimek negotov/manjka): **242 vpisov**. Pri preverbi ima prednost očetov priimek, ker nosi družinsko pripadnost otroka v poznejših virih.
+Kontrolni seznam (očetov ali materin priimek negotov/manjka): **240 vpisov**. Pri preverbi ima prednost očetov priimek, ker nosi družinsko pripadnost otroka v poznejših virih.
 
 ## Kontrolni seznam
 
@@ -131,19 +131,17 @@ Kontrolni seznam (očetov ali materin priimek negotov/manjka): **242 vpisov**. P
 | 01731 / b009 | 18. 4. 1849 | Anna | 43 | Markus Strauß | Barbara [~] | materin priimek |
 | 01731 / b011 | 24. 5. 1849 | Barbara | 3 | Markus Mihalič | Anna [~] | materin priimek |
 | 01731 / b011 | 24. 5. 1849 | Margaretha | 28 | Mathias Tonc | Margaretha [~] | materin priimek |
-| 01731 / b012 | 11. 7. 1849 | Georg | 68 | Markus Urik | Maria [~] | materin priimek |
-| 01731 / b012 | 29. 7. 1849 | Maria | 60 | [~] | Maria [~] | očetov priimek, materin priimek |
+| 01731 / b012 | 29. 7. 1849 | Maria | 60 | — (nezakonski) | Maria Šulbe | očetov priimek |
 | 01731 / b013 | 1. 9. 1849 | Peter (nezakonski) | 6 | — (nezakonski) | Katharina Libong | očetov priimek |
 | 01731 / b013 | 4. 9. 1849 | Mathias | 15 | Georg [~] | Anna Milch | očetov priimek |
-| 01731 / b014 | 11. 9. 1849 | Michael | 24 | [~] | Anna Leljak | očetov priimek |
-| 01731 / b014 | 25. 9. 1849 | Mathias | 23 | Martin [~] | Katharina [~] | očetov priimek, materin priimek |
-| 01731 / b014 | 28. 9. 1849 | Barbara | 2 | Martin [~] | Katharina [~] | očetov priimek, materin priimek |
+| 01731 / b014 | 11. 9. 1849 | Michael | 24 | — (nezakonski) | Anna Leljak | očetov priimek |
+| 01731 / b014 | 25. 9. 1849 | Mathias | 23 | Martin [~] | Katharina Leisig | očetov priimek |
+| 01731 / b014 | 28. 9. 1849 | Barbara | 2 | Martin [~] | Katharina Šugelj | očetov priimek |
 | 01731 / b014 | 17. 10. 1849 | N. Klobučar (mrtvorojen) | 47 | [~] Klobučar | [~] | očetov priimek, materin priimek |
 | 01731 / b015 | 25. 10. 1849 | Maria | 36 | Markus Krischan | Anna [~] | materin priimek |
 | 01731 / b015 | 8. 11. 1849 | Agnes | 69 | [~] | Maria [~] | očetov priimek, materin priimek |
-| 01731 / b015 | 17. 11. 1849 | Anna | 23 | Michael [~] | Maria [~] | očetov priimek, materin priimek |
+| 01731 / b015 | 17. 11. 1849 | Anna | 23 | Michael Jurajščič | Maria [~] | materin priimek |
 | 01731 / b016 | 21. 12. 1849 | Katharina | 32 | Mathias [~] | Maria [~] | očetov priimek, materin priimek |
-| 01731 / b016 | 1. 1. 1850 | Katharina | 8 | Michael Jakoščič | Katharina [~] | materin priimek |
 | 01731 / b017 | 20. 1. 1850 | Maria | 24 | Mathias [~] | Katharina [~] | očetov priimek, materin priimek |
 | 01731 / b017 | 6. 2. 1850 | Georg | 10 | Georg Jakoščič | Katharina [~] | materin priimek |
 | 01731 / b018 | 10. 3. 1850 | Joseph | 4 | Georg [~] | Katharina Puja | očetov priimek |

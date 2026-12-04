@@ -604,16 +604,16 @@ Slika b001 je platnica, b002 naslovni list (»Podzemelj R 1848–1870«). Nova k
 | b011 | 30. 5. 1849 | Markus in Anna (dvojčka) | Griblje 28 | Georg Pošek | Maria Šunič | Mathias Klobučar, Maria Milch |
 | b011 | 9. 6. 1849 | Nikolaus | Griblje 66 | Johann Krischan | Anna Krischan | **Johann Pedirz**, Katharina Klobučar |
 | b011 | 18. 6. 1849 | Anna | Griblje 21 | Johann Krischan | Anna Paul | Georg Jakoščič, Maria Klobučar |
-| b012 | 11. 7. 1849 | Georg | Griblje 68 | Markus Urik | Maria [~] | **Markus Pedirz**, Barbara Pošek |
+| b012 | 11. 7. 1849 | Georg | Griblje 68 | Markus Urik | Maria Tomašič | **Markus Pedirz**, Barbara Pošek |
 | b012 | 13. 7. 1849 | Anton | Griblje 49 | **Johann Pedirz** | Maria Jakoščič | Johann Klobučar, Maria Šulbe |
-| b012 | 29. 7. 1849 | Maria | Griblje 60 | [~] | Maria [~] | Joseph **Pedirz**, Eva Jakoščič |
+| b012 | 29. 7. 1849 | Maria | Griblje 60 | — (nezakonski) | Maria Šulbe | Joseph **Pedirz**, Eva Jakoščič |
 | b013 | 29. 8. 1849 | Barbara | Griblje 65 | Nikolaus Milch | Margaretha Prodarič | Jakob [~], Eva **Pedirz** |
 | b013 | 1. 9. 1849 | Peter (nezakonski) | Griblje 6 [~] | — (nezakonski) | Katharina Libong | Georg [~], Anna [~] |
 | b013 | 3. 9. 1849 | Michael | Griblje 48 | Johann Klobučar | **Maria Pedirz** | Mathias [~], Maria Pedirz |
 | b013 | 4. 9. 1849 | Mathias | Griblje 15 | Georg [~] | Anna Milch | Joseph [~], Katharina Jakoščič |
-| b014 | 11. 9. 1849 | Michael | Griblje 24 [~] | [~] | Anna Leljak | Mathias [~], Maria [~] |
-| b014 | 25. 9. 1849 | Mathias | Griblje 23 | Martin [~] | Katharina [~] | Jakob Klobučar, Eva [~] |
-| b014 | 28. 9. 1849 | Barbara | Griblje 2 | Martin [~] | Katharina [~] | Markus [~], Katharina [~] |
+| b014 | 11. 9. 1849 | Michael | Griblje 24 [~] | — (nezakonski) | Anna Leljak | Mathias [~], Maria [~] |
+| b014 | 25. 9. 1849 | Mathias | Griblje 23 | Martin [~] | Katharina Leisig | Jakob Klobučar, Eva [~] |
+| b014 | 28. 9. 1849 | Barbara | Griblje 2 | Martin [~] | Katharina Šugelj | Markus [~], Katharina [~] |
 | b014 | 17. 10. 1849 | N. Klobučar (mrtvorojen) | Griblje 47 | [~] Klobučar | [~] | — (mrtvorojen) |
 
 **Opažanja dela 3 (01731):** 16 vpisov; v tej knjigi skupaj 61, v obeh knjigah 413.
@@ -624,11 +624,11 @@ Slika b001 je platnica, b002 naslovni list (»Podzemelj R 1848–1870«). Nova k
 |---|---|---|---|---|---|---|
 | b015 | 25. 10. 1849 | Maria | Griblje 36 | Markus Krischan | Anna [~] | Mathias Klobučar, **Maria Pedirz** |
 | b015 | 8. 11. 1849 | Agnes | Griblje 69 | [~] | Maria [~] | Georg [~], Gertrud [~] |
-| b015 | 17. 11. 1849 | Anna | Griblje 23 | Michael [~] | Maria [~] | Mathias Milch, **Anna Pedirz** |
+| b015 | 17. 11. 1849 | Anna | Griblje 23 | Michael Jurajščič | Maria [~] | Mathias Milch, **Anna Pedirz** |
 | b016 | 20. 11. 1849 | Maria | Griblje 39 | Anton Šimic | Anna Milch | Anton Klobučar, Maria Strauß |
 | b016 | 16. 12. 1849 | Georg | Griblje 11 | Mathias Šimic | **Katharina Pedirz** | **Johann Pedirz**, Katharina Dragoš |
 | b016 | 21. 12. 1849 | Katharina | Griblje 32 | Mathias [~] | Maria [~] | Mathias [~], Eva [~] |
-| b016 | 1. 1. 1850 | Katharina | Griblje 8 | Michael Jakoščič | Katharina [~] | Johann Jakoščič, Anna Dragoš |
+| b016 | 1. 1. 1850 | Katharina | Griblje 8 | Michael Jakoščič | Katharina Jurajščič | Johann Jakoščič, Anna Dragoš |
 | b017 | 14. 1. 1850 | Johann | Griblje 21 | Johann Pošek | Barbara Dragoš | Markus [~], Margaretha Milch |
 | b017 | 20. 1. 1850 | Maria | Griblje 24 | Mathias [~] | Katharina [~] | Georg [~], Katharina Milch |
 | b017 | 6. 2. 1850 | Georg | Griblje 10 | Georg Jakoščič | Katharina [~] | Georg [~], Katharina [~] |
