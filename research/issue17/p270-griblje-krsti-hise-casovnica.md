@@ -1312,7 +1312,7 @@ Skupaj 1586 vpisov; 81 različnih hišnih številk (1–88, ne vse so zasedene);
 | 22. 5. 1833 | Anna | Mathias Strucelj | Bara Petek | 01730 / b026 |
 | 21. 12. 1835 | Maria | **Georg Pesdirz** | Katharina Starošinič | 01730 / b040 |
 | 24. 2. 1838 | Mathias | Mathias Strucelj | Barbara Peteh | 01730 / b057 |
-| 19. 9. 1858 | Anna | [~] | Anna [~] | 01731 / b078 |
+| 19. 9. 1858 | Anna | Mathias Strucel | Anna Krizan | 01731 / b078 |
 | 25. 2. 1861 | Maria | [~] Krucel | Agnes Klobučar | 01731 / b097 |
 | 12. 7. 1862 | Anna | Mathias Strucel | Agnes Klobučar | 01731 / b108 |
 | 3. 1. 1864 | Agnes | Mathias Krucel | Agnes Klobučar | 01731 / b118 |

@@ -896,7 +896,7 @@ Slika b001 je platnica, b002 naslovni list (»Podzemelj R 1848–1870«). Nova k
 | b076 | 14. 8. 1858 | Catharina | Griblje 50 | **Markus Perdirec** | Margaretha Klepec | **Georg Perdirec**, Ana Husič |
 | b076 | 18. 8. 1858 | Michael | Griblje 21 | Johann Pošek | Barbara Dragos | Michael Husič, Katharina Malešič |
 | b077 | 23. 8. 1858 | Joannes | Griblje 26 | Johann Brinc | Maria Simić | Mathias Stubler, **Anna Padirec** |
-| b078 | 19. 9. 1858 | Anna | Griblje 44 | [~] | Anna [~] | Anton Klobučar, Agnes Klobučar |
+| b078 | 19. 9. 1858 | Anna | Griblje 44 | Mathias Strucel | Anna Krizan | Anton Klobučar, Agnes Klobučar |
 
 **Opažanja dela 19 (01731):** 7 vpisov; v tej knjigi skupaj 231, v obeh knjigah 583. Oblika priimka zdaj večkrat »Perdirec«: oče Georg (h. 42) in Markus (h. 50), botri Markus/Anna/Georg Perdirec.
 

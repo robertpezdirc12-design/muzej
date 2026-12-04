@@ -2112,3 +2112,7 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 - b071: botra Anna-e (h. 31) **Katharina Zilko** (boter Johann Štraus; okrajšava »Kath.« je bila v prvem branju napačno prebrana kot ime Urša).
 - b073: boter Mathias-a (h. 36) **Anton Urik** (boter Stefan Klobučar); botra Catharina-e (h. 25) **Katharina Milik** (boter Markus Padirec — enako popravljena okrajšava).
 - b074: oče Maria-e (h. 6) **Georg Zilko** (mati Katharina Krizman); oče Anna-e (h. 12) **Mathias Milik**, boter **Nikola Jaklič** (botrina priimek še [~]).
+
+## Nadaljevanje 368: Ponovna preverba 01731 b078 (P782–P783)
+
+- b078: starša Anna-e (h. 44) **Mathias Strucel × Anna Krizan** (sidro: botra Anton in Agnes Klobučar, v viru »1/3 Griblje«).
