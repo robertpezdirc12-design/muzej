@@ -2591,3 +2591,9 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 - V `p271` dodan del 6: slike b113–b115 (januar 1804 – januar 1806), 13 gribljskih vpisov; skupaj zdaj 102 vpisa — presežena stotica.
 - Catharina Pezdirc (22. 6. 1804, Griblje 7, 14 dni; starost v viru »14/365«).
 - Naslednji korak: b116 naprej.
+
+### §445 (P891): Mrliški prepis 01734 b116–b118
+
+- V `p271` dodan del 7: slike b116–b118 (1806), 17 gribljskih vpisov; skupaj zdaj 119 vpisov.
+- Posebnosti vira: prečrtana prazna vrstica b117 (4. 3. 1806), obratni vrstni red datumov na b118, sorodstvene oznake »f.l.« pri otrocih.
+- Naslednji korak: b119 naprej.

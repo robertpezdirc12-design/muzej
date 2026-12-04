@@ -151,3 +151,29 @@ Opomba: v tem delu knjige zadnji stolpec ne navaja vzroka smrti, temveč duhovni
 | b115 | 2. 1. 1806 | Georgius Jakovich [~] | 8 | m | 8 |  |
 
 **Opažanja dela 6 (01734):** 13 gribljskih vpisov; med njimi Catharina Pezdirc (22. 6. 1804, h. 7), stara 14 dni — starost je v viru zapisana kot ulomek leta (»14/365«), kar sem izrecno zabeležil. Samo prepis, brez sklepov.
+
+## Knjiga 01734, del 7: slike b116–b118 (marec 1806 – december 1806)
+
+Opomba: na b116 (desna stran, januar–februar) ni gribljskih vpisov; na b117 je vrstica za 4. 3. 1806 (Griblje) v viru le prečrtana/črtasta in brez imena, zato ni šteta kot vpis. Na b118 si datuma 21. 9. in 6. 9. v viru sledita v obratnem vrstnem redu.
+
+| Slika | Datum | Pokojni/-a | Hiša | Spol | Starost | Vzrok / opomba |
+|---|---|---|---|---|---|---|
+| b117 | 3. 3. 1806 | Mathias Poseg [~] | 14 | m | 2 | Fran. Bogovich, coop. loci |
+| b117 | 2. 4. 1806 | Margaritha Brinz [~] | 25 | ž | 1½ | »Michaelis Brinz f.« [~] |
+| b117 | 10. 5. 1806 | Georgius Lukinich [~] | 4 | m | 1 mes. | v viru starost »1/12« |
+| b118 | 21. 5. 1806 | Georgius Klobuchar [~] | 45 | m | ¼ | »Georgi … f.l.« |
+| b118 | 27. 5. 1806 | Gregorius Pozderoz [~] | 38 | m | 94 |  |
+| b118 | 28. 5. 1806 | Petrus Jakovich [~] | 8 | m | 3 | »Petri f.« [~] |
+| b118 | 2. 7. 1806 | Joannes Pozderz [~] | 24 | m | 2 | »Joannis Pozderz filius« [~] |
+| b118 | 19. 7. 1806 | Catharina Kral | 10 | ž | 30 | Fran. Bogovich, coop. loci |
+| b118 | 21. 7. 1806 | Anna Kral | 10 | ž | 2 | »Joannis Kral f.l.« |
+| b118 | 4. 8. 1806 | Petrus Kral | 33 | m | 60 |  |
+| b118 | 14. 8. 1806 | Joannes [~] | 12 | m | 2 | »Nicolai … f.« [~] |
+| b118 | 21. 9. 1806 | Mathias Krall | 19 | m | 5 |  |
+| b118 | 6. 9. 1806 | Anna Krall | 10 | ž | 30 | vrstni red datumov kot v viru |
+| b118 | 24. 12. 1806 | Catharina Poseg | 11 | ž | 35 |  |
+| b116 | 21. 7. 1806 | Dorothea Vurich | 6 | ž | 1½ | Mathias Staricha, parochus |
+| b116 | 27. 8. 1806 | Joanes Krall | 10 | m | 1 |  |
+| b116 | 26. 9. 1806 | Anna Schimetz | 24 | ž | 1½ |  |
+
+**Opažanja dela 7 (01734):** 17 gribljskih vpisov. V tem obdobju pisar pogosto dodaja sorodstveno oznako (»f.l.« = filius/filia legitimus/a, npr. »Joannis Pozderz filius«), kar je prepisano v opombah. Vrstice so v tabeli razvrščene po slikah (b116 je kronološko vmes med b117 in b118), datumi pa sledijo viru.
