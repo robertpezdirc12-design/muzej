@@ -1358,8 +1358,8 @@ Slika b001 je platnica, b002 naslovni list (»Podzemelj R 1848–1870«). Nova k
 | b026 | 5. 1. 1873 | Johann | Griblje 67 | Mathias Jakoščič | Maria Pezdirec | Jure Pezdirec, Katharina Novak |
 | b026 | 15. 1. 1873 | Anna | Griblje 15 | Nicolaus Muc | Margareta Jaklić | Georg Kralj, Maria Peček |
 | b026 | 18. 1. 1873 | Mathias | Griblje 5 | Johann Štrucelj | Maria Starašinić | Mathias Štrucelj, Maria Totter |
-| b027 | 7. 2. 1873 | Mathias | Griblje 7 | Andreas Totter | Margareta Štrucelj | Johann Štrucelj, Anna [~] |
-| b028 | 10. 3. 1873 | Anna | Griblje 16 | Mathias Filak [~] | Anna Nemanič | Georg Filak [~], Dora Križan |
+| b027 | 7. 2. 1873 | Mathias | Griblje 7 | Andreas Totter | Margareta Štrucelj | Johann Štrucelj, Anna Šimić |
+| b028 | 10. 3. 1873 | Anna | Griblje 16 | Mathias Filak | Anna Nemanič | Georg Želko, Dora Križan |
 | b028 | 2. 4. 1873 | Mathias | Griblje 34 | Johann Filak | Anna Pehlič | Georg Križan, Katharina Želko |
 | b028 | 3./4. 4. 1873 | Maria | Griblje 37 | Michael Husić | Katharina Kambič | Mathias Urh, Maria Pehlič |
 

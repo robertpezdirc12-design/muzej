@@ -481,7 +481,7 @@ Skupaj 1586 vpisov; 81 različnih hišnih številk (1–88, ne vse so zasedene);
 | 24. 1. 1848 | Maria | Mathias Klobučar | Maria [~] | 01731 / b003 |
 | 23. 4. 1850 | Georg | Mathias Klobučar | Margaretha [~] | 01731 / b019 |
 | 9. 6. 1853 | Anna | Mathias Filak | Anna Gregorič | 01731 / b040 |
-| 10. 3. 1873 | Anna | Mathias Filak [~] | Anna Nemanič | 04104 / b028 |
+| 10. 3. 1873 | Anna | Mathias Filak | Anna Nemanič | 04104 / b028 |
 | 19./20. 5. 1876 | Joannes | Mathias Filak | Anna Nemanić | 04104 / b069 |
 | 27. 2. 1879 | Maria | Mathias Filak | Anna Nemanić | 04104 / b108 |
 | 21. 11. 1882 | Barbara | Mathias Filak | Anna, roj. Nemanič [~] | 04104 / b158 |

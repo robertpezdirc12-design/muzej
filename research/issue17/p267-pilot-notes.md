@@ -1847,3 +1847,8 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 
 - Preverjene slike 1872–1873 (dela 4–6); popravki v p268 in izpeljanih datotekah. Slika b022 brez gribljskega vpisa; na b024 ponovljeni in prečrtani vpis (Šimić, h. 39) štet enkrat.
 - Popravki: b020 oče/botra Mathias-a (h. 33) Mathias Dehlič (ne Pehlič) in Maria Stubler; oče Maria-e (h. 64) potrjen Mathias Verbiščar; b023 starša Barbara-e (h. 69) Johann Brinc in Katharina Adlešič; b025 starša Maria-e (h. 66) Johann Križan in Katharina Milik (prvotni prepis je v stolpcu matere zmotno imel »Mathias Milik«).
+
+## Nadaljevanje 320: Preverba negotovih branj 04104, slike b027–b034 (P688–P689)
+
+- Preverjene slike 1873 (dela 6–7 in začetek dela 8); popravki v p268 in izpeljanih datotekah.
+- Popravki: b027 botra Mathias-a (h. 7) Anna Šimić; b028 oče/boter Ana-e (h. 16) potrjen Mathias Filak, boter Georg Želko (ne Filak).
