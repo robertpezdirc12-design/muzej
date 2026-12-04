@@ -2004,3 +2004,11 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 - b206 (1828): mati Mathe-ja (h. 8) **Dora Hajde**, botra **Anna Hajde**.
 - b207 (1828): oče Maria-e (h. 51) **Joannes Fischer** (vir »Fischer«).
 - Brez spremembe po tesnih izrezih: b195 mati Carla (h. 51, »Cath./Maria …«), b198 mati Anna-e (h. 60, Ursula brez berljivega priimka) — ostajata [~]. S tem so pregledana vsa preostala mesta 01729 z oznako [~], ki so bila dostopna ponovni preverbi.
+
+## Nadaljevanje 351: Ponovna preverba 01731 b003–b005 na 3× izrezih stolpcev staršev (P749–P750)
+
+- Poravnava po zaporednih številkah vrstic leve strani in stolpcev staršev desne strani (sidra: Peter Klobučar, Joseph Šimic, Mathias Pedirz na b003; Johann Pošek, Mathias Klobučar, Johann Pedirz × Anna Pošek na b005).
+- b003 (1848): oče Katharina-e (h. 18) **Georg Šulbe** (vir »Schulbe«); mati Maria-e (h. 16) **Maria Šulbe**; oče Katharina-e (h. 24) **Jakob Anders**; starša Mathias-a (h. 34) **Markus Mihelič × Katharina Mihelič** (vir »Mieheliz«).
+- b004: oče Katharina-e (h. 2) **Mathias Novak**.
+- b005: oče Mathias-a (h. 26) **Johann Lirič** (vir »Lirinz«).
+- Pri b006 poravnava vrstic zaradi mrtvorojenih vpisov brez staršev ni enolična, zato tam brez sprememb (ugibanj ne vnašamo).
