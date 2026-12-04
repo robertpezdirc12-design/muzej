@@ -762,16 +762,16 @@ Slika b001 je platnica, b002 naslovni list (»Podzemelj R 1848–1870«). Nova k
 
 | Slika | Datum | Otrok | Hiša | Oče | Mati | Botra / boter |
 |---|---|---|---|---|---|---|
-| b043 | 4. 11. 1853 | Mathias | Griblje 35 | Nikolaus [~] | Katharina Filak | Nikolaus [~], Barbara [~] |
-| b043 | 25. 11. 1853 | Barbara | Griblje 9 | Anton Jakoščič | Maria [~] | Johann Dragoš, Katharina [~] |
-| b043 | 21. 12. 1853 | Anna | Griblje 43 | Mathias [~] | Anna [~] | [~], Margaretha [~] |
+| b043 | 4. 11. 1853 | Mathias | Griblje 35 | Nikolaus Krischan | Katharina Filak | Nikolaus [~], Barbara [~] |
+| b043 | 25. 11. 1853 | Barbara | Griblje 9 | Anton Jakoščič | Maria Krischan | Johann Dragoš, Katharina Šimic |
+| b043 | 21. 12. 1853 | Anna | Griblje 43 | Mathias Strauß | Anna [~] | [~], Margaretha [~] |
 | b044 | 23. 1. 1854 | Margaretha | Griblje 11 | Anton [~] | Maria [~] | Michael [~], Eva [~] |
-| b045 | 19. 2. 1854 | Maria | Griblje 48 | Markus [~] | Barbara [~] | Michael [~], **Katharina Pedirz** |
-| b045 | 24. 2. 1854 | Maria | Griblje 19 | Johann [~] | Katharina [~] | Anton [~], Maria Milch |
-| b045 | 3. 3. 1854 | Markus | Griblje 28 | Georg [~] | Maria [~] | Nikolaus Milch, Maria Milch |
-| b046 | 30. 3. 1854 | Joseph | Griblje 37 | Joseph [~] | Anna [~] | Mathias [~], Anna [~] |
+| b045 | 19. 2. 1854 | Maria | Griblje 48 | Markus Strauß | Barbara [~] | Michael [~], **Katharina Pedirz** |
+| b045 | 24. 2. 1854 | Maria | Griblje 19 | Johann [~] | Katharina Šimic | Anton Krischan, Maria Milch |
+| b045 | 3. 3. 1854 | Markus | Griblje 28 | Georg Pošek | Maria Strucelj | Nikolaus Milch, Maria Milch |
+| b046 | 30. 3. 1854 | Joseph | Griblje 37 | Joseph [~] | Anna Strucelj | Mathias Plat, Anna [~] |
 | b046 | 12. 4. 1854 | Anna | Griblje 1 | [~] | Maria Klobučar [~] | Joseph [~], Anna [~] |
-| b046 | 18. 4. 1854 | Maria | Griblje 29 | Mathias Milch | Maria [~] | Johann [~], Maria [~] |
+| b046 | 18. 4. 1854 | Maria | Griblje 29 | Mathias Milch | Maria [~] | Johann Pošek, Maria Leisig |
 
 **Opažanja dela 11 (01731):** 10 vpisov; v tej knjigi skupaj 162, v obeh knjigah 514.
 
@@ -780,18 +780,18 @@ Slika b001 je platnica, b002 naslovni list (»Podzemelj R 1848–1870«). Nova k
 | Slika | Datum | Otrok | Hiša | Oče | Mati | Botra / boter |
 |---|---|---|---|---|---|---|
 | b047 | 23. 4. 1854 | Markus | Griblje 18 | Georg [~] | Maria [~] | Anton [~], Anna [~] |
-| b047 | 9. 5. 1854 | Jakob | Griblje 19 | Mathias [~] | Maria Novak | Mathias Plat, Anna [~] |
+| b047 | 9. 5. 1854 | Jakob | Griblje 19 | Mathias Tomašič | Maria Novak | Mathias Plat, Anna Tomašič |
 | b047 | 10. 5. 1854 | Katharina | Griblje 41 | Markus [~] | Maria [~] | Johann [~], Eva [~] |
-| b047 | 23. 5. 1854 | Peter | Griblje 33 | **Johann Pedirz** | Maria [~] | **Georg Pedirz**, Maria Klobučar |
+| b047 | 23. 5. 1854 | Peter | Griblje 33 | **Johann Pedirz** | Maria Leisig | **Georg Pedirz**, Maria Klobučar |
 | b047 | 18. 6. 1854 | Markus | Griblje 2 | Johann [~] | **Anna Pedirz** | Mathias [~], Maria Jakoščič |
 | b048 | 9. 8. 1854 | Katharina | Griblje 8 | Georg Jakoščič | Anna [~] | Anton [~], Margaretha [~] |
 | b048 | 23. 8. 1854 | Nikolaus | Griblje 3 | Nikolaus [~] | Katharina [~] | Markus Jakoščič, Anna Jakoščič |
-| b048 | 23. 8. 1854 | Michael | Griblje 18 | Michael [~] | Anna [~] | Mathias Novak, Maria [~] |
-| b049 | 13. 9. 1854 | Maria | Griblje 31 | Mathias [~] | Maria Jakoščič | Martin [~], Maria [~] |
-| b049 | 30. 10. 1854 | Anna | Griblje 32 | **Johann Pedirz** | Anna [~] | Mathias [~], Maria Klobučar |
+| b048 | 23. 8. 1854 | Michael | Griblje 18 | Michael Michalič | Anna [~] | Mathias Novak, Maria [~] |
+| b049 | 13. 9. 1854 | Maria | Griblje 31 | Mathias [~] | Maria Jakoščič | Martin Michalič, Maria Gregorič |
+| b049 | 30. 10. 1854 | Anna | Griblje 32 | **Johann Pedirz** | Anna Pošek | Mathias Pošek, Maria Klobučar |
 | b050 | 10. 11. 1854 | Nikolaus | Griblje 35 | Anton [~] | Maria [~] | Mathias Novak, Maria [~] |
-| b050 | 29. 11. 1854 | Maria | Griblje 58 | Markus [~] | Anna [~] | Georg [~], Maria Milch |
-| b050 | 22. 1. 1855 | Mathias | Griblje 34 | Michael [~] | Maria [~] | Markus [~], Eva Milch |
+| b050 | 29. 11. 1854 | Maria | Griblje 58 | Markus Pošek | Anna Leisig | Georg [~], Maria Milch |
+| b050 | 22. 1. 1855 | Mathias | Griblje 34 | Michael Husič | Maria [~] | Markus Pedirz, Eva Milch |
 
 **Opažanja dela 12 (01731):** 13 vpisov; v tej knjigi skupaj 175, v obeh knjigah 527.
 

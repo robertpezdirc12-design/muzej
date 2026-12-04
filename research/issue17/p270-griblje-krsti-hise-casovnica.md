@@ -289,7 +289,7 @@ Skupaj 1586 vpisov; 81 različnih hišnih številk (1–88, ne vse so zasedene);
 | 16. 3. 1852 | Anna | Johann Jakoščič | Maria [~] | 01731 / b033 |
 | 25. 6. 1852 | Katharina | Jakob Klobučar | [~] | 01731 / b035 |
 | 21. 10. 1852 | Johann | Johann Krischan | Katharina Tonc | 01731 / b036 |
-| 25. 11. 1853 | Barbara | Anton Jakoščič | Maria [~] | 01731 / b043 |
+| 25. 11. 1853 | Barbara | Anton Jakoščič | Maria Krischan | 01731 / b043 |
 | 21. 3. 1857 | Margareth | Johann Jakoščič [~] | Maria [~] | 01731 / b065 |
 | 28. 6. 1860 | Anna | Johann Jakoščič | Maria Krizan | 01731 / b091 |
 | 2. 9. 1867 | Janez | Janez Jakoščič | Maria Jakoščič | 01731 / b150 |
@@ -539,7 +539,7 @@ Skupaj 1586 vpisov; 81 različnih hišnih številk (1–88, ne vse so zasedene);
 | 12. 8. 1850 | Anna | Nikolaus Milch | Katharina Tonc | 01731 / b024 |
 | 25. 11. 1850 | Maria | Michael Michalič | Anna [~] | 01731 / b026 |
 | 23. 4. 1854 | Markus | Georg [~] | Maria [~] | 01731 / b047 |
-| 23. 8. 1854 | Michael | Michael [~] | Anna [~] | 01731 / b048 |
+| 23. 8. 1854 | Michael | Michael Michalič | Anna [~] | 01731 / b048 |
 | 15. 10. 1855 | Maria | Georg [~] | Theresia [~] | 01731 / b056 |
 | 21. 8. 1857 | Georg | Georg Šimić | Margaretha [~] | 01731 / b068 |
 | 10. 12. 1859 | Anna | Georg Simić | Margaretha Klepec | 01731 / b088 |
@@ -574,8 +574,8 @@ Skupaj 1586 vpisov; 81 različnih hišnih številk (1–88, ne vse so zasedene);
 | 7. 11. 1846 | Anna | Mathias **Šimic** | Anna Jaklevič | 01730 / b127 |
 | 1. 5. 1851 | Joseph | Mathias [~] | Maria Novak | 01731 / b029 |
 | 30. 8. 1853 | Rosalia (nezakonska) | — (nezakonski) | Anna [~] | 01731 / b042 |
-| 24. 2. 1854 | Maria | Johann [~] | Katharina [~] | 01731 / b045 |
-| 9. 5. 1854 | Jakob | Mathias [~] | Maria Novak | 01731 / b047 |
+| 24. 2. 1854 | Maria | Johann [~] | Katharina Šimic | 01731 / b045 |
+| 9. 5. 1854 | Jakob | Mathias Tomašič | Maria Novak | 01731 / b047 |
 | 19. 2. 1858 | Anna | — | Maria Tomić [~] | 01731 / b073 |
 | 19. 2. 1858 | Maria | — | Maria Tomić [~] | 01731 / b073 |
 | 21. 5. 1859 | Anna | Johann Križ [~] | Katharina Simić | 01731 / b083 |
@@ -879,7 +879,7 @@ Skupaj 1586 vpisov; 81 različnih hišnih številk (1–88, ne vse so zasedene);
 | 30. 5. 1849 | Markus in Anna (dvojčka) | Georg Pošek | Maria Šunič | 01731 / b011 |
 | 3. 3. 1851 | Katharina | Georg Pošek | Maria Strucelj | 01731 / b028 |
 | 1. 8. 1852 | Anna | Georg Pošek | Maria Strucelj | 01731 / b035 |
-| 3. 3. 1854 | Markus | Georg [~] | Maria [~] | 01731 / b045 |
+| 3. 3. 1854 | Markus | Georg Pošek | Maria Strucelj | 01731 / b045 |
 | 3. 11. 1857 | Andreas | — | Maria [~] | 01731 / b070 |
 | 12. 8. 1866 | Georg | Georg Peček | Ana [~] | 01731 / b141 |
 | 19. 5. 1869 | Anna | Jure Peček | Anna Kukar [~] | 01731 / b171 |
@@ -992,7 +992,7 @@ Skupaj 1586 vpisov; 81 različnih hišnih številk (1–88, ne vse so zasedene);
 | 21. 5. 1848 | Georg | **Johann Pedirz** | Maria [~] | 01731 / b005 |
 | 21. 12. 1849 | Katharina | Mathias [~] | Maria [~] | 01731 / b016 |
 | 16. 10. 1850 | Maria | **Johann Pedirz** | Anna Pošek | 01731 / b025 |
-| 30. 10. 1854 | Anna | **Johann Pedirz** | Anna [~] | 01731 / b049 |
+| 30. 10. 1854 | Anna | **Johann Pedirz** | Anna Pošek | 01731 / b049 |
 | 13. 1. 1865 | Mathias | Mathias [~] | Maria Dehlić | 01731 / b127 |
 | 8./9. 11. 1874 | Katharina | Johann Pezdirec | Maria Novak | 04104 / b045 |
 | 24./25. 9. 1884 | Georg | Georg Sušteršič [~] | Anna, roj. Jakoščič | 04104 / b183 |
@@ -1016,7 +1016,7 @@ Skupaj 1586 vpisov; 81 različnih hišnih številk (1–88, ne vse so zasedene);
 | 25. 12. 1847 | Johann | Michael [~] | Maria [~] | 01730 / b142 |
 | 10. 10. 1851 | Nikolaus | Markus Strauß | Maria Filak | 01731 / b031 |
 | 28. 2. 1852 | Maria | Anton Šimic | Maria Pošek | 01731 / b033 |
-| 23. 5. 1854 | Peter | **Johann Pedirz** | Maria [~] | 01731 / b047 |
+| 23. 5. 1854 | Peter | **Johann Pedirz** | Maria Leisig | 01731 / b047 |
 | 6. 1. 1862 | Katharina | Peter Simić | Maria Peček | 01731 / b104 |
 | 15. 10. 1864 | Maria | Mathias Dehlić | Maria [~] | 01731 / b124 |
 | 12. 5. 1868 | Anna | Mathias [~] | Maria Husić | 01731 / b160 |
@@ -1043,7 +1043,7 @@ Skupaj 1586 vpisov; 81 različnih hišnih številk (1–88, ne vse so zasedene);
 | 8. 12. 1846 | Anna | Martin Filak | Anna [~] | 01730 / b128 |
 | 17. 2. 1848 | Mathias | Markus [~] | Katharina [~] | 01731 / b003 |
 | 6. 6. 1850 | Katharina | Georg [~] | Anna [~] | 01731 / b020 |
-| 22. 1. 1855 | Mathias | Michael [~] | Maria [~] | 01731 / b050 |
+| 22. 1. 1855 | Mathias | Michael Husič | Maria [~] | 01731 / b050 |
 | 10. 10. 1855 | Maria | Georg [~] | **Anna Pedirz** | 01731 / b055 |
 | 20. 9. 1856 | Katharina | Michael [~] | Maria [~] | 01731 / b061 |
 | 6. 10. 1859 | Catharina | Johann Filak | Anna Dohlić | 01731 / b086 |
@@ -1082,7 +1082,7 @@ Skupaj 1586 vpisov; 81 različnih hišnih številk (1–88, ne vse so zasedene);
 | 31. 7. 1839 | Anna | Nicolaus Krischan | Katharina Filak | 01730 / b066 |
 | 7. 3. 1845 | Maria | Nicolaus Krischan | Catharina Filak | 01730 / b110 |
 | 18. 6. 1850 | Maria | Nikolaus Krischan | Katharina Filak | 01731 / b023 |
-| 4. 11. 1853 | Mathias | Nikolaus [~] | Katharina Filak | 01731 / b043 |
+| 4. 11. 1853 | Mathias | Nikolaus Krischan | Katharina Filak | 01731 / b043 |
 | 10. 11. 1854 | Nikolaus | Anton [~] | Maria [~] | 01731 / b050 |
 | 11. 10. 1877 | Maria | Mathias Križan | Anna Požek | 04104 / b088 |
 | 31. 3. 1880 | Anna | Mathias Križan | Anna, roj. Požek | 04104 / b124 |
@@ -1137,7 +1137,7 @@ Skupaj 1586 vpisov; 81 različnih hišnih številk (1–88, ne vse so zasedene);
 | 27. 11. 1839 | Maria | Michael Husič | Katharina Krischan | 01730 / b069 |
 | 17. 9. 1842 | Nicolaus | Michael Husič | Katharina Krischan | 01730 / b091 |
 | 26. 1. 1849 | Anna | Michael Husič | Katharina Krischan | 01731 / b008 |
-| 30. 3. 1854 | Joseph | Joseph [~] | Anna [~] | 01731 / b046 |
+| 30. 3. 1854 | Joseph | Joseph [~] | Anna Strucelj | 01731 / b046 |
 | 7. 3. 1859 | N. [~] | Michael [~] | Maria [~] | 01731 / b081 |
 | 3. 8. 1860 | Nicolaus | Michael [~] | Maria Stabler | 01731 / b092 |
 | 12. 9. 1862 | Mathias | Michael [~] | Anna Filak | 01731 / b109 |
@@ -1289,7 +1289,7 @@ Skupaj 1586 vpisov; 81 različnih hišnih številk (1–88, ne vse so zasedene);
 | 24. 11. 1848 | Agnes | Hieronymus von Thianich | Anna Strauss | 01731 / b007 |
 | 13. 3. 1849 | Katharina | Nikolaus [~] | Katharina Milch | 01731 / b009 |
 | 18. 4. 1849 | Anna | Markus [~] | Barbara [~] | 01731 / b009 |
-| 21. 12. 1853 | Anna | Mathias [~] | Anna [~] | 01731 / b043 |
+| 21. 12. 1853 | Anna | Mathias Strauß | Anna [~] | 01731 / b043 |
 | 1. 11. 1856 | Nicolaus | Markus [~] | Barbara [~] | 01731 / b062 |
 | 1. 5. 1878 | Maria | Johann Ulešič [~] | Maria, roj. Brula [~] | 04104 / b097 |
 | 24. 9. 1880 | Anna | Johann Lasič | Maria, roj. Brula | 04104 / b131 |
@@ -1409,7 +1409,7 @@ Skupaj 1586 vpisov; 81 različnih hišnih številk (1–88, ne vse so zasedene);
 | 12. 2. 1851 | Johann | Anton Klobučar | Maria Jakoščič | 01731 / b028 |
 | 5. 1. 1852 | Markus | Markus Strauß | Barbara [~] | 01731 / b032 |
 | 16. 3. 1852 | Anna | Johann Klobučar | **Maria Pedirz** | 01731 / b033 |
-| 19. 2. 1854 | Maria | Markus [~] | Barbara [~] | 01731 / b045 |
+| 19. 2. 1854 | Maria | Markus Strauß | Barbara [~] | 01731 / b045 |
 | 29. 8. 1855 | Barbara | Johann Klobučar | **Maria Pedirz** | 01731 / b055 |
 | 1. 4. 1859 | Georg | Johann Klobučar | **Maria Perdirec** | 01731 / b082 |
 | 12. 8. 1869 | Joanes | Janez Klobučar | Bara Pezdirec | 01731 / b173 |
@@ -1620,7 +1620,7 @@ Skupaj 1586 vpisov; 81 različnih hišnih številk (1–88, ne vse so zasedene);
 | 1. 8. 1843 | Marcus | Marcus Pošek | Katharina Brodarec | 01730 / b097 |
 | 5. 3. 1845 | Georg | Marcus Pošek | Catharina Brodarec | 01730 / b110 |
 | 16. 10. 1848 | Maria | Markus [~] | Katharina [~] | 01731 / b006 |
-| 29. 11. 1854 | Maria | Markus [~] | Anna [~] | 01731 / b050 |
+| 29. 11. 1854 | Maria | Markus Pošek | Anna Leisig | 01731 / b050 |
 | 5. 4. 1857 | Joannes | Markus [~] | Anna Brinc | 01731 / b065 |
 | 19. 9. 1859 | Catharina | Markus Peček | Anna Brinc | 01731 / b086 |
 | 16. 5. 1861 | Nicolaus | Markus Peček | Anna Brinc | 01731 / b098 |
