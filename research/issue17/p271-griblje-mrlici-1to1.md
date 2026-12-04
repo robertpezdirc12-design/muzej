@@ -435,3 +435,27 @@ V tem delu knjige so vzroki smrti deloma vpisani nemško (v kurzivi); prepisani 
 | b163 | 18. 8. 1822 | Catharina Krischam | 66 | ž | 1½ | vzrok (nem.) [~] |
 
 **Opažanja dela 22 (01734):** 7 gribljskih vpisov. Izpuščena (ni Griblje): Catharina Pesdirz iz Podzemlja (12. 10. 1821, h. 10, 60) — zabeležena le tu, brez sklepov.
+
+## Knjiga 01734, del 23: slike b164–b166 (december 1822 – maj 1824)
+
+| Slika | Datum | Pokojni/-a | Hiša | Spol | Starost | Vzrok / opomba |
+|---|---|---|---|---|---|---|
+| b164 | 30. 1. 1823 | Stanislaus Krishan | 44 | m | 74 | vzrok (nem.) [~] |
+| b164 | 10. 3. 1823 | Petrus Shimez | 49 | m | ½ | Frais |
+| b164 | 23. 3. 1823 | Anna Krishan | 37 | ž | ½ | vzrok (nem.) [~] |
+| b164 | 25. 3. 1823 | Marcus Pesdirz | 45 | m | 88 | vzrok (nem.) [~]; v viru »Marcus Pesdirz« |
+| b164 | 11. 4. 1823 | Maria Shimez | 39 | ž | 11 | Abzehrung [~]; spol po imenu |
+| b164 | 18. 4. 1823 | Joannes Strauss | 41 | m | ¾ | Frais |
+| b165 | 19. 4. 1823 | Catharina Krishan | 66 | ž | 60 | vzrok (nem.) [~] |
+| b165 | 30. 7. 1823 | Jacob Lipanizh [~] | 58 | m | 72 | Abzehrung [~] |
+| b165 | 16. 9. 1823 | Mathias Pesdirz | 42 | m | 2 | vzrok (nem.) [~]; v viru »Mathias Pesdirz« |
+| b165 | 16. 9. 1823 | Peter Klobushar | 48 | m | 1½ | Abzehrung [~] |
+| b165 | 4. 11. 1823 | Anna Jakovzhizh | 13 | ž | 62 | vzrok (nem.) [~] |
+| b165 | 7. 11. 1823 | Petrus Shimez | 55 | m | 83 [~] | vzrok (nem.) [~] |
+| b166 | 5. 1. 1824 | Anna Willik | 29 | ž | 7 dni | Frais |
+| b166 | 26. 1. 1824 | Joannes Brinz | 65 | m | 42 | vzrok (nem.) [~] |
+| b166 | 14. 2. 1824 | Joannes Hlebez | 2 | m | 1½ dne | vzrok (nem.) [~] |
+| b166 | 19. 2. 1824 | Joannes Shimez | 49 | m | 62 [~] | vzrok (nem.) [~] |
+| b166 | 12. 4. 1824 | Marcus Klobushar | 47 | m | 2 dni | vzrok (nem.) [~] |
+
+**Opažanja dela 23 (01734):** 17 gribljskih vpisov.

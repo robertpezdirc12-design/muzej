@@ -2692,3 +2692,9 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 - V `p271` dodan del 22: slike b161–b163 (september 1821 – december 1822), 7 gribljskih vpisov; skupaj zdaj 266 vpisov.
 - Izpuščena: Catharina Pesdirz (Podzemelj, 12. 10. 1821).
 - Naslednji korak: b164 naprej.
+
+### §461 (P907): Mrliški prepis 01734 b164–b166
+
+- V `p271` dodan del 23: slike b164–b166 (december 1822 – maj 1824), 17 gribljskih vpisov; skupaj zdaj 283 vpisov.
+- Pezdirc-obliki v viru: Marcus Pesdirz (25. 3. 1823, h. 45, 88) in Mathias Pesdirz (16. 9. 1823, h. 42, 2).
+- Naslednji korak: b167 naprej.
