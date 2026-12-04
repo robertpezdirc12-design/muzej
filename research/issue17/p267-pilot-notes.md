@@ -2236,3 +2236,9 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 - b077: krstni imeni očetov (Dorothea h. 33; Mathaeus h. 37) sta ob levem robu stolpca zbledeli (vidna le končnica »…ry«) — neenolično.
 - b108: krstna imena očetov (h. 21, h. 6, h. 22) v zbledeli črnili ob robu stolpca tudi na povečavah neberljiva.
 - Odprto ostaja: b068 (Dorothea Bukoverz), b084 (Maria Jameinich), b086 (… Šimec), b109, b195, b198.
+
+## Nadaljevanje 390: Ponovna preverba 01729 b068–b198 (P822–P823)
+
+- b068: mati Ane (h. 5, 1806) **Dorothea Bukovsen** (zapis v viru »Bukovsen«; v prvem prepisu Bukoverz).
+- b084: mati Michaela (h. 1, 1808) **Maria Jamcinich** (zapis v viru).
+- Brez spremembe: b086 in b109 (krstna imena očetov ob levem robu stolpca zbledela tudi po kontrastni obdelavi izrezov), b195 (mati Carla h. 51 ima v viru samo ime Maria z opombo), b198 Ursula (priimek pod imenom zbledel, »Rauhf…?« neenolično); pri b198 Anna h. 62 ima mati v viru samo ime Catharina (preverjeno).

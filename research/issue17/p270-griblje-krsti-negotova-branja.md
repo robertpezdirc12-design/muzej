@@ -6,12 +6,12 @@ Pregled je izpeljan iz registra `p269-griblje-krsti-register.csv` (prepis p268, 
 
 | Knjiga | Vpisov | Vpisov z vsaj enim [~] | [~] pri očetu | [~] pri materi | [~] pri botrih | [~] pri otroku/datumu |
 |---|---:|---:|---:|---:|---:|---:|
-| 01729 | 516 | 101 | 9 | 20 | 83 | 8 |
+| 01729 | 516 | 99 | 9 | 18 | 83 | 8 |
 | 01730 | 352 | 81 | 30 | 42 | 72 | 4 |
 | 01731 | 425 | 154 | 26 | 42 | 139 | 1 |
 | 04104 | 293 | 2 | 1 | 0 | 1 | 0 |
 
-Kontrolni seznam (očetov ali materin priimek negotov/manjka): **174 vpisov**. Pri preverbi ima prednost očetov priimek, ker nosi družinsko pripadnost otroka v poznejših virih.
+Kontrolni seznam (očetov ali materin priimek negotov/manjka): **172 vpisov**. Pri preverbi ima prednost očetov priimek, ker nosi družinsko pripadnost otroka v poznejših virih.
 
 ## Kontrolni seznam
 
@@ -37,11 +37,9 @@ Kontrolni seznam (očetov ali materin priimek negotov/manjka): **174 vpisov**. P
 | 01729 / b044 | 18. 11. 1802 | Joannes | 24 | Joanes Urih | Maria ... [~] | materin priimek |
 | 01729 / b065 | 14. 11. 1805 | Nicolaus | 17 | Michael Poseg | Margaritha G... [~] | materin priimek |
 | 01729 / b065 | 4. 12. 1805 | Marcus | 1 | Joannes Vov... [~] | Margaritha Klepec | očetov priimek |
-| 01729 / b068 | 26. 1. 1806 | Anna | 5 | Mathaeus Jakovčič | Dorothea Bukoverz [~] | materin priimek |
 | 01729 / b074 | 29. 4. 1807 | Joannes | 35 | Jakobus Stipanich | Anna | materin priimek |
 | 01729 / b077 | 17. 10. 1807 | Dorothea | 33 | ... Križan [~] | Catharina Mihelič | očetov priimek |
 | 01729 / b077 | 29. 10. 1807 | Mathaeus | 37 | ... Pederz | Maria Porhey | očetov priimek |
-| 01729 / b084 | 20. 8. 1808 | Michael | 1 | Nicolaus Sunich | Maria Jameinich [~] | materin priimek |
 | 01729 / b086 | 17. 10. 1808 | Mathias | 14 | ... Šimec [~] | Anna Pezdirc | očetov priimek |
 | 01729 / b095 | 23. 2. 1810 | Anna | 32 | Georgius Milach | Catharina | materin priimek |
 | 01729 / b097 | 20. 6. 1810 [~] | Joannes |  | Joannes ... [~] | Anna ... [~] | očetov priimek, materin priimek |

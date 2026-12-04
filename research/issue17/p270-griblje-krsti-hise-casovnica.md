@@ -16,7 +16,7 @@ Skupaj 1586 vpisov; 81 različnih hišnih številk (1–88, ne vse so zasedene);
 | 20. 2. 1803 | Joannes | Nicolaus Schunitsch | Maria Hervath | 01729 / b046 |
 | 30. 11. 1805 | Nicolaus | Georgius Poderz | Anna Križan | 01729 / b067 |
 | 4. 12. 1805 | Marcus | Joannes Vov... [~] | Margaritha Klepec | 01729 / b065 |
-| 20. 8. 1808 | Michael | Nicolaus Sunich | Maria Jameinich [~] | 01729 / b084 |
+| 20. 8. 1808 | Michael | Nicolaus Sunich | Maria Jamcinich | 01729 / b084 |
 | 28. 11. 1810 | Catharina | Nicolaus Šimec | Maria Horvath | 01729 / b100 |
 | 26. 12. 1810 | Mathias | Matheus ... [~] | Barbara Gerdeschitsch | 01729 / b101 |
 | 9. 5. 1812 | Petrus | Nicolaus Šunič | Maria Horvat | 01729 / b110 |
@@ -135,7 +135,7 @@ Skupaj 1586 vpisov; 81 različnih hišnih številk (1–88, ne vse so zasedene);
 | 29. 7. 1798 | Anna | Michael Jorgevchich | Barbara, roj. Brincz | 01729 / b015 |
 | 7. 4. 1804 | Georgius | Michael Jakovčič | Ana Galovec | 01729 / b054 |
 | 11. 3. 1805 | Joannes | Joannes Jakovčič | Anna Kambič | 01729 / b062 |
-| 26. 1. 1806 | Anna | Mathaeus Jakovčič | Dorothea Bukoverz [~] | 01729 / b068 |
+| 26. 1. 1806 | Anna | Mathaeus Jakovčič | Dorothea Bukovsen | 01729 / b068 |
 | 14. 9. 1808 | Maria | Joannes Jakovčič | Anna Kambiž | 01729 / b085 |
 | 5. 12. 1812 | Anna | Joannes Jakovčič | Anna Kambiž | 01729 / b114 |
 | 13. 10. 1824 | Maria | Joannes Strucelj | Anna Jakovčič | 01729 / b182 |

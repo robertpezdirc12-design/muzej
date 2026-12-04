@@ -2279,7 +2279,7 @@ Opomba: branje je pogosto negotovo [~]; vrstni red datumov v knjigi ni povsem kr
 | b067 | 30. 11. 1805 | Nicolaus | Griblje 1 | Georgius Poderz | Anna Križan | Joannes Poderz, Anna Šimec |
 | b068 | 23. 12. 1805 | Joannes | Griblje 35 | Marin Nessar | Barbara Peris | Mathias ... [~], Elisabeth ... [~] |
 | b068 | 23. 12. 1805 | Georgius | Griblje 46 | Georgius Klobučar | Catharina Jalecka | Joannes Pedersou, Margaritha Rus... [~] |
-| b068 | 26. 1. 1806 | Anna | Griblje 5 | Mathaeus Jakovčič | Dorothea Bukoverz [~] | Michael Jakovčič, Anna Filak |
+| b068 | 26. 1. 1806 | Anna | Griblje 5 | Mathaeus Jakovčič | Dorothea Bukovsen | Michael Jakovčič, Anna Filak |
 
 **Opažanja dela 17 (01729):** 12 vpisov; v tej knjigi skupaj 161, v vseh knjigah 1231.
 
@@ -2341,7 +2341,7 @@ Opomba: branje je pogosto negotovo [~]; od b086 se pisava spremeni in je še te�
 | b082 | 25. 5. 1808 | Matheus | Griblje 23 | Georgius Križan | Anna Križan | Nicolaus Križan, Dorothea Klobučar |
 | b082 | 12. 7. 1808 | Petrus | Griblje 7 | Joannes Urich | Maria Klepec | Joannes Straus, Maria Filak |
 | b083 | 10. 7. 1808 | Maria | Griblje 13 | Georgius Simacz | Catharina Filak | Nicolaus Jakovčič, Anna Filak |
-| b084 | 20. 8. 1808 | Michael | Griblje 1 | Nicolaus Sunich | Maria Jameinich [~] | Michael Jakovčič, Maria Filak |
+| b084 | 20. 8. 1808 | Michael | Griblje 1 | Nicolaus Sunich | Maria Jamcinich | Michael Jakovčič, Maria Filak |
 | b085 | 14. 9. 1808 | Maria | Griblje 5 | Joannes Jakovčič | Anna Kambiž | Michael Jakovčič, Anna Filak |
 | b085 | 11. 10. 1808 | Franciscus | Griblje 24 | Mathaeus Besdirz | Maria Masich | Martinus Pasdirz [~], Anna Malešič [~] |
 | b085 | 15. 10. 1808 | Nicolaus | Griblje 44 | Matheus Filak | Anna Panz | Joannes Pezdirc, Maria Kusan [~] |
