@@ -2868,3 +2868,9 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 - V `p271` dodan del 23 knjige 01735: slike b068–b070 (avgust – november 1841), 10 gribljskih vpisov; skupaj zdaj 545 vpisov.
 - Pesdirz: Anna (15. 8. 1841, h. 14, 1).
 - Naslednji korak: 01735 b071 naprej.
+
+### §491 (P937): Mrliški prepis 01735 b071–b073
+
+- V `p271` dodan del 24 knjige 01735: slike b071–b073 (januar – junij 1842), 7 gribljskih vpisov; b072 brez Griblje; skupaj zdaj 552 vpisov.
+- Izpuščen Joseph Pedvirz [~] (Podsemelj, 1. 3. 1842).
+- Naslednji korak: 01735 b074 naprej.

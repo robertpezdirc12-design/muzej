@@ -926,3 +926,17 @@ V tem delu knjige so vzroki smrti deloma vpisani nemško (v kurzivi); prepisani 
 | b070 | 7. 11. 1841 | Johann Gluzizh [~] | 62 | m | 15 | Abzehrung [~] |
 
 **Opažanja dela 23 (01735):** 10 gribljskih vpisov.
+
+## Knjiga 01735, del 24: slike b071–b073 (januar 1842 – junij 1842)
+
+| Slika | Datum | Pokojni/-a | Hiša | Spol | Starost | Vzrok / opomba |
+|---|---|---|---|---|---|---|
+| b071 | 7. 1. 1842 | Marius Shimiz | 29 | m | 66 | Asthma [~] |
+| b071 | 11. 2. 1842 | Nicolaus Jakofzhizh | 9 | m | 46 | [~] |
+| b073 | 23. 4. 1842 | Marius Lukanizh [~] | 7 | m | 60 | Lungenentzündung [~] |
+| b073 | 3. 5. 1842 | Katharina Angizh [~] | 41 | ž | 29 | Kindbettfieber [~] |
+| b073 | 16. 5. 1842 | Anna Brinz | 39 | ž | 24 | [~] |
+| b073 | 16. 6. 1842 | Peter Brinz | 25 | m | 31 | Abzehrung [~] |
+| b073 | 16. 6. 1842 | hči Marije Alle-[~] (brez imena) | 2 | ž | — | v viru zapisana le kot hči; todt gefunden [~] |
+
+**Opažanja dela 24 (01735):** 7 gribljskih vpisov; slika b072 brez gribljskih vpisov. Izpuščen (ni Griblje): Joseph Pedvirz [~] iz Podsemlja (1. 3. 1842, h. 3, 5 dni) — zabeležen le tu, brez sklepov.
