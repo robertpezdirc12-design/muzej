@@ -392,3 +392,16 @@ V tem delu knjige so vzroki smrti deloma vpisani nemško (v kurzivi); prepisani 
 | b153 | 21. 3. 1816 | Catharina Jakoftschitsch | 44 | ž | 1 | debilitas |
 
 **Opažanja dela 19 (01734):** 4 gribljski vpisi; na sliki b154 (april – julij 1816) gribljskih vpisov ni.
+
+## Knjiga 01734, del 20: slike b155–b157 (julij 1816 – april 1817)
+
+| Slika | Datum | Pokojni/-a | Hiša | Spol | Starost | Vzrok / opomba |
+|---|---|---|---|---|---|---|
+| b155 | 26. 8. 1816 | Dorothea Krishan | 62 | ž | 42 | febres |
+| b155 | 30. 8. 1816 | Anna Krishan | 62 | ž | 4 | debilitas |
+| b155 | 22. 9. 1816 | Petrus Jakofschitsch | 28 | m | 60 | Senectus |
+| b156 | 10. 10. 1816 | Maria Millik | 29 | ž | 38 | In partu |
+| b156 | 31. 10. 1816 | Petrus Schunitsch | 1 | m | 2 | Vermes |
+| b156 | 23. 11. 1816 | Barbara Krishan | 62 | ž | 82 | Senectus |
+
+**Opažanja dela 20 (01734):** 6 gribljskih vpisov; na sliki b157 (januar – april 1817) gribljskih vpisov ni. Izpuščena (ni Griblje): Maria Pesdirz iz Cerknice (5. 1. 1817, h. 12, 70, Senectus) — zabeležena le tu, brez sklepov.

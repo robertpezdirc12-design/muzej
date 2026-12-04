@@ -2673,3 +2673,9 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 - V `p271` dodan del 19: slike b152–b154 (september 1815 – julij 1816), 4 gribljski vpisi; skupaj zdaj 244 vpisov. Na b154 gribljskih vpisov ni.
 - Dorothea Pezdirc (17. 9. 1815, h. 8, 73, Senectus).
 - Naslednji korak: b155 naprej.
+
+### §458 (P904): Mrliški prepis 01734 b155–b157
+
+- V `p271` dodan del 20: slike b155–b157 (julij 1816 – april 1817), 6 gribljskih vpisov; skupaj zdaj 250 vpisov. Na b157 gribljskih vpisov ni.
+- Izpuščena: Maria Pesdirz (Cerknica, 5. 1. 1817).
+- Naslednji korak: b158 naprej.
