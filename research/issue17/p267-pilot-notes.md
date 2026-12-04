@@ -1971,3 +1971,8 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 
 - Na 2× povečavah ponovno pregledane strani b116, b119, b131, b133, b135 in b138. Pisava je tudi ob povečavi tako zbledela in zgoščena, da nadaljnjih priimkov ni mogoče zanesljivo razbrati; ugibanj v prepis ne vnašamo, zato vpisi na teh straneh obdržijo [~].
 - Enako velja za preostala delna branja na 01731 b015 (Agnes h. 69, Anna h. 23, mati Maria-e h. 36). Kontrolni seznam tako ostaja pri 279 vpisih; preostanek so pretežno mesta, kjer je izvirnik sam neberljiv ali oče v viru ni vpisan.
+
+## Nadaljevanje 345: Ponovna preverba 01729 b004–b012 (1797–1798) na povečavah stolpcev staršev (P737–P738)
+
+- Na izvirnih slikah v polni ločljivosti ponovno prebrani stolpci staršev b004–b012. Nova zanesljiva branja: b004 mati Georgiusa (h. 4) Ana Vranesich; b005 mati Dorothee (h. 13) Maria Jastovshich; b006 mati Anna-e (h. 12) Catharina Posseg (botra Mathias Križan, Maria Rus); b008 mati obeh vpisov potrjeni — Anna, roj. Vefastitich, ter Mathias Jastovshich × Dora, roj. Luzovich; b010 mati Anna-e (h. 9) Anna Staresinich.
+- Pri Johanna-i (b004, mati Margaretha), Marcus-u (b010, mati Anna) in Catharina-i (b012, oče) branja tudi na povečavi ostajajo negotova, zato [~] ostane.

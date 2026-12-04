@@ -1979,7 +1979,7 @@ Opomba: b001 je platnica, b002 naslovnica (»Krstna knjiga 1797–1828, Podzemel
 | b003 | 14. 2. 1797 | Ana | Griblje 21 | Georgius Leparez | Catharina Vupar | Joanes Pederz [~], Anna Pederz [~] |
 | b003 | 26. 2. 1797 | Georgius | Griblje 24 | Matthias Jurich | Margaretha Simich | Georgius Paderz [~], Dorothea Paderz [~] |
 | b004 | 28. 1. 1797 | Anna | Griblje 1 | Nicolaus Punitich | Dorothea Horvath | Michael Jakovchich, Anna Jakovchich |
-| b004 | 25. 3. 1797 | Georgius | Griblje 4 | Georgius Jastlevich | Ana Vidnesich [~] | Mathias Klepetz, Barbara Klepetz |
+| b004 | 25. 3. 1797 | Georgius | Griblje 4 | Georgius Jastlevich | Ana Vranesich | Mathias Klepetz, Barbara Klepetz |
 | b004 | 28. 3. 1797 | Michael | Griblje 11 | Georgius Šimec | Catharina Felich | Joannes Gelich [~], Anna Jakovchich [~] |
 | b004 | 2. 5. 1797 | Johanna | Griblje [~] | Michael Brankal | Margaretha Stichite [~] | [~], Rosalia Pille... [~] |
 
@@ -1991,15 +1991,15 @@ Opomba: branje stare kurzive je pogosto negotovo [~].
 
 | Slika | Datum | Otrok | Hiša | Oče | Mati | Botra / boter |
 |---|---|---|---|---|---|---|
-| b005 | 4. 5. 1797 | Dorothea | Griblje 13 | Stanislaus Millek | Maria Gut... [~] | Michael Bot... [~], Anna Jast... [~] |
+| b005 | 4. 5. 1797 | Dorothea | Griblje 13 | Stanislaus Millek | Maria Jastovshich | Michael Bot... [~], Anna Jast... [~] |
 | b005 | 11. 5. 1797 | Joannes | Griblje 35 | Joannes Straus | Barbara Pederz | Stanislaus Krishan, Maria Pederez |
 | b006 | 4. 7. 1797 | Petrus | Griblje 8 | Michael Segina | Anna Hombitsch [~] | Petrus Horvath, Barbara Hobanich |
 | b006 | 14. 7. 1797 | Barbara | Griblje 11 | Georgius Jutkovich [~] | Catharina Papchich | Georgius Pederz, Catharina Simez |
 | b006 | 3. 8. 1797 | Mathias | Griblje 25 | Georgius Šimec | Anna Šimec | Joanes Pederz, Dorothea Pederez |
-| b006 | 4. 8. 1797 | Anna | Griblje 12 | Mathias Brinc | Catharina Post... [~] | Mathias Križan, Maria ... [~] |
+| b006 | 4. 8. 1797 | Anna | Griblje 12 | Mathias Brinc | Catharina Posseg | Mathias Križan, Maria Rus |
 | b007 | 30. 8. 1797 | Joannes | Griblje 35 | Georgius Šimec | Catharina | Georgius Šimec, ... Poderz [~] |
-| b008 | 5. 10. 1797 [~] | Joannes | Griblje 13 | Joannes Shimez | Anna, roj. Vefastitich [~] | Nicolaus Jakovchich, Catharina Shimez [~] |
-| b008 | 5. 10. 1797 [~] | Marcus | Griblje 4 | Mathias Jastovshich [~] | Dora, roj. Luzovich [~] | Michael Jakovchich [~], Catharina Filich |
+| b008 | 5. 10. 1797 [~] | Joannes | Griblje 13 | Joannes Shimez | Anna, roj. Vefastitich | Nicolaus Jakovchich, Catharina Shimez [~] |
+| b008 | 5. 10. 1797 [~] | Marcus | Griblje 4 | Mathias Jastovshich | Dora, roj. Luzovich | Michael Jakovchich [~], Catharina Filich |
 
 **Opažanja dela 2 (01729):** 9 vpisov; v tej knjigi skupaj 16, v vseh knjigah 1086.
 
@@ -2013,7 +2013,7 @@ Opomba: branje stare kurzive je pogosto negotovo [~].
 | b009 | 2. 11. 1797 | Martinus | Griblje [~] | Nicolaus ... [~] | Maria Kreimannin [~] | ... [~] |
 | b009 | 11. 11. 1797 | Maria | Griblje 22 | Nicolaus Križan | (samo priimek) Felich | Georgius Poderz, Dorothea Princz |
 | b010 | 14. 12. 1797 | Joannes Evangelista | Griblje 14 | Joannes Brinc | Anna Križan | Georgius Šimec, Marina ... [~] |
-| b010 | 29. 12. 1797 | Anna | Griblje 9 | Nicolaus Filak | Anna Staresinich [~] | Nicolaus ... [~], Maria ... [~] |
+| b010 | 29. 12. 1797 | Anna | Griblje 9 | Nicolaus Filak | Anna Staresinich | Nicolaus ... [~], Maria ... [~] |
 | b010 | 13. 1. 1798 | Marcus | Griblje 10 | Mathias Filak | Anna Post... [~] | Georgius Post [~], Anna Simez [~] |
 | b011 | 12. 2. 1798 | Marcus | Griblje 24 | Joannes Shimez | Maria Poteg | Joanes Pederez, Ana Pederez |
 | b012 | 22. 3. 1798 | Dorothea | Griblje 31 | Joanes Pederz | Maria Simonich | Marcus Rust, Margaretha Olich [~] |

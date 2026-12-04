@@ -113,8 +113,8 @@ Skupaj 1586 vpisov; 81 različnih hišnih številk (1–88, ne vse so zasedene);
 
 | Datum | Otrok | Oče | Mati | Knjiga / slika |
 |---|---|---|---|---|
-| 25. 3. 1797 | Georgius | Georgius Jastlevich | Ana Vidnesich [~] | 01729 / b004 |
-| 5. 10. 1797 [~] | Marcus | Mathias Jastovshich [~] | Dora, roj. Luzovich [~] | 01729 / b008 |
+| 25. 3. 1797 | Georgius | Georgius Jastlevich | Ana Vranesich | 01729 / b004 |
+| 5. 10. 1797 [~] | Marcus | Mathias Jastovshich | Dora, roj. Luzovich | 01729 / b008 |
 | 29. 1. 1799 | Mathe | Mathe Josefchich | Dora Burlovich [~] | 01729 / b020 |
 | 21. 1. 1803 | Maria | Mathias Jakovčič | Dorothea Dukovec | 01729 / b045 |
 | 9. 4. 1806 | Georgius | Joannes Lukinitsch | Anna Bahoritsch | 01729 / b069 |
@@ -266,7 +266,7 @@ Skupaj 1586 vpisov; 81 različnih hišnih številk (1–88, ne vse so zasedene);
 
 | Datum | Otrok | Oče | Mati | Knjiga / slika |
 |---|---|---|---|---|
-| 29. 12. 1797 | Anna | Nicolaus Filak | Anna Staresinich [~] | 01729 / b010 |
+| 29. 12. 1797 | Anna | Nicolaus Filak | Anna Staresinich | 01729 / b010 |
 | 7. 11. 1798 | Georgius | Joannes Filič | Maria, roj. Križan | 01729 / b018 |
 | 22. 3. 1799 | Georgius | Ivan Schimez | Mare Bosheg | 01729 / b021 |
 | 10. 6. 1800 | Maria | Nicolaus Feliak | Anna Kambitsch | 01729 / b030 |
@@ -370,7 +370,7 @@ Skupaj 1586 vpisov; 81 različnih hišnih številk (1–88, ne vse so zasedene);
 
 | Datum | Otrok | Oče | Mati | Knjiga / slika |
 |---|---|---|---|---|
-| 4. 8. 1797 | Anna | Mathias Brinc | Catharina Post... [~] | 01729 / b006 |
+| 4. 8. 1797 | Anna | Mathias Brinc | Catharina Posseg | 01729 / b006 |
 | 16. 6. 1799 | Peter | Michael Bosheg | Mare Priyanovich | 01729 / b023 |
 | 20. 8. 1799 | Anna | Mico Postheg | Catharina ... [~] | 01729 / b024 |
 | 25. 6. 1801 | Catharina | Micael Pereg | Maria Vranovich | 01729 / b035 |
@@ -395,8 +395,8 @@ Skupaj 1586 vpisov; 81 različnih hišnih številk (1–88, ne vse so zasedene);
 
 | Datum | Otrok | Oče | Mati | Knjiga / slika |
 |---|---|---|---|---|
-| 4. 5. 1797 | Dorothea | Stanislaus Millek | Maria Gut... [~] | 01729 / b005 |
-| 5. 10. 1797 [~] | Joannes | Joannes Shimez | Anna, roj. Vefastitich [~] | 01729 / b008 |
+| 4. 5. 1797 | Dorothea | Stanislaus Millek | Maria Jastovshich | 01729 / b005 |
+| 5. 10. 1797 [~] | Joannes | Joannes Shimez | Anna, roj. Vefastitich | 01729 / b008 |
 | 18. 1. 1800 | Maria | Stanislaus Millek | Maria, roj. Jakovchich | 01729 / b027 |
 | 20. 2. 1800 | Mathias | Mathias Jakovchich | Dorothea Bushovez | 01729 / b027 |
 | 28. 9. 1802 | Anna | Joannes Milleg [~] | Ana Malefitsch | 01729 / b043 |
