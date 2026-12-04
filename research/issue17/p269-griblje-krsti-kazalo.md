@@ -145,7 +145,7 @@ Izpeljano programsko iz imenskega prepisa `p268-griblje-krsti-1to1.md` (skripta 
 | Strucelj | 102 |
 | Krischan | 82 |
 | Požek | 82 |
-| Pošek | 78 |
+| Pošek | 79 |
 | Husič | 75 |
 | Milek | 71 |
 | Malešič | 71 |

@@ -2398,3 +2398,9 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 - b027: botra Georga (27. 12.) Georg Pedirz in **Barbara Štrucelj**.
 - b028: botra Katharina (3. 3.) Mathias Milch in **Maria Stubler**.
 - Brez spremembe: b027 Anna (Eva), b028 Johann (Eva) in Anna (Anton).
+
+## Nadaljevanje 416: Pregled botrov 01731 b029–b030 (P859)
+
+- b029: boter Georga (20. 4.) **Mathias Pošek** (Margaretha Milch).
+- b030: botra Margarethe (21. 6.) **Markus Mihalič in Maria Gregorič**; botra Ane (3. 8.) Mathias Jakoščič in **Maria Šulbe**.
+- Brez spremembe: b029 Joseph (Anna »Romop…«) in Maria, b030 Anna (12. 7.).

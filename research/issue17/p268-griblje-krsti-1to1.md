@@ -687,12 +687,12 @@ Slika b001 je platnica, b002 naslovni list (»Podzemelj R 1848–1870«). Nova k
 | b028 | 12. 2. 1851 | Johann | Griblje 48 | Anton Klobučar | Maria Jakoščič | **Johann Pedirz**, Eva [~] |
 | b028 | 3. 3. 1851 | Katharina | Griblje 28 | Georg Pošek | Maria Strucelj | Mathias Milch, Maria Stubler |
 | b028 | 20. 3. 1851 | Anna | Griblje 17 | Johann Paul | Margaretha Jakoščič | Anton [~], Anna Milch |
-| b029 | 20. 4. 1851 | Georg | Griblje 24 | Jakob Ruban | Anna Štegina | Mathias [~], Margaretha Milch |
+| b029 | 20. 4. 1851 | Georg | Griblje 24 | Jakob Ruban | Anna Štegina | Mathias Pošek, Margaretha Milch |
 | b029 | 1. 5. 1851 | Joseph | Griblje 19 | Mathias [~] | Maria Novak | Mathias Plat, Anna [~] |
 | b029 | 2. 6. 1851 | Maria | Griblje 10 | Georg Jakoščič | Katharina Lubrinc | Georg [~], Katharina [~] |
-| b030 | 21. 6. 1851 | Margaretha | Griblje 21 | Mathias [~] | Maria [~] | Markus [~], Maria [~] |
+| b030 | 21. 6. 1851 | Margaretha | Griblje 21 | Mathias [~] | Maria [~] | Markus Mihalič, Maria Gregorič |
 | b030 | 12. 7. 1851 | Anna | Griblje 11 | [~] | Maria [~] | Joseph [~], Eva [~] |
-| b030 | 3. 8. 1851 | Anna | Griblje 1 | Peter Wablen | Anna Klobučar | Mathias Jakoščič, Maria [~] |
+| b030 | 3. 8. 1851 | Anna | Griblje 1 | Peter Wablen | Anna Klobučar | Mathias Jakoščič, Maria Šulbe |
 
 **Opažanja dela 7 (01731):** 11 vpisov; v tej knjigi skupaj 111, v obeh knjigah 463.
 
