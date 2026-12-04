@@ -8,10 +8,10 @@ Pregled je izpeljan iz registra `p269-griblje-krsti-register.csv` (prepis p268, 
 |---|---:|---:|---:|---:|---:|---:|
 | 01729 | 516 | 115 | 26 | 43 | 86 | 8 |
 | 01730 | 352 | 82 | 33 | 43 | 74 | 4 |
-| 01731 | 425 | 224 | 90 | 106 | 176 | 2 |
+| 01731 | 425 | 216 | 87 | 103 | 172 | 2 |
 | 04104 | 293 | 78 | 34 | 28 | 36 | 0 |
 
-Kontrolni seznam (očetov ali materin priimek negotov/manjka): **341 vpisov**. Pri preverbi ima prednost očetov priimek, ker nosi družinsko pripadnost otroka v poznejših virih.
+Kontrolni seznam (očetov ali materin priimek negotov/manjka): **335 vpisov**. Pri preverbi ima prednost očetov priimek, ker nosi družinsko pripadnost otroka v poznejših virih.
 
 ## Kontrolni seznam
 
@@ -286,12 +286,6 @@ Kontrolni seznam (očetov ali materin priimek negotov/manjka): **341 vpisov**. P
 | 01731 / b144 | 1. 11. 1866 | mrtvorojeni otrok (Todtgeboren) | 58 | Markus Peček [~] | Anna Brinc | očetov priimek |
 | 01731 / b148 | 16./17. 5. 1867 | Maria (nezakonska [~]) | 70 | — | Maria Rom | očetov priimek |
 | 01731 / b160 | 12. 5. 1868 | Anna | 33 | Mathias [~] | Maria Husić | očetov priimek |
-| 01731 / b163 | 17. 9. 1868 | Anna | 37 | Michael Husić | Katharina Kambič [~] | materin priimek |
-| 01731 / b163 | 9. 10. 1868 | Anna | 64 | Mathias Verbiščar [~] | Anna Pezdirec | očetov priimek |
-| 01731 / b164 | 12. 11. 1868 | Andreas | 7 | Andreas Totter | Margareta Štrucelj [~] | materin priimek |
-| 01731 / b166 | 10. 1. 1869 | Anna (dvojčica) | 62 | Anton Kure [~] | Anna Križan | očetov priimek |
-| 01731 / b166 | 10. 1. 1869 | Maria (dvojčica, † 13. 9. 1938) | 62 | Anton Kure [~] | Anna Križan | očetov priimek |
-| 01731 / b169 | 25./26. 3. 1869 | Georg | 5 | Janez Štrucelj | Maria Starašinić [~] | materin priimek |
 | 01731 / b171 | 8. 5. 1869 | Georgius | 51 | Peter Urh | Maria Filak [~] | materin priimek |
 | 01731 / b171 | 19. 5. 1869 | Anna | 28 | Jure Peček | Anna Kukar [~] | materin priimek |
 | 01731 / b177 | 6. 3. 1870 | Maria | 24 | Peter Brinc | Anna Štrans [~] | materin priimek |

@@ -151,8 +151,8 @@ Izpeljano programsko iz imenskega prepisa `p268-griblje-krsti-1to1.md` (skripta 
 | Brodarič | 71 |
 | Urik | 67 |
 | Strauss | 53 |
+| Husič | 52 |
 | Peček | 52 |
-| Husič | 51 |
 
 ## Oblike zapisa priimka Pezdir* — omembe oseb po knjigah
 

@@ -150,7 +150,7 @@ Skupaj 1586 vpisov; 81 različnih hišnih številk (1–88, ne vse so zasedene);
 | 15. 4. 1859 | Georg | — | Katharina Strucel | 01731 / b082 |
 | 18. 7. 1864 | Joanes | Joanes Krucelj | Maria Harasinić | 01731 / b123 |
 | 26. 12. 1865 | Stefan | Johann Krucelj | Maria Harasinić | 01731 / b134 |
-| 25./26. 3. 1869 | Georg | Janez Štrucelj | Maria Starašinić [~] | 01731 / b169 |
+| 25./26. 3. 1869 | Georg | Janez Štrucelj | Maria Starašinić | 01731 / b169 |
 | 17. 3. 1871 | Joseph | Johann Štrucelj [~] | Maria Starašinić | 04104 / b006 |
 | 18. 1. 1873 | Mathias | Johann Štrucelj | Maria Starašinić | 04104 / b026 |
 | 24./25. 1. 1875 | Anna | Johann Strucelj [~] | Maria Starašinič | 04104 / b048 |
@@ -221,7 +221,7 @@ Skupaj 1586 vpisov; 81 različnih hišnih številk (1–88, ne vse so zasedene);
 | 31. 7. 1862 | Jacobus | Andreas Totter | Margaretha Krucelj | 01731 / b108 |
 | 28. 6. 1865 | Margareta | Andreas Totter | Margaretha Krucelj | 01731 / b130 |
 | 26. 10. 1867 | Andreas | Andreas Totter | Margareta Štrucelj | 01731 / b152 |
-| 12. 11. 1868 | Andreas | Andreas Totter | Margareta Štrucelj [~] | 01731 / b164 |
+| 12. 11. 1868 | Andreas | Andreas Totter | Margareta Štrucelj | 01731 / b164 |
 | 6. 12. 1870 | Maria | Janez Totter | Maria Brinc | 01731 / b185 |
 | 13. 11. 1872 | Katharina | Janez Totter | Maria Brinc | 04104 / b023 |
 | 7. 2. 1873 | Mathias | Andreas Totter | Margareta Štrucelj | 04104 / b027 |
@@ -1143,7 +1143,7 @@ Skupaj 1586 vpisov; 81 različnih hišnih številk (1–88, ne vse so zasedene);
 | 12. 9. 1862 | Mathias | Michael Husič | Anna Filak | 01731 / b109 |
 | 13. 1. 1865 | Anna | Michael Husič | Anna Filak | 01731 / b127 |
 | 15. 12. 1866 | Barbara | Miha Husič | Katarina Kambič | 01731 / b144 |
-| 17. 9. 1868 | Anna | Michael Husić | Katharina Kambič [~] | 01731 / b163 |
+| 17. 9. 1868 | Anna | Michael Husić | Katharina Kambič | 01731 / b163 |
 | 3. 9. 1870 | Katharina | Mihael Husić | Katharina Kambič | 01731 / b182 |
 | 3./4. 4. 1873 | Maria | Michael Husić | Katharina Kambič | 04104 / b028 |
 | 11./12. 2. 1875 | Michael | Michael Flušič [~] | Katharina Kambič | 04104 / b049 |
@@ -1696,8 +1696,8 @@ Skupaj 1586 vpisov; 81 različnih hišnih številk (1–88, ne vse so zasedene);
 | 9. 8. 1840 | Maria | Mathias Krischan | Maria Milch | 01730 / b074 |
 | 23. 2. 1844 | Anna | Johann Krischan | Anna Filak | 01730 / b101 |
 | 15. 12. 1847 | Katharina | Johann Krischan | Anna Filak | 01730 / b141 |
-| 10. 1. 1869 | Anna (dvojčica) | Anton Kure [~] | Anna Križan | 01731 / b166 |
-| 10. 1. 1869 | Maria (dvojčica, † 13. 9. 1938) | Anton Kure [~] | Anna Križan | 01731 / b166 |
+| 10. 1. 1869 | Anna (dvojčica) | Anton Kure | Anna Križan | 01731 / b166 |
+| 10. 1. 1869 | Maria (dvojčica, † 13. 9. 1938) | Anton Kure | Anna Križan | 01731 / b166 |
 | 11. 8. 1870 | Mathias | Anton Kure [~] | Anna Križan | 01731 / b181 |
 | 21. 12. 1873 | Barbara | Anton Kure | Barbara Križan | 04104 / b036 |
 | 16. 9. 1876 | Nicolaus | Anton Kure | Barbara Križan | 04104 / b073 |
@@ -1744,7 +1744,7 @@ Skupaj 1586 vpisov; 81 različnih hišnih številk (1–88, ne vse so zasedene);
 | 6. 10. 1862 | N. (mrtvorojen) | Mathias Verbiščar | **Anna Pezdirec** | 01731 / b109 |
 | 16. 2. 1864 | Johann | Mathias Verbiščar | **Anna Pezdirec** | 01731 / b119 |
 | 22. 12. 1865 | Nicolaus | Mathias Verbiščar | **Anna Pezdirec** | 01731 / b134 |
-| 9. 10. 1868 | Anna | Mathias Verbiščar [~] | Anna Pezdirec | 01731 / b163 |
+| 9. 10. 1868 | Anna | Mathias Verbiščar | Anna Pezdirec | 01731 / b163 |
 | 23. 7. 1872 | Maria | Mathias Verbiščar [~] | Anna Pezdirec | 04104 / b020 |
 | 22./23. 5. 1875 | Catharina | Mathias Verbžar [~] | Anna Pezdirec | 04104 / b052 |
 
