@@ -1714,10 +1714,10 @@ Opomba: na b130 ni gribljskih vpisov.
 | Slika | Datum | Otrok | Hiša | Oče | Mati | Botra / boter |
 |---|---|---|---|---|---|---|
 | b129 | 20. 7. 1880 | Anna | Griblje 27 | Jakob Kuhar | Anna, roj. Križan | Johann Požek, Katharina Milek |
-| b131 | 12./13. 9. 1880 | Nicolaus | Griblje 10 | Nicolaus Kure | Catharina Hušič | Markus Škala [~], Margaretha Kralj |
+| b131 | 12./13. 9. 1880 | Nicolaus | Griblje 10 | Nicolaus Kure | Catharina Hušič | Markus Škala, Margaretha Kralj |
 | b131 | 24. 9. 1880 | Anna | Griblje 43 | Johann Lasič | Maria, roj. Brula | Markus Straus, Katharina Klobučar |
 | b132 | 15./16. 10. 1880 | Johann | Griblje 18 | Georg Šimec | Anna Milek | Mathias Žunič, Maria Jakoščič |
-| b132 | 23./24. 10. 1880 | Katharina | Griblje 33 | Mathias Pehlić | Maria, roj. Hušič | Johann Pezdirec, Barbara Pezdirec |
+| b132 | 23./24. 10. 1880 | Katharina | Griblje 33 | Mathias Dehlič | Maria, roj. Husič | Johann Pezdirec, Barbara Pezdirec |
 | b132 | 29. 10. 1880 | Katharina | Griblje 29 | Peter Milek | Anna Križan | Ivan Adlešič, Barbara Požek |
 
 **Opažanja dela 32 (04104):** 6 vpisov; v tej knjigi skupaj 185, v vseh knjigah 962.
@@ -1728,8 +1728,8 @@ Opomba: na b135 ni gribljskih vpisov; na tej strani se leto 1880 zaključi (»Fi
 
 | Slika | Datum | Otrok | Hiša | Oče | Mati | Botra / boter |
 |---|---|---|---|---|---|---|
-| b133 | 4./5. 11. 1880 | Maria | Griblje 77 | Georg Požek | Katharina, roj. Križan | Anton Kure, Maria Tretar [~] |
-| b134 | 1./2. 12. 1880 | Barbara | Griblje 5 | — (oče ni vpisan) | Maria Strucelj [~] | Jakob Totter [~], Dorothea Križan |
+| b133 | 4./5. 11. 1880 | Maria | Griblje 77 | Georg Požek | Katharina, roj. Križan | Anton Kure, Maria Tutar |
+| b134 | 1./2. 12. 1880 | Barbara | Griblje 5 | — (oče ni vpisan) | Maria Strucelj | Jakob Totter, Dorothea Križan |
 | b136 | 1. 1. 1881 | Agnes | Griblje 55 | Nikolaus Šimec | Maria, roj. Pezdirec | Markus Straus, Anna Kuhar |
 
 **Opažanja dela 33 (04104):** 3 vpisi; v tej knjigi skupaj 188, v vseh knjigah 965.
@@ -1740,7 +1740,7 @@ Opomba: na b137 ni gribljskih vpisov.
 
 | Slika | Datum | Otrok | Hiša | Oče | Mati | Botra / boter |
 |---|---|---|---|---|---|---|
-| b138 | 17. 4. 1881 | Mathias | Griblje 27 | — (oče ni vpisan) | Anna Hušič | Mathias Pehlić, Anna Šimec |
+| b138 | 17. 4. 1881 | Mathias | Griblje 27 | — (oče ni vpisan) | Anna Hušič | Mathias Dehlič, Anna Šimec |
 | b139 | 4. 6. 1881 | Dorothea | Griblje 3 | Peter Križan | Dorothea, roj. Križan | Georg Šimec, Katharina Strucelj |
 | b140 | 10. 6. 1881 | Georg | Griblje 38 | Georg Šimec | Anna Križan | Jakob Totter [~], Anna Dragoš |
 

@@ -154,7 +154,7 @@ Skupaj 1586 vpisov; 81 različnih hišnih številk (1–88, ne vse so zasedene);
 | 17. 3. 1871 | Joseph | Johann Štrucelj | Maria Starašinić | 04104 / b006 |
 | 18. 1. 1873 | Mathias | Johann Štrucelj | Maria Starašinić | 04104 / b026 |
 | 24./25. 1. 1875 | Anna | Johann Štrucelj | Maria Starašinič | 04104 / b048 |
-| 1./2. 12. 1880 | Barbara | — (oče ni vpisan) | Maria Strucelj [~] | 04104 / b134 |
+| 1./2. 12. 1880 | Barbara | — (oče ni vpisan) | Maria Strucelj | 04104 / b134 |
 | 11./12. 10. 1882 | Barbara | Peter Brinc | Maria Starašinič, vdova Strucelj | 04104 / b156 |
 | 7. 3. 1884 | Peter | Peter Brinc | Maria, roj. Starašinič | 04104 / b175 |
 | 18. 12. 1884 | Agnes | Johann Jakoščič | Maria, roj. Urh | 04104 / b185 |
@@ -1023,7 +1023,7 @@ Skupaj 1586 vpisov; 81 različnih hišnih številk (1–88, ne vse so zasedene);
 | 14. 7. 1872 | Mathias | Mathias Dehlič | Maria Husić | 04104 / b020 |
 | 24. 3. 1875 | Johann | Mathias Dehlič | Maria Husič | 04104 / b050 |
 | 18. 12. 1877 | Nicolaus | Mathias Dehlič | Maria Husič | 04104 / b092 |
-| 23./24. 10. 1880 | Katharina | Mathias Pehlić | Maria, roj. Hušič | 04104 / b132 |
+| 23./24. 10. 1880 | Katharina | Mathias Dehlič | Maria, roj. Husič | 04104 / b132 |
 
 ## Griblje 34 — 28 krstov
 

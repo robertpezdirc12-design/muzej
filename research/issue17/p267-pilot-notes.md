@@ -1911,3 +1911,8 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 
 - Preverjene slike 1880 (dela 30–32); popravki v p268 in izpeljanih datotekah. Na b130 ni gribljskih vpisov.
 - Popravki: b123 oče Katharina-e (h. 1) Johann Adlešič (ne Jalšič); b124 boter Ana-e (h. 35) Georg Željko (ne Koško); b125 starša Ana-e (h. 74) Mathias Kambič (ne Rambič) in Katharina, roj. Brinc (ne Borine); b126 starša Ana-e (h. 19) potrjena Johann Križe in Maria Sodec ter mati Maria-e (h. 37) Katharina, roj. Kambič (ne Rambič); b127 oče Petra (h. 7) Andreas Totter (ne Foster) in mati Joannes-a (h. 31) Maria, roj. Brinc (ne Pinc); b128 oče Joannes-a (h. 24) potrjen Mathias Porin in botra Maria Stubler (ne Stibler).
+
+## Nadaljevanje 333: Preverba negotovih branj 04104, slike b131–b138 (P714–P715)
+
+- Preverjene slike 1880–1881 (dela 32–34); popravki v p268 in izpeljanih datotekah. Na b135 se leto 1880 zaključi (»Finis«), na b137 ni gribljskih vpisov.
+- Popravki: b131 boter Nicolaus-a (h. 10) potrjen Markus Škala; b132 oče Katharina-e (h. 33) Mathias Dehlič (ne Pehlić); b133 botra Maria-e (h. 77) Maria Tutar (ne Tretar); b134 mati Barbara-e (h. 5) potrjena Maria Strucelj in boter Jakob Totter; b138 boter Mathias-a (h. 27) Mathias Dehlič (ne Pehlić).

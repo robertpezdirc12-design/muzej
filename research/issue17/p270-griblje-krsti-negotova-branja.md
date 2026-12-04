@@ -9,7 +9,7 @@ Pregled je izpeljan iz registra `p269-griblje-krsti-register.csv` (prepis p268, 
 | 01729 | 516 | 115 | 26 | 43 | 86 | 8 |
 | 01730 | 352 | 82 | 33 | 43 | 74 | 4 |
 | 01731 | 425 | 208 | 86 | 100 | 168 | 2 |
-| 04104 | 293 | 32 | 8 | 11 | 19 | 0 |
+| 04104 | 293 | 29 | 8 | 10 | 16 | 0 |
 
 Kontrolni seznam (očetov ali materin priimek negotov/manjka): **298 vpisov**. Pri preverbi ima prednost očetov priimek, ker nosi družinsko pripadnost otroka v poznejših virih.
 
@@ -292,7 +292,7 @@ Kontrolni seznam (očetov ali materin priimek negotov/manjka): **298 vpisov**. P
 | 04104 / b081 | 23. 3. 1877 | Maria | 56 | Daniel [~] | Anna Tomec | očetov priimek |
 | 04104 / b102 | 2./3. 10. 1878 | Johann | 6 | — (oče ni vpisan) | Maria Jakoščič | očetov priimek |
 | 04104 / b109 | 19./20. 4. 1879 | Georg | 34 | — (oče ni vpisan) | Anna Filak | očetov priimek |
-| 04104 / b134 | 1./2. 12. 1880 | Barbara | 5 | — (oče ni vpisan) | Maria Strucelj [~] | očetov priimek, materin priimek |
+| 04104 / b134 | 1./2. 12. 1880 | Barbara | 5 | — (oče ni vpisan) | Maria Strucelj | očetov priimek |
 | 04104 / b138 | 17. 4. 1881 | Mathias | 27 | — (oče ni vpisan) | Anna Hušič | očetov priimek |
 | 04104 / b148 | 8. 1. 1882 | Anna | 45 | — (oče ni vpisan) | Anna Straus | očetov priimek |
 | 04104 / b148 | 21. 1. 1882 | Maria | 15 | Johann Krasovec [~] | Maria Butala | očetov priimek |
