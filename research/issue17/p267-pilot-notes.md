@@ -2840,3 +2840,9 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 - V `p271` dodan del 18 knjige 01735: slike b053–b055 (september 1838 – februar 1839), 8 gribljskih vpisov; skupaj zdaj 504 vpisov.
 - Pesdirz: mrtvorojeni sin Matthiasa Pesdirza (15. 2. 1839, h. 50).
 - Naslednji korak: 01735 b056 naprej.
+
+### §486 (P932): Mrliški prepis 01735 b056–b058
+
+- V `p271` dodan del 19 knjige 01735: slike b056–b058 (julij 1839 – februar 1840), 4 gribljski vpisi; skupaj zdaj 508 vpisov.
+- Pesdirz: Marcus (6. 2. 1842 [prav 1840], h. 50, 70).
+- Naslednji korak: 01735 b059 naprej.

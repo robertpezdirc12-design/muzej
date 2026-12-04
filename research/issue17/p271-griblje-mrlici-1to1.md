@@ -850,3 +850,14 @@ V tem delu knjige so vzroki smrti deloma vpisani nemško (v kurzivi); prepisani 
 | b055 | 15. 2. 1839 | sin Matthiasa Pesdirza (brez imena) | 50 | m | — | v viru »Sohn d. Matthias Pesdirz«, todtgeboren |
 
 **Opažanja dela 18 (01735):** 8 gribljskih vpisov; med njimi mrtvorojeni sin Matthiasa Pesdirza (15. 2. 1839, h. 50).
+
+## Knjiga 01735, del 19: slike b056–b058 (julij 1839 – februar 1840)
+
+| Slika | Datum | Pokojni/-a | Hiša | Spol | Starost | Vzrok / opomba |
+|---|---|---|---|---|---|---|
+| b056 | 22. 7. 1839 | Johann Maloshizh [~] | 27 | m | 48 | Abzehrung [~] |
+| b057 | 12. 9. 1839 | Anna Milich [~] | 22 | ž | 28 | Abzehrung [~] |
+| b058 | 24. 1. 1840 | Katharina Miszing [~] | 10 | ž | 14 | [~] |
+| b058 | 6. 2. 1840 | Marcus Pesdirz | 50 | m | 70 | Altersschwäche [~]; v viru »Marcus Pesdirz« |
+
+**Opažanja dela 19 (01735):** 4 gribljski vpisi.
