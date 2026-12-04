@@ -2317,3 +2317,10 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 
 - b018: oče Josepha (10. 3. 1850, h. 4) **Georg Lustik** (mati Katharina Puja).
 - Brez spremembe: b017 mati Marie (Mathias Lirič) »Katharina …mabič…« in mati Georga (Georg Jakoščič) »Katharina Lu…inz« — tudi na 3–4× celicah neenolično; b019 N. Milch (mrtvorojen): stolpca staršev prazna, le opombi »notgetauftes … Kind« / »todtgeboren« — starša v viru nista vpisana.
+
+## Nadaljevanje 402: Ponovna preverba 01731 b015/b016/b024/b026 (P844) — brez sprememb
+
+- b015 Agnes (h. 69): poravnava celice staršev z levo stranjo nezanesljiva, očetovo ime/priimek in materin priimek tudi na 3× neenolična.
+- b016 Katharina (21. 12. 1849, h. 32): oče Mathias »Schw…«, mati Maria »Ro…čič« — neenolično, ne siliti (prim. potrjeni Maria Švenig pri b003 ni isti vpis).
+- b024 Maria (h. 39): oče Joseph »Al…inz« (Inwohner) — neenolično.
+- b026: mati Marie (Michael Michalič) Anna »…brinz«, mati Katharine (Mathias Filak) Katharina »…ap…in«, mati Josepha (Georg Skala) Helena »…oitzel« — vse tudi na 3× celicah neenolično.
