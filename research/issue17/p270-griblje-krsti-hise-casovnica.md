@@ -95,7 +95,7 @@ Skupaj 1586 vpisov; 81 različnih hišnih številk (1–88, ne vse so zasedene);
 | 11. 5. 1840 | Maria | Peter Krischan | Anna Deklič | 01730 / b072 |
 | 12. 8. 1843 | Johann | Peter Krischan | Anna Deklič | 01730 / b097 |
 | 2. 9. 1844 | Marcus | Marcus Dragoš | Catharina Dragoš | 01730 / b106 |
-| 24. 1. 1846 | Maria | Georg [~] | Maria [~] | 01730 / b119 |
+| 24. 1. 1846 | Maria | Georg Ludwig | Maria [~] | 01730 / b119 |
 | 2. 3. 1847 | Maria (nezakonska) | — (nezakonski) | Antonia Novak | 01730 / b132 |
 | 24. 5. 1849 | Barbara | Markus Mihalič | Anna [~] | 01731 / b011 |
 | 9. 7. 1850 | Peter | Anton Jakoščič | Maria Šulbe | 01731 / b023 |
@@ -501,7 +501,7 @@ Skupaj 1586 vpisov; 81 različnih hišnih številk (1–88, ne vse so zasedene);
 | 6. 7. 1824 | Peter | Stanislaus Kral | Catharina Lukanič | 01729 / b180 |
 | 7./8. 4. 1842 | Anna | Johann Kralj | Margaretha Jakša | 01730 / b088 |
 | 28. 5. 1844 | Johann | Johann Kralj | Margaretha Jakša | 01730 / b103 |
-| 2. 12. 1845 | Johann | Martin [~] | **Catharina Pedirz** [~] | 01730 / b116 |
+| 2. 12. 1845 | Johann | Mathias Šimic | Catharina Pedirz | 01730 / b116 |
 | 1. 11. 1848 | Johann | Anton Jakoščič | Anna Štegina | 01731 / b007 |
 | 27. 3. 1849 | Georg | Johann Paul | Margaretha Jakoščič | 01731 / b009 |
 | 20. 3. 1851 | Anna | Johann Paul | Margaretha Jakoščič | 01731 / b028 |

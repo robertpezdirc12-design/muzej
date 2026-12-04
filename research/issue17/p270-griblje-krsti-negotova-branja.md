@@ -7,11 +7,11 @@ Pregled je izpeljan iz registra `p269-griblje-krsti-register.csv` (prepis p268, 
 | Knjiga | Vpisov | Vpisov z vsaj enim [~] | [~] pri očetu | [~] pri materi | [~] pri botrih | [~] pri otroku/datumu |
 |---|---:|---:|---:|---:|---:|---:|
 | 01729 | 516 | 99 | 9 | 18 | 83 | 8 |
-| 01730 | 352 | 80 | 28 | 39 | 72 | 4 |
+| 01730 | 352 | 80 | 26 | 38 | 72 | 4 |
 | 01731 | 425 | 154 | 26 | 42 | 139 | 1 |
 | 04104 | 293 | 2 | 1 | 0 | 1 | 0 |
 
-Kontrolni seznam (očetov ali materin priimek negotov/manjka): **168 vpisov**. Pri preverbi ima prednost očetov priimek, ker nosi družinsko pripadnost otroka v poznejših virih.
+Kontrolni seznam (očetov ali materin priimek negotov/manjka): **167 vpisov**. Pri preverbi ima prednost očetov priimek, ker nosi družinsko pripadnost otroka v poznejših virih.
 
 ## Kontrolni seznam
 
@@ -66,8 +66,7 @@ Kontrolni seznam (očetov ali materin priimek negotov/manjka): **168 vpisov**. P
 | 01730 / b108 | 10. 1. 1845 | Maria | 66 | (oče ni vpisan) | Anna Krischan | očetov priimek |
 | 01730 / b113 | 4. 8. 1845 | Jakob | 26 | — (oče ni vpisan) | Barbara Lirič | očetov priimek |
 | 01730 / b113 | 31. 8. 1845 | Anna |  | [~] | Anna [~] | očetov priimek, materin priimek |
-| 01730 / b116 | 2. 12. 1845 | Johann | 17 | Martin [~] | **Catharina Pedirz** [~] | očetov priimek, materin priimek |
-| 01730 / b119 | 24. 1. 1846 | Maria | 3 | Georg [~] | Maria [~] | očetov priimek, materin priimek |
+| 01730 / b119 | 24. 1. 1846 | Maria | 3 | Georg Ludwig | Maria [~] | materin priimek |
 | 01730 / b121 | 18. 3. 1846 | Georg | 26 | Mathias [~] | Maria [~] | očetov priimek, materin priimek |
 | 01730 / b122 | 31. 5. 1846 | Maria in Anna (dvojčici) | 8 | Michael Jakoščič | Barbara [~] | materin priimek |
 | 01730 / b125 | 1. 9. 1846 | Michael | 88 | **Marcus Pedirz** | Katharina [~] | materin priimek |

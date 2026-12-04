@@ -2251,3 +2251,9 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 - b109: mati Mathias (nezakonski, h. 67, 1845) **Maria Ochwalt** (v viru z opombo, da je služkinja iz Suche v kočevski okolici »in Gottschee«).
 - b113: mati Marie (h. 9, 1845) **Maria Weiß** (zapis »Weißin«, Johann Jakoščič).
 - Brez spremembe: b021 Katharina »Schinen…« (1832), b076 (oče Josepha naveden z daljšo nemško izjavo v stolpcu očeta; ime tudi na povečavi neenolično).
+
+## Nadaljevanje 392: Ponovna preverba 01730 b116–b125 (P826–P827)
+
+- b116 (popravek): oče Johanna (h. 17, 1845) ni Martin, ampak **Mathias Šimic**; mati **Catharina Pedirz** potrjena.
+- b119: oče Marie (h. 3, 1846) **Georg Ludwig**; materin priimek (»Jer…loviz«) tudi na 4× povečavi neenoličen.
+- Brez spremembe: b121 (Mathias »Lu…ig« × Maria »Du…liz«), b122 (Barbara pri Michaelu Jakoščiču, h. 8 — zapis se ne ujema enolično s Šimic iz 1842, ne silim istovetnosti), b125 (Marcus »Po…« × Katharina »Lin…viz«, h. 88).

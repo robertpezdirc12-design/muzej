@@ -429,7 +429,7 @@ Na b025 ni gribljskih vpisov.
 | b115 | 25. 10. 1845 | Martin | Griblje 20 | **Marcus Pedirz** | Anna Krischan | Michael Milch [~], [~] |
 | b115 | 31. 10. 1845 | Nikolaus | Griblje 28 | Georg Brinc | Anna Filak | Georg [~], Maria [~] |
 | b116 | 17. 11. 1845 | Katharina | Griblje 74 | Martin Brinc | Dorothea Lieberig | Georg [~], [~] |
-| b116 | 2. 12. 1845 | Johann | Griblje 17 | Martin [~] | **Catharina Pedirz** [~] | Mathias [~], Catharina [~] |
+| b116 | 2. 12. 1845 | Johann | Griblje 17 | Mathias Šimic | Catharina Pedirz | Mathias [~], Catharina [~] |
 
 **Opažanja dela 18 (samo prepis):** od sredine 1845 se pisava v knjigi spremeni in je precej težje berljiva — negotova branja so označena [~] in jih bo treba ob koncu knjige posebej preveriti. Slika b114 brez jasno berljivega gribljskega vpisa. Skupaj: **299 vpisov**.
 
@@ -440,7 +440,7 @@ Na b025 ni gribljskih vpisov.
 | b117 | 15. 12. 1845 | Anton | Griblje 7 | Johann Tošer | Helena Strauss | [~], [~] |
 | b118 | 6. 1. 1846 | Maria | Griblje 16 | Mathias Filak | Anna Gregorič | Mathias [~], [~] |
 | b118 | 22. 1. 1846 | Georg | Griblje 6 | Johann Jakoščič | Anna Dragoš | Johann [~], Katharina [~] |
-| b119 | 24. 1. 1846 | Maria | Griblje 3 | Georg [~] | Maria [~] | [~], [~] |
+| b119 | 24. 1. 1846 | Maria | Griblje 3 | Georg Ludwig | Maria [~] | [~], [~] |
 | b119 | 3. 2. 1846 | Dorothea | Griblje 16 | Mathias Klobučar | Katharina Jakoščič | Andreas [~], Anna [~] |
 | b121 | 3. 3. 1846 | Anna | Griblje 68 | Marcus Vuk | Maria Starošinič | **Mathias Pedirz**, [~] |
 | b121 | 18. 3. 1846 | Georg | Griblje 26 | Mathias [~] | Maria [~] | Nicolaus Milch, [~] |
