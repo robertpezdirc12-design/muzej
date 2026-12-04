@@ -145,10 +145,10 @@ Izpeljano programsko iz imenskega prepisa `p268-griblje-krsti-1to1.md` (skripta 
 | Šimic | 91 |
 | Požek | 79 |
 | Krischan | 74 |
+| Milek | 71 |
 | Malešič | 71 |
 | Brodarič | 71 |
 | Pošek | 70 |
-| Milek | 69 |
 | Urik | 67 |
 | Strauss | 53 |
 | Peček | 52 |

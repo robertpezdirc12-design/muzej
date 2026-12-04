@@ -1149,11 +1149,11 @@ Slika b001 je platnica, b002 naslovni list (»Podzemelj R 1848–1870«). Nova k
 
 | Slika | Datum | Otrok | Hiša | Oče | Mati | Botra / boter |
 |---|---|---|---|---|---|---|
-| b147 | 22. 4. 1867 | Jure | Griblje 1 | Nicol Želko | Anna Jakoščič [~] | Mih. Jakoščič, Mara Jakoščič |
-| b148 | 16./17. 5. 1867 | Maria (nezakonska [~]) | Griblje 70 | — | Maria Rom [~] | Anton Brodarič [~], Dora Pezdirec |
+| b147 | 22. 4. 1867 | Jure | Griblje 1 | Nicol Želko | Anna Jakoščič | Mih. Jakoščič, Mara Jakoščič |
+| b148 | 16./17. 5. 1867 | Maria (nezakonska [~]) | Griblje 70 | — | Maria Rom | Anton Brodarič, Dora Pezdirec |
 | b148 | 3. 6. 1867 | Maria | Griblje 14 | Mich. Pezdirec | Anna Brinc | Mathe Jakoščič, Mara Jakoščič |
-| b149 | 20. 7. 1867 | Margarita | Griblje 34 | Janez Filak | Ana Pehlič | Jure Želko, Ana Kraus [~] |
-| b150 | 7./8. 8. 1867 | Maria | Griblje 6 | Janez Štrucelj | Maria Karašinič [~] | Matija Štrucelj, Margarita [~] |
+| b149 | 20. 7. 1867 | Margarita | Griblje 34 | Janez Filak | Ana Dehlič | Jure Želko, Ana Štraus |
+| b150 | 7./8. 8. 1867 | Maria | Griblje 6 | Janez Štrucelj | Maria Harasinić | Matija Štrucelj, Margarita [~] |
 | b150 | 2. 9. 1867 | Janez | Griblje 9 | Janez Jakoščič | Maria Jakoščič | Miko Želko, Ana Dragos |
 
 **Opažanja dela 37 (01731):** 6 vpisov; v tej knjigi skupaj 363, v obeh knjigah 715. Michael Pezdirec × Anna Brinc (h.14) nadaljujeta serijo otrok (1860, 1863, 1865, 1867).
@@ -1162,15 +1162,15 @@ Slika b001 je platnica, b002 naslovni list (»Podzemelj R 1848–1870«). Nova k
 
 | Slika | Datum | Otrok | Hiša | Oče | Mati | Botra / boter |
 |---|---|---|---|---|---|---|
-| b151 | 9. 9. 1867 | Katarina | Griblje 23 | Mathias Brinc | Maria Milih [~] | Jožef Štrucelj, Maria Urh |
-| b151 | 24. 9. 1867 | Ana | Griblje 10 | Marko Kure [~] | Ana Skala | Jure Tašič, Margareta Kralj |
+| b151 | 9. 9. 1867 | Katarina | Griblje 23 | Mathias Brinc | Maria Milek | Jožef Štrucelj, Maria Urh |
+| b151 | 24. 9. 1867 | Ana | Griblje 10 | Marko Kure | Ana Skala | Jure Tašič, Margareta Kralj |
 | b152 | 26. 10. 1867 | Andreas | Griblje 7 | Andreas Totter | Margareta Štrucelj | Jožef Štrucelj, Mara Štrucelj |
 | b152 | 2. 11. 1867 | Maria | Griblje 67 | Matija Jakoščič | Maria Perdirec | Jure Perdirec, Katarina Novak |
-| b152 | 23. 11. 1867 | Marko | Griblje 53 | Janez Pezdirec | Ana [~] | Matija Dragoš [~], Maria Pezdirec |
-| b153 | 24. 11. 1867 | Andreas | Griblje 21 | Janez Peček | Bara [~] | Mathias Milič [~], Mara Kukar [~] |
+| b152 | 23. 11. 1867 | Marko | Griblje 53 | Janez Pezdirec | Ana Judič | Matija Dragoš, Maria Pezdirec |
+| b153 | 24. 11. 1867 | Andreas | Griblje 21 | Janez Peček | Bara Verbiščar | Mathias Milek, Mara Kukar |
 | b153 | 27./28. 11. 1867 | Nikolaus († 17. 11. 1943) | Griblje 60 | Jure Želko | Katarina Križan | Jure Filak, Margareta Pezdirec |
 | b153 | 4. 12. 1867 | Joanes | Griblje 50 | Georg Pezdirec | Margareta Pezdirec | Jožef Štrucelj, Margareta Kralj |
-| b153 | 17. 12. 1867 | Maria | Griblje 70 | Mathias Pezdirec | Dora Jakoščič | Mathias Stubler [~], Anna Jakoščič |
+| b153 | 17. 12. 1867 | Maria | Griblje 70 | Mathias Pezdirec | Dora Jakoščič | Mathias Stubler, Anna Jakoščič |
 
 **Opažanja dela 38 (01731):** 9 vpisov; v tej knjigi skupaj 372, v obeh knjigah 724. Slika b154 (začetek 1868) brez gribljskih vpisov. Nove družine: Georg Pezdirec × Margareta Pezdirec (h.50) in Mathias Pezdirec × Dora Jakoščič (h.70); Janez Pezdirec h.53 nadaljuje (prim. Nothgetauft 1866).
 

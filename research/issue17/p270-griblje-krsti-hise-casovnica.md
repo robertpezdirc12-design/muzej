@@ -40,7 +40,7 @@ Skupaj 1586 vpisov; 81 različnih hišnih številk (1–88, ne vse so zasedene);
 | 13. 2. 1862 | Maria | Miko [~] | Anna Žunič | 01731 / b105 |
 | 29. 6. 1863 | Peter | Nikolaus Želko | Anna Žunič | 01731 / b114 |
 | 21. 2. 1866 | Maria | Nikola Želko | Anna Jakoščič | 01731 / b136 |
-| 22. 4. 1867 | Jure | Nicol Želko | Anna Jakoščič [~] | 01731 / b147 |
+| 22. 4. 1867 | Jure | Nicol Želko | Anna Jakoščič | 01731 / b147 |
 | 15. 3. 1869 | Nicolaus | Mirko Želko | Anna Jakoščič | 01731 / b169 |
 | 25. 7. 1871 | Johann | Nicolaus Želko | Anna Jakoščič | 04104 / b010 |
 | 4. 7. 1873 | Johann | Nicolaus Želko | Anna Žunić | 04104 / b031 |
@@ -196,7 +196,7 @@ Skupaj 1586 vpisov; 81 različnih hišnih številk (1–88, ne vse so zasedene);
 | 4. 3. 1858 | Maria | Georg [~] | Katharina Krizman | 01731 / b074 |
 | 10. 6. 1859 | Margareth | Josip Jakoščič | Anna Dragos | 01731 / b084 |
 | 23. 11. 1865 | Katarina | Mathias Jakoščič | Anna Želko | 01731 / b133 |
-| 7./8. 8. 1867 | Maria | Janez Štrucelj | Maria Karašinič [~] | 01731 / b150 |
+| 7./8. 8. 1867 | Maria | Janez Štrucelj | Maria Harasinić | 01731 / b150 |
 | 9./10. 11. 1868 | Mathias | Mathias Jakoščič | Anna Želko | 01731 / b164 |
 | 25. 11. 1871 | Maria | Mathias Jakoščič | Anna Želko | 04104 / b013 |
 | 20. 12. 1873 | Anna | Mathias Jakoščič | Anna Želko | 04104 / b036 |
@@ -329,7 +329,7 @@ Skupaj 1586 vpisov; 81 različnih hišnih številk (1–88, ne vse so zasedene);
 | 18. 8. 1856 | Maria | Johann Dragoš | Anna Dragoš | 01731 / b060 |
 | 14. 3. 1860 | Maria | Markus Kure | Anna Skala | 01731 / b089 |
 | 16. 11. 1864 | Markus | Markus Kure | Anna Skala | 01731 / b125 |
-| 24. 9. 1867 | Ana | Marko Kure [~] | Ana Skala | 01731 / b151 |
+| 24. 9. 1867 | Ana | Marko Kure | Ana Skala | 01731 / b151 |
 | 22. 12. 1871 | Barbara | Marius Kure [~] | Anna Skala | 04104 / b013 |
 | 12./13. 9. 1880 | Nicolaus | Nicolaus Kure | Catharina Hušič | 04104 / b131 |
 
@@ -656,7 +656,7 @@ Skupaj 1586 vpisov; 81 različnih hišnih številk (1–88, ne vse so zasedene);
 | 29. 1. 1862 | Maria | Johann Peček | Barbara Verbiščar | 01731 / b104 |
 | 10. 8. 1864 | Mathias | Johann Peček | Barbara Verbiščar | 01731 / b123 |
 | 10. 8. 1864 | Barbara | Johann Peček | Barbara Verbiščar | 01731 / b123 |
-| 24. 11. 1867 | Andreas | Janez Peček | Bara [~] | 01731 / b153 |
+| 24. 11. 1867 | Andreas | Janez Peček | Bara Verbiščar | 01731 / b153 |
 | 1. 1. 1885 | Mathias | Johann Požek | Maria, roj. Prime [~] | 04104 / b186 |
 
 ## Griblje 22 — 27 krstov
@@ -717,7 +717,7 @@ Skupaj 1586 vpisov; 81 različnih hišnih številk (1–88, ne vse so zasedene);
 | 21. 4. 1855 | Georg | Michael [~] | Maria [~] | 01731 / b052 |
 | 28. 12. 1861 | Maria | Mathias Brinc | Maria Milch | 01731 / b103 |
 | 7. 1. 1864 | Mathias | Mathias Brinc | Maria Milch | 01731 / b118 |
-| 9. 9. 1867 | Katarina | Mathias Brinc | Maria Milih [~] | 01731 / b151 |
+| 9. 9. 1867 | Katarina | Mathias Brinc | Maria Milek | 01731 / b151 |
 | 21. 2. 1871 | Joanes | Mathias Brinc | Maria Millik | 04104 / b005 |
 
 ## Griblje 24 — 56 krstov
@@ -1050,7 +1050,7 @@ Skupaj 1586 vpisov; 81 različnih hišnih številk (1–88, ne vse so zasedene);
 | 30. 10. 1861 | Maria | Ivan Filak | Anna Dehlič | 01731 / b102 |
 | 4. 9. 1863 | Barbara | Johann Filak | Anna Dehlić | 01731 / b115 |
 | 28. 8. 1865 | Johann | Johann Filak | Anna Dehlić | 01731 / b131 |
-| 20. 7. 1867 | Margarita | Janez Filak | Ana Pehlič | 01731 / b149 |
+| 20. 7. 1867 | Margarita | Janez Filak | Ana Dehlič | 01731 / b149 |
 | 12. 9. 1869 | Dora († 24. 7. 1940) | Janez Filak | Anna Pehlič | 01731 / b173 |
 | 2. 4. 1873 | Mathias | Johann Filak | Anna Pehlič | 04104 / b028 |
 | 7./8. 2. 1875 | Catharina | Johann Filak | Anna Pehlič | 04104 / b049 |
@@ -1534,7 +1534,7 @@ Skupaj 1586 vpisov; 81 različnih hišnih številk (1–88, ne vse so zasedene);
 | 4. 11. 1860 | Catharina | **Josip Perdirec** | Maria Brinc | 01731 / b095 |
 | 26. 3. 1865 | Anna | **Joanes Pezdirec** | Anna [~] | 01731 / b128 |
 | 25. 11. 1866 | otrok, krščen v sili (Nothgetauft) | Janez Pezdirec | Anna Perdirec | 01731 / b144 |
-| 23. 11. 1867 | Marko | Janez Pezdirec | Ana [~] | 01731 / b152 |
+| 23. 11. 1867 | Marko | Janez Pezdirec | Ana Judič | 01731 / b152 |
 | 30. 9. 1870 | Joanes | Joanes Pezdirec | Anna Perdirec | 01731 / b183 |
 | 3. 10. 1873 | Nicolaus | Johann Pezdirec | Anna Perdirec | 04104 / b034 |
 | 15. 9. 1876 | Maria | Joannes Pezdirec | Anna Terdič | 04104 / b073 |
@@ -1865,7 +1865,7 @@ Skupaj 1586 vpisov; 81 različnih hišnih številk (1–88, ne vse so zasedene);
 | 3. 7. 1822 | Hellena | Franz Pichler [~] | Hellena Jankiel | 01729 / b170 |
 | 18. 3. 1835 | Marcus | Marcus Strauss | Maria Malešič | 01730 / b035 |
 | 28. 5. 1859 | N. | Mathias Štraus | Anna Pausic | 01731 / b084 |
-| 16./17. 5. 1867 | Maria (nezakonska [~]) | — | Maria Rom [~] | 01731 / b148 |
+| 16./17. 5. 1867 | Maria (nezakonska [~]) | — | Maria Rom | 01731 / b148 |
 | 17. 12. 1867 | Maria | Mathias Pezdirec | Dora Jakoščič | 01731 / b153 |
 | 2. 10. 1869 | Katharina | Mathe Pezdirec | Dora Jakoščič | 01731 / b174 |
 | 16. 2. 1872 | Mathias | Mathias Pezdirec | Dora Jakoščič | 04104 / b015 |

@@ -1804,3 +1804,8 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 
 - Preverjene slike 1866–1867 (dela 35–36); popravki v p268 in izpeljanih datotekah. Slika b140, b142 in b146 brez gribljskih vpisov (kot že zabeleženo).
 - Popravki: b139 oče Marka (h. 51) Peter Urh, boter Mathias Strucel; b141 starša Ana-e (h. 69) Janez Hušić in Barbara Prijanovič; mati Georg-a (h. 28) Ana Kuthar; b143 mati Margareta-e (h. 42) potrjena kot Katarina Starasinić; mati/boter Petra (h. 20) Katarina Dehlič in Matija Milek; b144 pri Bara-i (h. 72) potrjeni starša Markus Štraus × Katarina Dragos in botra Jure Dragos × Agnes Štrucelj (opomba o smrti brez negotovosti); starša/boter Barbara-e (h. 37) Miha Husič × Katarina Kambič, boter Matija Dehlič.
+
+## Nadaljevanje 312: Preverba negotovih branj 01731, slike b147–b154 (P672–P673)
+
+- Preverjene slike 1867–1868 (dela 37–38); popravki v p268 in izpeljanih datotekah. Slika b154 brez gribljskega vpisa (kot že zabeleženo).
+- Popravki: b147 mati Jure-ta (h. 1) potrjena Anna Jakoščič; b148 mati/boter nezakonske Maria-e (h. 70) potrjena Maria Rom in Anton Brodarič; b149 mati Margarita-e (h. 34) Ana Dehlič (ne Pehlič), botra Ana Štraus (ne Kraus); b150 mati Maria-e (h. 6) Maria Harasinić; b151 mati Katarina-e (h. 23) Maria Milek; oče Ana-e (h. 10) potrjen Marko Kure; b152 mati/boter Marka (h. 53) Ana Judič in potrjen Matija Dragoš; b153 starša/botra Andreas-a (h. 21) Bara Verbiščar, Mathias Milek in Mara Kukar; boter Maria-e (h. 70) potrjen Mathias Stubler.

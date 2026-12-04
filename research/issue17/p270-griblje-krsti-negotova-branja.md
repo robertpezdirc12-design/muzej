@@ -8,10 +8,10 @@ Pregled je izpeljan iz registra `p269-griblje-krsti-register.csv` (prepis p268, 
 |---|---:|---:|---:|---:|---:|---:|
 | 01729 | 516 | 115 | 26 | 43 | 86 | 8 |
 | 01730 | 352 | 82 | 33 | 43 | 74 | 4 |
-| 01731 | 425 | 235 | 92 | 113 | 185 | 2 |
+| 01731 | 425 | 228 | 91 | 107 | 180 | 2 |
 | 04104 | 293 | 78 | 34 | 28 | 36 | 0 |
 
-Kontrolni seznam (očetov ali materin priimek negotov/manjka): **349 vpisov**. Pri preverbi ima prednost očetov priimek, ker nosi družinsko pripadnost otroka v poznejših virih.
+Kontrolni seznam (očetov ali materin priimek negotov/manjka): **343 vpisov**. Pri preverbi ima prednost očetov priimek, ker nosi družinsko pripadnost otroka v poznejših virih.
 
 ## Kontrolni seznam
 
@@ -284,13 +284,7 @@ Kontrolni seznam (očetov ali materin priimek negotov/manjka): **349 vpisov**. P
 | 01731 / b119 | 24. 2. 1864 | N. (mrtvorojen) | 63 | Johann [~] | Maria Simić | očetov priimek |
 | 01731 / b128 | 26. 3. 1865 | Anna | 53 | **Joanes Pezdirec** | Anna [~] | materin priimek |
 | 01731 / b144 | 1. 11. 1866 | mrtvorojeni otrok (Todtgeboren) | 58 | Markus Peček [~] | Anna Brinc | očetov priimek |
-| 01731 / b147 | 22. 4. 1867 | Jure | 1 | Nicol Želko | Anna Jakoščič [~] | materin priimek |
-| 01731 / b148 | 16./17. 5. 1867 | Maria (nezakonska [~]) | 70 | — | Maria Rom [~] | očetov priimek, materin priimek |
-| 01731 / b150 | 7./8. 8. 1867 | Maria | 6 | Janez Štrucelj | Maria Karašinič [~] | materin priimek |
-| 01731 / b151 | 9. 9. 1867 | Katarina | 23 | Mathias Brinc | Maria Milih [~] | materin priimek |
-| 01731 / b151 | 24. 9. 1867 | Ana | 10 | Marko Kure [~] | Ana Skala | očetov priimek |
-| 01731 / b152 | 23. 11. 1867 | Marko | 53 | Janez Pezdirec | Ana [~] | materin priimek |
-| 01731 / b153 | 24. 11. 1867 | Andreas | 21 | Janez Peček | Bara [~] | materin priimek |
+| 01731 / b148 | 16./17. 5. 1867 | Maria (nezakonska [~]) | 70 | — | Maria Rom | očetov priimek |
 | 01731 / b155 | 21. 2. 1868 | Anna | 24 | Johann Brinc | Anna Kraus [~] | materin priimek |
 | 01731 / b160 | 12. 5. 1868 | Anna | 33 | Mathias [~] | Maria Husić | očetov priimek |
 | 01731 / b162 | 17. 8. 1868 | Maria | 65 | Mathias Milih [~] | Margaretha Klobučar | očetov priimek |
