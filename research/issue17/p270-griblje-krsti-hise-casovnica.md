@@ -37,7 +37,7 @@ Skupaj 1586 vpisov; 81 različnih hišnih številk (1–88, ne vse so zasedene);
 | 12. 4. 1854 | Anna | [~] | Maria Klobučar [~] | 01731 / b046 |
 | 7. 11. 1859 | Joanes | Georg Žunič | Katarina Peček | 01731 / b087 |
 | 6. 12. 1859 | Maria | Andreas Totter | Margaretha Strucel | 01731 / b088 |
-| 13. 2. 1862 | Maria | Miko [~] | Anna Žunič | 01731 / b105 |
+| 13. 2. 1862 | Maria | Miko Željko | Anna Žunič | 01731 / b105 |
 | 29. 6. 1863 | Peter | Nikolaus Želko | Anna Žunič | 01731 / b114 |
 | 21. 2. 1866 | Maria | Nikola Želko | Anna Jakoščič | 01731 / b136 |
 | 22. 4. 1867 | Jure | Nicol Želko | Anna Jakoščič | 01731 / b147 |
@@ -254,7 +254,7 @@ Skupaj 1586 vpisov; 81 različnih hišnih številk (1–88, ne vse so zasedene);
 | 1. 1. 1850 | Katharina | Michael Jakoščič | Katharina Jurajščič | 01731 / b016 |
 | 9. 8. 1854 | Katharina | Georg Jakoščič | Anna [~] | 01731 / b048 |
 | 31. 12. 1855 | Maria | Michael Jakoščič | Katharina [~] | 01731 / b057 |
-| 27. 1. 1862 | Agnes | Michael Jakoščič | Katarina [~] | 01731 / b104 |
+| 27. 1. 1862 | Agnes | Michael Jakoščič | Katarina Jurajščič | 01731 / b104 |
 | 25. 4. 1866 | Anna | Michael Jakoščič | Katarina Jurajefčič | 01731 / b138 |
 | 8. 9. 1873 | Maria | Johann Jakoščič | Anna Brodarič | 04104 / b033 |
 | 19. 10. 1876 | Catharina | Joannes Jakoščič | Anna Brodarič | 04104 / b075 |

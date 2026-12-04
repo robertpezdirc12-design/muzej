@@ -2126,3 +2126,10 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 ## Nadaljevanje 370: Ponovna preverba 01731 b097 (P786–P787)
 
 - b097: oče Maria-e (h. 44) **Mathias Krucel** (par Agnes Klobučar); starša Mathias-a (h. 64) dopolnjena: oče **Mathias Verbiščar**, botra **Maria Požek** (par z Anna Pezdirec, isti kot mrtvorojeni otrok h. 64, 1862).
+
+## Nadaljevanje 371: Ponovna preverba 01731 b098–b105 (P788–P789)
+
+- b098: botra Nicolaus-a (h. 58) **Maria Muc** (boter Anton Žilko; prvo branje imena »Marina« popravljeno).
+- b104: mati Agnes-e (h. 8) **Katarina Jurajščič** (par Michael Jakoščič; ista botra kot Maria h. 8, 1855).
+- b105: oče Maria-e (h. 1) **Miko Željko**, botra **Katarina Jakoščič**.
+- b108: botra Jacobus-a (h. 7, Andreas Totter × Margaretha Krucelj) sta plemiška (»v. …«, grofica) in tudi zdaj neenolično berljiva — ostaja [~].

@@ -970,7 +970,7 @@ Slika b001 je platnica, b002 naslovni list (»Podzemelj R 1848–1870«). Nova k
 | b097 | 17. 3. 1861 | Barbara | Griblje 12 | Johann Dragos | Anna Dragos | Anton Jakoščič, Katarina Jakoščič |
 | b098 | 18. 4. 1861 | Marcus | Griblje 42 | **Georg Pezdirec** | Katharina Starasinić | **Markus Pezdirec**, **Maria Pezdirec** |
 | b098 | 18. 4. 1861 | Michael | Griblje 42 | **Georg Pezdirec** | Katharina Starasinić | **Markus Pezdirec**, **Maria Pezdirec** |
-| b098 | 16. 5. 1861 | Nicolaus | Griblje 58 | Markus Peček | Anna Brinc | Anton Žilko, Marina [~] |
+| b098 | 16. 5. 1861 | Nicolaus | Griblje 58 | Markus Peček | Anna Brinc | Anton Žilko, Maria Muc |
 | b098 | 19. 5. 1861 | Markus | Griblje 50 | **Markus Pezdirec** | Margaretha Klepec | **Georg Pezdirec**, Anna Husič |
 
 **Opažanja dela 24 (01731):** 10 vpisov; v tej knjigi skupaj 271, v obeh knjigah 623. Kraj zdaj zapisan »Grublje«. Prvič oblika s črko z: **Pezdirec** (mati Anna h. 64, boter Peter; dvojčka Marcus in Michael, h. 42, oče Georg Pezdirec).
@@ -993,9 +993,9 @@ Slika b001 je platnica, b002 naslovni list (»Podzemelj R 1848–1870«). Nova k
 | b104 | 1. 1. 1862 | Mathias | Griblje 72 | Marko Kraus | Katharina Dragos | Mathias Krucel, Maria Dragos |
 | b104 | 6. 1. 1862 | Katharina | Griblje 33 | Peter Simić | Maria Peček | Mathias Krucel, Maria Stabler |
 | b104 | 27. 1. 1862 | Joanes | Griblje 56 | Johann Simić | Maria Jakoščič | Johann Krizan, Maria Huber |
-| b104 | 27. 1. 1862 | Agnes | Griblje 8 | Michael Jakoščič | Katarina [~] | Ivan Dragos, Katarina Klobučar |
+| b104 | 27. 1. 1862 | Agnes | Griblje 8 | Michael Jakoščič | Katarina Jurajščič | Ivan Dragos, Katarina Klobučar |
 | b104 | 29. 1. 1862 | Maria | Griblje 21 | Johann Peček | Barbara Verbiščar | Ivan Kralj, Katarina Milch |
-| b105 | 13. 2. 1862 | Maria | Griblje 1 | Miko [~] | Anna Žunič | Peter Jakoščič, [~] |
+| b105 | 13. 2. 1862 | Maria | Griblje 1 | Miko Željko | Anna Žunič | Peter Jakoščič, Katarina Jakoščič |
 | b105 | 20. 2. 1862 | Mathias | Griblje 54 | Georg Simić | **Anna Pezdirec** | **Georg Pezdirec**, Katarina Novak |
 | b105 | 20. 3. 1862 | Johann | Griblje 24 | Peter Brinc | Anna Kraus | Josip Krucel, Anna Peček |
 
