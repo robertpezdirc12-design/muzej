@@ -8,10 +8,10 @@ Pregled je izpeljan iz registra `p269-griblje-krsti-register.csv` (prepis p268, 
 |---|---:|---:|---:|---:|---:|---:|
 | 01729 | 516 | 101 | 12 | 20 | 83 | 8 |
 | 01730 | 352 | 81 | 30 | 42 | 72 | 4 |
-| 01731 | 425 | 156 | 33 | 46 | 139 | 1 |
+| 01731 | 425 | 156 | 32 | 46 | 139 | 1 |
 | 04104 | 293 | 2 | 1 | 0 | 1 | 0 |
 
-Kontrolni seznam (očetov ali materin priimek negotov/manjka): **183 vpisov**. Pri preverbi ima prednost očetov priimek, ker nosi družinsko pripadnost otroka v poznejših virih.
+Kontrolni seznam (očetov ali materin priimek negotov/manjka): **182 vpisov**. Pri preverbi ima prednost očetov priimek, ker nosi družinsko pripadnost otroka v poznejših virih.
 
 ## Kontrolni seznam
 
@@ -150,7 +150,6 @@ Kontrolni seznam (očetov ali materin priimek negotov/manjka): **183 vpisov**. P
 | 01731 / b026 | 25. 11. 1850 | Maria | 18 | Michael Michalič | Anna [~] | materin priimek |
 | 01731 / b026 | 17. 12. 1850 | Katharina | 20 | Mathias Filak | Katharina [~] | materin priimek |
 | 01731 / b026 | 17. 12. 1850 | Joseph | 12 | Georg Skala | Helena [~] | materin priimek |
-| 01731 / b029 | 20. 4. 1851 | Georg | 24 | Jakob [~] | Anna Štegina | očetov priimek |
 | 01731 / b029 | 1. 5. 1851 | Joseph | 19 | Mathias [~] | Maria Novak | očetov priimek |
 | 01731 / b029 | 2. 6. 1851 | Maria | 10 | Georg Jakoščič | Katharina [~] | materin priimek |
 | 01731 / b030 | 21. 6. 1851 | Margaretha | 21 | Mathias [~] | Maria [~] | očetov priimek, materin priimek |

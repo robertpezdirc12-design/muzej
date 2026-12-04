@@ -759,15 +759,15 @@ Skupaj 1586 vpisov; 81 različnih hišnih številk (1–88, ne vse so zasedene);
 | 24. 10. 1843 | Johann | Mathias Brinc | Maria Deklič | 01730 / b099 |
 | 10. 11. 1844 | Maria | Mathias Filak | Anna Strauss | 01730 / b107 |
 | 28. 12. 1846 | Kaspar (nezakonski) [~] | — (nezakonski) | Anna Leljak | 01730 / b130 |
-| 11. 1. 1848 | Maria | Jakob Starc | Maria Leljak | 01731 / b003 |
+| 11. 1. 1848 | Maria | Jakob Ruban | Maria Leljak | 01731 / b003 |
 | 28. 1. 1848 | Katharina | Jakob Anders | Anna [~] | 01731 / b003 |
 | 5. 1. 1849 | Dorothea | Mathias Filak | Anna Strauß | 01731 / b008 |
 | 11. 9. 1849 | Michael | — (nezakonski) | Anna Leljak | 01731 / b014 |
 | 20. 1. 1850 | Maria | Mathias Lirič | Katharina [~] | 01731 / b017 |
 | 21. 3. 1850 | Maria | Johann Michalič | Anna Rambich | 01731 / b018 |
-| 22. 11. 1850 | Jakob | Jakob Starc | Maria Leljak | 01731 / b026 |
-| 20. 4. 1851 | Georg | Jakob [~] | Anna Štegina | 01731 / b029 |
-| 15. 8. 1852 | Anna | Jakob Starc | Maria Leljak | 01731 / b036 |
+| 22. 11. 1850 | Jakob | Jakob Ruban | Maria Leljak | 01731 / b026 |
+| 20. 4. 1851 | Georg | Jakob Ruban | Anna Štegina | 01731 / b029 |
+| 15. 8. 1852 | Anna | Jakob Ruban | Maria Leljak | 01731 / b036 |
 | 23. 9. 1853 | Johann | Johann Michalič | Anna Rambich | 01731 / b042 |
 | 28. 9. 1860 | Peter | Johann Brinc | Barbara Gabrijan | 01731 / b094 |
 | 20. 3. 1862 | Johann | Peter Brinc | Anna Kraus | 01731 / b105 |
