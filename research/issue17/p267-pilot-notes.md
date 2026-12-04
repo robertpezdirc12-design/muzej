@@ -2307,3 +2307,8 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 - b009: mati Ane (nezakonska, 1849) **Barbara Lerinc**; brez spremembe Katharina h. 43 (oče Nikolaus »Lerda«) in Anna h. 43 (mati Barbara »Schwa…«, Markus Strauß).
 - b014: očeta Mathiasa (h. 23) **Martin Rogančič** (mati Katharina Leisig) in Barbare (h. 2) **Martin Plažič** (vir »Plaziz«, mati Katharina Šugelj).
 - Brez spremembe: b011 (mati Anna »Jad…«, Markus Mihalič; mati Margaretha »Rojinz«, Mathias Tonc), b013 Mathias (oče Georg »Mog…«, mati Anna Milch), b014 N. Klobučar (mrtvorojen, h. 47).
+
+## Nadaljevanje 400: Ponovna preverba 01731 b015–b016 (P842) — brez sprememb
+
+- b015: mati Katharine (5. 11., h. 13) »Maria Gazarinz« (Maria Gošarić) — neenolično (»Ga…arinc«); mati Ane (17. 11., h. 25) »Anna Lachoniz« (Anna Rahonič) — neenolično.
+- b016 Georg (16. 12. 1849, h. 11, mati Anna Plut): očetov uradni pozneji priimek »Repitsch« dodan.
