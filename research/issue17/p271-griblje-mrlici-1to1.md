@@ -1227,3 +1227,29 @@ V tem delu knjige so vzroki smrti deloma vpisani nemško (v kurzivi); prepisani 
 | b112 | 1850 [~] | Katharina [priimek ~] | 53 | ž | 29 | Lungensucht [~] |
 
 **Opažanja dela 37 (01735):** 21 gribljskih vpisov; branja pretežno `[~]` (QA z izrezi). V viru »Pedvirz« [~] trikrat (Georg h. 50, Mathias h. 42, Maria h. 33; 1849) — dobesedno, brez sklepa; preveriti v QA.
+
+## Knjiga 01735, del 38: slike b113–b115 (januar 1850 – avgust 1850)
+
+| Slika | Datum | Pokojni/-a | Hiša | Spol | Starost | Vzrok / opomba |
+|---|---|---|---|---|---|---|
+| b113 | 29. 1. 1850 [~] | Eva [priimek ~] | 1 | ž | 9 dni | Schwäche [~] |
+| b113 | 21. 2. 1850 [~] | Joseph [priimek ~] | 27 | m | 38 | Auszehrung [~] |
+| b113 | 21. 2. 1850 [~] | Barbara [priimek ~] | 2 | ž | ½ | Fraisen [~] |
+| b113 | 9. 3. 1850 [~] | Nikolaus Filak | 24 | m | 34 | Lungensucht [~] |
+| b113 | 24. 3. 1850 [~] | Eva [priimek ~] | 16 | ž | 47 | Altersschwäche [~] |
+| b114 | 26. 3. 1850 [~] | Georg [priimek ~] | 68 | m | ½ | [~] |
+| b114 | 17. 4. 1850 [~] | Nikolaus [priimek ~] | 18 | m | 24 | [~] |
+| b114 | 2. 6. 1850 [~] | Katharina [priimek ~] | 33 | ž | 29 | Lungensucht [~] |
+| b114 | 2. 6. 1850 [~] | Markus [priimek ~] | 28 | m | 1 | Entzündung [~] |
+| b115 | 15. 6. 1850 [~] | Dorothea [priimek ~] | 24 | ž | [~] | Schwäche [~] |
+| b115 | 17. 6. 1850 [~] | Johan [priimek ~] | 2 | m | 6 | Auszehrung [~] |
+| b115 | 10. 7. 1850 [~] | Maria [priimek ~] | 3 | ž | 3½ | [~] |
+| b115 | 12. 7. 1850 [~] | Anton [priimek ~] | 53 | m | 6 ted. | Schwäche [~] |
+| b115 | 14. 7. 1850 [~] | Maria [priimek ~] | 4 | ž | 13 dni | [~] |
+| b115 | 24. 7. 1850 [~] | Joseph [priimek ~] | 34 | m | 1½ | Auszehrung [~] |
+| b115 | 27. 7. 1850 [~] | Margareta [priimek ~] | 26 | ž | ½ | Fraisen [~] |
+| b115 | 30. 7. 1850 [~] | [ime ~] Milek [~] | 63 | [~] | 1 | [~] |
+| b115 | 12. 8. 1850 [~] | Eva [priimek ~] | 15 | ž | nekaj ur | Schwäche [~] |
+| b115 | 12. 8. 1850 [~] | Johan [priimek ~] | 2 | m | 67 | Leberentzündung [~] |
+
+**Opažanja dela 38 (01735):** 19 gribljskih vpisov; branja pretežno `[~]` (QA z izrezi).

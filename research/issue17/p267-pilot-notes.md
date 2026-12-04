@@ -2950,3 +2950,8 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 - V `p271` dodan del 37 knjige 01735: slike b110–b112 (avgust 1849 – januar 1850), 21 gribljskih vpisov; skupaj zdaj 748 vpisov.
 - V viru »Pedvirz« [~]: Georg (h. 50), Mathias (h. 42), Maria (h. 33), vsi 1849 — za QA-preverbo.
 - Naslednji korak: 01735 b113 naprej.
+
+### §505 (P951): Mrliški prepis 01735 b113–b115
+
+- V `p271` dodan del 38 knjige 01735: slike b113–b115 (januar – avgust 1850), 19 gribljskih vpisov; skupaj zdaj 767 vpisov.
+- Naslednji korak: 01735 b116 naprej.
