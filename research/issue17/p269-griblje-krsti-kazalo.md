@@ -31,11 +31,11 @@ Izpeljano programsko iz imenskega prepisa `p268-griblje-krsti-1to1.md` (skripta 
 | Krischan | 26 |
 | Požek | 24 |
 | Pošek | 22 |
+| Husič | 21 |
 | Milch | 21 |
 | Millek | 20 |
 | Strauss | 20 |
 | Pesdirz | 20 |
-| Husič | 20 |
 | Pezdirc | 19 |
 | Milek | 17 |
 | Peček | 17 |
@@ -150,7 +150,7 @@ Izpeljano programsko iz imenskega prepisa `p268-griblje-krsti-1to1.md` (skripta 
 | Pošek | 71 |
 | Brodarič | 71 |
 | Urik | 66 |
-| Husič | 55 |
+| Husič | 57 |
 | Strauss | 53 |
 | Peček | 52 |
 

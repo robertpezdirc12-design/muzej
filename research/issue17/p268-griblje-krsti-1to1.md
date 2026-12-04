@@ -1629,7 +1629,7 @@ Opomba: b105 je ponovitev strani z b104 (z vloženim listkom 1908), brez novih v
 | Slika | Datum | Otrok | Hiša | Oče | Mati | Botra / boter |
 |---|---|---|---|---|---|---|
 | b106 | 8./9. 1. 1879 | Mathias | Griblje 51 | Mathias Urh | Maria Brodarič | Georg Pezdirec, Ana Filak |
-| b108 | 22. 2. 1879 | Anna | Griblje 68 | Johann Urh | Maria Požek | Michael Lozar, Katharina Leitković [~] |
+| b108 | 22. 2. 1879 | Anna | Griblje 68 | Johann Urh | Maria Požek | Michael Lozar, Katharina Leitković |
 | b108 | 27. 2. 1879 | Maria | Griblje 16 | Mathias Filak | Anna Nemanić | Mathias Križan, Dorothea Križan |
 
 **Opažanja dela 26 (04104):** 3 vpisi; v tej knjigi skupaj 145, v vseh knjigah 922.
@@ -1644,7 +1644,7 @@ Opomba: b105 je ponovitev strani z b104 (z vloženim listkom 1908), brez novih v
 | b109 | 19./20. 4. 1879 | Georg | Griblje 34 | — (oče ni vpisan) | Anna Filak | Mathias Urh, Maria Pezdirec |
 | b110 | 12./13. 5. 1879 | Johann | Griblje 17 | Johann Kralj | Anna Jakoščič | Georg Starašinić, Maria Jakoščič |
 | b110 | 1. 6. 1879 | Maria | Griblje 25 | Mathias Brinc | Maria, roj. Mavrin | Johann Milek, Maria Požek |
-| b111 | 16. 6. 1879 | Nikolaus | Griblje 19 | Johann Hušič | Barbara Prijanović [~] | Miko Šimec, Anna Hušič |
+| b111 | 16. 6. 1879 | Nikolaus | Griblje 19 | Johann Husič | Barbara Prijanović | Miko Šimec, Anna Husič |
 | b112 | 4. 7. 1879 | Dorothea | Griblje 44 | Mathias Strucelj | Agnes, roj. Klobučar | Markus Straus, Maria Klobučar |
 
 **Opažanja dela 27 (04104):** 8 vpisov; v tej knjigi skupaj 153, v vseh knjigah 930.

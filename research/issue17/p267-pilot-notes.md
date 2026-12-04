@@ -1896,3 +1896,8 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 
 - Preverjene slike 1878–1879 (dela 24–26); popravki v p268 in izpeljanih datotekah. Na b103 ni gribljskih vpisov; b105 je ponovitev strani z b104 (vložen listek 1908), na b106 je prehod v leto 1879.
 - Popravki: b101 oče in botra Michaela (h. 77) Duttar (ne Duktar); b102 boter Johanna (h. 38) Jakob Totar (ne Tokar).
+
+## Nadaljevanje 330: Preverba negotovih branj 04104, slike b107–b114 (P708–P709)
+
+- Preverjene slike 1879 (dela 26–28); popravki v p268 in izpeljanih datotekah. Na b107 in b114 ni gribljskih vpisov.
+- Popravki: b108 botra Ana-e (h. 68) potrjena Katharina Leitković; b111 mati Nikolaus-a (h. 19) potrjena Barbara Prijanović.

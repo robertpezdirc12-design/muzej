@@ -584,7 +584,7 @@ Skupaj 1586 vpisov; 81 različnih hišnih številk (1–88, ne vse so zasedene);
 | 10. 11. 1865 | Nicolaus | Joanes Križe | Katarina Jahlič | 01731 / b133 |
 | 29. 11. 1868 | Joanes | Janez Križan | Katharina Jaklić | 01731 / b165 |
 | 4./5. 4. 1878 | Anton | Johann Križ | Maria Sodec | 04104 / b096 |
-| 16. 6. 1879 | Nikolaus | Johann Hušič | Barbara Prijanović [~] | 04104 / b111 |
+| 16. 6. 1879 | Nikolaus | Johann Husič | Barbara Prijanović | 04104 / b111 |
 | 13. 5. 1880 | Anna | Johann Križe [~] | Maria Šodec [~] | 04104 / b126 |
 | 7. 7. 1883 | Barbara | Johann Križe [~] | Maria Šodec | 04104 / b167 |
 
