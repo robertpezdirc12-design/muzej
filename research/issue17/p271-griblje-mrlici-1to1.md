@@ -1390,3 +1390,28 @@ V tem delu knjige so vzroki smrti deloma vpisani nemško (v kurzivi); prepisani 
 | b130 | 16. 12. 1853 [~] | Eva Pedvirz [~] | 28 | ž | 48 | [~]; v viru »Eva Pedvirz« [~] |
 
 **Opažanja dela 43 (01735):** 14 gribljskih vpisov; branja pretežno `[~]` (QA z izrezi). V viru »Pedvirz« [~] (Eva, dec. 1853, h. 28) — dobesedno, brez sklepa.
+
+## Knjiga 01735, del 44: slike b131–b133 (januar 1854 – julij 1854)
+
+| Slika | Datum | Pokojni/-a | Hiša | Spol | Starost | Vzrok / opomba |
+|---|---|---|---|---|---|---|
+| b131 | 14. 2. 1854 [~] | Gertrud [priimek ~] | 12 | ž | 24 | [~] |
+| b131 | 21. 2. 1854 [~] | Jakob [priimek ~] | 24 | m | 32 | Gallenfieber [~] |
+| b131 | 2. 4. 1854 [~] | Maria [priimek ~] | 43 | ž | [~] | [~] |
+| b131 | 13. 4. 1854 [~] | Nikolaus [priimek ~] | 18 | m | 1 | Fraisen [~] |
+| b132 | 20. 4. 1854 [~] | Maria [priimek ~] | 2 | ž | nekaj min. | Schwäche [~] |
+| b132 | 2. 5. 1854 [~] | Eva Pedvirz [~] | 50 | ž | 31 | Gallenfieber [~]; v viru »Eva Pedvirz« [~] |
+| b132 | 7. 5. 1854 [~] | Anton [priimek ~] | 7 | m | 49 | [~] |
+| b132 | 10. 5. 1854 [~] | N. [priimek ~] (otrok brez imena) | 19 | [~] | 1 dan | Schwäche [~] |
+| b132 | 11. 5. 1854 [~] | Georg [priimek ~] | 67 | m | 63 | Gallenfieber [~] |
+| b132 | 12. 5. 1854 [~] | Eva [priimek ~] | 12 | ž | ½ | Nervenfieber [~] |
+| b132 | 22. 5. 1854 [~] | Maria [priimek ~] | 28 | ž | 29 | Auszehrung [~] |
+| b133 | 23. 5. 1854 [~] | Johann [priimek ~] | 23 | m | 31 | Auszehrung [~] |
+| b133 | 28. 5. 1854 [~] | Markus [priimek ~] | 28 | m | 2 mes. | Schwäche [~] |
+| b133 | 16. 6. 1854 [~] | Georg [priimek ~] | 63 | m | 68 | Asthma [~] |
+| b133 | 29. 5. 1854 [~] | Margareta [priimek ~] | 3 | ž | [~] | Nervenfieber [~]; datum po viru med vpisi junija — kronologija v viru ni stroga |
+| b133 | 8. 6. 1854 [~] | Eva [priimek ~] | 1 | ž | 20 | [~] |
+| b133 | 24. 6. 1854 [~] | Eva [priimek ~] | 24 | ž | [~] | Schwäche [~] |
+| b133 | 26. 6. 1854 [~] | Maria [priimek ~] | 9 | ž | [~] | Nervenfieber [~] |
+
+**Opažanja dela 44 (01735):** 18 gribljskih vpisov; branja pretežno `[~]` (QA z izrezi). V viru »Pedvirz« [~] (Eva, maj 1854, h. 50) — dobesedno, brez sklepa.
