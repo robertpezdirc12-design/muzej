@@ -909,3 +909,20 @@ V tem delu knjige so vzroki smrti deloma vpisani nemško (v kurzivi); prepisani 
 | b067 | 8. 8. 1841 | Anna Bruella [~] | 49 | ž | 1 | Fraisen [~] |
 
 **Opažanja dela 22 (01735):** 8 gribljskih vpisov. Izpuščena (ni Griblje): Maria Pötriz iz Boršta (21. 5. 1841, h. 23, 9) — zabeležena le tu, brez sklepov.
+
+## Knjiga 01735, del 23: slike b068–b070 (avgust 1841 – november 1841)
+
+| Slika | Datum | Pokojni/-a | Hiša | Spol | Starost | Vzrok / opomba |
+|---|---|---|---|---|---|---|
+| b068 | 10. 8. 1841 | Matthias Krishan | 3 | m | 55 | Abzehrung [~] |
+| b068 | 11. 8. 1841 | Katharina Pehlizh [~] | 33 | ž | 1 | Ruhr [~] |
+| b068 | 15. 8. 1841 | Anna Pesdirz | 14 | ž | 1 | Ruhr [~]; v viru »Anna Pesdirz« |
+| b068 | 18. 8. 1841 | Peter Brinz | 25 | m | 1 | Nervenfieber [~] |
+| b068 | 20. 8. 1841 | Maria Jakofzhizh | 9 | ž | 1 | Ruhr [~] |
+| b069 | 18. 9. 1841 | Maria Krall [~] | 27 | ž | 4½ | Nervenfieber [~] |
+| b069 | 24. 9. 1841 | Maria Filak | 35 | ž | 52 | Abzehrung [~] |
+| b069 | 3. 10. 1841 | Josepha Zoiren [~] | 79 | ž | 1 | Dünnen [~] |
+| b070 | 15. 10. 1841 | Margarete Brinz | 26 | ž | 3 | Keuchhusten [~] |
+| b070 | 7. 11. 1841 | Johann Gluzizh [~] | 62 | m | 15 | Abzehrung [~] |
+
+**Opažanja dela 23 (01735):** 10 gribljskih vpisov.
