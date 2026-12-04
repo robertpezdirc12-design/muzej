@@ -3008,3 +3008,9 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 
 - V `p271` dodan del 47 knjige 01735: slike b140–b142 (september 1855 – september 1856), 25 gribljskih vpisov; skupaj zdaj 937 vpisov.
 - Naslednji korak: 01735 b143–b146 (zadnje slike knjige), nato zaključek 01735.
+
+### §515 (P961): Zaključek mrliškega prepisa 01735
+
+- V `p271` dodan del 48 (zadnji) knjige 01735: slike b143–b146 (september – december 1856), 7 gribljskih vpisov; b144/b145 vložka brez vpisov, b146 platnica.
+- **Knjiga 01735 ZAKLJUČENA:** 602 gribljska vpisa (1829–1856); skupaj p271 = 944.
+- Naslednji korak: knjiga 04106 (1857–1885) od b002 naprej; vzporedno ostaja odprt zaključni QA 01734/01735 z izrezi.

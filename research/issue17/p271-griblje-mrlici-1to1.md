@@ -1486,3 +1486,24 @@ V tem delu knjige so vzroki smrti deloma vpisani nemško (v kurzivi); prepisani 
 | b142 | 16. 9. 1856 [~] | Ursula [priimek ~] | 70 | ž | 40 | [~] |
 
 **Opažanja dela 47 (01735):** 25 gribljskih vpisov; branja pretežno `[~]` (QA z izrezi). V tem delu oblika »Pedvirz« med zanesljivo gribljskimi vpisi ni bila prepoznana — to ni dokaz odsotnosti, le stanje branja s celotnih slik.
+
+## Knjiga 01735, del 48 (zadnji): slike b143–b146 (september 1856 – konec knjige)
+
+| Slika | Datum | Pokojni/-a | Hiša | Spol | Starost | Vzrok / opomba |
+|---|---|---|---|---|---|---|
+| b143 | 18. 9. 1856 [~] | Agnes [priimek ~] | 31 | ž | 3 | Schwäche [~] |
+| b143 | 1. 10. 1856 [~] | Tobias [priimek ~] | 26 | m | 64 | Asthma [~] |
+| b143 | 4. 11. 1856 [~] | Maria [priimek ~] | 73 | ž | 1 ted. | Schwäche [~] |
+| b143 | 9. 11. 1856 [~] | Maria [priimek ~] | 1 | ž | 10 | Zehrfieber [~] |
+| b143 | 11. 11. 1856 [~] | Eva [priimek ~] | 3 | ž | 47 | Auszehrung [~] |
+| b143 | 20. 11. 1856 [~] | Katharina [priimek ~] | 1 | ž | 7 | Wassersucht [~] |
+| b143 | 1. 12. 1856 [~] | Anton [priimek ~] | 30 | m | 28 | Auszehrung [~] |
+
+**Opažanja dela 48 (01735):** 7 gribljskih vpisov. Slika b144: prazen obrazec + vložen mrliški list (Todten Schein, 1862, drug kraj) — brez vpisov za Griblje, ni štet. Slika b145: vložen papir (1865) med praznima obrazcema — brez vpisov. Slika b146: zadnja platnica z nalepko »Podzemelj M 1829–1856«.
+
+## Zaključek knjige 01735 (1829–1856)
+
+- Prepisane vse slike b002–b146 (deli 1–48); gribljskih vpisov v knjigi 01735: **602** (1829–1856).
+- Skupaj p271: 342 (01734) + 602 (01735) = **944 vpisov**.
+- Odprto za zaključni QA (skupaj s knjigo 01734): ponovni pregled branj z 2× izrezi predvsem za obdobje 1845–1856 (b086–b143), preverba možne podvojitve Eve (h. 40, avg. 1852) in vseh oblik »Pedvirz« `[~]`.
+- Naslednja knjiga: 04106 (1857–1885), 208 slik v `death-work/04106/`.
