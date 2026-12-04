@@ -551,3 +551,14 @@ V tem delu knjige so vzroki smrti deloma vpisani nemško (v kurzivi); prepisani 
 | b181 | 14. 8. 1828 | Catharina Shelko | 60 | ž | 1 dan | Schwäche [~] |
 
 **Opažanja dela 28 (01734):** 9 gribljskih vpisov.
+
+## Knjiga 01734, del 29: slike b182–b184 (september 1828 – konec knjige)
+
+| Slika | Datum | Pokojni/-a | Hiša | Spol | Starost | Vzrok / opomba |
+|---|---|---|---|---|---|---|
+| b182 | 6. 9. 1828 | Mathe Millek | 29 | m | 4 mes. | Fraisen [~] |
+| b183 | 13. 10. 1828 | Michael Jakofzhizh | 8 | m | 70 | vzrok (nem.) [~] |
+
+**Opažanja dela 29 (01734):** 2 gribljska vpisa. Slika b184 je zadnja platnica knjige (»Podzemelj M 1771–1828«), brez vpisov. S tem je ciljni del knjige 01734 (b100–b183, 1797–1828) v celoti prepisan.
+
+**Odprto za zaključni QA knjige 01734 (brez sklepov):** (1) kronologija slik b134–b136 proti b137 (vmesno obdobje); (2) b149 se po aprilu 1821 (b148) vrne na januar 1815, b160 pa po septembru 1817 preskoči na julij 1821 — obdobje 1815–1821 je v knjigi vpisano na več mestih, možna podvajanja je treba preveriti brez sklepov o istovetnosti; (3) nemški vzroki v kurzivi, v prepisih označeni `[~]`, bi ob zaključnem pregledu veljalo ponovno preveriti ob povečavah.

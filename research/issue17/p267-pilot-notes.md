@@ -2727,3 +2727,9 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 - V `p271` dodan del 28: slike b179–b181 (december 1827 – avgust 1828), 9 gribljskih vpisov; skupaj zdaj 340 vpisov.
 - Maria Peddirz (4. 1. 1828, h. 51, 66).
 - Naslednji korak: b182–b184 (konec knjige 01734).
+
+### §467 (P913): Mrliški prepis 01734 b182–b184 — knjiga 01734 zaključena
+
+- V `p271` dodan del 29: slike b182–b184 (september – oktober 1828), 2 gribljska vpisa; b184 je zadnja platnica. Skupaj zdaj 342 vpisov, od tega knjiga 01734 (b100–b183) v celoti prepisana.
+- Za zaključni QA knjige ostajajo odprte točke, zabeležene na koncu dela 29 v `p271` (kronološki preskoki/podvajanje 1815–1821, nemški vzroki `[~]`).
+- Naslednji korak: knjiga 01735 (1829–1856), pilot prve slike.
