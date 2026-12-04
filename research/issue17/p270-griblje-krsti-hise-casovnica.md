@@ -917,7 +917,7 @@ Skupaj 1586 vpisov; 81 različnih hišnih številk (1–88, ne vse so zasedene);
 | 18. 10. 1846 | Lukas (nezakonski) | — (nezakonski) | Anna [~] | 01730 / b126 |
 | 16. 11. 1846 | Nikolaus | Anton [~] | Anna Milch | 01730 / b127 |
 | 18. 4. 1854 | Maria | Mathias Milch | Maria [~] | 01731 / b046 |
-| 5. 12. 1856 | Katharina | Mathias Milch | Katharina [~] | 01731 / b063 |
+| 5. 12. 1856 | Katharina | Mathias Milch | Katharina Šimic | 01731 / b063 |
 | 28. 11. 1858 | Nicolaus | Mathias Mihelič | Katharina Simić | 01731 / b079 |
 | 24. 12. 1862 | Barbara | Mathias Milch | Katarina Simić | 01731 / b110 |
 | 25. 11. 1863 | Maria | Michael Husič | Maria Stubler | 01731 / b117 |
@@ -1242,7 +1242,7 @@ Skupaj 1586 vpisov; 81 različnih hišnih številk (1–88, ne vse so zasedene);
 | 10. 5. 1854 | Katharina | Markus Husič | Maria Stubler | 01731 / b047 |
 | 1. 5. 1855 | Johann | Johann Strauß | Anna Wablen | 01731 / b053 |
 | 3. 7. 1856 | Maria | **Georg Pedirz** | Anna [~] | 01731 / b059 |
-| 2. 1. 1857 | Mathias | Markus [~] | Anna [~] | 01731 / b064 |
+| 2. 1. 1857 | Mathias | Markus Husič | Anna [~] | 01731 / b064 |
 | 16. 9. 1859 | Johann | Johann Klobučar | Maria Stabler | 01731 / b085 |
 | 18. 11. 1863 | Maria | Franz [~] | Maria [~] | 01731 / b117 |
 | 23. 8. 1882 | Maria | Mathias Hušič | Agnes, roj. Jakoščič | 04104 / b155 |

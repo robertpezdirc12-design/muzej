@@ -2090,3 +2090,8 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 - b060: botra Maria-e (h. 10) **Peter in Katharina Jakoščič**.
 - b062: starša Nicolaus-a (h. 43) **Markus Strauß × Barbara Rambich** (par potrjen že večkrat).
 - Brez vnosov (še vedno neenolično): b055 Maria h. 34, b056 Maria h. 18, b057 Anna h. 38, b058 Franziska h. 63 (oče), b059–b062 preostala [~] mesta.
+
+## Nadaljevanje 364: Ponovna preverba 01731 b063–b064 (P774–P775)
+
+- b063: mati Katharina-e (h. 29) **Katharina Šimic** (par Mathias Milch), boter **Michael Jurajščič** (botrina priimek ostaja [~]).
+- b064: oče Mathias-a (h. 41) **Markus Husič** (novejša, latinici bližja pisava »Marko Husič«), boter **Johann Klobučar**; mati in botrina priimek še [~].

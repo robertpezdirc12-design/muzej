@@ -847,8 +847,8 @@ Slika b001 je platnica, b002 naslovni list (»Podzemelj R 1848–1870«). Nova k
 
 | Slika | Datum | Otrok | Hiša | Oče | Mati | Botra / boter |
 |---|---|---|---|---|---|---|
-| b063 | 5. 12. 1856 | Katharina | Griblje 29 | Mathias Milch | Katharina [~] | Michael [~], Barbara [~] |
-| b064 | 2. 1. 1857 | Mathias | Griblje 41 | Markus [~] | Anna [~] | Johann [~], Anna [~] |
+| b063 | 5. 12. 1856 | Katharina | Griblje 29 | Mathias Milch | Katharina Šimic | Michael Jurajščič, Barbara [~] |
+| b064 | 2. 1. 1857 | Mathias | Griblje 41 | Markus Husič | Anna [~] | Johann Klobučar, Anna [~] |
 | b065 | 21. 3. 1857 | Margareth | Griblje 9 | Johann Jakoščič | Maria Križan | Georg [~], Anna [~] |
 | b065 | 5. 4. 1857 | Joannes | Griblje 58 | Markus Pošek | Anna Brinc | Nikolaus Muc, Katharina Cajner |
 
