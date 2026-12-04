@@ -1986,3 +1986,8 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 
 - Nova zanesljiva branja: b031 mati Michaela (h. 28) Catharina Malleshich; b035 oče Joannes-a (h. 10) potrjen Joanis Kraal; b036 oče Mathias-a (h. 9) Mathias Fyljak (ne Filjak); b043 oče Anna-e (h. 13) Joannes Milleg; b059 mati Marcusa (h. 35) Anna Tvitkovitsch; b066 mati Anna-e (h. 42) Margaritha Peheroch; b068 starša Joannes-a (h. 35) Marin Nessar × Barbara Peris in mati Georgiusa (h. 46) Catharina Jalecka; b071 mati Marcusa (h. 42) Dorothea Zhaunich; b072 mati Anna-e (h. 31) Maria Kondizh.
 - Samo ime v viru (priimek v viru manjka): b043 mati Joannes-a (h. 24) Catharina, b044 mati Mathias-a (h. 10) Helena. Negotova ostajajo: b035 mati Petra (h. 12), b044 mati Joannes-a (h. 24), b065 obe mesti, b068 mati Anna-e (h. 5).
+
+## Nadaljevanje 348: Ponovna preverba 01729 b074–b095 (1807–1810) (P743–P744)
+
+- Nova branja: b077 mati Mathaeusa (h. 37) Maria Porhey (ne Perley); b087 oče Nicolausa (h. 40) Peter Seselirz potrjen; b089 oče Anna-e (h. 40) Marco Felezh (ne Felesk).
+- Samo ime v viru: b074 mati Joannes-a (h. 35) Anna; b095 mati Anna-e (h. 32) Catharina. Negotova ostajajo očetova imena na b077 (obeh vpisov), b084 mati, b086 oče Mathias-a (h. 14).

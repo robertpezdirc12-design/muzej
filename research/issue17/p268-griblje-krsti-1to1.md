@@ -2319,7 +2319,7 @@ Opomba: branje je pogosto negotovo [~]. Sliki b075 in b080 brez jasno berljivih 
 | b076 | 26. 10. 1807 | Matheus | Griblje 28 | Georgius Križan | Dorothea Križan | Joannes Šimec, Dorothea Pezdirc |
 | b076 | 3. 11. 1807 | Catharina | Griblje 43 | Matheus Jaklitsch | Catharina Malešič | Stanislaus Križan, Dorothea Križan |
 | b077 | 17. 10. 1807 | Dorothea | Griblje 33 | ... Križan [~] | Catharina Mihelič | Georgius Tomas, Maria Filak |
-| b077 | 29. 10. 1807 | Mathaeus | Griblje 37 | ... Pederz | Maria Perley [~] | Petrus Pedierz, Anna Gri... [~] |
+| b077 | 29. 10. 1807 | Mathaeus | Griblje 37 | ... Pederz | Maria Porhey | Petrus Pedierz, Anna Gri... [~] |
 | b078 | 12. 12. 1807 | Matheus | Griblje 10 | Nicolaus Filak | Anna Staresinič | Joannes Tomas, Anna Jakovčič |
 | b078 | 16. 12. 1807 | Peter | Griblje 38 | Georgius Klebushar | Catharina Horvath | Joannes Pedierz, Maria Rus |
 | b079 | 5. 2. 1808 | Matheus | Griblje 29 | Nicolaus Hurich | Maria Pezdirc | Petrus Pezdirc, Dorothea Pezdirc |
@@ -2349,7 +2349,7 @@ Opomba: branje je pogosto negotovo [~]; od b086 se pisava spremeni in je še te�
 | b086 | 17. 10. 1808 | Mathias | Griblje 14 | ... Šimec [~] | Anna Pezdirc | Joannes Fillak, Catharina Kral |
 | b086 | 29. 11. 1808 | Joannes | Griblje 37 | Joannes Besdirz | Maria Požek | Joannes Pezdirc, Maria Pezdirc |
 | b086 | 28. 11. 1808 | Georgius | Griblje 18 | Joannes Millek | Anna Malešič | Michael Jakovčič, Maria Požek |
-| b087 | 22. 11. 1808 | Nicolaus | Griblje 40 | Petrus Seselirz [~] | Anna Staresinič | Nicolaus Vurich, Maria Križan |
+| b087 | 22. 11. 1808 | Nicolaus | Griblje 40 | Peter Seselirz | Anna Staresinič | Nicolaus Vurich, Maria Križan |
 | b088 | 16. 1. 1809 | Anna | Griblje 39 | Martinus Šimec | Anna Filak | Joannes Pedierz, Maria Klebušar |
 | b088 | 21. 1. 1809 | Mathias in Maria (dvojčka) | Griblje 26 | Nicolaus Brinc | Catharina Križan | Nicolaus Križan, Maria Požek |
 | b088 | 25. 1. 1809 | Mathias | Griblje 46 | Marcus Sunenitsch | Barbara Horvath | Michael Jakovčič, Anna Schinitsch |
@@ -2367,7 +2367,7 @@ Opomba: branje je pogosto negotovo [~]; novejša pisava oblike priimka piše tud
 | b089 | 22. 2. 1809 | Georgius | Griblje 10 | Marcus Pezdirc | Dorothea Tschernitsch | Matheus Križan, Maria Urik |
 | b089 | 27. 2. 1809 | Maria | Griblje 47 | Marcus Klebušar | Dorothea Križan | Joannes Besdirz, Maria Križan |
 | b089 | 1. 4. 1809 | Johann | Griblje 48 | Joannes Straus | Maria Pezdirc | Petrus Pezdirc, Maria Križan |
-| b089 | 25. 4. 1809 | Anna | Griblje 40 | Marcus Felesk [~] | Dora Križan | Matheus Križan |
+| b089 | 25. 4. 1809 | Anna | Griblje 40 | Marco Felezh | Dora Križan | Matheus Križan |
 | b090 | 17. 5. 1809 | Catharina | Griblje 4 | Joannes Lukenitsch | Anna Bauritsch | Marcus Rus, Catharina Schin... [~] |
 | b091 | 27. 7. 1809 | Anna | Griblje 44 | Matheus Križan | Dora Urik | Marcus Pezdirc, Anna Pezdirc |
 | b092 | 14. 9. 1809 | Matheus | Griblje 19 | Georgius Križan | Anna Križan | Marcus Klobučar, Dorothea Križan |

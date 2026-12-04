@@ -1123,7 +1123,7 @@ Skupaj 1586 vpisov; 81 različnih hišnih številk (1–88, ne vse so zasedene);
 | 2. 8. 1801 | Catharina | Stanislaus Pederz | Barbar Peteg | 01729 / b036 |
 | 29. 5. 1804 | Catharina (dvojčica) | Stanislaus Pefsdiertz | Barbara Požek | 01729 / b055 |
 | 29. 5. 1804 | Dorothea (dvojčica) | Stanislaus Pefsdiertz | Barbara Požek | 01729 / b055 |
-| 29. 10. 1807 | Mathaeus | ... Pederz | Maria Perley [~] | 01729 / b077 |
+| 29. 10. 1807 | Mathaeus | ... Pederz | Maria Porhey | 01729 / b077 |
 | 29. 11. 1808 | Joannes | Joannes Besdirz | Maria Požek | 01729 / b086 |
 | 26. 11. 1810 | Catharina | Joannes Pezdirc | Maria Požek | 01729 / b100 |
 | 15. 12. 1818 | Dorothea | Petrus Križan | Maria Millek | 01729 / b148 |
@@ -1202,8 +1202,8 @@ Skupaj 1586 vpisov; 81 različnih hišnih številk (1–88, ne vse so zasedene);
 | 14. 1. 1803 | Mathias | Marcus Kukinich | Barbara Horvath | 01729 / b045 |
 | 18. 10. 1803 | Joannes | Joannes Luxanitsch | Anna Bahoritsch | 01729 / b051 |
 | 2. 12. 1804 | Petrus | Marcus Šimec | Ana Filak | 01729 / b060 |
-| 22. 11. 1808 | Nicolaus | Petrus Seselirz [~] | Anna Staresinič | 01729 / b087 |
-| 25. 4. 1809 | Anna | Marcus Felesk [~] | Dora Križan | 01729 / b089 |
+| 22. 11. 1808 | Nicolaus | Peter Seselirz | Anna Staresinič | 01729 / b087 |
+| 25. 4. 1809 | Anna | Marco Felezh | Dora Križan | 01729 / b089 |
 | 8. 4. 1828 | Marko | Mathe Peddirz | Maria Filak | 01729 / b204 |
 | 3. 2. 1831 | Maria | **Mathias Pesdirz** | Maria Filak | 01730 / b016 |
 | 10./11. 2. 1833 | Anna | **Mathias Pesdirz** | Maria Filak | 01730 / b024 |

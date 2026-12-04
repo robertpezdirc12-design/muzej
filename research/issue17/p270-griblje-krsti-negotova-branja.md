@@ -6,12 +6,12 @@ Pregled je izpeljan iz registra `p269-griblje-krsti-register.csv` (prepis p268, 
 
 | Knjiga | Vpisov | Vpisov z vsaj enim [~] | [~] pri očetu | [~] pri materi | [~] pri botrih | [~] pri otroku/datumu |
 |---|---:|---:|---:|---:|---:|---:|
-| 01729 | 516 | 108 | 20 | 26 | 85 | 8 |
+| 01729 | 516 | 106 | 18 | 25 | 85 | 8 |
 | 01730 | 352 | 81 | 30 | 42 | 72 | 4 |
 | 01731 | 425 | 206 | 83 | 98 | 168 | 2 |
 | 04104 | 293 | 6 | 2 | 0 | 4 | 0 |
 
-Kontrolni seznam (očetov ali materin priimek negotov/manjka): **258 vpisov**. Pri preverbi ima prednost očetov priimek, ker nosi družinsko pripadnost otroka v poznejših virih.
+Kontrolni seznam (očetov ali materin priimek negotov/manjka): **256 vpisov**. Pri preverbi ima prednost očetov priimek, ker nosi družinsko pripadnost otroka v poznejših virih.
 
 ## Kontrolni seznam
 
@@ -41,11 +41,9 @@ Kontrolni seznam (očetov ali materin priimek negotov/manjka): **258 vpisov**. P
 | 01729 / b068 | 26. 1. 1806 | Anna | 5 | Mathaeus Jakovčič | Dorothea Bukoverz [~] | materin priimek |
 | 01729 / b074 | 29. 4. 1807 | Joannes | 35 | Jakobus Stipanich | Anna | materin priimek |
 | 01729 / b077 | 17. 10. 1807 | Dorothea | 33 | ... Križan [~] | Catharina Mihelič | očetov priimek |
-| 01729 / b077 | 29. 10. 1807 | Mathaeus | 37 | ... Pederz | Maria Perley [~] | očetov priimek, materin priimek |
+| 01729 / b077 | 29. 10. 1807 | Mathaeus | 37 | ... Pederz | Maria Porhey | očetov priimek |
 | 01729 / b084 | 20. 8. 1808 | Michael | 1 | Nicolaus Sunich | Maria Jameinich [~] | materin priimek |
 | 01729 / b086 | 17. 10. 1808 | Mathias | 14 | ... Šimec [~] | Anna Pezdirc | očetov priimek |
-| 01729 / b087 | 22. 11. 1808 | Nicolaus | 40 | Petrus Seselirz [~] | Anna Staresinič | očetov priimek |
-| 01729 / b089 | 25. 4. 1809 | Anna | 40 | Marcus Felesk [~] | Dora Križan | očetov priimek |
 | 01729 / b095 | 23. 2. 1810 | Anna | 32 | Georgius Milach | Catharina | materin priimek |
 | 01729 / b097 | 20. 6. 1810 [~] | Joannes |  | Joannes ... [~] | Anna ... [~] | očetov priimek, materin priimek |
 | 01729 / b099 | 5. 10. 1810 | Catharina | 2 | Georgius ... [~] | Maria ... [~] | očetov priimek, materin priimek |
