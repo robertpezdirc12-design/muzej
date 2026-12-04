@@ -2312,3 +2312,8 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 
 - b015: mati Katharine (5. 11., h. 13) »Maria Gazarinz« (Maria Gošarić) — neenolično (»Ga…arinc«); mati Ane (17. 11., h. 25) »Anna Lachoniz« (Anna Rahonič) — neenolično.
 - b016 Georg (16. 12. 1849, h. 11, mati Anna Plut): očetov uradni pozneji priimek »Repitsch« dodan.
+
+## Nadaljevanje 401: Ponovna preverba 01731 b017–b019 (P843)
+
+- b018: oče Josepha (10. 3. 1850, h. 4) **Georg Lustik** (mati Katharina Puja).
+- Brez spremembe: b017 mati Marie (Mathias Lirič) »Katharina …mabič…« in mati Georga (Georg Jakoščič) »Katharina Lu…inz« — tudi na 3–4× celicah neenolično; b019 N. Milch (mrtvorojen): stolpca staršev prazna, le opombi »notgetauftes … Kind« / »todtgeboren« — starša v viru nista vpisana.

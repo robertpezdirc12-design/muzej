@@ -10,9 +10,9 @@ Izpeljano programsko iz imenskega prepisa `p268-griblje-krsti-1to1.md` (skripta 
 |---|---|---:|---:|---:|
 | 01729 | 1797–1828 | 516 | 11 | 70 |
 | 01730 | 1829–1847 | 352 | 27 | 71 |
-| 01731 | 1848–1870 | 425 | 38 | 75 |
+| 01731 | 1848–1870 | 425 | 37 | 75 |
 | 04104 | 1871–1885 | 293 | 12 | 74 |
-| **Skupaj** | **1797–1885** | **1586** | **88** | — |
+| **Skupaj** | **1797–1885** | **1586** | **87** | — |
 
 ## Najpogostejši priimki očetov (v vseh knjigah, oblike ločeno)
 

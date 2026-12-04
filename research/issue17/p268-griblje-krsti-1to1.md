@@ -632,7 +632,7 @@ Slika b001 je platnica, b002 naslovni list (»Podzemelj R 1848–1870«). Nova k
 | b017 | 14. 1. 1850 | Johann | Griblje 21 | Johann Pošek | Barbara Dragoš | Markus [~], Margaretha Milch |
 | b017 | 20. 1. 1850 | Maria | Griblje 24 | Mathias Lirič | Katharina [~] | Georg [~], Katharina Milch |
 | b017 | 6. 2. 1850 | Georg | Griblje 10 | Georg Jakoščič | Katharina [~] | Georg [~], Katharina [~] |
-| b018 | 10. 3. 1850 | Joseph | Griblje 4 | Georg [~] | Katharina Puja | Joseph Kovač, Maria Novak |
+| b018 | 10. 3. 1850 | Joseph | Griblje 4 | Georg Lustik | Katharina Puja | Joseph Kovač, Maria Novak |
 | b018 | 21. 3. 1850 | Maria | Griblje 24 | Johann Michalič | Anna Rambich | Georg Jakoščič, [~] |
 | b018 | 22. 3. 1850 | Maria | Griblje 42 | **Georg Pedirz** | Katharina Starašinič | **Markus Pedirz**, **Maria Pedirz** |
 
