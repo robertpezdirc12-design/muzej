@@ -1070,3 +1070,21 @@ V tem delu knjige so vzroki smrti deloma vpisani nemško (v kurzivi); prepisani 
 | b094 | 4. 11. 1846 [~] | sin [oče ~] (brez imena) | 56 | m | — | todtgeboren |
 
 **Opažanja dela 31 (01735):** 13 gribljskih vpisov; branja pretežno `[~]` (kurzivni rokopis, QA z izrezi). V viru dvakrat »Pedvirz« (Maria, jul. 1846, h. 14; Maria, okt. 1846, h. 20) — dobesedno, brez sklepa.
+
+## Knjiga 01735, del 32: slike b095–b097 (december 1846 – marec 1847)
+
+| Slika | Datum | Pokojni/-a | Hiša | Spol | Starost | Vzrok / opomba |
+|---|---|---|---|---|---|---|
+| b095 | 22. 12. 1846 [~] | Matthias [priimek ~] | 34 | m | 68 | Lungensucht [~] |
+| b095 | 22. 12. 1846 [~] | Maria [priimek ~] | 34 | ž | 53 | [~] |
+| b095 | 1. 1. 1847 [~] | Jakob [priimek ~] | 9 | m | 8 | Zehrfieber [~] |
+| b095 | 6. 1. 1847 [~] | Georg [priimek ~] | 15 | m | 53 | Auszehrung [~] |
+| b096 | 19. 1. 1847 [~] | Anna [priimek ~] | 17 | ž | 4½ | Entzündung [~] |
+| b096 | 1847 [~] | Anna [priimek ~] | 64 | ž | 2½ | Zehrfieber [~] |
+| b096 | 1847 [~] | Joseph [priimek ~] | 51 | m | 4½ | Fraisen [~] |
+| b096 | 12. 2. 1847 [~] | Maria [priimek ~] | 12 | ž | 6 | [~] |
+| b097 | 25. 2. 1847 [~] | Anna [priimek ~] | 21 | ž | 24 | Kindbettfieber [~] |
+| b097 | 5. 3. 1847 [~] | Maria [priimek ~] | 3 | ž | 1 dan | Schwäche [~] |
+| b097 | 7. 3. 1847 [~] | Dorothea [priimek ~] | 63 | ž | 61 | Auszehrung [~] |
+
+**Opažanja dela 32 (01735):** 11 gribljskih vpisov; branja skoraj v celoti `[~]` zaradi kurzivnega rokopisa — prednostna skupina za ponovni pregled z izrezi v zaključnem QA knjige 01735.

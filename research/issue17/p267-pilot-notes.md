@@ -2916,3 +2916,9 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 - V `p271` dodan del 31 knjige 01735: slike b092–b094 (junij – november 1846), 13 gribljskih vpisov; skupaj zdaj 633 vpisov.
 - V viru »Pedvirz«: Maria (jul. 1846, h. 14) in Maria (okt. 1846, h. 20).
 - Naslednji korak: 01735 b095 naprej.
+
+### §499 (P945): Mrliški prepis 01735 b095–b097
+
+- V `p271` dodan del 32 knjige 01735: slike b095–b097 (december 1846 – marec 1847), 11 gribljskih vpisov; skupaj zdaj 644 vpisov.
+- Obdobje 1845–47 skoraj v celoti `[~]`; označeno kot prednostni QA-izrezni pregled.
+- Naslednji korak: 01735 b098 naprej.
