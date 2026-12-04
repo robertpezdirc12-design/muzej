@@ -1759,3 +1759,8 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 
 - Preverjene slike 1857–1858 (dela 17–18); popravki v p268 in izpeljanih datotekah.
 - Popravki: b067 oče Anna-e (h. 57) Johann Urik; b068 oče Joannes-a (h. 79) Johann Križe (prej Josip Križ); mati Catharina-e (h. 71) Anna Stubler, boter Mathias Strucel; mati Georg-a (h. 18) Margaretha Klepec, botra potrjena kot Ana Padirca; b069 oče Matthias-a (h. 21) Johann Brinc; oče Nicolaus-a (h. 20) Mathias Stubler; b071 mati Anna-e (h. 31) Anna Dehlič; b073 mati Mathias-a (h. 36) Anna Štegina; mati dvojčic Anna/Maria (h. 19) Maria Simić (prej Tomić); starša Catharina-e (h. 25) Michael Jurjefčič in Maria Jaklovčič.
+
+## Nadaljevanje 303: Preverba negotovih branj 01731, slike b075–b082 (P654–P655)
+
+- Preverjene slike 1858–1859 (dela 19–20); popravki v p268 in izpeljanih datotekah. Slika b080 brez gribljskega vpisa (kot že zabeleženo).
+- Popravki: b075 mati Joannes-a (h. 42) Katharina Starasinić; starša/boter Matthias-a (h. 30) Mathias Stubler, boter Josip Strucel; b076 botra Catharina-e (h. 50) Ana Husič; starša/botra Michael-a (h. 21) Johann Pošek, Michael Husič in Katharina Malešič; b077 boter Joannes-a (h. 26) Mathias Stubler; b079 oče Nicolaus-a (h. 29) Mathias Mihelič; b082 botra Georg-a (h. 48) Mathias Strucel in Anna Hlebec (prej Michael/Anna); mati Georg-a (h. 5) Katharina Strucel, boter Mathias Žunič.

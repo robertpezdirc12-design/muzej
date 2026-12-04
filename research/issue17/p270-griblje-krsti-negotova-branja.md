@@ -8,10 +8,10 @@ Pregled je izpeljan iz registra `p269-griblje-krsti-register.csv` (prepis p268, 
 |---|---:|---:|---:|---:|---:|---:|
 | 01729 | 516 | 115 | 26 | 43 | 86 | 8 |
 | 01730 | 352 | 82 | 33 | 43 | 74 | 4 |
-| 01731 | 425 | 305 | 124 | 140 | 227 | 3 |
+| 01731 | 425 | 297 | 121 | 138 | 221 | 3 |
 | 04104 | 293 | 78 | 34 | 28 | 36 | 0 |
 
-Kontrolni seznam (očetov ali materin priimek negotov/manjka): **398 vpisov**. Pri preverbi ima prednost očetov priimek, ker nosi družinsko pripadnost otroka v poznejših virih.
+Kontrolni seznam (očetov ali materin priimek negotov/manjka): **394 vpisov**. Pri preverbi ima prednost očetov priimek, ker nosi družinsko pripadnost otroka v poznejših virih.
 
 ## Kontrolni seznam
 
@@ -269,13 +269,9 @@ Kontrolni seznam (očetov ali materin priimek negotov/manjka): **398 vpisov**. P
 | 01731 / b073 | 19. 2. 1858 | Maria | 19 | — | Maria Simić | očetov priimek |
 | 01731 / b074 | 4. 3. 1858 | Maria | 6 | Georg [~] | Katharina Krizman | očetov priimek |
 | 01731 / b074 | 5. 4. 1858 | Anna | 12 | Mathias [~] | Helena Tome | očetov priimek |
-| 01731 / b075 | 23. 5. 1858 | Joannes | 42 | **Georg Perdirec** | Katharina [~] | materin priimek |
-| 01731 / b075 | 24. 5. 1858 | Matthias | 30 | Mathias [~] | Maria Gabrijan | očetov priimek |
-| 01731 / b076 | 18. 8. 1858 | Michael | 21 | Johann [~] | Barbara Dragos | očetov priimek |
 | 01731 / b078 | 19. 9. 1858 | Anna | 44 | [~] | Anna [~] | očetov priimek, materin priimek |
-| 01731 / b079 | 28. 11. 1858 | Nicolaus | 29 | Mathias [~] | Katharina Simić | očetov priimek |
 | 01731 / b081 | 7. 3. 1859 | N. [~] | 37 | Michael [~] | Maria [~] | očetov priimek, materin priimek |
-| 01731 / b082 | 15. 4. 1859 | Georg | 5 | — | Katharina [~] | očetov priimek, materin priimek |
+| 01731 / b082 | 15. 4. 1859 | Georg | 5 | — | Katharina Strucel | očetov priimek |
 | 01731 / b083 | 21. 5. 1859 | Anna | 19 | Johann Križ [~] | Katharina Simić | očetov priimek |
 | 01731 / b084 | 28. 5. 1859 | N. | 70 | Mathias Štraus | Anna [~] | materin priimek |
 | 01731 / b084 | 22. 7. 1859 | Barbara | 38 | Mathias [~] | Barbara Brinc | očetov priimek |

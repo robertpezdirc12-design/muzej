@@ -10,9 +10,9 @@ Izpeljano programsko iz imenskega prepisa `p268-griblje-krsti-1to1.md` (skripta 
 |---|---|---:|---:|---:|
 | 01729 | 1797–1828 | 516 | 15 | 70 |
 | 01730 | 1829–1847 | 352 | 41 | 71 |
-| 01731 | 1848–1870 | 425 | 125 | 75 |
+| 01731 | 1848–1870 | 425 | 122 | 75 |
 | 04104 | 1871–1885 | 293 | 15 | 74 |
-| **Skupaj** | **1797–1885** | **1586** | **196** | — |
+| **Skupaj** | **1797–1885** | **1586** | **193** | — |
 
 ## Najpogostejši priimki očetov (v vseh knjigah, oblike ločeno)
 
@@ -30,7 +30,7 @@ Izpeljano programsko iz imenskega prepisa `p268-griblje-krsti-1to1.md` (skripta 
 | Jakovčič | 28 |
 | Krischan | 26 |
 | Požek | 24 |
-| Pošek | 21 |
+| Pošek | 22 |
 | Milch | 21 |
 | Millek | 20 |
 | Strauss | 20 |
@@ -94,9 +94,9 @@ Izpeljano programsko iz imenskega prepisa `p268-griblje-krsti-1to1.md` (skripta 
 | Pedirz | 18 |
 | Peček | 16 |
 | Brinc | 12 |
+| Pošek | 11 |
 | Šimic | 10 |
 | Krischan | 10 |
-| Pošek | 10 |
 | Simić | 10 |
 | Milch | 9 |
 | Filak | 9 |
@@ -145,8 +145,8 @@ Izpeljano programsko iz imenskega prepisa `p268-griblje-krsti-1to1.md` (skripta 
 | Šimic | 91 |
 | Požek | 79 |
 | Krischan | 74 |
-| Malešič | 69 |
-| Pošek | 69 |
+| Malešič | 70 |
+| Pošek | 70 |
 | Brodarič | 69 |
 | Milek | 65 |
 | Urik | 60 |

@@ -890,12 +890,12 @@ Slika b001 je platnica, b002 naslovni list (»Podzemelj R 1848–1870«). Nova k
 
 | Slika | Datum | Otrok | Hiša | Oče | Mati | Botra / boter |
 |---|---|---|---|---|---|---|
-| b075 | 23. 5. 1858 | Joannes | Griblje 42 | **Georg Perdirec** | Katharina [~] | **Markus Perdirec**, **Anna Perdirec** |
-| b075 | 24. 5. 1858 | Matthias | Griblje 30 | Mathias [~] | Maria Gabrijan | Josip [~], Barbara Brinc |
+| b075 | 23. 5. 1858 | Joannes | Griblje 42 | **Georg Perdirec** | Katharina Starasinić | **Markus Perdirec**, **Anna Perdirec** |
+| b075 | 24. 5. 1858 | Matthias | Griblje 30 | Mathias Stubler | Maria Gabrijan | Josip Strucel, Barbara Brinc |
 | b076 | 9. 7. 1858 | N. N. | Griblje 3 | Johann Krizan | Anna Filak | — |
-| b076 | 14. 8. 1858 | Catharina | Griblje 50 | **Markus Perdirec** | Margaretha Klepec | **Georg Perdirec**, Ana [~] |
-| b076 | 18. 8. 1858 | Michael | Griblje 21 | Johann [~] | Barbara Dragos | Michael [~], Katharina [~] |
-| b077 | 23. 8. 1858 | Joannes | Griblje 26 | Johann Brinc | Maria Simić | Mathias [~], **Anna Padirec** |
+| b076 | 14. 8. 1858 | Catharina | Griblje 50 | **Markus Perdirec** | Margaretha Klepec | **Georg Perdirec**, Ana Husič |
+| b076 | 18. 8. 1858 | Michael | Griblje 21 | Johann Pošek | Barbara Dragos | Michael Husič, Katharina Malešič |
+| b077 | 23. 8. 1858 | Joannes | Griblje 26 | Johann Brinc | Maria Simić | Mathias Stubler, **Anna Padirec** |
 | b078 | 19. 9. 1858 | Anna | Griblje 44 | [~] | Anna [~] | Anton Klobučar, Agnes Klobučar |
 
 **Opažanja dela 19 (01731):** 7 vpisov; v tej knjigi skupaj 231, v obeh knjigah 583. Oblika priimka zdaj večkrat »Perdirec«: oče Georg (h. 42) in Markus (h. 50), botri Markus/Anna/Georg Perdirec.
@@ -904,11 +904,11 @@ Slika b001 je platnica, b002 naslovni list (»Podzemelj R 1848–1870«). Nova k
 
 | Slika | Datum | Otrok | Hiša | Oče | Mati | Botra / boter |
 |---|---|---|---|---|---|---|
-| b079 | 28. 11. 1858 | Nicolaus | Griblje 29 | Mathias [~] | Katharina Simić | Johann Peček, Maria Brinc |
+| b079 | 28. 11. 1858 | Nicolaus | Griblje 29 | Mathias Mihelič | Katharina Simić | Johann Peček, Maria Brinc |
 | b081 | 7. 3. 1859 | N. [~] | Griblje 37 | Michael [~] | Maria [~] | — |
 | b081 | 7. 3. 1859 | Johann | Griblje 54 | Georg Simić | **Anna Perdirec** | Mathias Novak, **Katharina Perdirec** |
-| b082 | 1. 4. 1859 | Georg | Griblje 48 | Johann Klobučar | **Maria Perdirec** | Michael [~], Anna [~] |
-| b082 | 15. 4. 1859 | Georg | Griblje 5 | — | Katharina [~] | [~] Žunič, Maria Brinc |
+| b082 | 1. 4. 1859 | Georg | Griblje 48 | Johann Klobučar | **Maria Perdirec** | Mathias Strucel, Anna Hlebec |
+| b082 | 15. 4. 1859 | Georg | Griblje 5 | — | Katharina Strucel | Mathias Žunič, Maria Brinc |
 
 **Opažanja dela 20 (01731):** 5 vpisov; v tej knjigi skupaj 236, v obeh knjigah 588. Slika b080 brez gribljskega vpisa. Mati Maria Perdirec (h. 48, Johann Klobučar) in Anna Perdirec (h. 54).
 
