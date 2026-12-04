@@ -519,3 +519,19 @@ V tem delu knjige so vzroki smrti deloma vpisani nemško (v kurzivi); prepisani 
 | b175 | 6. 11. 1826 | Georg Krishan | 37 | m | 2½ | Wassersucht [~] |
 
 **Opažanja dela 26 (01734):** 14 gribljskih vpisov.
+
+## Knjiga 01734, del 27: slike b176–b178 (december 1826 – december 1827)
+
+| Slika | Datum | Pokojni/-a | Hiša | Spol | Starost | Vzrok / opomba |
+|---|---|---|---|---|---|---|
+| b176 | 1. 12. 1826 | Anne Krishan | 44 | ž | 76 | vzrok (nem.) [~] |
+| b176 | 16. 1. 1827 | Bara des Mathias Laissen [~] | 36 | ž | ½ | Fraisen [~]; oblika zapisa z »des« kot v viru |
+| b177 | 13. 3. 1827 | Ive Peddirz | 53 | m | 48 | Auszehrung [~]; v viru »Ive Peddirz« |
+| b177 | 9. 5. 1827 | Barbara Jakofzhizh | 8 | ž | 36 | Auszehrung [~] |
+| b177 | 2. 5. 1827 | Catharina Brinz | 26 | ž | ½ | vzrok (nem.) [~] |
+| b177 | 6. 5. 1827 | Ive Brinz | 26 | m | 26 [~] | vzrok (nem.) [~] |
+| b177 | 25. 5. 1827 | Jure Brinz | 28 | m | ½ | vzrok (nem.) [~] |
+| b178 | 1. 10. 1827 | Johann Verbitsch [~] | 64 | m | 3½ | Auszehrung [~] |
+| b178 | 30. 11. 1827 | Anna Shelko | 60 | ž | 24 | vzrok (nem.) [~] |
+
+**Opažanja dela 27 (01734):** 9 gribljskih vpisov. Izpuščena (ni Griblje): Dorothea Peddirz iz Krasinca (12. 2. 1827, h. 3, 8) — zabeležena le tu, brez sklepov.

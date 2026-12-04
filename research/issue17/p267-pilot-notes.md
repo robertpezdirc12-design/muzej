@@ -2715,3 +2715,9 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 - V `p271` dodan del 26: slike b173–b175 (marec 1826 – november 1826), 14 gribljskih vpisov; skupaj zdaj 322 vpisov.
 - Marko Pezdirc (28. 7. 1826, h. 52, 4 mes.).
 - Naslednji korak: b176 naprej (do b184).
+
+### §465 (P911): Mrliški prepis 01734 b176–b178
+
+- V `p271` dodan del 27: slike b176–b178 (december 1826 – december 1827), 9 gribljskih vpisov; skupaj zdaj 331 vpisov.
+- Ive Peddirz (13. 3. 1827, h. 53, 48). Izpuščena: Dorothea Peddirz (Krasinec, 12. 2. 1827).
+- Naslednji korak: b179 naprej (do b184 = konec knjige).
