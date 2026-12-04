@@ -1857,3 +1857,8 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 
 - Preverjene slike 1873–1874 (dela 8–10); popravki v p268 in izpeljanih datotekah.
 - Popravki: b035 oče Michaela (h. 57) potrjen Michael Lozar; b038 boter Anna-e (h. 46) Mathias Štrucelj (ne Šulić).
+
+## Nadaljevanje 322: Preverba negotovih branj 04104, slike b043–b050 (P692–P693)
+
+- Preverjene slike 1874–1875 (dela 10–12); popravki v p268 in izpeljanih datotekah.
+- Popravki: b043 oče Dorothea-e (h. 60) Georg Želko (ne Töstel); b047 mati Nicolaus-a (h. 30) potrjena Theresia Perkovac; b048 mati/botra Mathias-a (h. 45) Anna Štraus (ne Strand), Mathias Ulrih (ne Urik) in Agnes Štrucelj; oče/botra Ana-e (h. 5) potrjen Johann Štrucelj, Andrej Totter (ne Tobler) in potrjena Neža Štrucelj; starša Maria-e (h. 28) Georg Požek in Margaretha Kukar (ne Hužar).

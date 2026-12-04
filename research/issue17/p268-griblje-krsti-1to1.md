@@ -1414,7 +1414,7 @@ Opomba: na b041 ni gribljskih vpisov.
 | Slika | Datum | Otrok | Hiša | Oče | Mati | Botra / boter |
 |---|---|---|---|---|---|---|
 | b042 | 15./16. 8. 1874 | Johann | Griblje 70 | Mathias Pezdirec | Dora Jakoščič | Anton Brodarič, Maria Milek |
-| b043 | 4. 9. 1874 | Dorothea | Griblje 60 | Georg Töstel [~] | Katharina Križan | Johann Filak, Margaretha Pezdirec |
+| b043 | 4. 9. 1874 | Dorothea | Griblje 60 | Georg Želko | Katharina Križan | Johann Filak, Margaretha Pezdirec |
 | b043 | 4./5. 9. 1874 | Maria | Griblje 49 | Anton Brodarič | Barbara Perdirec | Mathias Pehlič, Katharina Perdirec |
 | b044 | 20./21. 9. 1874 | Michael | Griblje 9 | Johann Jakoščič | Maria Jakoščič | Nicolaus Želko, Anna Dragoš |
 | b044 | 10./11. 10. 1874 | Georg | Griblje 63 | Mathias Jakoščič | Maria Križan | Michael Pezdirec, Anna Jakoščič |
@@ -1431,10 +1431,10 @@ Opomba: na b041 ni gribljskih vpisov.
 | b046 | 28. 11. 1874 | Nicolaus | Griblje 40 | Johann Perdirec | Anna Jakoščič | Mathias Pehlič, Barbara Klobučar |
 | b047 | 28. 12. 1874 | Maria | Griblje 22 | Johann Milek | Maria Pezdirec | Johann Milek, Barbara Brodarič |
 | b047 | 28./29. 12. 1874 | Maria | Griblje 65 | Mathias Milek | Katharina Starašinič | Peter Pezdirec, Anna Hustar |
-| b047 | 7./9. 1. 1875 | Nicolaus (Mirko) | Griblje 30 | — (oče ni vpisan) | Theresia Perkovac [~] | Nicolaus Križan, Rosa Križan |
-| b048 | 13. 1. 1875 | Mathias | Griblje 45 | — (oče ni vpisan) | Anna Strand [~] | Mathias Urik [~], Agnes [~] |
-| b048 | 24./25. 1. 1875 | Anna | Griblje 5 | Johann Strucelj [~] | Maria Starašinič | Andrej Tobler [~], Neža Strucelj [~] |
-| b048 | 26. 1. 1875 | Maria | Griblje 28 | Georg Požek [~] | Margaretha Hužar [~] | Mathias Milek, Anna Požek |
+| b047 | 7./9. 1. 1875 | Nicolaus (Mirko) | Griblje 30 | — (oče ni vpisan) | Theresia Perkovac | Nicolaus Križan, Rosa Križan |
+| b048 | 13. 1. 1875 | Mathias | Griblje 45 | — (oče ni vpisan) | Anna Štraus | Mathias Ulrih, Agnes Štrucelj |
+| b048 | 24./25. 1. 1875 | Anna | Griblje 5 | Johann Štrucelj | Maria Starašinič | Andrej Totter, Neža Štrucelj |
+| b048 | 26. 1. 1875 | Maria | Griblje 28 | Georg Požek | Margaretha Kukar | Mathias Milek, Anna Požek |
 
 **Opažanja dela 11 (04104):** 10 vpisov; v tej knjigi skupaj 76, v vseh knjigah 853. Prehod v leto 1875 na b047. Dva vpisa brez očeta (b047 h.30, b048 h.45) — pri b048 je v stolpcu zakonskosti označeno nezakonsko; imeni mater in botrov tam delno negotovi [~].
 

@@ -153,7 +153,7 @@ Skupaj 1586 vpisov; 81 različnih hišnih številk (1–88, ne vse so zasedene);
 | 25./26. 3. 1869 | Georg | Janez Štrucelj | Maria Starašinić | 01731 / b169 |
 | 17. 3. 1871 | Joseph | Johann Štrucelj | Maria Starašinić | 04104 / b006 |
 | 18. 1. 1873 | Mathias | Johann Štrucelj | Maria Starašinić | 04104 / b026 |
-| 24./25. 1. 1875 | Anna | Johann Strucelj [~] | Maria Starašinič | 04104 / b048 |
+| 24./25. 1. 1875 | Anna | Johann Štrucelj | Maria Starašinič | 04104 / b048 |
 | 1./2. 12. 1880 | Barbara | — (oče ni vpisan) | Maria Strucelj [~] | 04104 / b134 |
 | 11./12. 10. 1882 | Barbara | Peter Brinc | Maria Starašinič, vdova Strucelj | 04104 / b156 |
 | 7. 3. 1884 | Peter | Peter Brinc | Maria, roj. Starašinič | 04104 / b175 |
@@ -885,7 +885,7 @@ Skupaj 1586 vpisov; 81 različnih hišnih številk (1–88, ne vse so zasedene);
 | 19. 5. 1869 | Anna | Jure Peček | Anna Kukar | 01731 / b171 |
 | 19. 8. 1870 | Johann | Jure Peček | Anna Kukar | 01731 / b182 |
 | 25. 9. 1871 | Maria | Georg Peček | Anna Kukar | 04104 / b011 |
-| 26. 1. 1875 | Maria | Georg Požek [~] | Margaretha Hužar [~] | 04104 / b048 |
+| 26. 1. 1875 | Maria | Georg Požek | Margaretha Kukar | 04104 / b048 |
 | 8. 5. 1877 | Markus | Georg Požek | Margaretha, roj. Kuthar [~] | 04104 / b083 |
 | 17. 12. 1879 | Anna | Georg Pijek [~] | Margaretha Kuhar | 04104 / b119 |
 | 22./23. 1. 1883 | Katharina | Georg Požek | Margaretha, roj. Pilkovič [~] | 04104 / b161 |
@@ -947,7 +947,7 @@ Skupaj 1586 vpisov; 81 različnih hišnih številk (1–88, ne vse so zasedene);
 | 28. 4. 1850 | Markus | **Markus Pedirz** | Anna [~] | 01731 / b019 |
 | 19. 2. 1853 | Mathias | **Markus Pedirz** | Anna [~] | 01731 / b038 |
 | 24. 5. 1858 | Matthias | Mathias Stubler | Maria Gabrijan | 01731 / b075 |
-| 7./9. 1. 1875 | Nicolaus (Mirko) | — (oče ni vpisan) | Theresia Perkovac [~] | 04104 / b047 |
+| 7./9. 1. 1875 | Nicolaus (Mirko) | — (oče ni vpisan) | Theresia Perkovac | 04104 / b047 |
 
 ## Griblje 31 — 23 krstov
 
@@ -1342,7 +1342,7 @@ Skupaj 1586 vpisov; 81 različnih hišnih številk (1–88, ne vse so zasedene);
 | 27. 12. 1850 | Georg | Markus Strauß | Barbara [~] | 01731 / b027 |
 | 22. 4. 1855 | Markus | Markus Strauß | Barbara [~] | 01731 / b052 |
 | 16. 11. 1862 | Martin | Marko Kraus | Barbara Žarkovič | 01731 / b110 |
-| 13. 1. 1875 | Mathias | — (oče ni vpisan) | Anna Strand [~] | 04104 / b048 |
+| 13. 1. 1875 | Mathias | — (oče ni vpisan) | Anna Štraus | 04104 / b048 |
 | 8. 1. 1882 | Anna | — (oče ni vpisan) | Anna Straus | 04104 / b148 |
 
 ## Griblje 46 — 17 krstov
@@ -1666,7 +1666,7 @@ Skupaj 1586 vpisov; 81 različnih hišnih številk (1–88, ne vse so zasedene);
 | 26. 11. 1864 | Katharina | Georg Želko | Katarina Krizan | 01731 / b125 |
 | 27./28. 11. 1867 | Nikolaus († 17. 11. 1943) | Jure Želko | Katarina Križan | 01731 / b153 |
 | 25. 2. 1871 | Anna | Georg Želko | Catharina Križan | 04104 / b005 |
-| 4. 9. 1874 | Dorothea | Georg Töstel [~] | Katharina Križan | 04104 / b043 |
+| 4. 9. 1874 | Dorothea | Georg Želko | Katharina Križan | 04104 / b043 |
 | 19. 3. 1880 | Barbara | Georg Željko | Katharina Križan | 04104 / b123 |
 
 ## Griblje 61 — 7 krstov
