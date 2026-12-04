@@ -2070,3 +2070,9 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 - b045: oče Maria-e (h. 19) **Johann Krischan**.
 - b047: oče Markusa (h. 18) **Georg Šulbe**; starša Katharina-e (h. 41) **Markus Husič × Maria Stubler**.
 - Brez vnosov: b043 (botra Mathias-a h. 35, starša Anna-e h. 43), b044, b046, b048–b050 pregledani pasovi — branja tudi v tem pregledu neenolična.
+
+## Nadaljevanje 361: Ponovna preverba 01731 b052–b054 (P768–P769)
+
+- b052: oče Georga (h. 23) **Michael Jurajščič**; mati Markusa (h. 45) **Barbara Rambich** (par Markus Strauß, tretjič), botra **Maria Husič**; starša Mathias-a (h. 11) **Mathias Klebec × Gertrud Golob** (vir »Hlebetz/Gollobiz«).
+- b053: botra Katharina-e (h. 36) **Mathias Stubler, Maria Krischan**.
+- b054: starša Maria-e (h. 26) **Johann Lirič × Maria Šunič**, botra **Katharina Šunič**.

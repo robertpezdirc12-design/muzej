@@ -354,7 +354,7 @@ Skupaj 1586 vpisov; 81 različnih hišnih številk (1–88, ne vse so zasedene);
 | 16. 12. 1849 | Georg | Mathias Šimic | **Katharina Pedirz** | 01731 / b016 |
 | 12. 7. 1851 | Anna | [~] | Maria [~] | 01731 / b030 |
 | 23. 1. 1854 | Margaretha | Anton [~] | Maria [~] | 01731 / b044 |
-| 1. 5. 1855 | Mathias | Mathias [~] | Gertrud [~] | 01731 / b052 |
+| 1. 5. 1855 | Mathias | Mathias Klebec | Gertrud Golob | 01731 / b052 |
 | 25. 12. 1868 | Maria | Mathe Žunić | Katharina Dragoš | 01731 / b166 |
 | 5. 1. 1872 | Mathias | Mathias Žunič | Catharina Dragoš | 04104 / b014 |
 | 25./26. 12. 1873 | Katharina | Mathias Žunič | Katharina Dragoš | 04104 / b036 |
@@ -714,7 +714,7 @@ Skupaj 1586 vpisov; 81 različnih hišnih številk (1–88, ne vse so zasedene);
 | 9. 9. 1848 | Michael | Georg Jakoščič | Barbara Jakoščič | 01731 / b006 |
 | 25. 9. 1849 | Mathias | Martin [~] | Katharina Leisig | 01731 / b014 |
 | 17. 11. 1849 | Anna | Michael Jurajščič | Maria [~] | 01731 / b015 |
-| 21. 4. 1855 | Georg | Michael [~] | Maria [~] | 01731 / b052 |
+| 21. 4. 1855 | Georg | Michael Jurajščič | Maria [~] | 01731 / b052 |
 | 28. 12. 1861 | Maria | Mathias Brinc | Maria Milch | 01731 / b103 |
 | 7. 1. 1864 | Mathias | Mathias Brinc | Maria Milch | 01731 / b118 |
 | 9. 9. 1867 | Katarina | Mathias Brinc | Maria Milek | 01731 / b151 |
@@ -830,7 +830,7 @@ Skupaj 1586 vpisov; 81 različnih hišnih številk (1–88, ne vse so zasedene);
 | 24. 6. 1848 | Mathias | Johann Lirič | Maria Klobučar | 01731 / b005 |
 | 2. 4. 1849 | Anna (nezakonska) | — (nezakonski) | Barbara [~] | 01731 / b009 |
 | 29. 7. 1852 | Anna | Johann Leisig | Maria Šimic | 01731 / b035 |
-| 2. 8. 1855 | Maria | Johann [~] | Maria [~] | 01731 / b054 |
+| 2. 8. 1855 | Maria | Johann Lirič | Maria Šunič | 01731 / b054 |
 | 23. 8. 1858 | Joannes | Johann Brinc | Maria Simić | 01731 / b077 |
 | 10. 8. 1862 | Georg | Johann Brinc | Maria Simić | 01731 / b108 |
 | 12. 2. 1865 | Anna | Johann Brinc | Maria Simić | 01731 / b127 |
@@ -1340,7 +1340,7 @@ Skupaj 1586 vpisov; 81 različnih hišnih številk (1–88, ne vse so zasedene);
 | 7. 3. 1834 | Mathias | Georg Strauss | Anna Dragoš | 01730 / b029 |
 | 7. 2. 1847 | Katharina | **Marcus Pedirz** | Katharina [~] | 01730 / b131 |
 | 27. 12. 1850 | Georg | Markus Strauß | Barbara [~] | 01731 / b027 |
-| 22. 4. 1855 | Markus | Markus Strauß | Barbara [~] | 01731 / b052 |
+| 22. 4. 1855 | Markus | Markus Strauß | Barbara Rambich | 01731 / b052 |
 | 16. 11. 1862 | Martin | Marko Kraus | Barbara Žarkovič | 01731 / b110 |
 | 13. 1. 1875 | Mathias | — (oče ni vpisan) | Anna Štraus | 04104 / b048 |
 | 8. 1. 1882 | Anna | — (oče ni vpisan) | Anna Straus | 04104 / b148 |

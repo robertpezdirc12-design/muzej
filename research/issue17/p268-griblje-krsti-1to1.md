@@ -800,12 +800,12 @@ Slika b001 je platnica, b002 naslovni list (»Podzemelj R 1848–1870«). Nova k
 | Slika | Datum | Otrok | Hiša | Oče | Mati | Botra / boter |
 |---|---|---|---|---|---|---|
 | b052 | 14. 3. 1855 | Maria | Griblje 12 | Georg Bala | Katharina Gregorič | Georg [~], [~] |
-| b052 | 21. 4. 1855 | Georg | Griblje 23 | Michael [~] | Maria [~] | **Markus Pedirz**, Maria Milch |
-| b052 | 22. 4. 1855 | Markus | Griblje 45 | Markus Strauß | Barbara [~] | **Georg Pedirz**, Maria [~] |
-| b052 | 1. 5. 1855 | Mathias | Griblje 11 | Mathias [~] | Gertrud [~] | Mathias Plat, Maria [~] |
+| b052 | 21. 4. 1855 | Georg | Griblje 23 | Michael Jurajščič | Maria [~] | **Markus Pedirz**, Maria Milch |
+| b052 | 22. 4. 1855 | Markus | Griblje 45 | Markus Strauß | Barbara Rambich | **Georg Pedirz**, Maria Husič |
+| b052 | 1. 5. 1855 | Mathias | Griblje 11 | Mathias Klebec | Gertrud Golob | Mathias Plat, Maria [~] |
 | b053 | 1. 5. 1855 | Johann | Griblje 41 | Johann Strauß | Anna Wablen | Markus [~], Barbara [~] |
-| b053 | 24. 5. 1855 | Katharina | Griblje 36 | Johann Šimic | Maria Jakoščič | Mathias [~], Maria [~] |
-| b054 | 2. 8. 1855 | Maria | Griblje 26 | Johann [~] | Maria [~] | **Markus Pedirz**, Katharina [~] |
+| b053 | 24. 5. 1855 | Katharina | Griblje 36 | Johann Šimic | Maria Jakoščič | Mathias Stubler, Maria Krischan |
+| b054 | 2. 8. 1855 | Maria | Griblje 26 | Johann Lirič | Maria Šunič | **Markus Pedirz**, Katharina Šunič |
 
 **Opažanja dela 13 (01731):** slika b051 brez jasno gribljskega vpisa. 7 vpisov; v tej knjigi skupaj 182, v obeh knjigah 534.
 

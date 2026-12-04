@@ -8,10 +8,10 @@ Pregled je izpeljan iz registra `p269-griblje-krsti-register.csv` (prepis p268, 
 |---|---:|---:|---:|---:|---:|---:|
 | 01729 | 516 | 101 | 12 | 20 | 83 | 8 |
 | 01730 | 352 | 81 | 30 | 42 | 72 | 4 |
-| 01731 | 425 | 193 | 60 | 76 | 159 | 2 |
+| 01731 | 425 | 190 | 57 | 73 | 156 | 2 |
 | 04104 | 293 | 6 | 2 | 0 | 4 | 0 |
 
-Kontrolni seznam (očetov ali materin priimek negotov/manjka): **224 vpisov**. Pri preverbi ima prednost očetov priimek, ker nosi družinsko pripadnost otroka v poznejših virih.
+Kontrolni seznam (očetov ali materin priimek negotov/manjka): **221 vpisov**. Pri preverbi ima prednost očetov priimek, ker nosi družinsko pripadnost otroka v poznejših virih.
 
 ## Kontrolni seznam
 
@@ -187,10 +187,7 @@ Kontrolni seznam (očetov ali materin priimek negotov/manjka): **224 vpisov**. P
 | 01731 / b049 | 13. 9. 1854 | Maria | 31 | Mathias [~] | Maria Jakoščič | očetov priimek |
 | 01731 / b050 | 10. 11. 1854 | Nikolaus | 35 | Anton [~] | Maria [~] | očetov priimek, materin priimek |
 | 01731 / b050 | 22. 1. 1855 | Mathias | 34 | Michael Husič | Maria [~] | materin priimek |
-| 01731 / b052 | 21. 4. 1855 | Georg | 23 | Michael [~] | Maria [~] | očetov priimek, materin priimek |
-| 01731 / b052 | 22. 4. 1855 | Markus | 45 | Markus Strauß | Barbara [~] | materin priimek |
-| 01731 / b052 | 1. 5. 1855 | Mathias | 11 | Mathias [~] | Gertrud [~] | očetov priimek, materin priimek |
-| 01731 / b054 | 2. 8. 1855 | Maria | 26 | Johann [~] | Maria [~] | očetov priimek, materin priimek |
+| 01731 / b052 | 21. 4. 1855 | Georg | 23 | Michael Jurajščič | Maria [~] | materin priimek |
 | 01731 / b056 | 15. 10. 1855 | Maria | 18 | Georg [~] | Theresia [~] | očetov priimek, materin priimek |
 | 01731 / b057 | 8. 12. 1855 | Johann | 31 | Peter [~] | Maria [~] | očetov priimek, materin priimek |
 | 01731 / b057 | 31. 12. 1855 | Maria | 8 | Michael [~] | Katharina [~] | očetov priimek, materin priimek |
