@@ -2299,3 +2299,11 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 - b005: mati Georga (h. 32, 1848, Johann Pedirz) »Maria Lerinz« — med Lerinc/Lorenc neenolično.
 - b006: Katharina h. 12, Michael h. 9 (Jakob Klobučar) in Maria h. 58 — materini priimki tudi na 2× tretjinah neenolični; poravnava vrstic med levo in desno stranjo ni zanesljiva.
 - b020: mati Jacoba (h. 20, 1850, Martin Simonič) »Agnes Jadl…« — neenolično, ostane [~].
+
+## Nadaljevanje 399: Ponovna preverba 01731 b008–b014 (P840–P841)
+
+- b008: oče Josepha (h. 14, 1849) **Mathias Lustik** (mati Maria Gregorič); Mathias nezakonski (5. 2.) — mati Maria »Pe…inz« neenolična.
+- b005 (dopolnitev k §398): mati Georga (1848) zdaj **Maria Lerinc** (vir »Lerinz«, enako kot Barbara Lerinc, nezakonska mati pri b009).
+- b009: mati Ane (nezakonska, 1849) **Barbara Lerinc**; brez spremembe Katharina h. 43 (oče Nikolaus »Lerda«) in Anna h. 43 (mati Barbara »Schwa…«, Markus Strauß).
+- b014: očeta Mathiasa (h. 23) **Martin Rogančič** (mati Katharina Leisig) in Barbare (h. 2) **Martin Plažič** (vir »Plaziz«, mati Katharina Šugelj).
+- Brez spremembe: b011 (mati Anna »Jad…«, Markus Mihalič; mati Margaretha »Rojinz«, Mathias Tonc), b013 Mathias (oče Georg »Mog…«, mati Anna Milch), b014 N. Klobučar (mrtvorojen, h. 47).

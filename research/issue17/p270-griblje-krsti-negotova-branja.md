@@ -8,10 +8,10 @@ Pregled je izpeljan iz registra `p269-griblje-krsti-register.csv` (prepis p268, 
 |---|---:|---:|---:|---:|---:|---:|
 | 01729 | 516 | 99 | 9 | 18 | 83 | 8 |
 | 01730 | 352 | 79 | 15 | 31 | 72 | 4 |
-| 01731 | 425 | 154 | 26 | 41 | 139 | 1 |
+| 01731 | 425 | 153 | 23 | 39 | 139 | 1 |
 | 04104 | 293 | 2 | 1 | 0 | 1 | 0 |
 
-Kontrolni seznam (očetov ali materin priimek negotov/manjka): **157 vpisov**. Pri preverbi ima prednost očetov priimek, ker nosi družinsko pripadnost otroka v poznejših virih.
+Kontrolni seznam (očetov ali materin priimek negotov/manjka): **153 vpisov**. Pri preverbi ima prednost očetov priimek, ker nosi družinsko pripadnost otroka v poznejših virih.
 
 ## Kontrolni seznam
 
@@ -101,14 +101,12 @@ Kontrolni seznam (očetov ali materin priimek negotov/manjka): **157 vpisov**. P
 | 01731 / b004 | 9. 3. 1848 | Katharina | 2 | Mathias Novak | Katharina [~] | materin priimek |
 | 01731 / b004 | 9. 4. 1848 | Markus | 6 | Georg [~] | Anna Tonc | očetov priimek |
 | 01731 / b004 | 9. 5. 1848 | Johann | 21 | Mathias [~] | Maria Jakoščič | očetov priimek |
-| 01731 / b005 | 21. 5. 1848 | Georg | 32 | **Johann Pedirz** | Maria [~] | materin priimek |
 | 01731 / b006 | 5. 9. 1848 | Katharina | 12 | Georg [~] | Helena [~] | očetov priimek, materin priimek |
 | 01731 / b006 | 1. 10. 1848 | Michael | 9 | Jakob Klobučar | [~] Kovač [~] | materin priimek |
 | 01731 / b006 | 16. 10. 1848 | Maria | 58 | Markus [~] | Katharina [~] | očetov priimek, materin priimek |
-| 01731 / b008 | 27. 1. 1849 | Joseph | 14 | Mathias [~] | Maria Gregorič | očetov priimek |
 | 01731 / b008 | 5. 2. 1849 | Mathias (nezakonski) | 6 | — (nezakonski) | Maria [~] | očetov priimek, materin priimek |
 | 01731 / b009 | 13. 3. 1849 | Katharina | 43 | Nikolaus [~] | Katharina Milch | očetov priimek |
-| 01731 / b009 | 2. 4. 1849 | Anna (nezakonska) | 26 | — (nezakonski) | Barbara [~] | očetov priimek, materin priimek |
+| 01731 / b009 | 2. 4. 1849 | Anna (nezakonska) | 26 | — (nezakonski) | Barbara Lerinc | očetov priimek |
 | 01731 / b009 | 18. 4. 1849 | Anna | 43 | Markus Strauß | Barbara [~] | materin priimek |
 | 01731 / b011 | 24. 5. 1849 | Barbara | 3 | Markus Mihalič | Anna [~] | materin priimek |
 | 01731 / b011 | 24. 5. 1849 | Margaretha | 28 | Mathias Tonc | Margaretha [~] | materin priimek |
@@ -116,8 +114,6 @@ Kontrolni seznam (očetov ali materin priimek negotov/manjka): **157 vpisov**. P
 | 01731 / b013 | 1. 9. 1849 | Peter (nezakonski) | 6 | — (nezakonski) | Katharina Libong | očetov priimek |
 | 01731 / b013 | 4. 9. 1849 | Mathias | 15 | Georg [~] | Anna Milch | očetov priimek |
 | 01731 / b014 | 11. 9. 1849 | Michael | 24 | — (nezakonski) | Anna Leljak | očetov priimek |
-| 01731 / b014 | 25. 9. 1849 | Mathias | 23 | Martin [~] | Katharina Leisig | očetov priimek |
-| 01731 / b014 | 28. 9. 1849 | Barbara | 2 | Martin [~] | Katharina Šugelj | očetov priimek |
 | 01731 / b014 | 17. 10. 1849 | N. Klobučar (mrtvorojen) | 47 | [~] Klobučar | [~] | očetov priimek, materin priimek |
 | 01731 / b015 | 25. 10. 1849 | Maria | 36 | Markus Krischan | Anna [~] | materin priimek |
 | 01731 / b015 | 8. 11. 1849 | Agnes | 69 | [~] | Maria [~] | očetov priimek, materin priimek |
