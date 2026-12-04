@@ -1237,7 +1237,7 @@ Skupaj 1586 vpisov; 81 različnih hišnih številk (1–88, ne vse so zasedene);
 | 30. 1. 1844 | Georg | **Georg Pedirz** | Anna Brinc | 01730 / b101 |
 | 15. 2. 1847 | Markus | Martin Husič | Maria [~] | 01730 / b132 |
 | 24. 5. 1850 | Johann | **Georg Pedirz** | Anna [~] | 01731 / b020 |
-| 6. 2. 1851 | Anna | Markus Husič | Maria [~] | 01731 / b027 |
+| 6. 2. 1851 | Anna | Markus Husič | Maria Stubler | 01731 / b027 |
 | 28. 10. 1852 | Maria | Johann Strauß | Anna [~] | 01731 / b037 |
 | 10. 5. 1854 | Katharina | Markus [~] | Maria [~] | 01731 / b047 |
 | 1. 5. 1855 | Johann | Johann Strauß | Anna Wablen | 01731 / b053 |

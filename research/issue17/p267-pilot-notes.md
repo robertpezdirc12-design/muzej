@@ -2041,3 +2041,8 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 
 - b025: oče Maria-e (h. 31) **Anton Weiß** (isti par Anton Weiß × Maria Filak tudi 1853 pri h. 31).
 - b026: oče Josepha (h. 12) **Georg Skala** (vir »Skala«); mati Helena ostaja [~]. Oče Jakoba (h. 24), mati Maria-e (h. 18), mati Katharina-e (h. 20) in oče Maria-e h. 39 (b024) tudi v tesnih izrezih neenolični; botri b023–b026 večinoma neenolični.
+
+## Nadaljevanje 357: Ponovna preverba 01731 b027–b030 (P760–P761)
+
+- b027: mati Anna-e (h. 41) **Maria Stubler** (vir »Stubler«). Mati Georga (h. 45) Barbara tudi v tesnem izrezu neenolična.
+- b028–b030: pregledani pasovi; oče Josepha (h. 19, b029), starša Margaretha-e (h. 21) in Anna-e (h. 11, b030) ter botri neenolični — brez vnosov.
