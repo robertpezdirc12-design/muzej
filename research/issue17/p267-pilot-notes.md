@@ -1734,3 +1734,8 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 
 - Preverjene slike 1850–1852 (dela 7–8); popravki v p268 in izpeljanih datotekah.
 - Popravki: b027 Markus Strauß (h. 45), Markus Husič (h. 41); b028 mati Johann-a (h. 48) Maria Jakoščič; starša Katharina-e (h. 28) Georg Pošek in Maria Strucelj; mati Anna-e (h. 17) Margaretha Jakoščič; b029 mati Georg-a (h. 24) Anna Štegina; b030 oče Anna-e (h. 1) Peter Wablen; b031 mati Johann-a (h. 6) Maria Michalič in botra Anna Michalič; Markus Strauß (h. 33); b032 Markus Strauß (h. 48); b033 mati Barbara-e (h. 63) Margaretha Lodarič; starša Maria-e (h. 33) Anton Šimic in Maria Pošek; b034 mati Anna-e (h. 20) Anna Krischan.
+
+## Nadaljevanje 298: Preverba negotovih branj 01731, slike b035–b042 (P644–P645)
+
+- Preverjene slike 1852–1853 (dela 9–10); popravki v p268 in izpeljanih datotekah.
+- Popravki: b035 starša Peter-a (h. 1) Georg Šimic in Katharina Pošek; Peter-a (h. 21) Johann Pošek in Barbara Dragoš; Anna-e (h. 26) Johann Leisig in Maria Šimic; Anna-e (h. 28) Georg Pošek in Maria Strucelj; b036 starša Johann-a (h. 9) Johann Krischan in Katharina Tonc; mati Barbara-e (h. 40) Anna Strauß; b037 oče Maria-e (h. 41) Johann Strauß; mati Katharina-e (h. 10) Anna Bala; mati Markus-a (h. 68) Maria Tomašič, botra Johann Pošek in Maria Šimic; b038 botra Nikolaus-a (h. 15) Johann Paul in Maria Šimic; mati Anna-e (h. 42) Katharina Tomašič; b039 mati Barbara-e (h. 13) Maria Pedirz, botra Maria Pošek; b040 mati Anna-e (h. 16) Anna Gregorič; starša Barbara-e (h. 69) Johann Krischan in Maria Šimic; b041 starša Maria-e (h. 3) Nikolaus Ludwig in Katharina Šulbe; b042 starša Mathias-a (h. 4) Mathias Ludwig in Katharina Pošek; Johann-a (h. 24) Johann Michalič in Anna Rambich.
