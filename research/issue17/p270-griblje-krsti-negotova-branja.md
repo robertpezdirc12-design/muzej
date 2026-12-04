@@ -8,10 +8,10 @@ Pregled je izpeljan iz registra `p269-griblje-krsti-register.csv` (prepis p268, 
 |---|---:|---:|---:|---:|---:|---:|
 | 01729 | 516 | 115 | 26 | 43 | 86 | 8 |
 | 01730 | 352 | 82 | 33 | 43 | 74 | 4 |
-| 01731 | 425 | 311 | 141 | 155 | 234 | 3 |
+| 01731 | 425 | 310 | 136 | 153 | 231 | 3 |
 | 04104 | 293 | 78 | 34 | 28 | 36 | 0 |
 
-Kontrolni seznam (očetov ali materin priimek negotov/manjka): **419 vpisov**. Pri preverbi ima prednost očetov priimek, ker nosi družinsko pripadnost otroka v poznejših virih.
+Kontrolni seznam (očetov ali materin priimek negotov/manjka): **415 vpisov**. Pri preverbi ima prednost očetov priimek, ker nosi družinsko pripadnost otroka v poznejših virih.
 
 ## Kontrolni seznam
 
@@ -245,14 +245,10 @@ Kontrolni seznam (očetov ali materin priimek negotov/manjka): **419 vpisov**. P
 | 01731 / b049 | 13. 9. 1854 | Maria | 31 | Mathias [~] | Maria Jakoščič | očetov priimek |
 | 01731 / b050 | 10. 11. 1854 | Nikolaus | 35 | Anton [~] | Maria [~] | očetov priimek, materin priimek |
 | 01731 / b050 | 22. 1. 1855 | Mathias | 34 | Michael Husič | Maria [~] | materin priimek |
-| 01731 / b052 | 14. 3. 1855 | Maria | 12 | Georg [~] | Katharina [~] | očetov priimek, materin priimek |
 | 01731 / b052 | 21. 4. 1855 | Georg | 23 | Michael [~] | Maria [~] | očetov priimek, materin priimek |
-| 01731 / b052 | 22. 4. 1855 | Markus | 45 | Markus [~] | Barbara [~] | očetov priimek, materin priimek |
+| 01731 / b052 | 22. 4. 1855 | Markus | 45 | Markus Strauß | Barbara [~] | materin priimek |
 | 01731 / b052 | 1. 5. 1855 | Mathias | 11 | Mathias [~] | Gertrud [~] | očetov priimek, materin priimek |
-| 01731 / b053 | 1. 5. 1855 | Johann | 41 | Johann [~] | Anna [~] | očetov priimek, materin priimek |
-| 01731 / b053 | 24. 5. 1855 | Katharina | 36 | Johann [~] | Maria Jakoščič | očetov priimek |
 | 01731 / b054 | 2. 8. 1855 | Maria | 26 | Johann [~] | Maria [~] | očetov priimek, materin priimek |
-| 01731 / b055 | 10. 10. 1855 | Maria | 34 | Georg [~] | **Anna Pedirz** | očetov priimek |
 | 01731 / b056 | 15. 10. 1855 | Maria | 18 | Georg [~] | Theresia [~] | očetov priimek, materin priimek |
 | 01731 / b057 | 8. 12. 1855 | Johann | 31 | Peter [~] | Maria [~] | očetov priimek, materin priimek |
 | 01731 / b057 | 31. 12. 1855 | Maria | 8 | Michael [~] | Katharina [~] | očetov priimek, materin priimek |

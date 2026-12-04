@@ -1744,3 +1744,8 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 
 - Preverjene slike 1853–1855 (dela 11–12); popravki v p268 in izpeljanih datotekah.
 - Popravki: b043 Nikolaus Krischan (h. 35); mati Barbara-e (h. 9) Maria Krischan, botra Katharina Šimic; Mathias Strauß (h. 43); b045 Markus Strauß (h. 48); mati Maria-e (h. 19) Katharina Šimic, boter Anton Krischan; starša Markus-a (h. 28) Georg Pošek in Maria Strucelj; b046 mati Joseph-a (h. 37) Anna Strucelj, boter Mathias Plat; botra Maria-e (h. 29) Johann Pošek in Maria Leisig; b047 starša Jakob-a (h. 19) Mathias Tomašič (botra Anna Tomašič); mati Peter-a (h. 33) Maria Leisig; b048 oče Michael-a (h. 18) Michael Michalič; b049 botra Maria-e (h. 31) Martin Michalič in Maria Gregorič; mati Anna-e (h. 32) Anna Pošek, boter Mathias Pošek; b050 starša Maria-e (h. 58) Markus Pošek in Anna Leisig; oče Mathias-a (h. 34) Michael Husič, boter Markus Pedirz.
+
+## Nadaljevanje 300: Preverba negotovih branj 01731, slike b051–b058 (P648–P649)
+
+- Preverjene slike 1855–1856 (dela 13–14); popravki v p268 in izpeljanih datotekah. Slika b051 brez jasno gribljskega vpisa (kot že zabeleženo).
+- Popravki: b052 starša Maria-e (h. 12) Georg Bala in Katharina Gregorič; Markus Strauß (h. 45); b053 starša Johann-a (h. 41) Johann Strauß in Anna Wablen; oče Katharina-e (h. 36) Johann Šimic; b055 botra Barbara-e (h. 48) Markus Husič in Katharina Pedirz; oče Maria-e (h. 34) Georg Šimic; b058 boter Franziska-e (h. 63) Johann Šimic; boter Anna-e (h. 80) Michael Husič.

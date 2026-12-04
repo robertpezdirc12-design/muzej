@@ -10,9 +10,9 @@ Izpeljano programsko iz imenskega prepisa `p268-griblje-krsti-1to1.md` (skripta 
 |---|---|---:|---:|---:|
 | 01729 | 1797–1828 | 516 | 15 | 70 |
 | 01730 | 1829–1847 | 352 | 41 | 71 |
-| 01731 | 1848–1870 | 425 | 139 | 75 |
+| 01731 | 1848–1870 | 425 | 134 | 75 |
 | 04104 | 1871–1885 | 293 | 15 | 74 |
-| **Skupaj** | **1797–1885** | **1586** | **210** | — |
+| **Skupaj** | **1797–1885** | **1586** | **205** | — |
 
 ## Najpogostejši priimki očetov (v vseh knjigah, oblike ločeno)
 
@@ -26,8 +26,8 @@ Izpeljano programsko iz imenskega prepisa `p268-griblje-krsti-1to1.md` (skripta 
 | Šimec | 54 |
 | Pezdirec | 52 |
 | Pedirz | 50 |
+| Šimic | 30 |
 | Jakovčič | 28 |
-| Šimic | 28 |
 | Krischan | 26 |
 | Požek | 24 |
 | Milch | 21 |
@@ -94,13 +94,13 @@ Izpeljano programsko iz imenskega prepisa `p268-griblje-krsti-1to1.md` (skripta 
 | Pedirz | 18 |
 | Peček | 16 |
 | Brinc | 11 |
+| Šimic | 10 |
 | Krischan | 10 |
 | Simić | 10 |
 | Milch | 9 |
 | Filak | 9 |
-| Šimic | 8 |
 | Pošek | 8 |
-| Strauß | 6 |
+| Strauß | 8 |
 | Perdirec | 6 |
 | Štraus | 6 |
 
@@ -133,7 +133,7 @@ Izpeljano programsko iz imenskega prepisa `p268-griblje-krsti-1to1.md` (skripta 
 | Klobučar | 243 |
 | Pezdirec | 197 |
 | Brinc | 195 |
-| Pedirz | 194 |
+| Pedirz | 195 |
 | Filak | 181 |
 | Šimec | 170 |
 | Pezdirc | 130 |
@@ -142,7 +142,7 @@ Izpeljano programsko iz imenskega prepisa `p268-griblje-krsti-1to1.md` (skripta 
 | Pesdirz | 108 |
 | Strucelj | 104 |
 | Milch | 104 |
-| Šimic | 87 |
+| Šimic | 90 |
 | Požek | 79 |
 | Krischan | 74 |
 | Malešič | 69 |
@@ -161,7 +161,7 @@ Izpeljano programsko iz imenskega prepisa `p268-griblje-krsti-1to1.md` (skripta 
 | Oblika | 01729 | 01730 | 01731 | 04104 | Skupaj |
 |---|---:|---:|---:|---:|---:|
 | Pezdirec | 0 | 0 | 92 | 105 | 197 |
-| Pedirz | 0 | 124 | 70 | 0 | 194 |
+| Pedirz | 0 | 124 | 71 | 0 | 195 |
 | Pezdirc | 130 | 0 | 0 | 0 | 130 |
 | Pesdirz | 77 | 31 | 0 | 0 | 108 |
 | Pederz | 47 | 0 | 0 | 0 | 47 |
@@ -184,7 +184,7 @@ Izpeljano programsko iz imenskega prepisa `p268-griblje-krsti-1to1.md` (skripta 
 | Padrica | 0 | 0 | 1 | 0 | 1 |
 | Pedice | 0 | 0 | 1 | 0 | 1 |
 | Perdič | 0 | 0 | 0 | 1 | 1 |
-| **Skupaj** | **298** | **190** | **199** | **127** | **814** |
+| **Skupaj** | **298** | **190** | **200** | **127** | **815** |
 
 ## Opombe
 
