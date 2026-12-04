@@ -132,7 +132,7 @@ Izpeljano programsko iz imenskega prepisa `p268-griblje-krsti-1to1.md` (skripta 
 | Križan | 270 |
 | Klobučar | 247 |
 | Brinc | 204 |
-| Pedirz | 202 |
+| Pedirz | 203 |
 | Pezdirec | 195 |
 | Filak | 182 |
 | Šimec | 171 |
@@ -160,7 +160,7 @@ Izpeljano programsko iz imenskega prepisa `p268-griblje-krsti-1to1.md` (skripta 
 
 | Oblika | 01729 | 01730 | 01731 | 04104 | Skupaj |
 |---|---:|---:|---:|---:|---:|
-| Pedirz | 0 | 125 | 77 | 0 | 202 |
+| Pedirz | 0 | 125 | 78 | 0 | 203 |
 | Pezdirec | 0 | 0 | 90 | 105 | 195 |
 | Pezdirc | 130 | 0 | 0 | 0 | 130 |
 | Pesdirz | 77 | 31 | 0 | 0 | 108 |
@@ -186,7 +186,7 @@ Izpeljano programsko iz imenskega prepisa `p268-griblje-krsti-1to1.md` (skripta 
 | Pedice | 0 | 0 | 1 | 0 | 1 |
 | Perdic | 0 | 0 | 1 | 0 | 1 |
 | Perdič | 0 | 0 | 0 | 1 | 1 |
-| **Skupaj** | **298** | **191** | **205** | **127** | **821** |
+| **Skupaj** | **298** | **191** | **206** | **127** | **822** |
 
 ## Opombe
 

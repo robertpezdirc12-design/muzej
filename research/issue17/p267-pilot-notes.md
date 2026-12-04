@@ -2386,3 +2386,9 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 - b023: botra Petra (9. 7.) **Mathias Husič in Margaretha Starašinič**; Petra (12. 7.) **Markus Husič in Maria Stubler**.
 - b024: botra Ane (2. 8.) **Johann Krischan in Maria Stubler**; Ane (12. 8.) boter **Johann Novak**.
 - Brez spremembe: b023 Maria (18. 6.), b024 Maria (24. 8.).
+
+## Nadaljevanje 414: Pregled botrov 01731 b025–b026 (P856)
+
+- b025: boter Maria (1. 10.) **Markus Pedirz** (Eva negotova); botra Maria (16. 10.) **Mathias Stubler in Maria Šimic**.
+- b026: boter Katharina (17. 12.) **Nikolaus Tonc** (Eva negotova).
+- Brez spremembe: b026 Jakob (Anna »Romop…«), Maria, Barbara (Katharina »Moj…«), Maria (6. 12.) in Joseph.
