@@ -253,7 +253,7 @@ Skupaj 1586 vpisov; 81 različnih hišnih številk (1–88, ne vse so zasedene);
 | 28. 12. 1847 | Maria | Nicolaus [~] | Maria [~] | 01730 / b142 |
 | 1. 1. 1850 | Katharina | Michael Jakoščič | Katharina Jurajščič | 01731 / b016 |
 | 9. 8. 1854 | Katharina | Georg Jakoščič | Anna [~] | 01731 / b048 |
-| 31. 12. 1855 | Maria | Michael Jakoščič | Katharina [~] | 01731 / b057 |
+| 31. 12. 1855 | Maria | Michael Jakoščič | Katharina Jurajščič | 01731 / b057 |
 | 27. 1. 1862 | Agnes | Michael Jakoščič | Katarina Jurajščič | 01731 / b104 |
 | 25. 4. 1866 | Anna | Michael Jakoščič | Katarina Jurajefčič | 01731 / b138 |
 | 8. 9. 1873 | Maria | Johann Jakoščič | Anna Brodarič | 04104 / b033 |
@@ -540,7 +540,7 @@ Skupaj 1586 vpisov; 81 različnih hišnih številk (1–88, ne vse so zasedene);
 | 25. 11. 1850 | Maria | Michael Michalič | Anna [~] | 01731 / b026 |
 | 23. 4. 1854 | Markus | Georg Šulbe | Maria [~] | 01731 / b047 |
 | 23. 8. 1854 | Michael | Michael Michalič | Anna [~] | 01731 / b048 |
-| 15. 10. 1855 | Maria | Georg [~] | Theresia [~] | 01731 / b056 |
+| 15. 10. 1855 | Maria | Georg Simić | Theresia Klepec | 01731 / b056 |
 | 21. 8. 1857 | Georg | Georg Šimić | Margaretha Klepec | 01731 / b068 |
 | 10. 12. 1859 | Anna | Georg Simić | Margaretha Klepec | 01731 / b088 |
 | 5. 12. 1861 | Katharina | Georg Simić | Theresia Klepec | 01731 / b103 |

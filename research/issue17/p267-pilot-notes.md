@@ -2159,3 +2159,9 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 - b081: oče Maria-e (h. 56) **Daniel Stua**; vpis očeta je v viru prečrtan (otrok je bil po zapisu na levi strani naknadno pozakonjen z naknadno sklenjeno zakonsko zvezo).
 - b164: botrina Petra (h. 57) **Maria Krucelj** (ne Kucelj).
 - Brez spremembe: b170 (boter Johann [~] tudi na povečavi neenoličen), b183 (oče Georg [~] Šuštaršič/Suskovič neenolično). Vpisi 04104 brez vpisanega očeta so v viru res brez očeta (nezakonski) in niso bralna negotovost.
+
+## Nadaljevanje 376: Ponovna preverba 01731 b056–b057 (P798–P799)
+
+- b056: starša Maria-e (h. 18) v kurentni obliki »Georg Schimitz × Theresia Klepez« = **Georg Simić × Theresia Klepec** (isti zapis oblike kot pri poznejših vpisih tega para na h. 18).
+- b057: mati Maria-e (h. 8) **Katharina Jurajščič** (v viru »Katharina Jurajschitsch«).
+- Brez spremembe: b057 Anna (h. 38) — očetov priimek (Markus P…) in materin priimek tudi na povečavi neenolična; b003 (1848, kurent) ostaja pri več vpisih neenoličen.
