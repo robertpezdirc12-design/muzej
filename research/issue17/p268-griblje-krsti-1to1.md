@@ -2546,9 +2546,9 @@ Opomba: pisava zdaj jasnejša, priimki pogosto s pripono »-itsch/-schitsch«; o
 
 | Slika | Datum | Otrok | Hiša | Oče | Mati | Botra / boter |
 |---|---|---|---|---|---|---|
-| b137 | 20. 1. 1817 | Mathias | Griblje 10 | Michael Kur... [~] | Barbara Jankovitsch | Michael Jakovčič, Catharina Malešič |
+| b137 | 20. 1. 1817 | Mathias | Griblje 10 | Michael Kune | Barbara Jankovitsch | Michael Jakovčič, Catharina Malešič |
 | b137 | 17. 3. 1817 | Georgius | Griblje 49 | Michael Šimec | Dorothea Kopez [~] | Joannes Pesdirz, Dora Pesdirz |
-| b137 | 22. 3. 1817 | Anna | Griblje 19 | Stanislaus Kral | Catharina Luksnitsch [~] | Michael Šimec, Dora Jakovčič |
+| b137 | 22. 3. 1817 | Anna | Griblje 19 | Stanislaus Kral | Catharina Luxenitsch | Michael Šimec, Dora Jakovčič |
 | b138 | 5. 6. 1817 | Petrus | Griblje 45 | Joannes Šimec | Anna Pesdirz | Petrus Pesdirz, Maria Rus |
 | b139 | 28. 6. 1817 | Anna | Griblje 28 | Marcus Križan | Catharina Brinc | Petrus Filak, Maria Wurich |
 | b139 | 5. 8. 1817 | Georgius | Griblje 25 | Nicolaus Brinc | Maria Klebec | Matheus Pesdirz, Barbara Pesdirz |
@@ -2658,7 +2658,7 @@ Opomba: priimki mater zdaj pogosto z »nata«; oblika priimka »Pesdirz/Pesderz/
 |---|---|---|---|---|---|---|
 | b169 | 24. 5. 1822 | Dorothea | Griblje 26 | Joannes Brinc | Maria Strauss | Nicolaus Križan, Catharina Kambič |
 | b169 | 31. 5. 1822 | Petrus | Griblje 48 | Georgius Klobučar | Katarina Urik | Joannes Pesterz, Barbara Hufič |
-| b170 | 3. 7. 1822 | Hellena | Griblje 70 | Franz Pichler [~] | Hellena Jankiel | Josephus Kromajer [~], Hellena ... [~] |
+| b170 | 3. 7. 1822 | Hellena | Griblje 70 | Franz Dichner | Hellena Jankiel | Josephus Kromajer [~], Hellena ... [~] |
 | b170 | 19. 7. 1822 | Marcus in Joannes (dvojčka) | Griblje 71 | Nicolaus Strauss | Anna Brinc | Nicolaus Hufič, Dorothea Vurič |
 | b170 | 8. 8. 1822 | Anna | Griblje 37 | Petrus Križan | Maria Millek | Mathias Pesdirz, Catharina Dehlič |
 | b171 | 17. 9. 1822 | Maria | Griblje 32 | Georgius Vurič | Anna Jakovčič | Joannes Pederz, Catharina Pederz |
@@ -2786,10 +2786,10 @@ Opomba: knjiga se konča decembra 1828; b208 ima le še 4 vpise (zadnji gribljsk
 | b204 | 13. 5. 1828 | Maria | Griblje 14 | Mathe Stubel | Barbara Adlešič | Marko Peddirz, Dora Pesdirz |
 | b205 | 30. 7. 1828 | Mathias | Griblje 51 | Peter Urik | Dora Peddirz | Mathe Filak, Maria Krišan |
 | b206 | 11. 8. 1828 | Catharina | Griblje 60 | Jure Šelko | Maria Jaklevič | Anton Malešič, Catharina Peddirz |
-| b206 | 11. 9. 1828 | Mathe | Griblje 8 | Mathe Jakovčič | Dora ... [~] | Ivan Jakovčič, Anna ... [~] |
+| b206 | 11. 9. 1828 | Mathe | Griblje 8 | Mathe Jakovčič | Dora Hajde | Ivan Jakovčič, Anna Hajde |
 | b207 | 15. 10. 1828 | Ivan | Griblje 42 | Mathe Pesdirz | Maria Jaklevič | Marko Pesdirz, Maria Brinc |
 | b207 | 19. 10. 1828 | Nikola | Griblje 11 | Miko Peddirz | Catharina Jakovčič | Peter Peddirz, Anna Šimec |
-| b207 | 7. 12. 1828 | Maria | Griblje 51 | Joannes ... [~] | Johanna Šunič | Johanna ... [~], Aloysia Richter |
+| b207 | 7. 12. 1828 | Maria | Griblje 51 | Joannes Fischer | Johanna Šunič | Johanna ... [~], Aloysia Richter |
 | b208 | 20. 12. 1828 | Anna | Griblje 5 | Ivan Strucelj | Anna Jakovčič | Ivan ... [~], Anna Filak |
 
 **Opažanja dela 35 (01729):** 21 vpisov (dvojčka h.68 2. 1. 1828 v enem vpisu); **knjiga 01729 ZAKLJUČENA: 516 vpisov (1797–1828)**.

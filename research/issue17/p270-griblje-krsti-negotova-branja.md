@@ -6,12 +6,12 @@ Pregled je izpeljan iz registra `p269-griblje-krsti-register.csv` (prepis p268, 
 
 | Knjiga | Vpisov | Vpisov z vsaj enim [~] | [~] pri očetu | [~] pri materi | [~] pri botrih | [~] pri otroku/datumu |
 |---|---:|---:|---:|---:|---:|---:|
-| 01729 | 516 | 104 | 15 | 22 | 84 | 8 |
+| 01729 | 516 | 101 | 12 | 20 | 83 | 8 |
 | 01730 | 352 | 81 | 30 | 42 | 72 | 4 |
 | 01731 | 425 | 206 | 83 | 98 | 168 | 2 |
 | 04104 | 293 | 6 | 2 | 0 | 4 | 0 |
 
-Kontrolni seznam (očetov ali materin priimek negotov/manjka): **253 vpisov**. Pri preverbi ima prednost očetov priimek, ker nosi družinsko pripadnost otroka v poznejših virih.
+Kontrolni seznam (očetov ali materin priimek negotov/manjka): **248 vpisov**. Pri preverbi ima prednost očetov priimek, ker nosi družinsko pripadnost otroka v poznejših virih.
 
 ## Kontrolni seznam
 
@@ -53,15 +53,10 @@ Kontrolni seznam (očetov ali materin priimek negotov/manjka): **253 vpisov**. P
 | 01729 / b108 | 27. 1. 1812 | Marcus | 22 | ... Brinc | Dorothea Jurajevčič | očetov priimek |
 | 01729 / b109 | 23. 2. 1812 | Marcus | 10 | ... Filak | Anna Kambič | očetov priimek |
 | 01729 / b109 | 27. 2. 1812 | Catharina | 18 | ... Millek | Maria Šimec | očetov priimek |
-| 01729 / b137 | 20. 1. 1817 | Mathias | 10 | Michael Kur... [~] | Barbara Jankovitsch | očetov priimek |
 | 01729 / b137 | 17. 3. 1817 | Georgius | 49 | Michael Šimec | Dorothea Kopez [~] | materin priimek |
-| 01729 / b137 | 22. 3. 1817 | Anna | 19 | Stanislaus Kral | Catharina Luksnitsch [~] | materin priimek |
-| 01729 / b170 | 3. 7. 1822 | Hellena | 70 | Franz Pichler [~] | Hellena Jankiel | očetov priimek |
 | 01729 / b195 | 9. 10. 1826 | Carl | 51 | Johann Jamnik | Maria ... [~] | materin priimek |
 | 01729 / b198 | 23. 4. 1827 | Anna | 62 | Miko Križan | Catharina (brez priimka v viru) | materin priimek |
 | 01729 / b198 | 19. 5. 1827 | Anna | 60 | Johann Ziegler | Ursula ... [~] | materin priimek |
-| 01729 / b206 | 11. 9. 1828 | Mathe | 8 | Mathe Jakovčič | Dora ... [~] | materin priimek |
-| 01729 / b207 | 7. 12. 1828 | Maria | 51 | Joannes ... [~] | Johanna Šunič | očetov priimek |
 | 01730 / b005 | 17. 6. 1829 | (brez imena — mrtvorojen [~]) | 22 | — | — | očetov priimek, materin priimek |
 | 01730 / b013 | 25. 6. 1830 | Catharina | 1 | [~] | Margaretha Jurajščič [~] | očetov priimek, materin priimek |
 | 01730 / b021 | 17. 2. 1832 | Mathias | 6 | Joseph Jakoščič | Katharina [~] | materin priimek |

@@ -247,7 +247,7 @@ Skupaj 1586 vpisov; 81 različnih hišnih številk (1–88, ne vse so zasedene);
 | 17. 9. 1820 | Michael | Mathias Jakovčič | Dorothea Dragoš | 01729 / b158 |
 | 28. 10. 1823 | Barbara | Matheus Jakovčič | Dorothea Dragoš | 01729 / b176 |
 | 23. 10. 1825 | Dorothea | Mathias Jakovčič | Dorothea Dragoš | 01729 / b188 |
-| 11. 9. 1828 | Mathe | Mathe Jakovčič | Dora ... [~] | 01729 / b206 |
+| 11. 9. 1828 | Mathe | Mathe Jakovčič | Dora Hajde | 01729 / b206 |
 | 4. 6. 1842 | Johann | Michael Jakoščič | Barbara Šimic | 01730 / b089 |
 | 31. 5. 1846 | Maria in Anna (dvojčici) | Michael Jakoščič | Barbara [~] | 01730 / b122 |
 | 28. 12. 1847 | Maria | Nicolaus [~] | Maria [~] | 01730 / b142 |
@@ -310,7 +310,7 @@ Skupaj 1586 vpisov; 81 različnih hišnih številk (1–88, ne vse so zasedene);
 | 22. 2. 1809 | Georgius | Marcus Pezdirc | Dorothea Tschernitsch | 01729 / b089 |
 | 21. 1. 1811 | Georgius | Marius Filak | Maria Starešinič | 01729 / b102 |
 | 23. 2. 1812 | Marcus | ... Filak | Anna Kambič | 01729 / b109 |
-| 20. 1. 1817 | Mathias | Michael Kur... [~] | Barbara Jankovitsch | 01729 / b137 |
+| 20. 1. 1817 | Mathias | Michael Kune | Barbara Jankovitsch | 01729 / b137 |
 | 6. 5. 1819 | Michael | Michael Kurre | Barbara Jankovič | 01729 / b150 |
 | 17. 1. 1823 | Georgius | Michael Kurre | Barbara Jankovič | 01729 / b173 |
 | 7. 9. 1825 | Joannes | Mihael Kure | Barbara Jankovič | 01729 / b187 |
@@ -563,7 +563,7 @@ Skupaj 1586 vpisov; 81 različnih hišnih številk (1–88, ne vse so zasedene);
 | 28. 4. 1808 | Joannes | Nicolaus Kambiž | Catharina Požek | 01729 / b081 |
 | 14. 9. 1809 | Matheus | Georgius Križan | Anna Križan | 01729 / b092 |
 | 10. 11. 1812 | Maria | Stanislaus Kraill | Catharina Lukinič | 01729 / b114 |
-| 22. 3. 1817 | Anna | Stanislaus Kral | Catharina Luksnitsch [~] | 01729 / b137 |
+| 22. 3. 1817 | Anna | Stanislaus Kral | Catharina Luxenitsch | 01729 / b137 |
 | 4. 11. 1831 | Catharina | Mathias Šimic | Anna Jaklevič | 01730 / b020 |
 | 27. 1. 1835 | Mathias | Mathias Šimic | Anna Jaklevič | 01730 / b034 |
 | 5. 7. 1836 | Anna | (oče ni vpisan) | Anna Šimič | 01730 / b044 |
@@ -1486,7 +1486,7 @@ Skupaj 1586 vpisov; 81 različnih hišnih številk (1–88, ne vse so zasedene);
 | 24. 9. 1825 | Ivan | Peter Urik | Dorothea Pesdirz | 01729 / b187 |
 | 9. 10. 1826 | Carl | Johann Jamnik | Maria ... [~] | 01729 / b195 |
 | 30. 7. 1828 | Mathias | Peter Urik | Dora Peddirz | 01729 / b205 |
-| 7. 12. 1828 | Maria | Joannes ... [~] | Johanna Šunič | 01729 / b207 |
+| 7. 12. 1828 | Maria | Joannes Fischer | Johanna Šunič | 01729 / b207 |
 | 6. 8. 1831 | Michael | Peter Vrik | **Dorothea Pidirz** | 01730 / b017 |
 | 3. 7. 1835 | Anna | Peter Vrik | **Dorothea Pesdirz** | 01730 / b037 |
 | 17. 11. 1839 | Nicolaus | Peter Vuk | **Dorothea Pedirz** | 01730 / b069 |
@@ -1862,7 +1862,7 @@ Skupaj 1586 vpisov; 81 različnih hišnih številk (1–88, ne vse so zasedene);
 
 | Datum | Otrok | Oče | Mati | Knjiga / slika |
 |---|---|---|---|---|
-| 3. 7. 1822 | Hellena | Franz Pichler [~] | Hellena Jankiel | 01729 / b170 |
+| 3. 7. 1822 | Hellena | Franz Dichner | Hellena Jankiel | 01729 / b170 |
 | 18. 3. 1835 | Marcus | Marcus Strauss | Maria Malešič | 01730 / b035 |
 | 28. 5. 1859 | N. | Mathias Štraus | Anna Pausic | 01731 / b084 |
 | 16./17. 5. 1867 | Maria (nezakonska [~]) | — | Maria Rom | 01731 / b148 |

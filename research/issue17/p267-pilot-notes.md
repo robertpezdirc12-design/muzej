@@ -1996,3 +1996,11 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 
 - Poravnava po zaporedju vrstic med levo (datum/hiša) in desno (starši/botri) stranjo iste slike: b099 starša Catharina-e (h. 2) Georgius Zwitkovitsch × Maria Schona (boter Joannes Jurajevčič); b100 mati Catharina-e (h. 62) Maria Adleritsch; b101 mati Mathias-a (h. 1) Barbara Gerdeschitsch (oče ostaja [~]) in oče Mathias-a (h. 54) Martinus Galathin; b106 oče Catharina-e (h. 15) Josephus Shupkitsch.
 - Pri b108/b109 so krstna imena očetov na robu slike odrezana (priimki Križan, Jakovčič, Tillak, Millek berljivi), zato [~] pri imenu ostane.
+
+## Nadaljevanje 350: Ponovna preverba 01729 b137–b207 (1817–1828), zadnja mesta te knjige (P747–P748)
+
+- b137 (1817): oče Mathias-a (h. 10) **Michael Kune** (vir »Kune«, ne »Kur...«); mati Anna-e (h. 19) **Catharina Luxenitsch**.
+- b170 (1822): oče Hellena-e (h. 70) **Franz Dichner** (vir »Frani: Dichner«, ne Pichler).
+- b206 (1828): mati Mathe-ja (h. 8) **Dora Hajde**, botra **Anna Hajde**.
+- b207 (1828): oče Maria-e (h. 51) **Joannes Fischer** (vir »Fischer«).
+- Brez spremembe po tesnih izrezih: b195 mati Carla (h. 51, »Cath./Maria …«), b198 mati Anna-e (h. 60, Ursula brez berljivega priimka) — ostajata [~]. S tem so pregledana vsa preostala mesta 01729 z oznako [~], ki so bila dostopna ponovni preverbi.
