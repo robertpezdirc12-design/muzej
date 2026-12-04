@@ -709,3 +709,23 @@ V tem delu knjige so vzroki smrti deloma vpisani nemško (v kurzivi); prepisani 
 | b028 | 3. 1. 1834 | Nicolaus Kambizh | 23 | m | 52 | Abzehrung [~] |
 
 **Opažanja dela 9 (01735):** 12 gribljskih vpisov. Izpuščen (ni Griblje): Andre Pesdirz iz Podzemlja (5. 12. 1833, h. 3, 63) — zabeležen le tu, brez sklepov.
+
+## Knjiga 01735, del 10: slike b029–b031 (januar 1834 – avgust 1834)
+
+| Slika | Datum | Pokojni/-a | Hiša | Spol | Starost | Vzrok / opomba |
+|---|---|---|---|---|---|---|
+| b029 | 24. 1. 1834 | Anna Filak | 34 | ž | 60 | Lungenentzündung [~] |
+| b029 | 12. 3. 1834 | Maria Milik | 29 | ž | 15 | Abzehrung [~] |
+| b029 | 25. 3. 1834 | Catharina Novak | 4 | ž | 62 | Lungenentzündung [~] |
+| b030 | 29. 4. 1834 | Georg Krishan | 35 | m | [~] | Schwäche [~] |
+| b030 | 25. 5. 1834 | Maria Popizh | 67 | ž | 18 | vzrok (nem.) [~] |
+| b030 | 30. 5. 1834 | Peter Shimiz | 18 | m | 8 dni | Schwäche [~] |
+| b030 | 9. 6. 1834 | Maria Pesdirz | 53 | ž | 5 dni | Schwäche [~]; v viru »Maria Pesdirz« |
+| b031 | 19. 6. 1834 | Peter Poshek | 67 | m | 2 mes. | Schwäche [~] |
+| b031 | 20. 6. 1834 | Anna Dohligt | 33 | ž | 20 [~] | Schwäche [~] |
+| b031 | 19. 7. 1834 | Peter Strauss | 71 | m | 12 | Scharlachfieber [~] |
+| b031 | 30. 7. 1834 | Nicolaus Mraoving [~] | 10 | m | 1 | Ruhr [~] |
+| b031 | 2. 8. 1834 | Anna Augel [~] | 5 | ž | 11 dni | Fraisen [~] |
+| b031 | 20. 8. 1834 | Marius Pesdirz | 40 | m | 3 | Bräune [~]; v viru »Marius Pesdirz« |
+
+**Opažanja dela 10 (01735):** 13 gribljskih vpisov. Izpuščena (nista Griblje): Peter Pesdirz (Kaplišče, 10. 1. 1834, h. 4, 59), Marcus Pesdirz (Krasinec, 19. 2. 1834, h. 5, 29) in Anna Pesdirz (Krasinec, 7. 4. 1834, h. 2, 68) — zabeleženi le tu, brez sklepov.

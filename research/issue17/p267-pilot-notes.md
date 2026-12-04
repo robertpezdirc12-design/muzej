@@ -2786,3 +2786,9 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 - V `p271` dodan del 9 knjige 01735: slike b026–b028 (februar 1833 – januar 1834), 12 gribljskih vpisov; skupaj zdaj 426 vpisov.
 - Obliki Pebdirz (Dorothea, Anna) in Mathias Pesdirz [~]; izpuščen Andre Pesdirz (Podsemel, 5. 12. 1833).
 - Naslednji korak: 01735 b029 naprej.
+
+### §477 (P923): Mrliški prepis 01735 b029–b031
+
+- V `p271` dodan del 10 knjige 01735: slike b029–b031 (januar – avgust 1834), 13 gribljskih vpisov; skupaj zdaj 439 vpisov.
+- Maria Pesdirz (9. 6. 1834, h. 53) in Marius Pesdirz (20. 8. 1834, h. 40); izpuščeni trije negribljski Pesdirz.
+- Naslednji korak: 01735 b032 naprej.
