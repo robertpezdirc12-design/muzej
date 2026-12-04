@@ -1199,3 +1199,31 @@ V tem delu knjige so vzroki smrti deloma vpisani nemško (v kurzivi); prepisani 
 | b109 | 12. 8. 1849 [~] | Eva Pedvirz [~] | 56 | ž | 1 | Fraisen [~]; v viru »Eva Pedvirz« [~] |
 
 **Opažanja dela 36 (01735):** 21 gribljskih vpisov; branja pretežno `[~]` (QA z izrezi). V viru »Pedvirz« [~]: Georg (jul. 1849, h. 41) in Eva (avg. 1849, h. 56) — dobesedno, brez sklepa; preveriti v QA. Pri več otroških vpisih maja–junija 1849 je vzrok v viru zapisan z »dto« za Masern — prepisano pri posameznih vpisih, brez sklepa o epidemiji.
+
+## Knjiga 01735, del 37: slike b110–b112 (avgust 1849 – januar 1850)
+
+| Slika | Datum | Pokojni/-a | Hiša | Spol | Starost | Vzrok / opomba |
+|---|---|---|---|---|---|---|
+| b110 | 16. 8. 1849 [~] | Margareta [priimek ~] | 28 | ž | 45 | Auszehrung [~] |
+| b110 | 20. 8. 1849 [~] | Johan [priimek ~] | 11 | m | 4 | Schwäche [~] |
+| b110 | 2. 9. 1849 [~] | Georg Pedvirz [~] | 50 | m | 1 | Nervenfieber [~]; v viru »Georg Pedvirz« [~] |
+| b110 | 4. 9. 1849 [~] | Mathias Pedvirz [~] | 42 | m | 2 | Masern [~]; v viru »Mathias Pedvirz« [~] |
+| b110 | 5. 9. 1849 [~] | Mathias [priimek ~] | 14 | m | 8 | Fraisen [~] |
+| b110 | 8. 9. 1849 [~] | Mathias [priimek ~] | 5 | m | 41 | Altersschwäche [~] |
+| b110 | 10. 9. 1849 [~] | Eva [priimek ~] | 34 | ž | 24 | Fraisen [~] |
+| b110 | 14. 9. 1849 [~] | Johan [priimek ~] | 24 | m | 6 | Zehrfieber [~] |
+| b110 | 22. 9. 1849 [~] | Maria [priimek ~] | 25 | ž | 9 | Fraisen [~] |
+| b110 | 24. 9. 1849 [~] | Markus [priimek ~] | 11 | m | 1½ | Nervenfieber [~] |
+| b111 | 29. 9. 1849 [~] | Michel [priimek ~] | 9 | m | 1 | Fraisen [~] |
+| b111 | 8. 10. 1849 [~] | Maria [priimek ~] | 28 | ž | 30½ | [~] |
+| b111 | 18. 10. 1849 [~] | N. Klobuzhar (brez imena) | 47 | [~] | — | todtgeboren |
+| b111 | 18. 10. 1849 [~] | [ime ~] | 34 | ž | 29 | Kindbettfieber [~] |
+| b111 | 22. 10. 1849 [~] | Maria Pedvirz [~] | 33 | ž | 75 | Altersschwäche [~]; v viru »Maria Pedvirz« [~] |
+| b112 | 31. 10. 1849 [~] | Margareta [priimek ~] | 38 | ž | 40 | Altersschwäche [~] |
+| b112 | 10. 11. 1849 [~] | Maria [priimek ~] | 43 [~] | ž | 18 | Lungenentzündung [~] |
+| b112 | 28. 11. 1849 [~] | Mathias [priimek ~] | 24 | m | 46¾ | Lungensucht [~] |
+| b112 | 26. 12. 1849 [~] | Markus [priimek ~] | 12 | m | 67 | Apoplexie [~] |
+| b112 | 28. 12. 1849 [~] | Agnes [priimek ~] | 39 | ž | 1 dan | Schwäche [~] |
+| b112 | 1850 [~] | Katharina [priimek ~] | 53 | ž | 29 | Lungensucht [~] |
+
+**Opažanja dela 37 (01735):** 21 gribljskih vpisov; branja pretežno `[~]` (QA z izrezi). V viru »Pedvirz« [~] trikrat (Georg h. 50, Mathias h. 42, Maria h. 33; 1849) — dobesedno, brez sklepa; preveriti v QA.
