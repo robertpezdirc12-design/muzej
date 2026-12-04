@@ -2101,3 +2101,8 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 - Pisava od 1857 je latinici bližja in bistveno bolj berljiva.
 - b065: botra Margareth-e (h. 9) **Georg Žunič, Anna Dragoš** (par Johann Jakoščič × Maria Križan).
 - b067: botra Anna-e (h. 57) **Mathias Strucel, Anna Križan** (par Johann Urik × Maria Filak).
+
+## Nadaljevanje 366: Ponovna preverba 01731 b068–b070 (P778–P779)
+
+- b068: botra Joannes-a (h. 79) **Maria Muc** (boter Mathias Jakoščič, par Johann Križe × Katharina Simić).
+- b069–b070: sidra za preostala [~] mesta (Catharina h. 71, Matthias h. 21, Nicolaus h. 20 Eva, Andreas h. 28) v pregledanih pasovih niso enolična — brez vnosov.
