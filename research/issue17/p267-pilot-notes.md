@@ -2769,3 +2769,8 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 
 - V `p271` dodan del 6 knjige 01735: slike b017–b019 (november 1831 – marec 1832), 8 gribljskih vpisov; skupaj zdaj 394 vpisov.
 - Naslednji korak: 01735 b020 naprej.
+
+### §474 (P920): Mrliški prepis 01735 b020–b022
+
+- V `p271` dodan del 7 knjige 01735: slike b020–b022 (marec – oktober 1832), 8 gribljskih vpisov; skupaj zdaj 402 vpisa.
+- Naslednji korak: 01735 b023 naprej.

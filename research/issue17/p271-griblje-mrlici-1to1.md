@@ -656,3 +656,18 @@ V tem delu knjige so vzroki smrti deloma vpisani nemško (v kurzivi); prepisani 
 | b019 | 10. 3. 1832 | Nicol. Jakofzhizh | 12 | m | 68 | Altersschwäche [~] |
 
 **Opažanja dela 6 (01735):** 8 gribljskih vpisov.
+
+## Knjiga 01735, del 7: slike b020–b022 (marec 1832 – oktober 1832)
+
+| Slika | Datum | Pokojni/-a | Hiša | Spol | Starost | Vzrok / opomba |
+|---|---|---|---|---|---|---|
+| b020 | 7. 4. 1832 | Maria Klobushar | 46 | ž | 56 | Lungenentzündung [~] |
+| b020 | 15. 5. 1832 | Cath. Krishan | 57 | ž | 61 | Abzehrung [~] |
+| b021 | 6. 6. 1832 | Josepha Wältrich [~] | 60 | ž | 46 | Wassersucht [~] |
+| b021 | 23. 8. 1832 | Maria Shemiz | 56 | ž | 2 | Ruhr [~] |
+| b022 | 2. 9. 1832 | Georg Holzel | 59 | m | 38 | Nervenfieber [~] |
+| b022 | 17. 9. 1832 | Anna Filak | 61 | ž | 1½ | Fraisen [~] |
+| b022 | 9. 10. 1832 | Dorothea Strauss | 45 | ž | 2 | Würmer [~] |
+| b022 | 17. 10. 1832 | Margareth Urih | 32 | ž | 76 | Altersschwäche [~] |
+
+**Opažanja dela 7 (01735):** 8 gribljskih vpisov.
