@@ -920,7 +920,7 @@ Skupaj 1586 vpisov; 81 različnih hišnih številk (1–88, ne vse so zasedene);
 | 5. 12. 1856 | Katharina | Mathias Milch | Katharina [~] | 01731 / b063 |
 | 28. 11. 1858 | Nicolaus | Mathias Mihelič | Katharina Simić | 01731 / b079 |
 | 24. 12. 1862 | Barbara | Mathias Milch | Katarina Simić | 01731 / b110 |
-| 25. 11. 1863 | Maria | Michael [~] | Maria Stabler | 01731 / b117 |
+| 25. 11. 1863 | Maria | Michael Husič | Maria Stubler | 01731 / b117 |
 | 20. 12. 1870 | Peter | Peter Millik | Anna Križan | 01731 / b185 |
 | 29. 12. 1872 | Maria | Peter Millik | Anna Križan | 04104 / b025 |
 | 28. 4. 1875 | Anna | Peter Milek | Anna Križan | 04104 / b051 |
@@ -1113,7 +1113,7 @@ Skupaj 1586 vpisov; 81 različnih hišnih številk (1–88, ne vse so zasedene);
 | 29. 3. 1856 | Georg | Markus [~] | Anna [~] | 01731 / b058 |
 | 15. 2. 1858 | Mathias | Markus Krizan | Anna Štegina | 01731 / b073 |
 | 11. 1. 1861 | Johann | Markus Krizan | Anna Štegina | 01731 / b096 |
-| 26. 2. 1864 | Peter | Markus Krizan | Anna [~] | 01731 / b119 |
+| 26. 2. 1864 | Peter | Markus Krizan | Anna Štegina | 01731 / b119 |
 | 15. 7. 1884 | Anna | Mathias Križan | Anna, roj. Milavec [~] | 04104 / b180 |
 
 ## Griblje 37 — 29 krstov
@@ -1494,7 +1494,7 @@ Skupaj 1586 vpisov; 81 različnih hišnih številk (1–88, ne vse so zasedene);
 | 20. 7. 1845 | Andreas | **Andreas Pedirz** [~] | Maria Filak | 01730 / b112 |
 | 25. 1. 1849 | Gregor | Anton Tonc | Maria Filak | 01731 / b008 |
 | 19. 8. 1860 | Catharina | Peter Urik | Maria Filak | 01731 / b093 |
-| 7. 11. 1863 | Nicolaus | Peter [~] | Maria Filak | 01731 / b117 |
+| 7. 11. 1863 | Nicolaus | Peter Urik | Maria Filak | 01731 / b117 |
 | 4. 5. 1866 | Marko | Peter [~] | Maria Filak | 01731 / b139 |
 | 8. 5. 1869 | Georgius | Peter Urh | Maria Filak [~] | 01731 / b171 |
 | 8./9. 1. 1879 | Mathias | Mathias Urh | Maria Brodarič | 04104 / b106 |
@@ -1742,7 +1742,7 @@ Skupaj 1586 vpisov; 81 različnih hišnih številk (1–88, ne vse so zasedene);
 | 24. 11. 1842 | Andreas | Mathias Verbičar | Anna Rožman | 01730 / b093 |
 | 14. 3. 1861 | Mathias | Mathias [~] | **Anna Pezdirec** | 01731 / b097 |
 | 6. 10. 1862 | N. (mrtvorojen) | Mathias Verbiščar | **Anna Pezdirec** | 01731 / b109 |
-| 16. 2. 1864 | Johann | Mathias [~] | **Anna Pezdirec** | 01731 / b119 |
+| 16. 2. 1864 | Johann | Mathias Verbiščar | **Anna Pezdirec** | 01731 / b119 |
 | 22. 12. 1865 | Nicolaus | Mathias [~] | **Anna Pezdirec** | 01731 / b134 |
 | 9. 10. 1868 | Anna | Mathias Verbiščar [~] | Anna Pezdirec | 01731 / b163 |
 | 23. 7. 1872 | Maria | Mathias Verbiščar [~] | Anna Pezdirec | 04104 / b020 |
@@ -1834,7 +1834,7 @@ Skupaj 1586 vpisov; 81 različnih hišnih številk (1–88, ne vse so zasedene);
 | 21. 6. 1847 | Anna | Nicolaus Milch | Margaretha [~] | 01730 / b135 |
 | 11. 7. 1849 | Georg | Markus Urik | Maria [~] | 01731 / b012 |
 | 5. 1. 1853 | Markus | Markus [~] | Maria Tomašič | 01731 / b037 |
-| 20. 2. 1864 | Katharina | Johann [~] | Maria Peček | 01731 / b119 |
+| 20. 2. 1864 | Katharina | Johann Urh | Maria Peček | 01731 / b119 |
 | 27. 4. 1866 | Maria | Ivan [~] | Maria Peček | 01731 / b138 |
 | 20. 5. 1869 | Janez | Ivan Urh | Mare Peček | 01731 / b171 |
 | 14. 10. 1872 | Georg | Johann Urh | Maria Peček | 04104 / b023 |

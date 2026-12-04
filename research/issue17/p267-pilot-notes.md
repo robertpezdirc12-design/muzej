@@ -1784,3 +1784,8 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 
 - Preverjene slike 1862–1863 (dela 27–28); popravki v p268 in izpeljanih datotekah. Slika b107 ter b111 in b113 brez gribljskih vpisov (kot že zabeleženo).
 - Popravki: b108 oče Anna-e (h. 44) Mathias Strucel; b109 starša/botra Mathias-a (h. 37) Michael Husič, Mathias Dehlič in Maria Urik; oče mrtvorojenega (h. 64) Mathias Verbiščar; b110 mati Martina (h. 45) Barbara Žarkovič (prej Sara), boter Michael Husič; boter Barbara-e (h. 29) Michael Jurjefčič; b112 mati Maria-e (h. 49) Maria Stipanič; boter Anna-e (h. 71) Mathias Kugelj; b114 botra Maria-e (h. 47) Agnes Strucel; mati/botra Anna-e (h. 39) Anna Černič in Anna Husič; oče Petra (h. 1) Nikolaus Želko; starša Anna-e (h. 19) Johann Križe in Katharina Jahlič.
+
+## Nadaljevanje 308: Preverba negotovih branj 01731, slike b115–b122 (P664–P665)
+
+- Preverjene slike 1863–1864 (dela 29–30); popravki v p268 in izpeljanih datotekah. Slika b120 in b122 brez gribljskih vpisov (kot že zabeleženo).
+- Popravki: b116 botra Barbara-e (h. 58) Anna Želko; b117 oče Nicolaus-a (h. 51) Peter Urik, boter Mathias Strucel; starša/boter Maria-e (h. 29) Michael Husič in Maria Stubler, boter Johann Milek; b119 oče Johann-a (h. 64) Mathias Verbiščar; oče Katharina-e (h. 68) Johann Urh; starša/boter Petra (h. 36) mati Anna Štegina, boter Peter Urik; botra Barbara-e (h. 50) Maria Husič.
