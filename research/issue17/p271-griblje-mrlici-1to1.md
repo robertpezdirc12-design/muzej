@@ -1432,3 +1432,25 @@ V tem delu knjige so vzroki smrti deloma vpisani nemško (v kurzivi); prepisani 
 | b136 | 3. 4. 1855 [~] | Johan Pedvirz [~] | 41 | m | 3 | Nervenfieber [~]; v viru »Pedvirz« [~] |
 
 **Opažanja dela 45 (01735):** 10 gribljskih vpisov; branja pretežno `[~]` (QA z izrezi). V viru »Pedvirz« [~] dvakrat (Georg h. 34; Johan h. 41; 1855).
+
+## Knjiga 01735, del 46: slike b137–b139 (junij 1855 – september 1855)
+
+| Slika | Datum | Pokojni/-a | Hiša | Spol | Starost | Vzrok / opomba |
+|---|---|---|---|---|---|---|
+| b137 | 6. 6. 1855 [~] | Barbara [priimek ~] | 2 | ž | 2 | Ruhr [~] |
+| b137 | 6. 6. 1855 [~] | Maria [priimek ~] | 38 | ž | ½ | Nervenfieber [~] |
+| b137 | 6. 6. 1855 [~] | Georg [priimek ~] | 28 | m | 37 | Lungensucht [~] |
+| b137 | 10. 6. 1855 [~] | Katharina [priimek ~] | 6 | ž | ½ | Fraisen [~] |
+| b137 | 6. 7. 1855 [~] | Michael [priimek ~] | 18 | m | 1 | Fraisen [~] |
+| b138 | 12. 7. 1855 [~] | Maria [priimek ~] | 31 | ž | 1 | Fraisen [~] |
+| b138 | 6. 8. 1855 [~] | Markus [priimek ~] | 48 | m | 43 | Cholera; v viru vzrok berljiv »Cholera« |
+| b139 | 17. 8. 1855 [~] | Dorothea [priimek ~] | 67 | ž | 62 | Asthma [~] |
+| b139 | 21. 8. 1855 [~] | Agnes [priimek ~] | 28 | ž | ½ | Schwäche [~] |
+| b139 | 21. 8. 1855 [~] | Maria [priimek ~] | 19 | ž | 2½ | Nervenfieber [~] |
+| b139 | 22. 8. 1855 [~] | Eva [priimek ~] | 19 | ž | 8½ | [~] |
+| b139 | 27. 8. 1855 [~] | Michael [priimek ~] | 33 | m | 76 | Gallenfieber [~] |
+| b139 | 29. 8. 1855 [~] | Eva [priimek ~] | 3 | ž | 50 | [~] |
+| b139 | 1. 9. 1855 [~] | Markus [priimek ~] | 12 | m | 2 | Fraisen [~] |
+| b139 | 3. 9. 1855 [~] | Anton [priimek ~] | 9 | m | 40 | Auszehrung [~] |
+
+**Opažanja dela 46 (01735):** 15 gribljskih vpisov; branja pretežno `[~]` (QA z izrezi). Vzrok »Cholera« pri Markusu (h. 48, avg. 1855) v viru berljiv brez `[~]` pri vzroku; priimek ostaja `[~]`.

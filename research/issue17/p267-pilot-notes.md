@@ -2997,3 +2997,9 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 - V `p271` dodan del 45 knjige 01735: slike b134–b136 (avgust 1854 – april 1855), 10 gribljskih vpisov; skupaj zdaj 897 vpisov.
 - V viru »Pedvirz« [~]: Georg (h. 34) in Johan (h. 41), 1855.
 - Naslednji korak: 01735 b137 naprej.
+
+### §513 (P959): Mrliški prepis 01735 b137–b139
+
+- V `p271` dodan del 46 knjige 01735: slike b137–b139 (junij – september 1855), 15 gribljskih vpisov; skupaj zdaj 912 vpisov.
+- Berljiv vzrok »Cholera« (Markus, h. 48, avg. 1855).
+- Naslednji korak: 01735 b140 naprej.
