@@ -641,3 +641,18 @@ V tem delu knjige so vzroki smrti deloma vpisani nemško (v kurzivi); prepisani 
 | b016 | 20. 11. 1831 | Maria Shunizh | 1 | ž | 62 | Schwäche [~] |
 
 **Opažanja dela 5 (01735):** 5 gribljskih vpisov; na sliki b015 gribljskih vpisov ni. Izpuščen (ni Griblje): Georg Pesdirz iz Krasinca (8. 10. 1831, h. 3, 2 dni) — zabeležen le tu, brez sklepov.
+
+## Knjiga 01735, del 6: slike b017–b019 (november 1831 – marec 1832)
+
+| Slika | Datum | Pokojni/-a | Hiša | Spol | Starost | Vzrok / opomba |
+|---|---|---|---|---|---|---|
+| b017 | 3. 12. 1831 | Michael Brinz | 24 | m | 55 | Wassersucht [~] |
+| b017 | 5. 12. 1831 | Anna Shimiz | 60 | ž | 66 | Schwäche [~] |
+| b018 | 6. 1. 1832 | Georg Lopanz | 54 | m | 78 | Altersschwäche [~] |
+| b018 | 10. 1. 1832 | Catharina Dohligt | 33 | ž | [~] | vzrok (nem.) [~] |
+| b019 | 11. 2. 1832 | Marco Klobushar | 47 | m | 57 | Wassersucht [~] |
+| b019 | 24. 2. 1832 | Nicol. Shimiz | 49 | m | 28 | Lungenentzündung [~] |
+| b019 | 29. 2. 1832 | Margareth Krishan | 66 | ž | 24 | Auszehrung [~] |
+| b019 | 10. 3. 1832 | Nicol. Jakofzhizh | 12 | m | 68 | Altersschwäche [~] |
+
+**Opažanja dela 6 (01735):** 8 gribljskih vpisov.
