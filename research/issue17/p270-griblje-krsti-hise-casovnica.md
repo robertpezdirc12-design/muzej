@@ -75,7 +75,7 @@ Skupaj 1586 vpisov; 81 različnih hišnih številk (1–88, ne vse so zasedene);
 | 5./6. 10. 1877 | Johann | Peter Klebec | Maria Jakoščič | 04104 / b088 |
 | 6./7. 2. 1880 | Anna | Peter Hlebec | Maria Jakoščič | 04104 / b121 |
 | 24./25. 5. 1884 | Anna | Peter Hlebec | Anna Jakoščič | 04104 / b178 |
-| 26. 10. 1885 | Katharina | Peter Hlebec | Anna, roj. Jakoševič [~] | 04104 / b196 |
+| 26. 10. 1885 | Katharina | Peter Hlebec | Anna, roj. Jakoščič | 04104 / b196 |
 
 ## Griblje 3 — 27 krstov
 
@@ -779,7 +779,7 @@ Skupaj 1586 vpisov; 81 različnih hišnih številk (1–88, ne vse so zasedene);
 | 22. 6. 1880 | Joannes | Mathias Porin | Barbara, roj. Jakoščič | 04104 / b128 |
 | 30. 10. 1881 | Catharina | Mathias Brinc | Barbara Jakoščič | 04104 / b145 |
 | 13./16. 7. 1883 | Mathias | Mathias Brinc | Barbara, roj. Jakoščič | 04104 / b168 |
-| 2. 8. 1885 | Michael | Mathias Brinec | Barbara, roj. Jaklevič [~] | 04104 / b193 |
+| 2. 8. 1885 | Michael | Mathias Brinec | Barbara, roj. Jakobčič | 04104 / b193 |
 
 ## Griblje 25 — 14 krstov
 
@@ -1628,7 +1628,7 @@ Skupaj 1586 vpisov; 81 različnih hišnih številk (1–88, ne vse so zasedene);
 | 1. 11. 1866 | mrtvorojeni otrok (Todtgeboren) | Markus Peček [~] | Anna Brinc | 01731 / b144 |
 | 20. 11. 1882 | Maria | Johann Požek | Anna, roj. Dragoš | 04104 / b158 |
 | 24./25. 3. 1884 | Anna | Johann Požek | Anna, roj. Dragoš | 04104 / b176 |
-| 15. 8. 1885 | Janez | Janez Pešk [~] | Anna, roj. Dragoš | 04104 / b194 |
+| 15. 8. 1885 | Janez | Janez Poček | Anna, roj. Dragoš | 04104 / b194 |
 
 ## Griblje 59 — 7 krstov
 

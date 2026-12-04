@@ -1951,3 +1951,8 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 
 - Preverjene slike 1885 (dela 46–47; pregled sega do b194); na b191 ni gribljskih vpisov; popravki v p268 in izpeljanih datotekah.
 - Popravki: b186 mati Mathias-a (h. 21) Maria, roj. Brinc (ne Prime); b188 mati Mathias-a (h. 11) Agnes, roj. Jakobčič (ne Jaklevič) in boter Janez Jakoščič (ne Brodarič); b189 mati Margaretha-e (h. 28) potrjena Margaretha, roj. Milkovič; b190 boter Johanna (h. 55) Mathias Dehlič (ne Pehlić).
+
+## Nadaljevanje 341: Preverba negotovih branj 04104, slike b195–b200 — KNJIGA 04104 ZAKLJUČENA (P730–P731)
+
+- Preverjene zadnje slike 1885 (del 48–49); na b195, b197 in b198 ni gribljskih vpisov, b200 je platnica. S tem je preverba knjige 04104 (b003–b200) v celoti končana, enako kot predhodno 01729, 01730 in 01731.
+- Popravki: b193 mati Michaela (h. 24) Barbara, roj. Jakobčič (ne Jaklevič) in botra Maria Stubler (ne Hubler); b194 oče Janeza (h. 58) Janez Poček (ne Pešk); b196 mati Katharina-e (h. 2) Anna, roj. Jakoščič (ne Jakoševič) in boter Mathias Žunič (ne Kunec).

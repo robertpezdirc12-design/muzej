@@ -9,9 +9,9 @@ Pregled je izpeljan iz registra `p269-griblje-krsti-register.csv` (prepis p268, 
 | 01729 | 516 | 115 | 26 | 43 | 86 | 8 |
 | 01730 | 352 | 82 | 33 | 43 | 74 | 4 |
 | 01731 | 425 | 208 | 86 | 100 | 168 | 2 |
-| 04104 | 293 | 9 | 3 | 2 | 6 | 0 |
+| 04104 | 293 | 6 | 2 | 0 | 4 | 0 |
 
-Kontrolni seznam (očetov ali materin priimek negotov/manjka): **286 vpisov**. Pri preverbi ima prednost očetov priimek, ker nosi družinsko pripadnost otroka v poznejših virih.
+Kontrolni seznam (očetov ali materin priimek negotov/manjka): **283 vpisov**. Pri preverbi ima prednost očetov priimek, ker nosi družinsko pripadnost otroka v poznejših virih.
 
 ## Kontrolni seznam
 
@@ -300,6 +300,3 @@ Kontrolni seznam (očetov ali materin priimek negotov/manjka): **286 vpisov**. P
 | 04104 / b180 | 1. 8. 1884 | Maria | 69 | — (oče ni vpisan) | Maria Brinc | očetov priimek |
 | 04104 / b183 | 24./25. 9. 1884 | Georg | 32 | Georg Sušteršič [~] | Anna, roj. Jakoščič | očetov priimek |
 | 04104 / b190 | 12. 5. 1885 | Johann | 55 | — (oče ni vpisan) | Anna Šimec | očetov priimek |
-| 04104 / b193 | 2. 8. 1885 | Michael | 24 | Mathias Brinec | Barbara, roj. Jaklevič [~] | materin priimek |
-| 04104 / b194 | 15. 8. 1885 | Janez | 58 | Janez Pešk [~] | Anna, roj. Dragoš | očetov priimek |
-| 04104 / b196 | 26. 10. 1885 | Katharina | 2 | Peter Hlebec | Anna, roj. Jakoševič [~] | materin priimek |
