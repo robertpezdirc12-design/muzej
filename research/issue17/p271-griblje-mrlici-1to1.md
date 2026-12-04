@@ -459,3 +459,23 @@ V tem delu knjige so vzroki smrti deloma vpisani nemško (v kurzivi); prepisani 
 | b166 | 12. 4. 1824 | Marcus Klobushar | 47 | m | 2 dni | vzrok (nem.) [~] |
 
 **Opažanja dela 23 (01734):** 17 gribljskih vpisov.
+
+## Knjiga 01734, del 24: slike b167–b169 (maj 1824 – april 1825)
+
+| Slika | Datum | Pokojni/-a | Hiša | Spol | Starost | Vzrok / opomba |
+|---|---|---|---|---|---|---|
+| b167 | 25. 7. 1824 | Maria Brinz | 23 | ž | 9/12 | Schwäche [~] |
+| b167 | 30. 8. 1824 | Anna Jakofzhizh | 8 | ž | 60 | vzrok (nem.) [~] |
+| b167 | 4. 9. 1824 | Georg des Mathias Brinz | 23 | m | 2 | Ruhr [~]; oblika zapisa z »des« kot v viru |
+| b167 | 19. 9. 1824 | Nicolaus des Georg Klobushar | 48 | m | 4 | Schwäche [~] |
+| b167 | 29. 9. 1824 | Anna Jakofzhizh | 6 | ž | 44 | vzrok (nem.) [~] |
+| b168 | 15. 11. 1824 | Johann des Joh. Shimz | 55 | m | 9 | Fraisen [~] |
+| b168 | 16. 12. 1824 | Maria Urih | 68 | ž | 48 | vzrok (nem.) [~] |
+| b168 | 14. 1. 1825 | Anna Pesdirz | 45 | ž | 45 | Abzehrung [~]; v viru »Anna Pesdirz« |
+| b169 | 2. 3. 1825 | Johann Poshek | 20 | m | 14 | vzrok (nem.) [~]; kraj v viru popravljen v Griblje |
+| b169 | 21. 3. 1825 | Anna Butala | 56 | ž | 22 | vzrok (nem.) [~] |
+| b169 | 8. 4. 1825 | Anna Lipanizh | 58 | ž | 36 | vzrok (nem.) [~]; spol po imenu |
+| b169 | 25. 4. 1825 | Georg Shimz | 19 | m | 47 | vzrok (nem.) [~] |
+| b169 | 30. 4. 1825 | Dorothea Klobushar | 48 | ž | ½ | Fraisen [~] |
+
+**Opažanja dela 24 (01734):** 13 gribljskih vpisov. Od b167 vir ob imenu otrok pogosto dodaja »des« + očetovo ime; prepisano dobesedno. Izpuščena (ni Griblje): Anna des Peter Pesdirz iz Kaplišča (1. 10. 1824, h. 4, 42) — zabeležena le tu, brez sklepov.

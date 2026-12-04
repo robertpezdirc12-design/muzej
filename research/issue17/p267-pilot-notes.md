@@ -2698,3 +2698,9 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 - V `p271` dodan del 23: slike b164–b166 (december 1822 – maj 1824), 17 gribljskih vpisov; skupaj zdaj 283 vpisov.
 - Pezdirc-obliki v viru: Marcus Pesdirz (25. 3. 1823, h. 45, 88) in Mathias Pesdirz (16. 9. 1823, h. 42, 2).
 - Naslednji korak: b167 naprej.
+
+### §462 (P908): Mrliški prepis 01734 b167–b169
+
+- V `p271` dodan del 24: slike b167–b169 (maj 1824 – april 1825), 13 gribljskih vpisov; skupaj zdaj 296 vpisov.
+- Anna Pesdirz (14. 1. 1825, h. 45, 45). Izpuščena: Anna des Peter Pesdirz (Kaplišče, 1. 10. 1824).
+- Naslednji korak: b170 naprej (do b184).
