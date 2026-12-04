@@ -8,10 +8,10 @@ Pregled je izpeljan iz registra `p269-griblje-krsti-register.csv` (prepis p268, 
 |---|---:|---:|---:|---:|---:|---:|
 | 01729 | 516 | 101 | 12 | 20 | 83 | 8 |
 | 01730 | 352 | 81 | 30 | 42 | 72 | 4 |
-| 01731 | 425 | 175 | 46 | 63 | 145 | 2 |
+| 01731 | 425 | 173 | 44 | 63 | 144 | 2 |
 | 04104 | 293 | 6 | 2 | 0 | 4 | 0 |
 
-Kontrolni seznam (očetov ali materin priimek negotov/manjka): **209 vpisov**. Pri preverbi ima prednost očetov priimek, ker nosi družinsko pripadnost otroka v poznejših virih.
+Kontrolni seznam (očetov ali materin priimek negotov/manjka): **207 vpisov**. Pri preverbi ima prednost očetov priimek, ker nosi družinsko pripadnost otroka v poznejših virih.
 
 ## Kontrolni seznam
 
@@ -201,8 +201,6 @@ Kontrolni seznam (očetov ali materin priimek negotov/manjka): **209 vpisov**. P
 | 01731 / b073 | 19. 2. 1858 | Anna | 19 | — | Maria Simić | očetov priimek |
 | 01731 / b073 | 19. 2. 1858 | Maria | 19 | — | Maria Simić | očetov priimek |
 | 01731 / b082 | 15. 4. 1859 | Georg | 5 | — | Katharina Strucel | očetov priimek |
-| 01731 / b097 | 25. 2. 1861 | Maria | 44 | [~] Krucel | Agnes Klobučar | očetov priimek |
-| 01731 / b097 | 14. 3. 1861 | Mathias | 64 | Mathias [~] | **Anna Pezdirec** | očetov priimek |
 | 01731 / b104 | 27. 1. 1862 | Agnes | 8 | Michael Jakoščič | Katarina [~] | materin priimek |
 | 01731 / b105 | 13. 2. 1862 | Maria | 1 | Miko [~] | Anna Žunič | očetov priimek |
 | 01731 / b112 | 18. 3. 1863 | Maria | 49 | — | Maria Stipanič | očetov priimek |

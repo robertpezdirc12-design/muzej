@@ -965,8 +965,8 @@ Slika b001 je platnica, b002 naslovni list (»Podzemelj R 1848–1870«). Nova k
 | b095 | 4. 11. 1860 | Catharina | Griblje 53 | **Josip Perdirec** | Maria Brinc | Peter Klobučar, **Urša Perdirec** |
 | b095 | 4. 12. 1860 | Catharina | Griblje 57 | Mathias Strauß | Katharina Klobučar | Jakob Simić, Anna Simić |
 | b096 | 11. 1. 1861 | Johann | Griblje 36 | Markus Krizan | Anna Štegina | Mathias Klobučar, Maria Jakše |
-| b097 | 25. 2. 1861 | Maria | Griblje 44 | [~] Krucel | Agnes Klobučar | Peter Klobučar, Katarina Kralj |
-| b097 | 14. 3. 1861 | Mathias | Griblje 64 | Mathias [~] | **Anna Pezdirec** | **Peter Pezdirec**, Maria [~] |
+| b097 | 25. 2. 1861 | Maria | Griblje 44 | Mathias Krucel | Agnes Klobučar | Peter Klobučar, Katarina Kralj |
+| b097 | 14. 3. 1861 | Mathias | Griblje 64 | Mathias Verbiščar | **Anna Pezdirec** | **Peter Pezdirec**, Maria Požek |
 | b097 | 17. 3. 1861 | Barbara | Griblje 12 | Johann Dragos | Anna Dragos | Anton Jakoščič, Katarina Jakoščič |
 | b098 | 18. 4. 1861 | Marcus | Griblje 42 | **Georg Pezdirec** | Katharina Starasinić | **Markus Pezdirec**, **Maria Pezdirec** |
 | b098 | 18. 4. 1861 | Michael | Griblje 42 | **Georg Pezdirec** | Katharina Starasinić | **Markus Pezdirec**, **Maria Pezdirec** |

@@ -1313,7 +1313,7 @@ Skupaj 1586 vpisov; 81 različnih hišnih številk (1–88, ne vse so zasedene);
 | 21. 12. 1835 | Maria | **Georg Pesdirz** | Katharina Starošinič | 01730 / b040 |
 | 24. 2. 1838 | Mathias | Mathias Strucelj | Barbara Peteh | 01730 / b057 |
 | 19. 9. 1858 | Anna | Mathias Strucel | Anna Krizan | 01731 / b078 |
-| 25. 2. 1861 | Maria | [~] Krucel | Agnes Klobučar | 01731 / b097 |
+| 25. 2. 1861 | Maria | Mathias Krucel | Agnes Klobučar | 01731 / b097 |
 | 12. 7. 1862 | Anna | Mathias Strucel | Agnes Klobučar | 01731 / b108 |
 | 3. 1. 1864 | Agnes | Mathias Krucel | Agnes Klobučar | 01731 / b118 |
 | 27. 10. 1865 | Mathias | Mathias Krucel | Agnes Klobučar | 01731 / b133 |
@@ -1740,7 +1740,7 @@ Skupaj 1586 vpisov; 81 različnih hišnih številk (1–88, ne vse so zasedene);
 | 30. 12. 1839 | Mathias | Mathias Verbičar | Anna Rožman | 01730 / b069 |
 | 9. 11. 1840 | Josepha (nezakonska) | Christian [~] | Theresia Ziegler | 01730 / b076 |
 | 24. 11. 1842 | Andreas | Mathias Verbičar | Anna Rožman | 01730 / b093 |
-| 14. 3. 1861 | Mathias | Mathias [~] | **Anna Pezdirec** | 01731 / b097 |
+| 14. 3. 1861 | Mathias | Mathias Verbiščar | **Anna Pezdirec** | 01731 / b097 |
 | 6. 10. 1862 | N. (mrtvorojen) | Mathias Verbiščar | **Anna Pezdirec** | 01731 / b109 |
 | 16. 2. 1864 | Johann | Mathias Verbiščar | **Anna Pezdirec** | 01731 / b119 |
 | 22. 12. 1865 | Nicolaus | Mathias Verbiščar | **Anna Pezdirec** | 01731 / b134 |

@@ -2122,3 +2122,7 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 - b081: starša neimenovanega otroka (h. 37) **Michael Husič × Maria Stubler** (v stolpcu botrov opomba o krstu v sili, zato botrov ni; isti par kot Nicolaus h. 37, 1860).
 - b086: mati Markusa (h. 25) **Barbara Žarkovič** (par Markus Strauß — druga Barbara kot pri paru h. 43/48, kjer je Rambich).
 - b088: starša Maria-e (h. 1) **Andreas Totter × Margaretha Strucel**, botra **Wenzel in Paula Jäger** (zapis z nazivi/poklicem gozdarskega uradnika).
+
+## Nadaljevanje 370: Ponovna preverba 01731 b097 (P786–P787)
+
+- b097: oče Maria-e (h. 44) **Mathias Krucel** (par Agnes Klobučar); starša Mathias-a (h. 64) dopolnjena: oče **Mathias Verbiščar**, botra **Maria Požek** (par z Anna Pezdirec, isti kot mrtvorojeni otrok h. 64, 1862).
