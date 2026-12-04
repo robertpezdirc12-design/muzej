@@ -2229,3 +2229,10 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 - b020: oče Ane (h. 6, 1799) **Joannes Vith**. Brez spremembe: Dora Chomitsch (h. 42; m/rn neenolično), Dora Burlovich (h. 4; končnica neenolična) in Maria (h. 6; priimek zbledel).
 - b023: oče Catharine (h. 38, 1799) **Ivan Besderz** — v viru je prvi zapis priimka (»Bonda«) prečrtan in nadomeščen z »Besderz«; materin priimek (Marinna …) ostaja neenoličen.
 - b024: materin priimek Catharine (h. 12) prepisan/prečrtan, tudi na povečavi neenoličen; b035 Barbara (h. 12, 1801) — priimek v viru prekrit s črnilno packo; b044 Maria (h. 24, 1802) v obliki »…ilepez« neenolična. Pri b044 Mathias h. 10 ima mati v viru samo ime Helena (preverjeno).
+
+## Nadaljevanje 389: Ponovna preverba 01729 b065–b108 (P820–P821) — brez vnosov
+
+- b065: Margaritha (h. 17, 1805) v obliki »Paordor…« in Joannes (h. 1, 1805) »Vovi-« tudi na 3× povečavah celic neenolična.
+- b077: krstni imeni očetov (Dorothea h. 33; Mathaeus h. 37) sta ob levem robu stolpca zbledeli (vidna le končnica »…ry«) — neenolično.
+- b108: krstna imena očetov (h. 21, h. 6, h. 22) v zbledeli črnili ob robu stolpca tudi na povečavah neberljiva.
+- Odprto ostaja: b068 (Dorothea Bukoverz), b084 (Maria Jameinich), b086 (… Šimec), b109, b195, b198.
