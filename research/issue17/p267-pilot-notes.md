@@ -2539,3 +2539,10 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 - 01731 b081: v stolpcu imena piše **»N. Husič«** (neimenovan otrok, priimek po očetu).
 - Brez enoličnega branja ostanejo: 01730 b005 (mrtvorojen, brez imena), b130 (Kaspar/Lazar), ter negotovi datumi 01729 b003, b008, b009, b021, b032, b097 (2×) — tudi v povečavah letnica/dan nista enolična.
 - S tem so pregledane vse kategorije `[~]` v krstnem korpusu (starši, botri, otroci/datumi).
+
+## Nadaljevanje 437: Zaključni QA krstnega korpusa (P880)
+
+- Prepis p268 in register CSV sta skladna: **1586 vpisov** (01729=516, 01730=352, 01731=425, 04104=293), letni obseg 1797–1885, brez vpisov brez letnice in brez podvojenih ključev (knjiga, slika, datum, otrok, hiša).
+- Preostali `[~]` po poljih (vrstice): datum 8, otrok 2, oče 46, mati 84, botri 193 — vsi so bili pregledani v P732–P879; ostanejo le branja brez enolične razrešitve v viru ter vpisi, kjer podatek v viru manjka (npr. oče ni vpisan, mati samo z imenom).
+- Kontrolni seznam staršev (p270) ostaja 149 vpisov kot dokumentirano stanje po zaključenih ponovnih preverjah.
+- Krstna serija Podzemelj/Griblje 1797–1885 je s tem zaključena (prepis + register + kazalo + časovnica hiš + pregledi negotovih branj).
