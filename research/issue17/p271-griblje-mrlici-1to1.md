@@ -1673,3 +1673,15 @@ Nov tiskan obrazec »Sterb-Buch«: datum smrti/pokopa, kraj, hišna št., ime in
 | b037 | 8. 7. 1863 | Michael [priimek ~] | 21 | m | 3 | Durchfall |
 
 **Opažanja dela 12 (04106):** 7 gribljskih vpisov.
+
+## Knjiga 04106, del 13: slike b038–b040 (julij 1863 – marec 1864)
+
+| Slika | Datum smrti | Pokojni/-a | Hiša | Spol | Starost | Vzrok / opomba |
+|---|---|---|---|---|---|---|
+| b040 | 24. 2. 1864 | N. [priimek ~] (v sili krščen otrok brez imena) | 63 | [~] | — | v viru »nothgetauftes Kind« |
+| b040 | 6. 3. 1864 | Maria Križan [~] | 62 | ž | 57 | Asthma |
+| b040 | 7. 3. 1864 | Mathias [priimek ~] | 19 | m | 63 | Asthma |
+| b040 | 23. 3. 1864 | Maria Klepec [~] | 2 | ž | 2 | Wassersucht; kraj v viru »Griblje« z dodatkom [~] |
+| b040 | 26. 3. 1864 | Georg [priimek ~] | 45 | m | 73 | Altersschwäche |
+
+**Opažanja dela 13 (04106):** 5 gribljskih vpisov; sliki b038 in b039 brez gribljskih vpisov.
