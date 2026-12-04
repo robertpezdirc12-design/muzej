@@ -2459,3 +2459,9 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 
 - b067: bater Katharina (5. 10. 1839) **Anton Lušar** (Dorothea Jakoščič; starša Mathias Mrasing × Katharina Pedirz).
 - Brez spremembe: b049/b070 Johann Tošer (botri v kurentu), b057/b074/b096 von Thianich (plemiški botri), b076 Josepha, b093 Andreas (drugi boter v kurentu).
+
+## Nadaljevanje 425: Pregled botrov 01730 b102–b118 in 04104 b170 (P868)
+
+- 01730 b102–b118: pregledani izrezi; vpisi so večinoma v kurentu (1844–1845) — brez enoličnih vnosov (b106 Barbara ima v viru le ime brez jasno zapisanega priimka).
+- 04104 b170: botra Katharina (7. 10. 1883) Johann in Maria Pezdirec; priimek Johanna je tudi v povečavi bled/neenoličen — ostane `[~]`. S tem je pregledan tudi edini negotovi boter v knjigi 04104.
+- Naslednji korak: 01730 b119–b142, nato 01729.
