@@ -1338,3 +1338,34 @@ V tem delu knjige so vzroki smrti deloma vpisani nemško (v kurzivi); prepisani 
 | b124 | 19. 12. 1852 [~] | Maria Pedvirz [~] | 33 | ž | 11 | Auszehrung [~]; v viru »Maria Pedvirz« [~] |
 
 **Opažanja dela 41 (01735):** 22 gribljskih vpisov; branja pretežno `[~]` (QA z izrezi). V viru »Pedvirz« [~] dvakrat (Anton h. 54; Maria h. 33; 1852) — dobesedno, brez sklepa. Dva vpisa Eva (h. 40, 2 leti) 24. in 28. 8. 1852 sta v viru ločeni vrstici — šteta oba, brez sklepa o morebitni podvojitvi (preveriti v QA).
+
+## Knjiga 01735, del 42: slike b125–b127 (januar 1853 – september 1853)
+
+| Slika | Datum | Pokojni/-a | Hiša | Spol | Starost | Vzrok / opomba |
+|---|---|---|---|---|---|---|
+| b125 | 18. 1. 1853 [~] | Johan [priimek ~] | 63 | m | 3½ | Nervenfieber [~] |
+| b125 | 19. 1. 1853 [~] | Mathias Pedvirz [~] | 14 | m | 48 | Magenfieber [~]; v viru »Mathias Pedvirz« [~] |
+| b125 | 21. 1. 1853 [~] | Eva [priimek ~] | 43 | ž | 66 | Gallenfieber [~] |
+| b125 | 24. 1. 1853 [~] | Eva [priimek ~] | 24 | ž | 3 mes. | Nervenfieber [~] |
+| b125 | 26. 1. 1853 [~] | Mathias [priimek ~] | 29 | m | 13 | Magenfieber [~] |
+| b125 | 4. 2. 1853 [~] | Maria [priimek ~] | 16 | ž | 46 | Altersschwäche [~] |
+| b125 | 1. 3. 1853 [~] | Johan [priimek ~] | 33 | m | 68 | Entkräftung [~] |
+| b126 | 15. 4. 1853 [~] | Eva [priimek ~] | 28 | ž | ¼ | Zehrfieber [~]; vpis v viru prečrtan [~] |
+| b126 | 19. 4. 1853 [~] | Maria [priimek ~] | 29 | ž | 45 | Lungensucht [~] |
+| b126 | 28. 4. 1853 [~] | Eva Pedvirz [~] | 34 | ž | 40 | Auszehrung [~]; v viru »Eva Pedvirz« [~] |
+| b126 | 9. 6. 1853 [~] | Nikolaus [priimek ~] | 34 | m | 60 | Lungenentzündung [~] |
+| b126 | 17. 6. 1853 [~] | Joseph [priimek ~] | 29 | m | ¼ | Fraisen [~] |
+| b126 | 24. 6. 1853 [~] | [ime ~] | 24 | [~] | 80 | Altersschwäche [~] |
+| b126 | 25. 6. 1853 [~] | Eva [priimek ~] | 9 | ž | 1 | Fraisen [~] |
+| b126 | 14. 7. 1853 [~] | Maria [priimek ~] | 35 | ž | ½ | [~] |
+| b127 | 12. 8. 1853 [~] | Eva [priimek ~] | 2 | ž | ¼ | Schwäche [~] |
+| b127 | 12. 8. 1853 [~] | Georg [priimek ~] | 36 | m | 11 | Ruhr [~] |
+| b127 | 17. 8. 1853 [~] | Magdalena [priimek ~] | 53 | ž | 1½ | Bauchfellentzündung [~] |
+| b127 | 20. 8. 1853 [~] | Georg [priimek ~] | 4 | m | 54 | Gallenfieber [~] |
+| b127 | 23. 8. 1853 [~] | Mathias [priimek ~] | 29 | m | 74 | Altersschwäche [~] |
+| b127 | 25. 8. 1853 [~] | Mathias [priimek ~] | 10 | m | 42 | Gallenfieber [~] |
+| b127 | 30. 8. 1853 [~] | Mathias [priimek ~] | 44 | m | 58 | [~] |
+| b127 | 1. 9. 1853 [~] | Anton [priimek ~] | 31 | m | ½ | Fraisen [~] |
+| b127 | 1. 9. 1853 [~] | Markus [priimek ~] | 45 | m | 1½ | Nervenfieber [~] |
+
+**Opažanja dela 42 (01735):** 24 gribljskih vpisov; branja pretežno `[~]` (QA z izrezi). V viru »Pedvirz« [~]: Mathias (jan. 1853, h. 14) in Eva (apr. 1853, h. 34). Vpis Eva Pedvirz (9. 8. 1853, h. 4, 61) s krajem, ki ni zanesljivo »Griblje«, ni štet med gribljske — le tu, brez sklepa.

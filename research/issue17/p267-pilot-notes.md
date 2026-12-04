@@ -2973,3 +2973,9 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 - V `p271` dodan del 41 knjige 01735: slike b122–b124 (december 1851 – december 1852), 22 gribljskih vpisov; skupaj zdaj 831 vpisov.
 - V viru »Pedvirz« [~]: Anton (h. 54) in Maria (h. 33), 1852. Možna podvojitev Eve (h. 40) avg. 1852 označena za QA.
 - Naslednji korak: 01735 b125 naprej.
+
+### §509 (P955): Mrliški prepis 01735 b125–b127
+
+- V `p271` dodan del 42 knjige 01735: slike b125–b127 (januar – september 1853), 24 gribljskih vpisov; skupaj zdaj 855 vpisov.
+- V viru »Pedvirz« [~]: Mathias (h. 14) in Eva (h. 34), 1853; negribljska Eva Pedvirz (9. 8. 1853) le v opombi.
+- Naslednji korak: 01735 b128 naprej.
