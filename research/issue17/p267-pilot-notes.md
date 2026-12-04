@@ -1867,3 +1867,7 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 
 - Preverjene slike 1875 (dela 12–14); popravki v p268 in izpeljanih datotekah. Sliki b055 in b056 brez gribljskih vpisov, prav tako b057 in b058.
 - Popravki: b049 boter Catharina-e (h. 34) potrjen Georg Željko, mati Anna Dehlič (ne Pehlič); oče Michaela (h. 37) Michael Husič (ne Flušič); botra Maria-e (h. 74) potrjena Barbara Popovac; b050 starša Johanna (h. 33) Mathias Dehlič (ne Pehlič) in Maria Husič (ne Huščič); b051 boter Ana-e (h. 29) Johann Adlešič (ne Milešič); b052 oče Catharina-e (h. 64) Mathias Verbičar; b054 boter Margaretha-e (h. 38) Jakob Totter (ne Tobler).
+
+## Nadaljevanje 324: Preverba negotovih branj 04104, slike b059–b066 (P696–P697)
+
+- Preverjene slike 1875–1876 (dela 14–16); popravkov v p268 ni bilo — v teh vpisih ni označenih negotovih branj, branja na slikah se ujemajo s prepisom. Sliki b061 in b062 sta ponovitvi strani z b060 (vložena listka 1937/1938), brez novih gribljskih vpisov.
