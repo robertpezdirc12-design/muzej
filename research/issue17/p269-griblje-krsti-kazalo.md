@@ -140,8 +140,8 @@ Izpeljano programsko iz imenskega prepisa `p268-griblje-krsti-1to1.md` (skripta 
 | Pezdirc | 130 |
 | Jakovčič | 113 |
 | Pesdirz | 108 |
+| Šimic | 104 |
 | Milch | 104 |
-| Šimic | 103 |
 | Strucelj | 102 |
 | Krischan | 82 |
 | Požek | 82 |
@@ -151,7 +151,7 @@ Izpeljano programsko iz imenskega prepisa `p268-griblje-krsti-1to1.md` (skripta 
 | Malešič | 71 |
 | Brodarič | 70 |
 | Urik | 68 |
-| Stubler | 56 |
+| Stubler | 57 |
 | Strauss | 53 |
 
 ## Oblike zapisa priimka Pezdir* — omembe oseb po knjigah

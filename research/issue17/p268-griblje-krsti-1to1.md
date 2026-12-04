@@ -665,7 +665,7 @@ Slika b001 je platnica, b002 naslovni list (»Podzemelj R 1848–1870«). Nova k
 | b024 | 12. 8. 1850 | Anna | Griblje 18 | Nikolaus Milch | Katharina Tonc | Johann Novak, Katharina Milch |
 | b024 | 24. 8. 1850 | Maria | Griblje 39 | Joseph [~] | Maria Krischan | Jakob [~], Maria Anna [~] |
 | b025 | 1. 10. 1850 | Maria | Griblje 31 | Anton Weiß | Maria Filak | Markus Pedirz, Eva [~] |
-| b025 | 16. 10. 1850 | Maria | Griblje 32 | **Johann Pedirz** | Anna Pošek | Mathias [~], Maria [~] |
+| b025 | 16. 10. 1850 | Maria | Griblje 32 | **Johann Pedirz** | Anna Pošek | Mathias Stubler, Maria Šimic |
 | b025 | 26. 10. 1850 | Nikolaus | Griblje 50 | **Johann Pedirz** | Maria Leisig | Anton Klobučar, **Katharina Pedirz** |
 | b025 | 3. 11. 1850 | Markus | Griblje 83 | Martin Michalič | Katharina Michalič | Joseph Plat, Maria Michalič |
 | b026 | 22. 11. 1850 | Jakob | Griblje 24 | Jakob Ruban | Maria Leljak | Jakob Klobučar, Anna [~] |
