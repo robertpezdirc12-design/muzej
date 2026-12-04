@@ -2851,3 +2851,8 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 
 - V `p271` dodan del 20 knjige 01735: slike b059–b061 (marec – julij 1840), 8 gribljskih vpisov; skupaj zdaj 516 vpisov.
 - Naslednji korak: 01735 b062 naprej.
+
+### §488 (P934): Mrliški prepis 01735 b062–b064
+
+- V `p271` dodan del 21 knjige 01735: slike b062–b064 (julij 1840 – februar 1841), 11 gribljskih vpisov; skupaj zdaj 527 vpisov.
+- Naslednji korak: 01735 b065 naprej.

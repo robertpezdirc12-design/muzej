@@ -876,3 +876,21 @@ V tem delu knjige so vzroki smrti deloma vpisani nemško (v kurzivi); prepisani 
 | b061 | 19. 7. 1840 | Anna Dragoshe [~] | 3 | ž | 81 | Altersschwäche [~] |
 
 **Opažanja dela 20 (01735):** 8 gribljskih vpisov.
+
+## Knjiga 01735, del 21: slike b062–b064 (julij 1840 – februar 1841)
+
+| Slika | Datum | Pokojni/-a | Hiša | Spol | Starost | Vzrok / opomba |
+|---|---|---|---|---|---|---|
+| b062 | 30. 7. 1840 | Matthias Milich | 29 | m | 10 mes. | Dünnen [~] |
+| b062 | 5. 8. 1840 | Nicolaus Shunizh [~] | 11 | m | 1 [~] | Ruhr [~] |
+| b062 | 20. 8. 1840 | Peter Shunizh [~] | 11 | m | 6 | Wassersucht [~] |
+| b062 | 9. 9. 1840 | Katharina Shimiz | 18 | ž | 1½ | Fraisen [~] |
+| b062 | 14. 9. 1840 | Georg Stukler [~] | 30 | m | 2 | Ruhr [~] |
+| b063 | 19. 9. 1840 | Matthias Jakofzhizh | 9 | m | 12 | Ruhr [~] |
+| b063 | 28. 9. 1840 | Maria [priimek ~] | 27 | ž | 20 ur | Rothsucht [~] |
+| b063 | 1. 10. 1840 | Nicolaus Brinz | 25 | m | 61 | Abzehrung [~] |
+| b063 | 7. 10. 1840 | Nicolaus Petriz [~] | 41 | m | 3 | Ruhr [~] |
+| b064 | 17. 1. 1841 | Catharina Brinz | 23 | ž | 14 | Gehirn-Entzündung [~] |
+| b064 | 3. 2. 1841 | Theresia Petshek [~] | 64 | ž | 45 | Fraisen [~] |
+
+**Opažanja dela 21 (01735):** 11 gribljskih vpisov.
