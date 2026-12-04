@@ -269,3 +269,24 @@ Opomba: na b116 (desna stran, januar–februar) ni gribljskih vpisov; na b117 je
 | b126 | 5. 7. 1812 | Anna Jakofschitsch | 6 | ž | ¾ |  |
 
 **Opažanja dela 10 (01734):** 15 gribljskih vpisov; na sliki b127 (julij–avgust 1812) gribljskih vpisov ni (desna stran prazna). Obliki Pezdirc (25. 5. 1811) in Pezdirc (3. 12. 1811) prepisani dobesedno, brez sklepov.
+
+## Knjiga 01734, del 11: slike b128–b130 (oktober 1812 – avgust 1813)
+
+Od slike b128 je v uporabi nov tiskan nemški obrazec, raztegnjen čez dve strani (leva: datum, kraj, hiša, ime; desna: spol, starost, bolezen/vzrok smrti, duhovnik), zato so vzroki smrti od tu dalje sistematično vpisani.
+
+| Slika | Datum | Pokojni/-a | Hiša | Spol | Starost | Vzrok / opomba |
+|---|---|---|---|---|---|---|
+| b128 | 20. 10. 1812 | Maria Schimez | 35 | ž | 17 | »Portans aquam cecidit et post … obiit« [~] |
+| b128 | 30. 10. 1812 | Joan Lukinitsch | 4 | m | 2½ | hydropicus |
+| b128 | 26. 11. 1812 | Georg Lukinitsch | 4 | m | 6 | hydropicus |
+| b128 | 3. 12. 1812 | Matthäus Pezdirc | 51 | m | 5 dni | Debilitas; v viru »Matthaus Pezdirc« |
+| b128 | 28. 12. 1812 | Anna Millek | 24 | ž | 3½ | hydropicus [~] |
+| b128 | 15. 2. 1813 | Stanislaus Pezdirc | 52 | m | 52 | Debilitas; v viru »Stanislaus Pezdirc«; Joan Kure, parochus |
+| b129 | 5. 3. 1813 | Clara Dozhkovitsch [~] |  | ž | 42 | Cancrena; hišna št. ni vpisana |
+| b129 | 10. 4. 1813 | Anna Krischan |  | ž | 70 | Senectus; hišna št. ni vpisana |
+| b130 | 21. 5. 1813 | Maria Brulla | 51 | ž | 41 | Debilitas |
+| b130 | 29. 6. 1813 | Maria Keishan [~] | 1 | ž | 80 | Senectus |
+| b130 | 20. 7. 1813 | Michaël Posheg | 17 | m | 2 mes. | Debilitas |
+| b130 | 1. 8. 1813 | Georgius Brinz | 20 | m | 6 mes. | Debilitas |
+
+**Opažanja dela 11 (01734):** 12 gribljskih vpisov. Izstopa vzrok pri Marii Schimez (20. 10. 1812): latinski zapis o padcu pri nošenju vode. Obliki Pezdirc (1812) in Pezdirc (1813) prepisani dobesedno, brez sklepov.

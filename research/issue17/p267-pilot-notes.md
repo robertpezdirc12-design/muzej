@@ -2616,3 +2616,10 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 - V `p271` dodan del 10: slike b125–b127 (maj 1811 – julij 1812), 15 gribljskih vpisov; skupaj zdaj 190 vpisov. Na b127 gribljskih vpisov ni.
 - Obliki: Catharina Pezdirc (25. 5. 1811, h. 52, ½), Marko Pezdirc (3. 12. 1811, h. 53, 70).
 - Naslednji korak: b128 naprej.
+
+### §449 (P895): Mrliški prepis 01734 b128–b130
+
+- V `p271` dodan del 11: slike b128–b130 (oktober 1812 – avgust 1813), 12 gribljskih vpisov; skupaj zdaj 202 vpisa.
+- Od b128 nov tiskan obrazec čez dve strani; vzroki smrti (Febris, hydropicus, Debilitas, Senectus, hectica idr.) zdaj sistematični.
+- Obliki: Matthäus Pezdirc (3. 12. 1812, h. 51, 5 dni), Stanislaus Pezdirc (15. 2. 1813, h. 52, 52).
+- Naslednji korak: b131 naprej.
