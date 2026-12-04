@@ -2834,3 +2834,9 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 - V `p271` dodan del 17 knjige 01735: slike b050–b052 (december 1837 – julij 1838), 9 gribljskih vpisov; skupaj zdaj 496 vpisov.
 - Izpuščena Anna Pesdirz (Krasinec, 6. 5. 1838).
 - Naslednji korak: 01735 b053 naprej.
+
+### §485 (P931): Mrliški prepis 01735 b053–b055
+
+- V `p271` dodan del 18 knjige 01735: slike b053–b055 (september 1838 – februar 1839), 8 gribljskih vpisov; skupaj zdaj 504 vpisov.
+- Pesdirz: mrtvorojeni sin Matthiasa Pesdirza (15. 2. 1839, h. 50).
+- Naslednji korak: 01735 b056 naprej.

@@ -835,3 +835,18 @@ V tem delu knjige so vzroki smrti deloma vpisani nemško (v kurzivi); prepisani 
 | b052 | 9. 7. 1838 | Johann Jakofzhizh | 6 | m | 54 | Abzehrung [~] |
 
 **Opažanja dela 17 (01735):** 9 gribljskih vpisov. Izpuščena (ni Griblje): Anna Pesdirz iz Krasinca (6. 5. 1838, h. 3, 3) — zabeležena le tu, brez sklepov.
+
+## Knjiga 01735, del 18: slike b053–b055 (september 1838 – februar 1839)
+
+| Slika | Datum | Pokojni/-a | Hiša | Spol | Starost | Vzrok / opomba |
+|---|---|---|---|---|---|---|
+| b053 | 16. 9. 1838 | Margarett Verbizha [~] | 64 | ž | 24 | Fraisen [~] |
+| b053 | 20. 9. 1838 | Nicolaus Filak | 61 | m | 1½ | Abzehrung [~] |
+| b053 | 26. 10. 1838 | Catharina Hrassizh [~] | 37 | ž | 6 | Fraisen [~] |
+| b053 | 28. 11. 1838 | Nicolaus Mavrovigh [~] | 27 | m | 59 | Lungenentzündung [~] |
+| b053 | 25. 12. 1838 | sin Johanna Stotveya [~] (brez imena) | 2 | m | — | Rothgelauft [~] |
+| b054 | 14. 1. 1839 | Matthias Hobuzhan [~] | 46 | m | 6 | Scharlach [~] |
+| b055 | 13. 2. 1839 | Katharina Filak | 34 | ž | 2 mes. | Keuchhusten [~] |
+| b055 | 15. 2. 1839 | sin Matthiasa Pesdirza (brez imena) | 50 | m | — | v viru »Sohn d. Matthias Pesdirz«, todtgeboren |
+
+**Opažanja dela 18 (01735):** 8 gribljskih vpisov; med njimi mrtvorojeni sin Matthiasa Pesdirza (15. 2. 1839, h. 50).
