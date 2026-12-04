@@ -2856,3 +2856,9 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 
 - V `p271` dodan del 21 knjige 01735: slike b062–b064 (julij 1840 – februar 1841), 11 gribljskih vpisov; skupaj zdaj 527 vpisov.
 - Naslednji korak: 01735 b065 naprej.
+
+### §489 (P935): Mrliški prepis 01735 b065–b067
+
+- V `p271` dodan del 22 knjige 01735: slike b065–b067 (marec – avgust 1841), 8 gribljskih vpisov; skupaj zdaj 535 vpisov.
+- Pesdirz: Katharina (20. 3. 1841, h. 52, 29). Izpuščena Maria Pötriz (Boršt, 21. 5. 1841).
+- Naslednji korak: 01735 b068 naprej.

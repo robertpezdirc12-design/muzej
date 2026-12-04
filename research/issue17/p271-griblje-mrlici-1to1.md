@@ -894,3 +894,18 @@ V tem delu knjige so vzroki smrti deloma vpisani nemško (v kurzivi); prepisani 
 | b064 | 3. 2. 1841 | Theresia Petshek [~] | 64 | ž | 45 | Fraisen [~] |
 
 **Opažanja dela 21 (01735):** 11 gribljskih vpisov.
+
+## Knjiga 01735, del 22: slike b065–b067 (marec 1841 – avgust 1841)
+
+| Slika | Datum | Pokojni/-a | Hiša | Spol | Starost | Vzrok / opomba |
+|---|---|---|---|---|---|---|
+| b065 | 20. 3. 1841 | Katharina Pesdirz | 52 | ž | 29 | [~]; v viru »Katharina Pesdirz« |
+| b065 | 24. 3. 1841 | Georg Novak [~] | 4 | m | 20 | galligte Kolik [~] |
+| b066 | 6. 4. 1841 | Maria Orh [~] | 68 | ž | 3 | Fraisen [~] |
+| b066 | 4. 5. 1841 | Anna Klobuzhar [~] | 48 | ž | 24 | Kindbettfieber [~] |
+| b066 | 6. 5. 1841 | Anna Shimiz | 42 | ž | 60 | Auszehrung [~] |
+| b067 | 14. 7. 1841 | Katharina Krishan | 57 | ž | ¾ [~] | Ruhr [~] |
+| b067 | 26. 7. 1841 | Matthias Krishan | 36 | m | 61 | Schwäche [~] |
+| b067 | 8. 8. 1841 | Anna Bruella [~] | 49 | ž | 1 | Fraisen [~] |
+
+**Opažanja dela 22 (01735):** 8 gribljskih vpisov. Izpuščena (ni Griblje): Maria Pötriz iz Boršta (21. 5. 1841, h. 23, 9) — zabeležena le tu, brez sklepov.
