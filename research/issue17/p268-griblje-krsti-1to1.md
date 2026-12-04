@@ -458,7 +458,7 @@ Na b025 ni gribljskih vpisov.
 |---|---|---|---|---|---|---|
 | b125 | 1. 9. 1846 | Michael | Griblje 88 | **Marcus Pedirz** | Katharina [~] | Mathias Milch, [~] |
 | b125 | 13. 9. 1846 | Katharina | Griblje 48 | Johann [~] | Maria [~] | **Marcus Pedirz**, [~] |
-| b125 | 17. 9. 1846 | Anna | Griblje 23 [~] | Martin [~] | Katharina [~] | [~], [~] |
+| b125 | 17. 9. 1846 | Anna | Griblje 23 [~] | Martin Rogančič | Katharina [~] | [~], [~] |
 | b126 | 4. 10. 1846 | Maria | Griblje 6 [~] | Johann Bull | Margaretha [~] | Peter [~], Anna Milch |
 | b126 | 6. 10. 1846 | Maria | Griblje 28 | Michael Jurajščič | Maria [~] | Mathias Milch, Anna [~] |
 | b126 | 18. 10. 1846 | Lukas (nezakonski) | Griblje 29 | — (nezakonski) | Anna [~] | Georg [~], Katharina [~] |
@@ -466,7 +466,7 @@ Na b025 ni gribljskih vpisov.
 | b127 | 15. 11. 1846 | Nikolaus (nezakonski) | Griblje 67 | — (nezakonski) | Katharina [~] | [~], Maria [~] |
 | b127 | 16. 11. 1846 | Nikolaus | Griblje 29 | Anton Šimic | Anna Milch | Mathias [~], Maria [~] |
 | b127 | 20. 11. 1846 | Katharina | Griblje 32 | Mathias [~] | Maria [~] | Mathias [~], [~] |
-| b128 | 8. 12. 1846 | Anna | Griblje 34 | Martin Filak | Anna [~] | **Mathias Pedirz** [~], [~] |
+| b128 | 8. 12. 1846 | Anna | Griblje 34 | Martin Filak | Anna Strauß | **Mathias Pedirz** [~], [~] |
 
 **Opažanja dela 20:** isti opombi o težki berljivosti kot v delu 19. Skupaj: **322 vpisov**.
 
@@ -475,12 +475,12 @@ Na b025 ni gribljskih vpisov.
 | Slika | Datum | Otrok | Hiša | Oče | Mati | Botra / boter |
 |---|---|---|---|---|---|---|
 | b129 | 8. 12. 1846 | Maria | Griblje 28 | Mathias [~] | Margaretha [~] | **Michael Pedirz**, Maria [~] |
-| b129 | 24. 12. 1846 | Johann | Griblje 1 | Georg [~] | Katharina [~] | Johann [~], Katharina [~] |
+| b129 | 24. 12. 1846 | Johann | Griblje 1 | Georg Šimic | Katharina Pošek | Johann [~], Katharina [~] |
 | b130 | 28. 12. 1846 | Kaspar (nezakonski) [~] | Griblje 24 | — (nezakonski) | Anna Leljak | Jakob [~], Anna [~] |
 | b131 | 25. 1. 1847 | Mathias | Griblje 61 | Anton Pštirč | Maria Filak | **Marcus Pedirz**, Maria Krischan |
 | b131 | 7. 2. 1847 | Katharina | Griblje 45 | **Marcus Pedirz** | Katharina [~] | Johann [~], Katharina [~] |
 | b132 | 10. 2. 1847 | Katharina | Griblje 9 | Andreas Jakoščič | Maria Krischan | Georg [~], Barbara [~] |
-| b132 | 15. 2. 1847 | Markus | Griblje 41 | Martin Husič | Maria [~] | Mathias [~], Anna [~] |
+| b132 | 15. 2. 1847 | Markus | Griblje 41 | Martin Husič | Maria Stubler | Mathias [~], Anna [~] |
 | b132 | 2. 3. 1847 | Maria (nezakonska) | Griblje 3 | — (nezakonski) | Antonia Novak | Mathias [~], Maria [~] |
 
 **Opažanja dela 21:** Skupaj: **330 vpisov**.
@@ -489,13 +489,13 @@ Na b025 ni gribljskih vpisov.
 
 | Slika | Datum | Otrok | Hiša | Oče | Mati | Botra / boter |
 |---|---|---|---|---|---|---|
-| b133 | 13. 3. 1847 | Maria | Griblje 36 | Joseph [~] | Maria [~] | Joseph [~], Maria [~] |
+| b133 | 13. 3. 1847 | Maria | Griblje 36 | Joseph Plut | Maria [~] | Joseph [~], Maria [~] |
 | b133 | 14. 3. 1847 | Maria | Griblje 60 | **Markus Pedirz** | Anna [~] | Michael [~], Katharina Pedirz |
-| b134 | 21. 4. 1847 | Georg (pripis: †14. 8. 1925) | Griblje 4 | Georg [~] | Katharina Puja | Joseph Švab, Katharina Novak |
+| b134 | 21. 4. 1847 | Georg (pripis: †14. 8. 1925) | Griblje 4 | Georg Lustik | Katharina Puja | Joseph Švab, Katharina Novak |
 | b134 | 15. 5. 1847 | Anton | Griblje 2 | Johann [~] | Anna Pedirz | Mathias Šunič, Maria Jakoščič |
 | b134 | 20. 5. 1847 | Anton | Griblje 22 | Martin [~] | Katharina [~] | Georg [~], [~] |
 | b135 | 3. 6. 1847 | Maria | Griblje 13 | Markus [~] | Anna [~] | Anton [~], Maria [~] |
-| b135 | 21. 6. 1847 | Anna | Griblje 68 | Nicolaus Milch | Margaretha [~] | **Markus Pedirz**, Anna [~] |
+| b135 | 21. 6. 1847 | Anna | Griblje 68 | Nicolaus Milch | Margaretha Ludwig | **Markus Pedirz**, Anna [~] |
 | b135 | 7. 7. 1847 | Anna | Griblje 4 | Mathias [~] | Katharina [~] | Markus Jakoščič, Maria [~] |
 | b136 | 17. 7. 1847 | Anna | Griblje 72 | Lorenz [~] | Agnes [~] | Johann [~], [~] |
 

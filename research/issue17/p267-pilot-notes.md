@@ -2263,3 +2263,13 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 - b126: oče Marie (4. 10. 1846) **Johann Bull** potrjen; oče Marie (6. 10. 1846, h. 28) **Michael Jurajščič** (boter Mathias Milch).
 - b127: oče Nikolausa (16. 11. 1846, h. 29) **Anton Šimic** (»Anton Schimicz«, mati Anna Milch).
 - Brez spremembe: b125 Katharina (Johann »Klabuz…« × Maria »Ho…diz«, h. 48) in Anna (Martin × Katharina, oba s priimkom »Peziz« — branje med Pecic/Pedirz neenolično, h. 23); b126 Lukas (mati Anna »Döl…«, nezakonski); b127 Nikolaus nezakonski (vrstica/prečrtano v stolpcu očeta) in Katharina (Mathias »Schwen…« × Maria »Rog…«, 20. 11. 1846).
+
+## Nadaljevanje 394: Ponovna preverba 01730 b128–b135 (P830–P831)
+
+- b128: mati Ane (h. 34, 1846) **Anna Strauß** (Martin Filak).
+- b129: starša Johanna (h. 1, 1846) **Georg Šimic × Katharina Pošek**.
+- b132: mati Markusa (h. 41, 1847) **Maria Stubler** (Martin Husič).
+- b133: oče Marie (h. 36, 1847) **Joseph Plut**; materin priimek neenoličen.
+- b134: oče Georga (†1925, h. 4) **Georg Lustik** (mati Katharina Puja); oče Antona (20. 5. 1847) **Martin Rogančič**.
+- b135: mati Ane (21. 6. 1847, Nikolaus Milch) **Margaretha Ludwig**; starša Ane (7. 7. 1847, h. 4) **Mathias Ludwig × Katharina Pošek**.
+- Brez spremembe: b129 Maria (Mathias »Sten…« × Margaretha »Jedliz«), b131 Katharina (Marcus × Katharina »Du…izop«, h. 45), b133 Maria 14. 3. (mati Anna »Schwen…«), b134 Anton 15. 5. (oče Johann »Tschal…«), b135 Maria (Markus »Schlag…« × Anna »Gal…«).

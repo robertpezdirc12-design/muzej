@@ -7,11 +7,11 @@ Pregled je izpeljan iz registra `p269-griblje-krsti-register.csv` (prepis p268, 
 | Knjiga | Vpisov | Vpisov z vsaj enim [~] | [~] pri očetu | [~] pri materi | [~] pri botrih | [~] pri otroku/datumu |
 |---|---:|---:|---:|---:|---:|---:|
 | 01729 | 516 | 99 | 9 | 18 | 83 | 8 |
-| 01730 | 352 | 80 | 23 | 38 | 72 | 4 |
+| 01730 | 352 | 79 | 19 | 34 | 72 | 4 |
 | 01731 | 425 | 154 | 26 | 42 | 139 | 1 |
 | 04104 | 293 | 2 | 1 | 0 | 1 | 0 |
 
-Kontrolni seznam (očetov ali materin priimek negotov/manjka): **166 vpisov**. Pri preverbi ima prednost očetov priimek, ker nosi družinsko pripadnost otroka v poznejših virih.
+Kontrolni seznam (očetov ali materin priimek negotov/manjka): **161 vpisov**. Pri preverbi ima prednost očetov priimek, ker nosi družinsko pripadnost otroka v poznejših virih.
 
 ## Kontrolni seznam
 
@@ -71,26 +71,21 @@ Kontrolni seznam (očetov ali materin priimek negotov/manjka): **166 vpisov**. P
 | 01730 / b122 | 31. 5. 1846 | Maria in Anna (dvojčici) | 8 | Michael Jakoščič | Barbara [~] | materin priimek |
 | 01730 / b125 | 1. 9. 1846 | Michael | 88 | **Marcus Pedirz** | Katharina [~] | materin priimek |
 | 01730 / b125 | 13. 9. 1846 | Katharina | 48 | Johann [~] | Maria [~] | očetov priimek, materin priimek |
-| 01730 / b125 | 17. 9. 1846 | Anna | 23 | Martin [~] | Katharina [~] | očetov priimek, materin priimek |
+| 01730 / b125 | 17. 9. 1846 | Anna | 23 | Martin Rogančič | Katharina [~] | materin priimek |
 | 01730 / b126 | 4. 10. 1846 | Maria | 6 | Johann Bull | Margaretha [~] | materin priimek |
 | 01730 / b126 | 6. 10. 1846 | Maria | 28 | Michael Jurajščič | Maria [~] | materin priimek |
 | 01730 / b126 | 18. 10. 1846 | Lukas (nezakonski) | 29 | — (nezakonski) | Anna [~] | očetov priimek, materin priimek |
 | 01730 / b127 | 15. 11. 1846 | Nikolaus (nezakonski) | 67 | — (nezakonski) | Katharina [~] | očetov priimek, materin priimek |
 | 01730 / b127 | 20. 11. 1846 | Katharina | 32 | Mathias [~] | Maria [~] | očetov priimek, materin priimek |
-| 01730 / b128 | 8. 12. 1846 | Anna | 34 | Martin Filak | Anna [~] | materin priimek |
 | 01730 / b129 | 8. 12. 1846 | Maria | 28 | Mathias [~] | Margaretha [~] | očetov priimek, materin priimek |
-| 01730 / b129 | 24. 12. 1846 | Johann | 1 | Georg [~] | Katharina [~] | očetov priimek, materin priimek |
 | 01730 / b130 | 28. 12. 1846 | Kaspar (nezakonski) [~] | 24 | — (nezakonski) | Anna Leljak | očetov priimek |
 | 01730 / b131 | 7. 2. 1847 | Katharina | 45 | **Marcus Pedirz** | Katharina [~] | materin priimek |
-| 01730 / b132 | 15. 2. 1847 | Markus | 41 | Martin Husič | Maria [~] | materin priimek |
 | 01730 / b132 | 2. 3. 1847 | Maria (nezakonska) | 3 | — (nezakonski) | Antonia Novak | očetov priimek |
-| 01730 / b133 | 13. 3. 1847 | Maria | 36 | Joseph [~] | Maria [~] | očetov priimek, materin priimek |
+| 01730 / b133 | 13. 3. 1847 | Maria | 36 | Joseph Plut | Maria [~] | materin priimek |
 | 01730 / b133 | 14. 3. 1847 | Maria | 60 | **Markus Pedirz** | Anna [~] | materin priimek |
-| 01730 / b134 | 21. 4. 1847 | Georg (pripis: †14. 8. 1925) | 4 | Georg [~] | Katharina Puja | očetov priimek |
 | 01730 / b134 | 15. 5. 1847 | Anton | 2 | Johann [~] | Anna Pedirz | očetov priimek |
 | 01730 / b134 | 20. 5. 1847 | Anton | 22 | Martin [~] | Katharina [~] | očetov priimek, materin priimek |
 | 01730 / b135 | 3. 6. 1847 | Maria | 13 | Markus [~] | Anna [~] | očetov priimek, materin priimek |
-| 01730 / b135 | 21. 6. 1847 | Anna | 68 | Nicolaus Milch | Margaretha [~] | materin priimek |
 | 01730 / b135 | 7. 7. 1847 | Anna | 4 | Mathias [~] | Katharina [~] | očetov priimek, materin priimek |
 | 01730 / b136 | 17. 7. 1847 | Anna | 72 | Lorenz [~] | Agnes [~] | očetov priimek, materin priimek |
 | 01730 / b137 | 16. 8. 1847 | Johann |  | Georg [~] | Anna [~] | očetov priimek, materin priimek |
