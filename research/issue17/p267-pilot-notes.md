@@ -2704,3 +2704,8 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 - V `p271` dodan del 24: slike b167–b169 (maj 1824 – april 1825), 13 gribljskih vpisov; skupaj zdaj 296 vpisov.
 - Anna Pesdirz (14. 1. 1825, h. 45, 45). Izpuščena: Anna des Peter Pesdirz (Kaplišče, 1. 10. 1824).
 - Naslednji korak: b170 naprej (do b184).
+
+### §463 (P909): Mrliški prepis 01734 b170–b172
+
+- V `p271` dodan del 25: slike b170–b172 (maj 1825 – marec 1826), 12 gribljskih vpisov; skupaj zdaj 308 vpisov.
+- Naslednji korak: b173 naprej (do b184).

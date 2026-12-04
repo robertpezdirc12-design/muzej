@@ -479,3 +479,22 @@ V tem delu knjige so vzroki smrti deloma vpisani nemško (v kurzivi); prepisani 
 | b169 | 30. 4. 1825 | Dorothea Klobushar | 48 | ž | ½ | Fraisen [~] |
 
 **Opažanja dela 24 (01734):** 13 gribljskih vpisov. Od b167 vir ob imenu otrok pogosto dodaja »des« + očetovo ime; prepisano dobesedno. Izpuščena (ni Griblje): Anna des Peter Pesdirz iz Kaplišča (1. 10. 1824, h. 4, 42) — zabeležena le tu, brez sklepov.
+
+## Knjiga 01734, del 25: slike b170–b172 (maj 1825 – marec 1826)
+
+| Slika | Datum | Pokojni/-a | Hiša | Spol | Starost | Vzrok / opomba |
+|---|---|---|---|---|---|---|
+| b170 | 6. 5. 1825 | Barbara Fillak | 28 | ž | 1½ | vzrok (nem.) [~] |
+| b170 | 10. 5. 1825 | Anna Krishan | 31 | ž | 8 | vzrok (nem.) [~]; spol po imenu |
+| b170 | 7. 7. 1825 | Catharina Brinz | 28 | ž | 58 | vzrok (nem.) [~] |
+| b170 | 30. 7. 1825 | Nicolaus Huszizh [~] | 44 | m | 26 | vzrok (nem.) [~] |
+| b171 | 17. 10. 1825 | Peter Klobushar | 46 | m | 50 | vzrok (nem.) [~] |
+| b171 | 4. 11. 1825 | Georg Brinz | 24 | m | 4 | vzrok (nem.) [~] |
+| b171 | 17. 11. 1825 | Maria Shimz | 49 | ž | 24 | Geschwulst [~] |
+| b171 | 14. 12. 1825 | Stane Krajl [~] | 17 | m | 40 | vzrok (nem.) [~] |
+| b171 | 22. 12. 1825 | Anna Wurich [~] | 68 | ž | 2 [~] | Schwäche [~] |
+| b171 | 24. 12. 1825 | Michael Klobushar | 48 | m | 1 dan | vzrok (nem.) [~] |
+| b171 | 28. 12. 1825 | Marko Klobushar | 48 | m | 2 dni | vzrok ni vpisan |
+| b172 | 9. 2. 1826 | Georg Klobushar | 48 | m | 49 | vzrok (nem.) [~] |
+
+**Opažanja dela 25 (01734):** 12 gribljskih vpisov. Pisava vzrokov je v tem delu težko berljiva nemška kurziva, zato so vzroki večinoma označeni `[~]`.
