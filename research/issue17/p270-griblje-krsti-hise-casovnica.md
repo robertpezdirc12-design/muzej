@@ -627,7 +627,7 @@ Skupaj 1586 vpisov; 81 različnih hišnih številk (1–88, ne vse so zasedene);
 | 22. 7. 1873 | Georg († 12. 3. 1938) | Peter Pezdirec | Katharina Pehlič | 04104 / b031 |
 | 1./2. 5. 1876 | Mathias | Peter Perdirec | Katarina Dehlič | 04104 / b068 |
 | 22./23. 10. 1877 | Catharina | Peter Pezdirec | Catharina Dehlič | 04104 / b089 |
-| 1. 8. 1881 | Anna | Peter Pezdirec | Katharina, roj. Pehlić | 04104 / b141 |
+| 1. 8. 1881 | Anna | Peter Pezdirec | Katharina, roj. Dehlič | 04104 / b141 |
 | 26. 1. 1883 | Barbara | Peter Perdirec | Katharina Pehlić | 04104 / b162 |
 | 3./4. 9. 1884 | Johann | Peter Pezdirec | Katharina, roj. Pehlić | 04104 / b182 |
 

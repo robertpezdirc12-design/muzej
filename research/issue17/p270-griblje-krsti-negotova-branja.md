@@ -9,7 +9,7 @@ Pregled je izpeljan iz registra `p269-griblje-krsti-register.csv` (prepis p268, 
 | 01729 | 516 | 115 | 26 | 43 | 86 | 8 |
 | 01730 | 352 | 82 | 33 | 43 | 74 | 4 |
 | 01731 | 425 | 208 | 86 | 100 | 168 | 2 |
-| 04104 | 293 | 29 | 8 | 10 | 16 | 0 |
+| 04104 | 293 | 25 | 8 | 10 | 12 | 0 |
 
 Kontrolni seznam (očetov ali materin priimek negotov/manjka): **298 vpisov**. Pri preverbi ima prednost očetov priimek, ker nosi družinsko pripadnost otroka v poznejših virih.
 

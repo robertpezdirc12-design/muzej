@@ -1916,3 +1916,8 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 
 - Preverjene slike 1880–1881 (dela 32–34); popravki v p268 in izpeljanih datotekah. Na b135 se leto 1880 zaključi (»Finis«), na b137 ni gribljskih vpisov.
 - Popravki: b131 boter Nicolaus-a (h. 10) potrjen Markus Škala; b132 oče Katharina-e (h. 33) Mathias Dehlič (ne Pehlić); b133 botra Maria-e (h. 77) Maria Tutar (ne Tretar); b134 mati Barbara-e (h. 5) potrjena Maria Strucelj in boter Jakob Totter; b138 boter Mathias-a (h. 27) Mathias Dehlič (ne Pehlić).
+
+## Nadaljevanje 334: Preverba negotovih branj 04104, slike b139–b146 (P716–P717)
+
+- Preverjene slike 1881 (dela 34–36); popravki v p268 in izpeljanih datotekah.
+- Popravki: b140 boter Georg-a (h. 38) potrjen Jakob Totter; b141 boter Georg-a (h. 49) Mathias Dehlič (ne Pehlić) in mati Ana-e (h. 20) Katharina, roj. Dehlič (ne Pehlić); b142 boter Ana-e (h. 8) potrjen Marko Klobučar; b143 botra Dorothea-e (h. 14) Anna Kambič (ne Rambič); b144 botra Nikolaus-a (h. 57) Maria Brinc (ne Pinc); b146 boter Ana-e (h. 22) Johann Stubler (ne Lubler).
