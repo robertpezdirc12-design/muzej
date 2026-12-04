@@ -2066,11 +2066,11 @@ Opomba: branje stare kurzive je pogosto negotovo [~].
 | b021 | 22. 3. 1799 | Georgius | Griblje 9 | Ivan Schimez | Mare Bosheg | Ivan Pestan, Ana Pestan |
 | b022 | 18. 5. 1799 | Maria | Griblje 11 | Moriz Shimez | Ana Kambitch | Nicloy Jarofchich, Catharina Fillak |
 | b023 | 22. 5. 1799 | Catharina | Griblje 38 | Ivan Besderz | Marinna ... [~] | Ivan ... [~], Dora ... [~] |
-| b023 | 23. 5. 1799 | Maria | Griblje 29 | Mathe Tillak | Ana Josefchich | Nicola Josefchich, Mare Vurh [~] |
+| b023 | 23. 5. 1799 | Maria | Griblje 29 | Mathe Tillak | Ana Josefchich | Nicola Josefchich, Mare Vurh |
 | b023 | 10. 6. 1799 | Maria | Griblje 17 | Mathe Shimaz | Catharina Jurjevchich | Marco Rufs, Ana Shimaz |
 | b023 | 16. 6. 1799 | Peter | Griblje 12 | Michael Bosheg | Mare Priyanovich | Jure Shimaz, Dora ... [~] |
-| b023 | 20. 7. 1799 | Maria | Griblje 18 | Micha Brincz | Ana Jankovich | Michael Posther [~], Catharina Krishan |
-| b024 | 5. 8. 1799 | Maria | Griblje 1 | Mico Sunitch | Maria Horvath | Mico Josefchich, Ana ... [~] |
+| b023 | 20. 7. 1799 | Maria | Griblje 18 | Micha Brincz | Ana Jankovich | Michael Postheg, Catharina Krishan |
+| b024 | 5. 8. 1799 | Maria | Griblje 1 | Mico Sunitch | Maria Horvath | Mico Josefchich, Ana Josefchich |
 | b024 | 20. 8. 1799 | Anna | Griblje 12 | Mico Postheg | Catharina ... [~] | Ivan ... [~], ... [~] |
 | b024 | 25. 8. 1799 | Mathias | Griblje 11 | Jure Shimez | Catharina Fillak | Mathe Fillak, Ane Jakofchich |
 

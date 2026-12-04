@@ -2494,3 +2494,8 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 - b017: Stane Klepez, Maria Klepez (dto). b018: Joannes Vith, Anna Jakovchich. b019: Maria Posheg.
 - b020: Martinus Prodan. b021: Mathias Vith, Dora Stareshimez; Ivan Pestan, Ana Pestan (dto).
 - Brez enoličnega branja: b013 Margaretha, b014 Joannes (Petrus), b019 Mathias Jaslichich, b020 Maria.
+
+## Nadaljevanje 430: Pregled botrov 01729 b023–b030 (P873)
+
+- b023: Maria — Mare Vurh; Maria (Brincz) — Michael Postheg. b024: Maria — Ana Josefchich (dto).
+- Brez enoličnega branja: b023 Catharina in Peter (Dora), b024 Anna, dvojčka b027 (Maria Vasej/Vosej), b028 Joan Buzlia, b030 Joan Vuteri in Peter (Nicolaus Jalovchich).
