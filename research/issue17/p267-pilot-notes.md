@@ -2927,3 +2927,9 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 
 - V `p271` dodan del 33 knjige 01735: slike b098–b100 (marec – november 1847), 21 gribljskih vpisov; skupaj zdaj 665 vpisov.
 - Naslednji korak: 01735 b101 naprej.
+
+### §501 (P947): Mrliški prepis 01735 b101–b103
+
+- V `p271` dodan del 34 knjige 01735: slike b101–b103 (december 1847 – september 1848), 23 gribljskih vpisov; skupaj zdaj 688 vpisov.
+- V viru »Pedvirz« [~]: Markus in Georg (maj 1848, h. 49) — za QA-preverbo.
+- Naslednji korak: 01735 b104 naprej.

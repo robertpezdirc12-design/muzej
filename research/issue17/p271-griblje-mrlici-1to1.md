@@ -1116,3 +1116,33 @@ V tem delu knjige so vzroki smrti deloma vpisani nemško (v kurzivi); prepisani 
 | b100 | 18. 11. 1847 | Nikolaus [priimek ~] | 23 | m | 42 | Zehrfieber [~] |
 
 **Opažanja dela 33 (01735):** 21 gribljskih vpisov; branja pretežno `[~]` (kurzivni rokopis 1847, QA z izrezi).
+
+## Knjiga 01735, del 34: slike b101–b103 (december 1847 – september 1848)
+
+| Slika | Datum | Pokojni/-a | Hiša | Spol | Starost | Vzrok / opomba |
+|---|---|---|---|---|---|---|
+| b101 | 23. 12. 1847 [~] | [ime ~] | 52 | ž | 5 [~] | Nervenfieber [~] |
+| b101 | 19. 1. 1848 [~] | [ime ~] | 32 | [~] | 2 mes. | Fraisen [~] |
+| b101 | 22. 1. 1848 [~] | Maria [priimek ~] | 2 | ž | 67 | Altersschwäche [~] |
+| b101 | 27. 1. 1848 [~] | Mathias [priimek ~] | 13 | m | 34 | [~] |
+| b101 | 13. 2. 1848 [~] | Anna [priimek ~] | 28 | ž | 44 | Auszehrung [~] |
+| b101 | 18. 2. 1848 [~] | Anna [priimek ~] | 28 | ž | 54 | [~] |
+| b102 | 18. 2. 1848 [~] | hči N. Michala [~] (brez imena) | 54 | ž | — | todtgeboren |
+| b102 | 1. 5. 1848 [~] | Markus Pedvirz [~] | 49 | m | 2 ted. | Schwäche [~]; v viru »Markus Pedvirz« [~] |
+| b102 | 1. 5. 1848 [~] | Maria [priimek ~] | 39 | ž | 34 | [~] |
+| b102 | 5. 5. 1848 [~] | Johann [priimek ~] | 11 | m | 2 | [~] |
+| b102 | 10. 5. 1848 [~] | Georg Pedvirz [~] | 49 | m | ½ [~] | Schwäche [~]; v viru »Georg Pedvirz« [~] |
+| b102 | 16. 5. 1848 [~] | Mathias [priimek ~] | 36 | m | 67 | Zehrfieber [~] |
+| b102 | 19. 5. 1848 [~] | Margareta [priimek ~] | 32 | ž | 1 [~] | Scharlach [~] |
+| b103 | 29. 5. 1848 [~] | Nikolaus [priimek ~] | 3 | m | 3 | Zehrfieber [~] |
+| b103 | 6. 6. 1848 [~] | Mathias [priimek ~] | 47 | m | ½ | Fraisen [~] |
+| b103 | 12. 6. 1848 [~] | Maria [priimek ~] | 39 | ž | ¼ | [~] |
+| b103 | 29. 6. 1848 [~] | Georg [priimek ~] | 28 | m | 46 | Apoplexie [~] |
+| b103 | 21. 8. 1848 [~] | Nikolaus [priimek ~] | 28 | m | 22 | Zehrfieber [~] |
+| b103 | 26. 8. 1848 [~] | Anna [priimek ~] | 68 | ž | 2½ | [~] |
+| b103 | 29. 8. 1848 [~] | Mathias [priimek ~] | 36 | m | 1 | [~] |
+| b103 | 3. 9. 1848 [~] | Michel [priimek ~] | 23 | m | 48 | Lungensucht [~] |
+| b103 | 5. 9. 1848 [~] | Maria [priimek ~] | 56 | ž | ½ | Fraisen [~] |
+| b103 | 6. 9. 1848 [~] | Agnes [priimek ~] | 24 | ž | ½ | [~] |
+
+**Opažanja dela 34 (01735):** 23 gribljskih vpisov; branja pretežno `[~]` (QA z izrezi). V viru dvakrat »Pedvirz« [~] (Markus in Georg, maj 1848, oba h. 49) — dobesedno, brez sklepa; preveriti v QA.
