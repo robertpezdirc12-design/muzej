@@ -2479,3 +2479,11 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 - b129: botra Marie (8. 12. 1846) Michael Pedirz in **Maria Starašinič**.
 - b138: botra Mathiasa (14. 10. 1847) **Mathias Pedirz** in Maria Pedirz (v viru skupni priimek).
 - Ostali kandidati b129–b142 (Johann/Katharina, Kaspar, Katharina, Markus, obe Marii, Joseph/Maria, Michael, Anton, Johann ter vpisi b134–b142) v kurentu 1846–1847 brez enoličnega branja — ostanejo `[~]`. S tem je pregled botrov knjige 01730 zaključen.
+
+## Nadaljevanje 428: Pregled botrov 01729 b003–b010 (P871)
+
+- b003: Ana — Joanes Pederz, Anna Pederz; Georgius — Georgius Paderz, Dorothea Paderz.
+- b004: Michael — Joannes Gelich, Anna Jakovchich. b005: Dorothea — Michael Poseg, Anna Jastovshich.
+- b007: Joannes — Georgius Šimec, Maria Poseg. b008: Joannes — Catharina Shimez; Marcus — Michael Jakovchich.
+- b009: Anna — Dorothea Simec. b010: Anna — Nicolaus Jakovchich, Maria Jurich; Marcus — Georgius Post, Anna Simez.
+- Brez enoličnega branja: b004 Johanna (prečrtan plemiški boter), b009 Martinus, b010 Joannes Evangelista (Marina).
