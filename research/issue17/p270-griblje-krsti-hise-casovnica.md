@@ -293,7 +293,7 @@ Skupaj 1586 vpisov; 81 različnih hišnih številk (1–88, ne vse so zasedene);
 | 21. 3. 1857 | Margareth | Johann Jakoščič | Maria Križan | 01731 / b065 |
 | 28. 6. 1860 | Anna | Johann Jakoščič | Maria Krizan | 01731 / b091 |
 | 2. 9. 1867 | Janez | Janez Jakoščič | Maria Jakoščič | 01731 / b150 |
-| 17. 4. 1872 | Georg | Johan Jakoščič [~] | Maria Jakoščič | 04104 / b017 |
+| 17. 4. 1872 | Georg | Johan Jakoščič | Maria Jakoščič | 04104 / b017 |
 | 20./21. 9. 1874 | Michael | Johann Jakoščič | Maria Jakoščič | 04104 / b044 |
 | 23./24. 10. 1877 | Nicolaus | Johann Jakoščič | Maria, roj. Jakoščič | 04104 / b089 |
 | 9. 2. 1880 | Maria | Johann Jakoščič | Maria, roj. Jakoščič [~] | 04104 / b121 |
@@ -330,7 +330,7 @@ Skupaj 1586 vpisov; 81 različnih hišnih številk (1–88, ne vse so zasedene);
 | 14. 3. 1860 | Maria | Markus Kure | Anna Skala | 01731 / b089 |
 | 16. 11. 1864 | Markus | Markus Kure | Anna Skala | 01731 / b125 |
 | 24. 9. 1867 | Ana | Marko Kure | Ana Skala | 01731 / b151 |
-| 22. 12. 1871 | Barbara | Marius Kure [~] | Anna Skala | 04104 / b013 |
+| 22. 12. 1871 | Barbara | Marius Kure | Anna Skala | 04104 / b013 |
 | 12./13. 9. 1880 | Nicolaus | Nicolaus Kure | Catharina Hušič | 04104 / b131 |
 
 ## Griblje 11 — 28 krstov
@@ -1169,7 +1169,7 @@ Skupaj 1586 vpisov; 81 različnih hišnih številk (1–88, ne vse so zasedene);
 | 24. 2. 1856 | Anna | Markus [~] | Anna [~] | 01731 / b057 |
 | 22. 7. 1859 | Barbara | Mathias Malešič | Barbara Brinc | 01731 / b084 |
 | 30. 12. 1869 | Maria | Jure Šimić | Anna Križan | 01731 / b175 |
-| 2. 5. 1872 | Anna († 16. 3. 1935) | Georg Šimić [~] | Anna Križan | 04104 / b017 |
+| 2. 5. 1872 | Anna († 16. 3. 1935) | Georg Šimić | Anna Križan | 04104 / b017 |
 | 22./23. 7. 1875 | Margaretha | Georg Šimec | Anna Križan | 04104 / b054 |
 | 23. 10. 1878 | Johann | Georg Šimec | Anna, roj. Križan | 04104 / b102 |
 | 10. 6. 1881 | Georg | Georg Šimec | Anna Križan | 04104 / b140 |

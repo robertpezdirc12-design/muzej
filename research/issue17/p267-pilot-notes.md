@@ -1837,3 +1837,8 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 - Za knjigo 04104 izdelani povečani izrezi /tmp/crops41/ (400 datotek, L/R 1,5×). Preverjene slike 1871 (del 1 in začetek dela 2); popravki v p268 in izpeljanih datotekah. Sliki b003–b004 brez gribljskih vpisov (b004 z vloženim krstnim listom), b009 brez gribljskega vpisa.
 - Popravki: b006 oče/boter Josepha (h. 5) potrjen Johann Štrucelj in Mathias Žugelj; b007 mati Maria-e (h. 46) Katharina Milik (ne Oblak); b008 botra Petra (h. 12) Peter Jakoščič in Katarina Jakoščič (ne Jakoščević).
 - Odprto: priimek botra Josepha (h. 5) na b006 ostaja negotov in se ohranja z oznako [~].
+
+## Nadaljevanje 318: Preverba negotovih branj 04104, slike b011–b018 (P684–P685)
+
+- Preverjene slike 1871–1872 (dela 2–4); popravki v p268 in izpeljanih datotekah.
+- Popravki: b013 oče Barbara-e (h. 10) potrjen Marius Kure; b016 botra Maria-e (h. 3) potrjena Jure Šimić in Maria Štrucelj; b017 očeta Georg-a (h. 9) in Ana-e (h. 38) potrjena Johan Jakoščič in Georg Šimić.
