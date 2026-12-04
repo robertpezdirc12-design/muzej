@@ -6,12 +6,12 @@ Pregled je izpeljan iz registra `p269-griblje-krsti-register.csv` (prepis p268, 
 
 | Knjiga | Vpisov | Vpisov z vsaj enim [~] | [~] pri očetu | [~] pri materi | [~] pri botrih | [~] pri otroku/datumu |
 |---|---:|---:|---:|---:|---:|---:|
-| 01729 | 516 | 111 | 24 | 33 | 85 | 8 |
+| 01729 | 516 | 108 | 20 | 26 | 85 | 8 |
 | 01730 | 352 | 81 | 30 | 42 | 72 | 4 |
 | 01731 | 425 | 206 | 83 | 98 | 168 | 2 |
 | 04104 | 293 | 6 | 2 | 0 | 4 | 0 |
 
-Kontrolni seznam (očetov ali materin priimek negotov/manjka): **268 vpisov**. Pri preverbi ima prednost očetov priimek, ker nosi družinsko pripadnost otroka v poznejših virih.
+Kontrolni seznam (očetov ali materin priimek negotov/manjka): **258 vpisov**. Pri preverbi ima prednost očetov priimek, ker nosi družinsko pripadnost otroka v poznejših virih.
 
 ## Kontrolni seznam
 
@@ -32,23 +32,13 @@ Kontrolni seznam (očetov ali materin priimek negotov/manjka): **268 vpisov**. P
 | 01729 / b020 | 24. 2. 1799 | Anna | 6 | Joannes Vith [~] | Maria, roj. ... [~] | očetov priimek, materin priimek |
 | 01729 / b023 | 22. 5. 1799 | Catharina | 38 | Ivan Bonda Pederz [~] | Marinna ... [~] | očetov priimek, materin priimek |
 | 01729 / b024 | 20. 8. 1799 | Anna | 12 | Mico Postheg | Catharina ... [~] | materin priimek |
-| 01729 / b031 | 28. 9. 1800 | Michael | 28 | Mathias Dehlich | Catharina Malleshich [~] | materin priimek |
-| 01729 / b035 | 31. 5. 1801 | Joannes | 10 | Joanis Kraal [~] | Chatharina Klepez | očetov priimek |
 | 01729 / b035 | 20. 7. 1801 | Peter | 12 | Johan Milek | Barbara ... [~] | materin priimek |
-| 01729 / b036 | 15. 8. 1801 | Mathias | 9 | Mathias Filjak [~] | Ana Jakovchich | očetov priimek |
-| 01729 / b043 | 28. 9. 1802 | Anna | 13 | Joannes Milleg [~] | Ana Malefitsch | očetov priimek |
 | 01729 / b043 | 16. 10. 1802 | Joannes | 24 | Georgius Klobučar | Catharina | materin priimek |
 | 01729 / b044 | 9. 11. 1802 | Mathias | 10 | Petrus Kralj | Helena | materin priimek |
 | 01729 / b044 | 18. 11. 1802 | Joannes | 24 | Joanes Urih | Maria ... [~] | materin priimek |
-| 01729 / b059 | 25. 11. 1804 | Marcus | 35 | Marcus Pefsdiertz | Anna Tvitkovitsch [~] | materin priimek |
 | 01729 / b065 | 14. 11. 1805 | Nicolaus | 17 | Michael Poseg | Margaritha G... [~] | materin priimek |
 | 01729 / b065 | 4. 12. 1805 | Marcus | 1 | Joannes Vov... [~] | Margaritha Klepec | očetov priimek |
-| 01729 / b066 | 25. 11. 1805 | Anna | 42 | Joannes Brula | Margaritha Pekeroch [~] | materin priimek |
-| 01729 / b068 | 23. 12. 1805 | Joannes | 35 | Martin Hespar [~] | Barbara Peris [~] | očetov priimek, materin priimek |
-| 01729 / b068 | 23. 12. 1805 | Georgius | 46 | Georgius Klobučar | Catharina Jalecka [~] | materin priimek |
 | 01729 / b068 | 26. 1. 1806 | Anna | 5 | Mathaeus Jakovčič | Dorothea Bukoverz [~] | materin priimek |
-| 01729 / b071 | 12. 9. 1806 | Marcus | 42 | Marcus Pezdirc | Dorothea Zhaunich [~] | materin priimek |
-| 01729 / b072 | 19. 11. 1806 | Anna | 31 | Mathias Stepanich | Maria Kond... [~] | materin priimek |
 | 01729 / b074 | 29. 4. 1807 | Joannes | 35 | Jakobus Stipanich | Anna | materin priimek |
 | 01729 / b077 | 17. 10. 1807 | Dorothea | 33 | ... Križan [~] | Catharina Mihelič | očetov priimek |
 | 01729 / b077 | 29. 10. 1807 | Mathaeus | 37 | ... Pederz | Maria Perley [~] | očetov priimek, materin priimek |

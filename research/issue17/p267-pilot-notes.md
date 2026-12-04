@@ -1981,3 +1981,8 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 
 - Nova zanesljiva branja s povečav stolpcev staršev: b013 mati Petra (h. 23) Catharina, roj. Musz; b014 oče Petra (h. 30) potrjen Michael Jasovchich; b017 mati Catharina-e (h. 28) Catharina Maleshich (ne Maletich); b019 mati Georgiusa Barbara Posheg (ne Bosheg), mati Nicolausa (h. 16) Catharina Strube.
 - Pri b015 (oče Anna-e h. 5), b020 (obe materi), b023 (starša Catharina-e h. 38) in b024 (mati Anna-e h. 12) branja ostajajo negotova.
+
+## Nadaljevanje 347: Ponovna preverba 01729 b031–b072 (1800–1806) (P741–P742)
+
+- Nova zanesljiva branja: b031 mati Michaela (h. 28) Catharina Malleshich; b035 oče Joannes-a (h. 10) potrjen Joanis Kraal; b036 oče Mathias-a (h. 9) Mathias Fyljak (ne Filjak); b043 oče Anna-e (h. 13) Joannes Milleg; b059 mati Marcusa (h. 35) Anna Tvitkovitsch; b066 mati Anna-e (h. 42) Margaritha Peheroch; b068 starša Joannes-a (h. 35) Marin Nessar × Barbara Peris in mati Georgiusa (h. 46) Catharina Jalecka; b071 mati Marcusa (h. 42) Dorothea Zhaunich; b072 mati Anna-e (h. 31) Maria Kondizh.
+- Samo ime v viru (priimek v viru manjka): b043 mati Joannes-a (h. 24) Catharina, b044 mati Mathias-a (h. 10) Helena. Negotova ostajajo: b035 mati Petra (h. 12), b044 mati Joannes-a (h. 24), b065 obe mesti, b068 mati Anna-e (h. 5).
