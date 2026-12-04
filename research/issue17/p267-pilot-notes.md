@@ -3105,3 +3105,9 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 - V `p271` dodan del 16 knjige 04106: slike b047–b049 (januar – maj 1865), 10 gribljskih vpisov; skupaj zdaj 1051 vpisov.
 - Nešteta Pezdirc: Krasinec (apr. 1865) in Podzemelj (jul. 1865) — le opombi.
 - Naslednji korak: 04106 b050 naprej.
+
+### §532 (P978): Mrliški prepis 04106 b050–b052
+
+- V `p271` dodan del 17 knjige 04106: slike b050–b052 (september 1865 – marec 1866), 4 gribljski vpisi; skupaj zdaj 1055 vpisov.
+- »Pezdirc«: Maria (h. 14, dec. 1865); neštet Josef Pezdirc (Podzemelj).
+- Naslednji korak: 04106 b053 naprej.

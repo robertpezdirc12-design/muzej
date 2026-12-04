@@ -1730,3 +1730,14 @@ Nov tiskan obrazec »Sterb-Buch«: datum smrti/pokopa, kraj, hišna št., ime in
 | b049 | 25. 5. 1865 | Mathias [priimek ~] | 67 | m | 26 | Abzehrung |
 
 **Opažanja dela 16 (04106):** 10 gribljskih vpisov. Nešteta sorodna vpisa zunaj Griblje (le tu, brez sklepa): Katarina Pezdirc (28. 4. 1865, kraj Krasinec, h. 28, 7 let) in Mathias Pezdirc (31. 7. 1865, kraj Podzemelj, h. 10, 44 let).
+
+## Knjiga 04106, del 17: slike b050–b052 (september 1865 – marec 1866)
+
+| Slika | Datum smrti | Pokojni/-a | Hiša | Spol | Starost | Vzrok / opomba |
+|---|---|---|---|---|---|---|
+| b050 | 18. 9. 1865 | Michael [priimek ~] | 72 | m | 6 dni | Schwäche |
+| b050 | 25. 11. 1865 | Anna [priimek ~] | 19 | ž | 2 | Wassersucht |
+| b051 | 28. 12. 1865 | Maria Pezdirc | 14 | ž | 66 | Altersschwäche; v viru priimek zapisan »Pezdirc« |
+| b052 | 10. 3. 1866 | Anna [priimek ~] | 19 | ž | 64 | Altersschwäche |
+
+**Opažanja dela 17 (04106):** 4 gribljski vpisi. Neštet sorodni vpis: Josef Pezdirc (22. 12. 1865, kraj Podzemelj, h. 10, 36 let) — le tu, brez sklepa.
