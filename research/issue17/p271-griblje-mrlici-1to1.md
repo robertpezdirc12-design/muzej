@@ -310,3 +310,22 @@ Od slike b128 je v uporabi nov tiskan nemški obrazec, raztegnjen čez dve stran
 | b135 | 9. 10. 1814 | Nicolaus Shunitsch [~] | 1 | m | 50 | febres; Michael Mallitsch, coop. |
 
 **Opažanja dela 13 (01734):** 3 gribljski vpisi; na sliki b136 (december 1814 – januar 1815) gribljskih vpisov ni. Pri Anni Krischan je kot vzrok smrti vpisano »in partu« (ob porodu).
+
+## Knjiga 01734, del 14: slike b137–b139 (september 1817 – september 1818)
+
+V tem delu knjige so vzroki smrti deloma vpisani nemško (v kurzivi); prepisani so dobesedno.
+
+| Slika | Datum | Pokojni/-a | Hiša | Spol | Starost | Vzrok / opomba |
+|---|---|---|---|---|---|---|
+| b137 | 29. 9. 1817 | Anna Hlebaz | 2 | ž | 60 | Senectus |
+| b137 | 30. 10. 1817 | Catharina Krishan | 57 | ž | 57 | Senectus |
+| b137 | 7. 11. 1817 | Joannes Schimez | 18 | m | 57 | Asma |
+| b137 | 24. 12. 1817 | Georg Fillak | 34 | m | 79 | Senectus |
+| b138 | 8. 1. 1818 | Maria Mullig | 22 | ž | 52 | Febris Catharhalis; Carl Kuhn, coop. |
+| b138 | 29. 1. 1818 | Joan Burghart | 55 | m | 67 | Senectus |
+| b138 | 4. 4. 1818 | Catharina Shimez | 49 | ž | 60 | Debilitas |
+| b139 | 12. 4. 1818 | Dorothea Philak | 60 | ž | 60 | vzrok nemško, nečitljivo [~] |
+| b139 | 27. 6. 1818 | Georgius Pesdirz | 11 | m | 1½ | »Frais« (nem.); v viru »Georgius Pesdirz« |
+| b139 | 5. 9. 1818 | Georgius Klobutshar | 48 | m | 6 | vzrok nemško [~] |
+
+**Opažanja dela 14 (01734):** 10 gribljskih vpisov. Zadnji vpis na b137 (Joan Burgharth, Griblje 55, 23. 1. 1818) je v viru prečrtan; namesto njega je na b138 vpisan Joan Burghart (29. 1. 1818, h. 55, 67, Senectus) — prečrtani vpis ni štet, podobnost je le zabeležena, brez sklepa o istovetnosti.

@@ -2634,3 +2634,11 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 
 - V `p271` dodan del 13: slike b134–b136 (avgust 1814 – januar 1815), 3 gribljski vpisi; skupaj zdaj 208 vpisov. Na b136 gribljskih vpisov ni.
 - Naslednji korak: b137 naprej.
+
+### §452 (P898): Mrliški prepis 01734 b137–b139
+
+- V `p271` dodan del 14: slike b137–b139 (september 1817 – september 1818), 10 gribljskih vpisov; skupaj zdaj 218 vpisov.
+- Prečrtan vpis Joan Burgharth (b137, 23. 1. 1818) ni štet; na b138 je Joan Burghart (29. 1. 1818, h. 55, 67).
+- Georgius Pesdirz (27. 6. 1818, h. 11, 1½, »Frais«).
+- Odprto: kronologija b134–b136 proti b137 (vmesno obdobje preveriti v zaključnem QA knjige 01734).
+- Naslednji korak: b140 naprej.
