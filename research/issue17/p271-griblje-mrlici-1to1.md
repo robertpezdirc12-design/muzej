@@ -2038,3 +2038,15 @@ Nov tiskan obrazec »Sterb-Buch«: datum smrti/pokopa, kraj, hišna št., ime in
 | b121 | 30. 4. 1874 | Michael [priimek ~] | 25 | m | 62 | Asthma |
 
 **Opažanja dela 40 (04106):** 8 gribljskih vpisov. Neštet sorodni vpis: Maria Pezdirc (5. 1. 1874, Kaplišče, h. 4, 66 let) — le tu, brez sklepa.
+
+## Knjiga 04106, del 41: slike b122–b124 (maj–avgust 1874)
+
+| Slika | Datum smrti | Pokojni/-a | Hiša | Spol | Starost | Vzrok / opomba |
+|---|---|---|---|---|---|---|
+| b122 | 25. 5. 1874 | Mitto [priimek ~] | 64 | m | 8½ | Fieber |
+| b122 | 26. 5. 1874 | N. [priimek ~] (mrtvorojeni otrok) | 72 | m | — | v viru »todtgeborenes Kind« |
+| b122 | 27. 5. 1874 | Johann Pezdirc | 50 | m | 17 | Blattern; priimek iz očetovega imena v viru (Marcus Pezdirc) — dobesedno, brez sklepa |
+| b123 | 3. 6. 1874 | Mathias [priimek ~] | 34 | m | 1 | Blattern |
+| b123 | 25. 6. 1874 | Joannes Brine | 69 | m | 56 | Lungenentzündung |
+
+**Opažanja dela 41 (04106):** 5 gribljskih vpisov. Slika b124 je ista stran kot b123, le z vloženim pismom iz leta 1941 — brez novih vpisov, brez podvojitve. V maju–juniju 1874 se v okolici večkrat pojavi vzrok »Blattern« (koze) — le kot opažanje zapisa, brez sklepa.

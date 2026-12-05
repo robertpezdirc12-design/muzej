@@ -3249,3 +3249,9 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 - V `p271` dodan del 40 knjige 04106: slike b119–b121 (december 1873 – april 1874), 8 gribljskih vpisov; skupaj zdaj 1191 vpisov.
 - Nešteta Maria Pezdirc (Kaplišče, jan. 1874).
 - Naslednji korak: 04106 b122 naprej.
+
+### §556 (P1002): Mrliški prepis 04106 b122–b124
+
+- V `p271` dodan del 41 knjige 04106: slike b122–b124 (maj–avgust 1874), 5 gribljskih vpisov; skupaj zdaj 1196 vpisov. Slika b124 = ista stran kot b123 z vloženim pismom (1941), brez podvojitve.
+- Oblika »Pezdirc«: Johann (maj 1874, h. 50, iz očetovega imena v viru).
+- Naslednji korak: 04106 b125 naprej.
