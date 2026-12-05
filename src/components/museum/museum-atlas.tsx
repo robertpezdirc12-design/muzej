@@ -4954,7 +4954,7 @@ function FullTranscripts1797() {
           onClick={() => {
             const esc = (v: string) => `"${v.replace(/"/g, '""')}"`;
             const rows = [
-              ["serija", "leto", "datum", "knjiga", "slika", "hise", "zapis", "podrobnosti"].join(","),
+              ["serija", "leto", "datum", "knjiga", "slika", "hise", "negotovo", "zapis", "podrobnosti"].join(","),
               ...records.map((r) =>
                 [
                   r.s === "b" ? "krst" : r.s === "m" ? "poroka" : "smrt",
@@ -4963,6 +4963,7 @@ function FullTranscripts1797() {
                   r.book,
                   r.img,
                   r.hs.join("+"),
+                  r.u ? "da" : "ne",
                   r.title,
                   r.detail,
                 ]
