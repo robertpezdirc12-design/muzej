@@ -3237,3 +3237,9 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 - V `p271` dodan del 38 knjige 04106: slike b113–b115 (september–oktober 1873), 5 gribljskih vpisov; skupaj zdaj 1177 vpisov. Sliki b114/b115 brez gribljskih vpisov.
 - Nešteta Dorothea Pezdirc (Krasinec, okt. 1873, Cholera).
 - Naslednji korak: 04106 b116 naprej.
+
+### §554 (P1000): Mrliški prepis 04106 b116–b118
+
+- V `p271` dodan del 39 knjige 04106: slike b116–b118 (oktober–november 1873), 6 gribljskih vpisov; skupaj zdaj 1183 vpisov. Slika b117 brez gribljskih vpisov.
+- Nešteta Theresia Pezdirc (Gradac, nov. 1873).
+- Naslednji korak: 04106 b119 naprej.

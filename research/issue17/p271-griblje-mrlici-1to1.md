@@ -2010,3 +2010,16 @@ Nov tiskan obrazec »Sterb-Buch«: datum smrti/pokopa, kraj, hišna št., ime in
 | b113 | 30. 9. 1873 | Marcus [priimek ~] | 10 | m | 94 | Auszehrung |
 
 **Opažanja dela 38 (04106):** 5 gribljskih vpisov; sliki b114 in b115 brez gribljskih vpisov. Neštet sorodni vpis: Dorothea Pezdirc (12. 10. 1873, Krasinec, h. 2, 57 let, Cholera) — le tu, brez sklepa.
+
+## Knjiga 04106, del 39: slike b116–b118 (oktober–november 1873)
+
+| Slika | Datum smrti | Pokojni/-a | Hiša | Spol | Starost | Vzrok / opomba |
+|---|---|---|---|---|---|---|
+| b116 | 19. 10. 1873 | Mathias [priimek ~] | 69 | m | 29 | Cholera |
+| b116 | 21. 10. 1873 | Nicolaus [priimek ~] | 43 | m | 62 | Cholera |
+| b116 | 24. 10. 1873 | Katharina [priimek ~] | 7 | ž | 1 | Cholera |
+| b116 | 24. 10. 1873 | Dorothea Brine | 74 | ž | 60 | Cholera |
+| b116 | 2. 11. 1873 | Mathias [priimek ~] | 11 | m | 63 | Cholera; stolpca kraja in imena v viru zamenjana |
+| b118 | 15. 11. 1873 | Mathias [priimek ~] | 74 | m | 3 mes. | Husten [~] |
+
+**Opažanja dela 39 (04106):** 6 gribljskih vpisov; slika b117 brez gribljskih vpisov. Neštet sorodni vpis: Theresia Pezdirc (11. 11. 1873, Gradac, h. 52, 59 let) — le tu, brez sklepa.
