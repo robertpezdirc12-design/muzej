@@ -3680,3 +3680,8 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 
 - Brskalnik ima izbiro smeri: »starejši najprej« (privzeto, kot doslej) ali »novejši najprej«. Izbrana smer velja za prikaz in za CSV-izvoz; filtri in štetja se ne spremenijo.
 - QA 263/263 zeleno; tsc 0 napak, eslint 0 problemov.
+
+### §634 (P1080): Najstarejši pokojni klikljivi v zanimivostih
+
+- Vrstice »Najvišje zapisane starosti ob smrti« (Maria Krisan 100 let idr.) so gumbi: nastavijo serijo mrličev, iskanje po imenu, filter leta in hiše ter se pomaknejo na brskalnik. Kombinacija ime+leto+hiša je potrebna, ker samo ime pri dveh zapisih ni enolično (menovca istega imena).
+- QA qa-p1051 razširjen: za vsakega od 5 najstarejših mora kombinacija (serija, leto, hiša, ime) dati natanko 1 zapis — 263/263 zeleno; tsc 0, eslint 0 problemov.

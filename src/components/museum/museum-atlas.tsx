@@ -4845,11 +4845,27 @@ function FullTranscripts1797() {
           <div className="text-xs font-medium text-muted-foreground">{t("Najvišje zapisane starosti ob smrti", "Highest recorded ages at death")}</div>
           <ul className="mt-2 space-y-1 text-sm">
             {FULL_HIGHLIGHTS.oldest.map((o) => (
-              <li key={`${o.name}-${o.year}`} className="flex items-baseline justify-between gap-2">
-                <span className="[overflow-wrap:anywhere]">{o.name}</span>
-                <span className="shrink-0 tabular-nums text-muted-foreground">
-                  {o.age} {t("let", "yrs")} · {o.year} · h. {o.house}
-                </span>
+              <li key={`${o.name}-${o.year}`}>
+                <button
+                  onClick={() => {
+                    setSeries("d");
+                    setRq(o.name);
+                    setYearFilter(o.year);
+                    setHouseFilter(o.house);
+                    setBookFilter("all");
+                    setUncertainOnly(false);
+                    setNoHouseOnly(false);
+                    setRecLimit(100);
+                    document.getElementById("full-records-browser")?.scrollIntoView({ behavior: "smooth", block: "start" });
+                  }}
+                  className="flex w-full items-baseline justify-between gap-2 rounded px-1 text-left hover:bg-accent"
+                  title={t("Prikaži ta zapis v brskalniku", "Show this record in the browser")}
+                >
+                  <span className="[overflow-wrap:anywhere]">{o.name}</span>
+                  <span className="shrink-0 tabular-nums text-muted-foreground">
+                    {o.age} {t("let", "yrs")} · {o.year} · h. {o.house}
+                  </span>
+                </button>
               </li>
             ))}
           </ul>

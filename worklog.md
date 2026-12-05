@@ -8858,3 +8858,8 @@ Branje s22 (534595 B, 2123×1500, md5 **e66f3d8aa2ede04a793bc99f745641a1**) — 
 
 - **UI:** izbira smeri sortiranja (starejši/novejši najprej) za prikaz in CSV-izvoz brskalnika.
 - **QA:** **263/263 zeleno**; tsc 0, eslint 0 problemov.
+
+## P1080 — NAJSTAREJŠI POKOJNI KLIKLJIVI — 2026-12-05
+
+- **UI:** vrstice najstarejših pokojnih v zanimivostih odprejo točen zapis v brskalniku (ime+leto+hiša).
+- **QA:** kontrola `qa-p1051` razširjena (vsak od 5 = natanko 1 zadetek) — **263/263 zeleno**; tsc 0, eslint 0 problemov.
