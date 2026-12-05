@@ -3271,3 +3271,9 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 
 - V `p271` dodan del 44 knjige 04106: slike b131–b133 (junij–december 1875), 3 gribljski vpisi; skupaj zdaj 1216 vpisov.
 - Naslednji korak: 04106 b134 naprej.
+
+### §560 (P1006): Mrliški prepis 04106 b134–b136
+
+- V `p271` dodan del 45 knjige 04106: slike b134–b136 (december 1875 – maj 1876), 7 gribljskih vpisov; skupaj zdaj 1223 vpisov.
+- Oblika »Pezdirc«: Maria (mar. 1876, h. 53); tudi kot dekliški priimek (dec. 1875).
+- Naslednji korak: 04106 b137 naprej.

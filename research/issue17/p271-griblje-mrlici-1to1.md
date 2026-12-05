@@ -2091,3 +2091,17 @@ Nov tiskan obrazec »Sterb-Buch«: datum smrti/pokopa, kraj, hišna št., ime in
 | b133 | 26. 10. 1875 | Georg [priimek ~] | 69 | m | 27 | Fraisen |
 
 **Opažanja dela 44 (04106):** 3 gribljski vpisi.
+
+## Knjiga 04106, del 45: slike b134–b136 (december 1875 – maj 1876)
+
+| Slika | Datum smrti | Pokojni/-a | Hiša | Spol | Starost | Vzrok / opomba |
+|---|---|---|---|---|---|---|
+| b134 | 24. 12. 1875 | Catharina Zunic (geb. Pezdirc) | 11 | ž | 65 | Asthma; oblika »Pezdirc« kot dekliški priimek v viru |
+| b135 | 15. 2. 1876 | Michael Lukanič | 7 | m | 65 | Schwäche |
+| b135 | 18. 2. 1876 | Maria [priimek ~] | 41 | ž | 56 | Asthma |
+| b136 | 29. 3. 1876 | Maria Pezdirc | 53 | ž | 62 | Lungenlähmung |
+| b136 | 12. 4. 1876 | Anna Klobučar | 46 | ž | 2 | Masern |
+| b136 | 14. 4. 1876 | Johann Brine | 22 | m | 5 | [~] |
+| b136 | 14. 5. 1876 | Margaretha Filak | 34 | ž | 9 | Durchfall |
+
+**Opažanja dela 45 (04106):** 7 gribljskih vpisov. Oblika »Pezdirc«: Maria (29. 3. 1876, h. 53, 62 let) ter kot dekliški priimek pri Catharini Zunic (24. 12. 1875, h. 11) — dobesedno, brez sklepa.
