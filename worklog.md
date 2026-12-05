@@ -8796,3 +8796,9 @@ Branje s22 (534595 B, 2123×1500, md5 **e66f3d8aa2ede04a793bc99f745641a1**) — 
 
 - **UI:** štetje matrik v tabeli hiš je klikljivo — odpre zavihek Matrike z brskalnikom, filtriranim na to hišno številko.
 - **QA:** **263/263 zeleno**; tsc + eslint 0 napak.
+
+## P1068 — FILTER PO KNJIGI V BRSKALNIKU VPISOV — 2026-12-05
+
+- **UI:** brskalnik vpisov zdaj filtrira tudi po knjigi (7 signatur + poročni register brez signature); kombinirano z ostalimi filtri in CSV-izvozom.
+- **QA:** kontrola `qa-p1051` razširjena (število vpisov po knjigah = agregati; 242 brez knjige) — **263/263 zeleno**; tsc 0, eslint 0 napak.
+- **Gradivo:** v `p272` (povzetek) dodan zaključni oddelek o spletni objavi P1051–P1068.
