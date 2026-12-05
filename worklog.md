@@ -8890,3 +8890,8 @@ Branje s22 (534595 B, 2123×1500, md5 **e66f3d8aa2ede04a793bc99f745641a1**) — 
 - **Generator:** zapisi dobijo polje `mo` (mesec ali neznan), enako kot sezonskost P1055; verifikator p1065 razširjen na **21 kontrol**.
 - **UI:** spustni seznam mesecev v brskalniku (jan–dec + neznan); vključen v »počisti vse filtre«.
 - **QA:** kontrola `qa-p1051` razširjena (`mo` = `FULL_MONTHLY`) — **263/263 zeleno**; tsc 0, eslint 0 problemov.
+
+## P1086 — SEZONSKOST KLIKljIVA — 2026-12-05
+
+- **UI:** stolpci sezonskosti (mesec × serija) odprejo ustrezne vpise v brskalniku (serija + filter meseca).
+- **QA:** **263/263 zeleno**; tsc 0, eslint 0 problemov.

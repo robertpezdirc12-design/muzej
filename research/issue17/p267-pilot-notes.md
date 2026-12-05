@@ -3713,3 +3713,8 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 - Generator vsakemu zapisu doda `mo` — številka meseca iz datuma, z isto logiko kot sezonskost (P1055): dvoumni ali manjkajoči meseci so `null` (neznan), brez ugibanja. Porazdelitve po serijah se natančno ujemajo s `FULL_MONTHLY` (npr. poroke februar 138, krsti november 176, mrliči avgust 155; neznan: 7/1/7).
 - UI: spustni seznam mesecev (januar–december + »mesec neznan«) v brskalniku; kombinira se z vsemi filtri in je vključen v »počisti vse filtre«.
 - QA qa-p1051 in verifikator p1065 (zdaj 21 kontrol) oba preverjata porazdelitev `mo` po serijah in mesecih iz primarnih podatkov — 263/263 in 21/21 zeleno; tsc 0, eslint 0 problemov; generator determinističen.
+
+### §640 (P1086): Sezonskost klikljiva
+
+- Stolpci v grafu sezonskosti (mesec × serija) so gumbi: klik nastavi serijo in filter meseca v brskalniku, počisti filter leta in desetletja ter se pomakne na brskalnik. Tako je tudi sezonski agregat (npr. 138 februarskih porok) preverljiv na konkretnih zapisih.
+- QA 263/263 zeleno (porazdelitev `mo` je preverjena že od P1085); tsc 0, eslint 0 problemov.

@@ -4584,15 +4584,27 @@ function FullTranscripts1797() {
             <div className="space-y-0.5">
               {(
                 [
-                  [FULL_MONTHLY.baptism.months[i], "bg-emerald-600/70"],
-                  [FULL_MONTHLY.marriage.months[i], "bg-amber-600/70"],
-                  [FULL_MONTHLY.death.months[i], "bg-rose-700/60"],
+                  ["b", FULL_MONTHLY.baptism.months[i], "bg-emerald-600/70"],
+                  ["m", FULL_MONTHLY.marriage.months[i], "bg-amber-600/70"],
+                  ["d", FULL_MONTHLY.death.months[i], "bg-rose-700/60"],
                 ] as const
-              ).map(([n, cls], k) => (
-                <div key={k} className="flex items-center gap-2">
+              ).map(([sk, n, cls]) => (
+                <button
+                  key={sk}
+                  onClick={() => {
+                    setSeries(sk);
+                    setMonthFilter(String(i + 1));
+                    setYearFilter(null);
+                    setDecadeFilter(null);
+                    setRecLimit(100);
+                    document.getElementById("full-records-browser")?.scrollIntoView({ behavior: "smooth", block: "start" });
+                  }}
+                  className="flex w-full items-center gap-2 rounded px-0.5 text-left hover:bg-accent"
+                  title={t("Prikaži vpise tega meseca v brskalniku", "Show this month's records in the browser")}
+                >
                   <div className={`h-2 rounded ${cls}`} style={{ width: `${Math.max(1, (n / 176) * 100)}%` }} />
                   <span className="tabular-nums text-muted-foreground">{n}</span>
-                </div>
+                </button>
               ))}
             </div>
           </div>
