@@ -3255,3 +3255,8 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 - V `p271` dodan del 41 knjige 04106: slike b122–b124 (maj–avgust 1874), 5 gribljskih vpisov; skupaj zdaj 1196 vpisov. Slika b124 = ista stran kot b123 z vloženim pismom (1941), brez podvojitve.
 - Oblika »Pezdirc«: Johann (maj 1874, h. 50, iz očetovega imena v viru).
 - Naslednji korak: 04106 b125 naprej.
+
+### §557 (P1003): Mrliški prepis 04106 b125–b127
+
+- V `p271` dodan del 42 knjige 04106: slike b125–b127 (avgust–november 1874), 11 gribljskih vpisov; skupaj zdaj 1207 vpisov.
+- Naslednji korak: 04106 b128 naprej.

@@ -2050,3 +2050,21 @@ Nov tiskan obrazec »Sterb-Buch«: datum smrti/pokopa, kraj, hišna št., ime in
 | b123 | 25. 6. 1874 | Joannes Brine | 69 | m | 56 | Lungenentzündung |
 
 **Opažanja dela 41 (04106):** 5 gribljskih vpisov. Slika b124 je ista stran kot b123, le z vloženim pismom iz leta 1941 — brez novih vpisov, brez podvojitve. V maju–juniju 1874 se v okolici večkrat pojavi vzrok »Blattern« (koze) — le kot opažanje zapisa, brez sklepa.
+
+## Knjiga 04106, del 42: slike b125–b127 (avgust–november 1874)
+
+| Slika | Datum smrti | Pokojni/-a | Hiša | Spol | Starost | Vzrok / opomba |
+|---|---|---|---|---|---|---|
+| b125 | 12. 8. 1874 | Johann [priimek ~] | 71 | m | 19 | Nervenfieber [~] |
+| b125 | 16. 8. 1874 | Maria Klobučar | 48 | ž | 2 | Fraisen |
+| b125 | 24. 8. 1874 | Johann [priimek ~] | 6 | m | 25 | Typhus |
+| b125 | 25. 8. 1874 | Katharina Križan | 33 | ž | 60 | Wassersucht |
+| b125 | 28. 8. 1874 | Maria [priimek ~] | 72 | ž | 82 | Altersschwäche |
+| b126 | 12. 9. 1874 | Katharina [priimek ~] | 34 | ž | 73 | Altersschwäche |
+| b126 | 16. 9. 1874 | Johann [priimek ~] | 64 | m | 1 | Ruhr |
+| b126 | 10. 10. 1874 | Maria Kambič | 73 | ž | 52 | Blut- [~] |
+| b126 | 10. 11. 1874 | Michael [priimek ~] | 57 | m | 1 | Fraisen |
+| b127 | 24. 11. 1874 | Catharina [priimek ~] | 19 | ž | 46 | Asthma |
+| b127 | 28. 11. 1874 | Mathias Millek | 29 | m | 71 | Altersschwäche |
+
+**Opažanja dela 42 (04106):** 11 gribljskih vpisov.
