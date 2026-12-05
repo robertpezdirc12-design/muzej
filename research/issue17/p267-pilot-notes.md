@@ -3735,3 +3735,8 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 
 - CSV-izvoz brskalnika ima zdaj tudi stolpce `mesec`, `starostna_skupina`, `spol` in `dvojni_krst` (iz polj `mo`/`ag`/`sx`/`tw`), tako da so vsi filtri brskalnika uporabni tudi pri analizi izvoženega izbora. Vrstni red in vsebina prejšnjih stolpcev se ne spreminjata (novi so za stolpcem `negotovo`).
 - QA 263/263 zeleno; tsc 0, eslint 0 problemov.
+
+### §644 (P1090): Tabela spola po desetletjih klikljiva
+
+- V demografski tabeli »Spol po desetletjih« so oznake desetletij in vse številke spolov gumbi: klik odpre mrliče izbranega desetletja (in izbranega spola) v brskalniku prek filtrov desetletja in spola (P1084/P1088).
+- QA qa-p1051 razširjen: spol mrličev po desetletjih, izpeljan iz zapisov (`sx` + desetletje), se mora ujemati s `FULL_DEATH_DEMO.decades` za vsa desetletja — 263/263 zeleno; tsc 0, eslint 0 problemov.
