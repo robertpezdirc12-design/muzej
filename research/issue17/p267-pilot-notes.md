@@ -3572,3 +3572,9 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 
 - Letni stolpci v grafikonu so klikljivi: klik nastavi letni filter brskalnika (viden, počistljiv) in se pomakne nanj. Filtri (serija/leto/hiša/iskanje) se zdaj poljubno kombinirajo, izvoz CSV upošteva vse.
 - QA: zapisi posameznega leta se morajo ujemati z agregatom FULL_YEARS (1849: 105 zapisov = 37+15+53) — 263/263 zeleno; tsc + eslint 0 napak.
+
+### §615 (P1061): Paginacija brskalnika + vodič o spletni objavi
+
+- Brskalnik vpisov: gumb »Prikaži več« (naloži nadaljnjih 200; limit se ponastavi ob vsaki spremembi filtra).
+- `p267-griblje-README.md` dopolnjen z oddelkom »Spletni muzej (integracija P1051–P1061)« — opis objavljenih pogledov in generatorja/QA.
+- QA 263/263 zeleno; tsc + eslint 0 napak.

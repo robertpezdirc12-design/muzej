@@ -8750,3 +8750,10 @@ Branje s22 (534595 B, 2123×1500, md5 **e66f3d8aa2ede04a793bc99f745641a1**) — 
 
 - **UI:** letni grafikon je klikljiv — klik na leto filtrira brskalnik vpisov (kombinljivo s filtri serija/hiša/iskanje in izvozom CSV).
 - **QA:** kontrola `qa-p1051` razširjena (zapisi leta = agregat leta) — **263/263 zeleno**; tsc + eslint 0 napak.
+
+
+## P1061 — PAGINACIJA BRSKALNIKA + VODIČ O SPLETNI OBJAVI — 2026-12-05
+
+- **UI:** gumb »Prikaži več« v brskalniku vpisov (+200 zapisov; ponastavitev ob spremembi filtra).
+- **Dokumentacija:** raziskovalni vodič `p267-griblje-README.md` dopolnjen z opisom spletne objave matrik (P1051–P1061).
+- **QA:** **263/263 zeleno**; tsc + eslint 0 napak.

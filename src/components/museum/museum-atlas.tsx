@@ -4372,7 +4372,8 @@ function FullTranscripts1797() {
         (needle === "" || `${r.title} ${r.detail} ${r.date} ${r.book} h. ${r.house}`.toLowerCase().includes(needle)),
     );
   }, [series, rq, houseFilter, yearFilter]);
-  const shownRecords = records.slice(0, 100);
+  const [recLimit, setRecLimit] = useState(100);
+  const shownRecords = records.slice(0, recLimit);
   const maxDec = Math.max(...FULL_DECADES.map((d) => Math.max(d.baptism, d.marriage, d.death)));
   return (
     <div className="rounded-xl border bg-card/60 p-5">
@@ -4451,6 +4452,7 @@ function FullTranscripts1797() {
             key={r.y}
             onClick={() => {
               setYearFilter(r.y);
+              setRecLimit(100);
               document.getElementById("full-records-browser")?.scrollIntoView({ behavior: "smooth", block: "start" });
             }}
             className={`flex flex-1 items-end gap-px rounded-t hover:bg-accent ${yearFilter === r.y ? "bg-primary/15" : ""}`}
@@ -4590,6 +4592,7 @@ function FullTranscripts1797() {
                   <button
                     onClick={() => {
                       setHouseFilter(h.houseNo);
+                      setRecLimit(100);
                       document.getElementById("full-records-browser")?.scrollIntoView({ behavior: "smooth", block: "start" });
                     }}
                     className="rounded-full border border-primary/40 px-2.5 py-0.5 text-xs text-primary hover:bg-accent"
@@ -4638,6 +4641,7 @@ function FullTranscripts1797() {
                     onClick={() => {
                       setRq(s.surname);
                       setHouseFilter(null);
+                      setRecLimit(100);
                       document.getElementById("full-records-browser")?.scrollIntoView({ behavior: "smooth", block: "start" });
                     }}
                     className="flex w-full items-baseline justify-between gap-2 rounded px-1 text-left hover:bg-accent"
@@ -4691,7 +4695,7 @@ function FullTranscripts1797() {
         <h4 className="font-medium">{t("Brskalnik vpisov", "Record browser")}</h4>
         {houseFilter !== null && (
           <button
-            onClick={() => setHouseFilter(null)}
+            onClick={() => { setHouseFilter(null); setRecLimit(100); }}
             className="rounded-full border border-primary bg-primary px-3 py-1 text-xs font-medium text-primary-foreground"
             aria-label={t("Počisti filter hiše", "Clear house filter")}
           >
@@ -4700,7 +4704,7 @@ function FullTranscripts1797() {
         )}
         {yearFilter !== null && (
           <button
-            onClick={() => setYearFilter(null)}
+            onClick={() => { setYearFilter(null); setRecLimit(100); }}
             className="rounded-full border border-primary bg-primary px-3 py-1 text-xs font-medium text-primary-foreground"
             aria-label={t("Počisti filter leta", "Clear year filter")}
           >
@@ -4718,7 +4722,7 @@ function FullTranscripts1797() {
           ).map(([k, label]) => (
             <button
               key={k}
-              onClick={() => setSeries(k)}
+              onClick={() => { setSeries(k); setRecLimit(100); }}
               aria-pressed={series === k}
               className={`rounded-full border px-3 py-1 text-xs font-medium transition ${
                 series === k ? "border-primary bg-primary text-primary-foreground" : "border-border hover:border-primary/40 hover:bg-accent"
@@ -4729,7 +4733,7 @@ function FullTranscripts1797() {
           ))}
           <input
             value={rq}
-            onChange={(e) => setRq(e.target.value)}
+            onChange={(e) => { setRq(e.target.value); setRecLimit(100); }}
             placeholder={t("Išči po imenu, hiši, kraju branja …", "Search name, house, reading …")}
             className="w-56 rounded-md border bg-background px-3 py-1.5 text-sm"
             aria-label={t("Išči med vpisi", "Search records")}
@@ -4810,6 +4814,16 @@ function FullTranscripts1797() {
           {shownRecords.length === 0 && <li className="px-3 py-2 text-muted-foreground">{t("Ni zadetkov.", "No matches.")}</li>}
         </ul>
       </div>
+      {records.length > recLimit && (
+        <div className="mt-2 text-center">
+          <button
+            onClick={() => setRecLimit((n) => n + 200)}
+            className="rounded-full border border-primary/40 px-4 py-1.5 text-sm font-medium text-primary hover:bg-accent"
+          >
+            {t(`Prikaži več (${records.length - recLimit} še)`, `Show more (${records.length - recLimit} remaining)`)}
+          </button>
+        </div>
+      )}
     </div>
   );
 }
