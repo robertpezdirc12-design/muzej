@@ -2303,3 +2303,19 @@ Nov tiskan obrazec »Sterb-Buch«: datum smrti/pokopa, kraj, hišna št., ime in
 | b181 | 6. 4. 1882 | Miko Pezdirc [~] | 69 | m | 44 | Gehirnentzündung [~] |
 
 **Opažanja dela 60 (04106):** 9 gribljskih vpisov. Oblika »Pezdirc«: Anna (10. 1. 1882, h. 20, 5 mes.) in verjetno Miko (6. 4. 1882, h. 69, 44 let; branje `[~]`). Nešteti sorodni vpisi: Anna Pezdirc (19. 12. 1881, Gradac, h. 18, 1 leto), Barbara Pezdirc (22. 1. 1882, Krasinec, h. 3, 2 dni) in Maria Pezdirc (9. 2. 1882, Krasinec, h. 9 [~], 36 let) — le tu, brez sklepa.
+
+## Knjiga 04106, del 61: slike b182–b184 (april–september 1882)
+
+| Slika | Datum smrti | Pokojni/-a | Hiša | Spol | Starost | Vzrok / opomba |
+|---|---|---|---|---|---|---|
+| b182 | 13. 4. 1882 | Mathias [priimek ~] | 73 | m | 2 mes. | Schwäche |
+| b183 | 1. 6. 1882 [~] | Katharina Zeljko | 1 | ž | 2 mes. | Fraisen |
+| b183 | 3. 6. 1882 | Anna [priimek ~] | 8 | ž | 10 mes. | Fraisen |
+| b183 | 3. 7. 1882 | Michael Kusic [~] | 37 | m | 74 | Wassersucht |
+| b183 | 15. 7. 1882 | Peter Mavrin [~] | 10 | m | 45 | Tuberculose |
+| b184 | 1. 8. 1882 | Mathias Simec | 34 | m | 20 | Tuberculose |
+| b184 | 20. 8. 1882 | Maria Milek | 63 | ž | 7 | Auszehrung |
+| b184 | 25. 8. 1882 | Agnes Simec | 55 | ž | 1½ | Wassersucht |
+| b184 | 17. 9. 1882 | Nikolaus Urh [~] | 68 | m | 7 | Ruhr |
+
+**Opažanja dela 61 (04106):** 9 gribljskih vpisov; brez oblike Pezdirc/Pezdirc.
