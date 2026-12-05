@@ -1,4 +1,4 @@
-import { FULL_BOOKS, FULL_DEATH_DEMO, FULL_DECADES, FULL_HOUSES, FULL_MONTHLY, FULL_SURNAMES_DEATH, FULL_SURNAMES_FATHER, FULL_TOTALS, FULL_UNCERTAINTY, FULL_YEARS } from "@/data/atlas/parish-full-1797";
+import { FULL_BOOKS, FULL_DEATH_DEMO, FULL_DECADES, FULL_HIGHLIGHTS, FULL_HOUSES, FULL_MONTHLY, FULL_SURNAMES_DEATH, FULL_SURNAMES_FATHER, FULL_TOTALS, FULL_UNCERTAINTY, FULL_YEARS } from "@/data/atlas/parish-full-1797";
 import { FULL_RECORDS } from "@/data/atlas/parish-full-records";
 
 /**
@@ -125,7 +125,7 @@ export function parishFullChecks(
     "P1051: FULL PARISH TRANSCRIPTS OF GRIBLJE 1797–1885 in the museum — baptisms 1586 · marriages 242 (1828–1873) · deaths 1374 · 82 house numbers, 71 in all three series · house mentions only, no genealogical conclusions",
     errors.length === 0,
     errors.length === 0
-      ? "P1051–P1061: 1586/242/1374 ✓ · 82 hiš / 71 v vseh treh ✓ · kazali 812/254 + 1500/271 ✓ · brskalnik: 3202 vpisov + izvoz CSV, filtri hiša/leto/priimek, paginacija ✓ · demografija 1374 ✓ · sezonskost feb 138 / nov 176 / avg 155 ✓ · [~] mrliči 948 ✓ · letni potek 89 let ✓"
+      ? "P1051–P1062: 1586/242/1374 ✓ · 82 hiš / 71 v vseh treh ✓ · kazali 812/254 + 1500/271 ✓ · brskalnik: 3202 vpisov + izvoz CSV ✓ · demografija 1374 ✓ · sezonskost feb 138 / nov 176 / avg 155 ✓ · [~] mrliči 948 ✓ · letni potek 89 let ✓ · zanimivosti: Maria Krisan 100 let, Cholera 1873×14, trojni zapis Stukler 1836 ✓"
       : errors.join("; "),
   );
 }

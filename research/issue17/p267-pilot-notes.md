@@ -3578,3 +3578,9 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 - Brskalnik vpisov: gumb »Prikaži več« (naloži nadaljnjih 200; limit se ponastavi ob vsaki spremembi filtra).
 - `p267-griblje-README.md` dopolnjen z oddelkom »Spletni muzej (integracija P1051–P1061)« — opis objavljenih pogledov in generatorja/QA.
 - QA 263/263 zeleno; tsc + eslint 0 napak.
+
+### §616 (P1062): Zanimivosti iz matrik v spletnem muzeju
+
+- Generator izvaža `FULL_HIGHLIGHTS` (vse programsko iz registrov): 5 najvišjih zapisanih starosti (Maria Krisan 100, 1808, h. 21; Magdalena Veseligh 96; trije s 94), omembe »Cholera« po letih (1850: 1, 1855: 1, 1873: 14), »Blattern« (1874: 2, 1875: 1, 1881: 2), trojni zapis Stukler (5. 12. 1836, h. 30 — en virski zapis, tri imena) in 10 primerov dveh krstov isti dan istemu paru staršev (brez sklepa o dvojčkih).
+- UI: pododsek »Zanimivosti iz matrik (kot je zapisano)«.
+- QA qa-p1051 razširjen — 263/263 zeleno; tsc + eslint 0 napak.

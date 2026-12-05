@@ -4909,3 +4909,98 @@ export const FULL_YEARS: FullYear[] = [
     "death": 16
   }
 ];
+
+export interface FullHighlights {
+  oldest: { name: string; year: number | null; age: number; house: string; book: string; img: string }[];
+  cholera: { y: number; count: number }[];
+  blattern: { y: number; count: number }[];
+  multipleDeaths: { date: string; names: string[]; house: string; book: string; img: string }[];
+  twinBaptismGroups: number;
+}
+
+export const FULL_HIGHLIGHTS: FullHighlights = {
+  "oldest": [
+    {
+      "name": "Maria Krisan",
+      "year": 1808,
+      "age": 100,
+      "house": "21",
+      "book": "01734",
+      "img": "b121"
+    },
+    {
+      "name": "Magdalena Veseligh [~]",
+      "year": 1831,
+      "age": 96,
+      "house": "18",
+      "book": "01735",
+      "img": "b011"
+    },
+    {
+      "name": "Gregorius Pozderoz [~]",
+      "year": 1806,
+      "age": 94,
+      "house": "38",
+      "book": "01734",
+      "img": "b118"
+    },
+    {
+      "name": "Marcus [priimek ~]",
+      "year": 1873,
+      "age": 94,
+      "house": "10",
+      "book": "04106",
+      "img": "b113"
+    },
+    {
+      "name": "Mathias Brine",
+      "year": 1873,
+      "age": 94,
+      "house": "23",
+      "book": "04106",
+      "img": "b119"
+    }
+  ],
+  "cholera": [
+    {
+      "y": 1850,
+      "count": 1
+    },
+    {
+      "y": 1855,
+      "count": 1
+    },
+    {
+      "y": 1873,
+      "count": 14
+    }
+  ],
+  "blattern": [
+    {
+      "y": 1874,
+      "count": 2
+    },
+    {
+      "y": 1875,
+      "count": 1
+    },
+    {
+      "y": 1881,
+      "count": 2
+    }
+  ],
+  "multipleDeaths": [
+    {
+      "date": "5. 12. 1836",
+      "names": [
+        "Nicolaus Stukler",
+        "Joseph Stukler",
+        "Maria Stukler"
+      ],
+      "house": "30",
+      "book": "01735",
+      "img": "b046"
+    }
+  ],
+  "twinBaptismGroups": 10
+};
