@@ -3512,3 +3512,9 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 
 - PR #76 združen v `main` (merge `1c56d3e`, 2026-12-05); vse ključne datoteke (p268, p271–p275) preverjeno prisotne na `main`; lint izbranih parish datotek 0 napak.
 - Zaključek matrične serije vpisan tudi v repozitorijski `worklog.md` (P1050) po konvenciji prejšnjih faz.
+
+### §605 (P1051): Integracija polnih prepisov v spletni muzej
+
+- Generator `scripts/p1051_build_parish_full.py` iz registrov p269/p267/p272 izpelje `src/data/atlas/parish-full-1797.ts`: vsote po knjigah (krsti 516/352/425/293, mrliči 342/602/430), desetletja 1790.–1880. in 82 hiš z omembami po serijah ter obdobjem omemb. Ponovni zagon brez razlik.
+- UI: nov odsek »Polni prepis matrik Gribelj 1797–1885« v zavihku Matrike (`FullTranscripts1797` v museum-atlas.tsx): števci 1586/242/1374/82, stolpci po desetletjih, iskalna tabela hiš. Izrecno navedeno: ista hišna številka ≠ dokaz iste rodbine.
+- QA: `src/lib/qa-parish-full.ts` (qa-p1051) registriran v runQA — preverjeno 263/263 zeleno prek /api/qa; tsc in eslint 0 napak. Lokalni `next build` v tem okolju umre zaradi OOM (4 GB) — dokončna potrditev je CI build.
