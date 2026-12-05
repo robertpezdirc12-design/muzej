@@ -8953,3 +8953,8 @@ Branje s22 (534595 B, 2123×1500, md5 **e66f3d8aa2ede04a793bc99f745641a1**) — 
 
 - **Verifikacija:** `p1065_verify_parish_full.py` ima 5 novih kontrol iz CSV (`FULL_DECADES`, `FULL_MONTHLY`, demografija starost/spol, vseh 82 hiš `FULL_HOUSES`) — **31/31 zeleno**. Neodvisno potrjeni zdaj vsi objavljeni agregati.
 - **QA:** **263/263 zeleno**; omembe posodobljene na p1065 31/31; tsc 0 napak.
+
+## P1098 — SORTIRANJE TABELE HIŠ — 2026-12-05
+
+- **UI:** tabela hiš skozi tri serije se da razvrstiti po hišni številki, številu omemb ali prvem letu omembe.
+- **QA:** **263/263 zeleno**; tsc 0, eslint 0 problemov.

@@ -4378,10 +4378,13 @@ function FullTranscripts1797() {
   const { lang, t } = useLang();
   const [q, setQ] = useState("");
   const [sq, setSq] = useState("");
-  const houses = useMemo(
-    () => FULL_HOUSES.filter((h) => q.trim() === "" || h.houseNo.includes(q.trim())),
-    [q],
-  );
+  const [houseSort, setHouseSort] = useState<"no" | "total" | "first">("no");
+  const houses = useMemo(() => {
+    const filtered = FULL_HOUSES.filter((h) => q.trim() === "" || h.houseNo.includes(q.trim()));
+    if (houseSort === "total") return [...filtered].sort((a, b) => b.total - a.total || Number(a.houseNo) - Number(b.houseNo));
+    if (houseSort === "first") return [...filtered].sort((a, b) => (a.firstYear ?? 9999) - (b.firstYear ?? 9999) || Number(a.houseNo) - Number(b.houseNo));
+    return filtered;
+  }, [q, houseSort]);
   const surnamesDeath = useMemo(
     () => FULL_SURNAMES_DEATH.filter((s) => s.surname.toLowerCase().includes(sq.trim().toLowerCase())).slice(0, 30),
     [sq],
@@ -4782,6 +4785,16 @@ function FullTranscripts1797() {
           className="ml-auto w-48 rounded-md border bg-background px-3 py-1.5 text-sm"
           aria-label={t("Išči hišno številko", "Search house number")}
         />
+        <select
+          value={houseSort}
+          onChange={(e) => setHouseSort(e.target.value as "no" | "total" | "first")}
+          className="rounded-md border bg-background px-3 py-1.5 text-sm"
+          aria-label={t("Sortiranje hiš", "House sorting")}
+        >
+          <option value="no">{t("po hišni številki", "by house number")}</option>
+          <option value="total">{t("po številu omemb", "by number of mentions")}</option>
+          <option value="first">{t("po prvem letu omembe", "by first mention year")}</option>
+        </select>
       </div>
       <div className="mt-2 max-h-96 overflow-auto rounded-lg border">
         <table className="w-full text-sm">
