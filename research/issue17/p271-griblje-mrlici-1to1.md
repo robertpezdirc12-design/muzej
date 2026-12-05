@@ -2332,3 +2332,13 @@ Nov tiskan obrazec »Sterb-Buch«: datum smrti/pokopa, kraj, hišna št., ime in
 | b186 | 10. 2. 1883 | Martin Klemenič [~] | 36 | m | 13 | Angina [~] |
 
 **Opažanja dela 62 (04106):** 6 gribljskih vpisov; slika b187 brez gribljskih vpisov. Oblika »Pezdirc«: Catharina (24. 12. 1882, h. 50, 83 let) in Anna (20. 1. 1883, h. 20, 70 let). Nešteta sorodna vpis: Anna Pezdirc (8. 1. 1883, Otok, h. 1, 80 let) — le tu, brez sklepa.
+
+## Knjiga 04106, del 63: slike b188–b190 (april–oktober 1883)
+
+| Slika | Datum smrti | Pokojni/-a | Hiša | Spol | Starost | Vzrok / opomba |
+|---|---|---|---|---|---|---|
+| b188 | 25. 6. 1883 | Anton Simec | 35 | m | 12 dni | Schwäche |
+| b189 | 21. 7. 1883 | Johann Krizan | 36 | m | 79 | Asthma |
+| b189 | 24. 8. 1883 | Juraj Bordarič [~] | 49 | m | 2 | Halsentzündung |
+
+**Opažanja dela 63 (04106):** 3 gribljski vpisi; slika b190 brez gribljskih vpisov. Brez gribljske oblike Pezdirc/Pezdirc. Nešteta sorodna vpis: Barbara Pezdirc (28. 9. 1883, Krasinec, h. 2, 2 leti) — le tu, brez sklepa.
