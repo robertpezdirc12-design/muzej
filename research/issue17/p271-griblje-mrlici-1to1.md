@@ -1907,3 +1907,15 @@ Nov tiskan obrazec »Sterb-Buch«: datum smrti/pokopa, kraj, hišna št., ime in
 | b091 | 5. 12. 1871 | Dorothea [priimek ~] | 8 | ž | 85 | Altersschwäche |
 
 **Opažanja dela 30 (04106):** 5 gribljskih vpisov. Nešteti sorodni vpisi (vsi Krasinec): Maria Pezdirc (25. 6. 1871, h. 3, 1 leto), mrtvorojeni Peter Pezdirc (4. 8. 1871, h. 28) in Anna Pezdirc (5. 8. 1871, h. 28, 41½ leta) — le tu, brez sklepa.
+
+## Knjiga 04106, del 31: slike b092–b094 (december 1871 – april 1872)
+
+| Slika | Datum smrti | Pokojni/-a | Hiša | Spol | Starost | Vzrok / opomba |
+|---|---|---|---|---|---|---|
+| b093 | 11. 2. 1872 | Barbara Pezdirc | 50 | ž | 3 | Fraisen |
+| b093 | 18. 2. 1872 | Anna Križan | 66 | ž | 66 | typhöse Lungenentzündung [~] |
+| b094 | 3. 3. 1872 | Mathias [priimek ~] | 11 | m | 2 mes. | Fraisen |
+| b094 | 22. 3. 1872 | Johann [priimek ~] | 44 | m | [~] | Lungenlähmung |
+| b094 | 29. 3. 1872 | Margareth [priimek ~] | 44 | ž | 2 dni | Schwäche |
+
+**Opažanja dela 31 (04106):** 5 gribljskih vpisov; slika b092 brez gribljskih vpisov. Oblika »Pezdirc«: Barbara (11. 2. 1872, h. 50, 3 leta).

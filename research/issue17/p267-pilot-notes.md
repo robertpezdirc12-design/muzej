@@ -3189,3 +3189,9 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 - V `p271` dodan del 30 knjige 04106: slike b089–b091 (maj–december 1871), 5 gribljskih vpisov; skupaj zdaj 1130 vpisov.
 - Nešteti trije Pezdirc-vpisi iz Krasinca (jun./avg. 1871).
 - Naslednji korak: 04106 b092 naprej.
+
+### §546 (P992): Mrliški prepis 04106 b092–b094
+
+- V `p271` dodan del 31 knjige 04106: slike b092–b094 (december 1871 – april 1872), 5 gribljskih vpisov; skupaj zdaj 1135 vpisov. Slika b092 brez gribljskih vpisov.
+- Oblika »Pezdirc«: Barbara (feb. 1872, h. 50).
+- Naslednji korak: 04106 b095 naprej (daljši koraki).
