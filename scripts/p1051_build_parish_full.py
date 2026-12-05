@@ -298,6 +298,28 @@ highlights = {
     'twinBaptismGroups': sum(1 for v in _bapt_groups.values() if len(v) == 2),
 }
 
+def first_name(s):
+    import re as _re
+    n = (s or '').replace('**', '')
+    n = _re.sub(r'\(.*?\)', '', n).replace('[~]', '').strip(' .;')
+    p = n.split()
+    return p[0].strip('.,;') if p else None
+
+
+_name_years = collections.defaultdict(list)
+for r in kr:
+    n = first_name(r['otrok'])
+    if n:
+        y = year_of(r['datum'])
+        if y: _name_years[n].append(y)
+baptism_names = [
+    {'name': n, 'count': len(ys), 'from': min(ys), 'to': max(ys)}
+    for n, ys in sorted(_name_years.items(), key=lambda kv: (-len(kv[1]), kv[0].lower()))
+]
+names_data = {'names': baptism_names, 'counted': sum(len(v) for v in _name_years.values()),
+              'unnamed': len(kr) - sum(len(v) for v in _name_years.values()),
+              'distinct': len(baptism_names)}
+
 uncertainty_data = {
     'baptism': uncertainty(kr, ['datum', 'otrok', 'hisa', 'oce', 'mati', 'botri']),
     'marriage': uncertainty(po, ['datum', 'zenin', 'nevesta']),
@@ -364,6 +386,13 @@ lines = [
     '}',
     '',
     f'export const FULL_HIGHLIGHTS: FullHighlights = {ts(highlights)};',
+    '',
+    'export interface FullNames {',
+    '  names: { name: string; count: number; from: number; to: number }[];',
+    '  counted: number; unnamed: number; distinct: number;',
+    '}',
+    '',
+    f'export const FULL_NAMES: FullNames = {ts(names_data)};',
     '',
 ]
 # --- posamezni vpisi (P1053: brskalnik vpisov) ---
