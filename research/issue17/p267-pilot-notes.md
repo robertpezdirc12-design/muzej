@@ -3525,3 +3525,9 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 - UI: v odseku »Polni prepis matrik Gribelj 1797–1885« dodano iskalno kazalo priimkov (pokokojni + očetje, prvih 30 zadetkov, z obdobjem pojavljanja).
 - QA `qa-p1051` razširjen s kontrolami kazal — 263/263 zeleno; tsc + eslint 0 napak.
 - Opomba okolja: delovno drevo je bilo ob zagonu vrnjeno na bazni commit; veja je bila prek stasha (samo starejše različice, varno zavržen) fast-forward posodobljena na `origin/main` (3ac25eb).
+
+### §607 (P1053): Brskalnik posameznih vpisov v spletnem muzeju
+
+- Generator p1051 zdaj izvaža tudi `src/data/atlas/parish-full-records.ts`: vseh 3202 vpisov (krsti 1586, poroke 242, mrliči 1374) z datumom, knjigo/sliko (kjer register navaja), hišo in dobesednimi vsebinami.
+- UI: »Brskalnik vpisov« v odseku polnih prepisov — filter po seriji (krsti/poroke/mrliči) + iskanje po imenu/hiši/besedilu; prikazanih prvih 100 zadetkov, vsak z navedbo vira (knjiga, slika, Matricula Online).
+- QA qa-p1051 razširjen: 3202 vpisov po serijah 1586/242/1374, obseg 1797–1885, točkovni kontroli (Maria Krisan, 100 let, h. 21, 1808; Pedvirz zapisi) — 263/263 zeleno; tsc + eslint 0 napak.

@@ -42,6 +42,7 @@ import { ATLAS_OWNERS, SHEET_GEOREFS } from "@/data/atlas/model";
 import { ATLAS_SOURCES, NEGATIVE_RESULTS, HERITAGE_UNITS } from "@/data/atlas/sources";
 import { PARISH, PARISH_BOOKS, HOUSE_VITALS, type HouseVital } from "@/data/atlas/parish";
 import { FULL_BOOKS, FULL_DECADES, FULL_HOUSES, FULL_SURNAMES_DEATH, FULL_SURNAMES_FATHER, FULL_TOTALS } from "@/data/atlas/parish-full-1797";
+import { FULL_RECORDS } from "@/data/atlas/parish-full-records";
 import {
   BAPTISM_LINE_YEARS,
   BAPTISM_LINE_TOTALS,
@@ -4357,6 +4358,17 @@ function FullTranscripts1797() {
     () => FULL_SURNAMES_FATHER.filter((s) => s.surname.toLowerCase().includes(sq.trim().toLowerCase())).slice(0, 30),
     [sq],
   );
+  const [series, setSeries] = useState<"all" | "b" | "m" | "d">("all");
+  const [rq, setRq] = useState("");
+  const records = useMemo(() => {
+    const needle = rq.trim().toLowerCase();
+    return FULL_RECORDS.filter(
+      (r) =>
+        (series === "all" || r.s === series) &&
+        (needle === "" || `${r.title} ${r.detail} ${r.date} ${r.book} h. ${r.house}`.toLowerCase().includes(needle)),
+    );
+  }, [series, rq]);
+  const shownRecords = records.slice(0, 100);
   const maxDec = Math.max(...FULL_DECADES.map((d) => Math.max(d.baptism, d.marriage, d.death)));
   return (
     <div className="rounded-xl border bg-card/60 p-5">
@@ -4502,6 +4514,72 @@ function FullTranscripts1797() {
             </ul>
           </div>
         ))}
+      </div>
+
+      <div className="mt-5 flex flex-wrap items-center gap-2">
+        <h4 className="font-medium">{t("Brskalnik vpisov", "Record browser")}</h4>
+        <div className="ml-auto flex flex-wrap items-center gap-2">
+          {(
+            [
+              ["all", t("Vse", "All")],
+              ["b", t("Krsti", "Baptisms")],
+              ["m", t("Poroke", "Marriages")],
+              ["d", t("Mrliči", "Deaths")],
+            ] as const
+          ).map(([k, label]) => (
+            <button
+              key={k}
+              onClick={() => setSeries(k)}
+              aria-pressed={series === k}
+              className={`rounded-full border px-3 py-1 text-xs font-medium transition ${
+                series === k ? "border-primary bg-primary text-primary-foreground" : "border-border hover:border-primary/40 hover:bg-accent"
+              }`}
+            >
+              {label}
+            </button>
+          ))}
+          <input
+            value={rq}
+            onChange={(e) => setRq(e.target.value)}
+            placeholder={t("Išči po imenu, hiši, kraju branja …", "Search name, house, reading …")}
+            className="w-56 rounded-md border bg-background px-3 py-1.5 text-sm"
+            aria-label={t("Išči med vpisi", "Search records")}
+          />
+        </div>
+      </div>
+      <p className="mt-1 text-xs text-muted-foreground">
+        {t(
+          `${records.length} zadetkov (prikazanih prvih ${shownRecords.length}). Zapisi so dobesedni prepis vira; negotova branja [~]. Pri porokah register ne navaja slike skena.`,
+          `${records.length} matches (first ${shownRecords.length} shown). Records are verbatim transcriptions; uncertain readings [~]. The marriage register gives no scan image.`,
+        )}
+      </p>
+      <div className="mt-2 max-h-96 overflow-auto rounded-lg border">
+        <ul className="divide-y text-sm">
+          {shownRecords.map((r, i) => (
+            <li key={`${r.s}-${r.y}-${r.date}-${r.title}-${i}`} className="px-3 py-2">
+              <div className="flex flex-wrap items-baseline gap-x-2">
+                <span
+                  className={`rounded px-1.5 py-0.5 text-[10px] font-semibold ${
+                    r.s === "b" ? "bg-emerald-600/15 text-emerald-700" : r.s === "m" ? "bg-amber-600/15 text-amber-700" : "bg-rose-700/10 text-rose-700"
+                  }`}
+                >
+                  {r.s === "b" ? t("KRST", "BAPT.") : r.s === "m" ? t("POROKA", "MARR.") : t("SMRT", "DEATH")}
+                </span>
+                <span className="font-medium tabular-nums">{r.date}</span>
+                <span className="[overflow-wrap:anywhere]">{r.title}</span>
+                {r.house && <span className="text-xs text-muted-foreground">h. {r.house}</span>}
+              </div>
+              {r.detail && <div className="mt-0.5 text-xs text-muted-foreground [overflow-wrap:anywhere]">{r.detail}</div>}
+              {(r.book || r.img) && (
+                <div className="mt-0.5 text-[11px] text-muted-foreground">
+                  {t("knjiga", "book")} {r.book}
+                  {r.img ? ` · ${t("slika", "image")} ${r.img}` : ""} · Matricula Online
+                </div>
+              )}
+            </li>
+          ))}
+          {shownRecords.length === 0 && <li className="px-3 py-2 text-muted-foreground">{t("Ni zadetkov.", "No matches.")}</li>}
+        </ul>
       </div>
     </div>
   );

@@ -1,4 +1,5 @@
 import { FULL_BOOKS, FULL_DECADES, FULL_HOUSES, FULL_SURNAMES_DEATH, FULL_SURNAMES_FATHER, FULL_TOTALS } from "@/data/atlas/parish-full-1797";
+import { FULL_RECORDS } from "@/data/atlas/parish-full-records";
 
 /**
  * P1051 — QA: polni prepisi matrik Gribelj 1797–1885 (agregati).
@@ -74,13 +75,31 @@ export function parishFullChecks(
     if (s.count < 1 || s.from > s.to) errors.push(`priimek ${s.surname}: neskladen zapis`);
   }
 
+  // P1053: brskalnik vpisov — vsi posamezni vpisi treh registrov
+  const bySeries = { b: 0, m: 0, d: 0 };
+  for (const r of FULL_RECORDS) bySeries[r.s]++;
+  if (FULL_RECORDS.length !== 3202) errors.push(`FULL_RECORDS ≠ 3202 (${FULL_RECORDS.length})`);
+  if (bySeries.b !== 1586 || bySeries.m !== 242 || bySeries.d !== 1374)
+    errors.push(`vpisi po serijah ≠ 1586/242/1374 (${bySeries.b}/${bySeries.m}/${bySeries.d})`);
+  if (Math.min(...FULL_RECORDS.map((r) => r.y)) !== 1797) errors.push("vpisi: najzgodnejše leto ≠ 1797");
+  if (Math.max(...FULL_RECORDS.map((r) => r.y)) !== 1885) errors.push("vpisi: najpoznejše leto ≠ 1885");
+  const krisan = FULL_RECORDS.find((r) => r.s === "d" && r.title === "Maria Krisan" && r.y === 1808);
+  if (!krisan || !krisan.detail.includes("100") || krisan.house !== "21")
+    errors.push("vpisi: Maria Krisan (100 let, h. 21, 1808) ni najdena pravilno");
+  const pedvirzRecs = FULL_RECORDS.filter((r) => r.title.includes("Pedvirz"));
+  if (pedvirzRecs.length < 24) errors.push(`vpisi: Pedvirz zapisov < 24 (${pedvirzRecs.length})`);
+  for (const r of FULL_RECORDS) {
+    if (!r.title || !r.date) errors.push("vpisi: zapis brez naslova/datuma");
+    if (r.s !== "m" && (!r.book || !r.img)) errors.push(`vpisi: ${r.s} zapis brez knjige/slike (${r.title})`);
+  }
+
   push(
     "qa-p1051-parish-full-1797-1885",
     "P1051: POLNI PREPISI MATRIK GRIBLJE 1797–1885 v muzeju — krsti 1586 (01729/01730/01731/04104) · poroke 242 (1828–1873) · mrliči 1374 (01734/01735/04106) · 82 hišnih številk, 71 v vseh treh serijah · samo omembe hiš, brez rodoslovnih sklepov",
     "P1051: FULL PARISH TRANSCRIPTS OF GRIBLJE 1797–1885 in the museum — baptisms 1586 · marriages 242 (1828–1873) · deaths 1374 · 82 house numbers, 71 in all three series · house mentions only, no genealogical conclusions",
     errors.length === 0,
     errors.length === 0
-      ? "P1051+P1052: 1586/242/1374 ✓ · knjige 516/352/425/293 + 342/602/430 ✓ · 82 hiš / 71 v vseh treh ✓ · kazali priimkov 812/254 + 1500/271 (Pezdirc 71×, Brinc 99×, Pedvirz 24× 1842–1855) ✓"
+      ? "P1051–P1053: 1586/242/1374 ✓ · knjige 516/352/425/293 + 342/602/430 ✓ · 82 hiš / 71 v vseh treh ✓ · kazali 812/254 + 1500/271 ✓ · brskalnik: 3202 vpisov 1797–1885 (Maria Krisan 100 let ✓) ✓"
       : errors.join("; "),
   );
 }
