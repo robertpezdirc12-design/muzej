@@ -19,7 +19,11 @@ export const FULL_TOTALS = {
   "baptismHouses": 81,
   "deathHouses": 79,
   "entriesNoHouseBaptism": 11,
-  "entriesNoHouseDeath": 26
+  "entriesNoHouseDeath": 26,
+  "deathSurnameEntries": 812,
+  "deathSurnameForms": 254,
+  "fatherSurnameEntries": 1500,
+  "fatherSurnameForms": 271
 } as const;
 
 export const FULL_BOOKS: FullBookCount[] = [
@@ -957,5 +961,3163 @@ export const FULL_HOUSES: FullHouse[] = [
     "series": 1,
     "firstYear": 1846,
     "lastYear": 1846
+  }
+];
+
+export interface FullSurname { surname: string; count: number; from: number; to: number }
+
+export const FULL_SURNAMES_DEATH: FullSurname[] = [
+  {
+    "surname": "Pezdirc",
+    "count": 71,
+    "from": 1799,
+    "to": 1883
+  },
+  {
+    "surname": "Brinz",
+    "count": 57,
+    "from": 1799,
+    "to": 1867
+  },
+  {
+    "surname": "Krishan",
+    "count": 49,
+    "from": 1798,
+    "to": 1846
+  },
+  {
+    "surname": "Filak",
+    "count": 27,
+    "from": 1798,
+    "to": 1878
+  },
+  {
+    "surname": "Pesdirz",
+    "count": 26,
+    "from": 1815,
+    "to": 1841
+  },
+  {
+    "surname": "Pedvirz",
+    "count": 24,
+    "from": 1842,
+    "to": 1855
+  },
+  {
+    "surname": "Shimiz",
+    "count": 21,
+    "from": 1831,
+    "to": 1845
+  },
+  {
+    "surname": "Jakofzhizh",
+    "count": 18,
+    "from": 1824,
+    "to": 1847
+  },
+  {
+    "surname": "Klobučar",
+    "count": 17,
+    "from": 1861,
+    "to": 1884
+  },
+  {
+    "surname": "Klobushar",
+    "count": 12,
+    "from": 1823,
+    "to": 1835
+  },
+  {
+    "surname": "Križan",
+    "count": 12,
+    "from": 1857,
+    "to": 1874
+  },
+  {
+    "surname": "Simec",
+    "count": 12,
+    "from": 1878,
+    "to": 1885
+  },
+  {
+    "surname": "Strauss",
+    "count": 12,
+    "from": 1816,
+    "to": 1836
+  },
+  {
+    "surname": "Brine",
+    "count": 11,
+    "from": 1873,
+    "to": 1876
+  },
+  {
+    "surname": "Krizan",
+    "count": 11,
+    "from": 1878,
+    "to": 1885
+  },
+  {
+    "surname": "Shimez",
+    "count": 11,
+    "from": 1799,
+    "to": 1831
+  },
+  {
+    "surname": "Milek",
+    "count": 10,
+    "from": 1828,
+    "to": 1884
+  },
+  {
+    "surname": "Millek",
+    "count": 10,
+    "from": 1801,
+    "to": 1874
+  },
+  {
+    "surname": "Stukler",
+    "count": 10,
+    "from": 1836,
+    "to": 1885
+  },
+  {
+    "surname": "Fillak",
+    "count": 6,
+    "from": 1803,
+    "to": 1825
+  },
+  {
+    "surname": "Jakovich",
+    "count": 6,
+    "from": 1806,
+    "to": 1807
+  },
+  {
+    "surname": "Klobuzhar",
+    "count": 6,
+    "from": 1841,
+    "to": 1849
+  },
+  {
+    "surname": "Krall",
+    "count": 6,
+    "from": 1806,
+    "to": 1841
+  },
+  {
+    "surname": "Krischan",
+    "count": 6,
+    "from": 1809,
+    "to": 1814
+  },
+  {
+    "surname": "Peddirz",
+    "count": 6,
+    "from": 1827,
+    "to": 1835
+  },
+  {
+    "surname": "Poshek",
+    "count": 6,
+    "from": 1825,
+    "to": 1836
+  },
+  {
+    "surname": "Kralj",
+    "count": 5,
+    "from": 1799,
+    "to": 1881
+  },
+  {
+    "surname": "Princ",
+    "count": 5,
+    "from": 1881,
+    "to": 1885
+  },
+  {
+    "surname": "Schimez",
+    "count": 5,
+    "from": 1798,
+    "to": 1817
+  },
+  {
+    "surname": "Shunizh",
+    "count": 5,
+    "from": 1831,
+    "to": 1843
+  },
+  {
+    "surname": "Strucelj",
+    "count": 5,
+    "from": 1872,
+    "to": 1881
+  },
+  {
+    "surname": "Jakofschitsch",
+    "count": 4,
+    "from": 1812,
+    "to": 1820
+  },
+  {
+    "surname": "Kambič",
+    "count": 4,
+    "from": 1874,
+    "to": 1881
+  },
+  {
+    "surname": "Kral",
+    "count": 4,
+    "from": 1806,
+    "to": 1840
+  },
+  {
+    "surname": "Krisan",
+    "count": 4,
+    "from": 1801,
+    "to": 1808
+  },
+  {
+    "surname": "Lopanz",
+    "count": 4,
+    "from": 1831,
+    "to": 1833
+  },
+  {
+    "surname": "Papič",
+    "count": 4,
+    "from": 1885,
+    "to": 1885
+  },
+  {
+    "surname": "Petriz",
+    "count": 4,
+    "from": 1840,
+    "to": 1843
+  },
+  {
+    "surname": "Pezek",
+    "count": 4,
+    "from": 1881,
+    "to": 1885
+  },
+  {
+    "surname": "Urh",
+    "count": 4,
+    "from": 1882,
+    "to": 1885
+  },
+  {
+    "surname": "Urih",
+    "count": 4,
+    "from": 1824,
+    "to": 1835
+  },
+  {
+    "surname": "Wurich",
+    "count": 4,
+    "from": 1814,
+    "to": 1826
+  },
+  {
+    "surname": "Zeljko",
+    "count": 4,
+    "from": 1878,
+    "to": 1882
+  },
+  {
+    "surname": "Brulla",
+    "count": 3,
+    "from": 1801,
+    "to": 1817
+  },
+  {
+    "surname": "Dohlig",
+    "count": 3,
+    "from": 1832,
+    "to": 1833
+  },
+  {
+    "surname": "Dohligt",
+    "count": 3,
+    "from": 1830,
+    "to": 1834
+  },
+  {
+    "surname": "Jakofschich",
+    "count": 3,
+    "from": 1801,
+    "to": 1808
+  },
+  {
+    "surname": "Kure",
+    "count": 3,
+    "from": 1880,
+    "to": 1884
+  },
+  {
+    "surname": "Kurre",
+    "count": 3,
+    "from": 1826,
+    "to": 1831
+  },
+  {
+    "surname": "Kusic",
+    "count": 3,
+    "from": 1882,
+    "to": 1885
+  },
+  {
+    "surname": "Lukinitsch",
+    "count": 3,
+    "from": 1809,
+    "to": 1812
+  },
+  {
+    "surname": "Malleschitsch",
+    "count": 3,
+    "from": 1810,
+    "to": 1821
+  },
+  {
+    "surname": "Maloshizh",
+    "count": 3,
+    "from": 1839,
+    "to": 1845
+  },
+  {
+    "surname": "Novak",
+    "count": 3,
+    "from": 1834,
+    "to": 1880
+  },
+  {
+    "surname": "otrok]",
+    "count": 3,
+    "from": 1878,
+    "to": 1884
+  },
+  {
+    "surname": "Schimetz",
+    "count": 3,
+    "from": 1806,
+    "to": 1809
+  },
+  {
+    "surname": "Shelko",
+    "count": 3,
+    "from": 1827,
+    "to": 1828
+  },
+  {
+    "surname": "Shimz",
+    "count": 3,
+    "from": 1824,
+    "to": 1825
+  },
+  {
+    "surname": "Shunitsch",
+    "count": 3,
+    "from": 1814,
+    "to": 1821
+  },
+  {
+    "surname": "Bordarič",
+    "count": 2,
+    "from": 1883,
+    "to": 1884
+  },
+  {
+    "surname": "Brintz",
+    "count": 2,
+    "from": 1802,
+    "to": 1803
+  },
+  {
+    "surname": "Dragač",
+    "count": 2,
+    "from": 1857,
+    "to": 1859
+  },
+  {
+    "surname": "Dragoš",
+    "count": 2,
+    "from": 1884,
+    "to": 1885
+  },
+  {
+    "surname": "Hlebez",
+    "count": 2,
+    "from": 1824,
+    "to": 1826
+  },
+  {
+    "surname": "Hunich",
+    "count": 2,
+    "from": 1807,
+    "to": 1807
+  },
+  {
+    "surname": "Jakoftschitsch",
+    "count": 2,
+    "from": 1816,
+    "to": 1822
+  },
+  {
+    "surname": "Jakouschitsch",
+    "count": 2,
+    "from": 1811,
+    "to": 1811
+  },
+  {
+    "surname": "Keishan",
+    "count": 2,
+    "from": 1813,
+    "to": 1814
+  },
+  {
+    "surname": "Klebec",
+    "count": 2,
+    "from": 1880,
+    "to": 1881
+  },
+  {
+    "surname": "Kramer",
+    "count": 2,
+    "from": 1831,
+    "to": 1831
+  },
+  {
+    "surname": "Laissen",
+    "count": 2,
+    "from": 1826,
+    "to": 1827
+  },
+  {
+    "surname": "Lipanizh",
+    "count": 2,
+    "from": 1823,
+    "to": 1825
+  },
+  {
+    "surname": "Logar",
+    "count": 2,
+    "from": 1881,
+    "to": 1883
+  },
+  {
+    "surname": "Lukanitsch",
+    "count": 2,
+    "from": 1802,
+    "to": 1818
+  },
+  {
+    "surname": "Lukinich",
+    "count": 2,
+    "from": 1798,
+    "to": 1806
+  },
+  {
+    "surname": "Milich",
+    "count": 2,
+    "from": 1839,
+    "to": 1840
+  },
+  {
+    "surname": "Millik",
+    "count": 2,
+    "from": 1800,
+    "to": 1816
+  },
+  {
+    "surname": "Paderz",
+    "count": 2,
+    "from": 1798,
+    "to": 1798
+  },
+  {
+    "surname": "Pebdirz",
+    "count": 2,
+    "from": 1833,
+    "to": 1833
+  },
+  {
+    "surname": "Philak",
+    "count": 2,
+    "from": 1818,
+    "to": 1819
+  },
+  {
+    "surname": "Poseg",
+    "count": 2,
+    "from": 1806,
+    "to": 1806
+  },
+  {
+    "surname": "Posheg",
+    "count": 2,
+    "from": 1812,
+    "to": 1813
+  },
+  {
+    "surname": "Pozderz",
+    "count": 2,
+    "from": 1802,
+    "to": 1806
+  },
+  {
+    "surname": "Požek",
+    "count": 2,
+    "from": 1873,
+    "to": 1873
+  },
+  {
+    "surname": "Schunitsch",
+    "count": 2,
+    "from": 1816,
+    "to": 1817
+  },
+  {
+    "surname": "Selko",
+    "count": 2,
+    "from": 1820,
+    "to": 1820
+  },
+  {
+    "surname": "Shimaz",
+    "count": 2,
+    "from": 1799,
+    "to": 1799
+  },
+  {
+    "surname": "Simez",
+    "count": 2,
+    "from": 1798,
+    "to": 1801
+  },
+  {
+    "surname": "Straus",
+    "count": 2,
+    "from": 1801,
+    "to": 1879
+  },
+  {
+    "surname": "Urich",
+    "count": 2,
+    "from": 1826,
+    "to": 1829
+  },
+  {
+    "surname": "Vurich",
+    "count": 2,
+    "from": 1806,
+    "to": 1808
+  },
+  {
+    "surname": "Zunic",
+    "count": 2,
+    "from": 1874,
+    "to": 1875
+  },
+  {
+    "surname": "Alle-",
+    "count": 1,
+    "from": 1842,
+    "to": 1842
+  },
+  {
+    "surname": "Allez",
+    "count": 1,
+    "from": 1843,
+    "to": 1843
+  },
+  {
+    "surname": "Angizh",
+    "count": 1,
+    "from": 1842,
+    "to": 1842
+  },
+  {
+    "surname": "Augel",
+    "count": 1,
+    "from": 1834,
+    "to": 1834
+  },
+  {
+    "surname": "Bederz",
+    "count": 1,
+    "from": 1797,
+    "to": 1797
+  },
+  {
+    "surname": "Beula",
+    "count": 1,
+    "from": 1842,
+    "to": 1842
+  },
+  {
+    "surname": "Boscheg",
+    "count": 1,
+    "from": 1809,
+    "to": 1809
+  },
+  {
+    "surname": "Bosheg",
+    "count": 1,
+    "from": 1798,
+    "to": 1798
+  },
+  {
+    "surname": "Brinza",
+    "count": 1,
+    "from": 1844,
+    "to": 1844
+  },
+  {
+    "surname": "Bruella",
+    "count": 1,
+    "from": 1841,
+    "to": 1841
+  },
+  {
+    "surname": "Brulia",
+    "count": 1,
+    "from": 1801,
+    "to": 1801
+  },
+  {
+    "surname": "Burghard",
+    "count": 1,
+    "from": 1833,
+    "to": 1833
+  },
+  {
+    "surname": "Burghart",
+    "count": 1,
+    "from": 1818,
+    "to": 1818
+  },
+  {
+    "surname": "Butala",
+    "count": 1,
+    "from": 1825,
+    "to": 1825
+  },
+  {
+    "surname": "Chitleg",
+    "count": 1,
+    "from": 1810,
+    "to": 1810
+  },
+  {
+    "surname": "Dehlitsch",
+    "count": 1,
+    "from": 1814,
+    "to": 1814
+  },
+  {
+    "surname": "Deithlbich",
+    "count": 1,
+    "from": 1817,
+    "to": 1817
+  },
+  {
+    "surname": "Deklarich",
+    "count": 1,
+    "from": 1801,
+    "to": 1801
+  },
+  {
+    "surname": "Desdiz",
+    "count": 1,
+    "from": 1809,
+    "to": 1809
+  },
+  {
+    "surname": "dete",
+    "count": 1,
+    "from": 1826,
+    "to": 1826
+  },
+  {
+    "surname": "Dohlitsch",
+    "count": 1,
+    "from": 1843,
+    "to": 1843
+  },
+  {
+    "surname": "Dozhkovitsch",
+    "count": 1,
+    "from": 1813,
+    "to": 1813
+  },
+  {
+    "surname": "Dragos",
+    "count": 1,
+    "from": 1877,
+    "to": 1877
+  },
+  {
+    "surname": "Dragosh",
+    "count": 1,
+    "from": 1817,
+    "to": 1817
+  },
+  {
+    "surname": "Dragoshe",
+    "count": 1,
+    "from": 1840,
+    "to": 1840
+  },
+  {
+    "surname": "Drinez",
+    "count": 1,
+    "from": 1797,
+    "to": 1797
+  },
+  {
+    "surname": "Febiak",
+    "count": 1,
+    "from": 1801,
+    "to": 1801
+  },
+  {
+    "surname": "Feliak",
+    "count": 1,
+    "from": 1801,
+    "to": 1801
+  },
+  {
+    "surname": "Fellak",
+    "count": 1,
+    "from": 1798,
+    "to": 1798
+  },
+  {
+    "surname": "Fesdiz",
+    "count": 1,
+    "from": 1810,
+    "to": 1810
+  },
+  {
+    "surname": "Flok",
+    "count": 1,
+    "from": 1830,
+    "to": 1830
+  },
+  {
+    "surname": "Gabrijan",
+    "count": 1,
+    "from": 1880,
+    "to": 1880
+  },
+  {
+    "surname": "Galatia",
+    "count": 1,
+    "from": 1809,
+    "to": 1809
+  },
+  {
+    "surname": "Gallovez",
+    "count": 1,
+    "from": 1816,
+    "to": 1816
+  },
+  {
+    "surname": "Gluzizh",
+    "count": 1,
+    "from": 1841,
+    "to": 1841
+  },
+  {
+    "surname": "Grisin",
+    "count": 1,
+    "from": 1801,
+    "to": 1801
+  },
+  {
+    "surname": "Handlinger",
+    "count": 1,
+    "from": 1828,
+    "to": 1828
+  },
+  {
+    "surname": "Hlebaz",
+    "count": 1,
+    "from": 1817,
+    "to": 1817
+  },
+  {
+    "surname": "Hobuzhan",
+    "count": 1,
+    "from": 1839,
+    "to": 1839
+  },
+  {
+    "surname": "Holzel",
+    "count": 1,
+    "from": 1832,
+    "to": 1832
+  },
+  {
+    "surname": "Hrassizh",
+    "count": 1,
+    "from": 1838,
+    "to": 1838
+  },
+  {
+    "surname": "Huszizh",
+    "count": 1,
+    "from": 1825,
+    "to": 1825
+  },
+  {
+    "surname": "Imbischitsch",
+    "count": 1,
+    "from": 1826,
+    "to": 1826
+  },
+  {
+    "surname": "imena]",
+    "count": 1,
+    "from": 1819,
+    "to": 1819
+  },
+  {
+    "surname": "Jachlitsch",
+    "count": 1,
+    "from": 1810,
+    "to": 1810
+  },
+  {
+    "surname": "Jakofshizh",
+    "count": 1,
+    "from": 1829,
+    "to": 1829
+  },
+  {
+    "surname": "Jakofzhich",
+    "count": 1,
+    "from": 1804,
+    "to": 1804
+  },
+  {
+    "surname": "Jakovzhizh",
+    "count": 1,
+    "from": 1823,
+    "to": 1823
+  },
+  {
+    "surname": "Janeshizh",
+    "count": 1,
+    "from": 1835,
+    "to": 1835
+  },
+  {
+    "surname": "Jankel",
+    "count": 1,
+    "from": 1821,
+    "to": 1821
+  },
+  {
+    "surname": "Jerman",
+    "count": 1,
+    "from": 1800,
+    "to": 1800
+  },
+  {
+    "surname": "Johanna",
+    "count": 1,
+    "from": 1843,
+    "to": 1843
+  },
+  {
+    "surname": "Joschek",
+    "count": 1,
+    "from": 1826,
+    "to": 1826
+  },
+  {
+    "surname": "Kadishar",
+    "count": 1,
+    "from": 1835,
+    "to": 1835
+  },
+  {
+    "surname": "Kambisch",
+    "count": 1,
+    "from": 1808,
+    "to": 1808
+  },
+  {
+    "surname": "Kambitsch",
+    "count": 1,
+    "from": 1811,
+    "to": 1811
+  },
+  {
+    "surname": "Kambizh",
+    "count": 1,
+    "from": 1834,
+    "to": 1834
+  },
+  {
+    "surname": "Kashan",
+    "count": 1,
+    "from": 1830,
+    "to": 1830
+  },
+  {
+    "surname": "Kass",
+    "count": 1,
+    "from": 1806,
+    "to": 1806
+  },
+  {
+    "surname": "Kirishan",
+    "count": 1,
+    "from": 1801,
+    "to": 1801
+  },
+  {
+    "surname": "Klemenič",
+    "count": 1,
+    "from": 1883,
+    "to": 1883
+  },
+  {
+    "surname": "Klepaz",
+    "count": 1,
+    "from": 1807,
+    "to": 1807
+  },
+  {
+    "surname": "Klepec",
+    "count": 1,
+    "from": 1864,
+    "to": 1864
+  },
+  {
+    "surname": "Klobuchar",
+    "count": 1,
+    "from": 1806,
+    "to": 1806
+  },
+  {
+    "surname": "Klobuscheg",
+    "count": 1,
+    "from": 1811,
+    "to": 1811
+  },
+  {
+    "surname": "Klobutshar",
+    "count": 1,
+    "from": 1818,
+    "to": 1818
+  },
+  {
+    "surname": "Koll",
+    "count": 1,
+    "from": 1834,
+    "to": 1834
+  },
+  {
+    "surname": "Kraal",
+    "count": 1,
+    "from": 1801,
+    "to": 1801
+  },
+  {
+    "surname": "Krajl",
+    "count": 1,
+    "from": 1825,
+    "to": 1825
+  },
+  {
+    "surname": "Krischam",
+    "count": 1,
+    "from": 1822,
+    "to": 1822
+  },
+  {
+    "surname": "Krischann",
+    "count": 1,
+    "from": 1809,
+    "to": 1809
+  },
+  {
+    "surname": "Krishana",
+    "count": 1,
+    "from": 1838,
+    "to": 1838
+  },
+  {
+    "surname": "Krissan",
+    "count": 1,
+    "from": 1800,
+    "to": 1800
+  },
+  {
+    "surname": "Krissann",
+    "count": 1,
+    "from": 1822,
+    "to": 1822
+  },
+  {
+    "surname": "Kristian",
+    "count": 1,
+    "from": 1798,
+    "to": 1798
+  },
+  {
+    "surname": "Kukar",
+    "count": 1,
+    "from": 1880,
+    "to": 1880
+  },
+  {
+    "surname": "Kušič",
+    "count": 1,
+    "from": 1881,
+    "to": 1881
+  },
+  {
+    "surname": "Loporoz",
+    "count": 1,
+    "from": 1801,
+    "to": 1801
+  },
+  {
+    "surname": "Lozar",
+    "count": 1,
+    "from": 1878,
+    "to": 1878
+  },
+  {
+    "surname": "Lubinitz",
+    "count": 1,
+    "from": 1812,
+    "to": 1812
+  },
+  {
+    "surname": "Lukanizh",
+    "count": 1,
+    "from": 1842,
+    "to": 1842
+  },
+  {
+    "surname": "Lukanič",
+    "count": 1,
+    "from": 1876,
+    "to": 1876
+  },
+  {
+    "surname": "Lukinigh",
+    "count": 1,
+    "from": 1833,
+    "to": 1833
+  },
+  {
+    "surname": "Lukinirk",
+    "count": 1,
+    "from": 1803,
+    "to": 1803
+  },
+  {
+    "surname": "Lukinizh",
+    "count": 1,
+    "from": 1831,
+    "to": 1831
+  },
+  {
+    "surname": "Luxenitsch",
+    "count": 1,
+    "from": 1809,
+    "to": 1809
+  },
+  {
+    "surname": "Maleshizh",
+    "count": 1,
+    "from": 1834,
+    "to": 1834
+  },
+  {
+    "surname": "Malesitsch",
+    "count": 1,
+    "from": 1800,
+    "to": 1800
+  },
+  {
+    "surname": "Maletsh",
+    "count": 1,
+    "from": 1800,
+    "to": 1800
+  },
+  {
+    "surname": "Maletsich",
+    "count": 1,
+    "from": 1801,
+    "to": 1801
+  },
+  {
+    "surname": "Malezhizh",
+    "count": 1,
+    "from": 1833,
+    "to": 1833
+  },
+  {
+    "surname": "Malleshitsch",
+    "count": 1,
+    "from": 1819,
+    "to": 1819
+  },
+  {
+    "surname": "Math",
+    "count": 1,
+    "from": 1845,
+    "to": 1845
+  },
+  {
+    "surname": "Matuziz",
+    "count": 1,
+    "from": 1837,
+    "to": 1837
+  },
+  {
+    "surname": "Mavrin",
+    "count": 1,
+    "from": 1882,
+    "to": 1882
+  },
+  {
+    "surname": "Mavrovigh",
+    "count": 1,
+    "from": 1838,
+    "to": 1838
+  },
+  {
+    "surname": "Mernukitsch",
+    "count": 1,
+    "from": 1826,
+    "to": 1826
+  },
+  {
+    "surname": "Michala",
+    "count": 1,
+    "from": 1848,
+    "to": 1848
+  },
+  {
+    "surname": "Milik",
+    "count": 1,
+    "from": 1834,
+    "to": 1834
+  },
+  {
+    "surname": "Milley",
+    "count": 1,
+    "from": 1819,
+    "to": 1819
+  },
+  {
+    "surname": "Millig",
+    "count": 1,
+    "from": 1805,
+    "to": 1805
+  },
+  {
+    "surname": "Miszing",
+    "count": 1,
+    "from": 1840,
+    "to": 1840
+  },
+  {
+    "surname": "Mraoving",
+    "count": 1,
+    "from": 1834,
+    "to": 1834
+  },
+  {
+    "surname": "Muc",
+    "count": 1,
+    "from": 1878,
+    "to": 1878
+  },
+  {
+    "surname": "Mullig",
+    "count": 1,
+    "from": 1818,
+    "to": 1818
+  },
+  {
+    "surname": "Musizh",
+    "count": 1,
+    "from": 1844,
+    "to": 1844
+  },
+  {
+    "surname": "Orh",
+    "count": 1,
+    "from": 1841,
+    "to": 1841
+  },
+  {
+    "surname": "Pahor",
+    "count": 1,
+    "from": 1809,
+    "to": 1809
+  },
+  {
+    "surname": "Pakshek",
+    "count": 1,
+    "from": 1842,
+    "to": 1842
+  },
+  {
+    "surname": "Pehlitz",
+    "count": 1,
+    "from": 1805,
+    "to": 1805
+  },
+  {
+    "surname": "Pehlizh",
+    "count": 1,
+    "from": 1841,
+    "to": 1841
+  },
+  {
+    "surname": "Perdirz",
+    "count": 1,
+    "from": 1836,
+    "to": 1836
+  },
+  {
+    "surname": "Pesdirza",
+    "count": 1,
+    "from": 1839,
+    "to": 1839
+  },
+  {
+    "surname": "Petshek",
+    "count": 1,
+    "from": 1841,
+    "to": 1841
+  },
+  {
+    "surname": "Pilla",
+    "count": 1,
+    "from": 1819,
+    "to": 1819
+  },
+  {
+    "surname": "Pirshnizka",
+    "count": 1,
+    "from": 1844,
+    "to": 1844
+  },
+  {
+    "surname": "Plušič",
+    "count": 1,
+    "from": 1881,
+    "to": 1881
+  },
+  {
+    "surname": "Popizh",
+    "count": 1,
+    "from": 1834,
+    "to": 1834
+  },
+  {
+    "surname": "Posalle",
+    "count": 1,
+    "from": 1856,
+    "to": 1856
+  },
+  {
+    "surname": "Poscheg",
+    "count": 1,
+    "from": 1804,
+    "to": 1804
+  },
+  {
+    "surname": "Posegh",
+    "count": 1,
+    "from": 1807,
+    "to": 1807
+  },
+  {
+    "surname": "Pozderoz",
+    "count": 1,
+    "from": 1806,
+    "to": 1806
+  },
+  {
+    "surname": "Rinn",
+    "count": 1,
+    "from": 1826,
+    "to": 1826
+  },
+  {
+    "surname": "Rush",
+    "count": 1,
+    "from": 1840,
+    "to": 1840
+  },
+  {
+    "surname": "Rushe",
+    "count": 1,
+    "from": 1843,
+    "to": 1843
+  },
+  {
+    "surname": "Russ",
+    "count": 1,
+    "from": 1820,
+    "to": 1820
+  },
+  {
+    "surname": "Sakofschitsch",
+    "count": 1,
+    "from": 1812,
+    "to": 1812
+  },
+  {
+    "surname": "Savab",
+    "count": 1,
+    "from": 1798,
+    "to": 1798
+  },
+  {
+    "surname": "Schimaz",
+    "count": 1,
+    "from": 1799,
+    "to": 1799
+  },
+  {
+    "surname": "Schimegh",
+    "count": 1,
+    "from": 1798,
+    "to": 1798
+  },
+  {
+    "surname": "Schinitz",
+    "count": 1,
+    "from": 1826,
+    "to": 1826
+  },
+  {
+    "surname": "Schlager",
+    "count": 1,
+    "from": 1809,
+    "to": 1809
+  },
+  {
+    "surname": "Shemiz",
+    "count": 1,
+    "from": 1832,
+    "to": 1832
+  },
+  {
+    "surname": "Shimitz",
+    "count": 1,
+    "from": 1819,
+    "to": 1819
+  },
+  {
+    "surname": "Shimoz",
+    "count": 1,
+    "from": 1832,
+    "to": 1832
+  },
+  {
+    "surname": "Shimuz",
+    "count": 1,
+    "from": 1798,
+    "to": 1798
+  },
+  {
+    "surname": "Shunzhizh",
+    "count": 1,
+    "from": 1834,
+    "to": 1834
+  },
+  {
+    "surname": "Simech",
+    "count": 1,
+    "from": 1798,
+    "to": 1798
+  },
+  {
+    "surname": "Simic",
+    "count": 1,
+    "from": 1878,
+    "to": 1878
+  },
+  {
+    "surname": "Simmez",
+    "count": 1,
+    "from": 1800,
+    "to": 1800
+  },
+  {
+    "surname": "Stenzel",
+    "count": 1,
+    "from": 1838,
+    "to": 1838
+  },
+  {
+    "surname": "Stotveya",
+    "count": 1,
+    "from": 1838,
+    "to": 1838
+  },
+  {
+    "surname": "Strausch",
+    "count": 1,
+    "from": 1811,
+    "to": 1811
+  },
+  {
+    "surname": "Strebz",
+    "count": 1,
+    "from": 1803,
+    "to": 1803
+  },
+  {
+    "surname": "Suab",
+    "count": 1,
+    "from": 1805,
+    "to": 1805
+  },
+  {
+    "surname": "Tillak",
+    "count": 1,
+    "from": 1811,
+    "to": 1811
+  },
+  {
+    "surname": "Tomažinčič",
+    "count": 1,
+    "from": 1881,
+    "to": 1881
+  },
+  {
+    "surname": "Trafschich",
+    "count": 1,
+    "from": 1805,
+    "to": 1805
+  },
+  {
+    "surname": "Urch",
+    "count": 1,
+    "from": 1810,
+    "to": 1810
+  },
+  {
+    "surname": "Uurech",
+    "count": 1,
+    "from": 1828,
+    "to": 1828
+  },
+  {
+    "surname": "Verbitsch",
+    "count": 1,
+    "from": 1827,
+    "to": 1827
+  },
+  {
+    "surname": "Verbizha",
+    "count": 1,
+    "from": 1838,
+    "to": 1838
+  },
+  {
+    "surname": "Veseligh",
+    "count": 1,
+    "from": 1831,
+    "to": 1831
+  },
+  {
+    "surname": "Vich",
+    "count": 1,
+    "from": 1833,
+    "to": 1833
+  },
+  {
+    "surname": "Vukamich",
+    "count": 1,
+    "from": 1801,
+    "to": 1801
+  },
+  {
+    "surname": "Vurih",
+    "count": 1,
+    "from": 1799,
+    "to": 1799
+  },
+  {
+    "surname": "Willik",
+    "count": 1,
+    "from": 1824,
+    "to": 1824
+  },
+  {
+    "surname": "Wältrich",
+    "count": 1,
+    "from": 1832,
+    "to": 1832
+  },
+  {
+    "surname": "Zhizhek",
+    "count": 1,
+    "from": 1840,
+    "to": 1840
+  },
+  {
+    "surname": "Zoiren",
+    "count": 1,
+    "from": 1841,
+    "to": 1841
+  },
+  {
+    "surname": "~]",
+    "count": 1,
+    "from": 1846,
+    "to": 1846
+  },
+  {
+    "surname": "Štrucelj",
+    "count": 1,
+    "from": 1862,
+    "to": 1862
+  }
+];
+
+export const FULL_SURNAMES_FATHER: FullSurname[] = [
+  {
+    "surname": "Brinc",
+    "count": 99,
+    "from": 1797,
+    "to": 1885
+  },
+  {
+    "surname": "Jakoščič",
+    "count": 80,
+    "from": 1829,
+    "to": 1884
+  },
+  {
+    "surname": "Križan",
+    "count": 69,
+    "from": 1797,
+    "to": 1885
+  },
+  {
+    "surname": "Klobučar",
+    "count": 58,
+    "from": 1802,
+    "to": 1885
+  },
+  {
+    "surname": "Filak",
+    "count": 57,
+    "from": 1797,
+    "to": 1885
+  },
+  {
+    "surname": "Šimec",
+    "count": 54,
+    "from": 1797,
+    "to": 1883
+  },
+  {
+    "surname": "Pedirz",
+    "count": 51,
+    "from": 1835,
+    "to": 1856
+  },
+  {
+    "surname": "Pezdirec",
+    "count": 51,
+    "from": 1861,
+    "to": 1885
+  },
+  {
+    "surname": "Šimic",
+    "count": 34,
+    "from": 1830,
+    "to": 1876
+  },
+  {
+    "surname": "Jakovčič",
+    "count": 28,
+    "from": 1800,
+    "to": 1828
+  },
+  {
+    "surname": "Krischan",
+    "count": 27,
+    "from": 1837,
+    "to": 1854
+  },
+  {
+    "surname": "Husič",
+    "count": 26,
+    "from": 1830,
+    "to": 1880
+  },
+  {
+    "surname": "Požek",
+    "count": 25,
+    "from": 1803,
+    "to": 1885
+  },
+  {
+    "surname": "Pošek",
+    "count": 22,
+    "from": 1829,
+    "to": 1858
+  },
+  {
+    "surname": "Milch",
+    "count": 21,
+    "from": 1837,
+    "to": 1862
+  },
+  {
+    "surname": "Millek",
+    "count": 20,
+    "from": 1797,
+    "to": 1829
+  },
+  {
+    "surname": "Pesdirz",
+    "count": 20,
+    "from": 1819,
+    "to": 1837
+  },
+  {
+    "surname": "Strauss",
+    "count": 20,
+    "from": 1817,
+    "to": 1839
+  },
+  {
+    "surname": "Pezdirc",
+    "count": 19,
+    "from": 1805,
+    "to": 1818
+  },
+  {
+    "surname": "Milek",
+    "count": 17,
+    "from": 1801,
+    "to": 1884
+  },
+  {
+    "surname": "Peček",
+    "count": 16,
+    "from": 1858,
+    "to": 1871
+  },
+  {
+    "surname": "Kure",
+    "count": 15,
+    "from": 1825,
+    "to": 1884
+  },
+  {
+    "surname": "Strucelj",
+    "count": 15,
+    "from": 1824,
+    "to": 1882
+  },
+  {
+    "surname": "Urh",
+    "count": 15,
+    "from": 1801,
+    "to": 1884
+  },
+  {
+    "surname": "Strauß",
+    "count": 14,
+    "from": 1849,
+    "to": 1860
+  },
+  {
+    "surname": "Urik",
+    "count": 14,
+    "from": 1810,
+    "to": 1866
+  },
+  {
+    "surname": "Krišan",
+    "count": 13,
+    "from": 1826,
+    "to": 1837
+  },
+  {
+    "surname": "Simić",
+    "count": 12,
+    "from": 1855,
+    "to": 1865
+  },
+  {
+    "surname": "Totter",
+    "count": 12,
+    "from": 1859,
+    "to": 1883
+  },
+  {
+    "surname": "Šunič",
+    "count": 12,
+    "from": 1804,
+    "to": 1849
+  },
+  {
+    "surname": "Perdirec",
+    "count": 11,
+    "from": 1858,
+    "to": 1883
+  },
+  {
+    "surname": "Želko",
+    "count": 11,
+    "from": 1860,
+    "to": 1874
+  },
+  {
+    "surname": "Pederz",
+    "count": 9,
+    "from": 1797,
+    "to": 1804
+  },
+  {
+    "surname": "Brodarič",
+    "count": 8,
+    "from": 1865,
+    "to": 1884
+  },
+  {
+    "surname": "Deklič",
+    "count": 8,
+    "from": 1830,
+    "to": 1844
+  },
+  {
+    "surname": "Malešič",
+    "count": 8,
+    "from": 1805,
+    "to": 1859
+  },
+  {
+    "surname": "Šimić",
+    "count": 8,
+    "from": 1857,
+    "to": 1874
+  },
+  {
+    "surname": "Štrucelj",
+    "count": 8,
+    "from": 1867,
+    "to": 1875
+  },
+  {
+    "surname": "Željko",
+    "count": 8,
+    "from": 1862,
+    "to": 1885
+  },
+  {
+    "surname": "Križe",
+    "count": 7,
+    "from": 1857,
+    "to": 1883
+  },
+  {
+    "surname": "Pefsdiertz",
+    "count": 7,
+    "from": 1802,
+    "to": 1804
+  },
+  {
+    "surname": "Pošeg",
+    "count": 7,
+    "from": 1820,
+    "to": 1827
+  },
+  {
+    "surname": "Stubler",
+    "count": 7,
+    "from": 1823,
+    "to": 1858
+  },
+  {
+    "surname": "Thianich",
+    "count": 7,
+    "from": 1836,
+    "to": 1852
+  },
+  {
+    "surname": "Vuk",
+    "count": 7,
+    "from": 1830,
+    "to": 1846
+  },
+  {
+    "surname": "Šelko",
+    "count": 7,
+    "from": 1820,
+    "to": 1832
+  },
+  {
+    "surname": "Štraus",
+    "count": 7,
+    "from": 1859,
+    "to": 1871
+  },
+  {
+    "surname": "Žunič",
+    "count": 7,
+    "from": 1859,
+    "to": 1883
+  },
+  {
+    "surname": "Brula",
+    "count": 6,
+    "from": 1805,
+    "to": 1826
+  },
+  {
+    "surname": "Dragoš",
+    "count": 6,
+    "from": 1841,
+    "to": 1874
+  },
+  {
+    "surname": "Husić",
+    "count": 6,
+    "from": 1868,
+    "to": 1873
+  },
+  {
+    "surname": "Kambič",
+    "count": 6,
+    "from": 1871,
+    "to": 1882
+  },
+  {
+    "surname": "Klebec",
+    "count": 6,
+    "from": 1814,
+    "to": 1877
+  },
+  {
+    "surname": "Kralj",
+    "count": 6,
+    "from": 1802,
+    "to": 1885
+  },
+  {
+    "surname": "Lozar",
+    "count": 6,
+    "from": 1873,
+    "to": 1884
+  },
+  {
+    "surname": "Ludwig",
+    "count": 6,
+    "from": 1846,
+    "to": 1854
+  },
+  {
+    "surname": "Straus",
+    "count": 6,
+    "from": 1797,
+    "to": 1879
+  },
+  {
+    "surname": "Verbičar",
+    "count": 6,
+    "from": 1831,
+    "to": 1875
+  },
+  {
+    "surname": "Verbiščar",
+    "count": 6,
+    "from": 1861,
+    "to": 1872
+  },
+  {
+    "surname": "Brinz",
+    "count": 5,
+    "from": 1799,
+    "to": 1829
+  },
+  {
+    "surname": "Dehlich",
+    "count": 5,
+    "from": 1798,
+    "to": 1805
+  },
+  {
+    "surname": "Dehlič",
+    "count": 5,
+    "from": 1868,
+    "to": 1880
+  },
+  {
+    "surname": "Jurajščič",
+    "count": 5,
+    "from": 1830,
+    "to": 1855
+  },
+  {
+    "surname": "Kral",
+    "count": 5,
+    "from": 1810,
+    "to": 1824
+  },
+  {
+    "surname": "Krizan",
+    "count": 5,
+    "from": 1858,
+    "to": 1864
+  },
+  {
+    "surname": "Kurre",
+    "count": 5,
+    "from": 1819,
+    "to": 1831
+  },
+  {
+    "surname": "Lirič",
+    "count": 5,
+    "from": 1845,
+    "to": 1855
+  },
+  {
+    "surname": "Michalič",
+    "count": 5,
+    "from": 1850,
+    "to": 1854
+  },
+  {
+    "surname": "Mrasing",
+    "count": 5,
+    "from": 1834,
+    "to": 1841
+  },
+  {
+    "surname": "Muc",
+    "count": 5,
+    "from": 1866,
+    "to": 1876
+  },
+  {
+    "surname": "Peddirz",
+    "count": 5,
+    "from": 1828,
+    "to": 1838
+  },
+  {
+    "surname": "Ruban",
+    "count": 5,
+    "from": 1848,
+    "to": 1856
+  },
+  {
+    "surname": "Dragos",
+    "count": 4,
+    "from": 1861,
+    "to": 1868
+  },
+  {
+    "surname": "Hušič",
+    "count": 4,
+    "from": 1822,
+    "to": 1885
+  },
+  {
+    "surname": "Kraus",
+    "count": 4,
+    "from": 1862,
+    "to": 1865
+  },
+  {
+    "surname": "Leparec",
+    "count": 4,
+    "from": 1800,
+    "to": 1820
+  },
+  {
+    "surname": "Lustik",
+    "count": 4,
+    "from": 1847,
+    "to": 1853
+  },
+  {
+    "surname": "Millik",
+    "count": 4,
+    "from": 1869,
+    "to": 1872
+  },
+  {
+    "surname": "Novak",
+    "count": 4,
+    "from": 1820,
+    "to": 1853
+  },
+  {
+    "surname": "Pidirz",
+    "count": 4,
+    "from": 1830,
+    "to": 1833
+  },
+  {
+    "surname": "Shimez",
+    "count": 4,
+    "from": 1797,
+    "to": 1799
+  },
+  {
+    "surname": "Verbič",
+    "count": 4,
+    "from": 1818,
+    "to": 1827
+  },
+  {
+    "surname": "Županič",
+    "count": 4,
+    "from": 1879,
+    "to": 1885
+  },
+  {
+    "surname": "Bula",
+    "count": 3,
+    "from": 1840,
+    "to": 1845
+  },
+  {
+    "surname": "Cvitkovič",
+    "count": 3,
+    "from": 1813,
+    "to": 1830
+  },
+  {
+    "surname": "Feliak",
+    "count": 3,
+    "from": 1800,
+    "to": 1804
+  },
+  {
+    "surname": "Hlebec",
+    "count": 3,
+    "from": 1880,
+    "to": 1885
+  },
+  {
+    "surname": "Krisan",
+    "count": 3,
+    "from": 1801,
+    "to": 1801
+  },
+  {
+    "surname": "Krucel",
+    "count": 3,
+    "from": 1861,
+    "to": 1865
+  },
+  {
+    "surname": "Kuhar",
+    "count": 3,
+    "from": 1880,
+    "to": 1883
+  },
+  {
+    "surname": "Lasič",
+    "count": 3,
+    "from": 1880,
+    "to": 1884
+  },
+  {
+    "surname": "Loparz",
+    "count": 3,
+    "from": 1823,
+    "to": 1831
+  },
+  {
+    "surname": "Papič",
+    "count": 3,
+    "from": 1883,
+    "to": 1885
+  },
+  {
+    "surname": "Simonič",
+    "count": 3,
+    "from": 1847,
+    "to": 1853
+  },
+  {
+    "surname": "Tošer",
+    "count": 3,
+    "from": 1837,
+    "to": 1845
+  },
+  {
+    "surname": "Vurič",
+    "count": 3,
+    "from": 1819,
+    "to": 1823
+  },
+  {
+    "surname": "Weiß",
+    "count": 3,
+    "from": 1850,
+    "to": 1855
+  },
+  {
+    "surname": "Besdirz",
+    "count": 2,
+    "from": 1808,
+    "to": 1808
+  },
+  {
+    "surname": "Brincz",
+    "count": 2,
+    "from": 1798,
+    "to": 1799
+  },
+  {
+    "surname": "Fillak",
+    "count": 2,
+    "from": 1804,
+    "to": 1829
+  },
+  {
+    "surname": "Jaklevič",
+    "count": 2,
+    "from": 1863,
+    "to": 1885
+  },
+  {
+    "surname": "Jakovchich",
+    "count": 2,
+    "from": 1800,
+    "to": 1800
+  },
+  {
+    "surname": "Kambiž",
+    "count": 2,
+    "from": 1808,
+    "to": 1810
+  },
+  {
+    "surname": "Kelko",
+    "count": 2,
+    "from": 1835,
+    "to": 1838
+  },
+  {
+    "surname": "Krucelj",
+    "count": 2,
+    "from": 1864,
+    "to": 1865
+  },
+  {
+    "surname": "Kubleš",
+    "count": 2,
+    "from": 1838,
+    "to": 1841
+  },
+  {
+    "surname": "Leisig",
+    "count": 2,
+    "from": 1850,
+    "to": 1852
+  },
+  {
+    "surname": "Lukinič",
+    "count": 2,
+    "from": 1811,
+    "to": 1813
+  },
+  {
+    "surname": "Mihelič",
+    "count": 2,
+    "from": 1848,
+    "to": 1858
+  },
+  {
+    "surname": "Milih",
+    "count": 2,
+    "from": 1871,
+    "to": 1871
+  },
+  {
+    "surname": "Milik",
+    "count": 2,
+    "from": 1858,
+    "to": 1868
+  },
+  {
+    "surname": "Milič",
+    "count": 2,
+    "from": 1834,
+    "to": 1834
+  },
+  {
+    "surname": "Padirec",
+    "count": 2,
+    "from": 1857,
+    "to": 1876
+  },
+  {
+    "surname": "Paul",
+    "count": 2,
+    "from": 1849,
+    "to": 1851
+  },
+  {
+    "surname": "Požeg",
+    "count": 2,
+    "from": 1818,
+    "to": 1821
+  },
+  {
+    "surname": "Rogančič",
+    "count": 2,
+    "from": 1847,
+    "to": 1849
+  },
+  {
+    "surname": "Schimetz",
+    "count": 2,
+    "from": 1803,
+    "to": 1809
+  },
+  {
+    "surname": "Shimaz",
+    "count": 2,
+    "from": 1798,
+    "to": 1799
+  },
+  {
+    "surname": "Skala",
+    "count": 2,
+    "from": 1831,
+    "to": 1850
+  },
+  {
+    "surname": "Stipanič",
+    "count": 2,
+    "from": 1810,
+    "to": 1813
+  },
+  {
+    "surname": "Strucel",
+    "count": 2,
+    "from": 1858,
+    "to": 1862
+  },
+  {
+    "surname": "Tomašič",
+    "count": 2,
+    "from": 1850,
+    "to": 1854
+  },
+  {
+    "surname": "Tonc",
+    "count": 2,
+    "from": 1849,
+    "to": 1849
+  },
+  {
+    "surname": "Vrik",
+    "count": 2,
+    "from": 1831,
+    "to": 1835
+  },
+  {
+    "surname": "Šimonig",
+    "count": 2,
+    "from": 1842,
+    "to": 1844
+  },
+  {
+    "surname": "Šulbe",
+    "count": 2,
+    "from": 1848,
+    "to": 1854
+  },
+  {
+    "surname": "Žunić",
+    "count": 2,
+    "from": 1868,
+    "to": 1875
+  },
+  {
+    "surname": "Županić",
+    "count": 2,
+    "from": 1876,
+    "to": 1878
+  },
+  {
+    "surname": "Adlešič",
+    "count": 1,
+    "from": 1880,
+    "to": 1880
+  },
+  {
+    "surname": "Anders",
+    "count": 1,
+    "from": 1848,
+    "to": 1848
+  },
+  {
+    "surname": "Bala",
+    "count": 1,
+    "from": 1855,
+    "to": 1855
+  },
+  {
+    "surname": "Besderz",
+    "count": 1,
+    "from": 1799,
+    "to": 1799
+  },
+  {
+    "surname": "Bosheg",
+    "count": 1,
+    "from": 1799,
+    "to": 1799
+  },
+  {
+    "surname": "Brankal",
+    "count": 1,
+    "from": 1797,
+    "to": 1797
+  },
+  {
+    "surname": "Brinec",
+    "count": 1,
+    "from": 1885,
+    "to": 1885
+  },
+  {
+    "surname": "Brintz",
+    "count": 1,
+    "from": 1802,
+    "to": 1802
+  },
+  {
+    "surname": "Bull",
+    "count": 1,
+    "from": 1846,
+    "to": 1846
+  },
+  {
+    "surname": "Cuzinich",
+    "count": 1,
+    "from": 1799,
+    "to": 1799
+  },
+  {
+    "surname": "Dehlić",
+    "count": 1,
+    "from": 1864,
+    "to": 1864
+  },
+  {
+    "surname": "Dichner",
+    "count": 1,
+    "from": 1822,
+    "to": 1822
+  },
+  {
+    "surname": "Drulla",
+    "count": 1,
+    "from": 1802,
+    "to": 1802
+  },
+  {
+    "surname": "Duttar",
+    "count": 1,
+    "from": 1878,
+    "to": 1878
+  },
+  {
+    "surname": "Felezh",
+    "count": 1,
+    "from": 1809,
+    "to": 1809
+  },
+  {
+    "surname": "Feljak",
+    "count": 1,
+    "from": 1803,
+    "to": 1803
+  },
+  {
+    "surname": "Filič",
+    "count": 1,
+    "from": 1798,
+    "to": 1798
+  },
+  {
+    "surname": "Fischer",
+    "count": 1,
+    "from": 1828,
+    "to": 1828
+  },
+  {
+    "surname": "Fyljak",
+    "count": 1,
+    "from": 1801,
+    "to": 1801
+  },
+  {
+    "surname": "Galathin",
+    "count": 1,
+    "from": 1810,
+    "to": 1810
+  },
+  {
+    "surname": "Handler",
+    "count": 1,
+    "from": 1827,
+    "to": 1827
+  },
+  {
+    "surname": "Hlebez",
+    "count": 1,
+    "from": 1798,
+    "to": 1798
+  },
+  {
+    "surname": "Hudič",
+    "count": 1,
+    "from": 1815,
+    "to": 1815
+  },
+  {
+    "surname": "Hufič",
+    "count": 1,
+    "from": 1825,
+    "to": 1825
+  },
+  {
+    "surname": "Hurich",
+    "count": 1,
+    "from": 1808,
+    "to": 1808
+  },
+  {
+    "surname": "Hušić",
+    "count": 1,
+    "from": 1866,
+    "to": 1866
+  },
+  {
+    "surname": "Jaklitsch",
+    "count": 1,
+    "from": 1807,
+    "to": 1807
+  },
+  {
+    "surname": "Jaklić",
+    "count": 1,
+    "from": 1884,
+    "to": 1884
+  },
+  {
+    "surname": "Jamnik",
+    "count": 1,
+    "from": 1826,
+    "to": 1826
+  },
+  {
+    "surname": "Janežič",
+    "count": 1,
+    "from": 1853,
+    "to": 1853
+  },
+  {
+    "surname": "Jankovič",
+    "count": 1,
+    "from": 1812,
+    "to": 1812
+  },
+  {
+    "surname": "Janovčič",
+    "count": 1,
+    "from": 1828,
+    "to": 1828
+  },
+  {
+    "surname": "Jaslevich",
+    "count": 1,
+    "from": 1798,
+    "to": 1798
+  },
+  {
+    "surname": "Jasovchich",
+    "count": 1,
+    "from": 1798,
+    "to": 1798
+  },
+  {
+    "surname": "Jastlevich",
+    "count": 1,
+    "from": 1797,
+    "to": 1797
+  },
+  {
+    "surname": "Jastovshich",
+    "count": 1,
+    "from": 1797,
+    "to": 1797
+  },
+  {
+    "surname": "Jorgevchich",
+    "count": 1,
+    "from": 1798,
+    "to": 1798
+  },
+  {
+    "surname": "Josefchich",
+    "count": 1,
+    "from": 1799,
+    "to": 1799
+  },
+  {
+    "surname": "Jurajevčič",
+    "count": 1,
+    "from": 1804,
+    "to": 1804
+  },
+  {
+    "surname": "Jurajčič",
+    "count": 1,
+    "from": 1845,
+    "to": 1845
+  },
+  {
+    "surname": "Jurich",
+    "count": 1,
+    "from": 1797,
+    "to": 1797
+  },
+  {
+    "surname": "Juritsch",
+    "count": 1,
+    "from": 1800,
+    "to": 1800
+  },
+  {
+    "surname": "Jurjefčič",
+    "count": 1,
+    "from": 1858,
+    "to": 1858
+  },
+  {
+    "surname": "Jurojevchich",
+    "count": 1,
+    "from": 1798,
+    "to": 1798
+  },
+  {
+    "surname": "Jutkovich",
+    "count": 1,
+    "from": 1797,
+    "to": 1797
+  },
+  {
+    "surname": "Klebez",
+    "count": 1,
+    "from": 1807,
+    "to": 1807
+  },
+  {
+    "surname": "Klebushar",
+    "count": 1,
+    "from": 1807,
+    "to": 1807
+  },
+  {
+    "surname": "Klebušar",
+    "count": 1,
+    "from": 1809,
+    "to": 1809
+  },
+  {
+    "surname": "Klepec",
+    "count": 1,
+    "from": 1844,
+    "to": 1844
+  },
+  {
+    "surname": "Kraal",
+    "count": 1,
+    "from": 1801,
+    "to": 1801
+  },
+  {
+    "surname": "Kraelgel",
+    "count": 1,
+    "from": 1804,
+    "to": 1804
+  },
+  {
+    "surname": "Kraill",
+    "count": 1,
+    "from": 1812,
+    "to": 1812
+  },
+  {
+    "surname": "Krasovec",
+    "count": 1,
+    "from": 1882,
+    "to": 1882
+  },
+  {
+    "surname": "Krijchan",
+    "count": 1,
+    "from": 1798,
+    "to": 1798
+  },
+  {
+    "surname": "Krishan",
+    "count": 1,
+    "from": 1798,
+    "to": 1798
+  },
+  {
+    "surname": "Križ",
+    "count": 1,
+    "from": 1878,
+    "to": 1878
+  },
+  {
+    "surname": "Kukinich",
+    "count": 1,
+    "from": 1803,
+    "to": 1803
+  },
+  {
+    "surname": "Kune",
+    "count": 1,
+    "from": 1817,
+    "to": 1817
+  },
+  {
+    "surname": "Leparez",
+    "count": 1,
+    "from": 1797,
+    "to": 1797
+  },
+  {
+    "surname": "Lipp",
+    "count": 1,
+    "from": 1812,
+    "to": 1812
+  },
+  {
+    "surname": "Lobutschar",
+    "count": 1,
+    "from": 1804,
+    "to": 1804
+  },
+  {
+    "surname": "Lukemitch",
+    "count": 1,
+    "from": 1801,
+    "to": 1801
+  },
+  {
+    "surname": "Lukenitsch",
+    "count": 1,
+    "from": 1809,
+    "to": 1809
+  },
+  {
+    "surname": "Lukenič",
+    "count": 1,
+    "from": 1820,
+    "to": 1820
+  },
+  {
+    "surname": "Lukinitsch",
+    "count": 1,
+    "from": 1806,
+    "to": 1806
+  },
+  {
+    "surname": "Luxanitsch",
+    "count": 1,
+    "from": 1803,
+    "to": 1803
+  },
+  {
+    "surname": "Maletich",
+    "count": 1,
+    "from": 1798,
+    "to": 1798
+  },
+  {
+    "surname": "Mallefitsch",
+    "count": 1,
+    "from": 1803,
+    "to": 1803
+  },
+  {
+    "surname": "Mihalič",
+    "count": 1,
+    "from": 1849,
+    "to": 1849
+  },
+  {
+    "surname": "Milach",
+    "count": 1,
+    "from": 1810,
+    "to": 1810
+  },
+  {
+    "surname": "Milich",
+    "count": 1,
+    "from": 1868,
+    "to": 1868
+  },
+  {
+    "surname": "Milleg",
+    "count": 1,
+    "from": 1802,
+    "to": 1802
+  },
+  {
+    "surname": "Munič",
+    "count": 1,
+    "from": 1838,
+    "to": 1838
+  },
+  {
+    "surname": "Munzal",
+    "count": 1,
+    "from": 1831,
+    "to": 1831
+  },
+  {
+    "surname": "Muz",
+    "count": 1,
+    "from": 1844,
+    "to": 1844
+  },
+  {
+    "surname": "N",
+    "count": 1,
+    "from": 1845,
+    "to": 1845
+  },
+  {
+    "surname": "Nessar",
+    "count": 1,
+    "from": 1805,
+    "to": 1805
+  },
+  {
+    "surname": "Oswald",
+    "count": 1,
+    "from": 1813,
+    "to": 1813
+  },
+  {
+    "surname": "Perdič",
+    "count": 1,
+    "from": 1878,
+    "to": 1878
+  },
+  {
+    "surname": "Pereg",
+    "count": 1,
+    "from": 1801,
+    "to": 1801
+  },
+  {
+    "surname": "Pichler",
+    "count": 1,
+    "from": 1819,
+    "to": 1819
+  },
+  {
+    "surname": "Pijek",
+    "count": 1,
+    "from": 1879,
+    "to": 1879
+  },
+  {
+    "surname": "Plažič",
+    "count": 1,
+    "from": 1849,
+    "to": 1849
+  },
+  {
+    "surname": "Plut",
+    "count": 1,
+    "from": 1847,
+    "to": 1847
+  },
+  {
+    "surname": "Poderz",
+    "count": 1,
+    "from": 1805,
+    "to": 1805
+  },
+  {
+    "surname": "Poderzau",
+    "count": 1,
+    "from": 1805,
+    "to": 1805
+  },
+  {
+    "surname": "Porin",
+    "count": 1,
+    "from": 1880,
+    "to": 1880
+  },
+  {
+    "surname": "Poseg",
+    "count": 1,
+    "from": 1805,
+    "to": 1805
+  },
+  {
+    "surname": "Posseg",
+    "count": 1,
+    "from": 1817,
+    "to": 1817
+  },
+  {
+    "surname": "Postheg",
+    "count": 1,
+    "from": 1799,
+    "to": 1799
+  },
+  {
+    "surname": "Pousheg",
+    "count": 1,
+    "from": 1818,
+    "to": 1818
+  },
+  {
+    "surname": "Poček",
+    "count": 1,
+    "from": 1885,
+    "to": 1885
+  },
+  {
+    "surname": "Prajs",
+    "count": 1,
+    "from": 1844,
+    "to": 1844
+  },
+  {
+    "surname": "Princz",
+    "count": 1,
+    "from": 1797,
+    "to": 1797
+  },
+  {
+    "surname": "Punitich",
+    "count": 1,
+    "from": 1797,
+    "to": 1797
+  },
+  {
+    "surname": "Pštirč",
+    "count": 1,
+    "from": 1847,
+    "to": 1847
+  },
+  {
+    "surname": "Radanovič",
+    "count": 1,
+    "from": 1884,
+    "to": 1884
+  },
+  {
+    "surname": "Rezar",
+    "count": 1,
+    "from": 1814,
+    "to": 1814
+  },
+  {
+    "surname": "Ruman",
+    "count": 1,
+    "from": 1852,
+    "to": 1852
+  },
+  {
+    "surname": "Schimety",
+    "count": 1,
+    "from": 1802,
+    "to": 1802
+  },
+  {
+    "surname": "Schimez",
+    "count": 1,
+    "from": 1799,
+    "to": 1799
+  },
+  {
+    "surname": "Schunitsch",
+    "count": 1,
+    "from": 1803,
+    "to": 1803
+  },
+  {
+    "surname": "Segina",
+    "count": 1,
+    "from": 1797,
+    "to": 1797
+  },
+  {
+    "surname": "Seselirz",
+    "count": 1,
+    "from": 1808,
+    "to": 1808
+  },
+  {
+    "surname": "Shupkitsch",
+    "count": 1,
+    "from": 1811,
+    "to": 1811
+  },
+  {
+    "surname": "Simacz",
+    "count": 1,
+    "from": 1808,
+    "to": 1808
+  },
+  {
+    "surname": "Simez",
+    "count": 1,
+    "from": 1800,
+    "to": 1800
+  },
+  {
+    "surname": "Stabler",
+    "count": 1,
+    "from": 1864,
+    "to": 1864
+  },
+  {
+    "surname": "Stepanich",
+    "count": 1,
+    "from": 1806,
+    "to": 1806
+  },
+  {
+    "surname": "Stipanich",
+    "count": 1,
+    "from": 1807,
+    "to": 1807
+  },
+  {
+    "surname": "Strac",
+    "count": 1,
+    "from": 1830,
+    "to": 1830
+  },
+  {
+    "surname": "Strand",
+    "count": 1,
+    "from": 1875,
+    "to": 1875
+  },
+  {
+    "surname": "Struber",
+    "count": 1,
+    "from": 1830,
+    "to": 1830
+  },
+  {
+    "surname": "Strufs",
+    "count": 1,
+    "from": 1799,
+    "to": 1799
+  },
+  {
+    "surname": "Stua",
+    "count": 1,
+    "from": 1877,
+    "to": 1877
+  },
+  {
+    "surname": "Stubel",
+    "count": 1,
+    "from": 1828,
+    "to": 1828
+  },
+  {
+    "surname": "Sunenitsch",
+    "count": 1,
+    "from": 1809,
+    "to": 1809
+  },
+  {
+    "surname": "Sunich",
+    "count": 1,
+    "from": 1808,
+    "to": 1808
+  },
+  {
+    "surname": "Sunitch",
+    "count": 1,
+    "from": 1799,
+    "to": 1799
+  },
+  {
+    "surname": "Sušteršič",
+    "count": 1,
+    "from": 1884,
+    "to": 1884
+  },
+  {
+    "surname": "Tillak",
+    "count": 1,
+    "from": 1799,
+    "to": 1799
+  },
+  {
+    "surname": "Tomas",
+    "count": 1,
+    "from": 1806,
+    "to": 1806
+  },
+  {
+    "surname": "Tomić",
+    "count": 1,
+    "from": 1858,
+    "to": 1858
+  },
+  {
+    "surname": "Urich",
+    "count": 1,
+    "from": 1808,
+    "to": 1808
+  },
+  {
+    "surname": "Urih",
+    "count": 1,
+    "from": 1802,
+    "to": 1802
+  },
+  {
+    "surname": "Veith",
+    "count": 1,
+    "from": 1831,
+    "to": 1831
+  },
+  {
+    "surname": "Verih",
+    "count": 1,
+    "from": 1825,
+    "to": 1825
+  },
+  {
+    "surname": "Vireth",
+    "count": 1,
+    "from": 1827,
+    "to": 1827
+  },
+  {
+    "surname": "Vith",
+    "count": 1,
+    "from": 1799,
+    "to": 1799
+  },
+  {
+    "surname": "Vlašič",
+    "count": 1,
+    "from": 1878,
+    "to": 1878
+  },
+  {
+    "surname": "Vov",
+    "count": 1,
+    "from": 1805,
+    "to": 1805
+  },
+  {
+    "surname": "Vrek",
+    "count": 1,
+    "from": 1828,
+    "to": 1828
+  },
+  {
+    "surname": "Vukanich",
+    "count": 1,
+    "from": 1807,
+    "to": 1807
+  },
+  {
+    "surname": "Vurich",
+    "count": 1,
+    "from": 1804,
+    "to": 1804
+  },
+  {
+    "surname": "Wablen",
+    "count": 1,
+    "from": 1851,
+    "to": 1851
+  },
+  {
+    "surname": "Waleschich",
+    "count": 1,
+    "from": 1801,
+    "to": 1801
+  },
+  {
+    "surname": "Wittrich",
+    "count": 1,
+    "from": 1830,
+    "to": 1830
+  },
+  {
+    "surname": "Wurich",
+    "count": 1,
+    "from": 1811,
+    "to": 1811
+  },
+  {
+    "surname": "Ziegler",
+    "count": 1,
+    "from": 1827,
+    "to": 1827
+  },
+  {
+    "surname": "Zilko",
+    "count": 1,
+    "from": 1858,
+    "to": 1858
+  },
+  {
+    "surname": "Zwitkovitsch",
+    "count": 1,
+    "from": 1810,
+    "to": 1810
+  },
+  {
+    "surname": "Šimič",
+    "count": 1,
+    "from": 1885,
+    "to": 1885
+  },
+  {
+    "surname": "Štaus",
+    "count": 1,
+    "from": 1857,
+    "to": 1857
   }
 ];

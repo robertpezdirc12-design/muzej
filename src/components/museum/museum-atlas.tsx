@@ -41,7 +41,7 @@ import { ATLAS_HOUSES } from "@/data/atlas/houses";
 import { ATLAS_OWNERS, SHEET_GEOREFS } from "@/data/atlas/model";
 import { ATLAS_SOURCES, NEGATIVE_RESULTS, HERITAGE_UNITS } from "@/data/atlas/sources";
 import { PARISH, PARISH_BOOKS, HOUSE_VITALS, type HouseVital } from "@/data/atlas/parish";
-import { FULL_BOOKS, FULL_DECADES, FULL_HOUSES, FULL_TOTALS } from "@/data/atlas/parish-full-1797";
+import { FULL_BOOKS, FULL_DECADES, FULL_HOUSES, FULL_SURNAMES_DEATH, FULL_SURNAMES_FATHER, FULL_TOTALS } from "@/data/atlas/parish-full-1797";
 import {
   BAPTISM_LINE_YEARS,
   BAPTISM_LINE_TOTALS,
@@ -4344,9 +4344,18 @@ function ParishForensics() {
 function FullTranscripts1797() {
   const { t } = useLang();
   const [q, setQ] = useState("");
+  const [sq, setSq] = useState("");
   const houses = useMemo(
     () => FULL_HOUSES.filter((h) => q.trim() === "" || h.houseNo.includes(q.trim())),
     [q],
+  );
+  const surnamesDeath = useMemo(
+    () => FULL_SURNAMES_DEATH.filter((s) => s.surname.toLowerCase().includes(sq.trim().toLowerCase())).slice(0, 30),
+    [sq],
+  );
+  const surnamesFather = useMemo(
+    () => FULL_SURNAMES_FATHER.filter((s) => s.surname.toLowerCase().includes(sq.trim().toLowerCase())).slice(0, 30),
+    [sq],
   );
   const maxDec = Math.max(...FULL_DECADES.map((d) => Math.max(d.baptism, d.marriage, d.death)));
   return (
@@ -4453,6 +4462,46 @@ function FullTranscripts1797() {
         {houses.length === 0 && (
           <p className="p-3 text-sm text-muted-foreground">{t("Ni zadetkov.", "No matches.")}</p>
         )}
+      </div>
+
+      <div className="mt-5 flex flex-wrap items-center gap-2">
+        <h4 className="font-medium">{t("Kazalo priimkov (kot so zapisani)", "Surname index (as written)")}</h4>
+        <input
+          value={sq}
+          onChange={(e) => setSq(e.target.value)}
+          placeholder={t("Išči priimek …", "Search surname …")}
+          className="ml-auto w-48 rounded-md border bg-background px-3 py-1.5 text-sm"
+          aria-label={t("Išči priimek", "Search surname")}
+        />
+      </div>
+      <p className="mt-1 text-xs text-muted-foreground">
+        {t(
+          "Oblike niso združene (npr. Šimec/Šimic, Krišan/Križan, Pesdirz/Pedvirz/Pezdirc štejejo ločeno) — iz štetja ne sledi sklep o istovetnosti oseb ali družin. Prikazanih je prvih 30 zadetkov.",
+          "Forms are not merged (e.g. Šimec/Šimic, Krišan/Križan, Pesdirz/Pedvirz/Pezdirc count separately) — counts imply no identity of persons or families. The first 30 matches are shown.",
+        )}
+      </p>
+      <div className="mt-2 grid gap-3 sm:grid-cols-2">
+        {(
+          [
+            [t(`Priimki pokojnih (${FULL_TOTALS.deathSurnameEntries} vpisov, ${FULL_TOTALS.deathSurnameForms} oblik)`, `Surnames of the deceased (${FULL_TOTALS.deathSurnameEntries} entries, ${FULL_TOTALS.deathSurnameForms} forms)`), surnamesDeath],
+            [t(`Priimki očetov pri krstih (${FULL_TOTALS.fatherSurnameEntries} vpisov, ${FULL_TOTALS.fatherSurnameForms} oblik)`, `Fathers' surnames at baptisms (${FULL_TOTALS.fatherSurnameEntries} entries, ${FULL_TOTALS.fatherSurnameForms} forms)`), surnamesFather],
+          ] as const
+        ).map(([title, list]) => (
+          <div key={title} className="min-w-0 rounded-lg border bg-background/60 p-3">
+            <div className="text-xs font-medium text-muted-foreground">{title}</div>
+            <ul className="mt-2 space-y-1 text-sm">
+              {list.map((s) => (
+                <li key={s.surname} className="flex items-baseline justify-between gap-2">
+                  <span className="[overflow-wrap:anywhere]">{s.surname}</span>
+                  <span className="shrink-0 tabular-nums text-muted-foreground">
+                    {s.count}× · {s.from}–{s.to}
+                  </span>
+                </li>
+              ))}
+              {list.length === 0 && <li className="text-muted-foreground">{t("Ni zadetkov.", "No matches.")}</li>}
+            </ul>
+          </div>
+        ))}
       </div>
     </div>
   );
