@@ -3806,5 +3806,10 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 
 ### §657 (P1103): Povzetek prikazanih hiš
 
-- Pod tabelo »Hiše skozi tri serije« je zdaj vrstica `Prikazanih X od 82 hiš` z vsotami prikazanega izbora po serijah in skupaj (ob iskanju/sortiranju se posodobi; `aria-live` za bralnike zaslona). Brez iskanja vsote znašajo vse omembe z hišno številko (skupaj 3157 + poročne omembe druge hiše zakonca).
+- Pod tabelo »Hiše skozi tri serije« je zdaj vrstica `Prikazanih X od 82 hiš` z vsotami prikazanega izbora po serijah in skupaj (ob iskanju/sortiranju se posodobi; `aria-live` za bralnike zaslona). Brez iskanja so to vsote vseh 82 vrstic `FULL_HOUSES` (pri porokah se hiši ženina in neveste štejeta kot omembi, zato vsota porok ni enaka številu porok).
 - QA 263/263 zeleno; tsc 0, eslint 0 problemov.
+
+### §658 (P1104): Dokumentacija posodobljena na stanje P1103
+
+- Oddelek »Spletni muzej« v `p267-griblje-README.md` (integracija P1051–P1103) in oddelek o spletni objavi v povzetku `p272` zdaj omenjata gumba za prikaz vseh oblik kazal (75 imen, 254 + 271 priimkov), sortiranje in vsote prikazanih hiš, gumb »Prikaži vse« v brskalniku ter CI-opravilo `parish-verifier`. Popravljeno tudi oklepajno pojasnilo v §657 o vsotah porok v tabeli hiš (hiši obeh zakoncev se štejeta kot omembi).
+- QA 263/263 zeleno; verifikator 42/42; tsc 0 napak.
