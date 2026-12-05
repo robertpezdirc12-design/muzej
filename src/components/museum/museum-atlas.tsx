@@ -4875,15 +4875,69 @@ function FullTranscripts1797() {
           <ul className="mt-2 space-y-1.5 text-sm">
             <li>
               „Cholera“ {t("v vzroku/opombi", "in cause/note")}:{" "}
-              {FULL_HIGHLIGHTS.cholera.map((c) => `${c.y} (${c.count})`).join(", ")}
+              {FULL_HIGHLIGHTS.cholera.map((c) => (
+                <button
+                  key={c.y}
+                  onClick={() => {
+                    setSeries("d");
+                    setRq("Cholera");
+                    setYearFilter(c.y);
+                    setHouseFilter(null);
+                    setBookFilter("all");
+                    setUncertainOnly(false);
+                    setNoHouseOnly(false);
+                    setRecLimit(100);
+                    document.getElementById("full-records-browser")?.scrollIntoView({ behavior: "smooth", block: "start" });
+                  }}
+                  className="mr-1 rounded px-0.5 text-primary hover:bg-accent hover:underline"
+                  title={t("Prikaži te zapise v brskalniku", "Show these records in the browser")}
+                >
+                  {c.y} ({c.count})
+                </button>
+              ))}
             </li>
             <li>
               „Blattern“ {t("v vzroku/opombi", "in cause/note")}:{" "}
-              {FULL_HIGHLIGHTS.blattern.map((c) => `${c.y} (${c.count})`).join(", ")}
+              {FULL_HIGHLIGHTS.blattern.map((c) => (
+                <button
+                  key={c.y}
+                  onClick={() => {
+                    setSeries("d");
+                    setRq("Blattern");
+                    setYearFilter(c.y);
+                    setHouseFilter(null);
+                    setBookFilter("all");
+                    setUncertainOnly(false);
+                    setNoHouseOnly(false);
+                    setRecLimit(100);
+                    document.getElementById("full-records-browser")?.scrollIntoView({ behavior: "smooth", block: "start" });
+                  }}
+                  className="mr-1 rounded px-0.5 text-primary hover:bg-accent hover:underline"
+                  title={t("Prikaži te zapise v brskalniku", "Show these records in the browser")}
+                >
+                  {c.y} ({c.count})
+                </button>
+              ))}
             </li>
             {FULL_HIGHLIGHTS.multipleDeaths.map((m) => (
               <li key={m.date}>
-                {m.date}: {t("tri imena v enem virskem zapisu", "three names in one source entry")} — {m.names.join(", ")} (h. {m.house}, {m.book} {m.img})
+                <button
+                  onClick={() => {
+                    setSeries("d");
+                    setRq(m.date);
+                    setYearFilter(Number(m.date.split(" ").pop()));
+                    setHouseFilter(m.house);
+                    setBookFilter("all");
+                    setUncertainOnly(false);
+                    setNoHouseOnly(false);
+                    setRecLimit(100);
+                    document.getElementById("full-records-browser")?.scrollIntoView({ behavior: "smooth", block: "start" });
+                  }}
+                  className="rounded px-1 text-left hover:bg-accent"
+                  title={t("Prikaži ta zapis v brskalniku", "Show this record in the browser")}
+                >
+                  {m.date}: {t("tri imena v enem virskem zapisu", "three names in one source entry")} — {m.names.join(", ")} (h. {m.house}, {m.book} {m.img})
+                </button>
               </li>
             ))}
             <li>

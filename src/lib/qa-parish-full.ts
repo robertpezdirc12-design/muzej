@@ -163,13 +163,38 @@ export function parishFullChecks(
     if (hits.length !== 1) errors.push(`najstarejši ${o.name} (${o.year}): ${hits.length} zadetkov namesto 1`);
   }
 
+  // P1081: kliki omemb bolezni po letih in trojnega zapisa morajo dati objavljena števila
+  const termHits = (term: string, y: number) =>
+    FULL_RECORDS.filter(
+      (r) =>
+        r.s === "d" &&
+        r.y === y &&
+        `${r.title} ${r.detail} ${r.date} ${r.book} h. ${r.house}`.toLowerCase().includes(term.toLowerCase()),
+    ).length;
+  for (const c of FULL_HIGHLIGHTS.cholera)
+    if (termHits("Cholera", c.y) !== c.count) errors.push(`Cholera ${c.y}: ${termHits("Cholera", c.y)} ≠ ${c.count}`);
+  for (const c of FULL_HIGHLIGHTS.blattern)
+    if (termHits("Blattern", c.y) !== c.count) errors.push(`Blattern ${c.y}: ${termHits("Blattern", c.y)} ≠ ${c.count}`);
+  for (const m of FULL_HIGHLIGHTS.multipleDeaths) {
+    const y = Number(m.date.split(" ").pop());
+    const hits = FULL_RECORDS.filter(
+      (r) =>
+        r.s === "d" &&
+        r.y === y &&
+        r.hs.includes(m.house) &&
+        `${r.title} ${r.detail} ${r.date} ${r.book} h. ${r.house}`.toLowerCase().includes(m.date.toLowerCase()),
+    );
+    if (hits.length !== m.names.length)
+      errors.push(`večkratni zapis ${m.date}: ${hits.length} zadetkov namesto ${m.names.length}`);
+  }
+
   push(
     "qa-p1051-parish-full-1797-1885",
     "P1051: POLNI PREPISI MATRIK GRIBLJE 1797–1885 v muzeju — krsti 1586 (01729/01730/01731/04104) · poroke 242 (1828–1873) · mrliči 1374 (01734/01735/04106) · 82 hišnih številk, 71 v vseh treh serijah · samo omembe hiš, brez rodoslovnih sklepov",
     "P1051: FULL PARISH TRANSCRIPTS OF GRIBLJE 1797–1885 in the museum — baptisms 1586 · marriages 242 (1828–1873) · deaths 1374 · 82 house numbers, 71 in all three series · house mentions only, no genealogical conclusions",
     errors.length === 0,
     errors.length === 0
-      ? "P1051–P1080: 1586/242/1374 ✓ · 82 hiš / 71 v vseh treh ✓ · kazali 812/254 + 1500/271 ✓ · brskalnik: 3202 vpisov, filtri serija/leto/hiša/knjiga/[~]/brez hiše (45) + počisti vse + razčlenitev + sortiranje + CSV negotovo + kliki knjiga/najstarejši→brskalnik ✓ · demografija 1374 ✓ · sezonskost feb 138 / nov 176 / avg 155 ✓ · [~] mrliči 948 ✓ · letni potek 89 let ✓ · zanimivosti: Krisan 100 ✓ · imena: Maria 247 ✓ · poroke: oboje 96/242 ✓ · verifikator p1065: 19/19 ✓ · hiše 1825×matrike: 62 ✓ · README p267 posodobljen ✓ · eslint brez opozoril ✓"
+      ? "P1051–P1081: 1586/242/1374 ✓ · 82 hiš / 71 v vseh treh ✓ · kazali 812/254 + 1500/271 ✓ · brskalnik: 3202 vpisov, filtri serija/leto/hiša/knjiga/[~]/brez hiše (45) + počisti vse + razčlenitev + sortiranje + CSV negotovo + kliki knjiga/najstarejši/zanimivosti→brskalnik ✓ · demografija 1374 ✓ · sezonskost feb 138 / nov 176 / avg 155 ✓ · [~] mrliči 948 ✓ · letni potek 89 let ✓ · zanimivosti: Krisan 100 ✓ · imena: Maria 247 ✓ · poroke: oboje 96/242 ✓ · verifikator p1065: 19/19 ✓ · hiše 1825×matrike: 62 ✓ · README p267 posodobljen ✓ · eslint brez opozoril ✓"
       : errors.join("; "),
   );
 }
