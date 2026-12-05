@@ -5139,6 +5139,16 @@ function FullTranscripts1797() {
                 <span className="font-medium tabular-nums">{r.date}</span>
                 <span className="[overflow-wrap:anywhere]">{r.title}</span>
                 {r.house && <span className="text-xs text-muted-foreground">h. {r.house}</span>}
+                {r.u && (
+                  <span className="rounded bg-orange-600/15 px-1.5 py-0.5 text-[10px] font-semibold text-orange-700" title={t("Vsebuje negotovo branje", "Contains an uncertain reading")}>
+                    [~]
+                  </span>
+                )}
+                {r.tw && (
+                  <span className="rounded bg-sky-600/15 px-1.5 py-0.5 text-[10px] font-semibold text-sky-700" title={t("Eden od dveh krstov isti dan istemu paru", "One of two baptisms on the same day to the same parents")}>
+                    {t("dvojni krst", "double baptism")}
+                  </span>
+                )}
               </div>
               {r.detail && <div className="mt-0.5 text-xs text-muted-foreground [overflow-wrap:anywhere]">{r.detail}</div>}
               {(r.book || r.img) && (

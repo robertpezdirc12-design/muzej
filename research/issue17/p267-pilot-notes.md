@@ -3697,3 +3697,8 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 - UI: potrditveno polje »samo dvojni krsti isti dan (20)« v brskalniku (tudi v »počisti vse filtre«), opomba o dvojnih krstih v zanimivostih pa je zdaj gumb, ki ta pogled odpre. Brez sklepa o dvojčkih v današnjem pomenu, kot doslej.
 - Verifikator p1065 ima 20. kontrolo (število `tw` neodvisno iz CSV); qa-p1051 preverja `tw` = 2 × št. skupin in samo pri krstih.
 - QA 263/263 zeleno, verifikator 20/20; tsc 0, eslint 0 problemov; generator determinističen.
+
+### §637 (P1083): Oznaki ob zapisih v brskalniku
+
+- Vsak zapis v brskalniku zdaj vidno nosi oznaki, ki izvirata iz zastavic zapisa: oranžno `[~]`, kadar vsebuje negotovo branje (P1069), in modro »dvojni krst«, kadar je eden od dveh krstov isti dan istemu paru (P1082). Negotovost in posebnost zapisa sta tako vidni tudi brez vklopa filtrov.
+- QA 263/263 zeleno; tsc 0, eslint 0 problemov.
