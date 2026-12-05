@@ -3331,3 +3331,9 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 - V `p271` dodan del 54 knjige 04106: slike b161–b163 (junij–december 1879), 4 gribljski vpisi; skupaj zdaj 1279 vpisov.
 - Oblika »Pezdirc«: Markus (jun. 1879, h. 20, 74 let).
 - Naslednji korak: 04106 b164 naprej.
+
+### §570 (P1016): Mrliški prepis 04106 b164–b166
+
+- V `p271` dodan del 55 knjige 04106: slike b164–b166 (januar–april 1880), 6 gribljskih vpisov; skupaj zdaj 1285 vpisov.
+- Brez oblike Pezdirc/Pezdirc.
+- Naslednji korak: 04106 b167 naprej.

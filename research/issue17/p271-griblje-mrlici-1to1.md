@@ -2224,3 +2224,16 @@ Nov tiskan obrazec »Sterb-Buch«: datum smrti/pokopa, kraj, hišna št., ime in
 | b163 | 12. 12. 1879 | Maria Straus [~] | 72 | ž | ½ | Fraisen |
 
 **Opažanja dela 54 (04106):** 4 gribljski vpisi; slike b161–b163 sicer večinoma negribljske. Oblika »Pezdirc«: Markus (29. 6. 1879, h. 20, 74 let). Datuma zadnjih dveh vpisov sledita zaporedju v viru (13. pred 12. decembrom).
+
+## Knjiga 04106, del 55: slike b164–b166 (januar–april 1880)
+
+| Slika | Datum smrti | Pokojni/-a | Hiša | Spol | Starost | Vzrok / opomba |
+|---|---|---|---|---|---|---|
+| b164 | 3. 1. 1880 | Anna Kure [~] | 10 | ž | 50 | Asthma |
+| b164 | 6. 1. 1880 | Johann Krizan | 3 | m | 2 | Fraisen |
+| b164 | 10. 1. 1880 | Mathias Novak | 61 | m | 72 | Gehirnschlag [~] |
+| b165 | 16. 2. 1880 | Katharina Strucelj [~] | 5 | ž | 70 | [~] |
+| b166 | 26. 3. 1880 | Anna Simec | 34 | ž | 63 | Asthma |
+| b166 | 3. 4. 1880 | Jakob Gabrijan [~] | 20 | m | 2½ | Fraisen |
+
+**Opažanja dela 55 (04106):** 6 gribljskih vpisov; brez oblike Pezdirc/Pezdirc.
