@@ -2184,3 +2184,18 @@ Nov tiskan obrazec »Sterb-Buch«: datum smrti/pokopa, kraj, hišna št., ime in
 | b154 | 6. 5. 1878 | Anna Zeljko [~] | 1 | ž | 37 | In Folge der Entbindung |
 
 **Opažanja dela 51 (04106):** 10 gribljskih vpisov. Oblika »Pezdirc«: Johann (2. 5. 1878, h. 70, 9 let [~]). Nešteti sorodni vpis: Nicolaus Pezdirc (14. 6. 1878, Krasinec, h. 2, 9 let) — le tu, brez sklepa. Na b152 je tudi vpis z opombo o pokopu v Gribljah, a kraj bivanja ni Griblje — ni štet.
+
+## Knjiga 04106, del 52: slike b155–b157 (junij–november 1878)
+
+| Slika | Datum smrti | Pokojni/-a | Hiša | Spol | Starost | Vzrok / opomba |
+|---|---|---|---|---|---|---|
+| b155 | 26. 6. 1878 | Barbara Pezdirc | 14 | ž | 10 mes. | Ruhr [~] |
+| b155 | 29. 6. 1878 | Johann [priimek ~] | 33 | m | 3 | Auszehrung |
+| b155 | 12. 8. 1878 | Katharina Pezdirc | 20 | ž | 10 mes. | Masern |
+| b155 | 16. 8. 1878 | Marcus Pezdirc | 30 | m | 55 | Cholitis [~]; vpis v viru prečrtan |
+| b156 | 20. 10. 1878 | Anna Muc [~] | 15 | ž | 5 | Fraisen |
+| b157 | 1. 11. 1878 | Johann [priimek ~] | 77 | m | 41 | Asthma |
+| b157 | 8. 11. 1878 | Mathias Pezdirc | 14 | m | 44 | Typhus |
+| b157 | 15. 11. 1878 | Maria Lozar [~] | 57 | ž | 17 [~] | Gehirnentzündung [~] |
+
+**Opažanja dela 52 (04106):** 8 gribljskih vpisov. Oblika »Pezdirc«: Barbara (jun. 1878, h. 14), Katharina (avg. 1878, h. 20), Marcus (avg. 1878, h. 30; vpis prečrtan) in Mathias (nov. 1878, h. 14).
