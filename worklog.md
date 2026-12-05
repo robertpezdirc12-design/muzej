@@ -8938,3 +8938,8 @@ Branje s22 (534595 B, 2123×1500, md5 **e66f3d8aa2ede04a793bc99f745641a1**) — 
 
 - **UI:** glava brskalnika pokaže odstranljiv žeton za vsak aktiven filter (knjiga, mesec, starost, spol, `[~]`, brez hiše, dvojni krsti, oba iz Gribelj) poleg hiše, leta in desetletja.
 - **QA:** **263/263 zeleno**; tsc 0, eslint 0 problemov.
+
+## P1095 — DOKUMENTACIJA POSODOBLJENA NA P1094 — 2026-12-05
+
+- **Gradivo:** `p267-griblje-README.md` (oddelek Spletni muzej) in `p272` povzetek opisujeta celoten obseg integracije P1051–P1094, vključno z verifikatorjem p1065 (26 kontrol).
+- **QA:** **263/263 zeleno**; verifikator 26/26; tsc 0 napak.
