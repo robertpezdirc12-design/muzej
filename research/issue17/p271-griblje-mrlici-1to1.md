@@ -2156,3 +2156,14 @@ Nov tiskan obrazec »Sterb-Buch«: datum smrti/pokopa, kraj, hišna št., ime in
 | b148 | 1. 11. 1877 | Catharina Dragos | 12 | ž | 71 | Altersschwäche |
 
 **Opažanja dela 49 (04106):** 6 gribljskih vpisov. Oblika »Pezdirc«: Maria (15. 10. 1877, h. 53, 1 leto). Nešteta sorodna vpisa: Anna Pezdirc (Kaplišče, 1877, 27 let) in Catharina Pezdirc (30. 10. 1877, Gradac, h. 20, 33 let) — le tu, brez sklepa.
+
+## Knjiga 04106, del 50: slike b149–b151 (januar–marec 1878)
+
+| Slika | Datum smrti | Pokojni/-a | Hiša | Spol | Starost | Vzrok / opomba |
+|---|---|---|---|---|---|---|
+| b149 | 5. 1. 1878 | Theresia Simic | 18 | ž | 41 | Schlagfluss |
+| b149 | 19. 1. 1878 | Mathias Pezdirc | 70 | m | 6 | Keuchhusten [~] |
+| b149 | 21. 2. 1878 | Marcus [priimek ~] | 10 | m | 47 | Asthma |
+| b150 | 11. 3. 1878 | Johann Klobučar | 48 | m | 35 | Auszehrung |
+
+**Opažanja dela 50 (04106):** 4 gribljski vpisi; slika b151 brez gribljskih vpisov. Oblika »Pezdirc«: Mathias (19. 1. 1878, h. 70, 6 let).
