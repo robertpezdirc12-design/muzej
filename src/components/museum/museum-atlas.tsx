@@ -5112,6 +5112,83 @@ function FullTranscripts1797() {
             {t("desetletje", "decade")} {decadeFilter}. ×
           </button>
         )}
+        {bookFilter !== "all" && (
+          <button
+            onClick={() => { setBookFilter("all"); setRecLimit(100); }}
+            className="rounded-full border border-primary bg-primary px-3 py-1 text-xs font-medium text-primary-foreground"
+            aria-label={t("Počisti filter knjige", "Clear book filter")}
+          >
+            {t("knjiga", "book")} {bookFilter === "m-reg" ? t("poroke", "marriages") : bookFilter} ×
+          </button>
+        )}
+        {monthFilter !== "all" && (
+          <button
+            onClick={() => { setMonthFilter("all"); setRecLimit(100); }}
+            className="rounded-full border border-primary bg-primary px-3 py-1 text-xs font-medium text-primary-foreground"
+            aria-label={t("Počisti filter meseca", "Clear month filter")}
+          >
+            {t("mesec", "month")}{" "}
+            {monthFilter === "unknown"
+              ? t("neznan", "unknown")
+              : ["jan", "feb", "mar", "apr", "maj", "jun", "jul", "avg", "sep", "okt", "nov", "dec"][Number(monthFilter) - 1]}{" "}
+            ×
+          </button>
+        )}
+        {ageFilter !== "all" && (
+          <button
+            onClick={() => { setAgeFilter("all"); setRecLimit(100); }}
+            className="rounded-full border border-primary bg-primary px-3 py-1 text-xs font-medium text-primary-foreground"
+            aria-label={t("Počisti filter starosti", "Clear age filter")}
+          >
+            {t("starost", "age")} {ageFilter === "neznano" ? t("neznana", "unknown") : ageFilter} ×
+          </button>
+        )}
+        {sexFilter !== "all" && (
+          <button
+            onClick={() => { setSexFilter("all"); setRecLimit(100); }}
+            className="rounded-full border border-primary bg-primary px-3 py-1 text-xs font-medium text-primary-foreground"
+            aria-label={t("Počisti filter spola", "Clear sex filter")}
+          >
+            {t("spol", "sex")}{" "}
+            {sexFilter === "f" ? t("ženske", "female") : sexFilter === "m" ? t("moški", "male") : t("neznan", "unknown")} ×
+          </button>
+        )}
+        {uncertainOnly && (
+          <button
+            onClick={() => { setUncertainOnly(false); setRecLimit(100); }}
+            className="rounded-full border border-primary bg-primary px-3 py-1 text-xs font-medium text-primary-foreground"
+            aria-label={t("Počisti filter negotovih branj", "Clear uncertain-readings filter")}
+          >
+            [~] ×
+          </button>
+        )}
+        {noHouseOnly && (
+          <button
+            onClick={() => { setNoHouseOnly(false); setRecLimit(100); }}
+            className="rounded-full border border-primary bg-primary px-3 py-1 text-xs font-medium text-primary-foreground"
+            aria-label={t("Počisti filter brez hišne številke", "Clear no-house-number filter")}
+          >
+            {t("brez hišne številke", "no house number")} ×
+          </button>
+        )}
+        {twinOnly && (
+          <button
+            onClick={() => { setTwinOnly(false); setRecLimit(100); }}
+            className="rounded-full border border-primary bg-primary px-3 py-1 text-xs font-medium text-primary-foreground"
+            aria-label={t("Počisti filter dvojnih krstov", "Clear double-baptisms filter")}
+          >
+            {t("dvojni krsti", "double baptisms")} ×
+          </button>
+        )}
+        {bothVillageOnly && (
+          <button
+            onClick={() => { setBothVillageOnly(false); setRecLimit(100); }}
+            className="rounded-full border border-primary bg-primary px-3 py-1 text-xs font-medium text-primary-foreground"
+            aria-label={t("Počisti filter oba iz Gribelj", "Clear both-from-Griblje filter")}
+          >
+            {t("oba iz Gribelj", "both from Griblje")} ×
+          </button>
+        )}
         <div className="ml-auto flex flex-wrap items-center gap-2">
           {(
             [
