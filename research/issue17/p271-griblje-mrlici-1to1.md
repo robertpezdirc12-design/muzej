@@ -2342,3 +2342,20 @@ Nov tiskan obrazec »Sterb-Buch«: datum smrti/pokopa, kraj, hišna št., ime in
 | b189 | 24. 8. 1883 | Juraj Bordarič [~] | 49 | m | 2 | Halsentzündung |
 
 **Opažanja dela 63 (04106):** 3 gribljski vpisi; slika b190 brez gribljskih vpisov. Brez gribljske oblike Pezdirc/Pezdirc. Nešteta sorodna vpis: Barbara Pezdirc (28. 9. 1883, Krasinec, h. 2, 2 leti) — le tu, brez sklepa.
+
+## Knjiga 04106, del 64: slike b191–b193 (oktober 1883–marec 1884)
+
+| Slika | Datum smrti | Pokojni/-a | Hiša | Spol | Starost | Vzrok / opomba |
+|---|---|---|---|---|---|---|
+| b191 | 5. 10. 1883 | Barbara Pezdirc | 21 | ž | 1 mes. | Fraisen |
+| b192 | 25. 11. 1883 | Josef Logar | 78 | m | 3 [~] | Diphtheritis |
+| b192 | 9. 12. 1883 | Maria Kusic | 37 | ž | 3 | Diphtheritis |
+| b192 | 15. 12. 1883 | Peter Klobučar | 47 | m | 69 | Lungenentzündung |
+| b192 | 20. 1. 1884 | Johann Krizan | 63 | m | 73 | Asthma |
+| b192 | 24. 1. 1884 | Johann [priimek ~] | 27 | m | 2 | Keuchhusten |
+| b193 | 16. 2. 1884 | Katharina [priimek ~] | 8 | ž | 58 | Lungenentzündung |
+| b193 | 3. 3. 1884 | Katharina [priimek ~] | 13 | ž | 1 dan | Schwäche |
+| b193 | 18. 3. 1884 | Anton Kure | 62 | m | 1 | Fraisen |
+| b193 | 25. 3. 1884 | Margaretha [priimek ~] | 8 | ž | 1 | Diphtheritis |
+
+**Opažanja dela 64 (04106):** 10 gribljskih vpisov. Oblika »Pezdirc«: Barbara (5. 10. 1883, h. 21, 1 mesec). Nešteta sorodna vpis: Anna Pezdirc (12. 2. 1884, Kaplišče, h. 4, 72 let) — le tu, brez sklepa.

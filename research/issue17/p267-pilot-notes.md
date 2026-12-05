@@ -3385,3 +3385,9 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 - V `p271` dodan del 63 knjige 04106: slike b188–b190 (april–oktober 1883), 3 gribljski vpisi; skupaj zdaj 1334 vpisov. Slika b190 brez gribljskih vpisov.
 - Brez gribljske oblike Pezdirc; nešteta Barbara Pezdirc (Krasinec, sep. 1883).
 - Naslednji korak: 04106 b191 naprej.
+
+### §579 (P1025): Mrliški prepis 04106 b191–b193
+
+- V `p271` dodan del 64 knjige 04106: slike b191–b193 (oktober 1883–marec 1884), 10 gribljskih vpisov; skupaj zdaj 1344 vpisov.
+- Oblika »Pezdirc«: Barbara (okt. 1883, h. 21); nešteta Anna Pezdirc (Kaplišče, feb. 1884).
+- Naslednji korak: 04106 b194 naprej.
