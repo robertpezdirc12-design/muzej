@@ -1840,3 +1840,20 @@ Nov tiskan obrazec »Sterb-Buch«: datum smrti/pokopa, kraj, hišna št., ime in
 | b076 | 11. 3. 1869 | Georg [priimek ~] | 13 | m | 62 | Asthma |
 
 **Opažanja dela 25 (04106):** 8 gribljskih vpisov. Neštet sorodni vpis: Katharina Pezdirc (4. 12. 1868, Krasinec, h. 3, 30 let) — le tu, brez sklepa.
+
+## Knjiga 04106, del 26: slike b077–b079 (maj–november 1869)
+
+| Slika | Datum smrti | Pokojni/-a | Hiša | Spol | Starost | Vzrok / opomba |
+|---|---|---|---|---|---|---|
+| b077 | 1. 5. 1869 | Mihael [priimek ~] | 12 | m | 27 | [~] |
+| b077 | 27. 6. 1869 | Georg [priimek ~] | 68 | m | 44½ | Auszehrung [~] |
+| b077 | 30. 6. 1869 | Anna [priimek ~] | 22 | ž | 57 | Asthma |
+| b077 | 13. 7. 1869 | Joanes [priimek ~] | 49 | m | 3½ | Fraisen |
+| b078 | 2. 8. 1869 | Marko Pezdirc | 20 | m | 24 | [~] |
+| b079 | 26. 9. 1869 | Janez [priimek ~] | 73 | m | 18 | Lungensucht [~] |
+| b079 | 30. 9. 1869 | Marjeta [priimek ~] | 47 | ž | 1 | Keuchhusten [~] |
+| b079 | 11. 10. 1869 | Katharina [priimek ~] | 72 | ž | 1 | Fraisen |
+| b079 | 16. 10. 1869 | Anna [priimek ~] | 28 | ž | 5 mes. | Fraisen |
+| b079 | 16. 10. 1869 | Maria Pezdirc | 70 | ž | 2 | Zahnfieber [~] |
+
+**Opažanja dela 26 (04106):** 10 gribljskih vpisov. Oblika »Pezdirc«: Marko (2. 8. 1869, h. 20, 24 let) in Maria (16. 10. 1869, h. 70, 2 leti). Neštet sorodni vpis: Jure Pezdirc (27. 9. 1869, Krasinec, h. 3, 64 let) — le tu, brez sklepa.
