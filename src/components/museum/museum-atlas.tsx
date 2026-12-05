@@ -4379,12 +4379,15 @@ function FullTranscripts1797() {
   const [q, setQ] = useState("");
   const [sq, setSq] = useState("");
   const [houseSort, setHouseSort] = useState<"no" | "total" | "first">("no");
+  const [housesAllSeriesOnly, setHousesAllSeriesOnly] = useState(false);
   const houses = useMemo(() => {
-    const filtered = FULL_HOUSES.filter((h) => q.trim() === "" || h.houseNo.includes(q.trim()));
+    const filtered = FULL_HOUSES.filter(
+      (h) => (q.trim() === "" || h.houseNo.includes(q.trim())) && (!housesAllSeriesOnly || h.series === 3),
+    );
     if (houseSort === "total") return [...filtered].sort((a, b) => b.total - a.total || Number(a.houseNo) - Number(b.houseNo));
     if (houseSort === "first") return [...filtered].sort((a, b) => (a.firstYear ?? 9999) - (b.firstYear ?? 9999) || Number(a.houseNo) - Number(b.houseNo));
     return filtered;
-  }, [q, houseSort]);
+  }, [q, houseSort, housesAllSeriesOnly]);
   const [surnameAll, setSurnameAll] = useState(false);
   const [nameAll, setNameAll] = useState(false);
   const surnamesDeath = useMemo(
@@ -4543,9 +4546,16 @@ function FullTranscripts1797() {
             {b.signature}: {b.entries} ({b.from}–{b.to})
           </button>
         ))}
-        <span className="rounded-full border px-2.5 py-1">
+        <button
+          onClick={() => {
+            setHousesAllSeriesOnly(true);
+            document.getElementById("full-houses-table")?.scrollIntoView({ behavior: "smooth", block: "start" });
+          }}
+          className="rounded-full border px-2.5 py-1 hover:bg-accent"
+          title={t("Prikaži samo hiše v vseh treh serijah", "Show only houses present in all three series")}
+        >
           {t("hiš v vseh treh serijah", "houses in all three series")}: {FULL_TOTALS.housesAllSeries}
-        </span>
+        </button>
       </div>
 
       <h4 className="mt-5 font-medium">{t("Vpisi po desetletjih", "Entries by decade")}</h4>
@@ -4859,6 +4869,15 @@ function FullTranscripts1797() {
           <option value="total">{t("po številu omemb", "by number of mentions")}</option>
           <option value="first">{t("po prvem letu omembe", "by first mention year")}</option>
         </select>
+        <label className="flex items-center gap-1.5 text-sm text-muted-foreground">
+          <input
+            type="checkbox"
+            checked={housesAllSeriesOnly}
+            onChange={(e) => setHousesAllSeriesOnly(e.target.checked)}
+            className="h-4 w-4 accent-primary"
+          />
+          {t(`samo v vseh treh serijah (${FULL_TOTALS.housesAllSeries})`, `only in all three series (${FULL_TOTALS.housesAllSeries})`)}
+        </label>
       </div>
       <div className="mt-2 max-h-96 overflow-auto rounded-lg border">
         <table className="w-full text-sm">
