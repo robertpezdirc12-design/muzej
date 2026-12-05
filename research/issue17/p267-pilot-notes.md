@@ -3782,3 +3782,9 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 
 - Tabela »Hiše skozi tri serije« ima izbiro vrstnega reda: po hišni številki (privzeto), po številu omemb (najprej h. 24 s 103) ali po prvem letu omembe. Iskanje po hišni številki in gumb »vpisi« delujeta v vseh razporeditvah; podatki se ne spreminjajo, le vrstni red prikaza.
 - QA 263/263 zeleno; tsc 0, eslint 0 problemov.
+
+### §653 (P1099): Verifikator p1065 pokriva vse agregate (42 kontrol)
+
+- Neodvisna skripta zdaj iz registrov CSV ponovno izračuna tudi kazali priimkov pokojnih in očetov (celotna seznama 254/271 oblik z lastnima `surname_death`/`surname_father`), kazalo krstnih imen, negotova branja po vseh poljih, celoten `FULL_MARRIAGE_STATS`, letni potek po posameznih letih ter zanimivosti (najstarejši, Cholera, Blattern, večkratni zapisi, dvojni krsti). Skupaj **42/42 zeleno**, izhodna koda 0.
+- S tem so neodvisno od generatorja potrjeni vsi objavljeni agregati in zapisi spletnega muzeja.
+- QA 263/263 zeleno; tsc 0 napak; omembe posodobljene na p1065 42/42.

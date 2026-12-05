@@ -278,6 +278,137 @@ ms = load_ts(TS1, r'export const FULL_MARRIAGE_STATS: FullMarriageStats')
 if ms:
     check('poroke oboje', ms['bothVillage'], sum(1 for r in po if r['znotraj_gribelj'] == 'da'))
 
+# P1099: preostali agregati — kazala, imena, negotovosti po poljih, poroke, leta, zanimivosti
+def _clean_person(s):
+    s = re.sub(r'\([^)]*\)', '', (s or '').replace('**', ''))
+    return s.strip(' .;')
+
+
+def _surname_father(person):
+    p = _clean_person(person)
+    if p in ('—', '-', '[~]', ''):
+        return None
+    p = p.replace('[~]', '').replace('[', '').replace(']', '').strip()
+    parts = p.split()
+    return parts[-1].strip('.,;') if len(parts) >= 2 else None
+
+
+def _surname_death(name):
+    n = re.sub(r'\[~\]|\[priimek ~\]|\[ime ~\]', '', name or '')
+    n = re.sub(r'\(.*?\)', '', n).replace('**', '').strip(' .;')
+    p = n.split()
+    return p[-1] if len(p) >= 2 else None
+
+
+def _surname_index(rows, fn, key):
+    idx = collections.defaultdict(list)
+    for r in rows:
+        s = fn(r[key])
+        y = year_of(r['datum'])
+        if s and y:
+            idx[s].append(y)
+    return [{'surname': s, 'count': len(ys), 'from': min(ys), 'to': max(ys)}
+            for s, ys in sorted(idx.items(), key=lambda kv: (-len(kv[1]), kv[0].lower()))]
+
+
+sd_ts = load_ts(TS1, r'export const FULL_SURNAMES_DEATH: FullSurname[]')
+if sd_ts:
+    check('kazalo priimkov pokojnih (FULL_SURNAMES_DEATH)', sd_ts, _surname_index(mr, _surname_death, 'pokojni'))
+sf_ts = load_ts(TS1, r'export const FULL_SURNAMES_FATHER: FullSurname[]')
+if sf_ts:
+    check('kazalo priimkov očetov (FULL_SURNAMES_FATHER)', sf_ts, _surname_index(kr, _surname_father, 'oce'))
+
+if names:
+    def _first_name(s):
+        n = re.sub(r'\(.*?\)', '', (s or '').replace('**', '')).replace('[~]', '').strip(' .;')
+        p = n.split()
+        return p[0].strip('.,;') if p else None
+    _ny = collections.defaultdict(list)
+    for r in kr:
+        n = _first_name(r['otrok'])
+        y = year_of(r['datum'])
+        if n and y:
+            _ny[n].append(y)
+    exp_names = {'names': [{'name': n, 'count': len(ys), 'from': min(ys), 'to': max(ys)}
+                           for n, ys in sorted(_ny.items(), key=lambda kv: (-len(kv[1]), kv[0].lower()))],
+                 'counted': sum(len(v) for v in _ny.values()),
+                 'unnamed': len(kr) - sum(len(v) for v in _ny.values()),
+                 'distinct': len(_ny)}
+    check('krstna imena (FULL_NAMES)', names, exp_names)
+
+if unc:
+    def _unc(rows, fields):
+        return {'total': len(rows),
+                'withUncertain': sum(1 for r in rows if any('[~]' in (r[f] or '') for f in fields)),
+                'fields': [{'field': f, 'count': sum(1 for r in rows if '[~]' in (r[f] or ''))} for f in fields]}
+    exp_unc = {'baptism': _unc(kr, ['datum', 'otrok', 'hisa', 'oce', 'mati', 'botri']),
+               'marriage': _unc(po, ['datum', 'zenin', 'nevesta']),
+               'death': _unc(mr, ['datum', 'pokojni', 'hisa', 'spol', 'starost', 'vzrok_opomba'])}
+    check('negotova branja po poljih (FULL_UNCERTAINTY)', unc, exp_unc)
+
+if ms:
+    def _has(v):
+        return bool((v or '').strip())
+    _md = collections.defaultdict(lambda: {'total': 0, 'both': 0})
+    for r in po:
+        if r['leto'].isdigit():
+            d = _md[int(r['leto']) // 10 * 10]
+            d['total'] += 1
+            if _has(r['zenin_hisa_griblje']) and _has(r['nevesta_hisa_griblje']):
+                d['both'] += 1
+    exp_ms = {'total': len(po),
+              'bothVillage': sum(1 for r in po if r['znotraj_gribelj'] == 'da'),
+              'groomWithHouse': sum(1 for r in po if _has(r['zenin_hisa_griblje'])),
+              'brideWithHouse': sum(1 for r in po if _has(r['nevesta_hisa_griblje'])),
+              'bothWithHouse': sum(1 for r in po if _has(r['zenin_hisa_griblje']) and _has(r['nevesta_hisa_griblje'])),
+              'neitherWithHouse': sum(1 for r in po if not _has(r['zenin_hisa_griblje']) and not _has(r['nevesta_hisa_griblje'])),
+              'decades': [{'decade': d, **_md[d]} for d in sorted(_md)]}
+    check('poroke izvor zakoncev (FULL_MARRIAGE_STATS)', ms, exp_ms)
+
+if years:
+    _yc = collections.defaultdict(lambda: {'baptism': 0, 'marriage': 0, 'death': 0})
+    for r in kr:
+        y = year_of(r['datum'])
+        if y: _yc[y]['baptism'] += 1
+    for r in mr:
+        y = year_of(r['datum'])
+        if y: _yc[y]['death'] += 1
+    for r in po:
+        if r['leto'].isdigit(): _yc[int(r['leto'])]['marriage'] += 1
+    check('letni potek po letih (FULL_YEARS)', years, [{'y': y, **_yc[y]} for y in sorted(_yc)])
+
+hl = load_ts(TS1, r'export const FULL_HIGHLIGHTS: FullHighlights')
+if hl:
+    def _num_age(s):
+        x = (s or '').replace('[~]', '').strip()
+        return float(x.replace(',', '.')) if re.fullmatch(r'\d+([.,]\d+)?', x) else None
+    _old = sorted(((a, r) for r in mr if (a := _num_age(r['starost'])) is not None), key=lambda t: -t[0])[:5]
+    exp_old = [{'name': r['pokojni'], 'year': year_of(r['datum']),
+                'age': int(a) if a == int(a) else a, 'house': r['hisa'],
+                'book': r['knjiga'], 'img': r['slika']} for a, r in _old]
+    check('zanimivosti najstarejši (FULL_HIGHLIGHTS.oldest)', hl['oldest'], exp_old)
+
+    def _word_years(word):
+        c = collections.Counter()
+        for r in mr:
+            if word.lower() in (r['vzrok_opomba'] or '').lower():
+                y = year_of(r['datum'])
+                if y: c[y] += 1
+        return [{'y': y, 'count': c[y]} for y in sorted(c)]
+    check('zanimivosti Cholera (FULL_HIGHLIGHTS)', hl['cholera'], _word_years('Cholera'))
+    check('zanimivosti Blattern (FULL_HIGHLIGHTS)', hl['blattern'], _word_years('Blattern'))
+    _dg = collections.defaultdict(list)
+    for r in mr:
+        _dg[(r['knjiga'], r['slika'], r['datum'])].append(r)
+    exp_multi = [{'date': k[2], 'names': [r['pokojni'] for r in v], 'house': v[0]['hisa'],
+                  'book': k[0], 'img': k[1]}
+                 for k, v in _dg.items()
+                 if len(v) >= 3 and len({r['hisa'] for r in v}) == 1 and v[0]['hisa']]
+    check('zanimivosti večkratni zapisi (FULL_HIGHLIGHTS)', hl['multipleDeaths'], exp_multi)
+    _bg = collections.Counter((r['datum'], r['oce'], r['mati']) for r in kr if r['oce'])
+    check('zanimivosti dvojni krsti (FULL_HIGHLIGHTS)', hl['twinBaptismGroups'],
+          sum(1 for v in _bg.values() if v == 2))
+
 print()
 if errors:
     print('NAPAKE:')

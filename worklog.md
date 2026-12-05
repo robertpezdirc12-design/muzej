@@ -8958,3 +8958,8 @@ Branje s22 (534595 B, 2123×1500, md5 **e66f3d8aa2ede04a793bc99f745641a1**) — 
 
 - **UI:** tabela hiš skozi tri serije se da razvrstiti po hišni številki, številu omemb ali prvem letu omembe.
 - **QA:** **263/263 zeleno**; tsc 0, eslint 0 problemov.
+
+## P1099 — VERIFIKATOR P1065: 42 KONTROL (VSI AGREGATI) — 2026-12-05
+
+- **Verifikacija:** `p1065_verify_parish_full.py` ima 11 novih kontrol iz CSV (obe kazali priimkov v celoti, krstna imena, negotovosti po poljih, celotne poročne statistike, letni potek po letih, zanimivosti) — **42/42 zeleno**. Neodvisno potrjeni vsi objavljeni agregati in zapisi.
+- **QA:** **263/263 zeleno**; omembe posodobljene na p1065 42/42; tsc 0 napak.
