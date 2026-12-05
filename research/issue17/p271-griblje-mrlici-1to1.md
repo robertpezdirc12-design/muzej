@@ -2199,3 +2199,17 @@ Nov tiskan obrazec »Sterb-Buch«: datum smrti/pokopa, kraj, hišna št., ime in
 | b157 | 15. 11. 1878 | Maria Lozar [~] | 57 | ž | 17 [~] | Gehirnentzündung [~] |
 
 **Opažanja dela 52 (04106):** 8 gribljskih vpisov. Oblika »Pezdirc«: Barbara (jun. 1878, h. 14), Katharina (avg. 1878, h. 20), Marcus (avg. 1878, h. 30; vpis prečrtan) in Mathias (nov. 1878, h. 14).
+
+## Knjiga 04106, del 53: slike b158–b160 (november 1878–maj 1879)
+
+| Slika | Datum smrti | Pokojni/-a | Hiša | Spol | Starost | Vzrok / opomba |
+|---|---|---|---|---|---|---|
+| b158 | 23. 11. 1878 | Markus Pezdirc | 53 | m | 41 | Wassersucht |
+| b158 | 22. 1. 1879 | Peter Simec | 36 | m | 82 | Asthma |
+| b158 | 26. 1. 1879 | Anna Zeljko [~] | 1 | ž | 2½ | Fraisen |
+| b159 | 6. 3. 1879 | Peter Pezdirc | 53 | m | ½ | Fraisen |
+| b159 | 10. 3. 1879 | Anna Kambič [~] | 24 | ž | 33 | In Folge der Entbindung |
+| b160 | 26. 5. 1879 | Maria Pezdirc | 40 | ž | 37 | Halsentzündung |
+| b160 | 26. 5. 1879 | Mathias Pezdirc | 40 | m | 9 [~] | Halsentzündung |
+
+**Opažanja dela 53 (04106):** 7 gribljskih vpisov. Oblika »Pezdirc«: Markus (nov. 1878, h. 53), Peter (mar. 1879, h. 53), Maria in Mathias (oba 26. 5. 1879, h. 40). Nešteta sorodna vpisa: Theresia Pezdirc (23. 3. 1879, Gradac, h. 26, 58 let) in Maria Pezdirc (12. 4. 1879, Otok, h. 1, 54 let) — le tu, brez sklepa. Kraj »Prilozje« na b160 ni štet kot Griblje.
