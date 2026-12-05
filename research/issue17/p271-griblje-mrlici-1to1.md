@@ -2023,3 +2023,18 @@ Nov tiskan obrazec »Sterb-Buch«: datum smrti/pokopa, kraj, hišna št., ime in
 | b118 | 15. 11. 1873 | Mathias [priimek ~] | 74 | m | 3 mes. | Husten [~] |
 
 **Opažanja dela 39 (04106):** 6 gribljskih vpisov; slika b117 brez gribljskih vpisov. Neštet sorodni vpis: Theresia Pezdirc (11. 11. 1873, Gradac, h. 52, 59 let) — le tu, brez sklepa.
+
+## Knjiga 04106, del 40: slike b119–b121 (december 1873 – april 1874)
+
+| Slika | Datum smrti | Pokojni/-a | Hiša | Spol | Starost | Vzrok / opomba |
+|---|---|---|---|---|---|---|
+| b119 | 16. 12. 1873 | Mathias Brine | 23 | m | 94 | Altersschwäche |
+| b119 | 24. 12. 1873 | Johann [priimek ~] | 2 | m | 64 | Asthma |
+| b119 | 31. 12. 1873 | Maria Brine | 26 | ž | 52 | Auszehrung |
+| b119 | 9. 1. 1874 | Katharina Zunic | 11 | ž | 16 dni | Fraisen |
+| b120 | 21. 2. 1874 | Maria Brine | 24 | ž | 4 | Fraisen |
+| b120 | 28. 3. 1874 | Maria Brine | 28 | ž | 62 | Lungenentzündung |
+| b121 | 9. 4. 1874 | Mathias Brine | 64 | m | 7 | Fraisen |
+| b121 | 30. 4. 1874 | Michael [priimek ~] | 25 | m | 62 | Asthma |
+
+**Opažanja dela 40 (04106):** 8 gribljskih vpisov. Neštet sorodni vpis: Maria Pezdirc (5. 1. 1874, Kaplišče, h. 4, 66 let) — le tu, brez sklepa.

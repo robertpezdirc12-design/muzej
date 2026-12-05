@@ -3243,3 +3243,9 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 - V `p271` dodan del 39 knjige 04106: slike b116–b118 (oktober–november 1873), 6 gribljskih vpisov; skupaj zdaj 1183 vpisov. Slika b117 brez gribljskih vpisov.
 - Nešteta Theresia Pezdirc (Gradac, nov. 1873).
 - Naslednji korak: 04106 b119 naprej.
+
+### §555 (P1001): Mrliški prepis 04106 b119–b121
+
+- V `p271` dodan del 40 knjige 04106: slike b119–b121 (december 1873 – april 1874), 8 gribljskih vpisov; skupaj zdaj 1191 vpisov.
+- Nešteta Maria Pezdirc (Kaplišče, jan. 1874).
+- Naslednji korak: 04106 b122 naprej.
