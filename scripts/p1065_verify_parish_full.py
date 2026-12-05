@@ -87,6 +87,22 @@ if records:
     check('zapisi h24', h24, 103)
     kr_f = [r for r in records if r['title'] == 'Maria Krisan' and r['y'] == 1808]
     check('Maria Krisan', len(kr_f), 1)
+    # P1073: zastavica u (negotova branja) in zapisi brez hišne številke
+    check('zapisi u ključ', sum(1 for r in records if 'u' in r), len(records))
+    exp_u = (
+        sum(1 for r in kr if any('[~]' in (r[k] or '') for k in ('datum', 'otrok', 'hisa', 'oce', 'mati', 'botri'))),
+        sum(1 for r in po if any('[~]' in (r[k] or '') for k in ('datum', 'zenin', 'nevesta'))),
+        sum(1 for r in mr if any('[~]' in (r[k] or '') for k in ('datum', 'pokojni', 'hisa', 'spol', 'starost', 'vzrok_opomba'))),
+    )
+    got_u = tuple(sum(1 for r in records if r['s'] == s and r.get('u')) for s in 'bmd')
+    check('zapisi u b/m/d', got_u, exp_u)
+    exp_nh = (
+        sum(1 for r in kr if not r['hisa'].isdigit()),
+        sum(1 for r in po if not any((r[k] or '').isdigit() for k in ('zenin_hisa_griblje', 'nevesta_hisa_griblje'))),
+        sum(1 for r in mr if not r['hisa'].isdigit()),
+    )
+    got_nh = tuple(sum(1 for r in records if r['s'] == s and not r['hs']) for s in 'bmd')
+    check('zapisi brez hiše b/m/d', got_nh, exp_nh)
 
 years = load_ts(TS1, r'export const FULL_YEARS: FullYear[]')
 if years:
