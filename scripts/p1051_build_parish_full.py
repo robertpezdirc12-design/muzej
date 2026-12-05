@@ -234,6 +234,20 @@ def monthly(rows):
 monthly_data = {'baptism': monthly(kr), 'marriage': monthly(po), 'death': monthly(mr)}
 
 
+def uncertainty(rows, fields):
+    per = [{'field': f, 'count': sum(1 for r in rows if '[~]' in (r[f] or ''))} for f in fields]
+    return {'total': len(rows),
+            'withUncertain': sum(1 for r in rows if any('[~]' in (r[f] or '') for f in fields)),
+            'fields': per}
+
+
+uncertainty_data = {
+    'baptism': uncertainty(kr, ['datum', 'otrok', 'hisa', 'oce', 'mati', 'botri']),
+    'marriage': uncertainty(po, ['datum', 'zenin', 'nevesta']),
+    'death': uncertainty(mr, ['datum', 'pokojni', 'hisa', 'spol', 'starost', 'vzrok_opomba']),
+}
+
+
 def ts(obj):
     return json.dumps(obj, ensure_ascii=False, indent=2)
 
@@ -275,6 +289,10 @@ lines = [
     'export interface FullMonthly { months: number[]; unknown: number }',
     '',
     f'export const FULL_MONTHLY: Record<"baptism" | "marriage" | "death", FullMonthly> = {ts(monthly_data)};',
+    '',
+    'export interface FullUncertainty { total: number; withUncertain: number; fields: { field: string; count: number }[] }',
+    '',
+    f'export const FULL_UNCERTAINTY: Record<"baptism" | "marriage" | "death", FullUncertainty> = {ts(uncertainty_data)};',
     '',
 ]
 # --- posamezni vpisi (P1053: brskalnik vpisov) ---

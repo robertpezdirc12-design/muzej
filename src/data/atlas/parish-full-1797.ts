@@ -4287,3 +4287,86 @@ export const FULL_MONTHLY: Record<"baptism" | "marriage" | "death", FullMonthly>
     "unknown": 7
   }
 };
+
+export interface FullUncertainty { total: number; withUncertain: number; fields: { field: string; count: number }[] }
+
+export const FULL_UNCERTAINTY: Record<"baptism" | "marriage" | "death", FullUncertainty> = {
+  "baptism": {
+    "total": 1586,
+    "withUncertain": 245,
+    "fields": [
+      {
+        "field": "datum",
+        "count": 8
+      },
+      {
+        "field": "otrok",
+        "count": 2
+      },
+      {
+        "field": "hisa",
+        "count": 0
+      },
+      {
+        "field": "oce",
+        "count": 46
+      },
+      {
+        "field": "mati",
+        "count": 84
+      },
+      {
+        "field": "botri",
+        "count": 193
+      }
+    ]
+  },
+  "marriage": {
+    "total": 242,
+    "withUncertain": 140,
+    "fields": [
+      {
+        "field": "datum",
+        "count": 9
+      },
+      {
+        "field": "zenin",
+        "count": 117
+      },
+      {
+        "field": "nevesta",
+        "count": 107
+      }
+    ]
+  },
+  "death": {
+    "total": 1374,
+    "withUncertain": 948,
+    "fields": [
+      {
+        "field": "datum",
+        "count": 5
+      },
+      {
+        "field": "pokojni",
+        "count": 229
+      },
+      {
+        "field": "hisa",
+        "count": 13
+      },
+      {
+        "field": "spol",
+        "count": 26
+      },
+      {
+        "field": "starost",
+        "count": 73
+      },
+      {
+        "field": "vzrok_opomba",
+        "count": 798
+      }
+    ]
+  }
+};

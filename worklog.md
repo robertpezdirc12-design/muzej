@@ -8730,3 +8730,10 @@ Branje s22 (534595 B, 2123×1500, md5 **e66f3d8aa2ede04a793bc99f745641a1**) — 
 
 - **UI:** klik na priimek v kazalu filtrira brskalnik vpisov; nov gumb »Izvozi vse zadetke (CSV)« izvozi vse filtrirane zapise.
 - **QA:** kontrola `qa-p1051` razširjena z iskalnimi številkami (Pedvirz 24, Pezdirc 170, Brinc 218) — **263/263 zeleno**; tsc + eslint 0 napak.
+
+
+## P1058 — PREGLED NEGOTOVIH BRANJ [~] V SPLETNEM MUZEJU — 2026-12-05
+
+- **Podatki:** `FULL_UNCERTAINTY` — vpisi z `[~]` po serijah/poljih: mrliči 948 (vzrok 798, datum le 5), krsti 245 (hiša 0), poroke 140; ujemanje s p274 točno.
+- **UI:** pododsek »Negotova branja [~] — preglednost prepisa« v odseku polnih prepisov.
+- **QA:** kontrola `qa-p1051` razširjena — **263/263 zeleno**; tsc + eslint 0 napak.
