@@ -3718,3 +3718,9 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 
 - Stolpci v grafu sezonskosti (mesec × serija) so gumbi: klik nastavi serijo in filter meseca v brskalniku, počisti filter leta in desetletja ter se pomakne na brskalnik. Tako je tudi sezonski agregat (npr. 138 februarskih porok) preverljiv na konkretnih zapisih.
 - QA 263/263 zeleno (porazdelitev `mo` je preverjena že od P1085); tsc 0, eslint 0 problemov.
+
+### §641 (P1087): Filter po starostni skupini ob smrti
+
+- Generator mrliškemu zapisu doda `ag` — starostna skupina iz zapisa starosti z istimi pravili kot demografski pregled (P1054): meseci/dnevi/tedni ⇒ `<1`, ulomki leta, sicer leta; nejasno = »neznano«. Porazdelitev se ujema s `FULL_DEATH_DEMO` (523 otrok do 4 let, 52 neznanih).
+- UI: spustni seznam starostnih skupin v brskalniku ter klikljivi stolpci starostnih skupin v demografskem pregledu (odprejo mrliče te skupine). Ista omejitev kot pri demografiji: opis prepisov, ne rekonstrukcija prebivalstva.
+- QA qa-p1051 in verifikator p1065 (zdaj 23 kontrol) preverjata porazdelitev `ag`; 263/263 in 23/23 zeleno; tsc 0, eslint 0 problemov; generator determinističen.

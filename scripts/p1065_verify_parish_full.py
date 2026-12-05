@@ -56,6 +56,38 @@ MONTH_NAMES = {'januar': 1, 'februar': 2, 'marec': 3, 'april': 4, 'maj': 5, 'jun
                'jul': 7, 'aug': 8, 'sep': 9, 'sept': 9, 'okt': 10, 'nov': 11, 'dec': 12, 'dez': 12}
 
 
+def age_group(starost):
+    x = (starost or '').replace('[~]', '').strip(' .;')
+    if x in ('', '—', '-'):
+        return 'neznano'
+    low = x.lower()
+    if any(k in low for k in ('mes', 'dni', 'dan', 'tedn', 'wochen', 'ur', 'nekaj')):
+        return '<1'
+    frac = {'¼': 0.25, '½': 0.5, '¾': 0.75, '⅙': 1 / 6, '⅔': 2 / 3, '⅓': 1 / 3}
+    m = re.fullmatch(r'(\d+)\s*([¼½¾⅙⅔⅓])', x)
+    if m:
+        v = int(m.group(1)) + frac[m.group(2)]
+    elif x in frac:
+        v = frac[x]
+    elif re.fullmatch(r'\d+/\d+', x):
+        a, b = x.split('/')
+        v = int(a) / int(b)
+    elif re.fullmatch(r'\d+([.,]\d+)?', x):
+        v = float(x.replace(',', '.'))
+    else:
+        return 'neznano'
+    if v < 1:
+        return '<1'
+    y = int(v)
+    if y <= 4: return '1-4'
+    if y <= 14: return '5-14'
+    if y <= 29: return '15-29'
+    if y <= 49: return '30-49'
+    if y <= 69: return '50-69'
+    if y <= 89: return '70-89'
+    return '90+'
+
+
 def month_of(datum):
     x = (datum or '').replace('[~]', '').lower()
     p = x.split()
@@ -140,6 +172,11 @@ if records:
         for s, rows in (('b', kr), ('m', po), ('d', mr))
     }
     check('zapisi meseci (mo) b/m/d', got_mo, exp_mo)
+    # P1087: starostna skupina mrličev (ag)
+    got_ag = collections.Counter(r.get('ag') for r in records if r['s'] == 'd')
+    exp_ag = collections.Counter(age_group(r['starost']) for r in mr)
+    check('zapisi starostne skupine (ag)', dict(got_ag), dict(exp_ag))
+    check('zapisi ag samo mrliči', sum(1 for r in records if r['s'] != 'd' and r.get('ag') is not None), 0)
 
 years = load_ts(TS1, r'export const FULL_YEARS: FullYear[]')
 if years:

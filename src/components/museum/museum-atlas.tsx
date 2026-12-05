@@ -4410,6 +4410,7 @@ function FullTranscripts1797() {
   const [twinOnly, setTwinOnly] = useState(false);
   const [decadeFilter, setDecadeFilter] = useState<number | null>(null);
   const [monthFilter, setMonthFilter] = useState<string>("all");
+  const [ageFilter, setAgeFilter] = useState<string>("all");
   useEffect(() => {
     // P1067: ob prihodu iz tabele hiš se pomakni na brskalnik vpisov
     if (houseFilter !== null) {
@@ -4430,11 +4431,12 @@ function FullTranscripts1797() {
         (!twinOnly || r.tw) &&
         (decadeFilter === null || Math.floor(r.y / 10) * 10 === decadeFilter) &&
         (monthFilter === "all" || (monthFilter === "unknown" ? r.mo === null : r.mo === Number(monthFilter))) &&
+        (ageFilter === "all" || r.ag === ageFilter) &&
         (yearFilter === null || r.y === yearFilter) &&
         (houseFilter === null || r.hs.includes(houseFilter)) &&
         (needle === "" || `${r.title} ${r.detail} ${r.date} ${r.book} h. ${r.house}`.toLowerCase().includes(needle)),
     );
-  }, [series, rq, houseFilter, yearFilter, bookFilter, uncertainOnly, noHouseOnly, twinOnly, decadeFilter, monthFilter]);
+  }, [series, rq, houseFilter, yearFilter, bookFilter, uncertainOnly, noHouseOnly, twinOnly, decadeFilter, monthFilter, ageFilter]);
   const [recLimit, setRecLimit] = useState(100);
   const orderedRecords = sortDir === "asc" ? records : [...records].reverse();
   const shownRecords = orderedRecords.slice(0, recLimit);
@@ -4651,13 +4653,23 @@ function FullTranscripts1797() {
           <div className="text-xs font-medium text-muted-foreground">{t("Starostne skupine (vsa leta)", "Age groups (all years)")}</div>
           <div className="mt-2 space-y-1 text-xs">
             {FULL_DEATH_DEMO.ageGroups.map((g) => (
-              <div key={g.group} className="grid grid-cols-[4.5rem_1fr_2.5rem] items-center gap-2">
+              <button
+                key={g.group}
+                onClick={() => {
+                  setSeries("d");
+                  setAgeFilter(g.group);
+                  setRecLimit(100);
+                  document.getElementById("full-records-browser")?.scrollIntoView({ behavior: "smooth", block: "start" });
+                }}
+                className="grid w-full grid-cols-[4.5rem_1fr_2.5rem] items-center gap-2 rounded px-0.5 text-left hover:bg-accent"
+                title={t("Prikaži te zapise v brskalniku", "Show these records in the browser")}
+              >
                 <span className="tabular-nums text-muted-foreground">
                   {g.group === "neznano" ? t("neznano", "unknown") : `${g.group} ${t("let", "yrs")}`}
                 </span>
                 <div className="h-2 rounded bg-rose-700/60" style={{ width: `${Math.max(1, (g.count / 304) * 100)}%` }} />
                 <span className="text-right tabular-nums">{g.count}</span>
-              </div>
+              </button>
             ))}
           </div>
         </div>
@@ -5106,6 +5118,19 @@ function FullTranscripts1797() {
             ))}
             <option value="unknown">{t("mesec neznan", "month unknown")}</option>
           </select>
+          <select
+            value={ageFilter}
+            onChange={(e) => { setAgeFilter(e.target.value); setRecLimit(100); }}
+            className="rounded-md border bg-background px-3 py-1.5 text-sm"
+            aria-label={t("Filter po starostni skupini ob smrti", "Filter by age group at death")}
+          >
+            <option value="all">{t("vse starosti ob smrti", "all ages at death")}</option>
+            {FULL_DEATH_DEMO.ageGroups.map((g) => (
+              <option key={g.group} value={g.group}>
+                {g.group === "neznano" ? t("starost neznana", "age unknown") : g.group} ({g.count})
+              </option>
+            ))}
+          </select>
           <input
             value={rq}
             onChange={(e) => { setRq(e.target.value); setRecLimit(100); }}
@@ -5152,7 +5177,7 @@ function FullTranscripts1797() {
         >
           {t("Izvozi vse zadetke (CSV)", "Export all matches (CSV)")}
         </button>
-        {(series !== "all" || rq.trim() !== "" || houseFilter !== null || yearFilter !== null || decadeFilter !== null || monthFilter !== "all" || bookFilter !== "all" || uncertainOnly || noHouseOnly || twinOnly) && (
+        {(series !== "all" || rq.trim() !== "" || houseFilter !== null || yearFilter !== null || decadeFilter !== null || monthFilter !== "all" || ageFilter !== "all" || bookFilter !== "all" || uncertainOnly || noHouseOnly || twinOnly) && (
           <>
             {" · "}
             <button
@@ -5163,6 +5188,7 @@ function FullTranscripts1797() {
                 setYearFilter(null);
                 setDecadeFilter(null);
                 setMonthFilter("all");
+                setAgeFilter("all");
                 setBookFilter("all");
                 setUncertainOnly(false);
                 setNoHouseOnly(false);
