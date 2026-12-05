@@ -3777,3 +3777,8 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 - Neodvisna skripta zdaj iz registrov CSV ponovno izračuna in primerja tudi celotne agregate: `FULL_DECADES` (po serijah in desetletjih), `FULL_MONTHLY` (sezonskost), `FULL_DEATH_DEMO` (starostne skupine in spol po desetletjih) ter `FULL_HOUSES` ( vsebina vseh 82 vrstic: števila po serijah, skupaj, št. serij, prvo/zadnje leto). Skupaj 31/31 zeleno, izhodna koda 0.
 - S tem so neodvisno potrjeni vsi objavljeni agregati spletnega muzeja, ne le zapisi brskalnika.
 - QA 263/263 zeleno; tsc 0 napak.
+
+### §652 (P1098): Sortiranje tabele hiš
+
+- Tabela »Hiše skozi tri serije« ima izbiro vrstnega reda: po hišni številki (privzeto), po številu omemb (najprej h. 24 s 103) ali po prvem letu omembe. Iskanje po hišni številki in gumb »vpisi« delujeta v vseh razporeditvah; podatki se ne spreminjajo, le vrstni red prikaza.
+- QA 263/263 zeleno; tsc 0, eslint 0 problemov.
