@@ -241,6 +241,17 @@ def uncertainty(rows, fields):
             'fields': per}
 
 
+year_counts = collections.defaultdict(lambda: {'baptism': 0, 'marriage': 0, 'death': 0})
+for r in kr:
+    y = year_of(r['datum'])
+    if y: year_counts[y]['baptism'] += 1
+for r in mr:
+    y = year_of(r['datum'])
+    if y: year_counts[y]['death'] += 1
+for r in po:
+    if r['leto'].isdigit(): year_counts[int(r['leto'])]['marriage'] += 1
+year_rows = [{'y': y, **year_counts[y]} for y in sorted(year_counts)]
+
 uncertainty_data = {
     'baptism': uncertainty(kr, ['datum', 'otrok', 'hisa', 'oce', 'mati', 'botri']),
     'marriage': uncertainty(po, ['datum', 'zenin', 'nevesta']),
@@ -293,6 +304,10 @@ lines = [
     'export interface FullUncertainty { total: number; withUncertain: number; fields: { field: string; count: number }[] }',
     '',
     f'export const FULL_UNCERTAINTY: Record<"baptism" | "marriage" | "death", FullUncertainty> = {ts(uncertainty_data)};',
+    '',
+    'export interface FullYear { y: number; baptism: number; marriage: number; death: number }',
+    '',
+    f'export const FULL_YEARS: FullYear[] = {ts(year_rows)};',
     '',
 ]
 # --- posamezni vpisi (P1053: brskalnik vpisov) ---

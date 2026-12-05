@@ -4370,3 +4370,542 @@ export const FULL_UNCERTAINTY: Record<"baptism" | "marriage" | "death", FullUnce
     ]
   }
 };
+
+export interface FullYear { y: number; baptism: number; marriage: number; death: number }
+
+export const FULL_YEARS: FullYear[] = [
+  {
+    "y": 1797,
+    "baptism": 21,
+    "marriage": 0,
+    "death": 2
+  },
+  {
+    "y": 1798,
+    "baptism": 17,
+    "marriage": 0,
+    "death": 23
+  },
+  {
+    "y": 1799,
+    "baptism": 17,
+    "marriage": 0,
+    "death": 17
+  },
+  {
+    "y": 1800,
+    "baptism": 14,
+    "marriage": 0,
+    "death": 11
+  },
+  {
+    "y": 1801,
+    "baptism": 18,
+    "marriage": 0,
+    "death": 26
+  },
+  {
+    "y": 1802,
+    "baptism": 11,
+    "marriage": 0,
+    "death": 4
+  },
+  {
+    "y": 1803,
+    "baptism": 20,
+    "marriage": 0,
+    "death": 6
+  },
+  {
+    "y": 1804,
+    "baptism": 21,
+    "marriage": 0,
+    "death": 6
+  },
+  {
+    "y": 1805,
+    "baptism": 21,
+    "marriage": 0,
+    "death": 5
+  },
+  {
+    "y": 1806,
+    "baptism": 12,
+    "marriage": 0,
+    "death": 19
+  },
+  {
+    "y": 1807,
+    "baptism": 13,
+    "marriage": 0,
+    "death": 11
+  },
+  {
+    "y": 1808,
+    "baptism": 19,
+    "marriage": 0,
+    "death": 12
+  },
+  {
+    "y": 1809,
+    "baptism": 16,
+    "marriage": 0,
+    "death": 14
+  },
+  {
+    "y": 1810,
+    "baptism": 28,
+    "marriage": 0,
+    "death": 8
+  },
+  {
+    "y": 1811,
+    "baptism": 21,
+    "marriage": 0,
+    "death": 18
+  },
+  {
+    "y": 1812,
+    "baptism": 18,
+    "marriage": 0,
+    "death": 13
+  },
+  {
+    "y": 1813,
+    "baptism": 19,
+    "marriage": 0,
+    "death": 7
+  },
+  {
+    "y": 1814,
+    "baptism": 12,
+    "marriage": 0,
+    "death": 6
+  },
+  {
+    "y": 1815,
+    "baptism": 8,
+    "marriage": 0,
+    "death": 5
+  },
+  {
+    "y": 1816,
+    "baptism": 11,
+    "marriage": 0,
+    "death": 9
+  },
+  {
+    "y": 1817,
+    "baptism": 10,
+    "marriage": 0,
+    "death": 11
+  },
+  {
+    "y": 1818,
+    "baptism": 20,
+    "marriage": 0,
+    "death": 7
+  },
+  {
+    "y": 1819,
+    "baptism": 15,
+    "marriage": 0,
+    "death": 9
+  },
+  {
+    "y": 1820,
+    "baptism": 16,
+    "marriage": 0,
+    "death": 6
+  },
+  {
+    "y": 1821,
+    "baptism": 12,
+    "marriage": 0,
+    "death": 5
+  },
+  {
+    "y": 1822,
+    "baptism": 15,
+    "marriage": 0,
+    "death": 6
+  },
+  {
+    "y": 1823,
+    "baptism": 14,
+    "marriage": 0,
+    "death": 12
+  },
+  {
+    "y": 1824,
+    "baptism": 14,
+    "marriage": 0,
+    "death": 12
+  },
+  {
+    "y": 1825,
+    "baptism": 15,
+    "marriage": 0,
+    "death": 17
+  },
+  {
+    "y": 1826,
+    "baptism": 16,
+    "marriage": 0,
+    "death": 16
+  },
+  {
+    "y": 1827,
+    "baptism": 15,
+    "marriage": 0,
+    "death": 10
+  },
+  {
+    "y": 1828,
+    "baptism": 17,
+    "marriage": 1,
+    "death": 9
+  },
+  {
+    "y": 1829,
+    "baptism": 13,
+    "marriage": 3,
+    "death": 10
+  },
+  {
+    "y": 1830,
+    "baptism": 19,
+    "marriage": 1,
+    "death": 11
+  },
+  {
+    "y": 1831,
+    "baptism": 14,
+    "marriage": 10,
+    "death": 25
+  },
+  {
+    "y": 1832,
+    "baptism": 14,
+    "marriage": 4,
+    "death": 21
+  },
+  {
+    "y": 1833,
+    "baptism": 8,
+    "marriage": 5,
+    "death": 16
+  },
+  {
+    "y": 1834,
+    "baptism": 23,
+    "marriage": 1,
+    "death": 20
+  },
+  {
+    "y": 1835,
+    "baptism": 19,
+    "marriage": 0,
+    "death": 12
+  },
+  {
+    "y": 1836,
+    "baptism": 15,
+    "marriage": 7,
+    "death": 22
+  },
+  {
+    "y": 1837,
+    "baptism": 15,
+    "marriage": 5,
+    "death": 10
+  },
+  {
+    "y": 1838,
+    "baptism": 20,
+    "marriage": 2,
+    "death": 12
+  },
+  {
+    "y": 1839,
+    "baptism": 21,
+    "marriage": 7,
+    "death": 5
+  },
+  {
+    "y": 1840,
+    "baptism": 19,
+    "marriage": 4,
+    "death": 19
+  },
+  {
+    "y": 1841,
+    "baptism": 22,
+    "marriage": 6,
+    "death": 20
+  },
+  {
+    "y": 1842,
+    "baptism": 18,
+    "marriage": 4,
+    "death": 23
+  },
+  {
+    "y": 1843,
+    "baptism": 15,
+    "marriage": 8,
+    "death": 15
+  },
+  {
+    "y": 1844,
+    "baptism": 22,
+    "marriage": 10,
+    "death": 13
+  },
+  {
+    "y": 1845,
+    "baptism": 23,
+    "marriage": 9,
+    "death": 13
+  },
+  {
+    "y": 1846,
+    "baptism": 25,
+    "marriage": 11,
+    "death": 26
+  },
+  {
+    "y": 1847,
+    "baptism": 27,
+    "marriage": 12,
+    "death": 31
+  },
+  {
+    "y": 1848,
+    "baptism": 30,
+    "marriage": 6,
+    "death": 28
+  },
+  {
+    "y": 1849,
+    "baptism": 37,
+    "marriage": 15,
+    "death": 53
+  },
+  {
+    "y": 1850,
+    "baptism": 34,
+    "marriage": 7,
+    "death": 35
+  },
+  {
+    "y": 1851,
+    "baptism": 13,
+    "marriage": 11,
+    "death": 28
+  },
+  {
+    "y": 1852,
+    "baptism": 18,
+    "marriage": 0,
+    "death": 21
+  },
+  {
+    "y": 1853,
+    "baptism": 23,
+    "marriage": 7,
+    "death": 38
+  },
+  {
+    "y": 1854,
+    "baptism": 19,
+    "marriage": 9,
+    "death": 23
+  },
+  {
+    "y": 1855,
+    "baptism": 13,
+    "marriage": 14,
+    "death": 26
+  },
+  {
+    "y": 1856,
+    "baptism": 16,
+    "marriage": 4,
+    "death": 26
+  },
+  {
+    "y": 1857,
+    "baptism": 13,
+    "marriage": 5,
+    "death": 10
+  },
+  {
+    "y": 1858,
+    "baptism": 16,
+    "marriage": 4,
+    "death": 10
+  },
+  {
+    "y": 1859,
+    "baptism": 18,
+    "marriage": 2,
+    "death": 23
+  },
+  {
+    "y": 1860,
+    "baptism": 13,
+    "marriage": 2,
+    "death": 9
+  },
+  {
+    "y": 1861,
+    "baptism": 12,
+    "marriage": 3,
+    "death": 10
+  },
+  {
+    "y": 1862,
+    "baptism": 16,
+    "marriage": 1,
+    "death": 9
+  },
+  {
+    "y": 1863,
+    "baptism": 14,
+    "marriage": 3,
+    "death": 7
+  },
+  {
+    "y": 1864,
+    "baptism": 17,
+    "marriage": 3,
+    "death": 18
+  },
+  {
+    "y": 1865,
+    "baptism": 18,
+    "marriage": 9,
+    "death": 14
+  },
+  {
+    "y": 1866,
+    "baptism": 15,
+    "marriage": 3,
+    "death": 13
+  },
+  {
+    "y": 1867,
+    "baptism": 17,
+    "marriage": 3,
+    "death": 15
+  },
+  {
+    "y": 1868,
+    "baptism": 20,
+    "marriage": 6,
+    "death": 13
+  },
+  {
+    "y": 1869,
+    "baptism": 17,
+    "marriage": 2,
+    "death": 14
+  },
+  {
+    "y": 1870,
+    "baptism": 16,
+    "marriage": 2,
+    "death": 11
+  },
+  {
+    "y": 1871,
+    "baptism": 16,
+    "marriage": 4,
+    "death": 10
+  },
+  {
+    "y": 1872,
+    "baptism": 17,
+    "marriage": 2,
+    "death": 16
+  },
+  {
+    "y": 1873,
+    "baptism": 21,
+    "marriage": 5,
+    "death": 40
+  },
+  {
+    "y": 1874,
+    "baptism": 18,
+    "marriage": 0,
+    "death": 21
+  },
+  {
+    "y": 1875,
+    "baptism": 17,
+    "marriage": 0,
+    "death": 10
+  },
+  {
+    "y": 1876,
+    "baptism": 16,
+    "marriage": 0,
+    "death": 20
+  },
+  {
+    "y": 1877,
+    "baptism": 21,
+    "marriage": 0,
+    "death": 9
+  },
+  {
+    "y": 1878,
+    "baptism": 16,
+    "marriage": 0,
+    "death": 23
+  },
+  {
+    "y": 1879,
+    "baptism": 22,
+    "marriage": 0,
+    "death": 10
+  },
+  {
+    "y": 1880,
+    "baptism": 23,
+    "marriage": 0,
+    "death": 13
+  },
+  {
+    "y": 1881,
+    "baptism": 17,
+    "marriage": 0,
+    "death": 19
+  },
+  {
+    "y": 1882,
+    "baptism": 25,
+    "marriage": 0,
+    "death": 16
+  },
+  {
+    "y": 1883,
+    "baptism": 19,
+    "marriage": 0,
+    "death": 11
+  },
+  {
+    "y": 1884,
+    "baptism": 21,
+    "marriage": 0,
+    "death": 20
+  },
+  {
+    "y": 1885,
+    "baptism": 24,
+    "marriage": 0,
+    "death": 16
+  }
+];

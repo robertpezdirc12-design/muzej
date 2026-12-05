@@ -3561,3 +3561,9 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 - Generator p1051 izvaža `FULL_UNCERTAINTY`: vpisi z vsaj enim `[~]` po serijah in poljih. Mrliči 948/1374 (vzrok 798, ime 229, starost 73, spol 26, hiša 13, datum 5 — točno kot p274), krsti 245/1586 (botri 193, mati 84, oče 46, datum 8, otrok 2, hiša 0), poroke 140/242 (ženin 117, nevesta 107, datum 9).
 - UI: pododsek »Negotova branja [~] — preglednost prepisa« s tabelami po serijah/poljih in pojasnilom, da datumi in hiše ostajajo skoraj povsem zanesljivi.
 - QA qa-p1051 razširjen s kontrolami [~] — 263/263 zeleno; tsc + eslint 0 napak.
+
+### §613 (P1059): Letni potek 1797–1885 v spletnem muzeju
+
+- Generator p1051 izvaža `FULL_YEARS`: vseh 89 let brez vrzeli (letne vsote = 1586/242/1374). Vrhovi mrličev: 1849 (53), 1873 (40), 1853 (38); v 27 od 89 let je mrličev več kot krstov.
+- UI: stolpčni letni grafikon (krsti/mrliči po letih, z naslovi ob miški) v odseku polnih prepisov; opažanja navedena opisno, brez sklepov o vzrokih vrhov.
+- QA qa-p1051 razširjen z letnimi kontrolami — 263/263 zeleno; tsc + eslint 0 napak.
