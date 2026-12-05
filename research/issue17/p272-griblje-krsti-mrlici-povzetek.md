@@ -49,3 +49,9 @@ Popolne časovnice po hišah za krste so v `p270-griblje-krsti-hise-casovnica.md
 - `p268-griblje-krsti-1to1.md` — krsti 1:1; register: `p269-griblje-krsti-register.csv`, kazalo: `p269-griblje-krsti-kazalo.md`
 - `p271-griblje-mrlici-1to1.md` — mrliči 1:1; register: `p272-griblje-mrlici-register.csv` (generator: `p272_build_mrlici_csv.py`)
 - Delovni dnevnik: `p267-pilot-notes.md`
+
+---
+
+## Spletna objava (P1051–P1068, 2026-12-05)
+
+Vse zgornje vsebine so objavljene v spletnem muzeju (zavihek **Matrike** → »Polni prepis matrik Gribelj 1797–1885«, dopolnjeno v zavihku **Hiše**): števci po knjigah, desetletja in sezonskost, letni grafikon 1797–1885, demografija mrličev, izvor zakoncev pri porokah, 82 hiš, kazali priimkov in krstnih imen, zanimivosti, pregled negotovih branj `[~]` ter brskalnik vseh 3202 vpisov s filtri (serija, leto, hiša, knjiga, besedilo), povezavami na skene Matricula Online in izvozom CSV. Podatke generira `scripts/p1051_build_parish_full.py`; skladnost preverjata kontrola `qa-p1051` (263 kontrol QA) in neodvisna skripta `scripts/p1065_verify_parish_full.py` (16/16).

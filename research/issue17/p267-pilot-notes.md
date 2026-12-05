@@ -3612,3 +3612,10 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 - Štetje v stolpcu »Matrike 1797–1885« v tabeli hiš je zdaj gumb: zapiše izbrano številko v sessionStorage in preklopi na zavihek Matrike, kjer se brskalnik vpisov odpre s hišnim filtrom in pomikom na brskalnik.
 - Opomba okolja: delovno drevo je bilo ob zagonu seje spet vrnjeno na bazni commit; veja je bila po preverjenem postopku (stash samo starejših različic → zavržen) fast-forward posodobljena na `main` (5c6f9801).
 - QA 263/263 zeleno; tsc + eslint 0 napak.
+
+### §622 (P1068): Filter po knjigi v brskalniku vpisov
+
+- Brskalnik vpisov ima spustni seznam knjig: sedem signatur polnih prepisov (01729–04106) z zajetim številom vpisov (516/352/425/293/342/602/430) ter možnost »poročni register (brez signature)« za 242 porok, ki v bratislavi nimajo signature. Filter se kombinira s serijo, letom, hišo, iskanjem in izvozom CSV.
+- QA qa-p1051 razširjen: število zapisov vsake knjige v brskalniku se mora ujemati z agregatom `FULL_BOOKS`, zapisi brez knjige = 242.
+- Povzetna datoteka `p272-griblje-krsti-mrlici-povzetek.md` je dobila zaključni oddelek o spletni objavi P1051–P1068.
+- QA 263/263 zeleno; tsc 0 napak, eslint 0 napak (1 opozorilo: neuporabljena eslint-disable vrstica iz P1067, obstoječa).

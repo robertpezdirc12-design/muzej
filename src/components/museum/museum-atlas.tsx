@@ -4403,6 +4403,7 @@ function FullTranscripts1797() {
     }
   });
   const [yearFilter, setYearFilter] = useState<number | null>(null);
+  const [bookFilter, setBookFilter] = useState<string>("all");
   useEffect(() => {
     // P1067: ob prihodu iz tabele hiš se pomakni na brskalnik vpisov
     if (houseFilter !== null) {
@@ -4417,11 +4418,12 @@ function FullTranscripts1797() {
     return FULL_RECORDS.filter(
       (r) =>
         (series === "all" || r.s === series) &&
+        (bookFilter === "all" || r.book === bookFilter || (bookFilter === "m-reg" && r.s === "m")) &&
         (yearFilter === null || r.y === yearFilter) &&
         (houseFilter === null || r.hs.includes(houseFilter)) &&
         (needle === "" || `${r.title} ${r.detail} ${r.date} ${r.book} h. ${r.house}`.toLowerCase().includes(needle)),
     );
-  }, [series, rq, houseFilter, yearFilter]);
+  }, [series, rq, houseFilter, yearFilter, bookFilter]);
   const [recLimit, setRecLimit] = useState(100);
   const shownRecords = records.slice(0, recLimit);
   const maxDec = Math.max(...FULL_DECADES.map((d) => Math.max(d.baptism, d.marriage, d.death)));
@@ -4880,6 +4882,20 @@ function FullTranscripts1797() {
               {label}
             </button>
           ))}
+          <select
+            value={bookFilter}
+            onChange={(e) => { setBookFilter(e.target.value); setRecLimit(100); }}
+            className="rounded-md border bg-background px-3 py-1.5 text-sm"
+            aria-label={t("Filter po knjigi", "Filter by register book")}
+          >
+            <option value="all">{t("Vse knjige", "All books")}</option>
+            {FULL_BOOKS.map((b) => (
+              <option key={b.signature} value={b.signature}>
+                {b.signature} ({b.entries})
+              </option>
+            ))}
+            <option value="m-reg">{t("poroke (register brez signature)", "marriages (register without signature)")}</option>
+          </select>
           <input
             value={rq}
             onChange={(e) => { setRq(e.target.value); setRecLimit(100); }}
