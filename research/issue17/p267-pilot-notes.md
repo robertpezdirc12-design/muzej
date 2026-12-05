@@ -3391,3 +3391,9 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 - V `p271` dodan del 64 knjige 04106: slike b191–b193 (oktober 1883–marec 1884), 10 gribljskih vpisov; skupaj zdaj 1344 vpisov.
 - Oblika »Pezdirc«: Barbara (okt. 1883, h. 21); nešteta Anna Pezdirc (Kaplišče, feb. 1884).
 - Naslednji korak: 04106 b194 naprej.
+
+### §580 (P1026): Mrliški prepis 04106 b194–b196
+
+- V `p271` dodan del 65 knjige 04106: slike b194–b196 (april–oktober 1884), 10 gribljskih vpisov; skupaj zdaj 1354 vpisov.
+- Od b194 nov obrazec »Sterb-Register«; brez oblike Pezdirc/Pezdirc.
+- Naslednji korak: 04106 b197 naprej.

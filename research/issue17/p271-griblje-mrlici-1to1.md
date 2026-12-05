@@ -2359,3 +2359,20 @@ Nov tiskan obrazec »Sterb-Buch«: datum smrti/pokopa, kraj, hišna št., ime in
 | b193 | 25. 3. 1884 | Margaretha [priimek ~] | 8 | ž | 1 | Diphtheritis |
 
 **Opažanja dela 64 (04106):** 10 gribljskih vpisov. Oblika »Pezdirc«: Barbara (5. 10. 1883, h. 21, 1 mesec). Nešteta sorodna vpis: Anna Pezdirc (12. 2. 1884, Kaplišče, h. 4, 72 let) — le tu, brez sklepa.
+
+## Knjiga 04106, del 65: slike b194–b196 (april–oktober 1884)
+
+| Slika | Datum smrti | Pokojni/-a | Hiša | Spol | Starost | Vzrok / opomba |
+|---|---|---|---|---|---|---|
+| b194 | 13. 4. 1884 | Anna Krizan | 63 | ž | 4 mes. | Würmer |
+| b194 | 15. 5. 1884 | Barbara Dragoš [~] | 4 | ž | 1 mes. | Würmer |
+| b194 | 20. 5. 1884 | Katharina Klobučar | 47 | ž | 33 | Lungenentzündung |
+| b195 | 29. 7. 1884 | Barbara [priimek ~] | 16 | ž | 1½ | Fraisen |
+| b196 | 17. 8. 1884 | Johann [priimek ~] | 43 | m | 8 mes. | Würmer |
+| b196 | 19. 8. 1884 | Mathias [priimek ~] | 64 | m | 23 | Verunglückt [~] |
+| b196 | 20. 8. 1884 | Barbara Klobučar | 46 | ž | 2 | Wassersucht |
+| b196 | 27. 9. 1884 | Janez Milek | 65 | m | 2 | Ruhr |
+| b196 | 27. 9. 1884 | Katharina Klobučar | 47 | ž | 1½ [~] | Fraisen |
+| b196 | 5. 10. 1884 | Maria Princ | 69 | ž | 2 mes. | Fraisen |
+
+**Opažanja dela 65 (04106):** 10 gribljskih vpisov; brez oblike Pezdirc/Pezdirc. Od b194 nov tiskan obrazec »Sterb-Register«.
