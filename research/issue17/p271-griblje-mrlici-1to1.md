@@ -2105,3 +2105,18 @@ Nov tiskan obrazec »Sterb-Buch«: datum smrti/pokopa, kraj, hišna št., ime in
 | b136 | 14. 5. 1876 | Margaretha Filak | 34 | ž | 9 | Durchfall |
 
 **Opažanja dela 45 (04106):** 7 gribljskih vpisov. Oblika »Pezdirc«: Maria (29. 3. 1876, h. 53, 62 let) ter kot dekliški priimek pri Catharini Zunic (24. 12. 1875, h. 11) — dobesedno, brez sklepa.
+
+## Knjiga 04106, del 46: slike b137–b139 (maj–avgust 1876)
+
+| Slika | Datum smrti | Pokojni/-a | Hiša | Spol | Starost | Vzrok / opomba |
+|---|---|---|---|---|---|---|
+| b137 | 17. 5. 1876 | Katarina Pezdirc | 70 | ž | 6½ | Wassersucht; priimek iz očetovega imena v viru (Mathias Pezdirc) — dobesedno, brez sklepa |
+| b137 | 17. 5. 1876 | Peter Brine | 26 | m | 36 | Lungenentzündung |
+| b137 | 27. 5. 1876 | Mathias Klobučar | 46 | m | 72 | Asthma |
+| b137 | 28. 5. 1876 | Anton [priimek ~] | 12 | m | 2½ | Keuchhusten [~] |
+| b137 | 18. 6. 1876 | Peter [priimek ~] | 49 | m | 6 | Keuchhusten [~] |
+| b138 | 23. 6. 1876 | Mathias Pezdirc | 20 | m | 2 mes. | Fraisen; priimek iz očetovega imena v viru (Peter Pezdirc) — dobesedno, brez sklepa |
+| b138 | 28. 6. 1876 | Catharina [priimek ~] | 64 | ž | 1 | Fraisen |
+| b139 | 25. 8. 1876 | N. [priimek ~] (v sili krščen otrok) | 55 | m | — | in Folge schwerer Geburt |
+
+**Opažanja dela 46 (04106):** 8 gribljskih vpisov. Neštet sorodni vpis: Michael, sin Michaela Pezdirca (15. 5. 1876, Krasinec, h. 3) — le tu, brez sklepa.
