@@ -4463,9 +4463,21 @@ function FullTranscripts1797() {
       </div>
       <div className="mt-3 flex flex-wrap gap-2 text-xs text-muted-foreground">
         {FULL_BOOKS.map((b) => (
-          <span key={b.signature} className="rounded-full border px-2.5 py-1">
+          <button
+            key={b.signature}
+            onClick={() => {
+              setBookFilter(b.signature);
+              setSeries(b.type === "baptism" ? "b" : "d");
+              setYearFilter(null);
+              setHouseFilter(null);
+              setRecLimit(100);
+              document.getElementById("full-records-browser")?.scrollIntoView({ behavior: "smooth", block: "start" });
+            }}
+            className="rounded-full border px-2.5 py-1 hover:bg-accent"
+            title={t("Prikaži vpise te knjige v brskalniku", "Show this book's records in the browser")}
+          >
             {b.signature}: {b.entries} ({b.from}–{b.to})
-          </span>
+          </button>
         ))}
         <span className="rounded-full border px-2.5 py-1">
           {t("hiš v vseh treh serijah", "houses in all three series")}: {FULL_TOTALS.housesAllSeries}
