@@ -15,7 +15,7 @@ out = ["# Griblje — mrliči: pregled negotovih branj [~] (P1048)", "",
 f"## Obseg negotovih branj po knjigah", "",
 "| Knjiga | Vseh vpisov | Z [~] | Delež |", "|---|---:|---:|---:|"]
 for b in sorted(totbook): out.append(f"| {b} | {totbook[b]} | {bybook.get(b,0)} | {bybook.get(b,0)/totbook[b]:.0%} |")
-out += ["", f"Skupaj: {len(unc)} od {len(rows)} vpisov ima vsaj eno oznako [~].", "", "## Negotova branja po poljih", "", "| Polje | Vrstic z [~] |", "|---|---:|"]
+out += ["", f"Skupaj: {len(unc)} od {len(rows)} vpisov ima vsaj eno oznako [~]. Največ jih je pri vzroku smrti (798) — nemški kurzivni nazivi bolezni so pogosto le delno berljivi; pri imenu/priimku je negotovih 229 vrstic.", "", "Datumskih [~] je le še 5 in so vse vsebinsko utemeljene (ostanejo): 01734 b162 (10. 3. 1822) in b173 (3. 5. 1826) ter 04106 b183 (1. 6. 1882) — dan/mesec v viru negotov; 04106 b059 (1866) in b084 (1870) — mrtvorojena otroka, v viru zapisan samo datum pokopa.", "", "## Negotova branja po poljih", "", "| Polje | Vrstic z [~] |", "|---|---:|"]
 for _,label in FIELDS: out.append(f"| {label} | {byfield[label]} |")
 out += ["", "## Vrstice z negotovim priimkom ali imenom (izsek, prvih 100)", ""]
 cnt=0
