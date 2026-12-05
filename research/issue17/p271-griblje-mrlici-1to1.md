@@ -1987,3 +1987,14 @@ Nov tiskan obrazec »Sterb-Buch«: datum smrti/pokopa, kraj, hišna št., ime in
 | b109 | 11. 9. 1873 | Maria Požek | 28 | ž | 2 | Cholera |
 
 **Opažanja dela 36 (04106):** 9 gribljskih vpisov. Oblika »Pezdirc«: Georg (29. 7. 1873, h. 11, 76 let) in Katharina (14. 8. 1873, h. 40, 1 leto). Neštet sorodni vpis: Nicolaus Pezdirc (6. 9. 1873, Krasinec, h. 16, 2½ leti). V septembru 1873 se v okolici večkrat pojavi vzrok »Cholera« — le kot opažanje zapisa, brez sklepa.
+
+## Knjiga 04106, del 37: slike b110–b112 (september 1873)
+
+| Slika | Datum smrti | Pokojni/-a | Hiša | Spol | Starost | Vzrok / opomba |
+|---|---|---|---|---|---|---|
+| b111 | 17. 9. 1873 | Maria [priimek ~] | 37 | ž | 87 | Cholera |
+| b111 | 18. 9. 1873 | Anna [priimek ~] | 33 | ž | 5½ | Cholera |
+| b111 | 19. 9. 1873 | Anna Brine | 24 | ž | 51 | Cholera |
+| b112 | 20. 9. 1873 | Peter Brine | 24 | m | 39 | Cholera |
+
+**Opažanja dela 37 (04106):** 4 gribljski vpisi, vsi z vzrokom »Cholera«; slika b110 brez zanesljivo gribljskih vpisov. Neštet sorodni vpis: Catharina Pezdirc (19. 9. 1873, Krasinec, h. 2, 36 let, Cholera) — le tu, brez sklepa.

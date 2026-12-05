@@ -3225,3 +3225,9 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 - V `p271` dodan del 36 knjige 04106: slike b107–b109 (julij–september 1873), 9 gribljskih vpisov; skupaj zdaj 1168 vpisov.
 - Oblika »Pezdirc«: Georg in Katharina (1873); neštet Nicolaus Pezdirc (Krasinec). Dve smrti z vzrokom »Cholera« (h. 28).
 - Naslednji korak: 04106 b110 naprej.
+
+### §552 (P998): Mrliški prepis 04106 b110–b112
+
+- V `p271` dodan del 37 knjige 04106: slike b110–b112 (september 1873), 4 gribljski vpisi; skupaj zdaj 1172 vpisov. Vsi z vzrokom »Cholera«.
+- Nešteta Catharina Pezdirc (Krasinec, sep. 1873, Cholera).
+- Naslednji korak: 04106 b113 naprej.
