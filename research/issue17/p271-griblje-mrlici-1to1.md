@@ -2389,3 +2389,15 @@ Nov tiskan obrazec »Sterb-Buch«: datum smrti/pokopa, kraj, hišna št., ime in
 | b199 | 1. 2. 1885 | Martin Papič [~] | 31 | m | 3 dni | Schwäche |
 
 **Opažanja dela 66 (04106):** 6 gribljskih vpisov; brez gribljske oblike Pezdirc/Pezdirc. Nešteta sorodna vpis: Franz Pezdirc (29. 10. 1884, Gradac, h. 26, 11 mes.) — le tu, brez sklepa.
+
+## Knjiga 04106, del 67: slike b200–b202 (februar–april 1885)
+
+| Slika | Datum smrti | Pokojni/-a | Hiša | Spol | Starost | Vzrok / opomba |
+|---|---|---|---|---|---|---|
+| b200 | 19. 2. 1885 | Maria Krizan | 62 | ž | 60 | Asthma |
+| b201 | 20. 2. 1885 | Maria Papič | 31 | ž | 25 | Lungenfieber [~] |
+| b201 | 23. 2. 1885 | Maria Papič | 31 | ž | 13 [~] | Fraisen |
+| b202 | 16. 3. 1885 | Anna Papič | 21 | ž | 12 mes. | Fraisen |
+| b202 | 5. 4. 1885 | Maria Stukler [~] | 75 | ž | 57 | Asthma |
+
+**Opažanja dela 67 (04106):** 5 gribljskih vpisov; brez oblike Pezdirc/Pezdirc. Dve zaporedni vrstici »Maria Papič« (20. in 23. 2. 1885, obe h. 31, različni starosti) sta prepisani in šteti kot zapisani, brez sklepa o istovetnosti.

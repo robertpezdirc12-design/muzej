@@ -3403,3 +3403,9 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 - V `p271` dodan del 66 knjige 04106: slike b197–b199 (oktober 1884–februar 1885), 6 gribljskih vpisov; skupaj zdaj 1360 vpisov.
 - Brez gribljske oblike Pezdirc; neštet Franz Pezdirc (Gradac, okt. 1884).
 - Naslednji korak: 04106 b200 naprej.
+
+### §582 (P1028): Mrliški prepis 04106 b200–b202
+
+- V `p271` dodan del 67 knjige 04106: slike b200–b202 (februar–april 1885), 5 gribljskih vpisov; skupaj zdaj 1365 vpisov.
+- Brez oblike Pezdirc/Pezdirc; dve vrstici Maria Papič (h. 31) šteti kot zapisani.
+- Naslednji korak: 04106 b203 naprej.
