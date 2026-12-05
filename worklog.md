@@ -8808,3 +8808,8 @@ Branje s22 (534595 B, 2123×1500, md5 **e66f3d8aa2ede04a793bc99f745641a1**) — 
 - **Generator:** zapisi dobijo zastavico `u` iz izvornih polj (krsti 245, poroke 140, mrliči 948; skupaj 1333) — enako kot `FULL_UNCERTAINTY`, brez besedilnega ugibanja.
 - **UI:** potrditveno polje v brskalniku vpisov; deluje z vsemi filtri in CSV-izvozom.
 - **QA:** kontrola `qa-p1051` razširjena (u po serijah = withUncertain) — **263/263 zeleno**; verifikator p1065 16/16; tsc 0, eslint 0 napak.
+
+## P1070 — KLIK NEGOTOVA BRANJA → BRSKALNIK — 2026-12-05
+
+- **UI:** kartice pregleda negotovih branj (krsti/poroke/mrliči) imajo gumb »prikaži v brskalniku« — nastavi serijo + filter `[~]` iz P1069, počisti ostale filtre in se pomakne na brskalnik.
+- **QA:** **263/263 zeleno**; tsc 0, eslint 0 napak.

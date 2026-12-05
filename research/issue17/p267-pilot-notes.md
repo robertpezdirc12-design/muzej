@@ -3626,3 +3626,8 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 - UI: potrditveno polje »samo negotova branja [~] (1333)« v brskalniku; kombinira se z vsemi filtri (serija/leto/hiša/knjiga/besedilo) in CSV-izvozom.
 - QA qa-p1051 razširjen: števila `u` po serijah se morajo ujemati s `FULL_UNCERTAINTY.withUncertain`. Neodvisni verifikator p1065 še vedno 16/16; generator determinističen.
 - QA 263/263 zeleno; tsc 0 napak, eslint 0 napak (1 staro opozorilo).
+
+### §624 (P1070): Klik v pregledu negotovih branj → brskalnik
+
+- Vsaka od treh kartic v pododseku »Negotova branja [~]« (krsti 245, poroke 140, mrliči 948) ima gumb »prikaži v brskalniku«: nastavi filter serije in stikalo »samo negotova branja [~]« (P1069), počisti filtre hiše, leta, knjige in iskanja ter se pomakne na brskalnik vpisov.
+- Podatkovno brez sprememb; QA qa-p1051 povzetek posodobljen na P1051–P1070 — 263/263 zeleno; tsc 0 napak, eslint 0 napak (1 staro opozorilo).

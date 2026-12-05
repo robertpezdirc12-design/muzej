@@ -4753,15 +4753,30 @@ function FullTranscripts1797() {
       <div className="mt-2 grid gap-3 sm:grid-cols-3">
         {(
           [
-            ["baptism", t("Krsti", "Baptisms")],
-            ["marriage", t("Poroke", "Marriages")],
-            ["death", t("Mrliči", "Deaths")],
+            ["baptism", "b", t("Krsti", "Baptisms")],
+            ["marriage", "m", t("Poroke", "Marriages")],
+            ["death", "d", t("Mrliči", "Deaths")],
           ] as const
-        ).map(([k, label]) => (
+        ).map(([k, sk, label]) => (
           <div key={k} className="min-w-0 rounded-lg border bg-background/60 p-3">
             <div className="text-xs font-medium text-muted-foreground">
               {label}: {FULL_UNCERTAINTY[k].withUncertain}/{FULL_UNCERTAINTY[k].total} {t("z vsaj enim [~]", "with at least one [~]")}
             </div>
+            <button
+              onClick={() => {
+                setSeries(sk);
+                setUncertainOnly(true);
+                setHouseFilter(null);
+                setYearFilter(null);
+                setBookFilter("all");
+                setRq("");
+                setRecLimit(100);
+                document.getElementById("full-records-browser")?.scrollIntoView({ behavior: "smooth", block: "start" });
+              }}
+              className="mt-1.5 rounded-full border border-primary/40 px-2.5 py-0.5 text-xs text-primary hover:bg-accent"
+            >
+              {t("prikaži v brskalniku", "show in browser")}
+            </button>
             <ul className="mt-2 space-y-1 text-xs">
               {FULL_UNCERTAINTY[k].fields.map((f) => (
                 <li key={f.field} className="flex items-baseline justify-between gap-2">
