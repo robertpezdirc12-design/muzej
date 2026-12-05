@@ -4386,6 +4386,7 @@ function FullTranscripts1797() {
     return filtered;
   }, [q, houseSort]);
   const [surnameAll, setSurnameAll] = useState(false);
+  const [nameAll, setNameAll] = useState(false);
   const surnamesDeath = useMemo(
     () => {
       const filtered = FULL_SURNAMES_DEATH.filter((s) => s.surname.toLowerCase().includes(sq.trim().toLowerCase()));
@@ -4965,8 +4966,17 @@ function FullTranscripts1797() {
           `${FULL_NAMES.counted} of ${FULL_TOTALS.baptisms} baptisms have a legible given name (${FULL_NAMES.distinct} distinct forms; ${FULL_NAMES.unnamed} entries have no name, e.g. stillborn or emergency baptisms). Forms are not merged — Catharina and Katharina, Johann and Joannes count separately.`,
         )}
       </p>
+      <button
+        onClick={() => setNameAll((v) => !v)}
+        className="mt-2 rounded-full border border-primary/40 px-3 py-1 text-xs font-medium text-primary hover:bg-accent"
+        aria-expanded={nameAll}
+      >
+        {nameAll
+          ? t("Prikaži prvih 24 imen", "Show the first 24 names")
+          : t(`Prikaži vsa imena (${FULL_NAMES.distinct} oblik)`, `Show all names (${FULL_NAMES.distinct} forms)`)}
+      </button>
       <div className="mt-2 grid gap-x-6 gap-y-1 text-sm sm:grid-cols-2 lg:grid-cols-3">
-        {FULL_NAMES.names.slice(0, 24).map((n) => (
+        {(nameAll ? FULL_NAMES.names : FULL_NAMES.names.slice(0, 24)).map((n) => (
           <button
             key={n.name}
             onClick={() => {
