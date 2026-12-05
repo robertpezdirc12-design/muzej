@@ -3606,3 +3606,9 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 
 - Tabela hiš (zavihek Hiše) ima stolpec »Matrike 1797–1885 (K/P/M)« z omembami iste številke iz polnih prepisov. Prekrivanje številk: 62 od 82; register 1825 ima vrzel 41–60 (številke 41–60 v njem ni), matrike segajo 1–82 — razlika je v opombi izrecno pojasnjena; enaka številka ne pomeni iste stavbe/rodbine.
 - QA qa-p1051 razširjen s kontrolo prekrivanja (62) — 263/263 zeleno; tsc + eslint 0 napak.
+
+### §621 (P1067): Klik hiša (1825) → vpisi v Matrikah
+
+- Štetje v stolpcu »Matrike 1797–1885« v tabeli hiš je zdaj gumb: zapiše izbrano številko v sessionStorage in preklopi na zavihek Matrike, kjer se brskalnik vpisov odpre s hišnim filtrom in pomikom na brskalnik.
+- Opomba okolja: delovno drevo je bilo ob zagonu seje spet vrnjeno na bazni commit; veja je bila po preverjenem postopku (stash samo starejših različic → zavržen) fast-forward posodobljena na `main` (5c6f9801).
+- QA 263/263 zeleno; tsc + eslint 0 napak.
