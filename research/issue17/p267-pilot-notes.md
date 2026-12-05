@@ -3295,3 +3295,9 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 - V `p271` dodan del 48 knjige 04106: slike b143–b145 (januar–junij 1877), 3 gribljski vpisi; skupaj zdaj 1240 vpisov. Sliki b143/b144 brez zanesljivo gribljskih vpisov.
 - Oblika »Pezdirc«: Catharina (apr. 1877, h. 42).
 - Naslednji korak: 04106 b146 naprej.
+
+### §564 (P1010): Mrliški prepis 04106 b146–b148
+
+- V `p271` dodan del 49 knjige 04106: slike b146–b148 (junij–december 1877), 6 gribljskih vpisov; skupaj zdaj 1246 vpisov.
+- Oblika »Pezdirc«: Maria (okt. 1877, h. 53); nešteti Anna (Podzemelj) in Catharina (Gradac).
+- Naslednji korak: 04106 b149 naprej.

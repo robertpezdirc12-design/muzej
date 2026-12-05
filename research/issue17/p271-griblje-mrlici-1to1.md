@@ -2143,3 +2143,16 @@ Nov tiskan obrazec »Sterb-Buch«: datum smrti/pokopa, kraj, hišna št., ime in
 | b145 | 22. 6. 1877 | Maria [priimek ~] | 31 | ž | 73 | Altersschwäche |
 
 **Opažanja dela 48 (04106):** 3 gribljski vpisi; sliki b143 in b144 brez zanesljivo gribljskih vpisov. Oblika »Pezdirc«: Catharina (29. 4. 1877, h. 42, 53 let).
+
+## Knjiga 04106, del 49: slike b146–b148 (junij–december 1877)
+
+| Slika | Datum smrti | Pokojni/-a | Hiša | Spol | Starost | Vzrok / opomba |
+|---|---|---|---|---|---|---|
+| b146 | 2. 8. 1877 | Catharina [priimek ~] | 8 | ž | 9½ mes. | Durchfall |
+| b147 | 1. 10. 1877 | Barbara [priimek ~] | 62 | ž | 3 | Keuchhusten [~] |
+| b147 | 4. 10. 1877 | Johann [priimek ~] | 57 | m | 2 | Keuchhusten [~] |
+| b147 | 15. 10. 1877 | Maria Pezdirc | 53 | ž | 1 | Wassersucht |
+| b147 | 17. 10. 1877 | Anna [priimek ~] | 6 | ž | 3 | Keuchhusten [~] |
+| b148 | 1. 11. 1877 | Catharina Dragos | 12 | ž | 71 | Altersschwäche |
+
+**Opažanja dela 49 (04106):** 6 gribljskih vpisov. Oblika »Pezdirc«: Maria (15. 10. 1877, h. 53, 1 leto). Nešteta sorodna vpisa: Anna Pezdirc (Kaplišče, 1877, 27 let) in Catharina Pezdirc (30. 10. 1877, Gradac, h. 20, 33 let) — le tu, brez sklepa.
