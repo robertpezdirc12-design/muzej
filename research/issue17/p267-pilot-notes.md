@@ -3601,3 +3601,8 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 
 - Nova skripta `scripts/p1065_verify_parish_full.py`: brez uvoza generatorja ponovno izračuna številke iz registrov CSV in jih primerja z obema TS-moduloma (16 kontrol: vsote, knjige, hiše, zapisi 3202, h24, Maria Krisan, leta, [~], imena, poroke) — vse zelene, izhodna koda 0.
 - Ponovni zagon generatorja p1051 brez razlik (determinističnost potrjena).
+
+### §620 (P1066): Stolpec matrik v tabeli hiš 1825
+
+- Tabela hiš (zavihek Hiše) ima stolpec »Matrike 1797–1885 (K/P/M)« z omembami iste številke iz polnih prepisov. Prekrivanje številk: 62 od 82; register 1825 ima vrzel 41–60 (številke 41–60 v njem ni), matrike segajo 1–82 — razlika je v opombi izrecno pojasnjena; enaka številka ne pomeni iste stavbe/rodbine.
+- QA qa-p1051 razširjen s kontrolo prekrivanja (62) — 263/263 zeleno; tsc + eslint 0 napak.
