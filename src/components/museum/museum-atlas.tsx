@@ -41,7 +41,7 @@ import { ATLAS_HOUSES } from "@/data/atlas/houses";
 import { ATLAS_OWNERS, SHEET_GEOREFS } from "@/data/atlas/model";
 import { ATLAS_SOURCES, NEGATIVE_RESULTS, HERITAGE_UNITS } from "@/data/atlas/sources";
 import { PARISH, PARISH_BOOKS, HOUSE_VITALS, type HouseVital } from "@/data/atlas/parish";
-import { FULL_BOOKS, FULL_DEATH_DEMO, FULL_DECADES, FULL_HOUSES, FULL_MONTHLY, FULL_SURNAMES_DEATH, FULL_SURNAMES_FATHER, FULL_TOTALS, FULL_UNCERTAINTY } from "@/data/atlas/parish-full-1797";
+import { FULL_BOOKS, FULL_DEATH_DEMO, FULL_DECADES, FULL_HOUSES, FULL_MONTHLY, FULL_SURNAMES_DEATH, FULL_SURNAMES_FATHER, FULL_TOTALS, FULL_UNCERTAINTY, FULL_YEARS } from "@/data/atlas/parish-full-1797";
 import { FULL_RECORDS } from "@/data/atlas/parish-full-records";
 import {
   BAPTISM_LINE_YEARS,
@@ -4434,6 +4434,29 @@ function FullTranscripts1797() {
         <span><span className="mr-1 inline-block h-2 w-2 rounded bg-emerald-600/70" />{t("krsti", "baptisms")}</span>
         <span><span className="mr-1 inline-block h-2 w-2 rounded bg-amber-600/70" />{t("poroke", "marriages")}</span>
         <span><span className="mr-1 inline-block h-2 w-2 rounded bg-rose-700/60" />{t("mrliči", "deaths")}</span>
+      </div>
+
+      <h4 className="mt-5 font-medium">{t("Letni potek 1797–1885", "Year by year, 1797–1885")}</h4>
+      <p className="mt-1 text-xs text-muted-foreground">
+        {t(
+          "Vsak par stolpcev je eno leto (zeleno krsti, roza mrliči). Največ mrličev je vpisanih v letih 1849 (53), 1873 (40) in 1853 (38); v 27 od 89 let je vpisanih mrličev več kot krstov. Gre za opis prepisov — brez sklepa o vzrokih posameznih vrhov.",
+          "Each pair of bars is one year (green baptisms, pink deaths). The most deaths were recorded in 1849 (53), 1873 (40) and 1853 (38); in 27 of 89 years deaths outnumber baptisms. This describes the transcripts — no conclusion is drawn about the causes of individual peaks.",
+        )}
+      </p>
+      <div className="mt-2 flex h-28 items-end gap-px overflow-hidden" role="img" aria-label={t("Letno število krstov in mrličev 1797–1885", "Yearly baptisms and deaths 1797–1885")}>
+        {FULL_YEARS.map((r) => (
+          <div key={r.y} className="flex flex-1 items-end gap-px" title={`${r.y}: ${r.baptism} / ${r.death}`}>
+            <div className="w-1/2 rounded-t bg-emerald-600/70" style={{ height: `${Math.max(2, (r.baptism / 53) * 100)}%` }} />
+            <div className="w-1/2 rounded-t bg-rose-700/60" style={{ height: `${Math.max(2, (r.death / 53) * 100)}%` }} />
+          </div>
+        ))}
+      </div>
+      <div className="flex justify-between text-[10px] tabular-nums text-muted-foreground">
+        <span>1797</span>
+        <span>1825</span>
+        <span>1850</span>
+        <span>1875</span>
+        <span>1885</span>
       </div>
 
       <h4 className="mt-5 font-medium">{t("Vpisi po mesecih (sezonskost)", "Entries by month (seasonality)")}</h4>
