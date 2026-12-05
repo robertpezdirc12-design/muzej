@@ -185,6 +185,10 @@ if records:
               sum(1 for r in mr if r['spol'] == 'ž'),
               sum(1 for r in mr if r['spol'] not in ('m', 'ž')))
     check('zapisi spol (sx) m/f/neznan', got_sx, exp_sx)
+    # P1091: poroke, kjer imata oba zakonca vpisano gribljevsko hišo (bo)
+    exp_bo = sum(1 for r in po if (r['zenin_hisa_griblje'] or '').strip() and (r['nevesta_hisa_griblje'] or '').strip())
+    check('zapisi oba iz Gribelj (bo)', sum(1 for r in records if r.get('bo')), exp_bo)
+    check('zapisi bo samo poroke', sum(1 for r in records if r['s'] != 'm' and r.get('bo')), 0)
 
 years = load_ts(TS1, r'export const FULL_YEARS: FullYear[]')
 if years:
