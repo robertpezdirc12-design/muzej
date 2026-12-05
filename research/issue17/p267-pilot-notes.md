@@ -3813,3 +3813,8 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 
 - Oddelek »Spletni muzej« v `p267-griblje-README.md` (integracija P1051–P1103) in oddelek o spletni objavi v povzetku `p272` zdaj omenjata gumba za prikaz vseh oblik kazal (75 imen, 254 + 271 priimkov), sortiranje in vsote prikazanih hiš, gumb »Prikaži vse« v brskalniku ter CI-opravilo `parish-verifier`. Popravljeno tudi oklepajno pojasnilo v §657 o vsotah porok v tabeli hiš (hiši obeh zakoncev se štejeta kot omembi).
 - QA 263/263 zeleno; verifikator 42/42; tsc 0 napak.
+
+### §659 (P1105): Stolpci desetletij klikljivi po serijah
+
+- V prikazu »Vpisi po desetletjih« je zdaj klikljiv tudi vsak obarvani stolpec: nastavi serijo in desetletje ter odpre ustrezne vpise v brskalniku (npr. samo mrliči 1840-ih). Klik na oznako desetletja še naprej prikaže vse tri serije. QA iz zapisov že potrjuje števila po desetletjih in serijah (`FULL_DECADES`).
+- QA 263/263 zeleno; tsc 0, eslint 0 problemov.
