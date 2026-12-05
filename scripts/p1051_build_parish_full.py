@@ -252,6 +252,52 @@ for r in po:
     if r['leto'].isdigit(): year_counts[int(r['leto'])]['marriage'] += 1
 year_rows = [{'y': y, **year_counts[y]} for y in sorted(year_counts)]
 
+def numeric_age(s):
+    import re as _re
+    x = (s or '').replace('[~]', '').strip()
+    return float(x.replace(',', '.')) if _re.fullmatch(r'\d+([.,]\d+)?', x) else None
+
+
+_oldest = sorted(
+    ((numeric_age(r['starost']), r) for r in mr if numeric_age(r['starost']) is not None),
+    key=lambda t: -t[0])[:5]
+highlights_oldest = [
+    {'name': r['pokojni'], 'year': year_of(r['datum']), 'age': int(a) if a == int(a) else a,
+     'house': r['hisa'], 'book': r['knjiga'], 'img': r['slika']}
+    for a, r in _oldest
+]
+
+
+def word_years(word):
+    c = collections.Counter()
+    for r in mr:
+        if word.lower() in (r['vzrok_opomba'] or '').lower():
+            y = year_of(r['datum'])
+            if y: c[y] += 1
+    return [{'y': y, 'count': c[y]} for y in sorted(c)]
+
+
+_death_groups = collections.defaultdict(list)
+for r in mr:
+    _death_groups[(r['knjiga'], r['slika'], r['datum'])].append(r)
+multiple_deaths = [
+    {'date': k[2], 'names': [r['pokojni'] for r in v], 'house': v[0]['hisa'],
+     'book': k[0], 'img': k[1]}
+    for k, v in _death_groups.items()
+    if len(v) >= 3 and len({r['hisa'] for r in v}) == 1 and v[0]['hisa']
+]
+_bapt_groups = collections.defaultdict(list)
+for r in kr:
+    if r['oce']:
+        _bapt_groups[(r['datum'], r['oce'], r['mati'])].append(r)
+highlights = {
+    'oldest': highlights_oldest,
+    'cholera': word_years('Cholera'),
+    'blattern': word_years('Blattern'),
+    'multipleDeaths': multiple_deaths,
+    'twinBaptismGroups': sum(1 for v in _bapt_groups.values() if len(v) == 2),
+}
+
 uncertainty_data = {
     'baptism': uncertainty(kr, ['datum', 'otrok', 'hisa', 'oce', 'mati', 'botri']),
     'marriage': uncertainty(po, ['datum', 'zenin', 'nevesta']),
@@ -308,6 +354,16 @@ lines = [
     'export interface FullYear { y: number; baptism: number; marriage: number; death: number }',
     '',
     f'export const FULL_YEARS: FullYear[] = {ts(year_rows)};',
+    '',
+    'export interface FullHighlights {',
+    '  oldest: { name: string; year: number | null; age: number; house: string; book: string; img: string }[];',
+    '  cholera: { y: number; count: number }[];',
+    '  blattern: { y: number; count: number }[];',
+    '  multipleDeaths: { date: string; names: string[]; house: string; book: string; img: string }[];',
+    '  twinBaptismGroups: number;',
+    '}',
+    '',
+    f'export const FULL_HIGHLIGHTS: FullHighlights = {ts(highlights)};',
     '',
 ]
 # --- posamezni vpisi (P1053: brskalnik vpisov) ---

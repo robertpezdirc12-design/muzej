@@ -41,7 +41,7 @@ import { ATLAS_HOUSES } from "@/data/atlas/houses";
 import { ATLAS_OWNERS, SHEET_GEOREFS } from "@/data/atlas/model";
 import { ATLAS_SOURCES, NEGATIVE_RESULTS, HERITAGE_UNITS } from "@/data/atlas/sources";
 import { PARISH, PARISH_BOOKS, HOUSE_VITALS, type HouseVital } from "@/data/atlas/parish";
-import { FULL_BOOKS, FULL_DEATH_DEMO, FULL_DECADES, FULL_HOUSES, FULL_MONTHLY, FULL_SURNAMES_DEATH, FULL_SURNAMES_FATHER, FULL_TOTALS, FULL_UNCERTAINTY, FULL_YEARS } from "@/data/atlas/parish-full-1797";
+import { FULL_BOOKS, FULL_DEATH_DEMO, FULL_DECADES, FULL_HIGHLIGHTS, FULL_HOUSES, FULL_MONTHLY, FULL_SURNAMES_DEATH, FULL_SURNAMES_FATHER, FULL_TOTALS, FULL_UNCERTAINTY, FULL_YEARS } from "@/data/atlas/parish-full-1797";
 import { FULL_RECORDS } from "@/data/atlas/parish-full-records";
 import {
   BAPTISM_LINE_YEARS,
@@ -4689,6 +4689,47 @@ function FullTranscripts1797() {
             </ul>
           </div>
         ))}
+      </div>
+
+      <h4 className="mt-5 font-medium">{t("Zanimivosti iz matrik (kot je zapisano)", "Notable entries (as written)")}</h4>
+      <div className="mt-2 grid gap-3 sm:grid-cols-2">
+        <div className="min-w-0 rounded-lg border bg-background/60 p-3">
+          <div className="text-xs font-medium text-muted-foreground">{t("Najvišje zapisane starosti ob smrti", "Highest recorded ages at death")}</div>
+          <ul className="mt-2 space-y-1 text-sm">
+            {FULL_HIGHLIGHTS.oldest.map((o) => (
+              <li key={`${o.name}-${o.year}`} className="flex items-baseline justify-between gap-2">
+                <span className="[overflow-wrap:anywhere]">{o.name}</span>
+                <span className="shrink-0 tabular-nums text-muted-foreground">
+                  {o.age} {t("let", "yrs")} · {o.year} · h. {o.house}
+                </span>
+              </li>
+            ))}
+          </ul>
+        </div>
+        <div className="min-w-0 rounded-lg border bg-background/60 p-3">
+          <div className="text-xs font-medium text-muted-foreground">{t("Omembe bolezni in posebni zapisi", "Disease mentions and special entries")}</div>
+          <ul className="mt-2 space-y-1.5 text-sm">
+            <li>
+              „Cholera“ {t("v vzroku/opombi", "in cause/note")}:{" "}
+              {FULL_HIGHLIGHTS.cholera.map((c) => `${c.y} (${c.count})`).join(", ")}
+            </li>
+            <li>
+              „Blattern“ {t("v vzroku/opombi", "in cause/note")}:{" "}
+              {FULL_HIGHLIGHTS.blattern.map((c) => `${c.y} (${c.count})`).join(", ")}
+            </li>
+            {FULL_HIGHLIGHTS.multipleDeaths.map((m) => (
+              <li key={m.date}>
+                {m.date}: {t("tri imena v enem virskem zapisu", "three names in one source entry")} — {m.names.join(", ")} (h. {m.house}, {m.book} {m.img})
+              </li>
+            ))}
+            <li>
+              {t(
+                `Isti dan sta bila istemu paru staršev krščena dva otroka v ${FULL_HIGHLIGHTS.twinBaptismGroups} primerih (kot zapisano; brez sklepa o dvojčkih v današnjem pomenu).`,
+                `Two children of the same parents were baptised on the same day in ${FULL_HIGHLIGHTS.twinBaptismGroups} cases (as written; no conclusion about twins in the modern sense).`,
+              )}
+            </li>
+          </ul>
+        </div>
       </div>
 
       <div id="full-records-browser" className="mt-5 flex flex-wrap items-center gap-2 scroll-mt-24">

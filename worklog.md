@@ -8757,3 +8757,10 @@ Branje s22 (534595 B, 2123×1500, md5 **e66f3d8aa2ede04a793bc99f745641a1**) — 
 - **UI:** gumb »Prikaži več« v brskalniku vpisov (+200 zapisov; ponastavitev ob spremembi filtra).
 - **Dokumentacija:** raziskovalni vodič `p267-griblje-README.md` dopolnjen z opisom spletne objave matrik (P1051–P1061).
 - **QA:** **263/263 zeleno**; tsc + eslint 0 napak.
+
+
+## P1062 — ZANIMIVOSTI IZ MATRIK V SPLETNEM MUZEJU — 2026-12-05
+
+- **Podatki:** `FULL_HIGHLIGHTS` — najvišje starosti (Maria Krisan 100 let), omembe Cholera (1873: 14) in Blattern, trojni zapis Stukler 1836, 10 dvojnih krstov isti dan.
+- **UI:** pododsek »Zanimivosti iz matrik (kot je zapisano)« v odseku polnih prepisov.
+- **QA:** kontrola `qa-p1051` razširjena — **263/263 zeleno**; tsc + eslint 0 napak.
