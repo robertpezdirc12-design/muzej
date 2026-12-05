@@ -3567,3 +3567,8 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 - Generator p1051 izvaža `FULL_YEARS`: vseh 89 let brez vrzeli (letne vsote = 1586/242/1374). Vrhovi mrličev: 1849 (53), 1873 (40), 1853 (38); v 27 od 89 let je mrličev več kot krstov.
 - UI: stolpčni letni grafikon (krsti/mrliči po letih, z naslovi ob miški) v odseku polnih prepisov; opažanja navedena opisno, brez sklepov o vzrokih vrhov.
 - QA qa-p1051 razširjen z letnimi kontrolami — 263/263 zeleno; tsc + eslint 0 napak.
+
+### §614 (P1060): Klik na leto → vpisi tega leta
+
+- Letni stolpci v grafikonu so klikljivi: klik nastavi letni filter brskalnika (viden, počistljiv) in se pomakne nanj. Filtri (serija/leto/hiša/iskanje) se zdaj poljubno kombinirajo, izvoz CSV upošteva vse.
+- QA: zapisi posameznega leta se morajo ujemati z agregatom FULL_YEARS (1849: 105 zapisov = 37+15+53) — 263/263 zeleno; tsc + eslint 0 napak.
