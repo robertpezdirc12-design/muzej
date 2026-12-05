@@ -8933,3 +8933,8 @@ Branje s22 (534595 B, 2123×1500, md5 **e66f3d8aa2ede04a793bc99f745641a1**) — 
 
 - **UI:** CSV-izvoz brskalnika vsebuje stolpec `oba_iz_gribelj` (da/ne) iz zastavice `bo`.
 - **QA:** **263/263 zeleno**; tsc 0, eslint 0 problemov.
+
+## P1094 — ŽETONI AKTIVNIH FILTROV — 2026-12-05
+
+- **UI:** glava brskalnika pokaže odstranljiv žeton za vsak aktiven filter (knjiga, mesec, starost, spol, `[~]`, brez hiše, dvojni krsti, oba iz Gribelj) poleg hiše, leta in desetletja.
+- **QA:** **263/263 zeleno**; tsc 0, eslint 0 problemov.

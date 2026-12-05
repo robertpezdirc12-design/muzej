@@ -3756,3 +3756,8 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 
 - CSV-izvoz brskalnika ima zdaj tudi stolpec `oba_iz_gribelj` (`da`/`ne`) iz zastavice `bo` (P1091), tako da so v izvozu zastopani vsi kriteriji brskalnika: negotovo, mesec, starostna skupina, spol, dvojni krst in oba iz Gribelj.
 - QA 263/263 zeleno; tsc 0, eslint 0 problemov.
+
+### §648 (P1094): Žetoni aktivnih filtrov v brskalniku
+
+- Glava brskalnika zdaj za vsak aktiven filter pokaže odstranljiv žeton (poleg obstoječih hiša/leto/desetletje še knjiga, mesec, starostna skupina, spol, `[~]`, brez hišne številke, dvojni krsti, oba iz Gribelj). Pri dolgem seznamu filtrov je tako vedno vidno, kateri so vključeni, vsakega pa je mogoče ugasniti posamično, ne le vseh hkrati z »počisti vse filtre«.
+- QA 263/263 zeleno; tsc 0, eslint 0 problemov.
