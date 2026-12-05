@@ -1866,3 +1866,19 @@ Nov tiskan obrazec »Sterb-Buch«: datum smrti/pokopa, kraj, hišna št., ime in
 | b082 | 4. 4. 1870 | Janez [priimek ~] | 4 | m | 2½ | Wasserkopf [~] |
 
 **Opažanja dela 27 (04106):** 2 gribljska vpisa; slika b081 brez gribljskih vpisov. Nešteta sorodna vpisa: Maria Pezdirc (25. 12. 1869, Kaplišče, h. 10, 77 let) in Barbara Pezdirc (3. 3. 1870, Krasinec, h. 2, 64 let) — le tu, brez sklepa.
+
+## Knjiga 04106, del 28: slike b083–b085 (april–november 1870)
+
+| Slika | Datum smrti | Pokojni/-a | Hiša | Spol | Starost | Vzrok / opomba |
+|---|---|---|---|---|---|---|
+| b083 | 24. 4. 1870 | Johann [priimek ~] | 22 | m | 55 | Lungenentzündung [~] |
+| b083 | 31. 5. 1870 | Anna Klobučar | 48 | ž | 18 | Lungensucht |
+| b084 | 18. 6. 1870 | Maria Pezdirc | 40 | ž | 64 | Altersschwäche |
+| b084 | [~] 1870 (pokop 23. 7. 1870) | N. [priimek ~] (mrtvorojeni otrok) | 72 | [~] | — | v viru »todtgeborenes Kind« |
+| b084 | 8. 9. 1870 | Maria [priimek ~] | 68 | ž | 58 | Altersschwäche |
+| b085 | 9. 9. 1870 | Johann [priimek ~] | 28 | m | ½ mes. | Fraisen |
+| b085 | 3. 10. 1870 | Maria Pezdirc | 20 | ž | 1 | Fraisen |
+| b085 | 22. 10. 1870 | Janez [priimek ~] | 32 | m | 1¾ | Auszehrung |
+| b085 | 14. 11. 1870 | Peter [priimek ~] | 51 | m | 76 | Altersschwäche |
+
+**Opažanja dela 28 (04106):** 9 gribljskih vpisov. Oblika »Pezdirc«: Maria (18. 6. 1870, h. 40, 64 let) in Maria (3. 10. 1870, h. 20, 1 leto) — dobesedno, brez sklepa.

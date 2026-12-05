@@ -3171,3 +3171,9 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 - V `p271` dodan del 27 knjige 04106: slike b080–b082 (november 1869 – april 1870), 2 gribljska vpisa; skupaj zdaj 1110 vpisov. Slika b081 brez gribljskih vpisov.
 - Nešteti Maria Pezdirc (Kaplišče, 1869) in Barbara Pezdirc (Krasinec, 1870).
 - Naslednji korak: 04106 b083 naprej.
+
+### §543 (P989): Mrliški prepis 04106 b083–b085
+
+- V `p271` dodan del 28 knjige 04106: slike b083–b085 (april–november 1870), 9 gribljskih vpisov; skupaj zdaj 1119 vpisov.
+- Oblika »Pezdirc«: dve Mariji (jun./okt. 1870).
+- Naslednji korak: 04106 b086 naprej.
