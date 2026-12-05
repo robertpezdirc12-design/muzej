@@ -4430,6 +4430,11 @@ function FullTranscripts1797() {
   }, [series, rq, houseFilter, yearFilter, bookFilter, uncertainOnly, noHouseOnly]);
   const [recLimit, setRecLimit] = useState(100);
   const shownRecords = records.slice(0, recLimit);
+  const recCounts = {
+    b: records.filter((r) => r.s === "b").length,
+    m: records.filter((r) => r.s === "m").length,
+    d: records.filter((r) => r.s === "d").length,
+  };
   const maxDec = Math.max(...FULL_DECADES.map((d) => Math.max(d.baptism, d.marriage, d.death)));
   return (
     <div className="rounded-xl border bg-card/60 p-5">
@@ -4942,8 +4947,8 @@ function FullTranscripts1797() {
       </div>
       <p className="mt-1 text-xs text-muted-foreground">
         {t(
-          `${records.length} zadetkov (prikazanih prvih ${shownRecords.length}). Zapisi so dobesedni prepis vira; negotova branja [~]. Pri porokah register ne navaja slike skena.`,
-          `${records.length} matches (first ${shownRecords.length} shown). Records are verbatim transcriptions; uncertain readings [~]. The marriage register gives no scan image.`,
+          `${records.length} zadetkov (prikazanih prvih ${shownRecords.length}): krsti ${recCounts.b} · poroke ${recCounts.m} · mrliči ${recCounts.d}. Zapisi so dobesedni prepis vira; negotova branja [~]. Pri porokah register ne navaja slike skena.`,
+          `${records.length} matches (first ${shownRecords.length} shown): baptisms ${recCounts.b} · marriages ${recCounts.m} · deaths ${recCounts.d}. Records are verbatim transcriptions; uncertain readings [~]. The marriage register gives no scan image.`,
         )}{" "}
         <button
           onClick={() => {

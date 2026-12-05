@@ -3648,3 +3648,9 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 - Neodvisna skripta `scripts/p1065_verify_parish_full.py` ima tri nove kontrole, vse izračunane neposredno iz registrov CSV: vsak zapis ima ključ `u`; števila zapisov z negotovim branjem po serijah (245/140/948) se ujemajo s CSV; števila zapisov brez hišne številke po serijah (11/8/26) se ujemajo s CSV. Skupaj 19/19 zeleno, izhodna koda 0.
 - S tem sta tudi funkciji filtrov P1069 (`[~]`) in P1071 (brez hiše) pokriti z neodvisno potrditvijo iz vira, ne le z interno kontrolo `qa-p1051` (ta je zdaj posodobljena na »p1065: 19/19«).
 - QA 263/263 zeleno; tsc 0 napak, eslint 0 napak.
+
+### §628 (P1074): Razčlenitev zadetkov po serijah v brskalniku
+
+- Vrstica s števcem zadetkov v brskalniku zdaj za vsak izbor pokaže tudi sestavo: »N zadetkov (prikazanih prvih K): krsti X · poroke Y · mrliči Z«. Šteje se iz trenutno filtriranega seznama, zato se razčlenitev spreminja z vsemi filtri.
+- Podatkovno in QA brez novih kontrol (števec izpeljan iz istega seznama kot seznam in CSV); povzetek qa-p1051 posodobljen na P1051–P1074.
+- QA 263/263 zeleno; tsc 0 napak, eslint 0 napak (1 staro opozorilo).

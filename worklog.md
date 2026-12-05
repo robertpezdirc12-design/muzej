@@ -8828,3 +8828,8 @@ Branje s22 (534595 B, 2123×1500, md5 **e66f3d8aa2ede04a793bc99f745641a1**) — 
 
 - **Verifikacija:** `p1065_verify_parish_full.py` ima 3 nove kontrole iz CSV (ključ `u` povsod; `u` po serijah 245/140/948; brez hiše po serijah 11/8/26) — **19/19 zeleno**. Tako sta filtra P1069/P1071 neodvisno potrjena iz vira.
 - **QA:** **263/263 zeleno**; povzetka v `qa-p1051` in `p272` posodobljena na p1065 19/19; tsc 0, eslint 0 napak.
+
+## P1074 — RAZČLENITEV ZADETKOV PO SERIJAH — 2026-12-05
+
+- **UI:** števec zadetkov v brskalniku pokaže sestavo trenutnega izbora (krsti · poroke · mrliči), izpeljano iz filtriranega seznama.
+- **QA:** **263/263 zeleno**; tsc 0, eslint 0 napak.
