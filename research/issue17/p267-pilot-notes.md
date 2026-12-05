@@ -3818,3 +3818,8 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 
 - V prikazu »Vpisi po desetletjih« je zdaj klikljiv tudi vsak obarvani stolpec: nastavi serijo in desetletje ter odpre ustrezne vpise v brskalniku (npr. samo mrliči 1840-ih). Klik na oznako desetletja še naprej prikaže vse tri serije. QA iz zapisov že potrjuje števila po desetletjih in serijah (`FULL_DECADES`).
 - QA 263/263 zeleno; tsc 0, eslint 0 problemov.
+
+### §660 (P1106): Povzetek obdobja in deleža zadetkov v brskalniku
+
+- Vrstica z zadetki v brskalniku zdaj poleg števila in razčlenitve po serijah navede tudi obdobje trenutnih zadetkov (najzgodnejše–najpoznejše leto) in njihov delež vseh 3202 vpisov (npr. celoten korpus 1797–1885, 100,0 %). Ob filtru je tako takoj jasno, na katero obdobje in kolikšen del korpusa se izbor nanaša.
+- QA 263/263 zeleno; tsc 0, eslint 0 problemov.
