@@ -3231,3 +3231,9 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 - V `p271` dodan del 37 knjige 04106: slike b110–b112 (september 1873), 4 gribljski vpisi; skupaj zdaj 1172 vpisov. Vsi z vzrokom »Cholera«.
 - Nešteta Catharina Pezdirc (Krasinec, sep. 1873, Cholera).
 - Naslednji korak: 04106 b113 naprej.
+
+### §553 (P999): Mrliški prepis 04106 b113–b115
+
+- V `p271` dodan del 38 knjige 04106: slike b113–b115 (september–oktober 1873), 5 gribljskih vpisov; skupaj zdaj 1177 vpisov. Sliki b114/b115 brez gribljskih vpisov.
+- Nešteta Dorothea Pezdirc (Krasinec, okt. 1873, Cholera).
+- Naslednji korak: 04106 b116 naprej.

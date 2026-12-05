@@ -1998,3 +1998,15 @@ Nov tiskan obrazec »Sterb-Buch«: datum smrti/pokopa, kraj, hišna št., ime in
 | b112 | 20. 9. 1873 | Peter Brine | 24 | m | 39 | Cholera |
 
 **Opažanja dela 37 (04106):** 4 gribljski vpisi, vsi z vzrokom »Cholera«; slika b110 brez zanesljivo gribljskih vpisov. Neštet sorodni vpis: Catharina Pezdirc (19. 9. 1873, Krasinec, h. 2, 36 let, Cholera) — le tu, brez sklepa.
+
+## Knjiga 04106, del 38: slike b113–b115 (september–oktober 1873)
+
+| Slika | Datum smrti | Pokojni/-a | Hiša | Spol | Starost | Vzrok / opomba |
+|---|---|---|---|---|---|---|
+| b113 | 25. 9. 1873 | Katharina [priimek ~] | 30 | ž | 13 | Cholera |
+| b113 | 26. 9. 1873 | Maria Millek | 22 | ž | 33 | an der Entbindung [~] |
+| b113 | 26. 9. 1873 | Anna [priimek ~] | 30 | ž | 52 | Cholera |
+| b113 | 28. 9. 1873 | Mathias [priimek ~] | 50 | m | 50 | Cholera |
+| b113 | 30. 9. 1873 | Marcus [priimek ~] | 10 | m | 94 | Auszehrung |
+
+**Opažanja dela 38 (04106):** 5 gribljskih vpisov; sliki b114 in b115 brez gribljskih vpisov. Neštet sorodni vpis: Dorothea Pezdirc (12. 10. 1873, Krasinec, h. 2, 57 let, Cholera) — le tu, brez sklepa.
