@@ -8784,3 +8784,9 @@ Branje s22 (534595 B, 2123×1500, md5 **e66f3d8aa2ede04a793bc99f745641a1**) — 
 
 - **Orodje:** `scripts/p1065_verify_parish_full.py` — 16 neodvisnih kontrol registri CSV ↔ TS-podatki spletne objave (vse zelene); generator p1051 determinističen (ponovni zagon brez razlik).
 - **QA:** kontrola `qa-p1051` ostaja **263/263 zeleno**.
+
+
+## P1066 — STOLPEC MATRIK 1797–1885 V TABELI HIŠ 1825 — 2026-12-05
+
+- **UI:** zavihek Hiše prikazuje ob vsaki hiši omembe iste številke v matrikah (K/P/M); prekrivanje 62/82, z opozorilom o vrzeli 41–60 v registru 1825 in brez sklepa o istovetnosti stavbe/rodbine.
+- **QA:** kontrola `qa-p1051` razširjena — **263/263 zeleno**; tsc + eslint 0 napak.

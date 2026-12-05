@@ -341,6 +341,8 @@ const STATUS_STYLE: Record<string, string> = {
 
 const HOUSES = ATLAS_HOUSES.filter((h) => h.no !== "—");
 const PARCELS = ATLAS_HOUSES.filter((h) => h.no === "—");
+/* P1066: omembe hišnih številk v polnih prepisih matrik 1797–1885 */
+const FULL_HOUSE_MAP = new Map(FULL_HOUSES.map((h) => [h.houseNo, h]));
 const COVERAGE = getCoverage();
 /* issue #4: inventar 12 enot N83 — izračunan, ne ročno napisan */
 const INVENTORY = getArchiveInventory();
@@ -892,6 +894,7 @@ export function MuseumAtlas({
                   <tr>
                     <th className="px-3 py-2">{t("Hiša 1825", "House 1825")}</th>
                     <th className="px-3 py-2">{t("Lastnik (prepis, REVIEW)", "Owner (transcription, REVIEW)")}</th>
+                    <th className="hidden px-3 py-2 lg:table-cell">{t("Matrike 1797–1885 (K/P/M)", "Registers 1797–1885 (B/M/D)")}</th>
                     <th className="hidden px-3 py-2 sm:table-cell">{t("Parcelni sklici", "Parcel refs")}</th>
                     <th className="hidden px-3 py-2 md:table-cell">{t("Vir", "Source")}</th>
                     <th className="px-3 py-2 text-right">{t("Status", "Status")}</th>
@@ -914,6 +917,12 @@ export function MuseumAtlas({
                             P3
                           </span>
                         )}
+                      </td>
+                      <td className="hidden px-3 py-2 text-xs tabular-nums text-muted-foreground lg:table-cell">
+                        {(() => {
+                          const f = FULL_HOUSE_MAP.get(h.no);
+                          return f ? `${f.baptisms}/${f.marriages}/${f.deaths} (${f.total})` : "—";
+                        })()}
                       </td>
                       <td className="hidden px-3 py-2 text-xs text-muted-foreground sm:table-cell">{h.parcelRefs ?? "—"}</td>
                       <td className="hidden px-3 py-2 text-xs text-muted-foreground md:table-cell">N083PT str. {h.sourcePage}</td>
@@ -946,6 +955,12 @@ export function MuseumAtlas({
               {t(
                 "Vsi vnosi so pomožen prepis nemškega rokopisa (Kurrent) iz Protokola stavbnih parcel (N083PT, str. 3–7) in čakajo paleografski pregled. Prepis posamezne hiše na arhivskem listu (natančna geometrija) je status TO_COLLECT.",
                 "All entries are a machine-assisted transcription of the German Kurrent manuscript from the building-parcel protocol (N083PT, pp. 3–7) awaiting palaeographic review. Mapping an individual house onto the archival sheet (precise geometry) has TO_COLLECT status.",
+              )}
+            </p>
+            <p className="mt-2 text-xs text-muted-foreground">
+              {t(
+                "Stolpec »Matrike 1797–1885 (K/P/M)« šteje omembe iste hišne številke v polnih prepisih matrik (krsti/poroke/mrliči). Številčenje se med viri ne ujema povsem: register hiš 1825 ima vrzel 41–60, matrike pa segajo 1–82; zato enaka številka sama po sobi ne pomeni iste stavbe ali rodbine. Podrobnosti: zavihek Matrike.",
+                "The column “Registers 1797–1885 (B/M/D)” counts mentions of the same house number in the full parish transcripts (baptisms/marriages/deaths). Numbering does not fully agree between sources: the 1825 house register has a gap at 41–60, while the registers run 1–82; the same number alone therefore does not mean the same building or family. Details: the Parish registers tab.",
               )}
             </p>
           </div>
