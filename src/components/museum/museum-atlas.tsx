@@ -4361,15 +4361,17 @@ function FullTranscripts1797() {
   const [series, setSeries] = useState<"all" | "b" | "m" | "d">("all");
   const [rq, setRq] = useState("");
   const [houseFilter, setHouseFilter] = useState<string | null>(null);
+  const [yearFilter, setYearFilter] = useState<number | null>(null);
   const records = useMemo(() => {
     const needle = rq.trim().toLowerCase();
     return FULL_RECORDS.filter(
       (r) =>
         (series === "all" || r.s === series) &&
+        (yearFilter === null || r.y === yearFilter) &&
         (houseFilter === null || r.hs.includes(houseFilter)) &&
         (needle === "" || `${r.title} ${r.detail} ${r.date} ${r.book} h. ${r.house}`.toLowerCase().includes(needle)),
     );
-  }, [series, rq, houseFilter]);
+  }, [series, rq, houseFilter, yearFilter]);
   const shownRecords = records.slice(0, 100);
   const maxDec = Math.max(...FULL_DECADES.map((d) => Math.max(d.baptism, d.marriage, d.death)));
   return (
@@ -4439,16 +4441,25 @@ function FullTranscripts1797() {
       <h4 className="mt-5 font-medium">{t("Letni potek 1797–1885", "Year by year, 1797–1885")}</h4>
       <p className="mt-1 text-xs text-muted-foreground">
         {t(
-          "Vsak par stolpcev je eno leto (zeleno krsti, roza mrliči). Največ mrličev je vpisanih v letih 1849 (53), 1873 (40) in 1853 (38); v 27 od 89 let je vpisanih mrličev več kot krstov. Gre za opis prepisov — brez sklepa o vzrokih posameznih vrhov.",
-          "Each pair of bars is one year (green baptisms, pink deaths). The most deaths were recorded in 1849 (53), 1873 (40) and 1853 (38); in 27 of 89 years deaths outnumber baptisms. This describes the transcripts — no conclusion is drawn about the causes of individual peaks.",
+          "Vsak par stolpcev je eno leto (zeleno krsti, roza mrliči); klik na leto prikaže njegove vpise v brskalniku spodaj. Največ mrličev je vpisanih v letih 1849 (53), 1873 (40) in 1853 (38); v 27 od 89 let je vpisanih mrličev več kot krstov. Gre za opis prepisov — brez sklepa o vzrokih posameznih vrhov.",
+          "Each pair of bars is one year (green baptisms, pink deaths); clicking a year shows its records in the browser below. The most deaths were recorded in 1849 (53), 1873 (40) and 1853 (38); in 27 of 89 years deaths outnumber baptisms. This describes the transcripts — no conclusion is drawn about the causes of individual peaks.",
         )}
       </p>
       <div className="mt-2 flex h-28 items-end gap-px overflow-hidden" role="img" aria-label={t("Letno število krstov in mrličev 1797–1885", "Yearly baptisms and deaths 1797–1885")}>
         {FULL_YEARS.map((r) => (
-          <div key={r.y} className="flex flex-1 items-end gap-px" title={`${r.y}: ${r.baptism} / ${r.death}`}>
+          <button
+            key={r.y}
+            onClick={() => {
+              setYearFilter(r.y);
+              document.getElementById("full-records-browser")?.scrollIntoView({ behavior: "smooth", block: "start" });
+            }}
+            className={`flex flex-1 items-end gap-px rounded-t hover:bg-accent ${yearFilter === r.y ? "bg-primary/15" : ""}`}
+            title={`${r.y}: ${r.baptism} / ${r.death} — ${t("prikaži vpise", "show records")}`}
+            aria-label={`${r.y}: ${r.baptism} / ${r.death}`}
+          >
             <div className="w-1/2 rounded-t bg-emerald-600/70" style={{ height: `${Math.max(2, (r.baptism / 53) * 100)}%` }} />
             <div className="w-1/2 rounded-t bg-rose-700/60" style={{ height: `${Math.max(2, (r.death / 53) * 100)}%` }} />
-          </div>
+          </button>
         ))}
       </div>
       <div className="flex justify-between text-[10px] tabular-nums text-muted-foreground">
@@ -4685,6 +4696,15 @@ function FullTranscripts1797() {
             aria-label={t("Počisti filter hiše", "Clear house filter")}
           >
             {t("hiša", "house")} {houseFilter} ×
+          </button>
+        )}
+        {yearFilter !== null && (
+          <button
+            onClick={() => setYearFilter(null)}
+            className="rounded-full border border-primary bg-primary px-3 py-1 text-xs font-medium text-primary-foreground"
+            aria-label={t("Počisti filter leta", "Clear year filter")}
+          >
+            {t("leto", "year")} {yearFilter} ×
           </button>
         )}
         <div className="ml-auto flex flex-wrap items-center gap-2">
