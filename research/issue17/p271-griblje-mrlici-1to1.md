@@ -2319,3 +2319,16 @@ Nov tiskan obrazec »Sterb-Buch«: datum smrti/pokopa, kraj, hišna št., ime in
 | b184 | 17. 9. 1882 | Nikolaus Urh [~] | 68 | m | 7 | Ruhr |
 
 **Opažanja dela 61 (04106):** 9 gribljskih vpisov; brez oblike Pezdirc/Pezdirc.
+
+## Knjiga 04106, del 62: slike b185–b187 (december 1882–marec 1883)
+
+| Slika | Datum smrti | Pokojni/-a | Hiša | Spol | Starost | Vzrok / opomba |
+|---|---|---|---|---|---|---|
+| b185 | 11. 12. 1882 | Nicolaus [priimek ~] | 13 | m | 21 dni | Fraisen |
+| b185 | 24. 12. 1882 | Catharina Pezdirc | 50 | ž | 83 | Marasmus |
+| b186 | 2. 1. 1883 | Barbara Urh | 68 | ž | 2 dni | Schwäche |
+| b186 | 12. 1. 1883 | Mathias Urh | 68 | m | 12 dni | Schwäche |
+| b186 | 20. 1. 1883 | Anna Pezdirc | 20 | ž | 70 | Asthma |
+| b186 | 10. 2. 1883 | Martin Klemenič [~] | 36 | m | 13 | Angina [~] |
+
+**Opažanja dela 62 (04106):** 6 gribljskih vpisov; slika b187 brez gribljskih vpisov. Oblika »Pezdirc«: Catharina (24. 12. 1882, h. 50, 83 let) in Anna (20. 1. 1883, h. 20, 70 let). Nešteta sorodna vpis: Anna Pezdirc (8. 1. 1883, Otok, h. 1, 80 let) — le tu, brez sklepa.

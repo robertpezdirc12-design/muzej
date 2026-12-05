@@ -3373,3 +3373,9 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 - V `p271` dodan del 61 knjige 04106: slike b182–b184 (april–september 1882), 9 gribljskih vpisov; skupaj zdaj 1325 vpisov.
 - Brez oblike Pezdirc/Pezdirc.
 - Naslednji korak: 04106 b185 naprej.
+
+### §577 (P1023): Mrliški prepis 04106 b185–b187
+
+- V `p271` dodan del 62 knjige 04106: slike b185–b187 (december 1882–marec 1883), 6 gribljskih vpisov; skupaj zdaj 1331 vpisov. Slika b187 brez gribljskih vpisov.
+- Obliki »Pezdirc«: Catharina (dec. 1882, h. 50, 83 let) in Anna (jan. 1883, h. 20, 70 let); nešteta Anna (Otok).
+- Naslednji korak: 04106 b188 naprej.
