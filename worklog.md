@@ -8988,3 +8988,8 @@ Branje s22 (534595 B, 2123×1500, md5 **e66f3d8aa2ede04a793bc99f745641a1**) — 
 
 - **Gradivo:** `p267-griblje-README.md` (Spletni muzej) in `p272` povzetek opisujeta stanje P1051–P1103, vključno s CI-verifikatorjem; popravljeno pojasnilo vsot porok v §657.
 - **QA:** **263/263 zeleno**; verifikator 42/42; tsc 0 napak.
+
+## P1105 — DESETLETJA KLIKLJIVA PO SERIJAH — 2026-12-05
+
+- **UI:** obarvani stolpci v prikazu vpisov po desetletjih odprejo izbrano serijo znotraj desetletja v brskalniku; oznaka desetletja še naprej odpre vse serije.
+- **QA:** **263/263 zeleno**; tsc 0, eslint 0 problemov.

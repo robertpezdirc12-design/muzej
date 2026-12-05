@@ -4510,6 +4510,12 @@ function FullTranscripts1797() {
       </div>
 
       <h4 className="mt-5 font-medium">{t("Vpisi po desetletjih", "Entries by decade")}</h4>
+      <p className="mt-1 text-xs text-muted-foreground">
+        {t(
+          "Klik na desetletje prikaže vse njegove vpise, klik na obarvani stolpec pa vpise izbrane serije v tem desetletju.",
+          "Clicking a decade shows all its records, while clicking a coloured bar shows the selected series within that decade.",
+        )}
+      </p>
       <div className="mt-2 space-y-1.5 text-xs">
         {FULL_DECADES.map((d) => (
           <div key={d.decade} className="grid grid-cols-[3.5rem_1fr] items-center gap-2">
@@ -4528,15 +4534,26 @@ function FullTranscripts1797() {
             <div className="space-y-0.5">
               {(
                 [
-                  ["baptism", d.baptism, "bg-emerald-600/70"],
-                  ["marriage", d.marriage, "bg-amber-600/70"],
-                  ["death", d.death, "bg-rose-700/60"],
+                  ["baptism", "b", d.baptism, "bg-emerald-600/70"],
+                  ["marriage", "m", d.marriage, "bg-amber-600/70"],
+                  ["death", "d", d.death, "bg-rose-700/60"],
                 ] as const
-              ).map(([k, n, cls]) => (
-                <div key={k} className="flex items-center gap-2">
+              ).map(([k, sk, n, cls]) => (
+                <button
+                  key={k}
+                  onClick={() => {
+                    setSeries(sk);
+                    setDecadeFilter(d.decade);
+                    setYearFilter(null);
+                    setRecLimit(100);
+                    document.getElementById("full-records-browser")?.scrollIntoView({ behavior: "smooth", block: "start" });
+                  }}
+                  className="flex w-full items-center gap-2 rounded px-0.5 hover:bg-accent"
+                  title={t("Prikaži vpise te serije in desetletja v brskalniku", "Show this series and decade in the browser")}
+                >
                   <div className={`h-2 rounded ${cls}`} style={{ width: `${Math.max(1, (n / maxDec) * 100)}%` }} />
                   <span className="tabular-nums text-muted-foreground">{n}</span>
-                </div>
+                </button>
               ))}
             </div>
           </div>
