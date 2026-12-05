@@ -8833,3 +8833,8 @@ Branje s22 (534595 B, 2123×1500, md5 **e66f3d8aa2ede04a793bc99f745641a1**) — 
 
 - **UI:** števec zadetkov v brskalniku pokaže sestavo trenutnega izbora (krsti · poroke · mrliči), izpeljano iz filtriranega seznama.
 - **QA:** **263/263 zeleno**; tsc 0, eslint 0 napak.
+
+## P1075 — STOLPEC »NEGOTOVO« V CSV-IZVOZU — 2026-12-05
+
+- **UI:** CSV-izvoz brskalnika vsebuje stolpec `negotovo` (da/ne) iz zastavice `u`.
+- **QA:** **263/263 zeleno**; tsc 0, eslint 0 napak.

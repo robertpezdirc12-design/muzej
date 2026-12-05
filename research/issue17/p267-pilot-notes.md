@@ -3654,3 +3654,8 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 - Vrstica s števcem zadetkov v brskalniku zdaj za vsak izbor pokaže tudi sestavo: »N zadetkov (prikazanih prvih K): krsti X · poroke Y · mrliči Z«. Šteje se iz trenutno filtriranega seznama, zato se razčlenitev spreminja z vsemi filtri.
 - Podatkovno in QA brez novih kontrol (števec izpeljan iz istega seznama kot seznam in CSV); povzetek qa-p1051 posodobljen na P1051–P1074.
 - QA 263/263 zeleno; tsc 0 napak, eslint 0 napak (1 staro opozorilo).
+
+### §629 (P1075): Stolpec »negotovo« v CSV-izvozu brskalnika
+
+- Izvoz vseh zadetkov (CSV) ima zdaj med hišami in zapisom stolpec `negotovo` (`da`/`ne`) iz zastavice `u` (P1069), tako da je negotovost branja ohranjena tudi v izvoženih podatkih in se izbor da analizirati izven muzeja.
+- QA 263/263 zeleno; tsc 0 napak, eslint 0 napak (1 staro opozorilo).
