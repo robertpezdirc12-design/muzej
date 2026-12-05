@@ -3761,3 +3761,8 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 
 - Glava brskalnika zdaj za vsak aktiven filter pokaže odstranljiv žeton (poleg obstoječih hiša/leto/desetletje še knjiga, mesec, starostna skupina, spol, `[~]`, brez hišne številke, dvojni krsti, oba iz Gribelj). Pri dolgem seznamu filtrov je tako vedno vidno, kateri so vključeni, vsakega pa je mogoče ugasniti posamično, ne le vseh hkrati z »počisti vse filtre«.
 - QA 263/263 zeleno; tsc 0, eslint 0 problemov.
+
+### §649 (P1095): Dokumentacija posodobljena na stanje P1094
+
+- Oddelek »Spletni muzej« v `p267-griblje-README.md` (integracija P1051–P1094) in oddelek o spletni objavi v povzetku `p272` zdaj opisujeta celoten nabor filtrov brskalnika (serija, leto, desetletje, mesec, starost, spol, hiša, knjiga, `[~]`, brez hiše, dvojni krsti, oba iz Gribelj, besedilo), žetone aktivnih filtrov, oznaki ob zapisih, sortiranje ter vse CSV-stolpce; naveden je tudi verifikator p1065 s 26 kontrolami.
+- QA 263/263 zeleno; verifikator 26/26; tsc 0 napak.

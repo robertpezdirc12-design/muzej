@@ -57,17 +57,17 @@ Zaključni QA obeh serij je dokumentiran v `p267-pilot-notes.md` (krsti §437, m
 
 ---
 
-## Spletni muzej (integracija P1051–P1076)
+## Spletni muzej (integracija P1051–P1094)
 
 Vsi zgornji prepisi so zdaj objavljeni tudi v spletnem muzeju (zavihek **Matrike** → odsek »Polni prepis matrik Gribelj 1797–1885«, dopolnjeno v zavihku **Hiše**):
 
 - povzetek serij in števci po knjigah (klik na knjigo odpre njene vpise), vpisi po desetletjih in mesecih (sezonskost), letni grafikon 1797–1885 (klik na leto filtrira vpise),
-- demografski pregled mrličev (starostne skupine, spol po desetletjih) — opis prepisov, ne rekonstrukcija prebivalstva,
-- izvor zakoncev pri porokah (koliko vpisov ima gribljevsko hišno številko ženina/neveste),
-- zanimivosti iz prepisov: najstarejši pokojni, omembe Cholera in Blattern po letih, trojni mrliški zapis (Stukler 1836), dvojni krsti isti dan istemu paru,
+- demografski pregled mrličev (starostne skupine in spol po desetletjih — stolpci in celice so klikljivi do zapisov) — opis prepisov, ne rekonstrukcija prebivalstva,
+- izvor zakoncev pri porokah (koliko vpisov ima gribljevsko hišno številko ženina/neveste; kartici »oboje iz Gribelj« in »brez obeh« ter desetletni žetoni so klikljivi),
+- zanimivosti iz prepisov (vse klikljive do zapisov): najstarejši pokojni, omembe Cholera in Blattern po letih, trojni mrliški zapis (Stukler 1836), dvojni krsti isti dan istemu paru,
 - kazalo krstnih imen otrok (oblike dobesedno, brez združevanja) in kazali priimkov pokojnih ter očetov (klik na priimek filtrira zapise),
 - tabela 82 hiš skozi tri serije (gumb »vpisi« odpre zapise hiše); v zavihku Hiše ima tabela protokola 1825 stolpec omemb v matrikah 1797–1885 (prekrivanje številk 62 od 82; klik na štetje odpre zapise hiše — enaka številka ne pomeni iste stavbe/rodbine),
 - pregled negotovih branj `[~]` po serijah in poljih (gumb »prikaži v brskalniku« pri vsaki seriji),
-- **brskalnik vseh 3202 vpisov** s filtri (serija, leto, hiša, knjiga, samo negotova branja `[~]`, samo brez hišne številke, besedilo), gumbom »počisti vse filtre«, razčlenitvijo zadetkov po serijah, povezavo na izvirni sken na Matricula Online ter izvozom izbora v CSV (tudi stolpec »negotovo«).
+- **brskalnik vseh 3202 vpisov** s filtri (serija, leto, desetletje, mesec, starostna skupina in spol ob smrti, hiša, knjiga, samo negotova branja `[~]`, samo brez hišne številke, samo dvojni krsti isti dan, samo oba zakonca iz Gribelj, besedilo), žetoni aktivnih filtrov in gumbom »počisti vse filtre«, razčlenitvijo zadetkov po serijah, sortiranjem (starejši/novejši najprej), oznakama `[~]` in »dvojni krst« ob zapisih, povezavo na izvirni sken na Matricula Online ter izvozom izbora v CSV (stolpci tudi mesec, starostna skupina, spol, dvojni krst, oba iz Gribelj, negotovo). Vanj vodijo kliki iz vseh agregatov zgoraj (knjige, leta, desetletja, meseci, demografija, poroke, hiše, priimki, imena, negotova branja, zanimivosti).
 
 Podatke za spletno objavo generira `scripts/p1051_build_parish_full.py` iz registrov CSV (izhod: `src/data/atlas/parish-full-1797.ts` in `parish-full-records.ts`); skladnost številk preverjata kontrola `qa-p1051` v `src/lib/qa-parish-full.ts` (del nabora 263 kontrol QA) in neodvisna skripta `scripts/p1065_verify_parish_full.py` (26 kontrol neposredno iz CSV, brez uvoza generatorja).
