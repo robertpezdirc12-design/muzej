@@ -4404,6 +4404,7 @@ function FullTranscripts1797() {
   });
   const [yearFilter, setYearFilter] = useState<number | null>(null);
   const [bookFilter, setBookFilter] = useState<string>("all");
+  const [uncertainOnly, setUncertainOnly] = useState(false);
   useEffect(() => {
     // P1067: ob prihodu iz tabele hiš se pomakni na brskalnik vpisov
     if (houseFilter !== null) {
@@ -4419,11 +4420,12 @@ function FullTranscripts1797() {
       (r) =>
         (series === "all" || r.s === series) &&
         (bookFilter === "all" || r.book === bookFilter || (bookFilter === "m-reg" && r.s === "m")) &&
+        (!uncertainOnly || r.u) &&
         (yearFilter === null || r.y === yearFilter) &&
         (houseFilter === null || r.hs.includes(houseFilter)) &&
         (needle === "" || `${r.title} ${r.detail} ${r.date} ${r.book} h. ${r.house}`.toLowerCase().includes(needle)),
     );
-  }, [series, rq, houseFilter, yearFilter, bookFilter]);
+  }, [series, rq, houseFilter, yearFilter, bookFilter, uncertainOnly]);
   const [recLimit, setRecLimit] = useState(100);
   const shownRecords = records.slice(0, recLimit);
   const maxDec = Math.max(...FULL_DECADES.map((d) => Math.max(d.baptism, d.marriage, d.death)));
@@ -4896,6 +4898,14 @@ function FullTranscripts1797() {
             ))}
             <option value="m-reg">{t("poroke (register brez signature)", "marriages (register without signature)")}</option>
           </select>
+          <label className="flex cursor-pointer items-center gap-1.5 rounded-md border bg-background px-3 py-1.5 text-sm">
+            <input
+              type="checkbox"
+              checked={uncertainOnly}
+              onChange={(e) => { setUncertainOnly(e.target.checked); setRecLimit(100); }}
+            />
+            {t("samo negotova branja [~] (1333)", "uncertain readings only [~] (1333)")}
+          </label>
           <input
             value={rq}
             onChange={(e) => { setRq(e.target.value); setRecLimit(100); }}

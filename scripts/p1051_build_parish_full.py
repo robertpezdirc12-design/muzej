@@ -434,7 +434,8 @@ for r in kr:
         f"botri: {r['botri']}" if r['botri'] else '') if x)
     records.append({'s': 'b', 'y': year_of(r['datum']), 'date': r['datum'], 'book': r['knjiga'],
                     'img': r['slika'], 'house': r['hisa'], 'hs': [r['hisa']] if r['hisa'].isdigit() else [],
-                    'title': r['otrok'], 'detail': detail})
+                    'title': r['otrok'], 'detail': detail,
+                    'u': any('[~]' in (r[f] or '') for f in ('datum', 'otrok', 'hisa', 'oce', 'mati', 'botri'))})
 for r in po:
     houses = ' · '.join(x for x in (
         f"ženin h. {r['zenin_hisa_griblje']}" if (r['zenin_hisa_griblje'] or '').isdigit() else '',
@@ -442,14 +443,16 @@ for r in po:
     mhs = [r[k] for k in ('zenin_hisa_griblje', 'nevesta_hisa_griblje') if (r[k] or '').isdigit()]
     records.append({'s': 'm', 'y': int(r['leto']) if r['leto'].isdigit() else None, 'date': r['datum'],
                     'book': '', 'img': '', 'house': '', 'hs': sorted(set(mhs)),
-                    'title': f"{r['zenin']} — {r['nevesta']}", 'detail': houses})
+                    'title': f"{r['zenin']} — {r['nevesta']}", 'detail': houses,
+                    'u': any('[~]' in (r[f] or '') for f in ('datum', 'zenin', 'nevesta'))})
 for r in mr:
     detail = ' · '.join(x for x in (
         r['spol'], f"{r['starost']} let".replace(' let let', ' let') if r['starost'] else '',
         r['vzrok_opomba']) if x)
     records.append({'s': 'd', 'y': year_of(r['datum']), 'date': r['datum'], 'book': r['knjiga'],
                     'img': r['slika'], 'house': r['hisa'], 'hs': [r['hisa']] if r['hisa'].isdigit() else [],
-                    'title': r['pokojni'], 'detail': detail})
+                    'title': r['pokojni'], 'detail': detail,
+                    'u': any('[~]' in (r[f] or '') for f in ('datum', 'pokojni', 'hisa', 'spol', 'starost', 'vzrok_opomba'))})
 records = [r for r in records if r['y']]
 records.sort(key=lambda r: (r['y'], r['s'], r['date'], r['title']))
 
@@ -460,7 +463,7 @@ rlines = [
     '',
     'export interface FullRecord {',
     '  s: "b" | "m" | "d"; y: number; date: string; book: string; img: string;',
-    '  house: string; hs: string[]; title: string; detail: string;',
+    '  house: string; hs: string[]; title: string; detail: string; u: boolean;',
     '}',
     '',
     f'export const FULL_RECORDS: FullRecord[] = {ts(records)};',

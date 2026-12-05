@@ -3619,3 +3619,10 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 - QA qa-p1051 razširjen: število zapisov vsake knjige v brskalniku se mora ujemati z agregatom `FULL_BOOKS`, zapisi brez knjige = 242.
 - Povzetna datoteka `p272-griblje-krsti-mrlici-povzetek.md` je dobila zaključni oddelek o spletni objavi P1051–P1068.
 - QA 263/263 zeleno; tsc 0 napak, eslint 0 napak (1 opozorilo: neuporabljena eslint-disable vrstica iz P1067, obstoječa).
+
+### §623 (P1069): Filter »samo negotova branja [~]« v brskalniku vpisov
+
+- Generator vsakemu od 3202 zapisov doda zastavico `u`, izračunano iz istih izvornih polj kot pregled negotovih branj (P1058): krsti 245, poroke 140, mrliči 948 — skupaj 1333 zapisov z vsaj enim `[~]`. Samo besedilno iskanje `[~]` po prikazanih poljih bi jih našlo le 1321, ker je pri 12 zapisih negotovo le polje, ki v brskalniku ni izpisano (npr. hiša/datum v izvorni obliki) — zato izrecna zastavica iz vira, brez ugibanja.
+- UI: potrditveno polje »samo negotova branja [~] (1333)« v brskalniku; kombinira se z vsemi filtri (serija/leto/hiša/knjiga/besedilo) in CSV-izvozom.
+- QA qa-p1051 razširjen: števila `u` po serijah se morajo ujemati s `FULL_UNCERTAINTY.withUncertain`. Neodvisni verifikator p1065 še vedno 16/16; generator determinističen.
+- QA 263/263 zeleno; tsc 0 napak, eslint 0 napak (1 staro opozorilo).
