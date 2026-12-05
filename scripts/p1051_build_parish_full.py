@@ -96,6 +96,55 @@ totals = {
     'entriesNoHouseDeath': sum(1 for r in mr if not r['hisa'].isdigit()),
 }
 
+def clean_person(s):
+    s = (s or '').replace('**', '')
+    import re as _re
+    s = _re.sub(r'\([^)]*\)', '', s)
+    return s.strip(' .;')
+
+
+def surname_baptism(person):
+    """Metodologija p270: priimek = zadnja beseda očiščenega zapisa očeta."""
+    import re as _re
+    p = clean_person(person)
+    if p in ('—', '-', '[~]', '') or not p:
+        return None
+    p = p.replace('[~]', '').replace('[', '').replace(']', '').strip()
+    parts = p.split()
+    return parts[-1].strip('.,;') if len(parts) >= 2 else None
+
+
+def surname_death(name):
+    """Metodologija p273: priimek pokojnega = zadnja beseda zapisa imena."""
+    import re as _re
+    n = _re.sub(r'\[~\]|\[priimek ~\]|\[ime ~\]', '', name or '')
+    n = _re.sub(r'\(.*?\)', '', n).replace('**', '').strip(' .;')
+    p = n.split()
+    return p[-1] if len(p) >= 2 else None
+
+
+def surname_index(rows, fn, name_key, year_fn):
+    idx = collections.defaultdict(list)
+    for r in rows:
+        s = fn(r[name_key])
+        if s:
+            y = year_fn(r)
+            if y:
+                idx[s].append(y)
+    return [
+        {'surname': s, 'count': len(ys), 'from': min(ys), 'to': max(ys)}
+        for s, ys in sorted(idx.items(), key=lambda kv: (-len(kv[1]), kv[0].lower()))
+    ]
+
+
+surnames_death = surname_index(mr, surname_death, 'pokojni', lambda r: year_of(r['datum']))
+surnames_father = surname_index(kr, surname_baptism, 'oce', lambda r: year_of(r['datum']))
+totals['deathSurnameEntries'] = sum(s['count'] for s in surnames_death)
+totals['deathSurnameForms'] = len(surnames_death)
+totals['fatherSurnameEntries'] = sum(s['count'] for s in surnames_father)
+totals['fatherSurnameForms'] = len(surnames_father)
+
+
 def ts(obj):
     return json.dumps(obj, ensure_ascii=False, indent=2)
 
@@ -119,6 +168,12 @@ lines = [
     f'export const FULL_DECADES: FullDecade[] = {ts(decade_rows)};',
     '',
     f'export const FULL_HOUSES: FullHouse[] = {ts(house_rows)};',
+    '',
+    'export interface FullSurname { surname: string; count: number; from: number; to: number }',
+    '',
+    f'export const FULL_SURNAMES_DEATH: FullSurname[] = {ts(surnames_death)};',
+    '',
+    f'export const FULL_SURNAMES_FATHER: FullSurname[] = {ts(surnames_father)};',
     '',
 ]
 OUT.write_text('\n'.join(lines), encoding='utf-8')

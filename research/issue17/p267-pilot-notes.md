@@ -3518,3 +3518,10 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 - Generator `scripts/p1051_build_parish_full.py` iz registrov p269/p267/p272 izpelje `src/data/atlas/parish-full-1797.ts`: vsote po knjigah (krsti 516/352/425/293, mrliči 342/602/430), desetletja 1790.–1880. in 82 hiš z omembami po serijah ter obdobjem omemb. Ponovni zagon brez razlik.
 - UI: nov odsek »Polni prepis matrik Gribelj 1797–1885« v zavihku Matrike (`FullTranscripts1797` v museum-atlas.tsx): števci 1586/242/1374/82, stolpci po desetletjih, iskalna tabela hiš. Izrecno navedeno: ista hišna številka ≠ dokaz iste rodbine.
 - QA: `src/lib/qa-parish-full.ts` (qa-p1051) registriran v runQA — preverjeno 263/263 zeleno prek /api/qa; tsc in eslint 0 napak. Lokalni `next build` v tem okolju umre zaradi OOM (4 GB) — dokončna potrditev je CI build.
+
+### §606 (P1052): Kazalo priimkov v spletnem muzeju
+
+- Generator `p1051_build_parish_full.py` razširjen s kazaloma priimkov po metodologiji p270 (očetje pri krstih) in p273 (pokojni): oblike dobesedno, brez združevanja. Kontrola proti objavljenima kazaloma: mrliči 812 vpisov / 254 oblik (top Pezdirc 71×), očetje 1500 vpisov / 271 oblik (top Brinc 99×) — ujemanje točno; Pedvirz 24× (1842–1855) potrjen tudi v QA.
+- UI: v odseku »Polni prepis matrik Gribelj 1797–1885« dodano iskalno kazalo priimkov (pokokojni + očetje, prvih 30 zadetkov, z obdobjem pojavljanja).
+- QA `qa-p1051` razširjen s kontrolami kazal — 263/263 zeleno; tsc + eslint 0 napak.
+- Opomba okolja: delovno drevo je bilo ob zagonu vrnjeno na bazni commit; veja je bila prek stasha (samo starejše različice, varno zavržen) fast-forward posodobljena na `origin/main` (3ac25eb).

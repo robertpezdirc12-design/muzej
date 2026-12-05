@@ -1,4 +1,4 @@
-import { FULL_BOOKS, FULL_DECADES, FULL_HOUSES, FULL_TOTALS } from "@/data/atlas/parish-full-1797";
+import { FULL_BOOKS, FULL_DECADES, FULL_HOUSES, FULL_SURNAMES_DEATH, FULL_SURNAMES_FATHER, FULL_TOTALS } from "@/data/atlas/parish-full-1797";
 
 /**
  * P1051 — QA: polni prepisi matrik Gribelj 1797–1885 (agregati).
@@ -57,13 +57,30 @@ export function parishFullChecks(
   const top = [...FULL_HOUSES].sort((a, b) => b.total - a.total)[0];
   if (top.houseNo !== "24" || top.total !== 103) errors.push(`top hiša ≠ 24/103 (${top.houseNo}/${top.total})`);
 
+  // P1052: kazali priimkov (metodologija p270/p273 — oblike dobesedno)
+  if (FULL_TOTALS.deathSurnameEntries !== 812 || FULL_TOTALS.deathSurnameForms !== 254)
+    errors.push(`kazalo mrličev ≠ 812/254 (${FULL_TOTALS.deathSurnameEntries}/${FULL_TOTALS.deathSurnameForms})`);
+  if (FULL_TOTALS.fatherSurnameEntries !== 1500 || FULL_TOTALS.fatherSurnameForms !== 271)
+    errors.push(`kazalo očetov ≠ 1500/271 (${FULL_TOTALS.fatherSurnameEntries}/${FULL_TOTALS.fatherSurnameForms})`);
+  if (FULL_SURNAMES_DEATH.length !== 254) errors.push(`FULL_SURNAMES_DEATH ≠ 254 (${FULL_SURNAMES_DEATH.length})`);
+  if (FULL_SURNAMES_DEATH[0]?.surname !== "Pezdirc" || FULL_SURNAMES_DEATH[0]?.count !== 71)
+    errors.push(`top priimek pokojnih ≠ Pezdirc/71 (${FULL_SURNAMES_DEATH[0]?.surname}/${FULL_SURNAMES_DEATH[0]?.count})`);
+  if (FULL_SURNAMES_FATHER[0]?.surname !== "Brinc" || FULL_SURNAMES_FATHER[0]?.count !== 99)
+    errors.push(`top priimek očetov ≠ Brinc/99 (${FULL_SURNAMES_FATHER[0]?.surname}/${FULL_SURNAMES_FATHER[0]?.count})`);
+  const pedvirz = FULL_SURNAMES_DEATH.find((s) => s.surname === "Pedvirz");
+  if (!pedvirz || pedvirz.count !== 24 || pedvirz.from !== 1842 || pedvirz.to !== 1855)
+    errors.push(`Pedvirz ≠ 24× 1842–1855 (${pedvirz?.count}/${pedvirz?.from}–${pedvirz?.to})`);
+  for (const s of [...FULL_SURNAMES_DEATH, ...FULL_SURNAMES_FATHER]) {
+    if (s.count < 1 || s.from > s.to) errors.push(`priimek ${s.surname}: neskladen zapis`);
+  }
+
   push(
     "qa-p1051-parish-full-1797-1885",
     "P1051: POLNI PREPISI MATRIK GRIBLJE 1797–1885 v muzeju — krsti 1586 (01729/01730/01731/04104) · poroke 242 (1828–1873) · mrliči 1374 (01734/01735/04106) · 82 hišnih številk, 71 v vseh treh serijah · samo omembe hiš, brez rodoslovnih sklepov",
     "P1051: FULL PARISH TRANSCRIPTS OF GRIBLJE 1797–1885 in the museum — baptisms 1586 · marriages 242 (1828–1873) · deaths 1374 · 82 house numbers, 71 in all three series · house mentions only, no genealogical conclusions",
     errors.length === 0,
     errors.length === 0
-      ? "P1051: 1586/242/1374 ✓ · knjige 516/352/425/293 + 342/602/430 ✓ · 82 hiš / 71 v vseh treh ✓ · desetletja in hišne vsote skladne ✓"
+      ? "P1051+P1052: 1586/242/1374 ✓ · knjige 516/352/425/293 + 342/602/430 ✓ · 82 hiš / 71 v vseh treh ✓ · kazali priimkov 812/254 + 1500/271 (Pezdirc 71×, Brinc 99×, Pedvirz 24× 1842–1855) ✓"
       : errors.join("; "),
   );
 }

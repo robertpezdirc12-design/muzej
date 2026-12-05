@@ -8689,3 +8689,10 @@ Branje s22 (534595 B, 2123×1500, md5 **e66f3d8aa2ede04a793bc99f745641a1**) — 
 - **Generator:** `scripts/p1051_build_parish_full.py` (iz registrov p269/p267/p272) → `src/data/atlas/parish-full-1797.ts` (agregati po knjigah, desetletjih in 82 hišah; determinističen).
 - **UI:** odsek »Polni prepis matrik Gribelj 1797–1885« v zavihku Matrike (števci 1586 krstov / 242 porok / 1374 mrličev, stolpci po desetletjih, iskalna tabela hiš z obdobjem omemb; opozorilo brez rodoslovnih sklepov).
 - **QA:** nova kontrola `qa-p1051` v `src/lib/qa-parish-full.ts`, registrirana v runQA — **263/263 zeleno**; tsc + eslint 0 napak. Lokalni `next build` OOM (4 GB okolje) — CI build je dokončna potrditev.
+
+
+## P1052 — KAZALO PRIIMKOV 1797–1885 V SPLETNEM MUZEJU — 2026-12-05
+
+- **Generator:** `scripts/p1051_build_parish_full.py` razširjen s kazaloma priimkov (metodologija p270/p273, oblike dobesedno): pokojni 812 vpisov / 254 oblik, očetje pri krstih 1500 / 271.
+- **UI:** iskalno kazalo priimkov v odseku polnih prepisov (pokojni + očetje, število omemb in obdobje; brez združevanja oblik, brez rodoslovnih sklepov).
+- **QA:** kontrola `qa-p1051` razširjena (Pezdirc 71×, Brinc 99×, Pedvirz 24× 1842–1855) — **263/263 zeleno**; tsc + eslint 0 napak.
