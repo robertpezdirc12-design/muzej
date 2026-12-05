@@ -4385,13 +4385,20 @@ function FullTranscripts1797() {
     if (houseSort === "first") return [...filtered].sort((a, b) => (a.firstYear ?? 9999) - (b.firstYear ?? 9999) || Number(a.houseNo) - Number(b.houseNo));
     return filtered;
   }, [q, houseSort]);
+  const [surnameAll, setSurnameAll] = useState(false);
   const surnamesDeath = useMemo(
-    () => FULL_SURNAMES_DEATH.filter((s) => s.surname.toLowerCase().includes(sq.trim().toLowerCase())).slice(0, 30),
-    [sq],
+    () => {
+      const filtered = FULL_SURNAMES_DEATH.filter((s) => s.surname.toLowerCase().includes(sq.trim().toLowerCase()));
+      return surnameAll ? filtered : filtered.slice(0, 30);
+    },
+    [sq, surnameAll],
   );
   const surnamesFather = useMemo(
-    () => FULL_SURNAMES_FATHER.filter((s) => s.surname.toLowerCase().includes(sq.trim().toLowerCase())).slice(0, 30),
-    [sq],
+    () => {
+      const filtered = FULL_SURNAMES_FATHER.filter((s) => s.surname.toLowerCase().includes(sq.trim().toLowerCase()));
+      return surnameAll ? filtered : filtered.slice(0, 30);
+    },
+    [sq, surnameAll],
   );
   const [series, setSeries] = useState<"all" | "b" | "m" | "d">("all");
   const [rq, setRq] = useState("");
@@ -4853,10 +4860,22 @@ function FullTranscripts1797() {
       </div>
       <p className="mt-1 text-xs text-muted-foreground">
         {t(
-          "Oblike niso združene (npr. Šimec/Šimic, Krišan/Križan, Pesdirz/Pedvirz/Pezdirc štejejo ločeno) — iz štetja ne sledi sklep o istovetnosti oseb ali družin. Prikazanih je prvih 30 zadetkov.",
-          "Forms are not merged (e.g. Šimec/Šimic, Krišan/Križan, Pesdirz/Pedvirz/Pezdirc count separately) — counts imply no identity of persons or families. The first 30 matches are shown.",
+          "Oblike niso združene (npr. Šimec/Šimic, Krišan/Križan, Pesdirz/Pedvirz/Pezdirc štejejo ločeno) — iz štetja ne sledi sklep o istovetnosti oseb ali družin. Privzeto je prikazanih prvih 30 zadetkov; s spodnjim gumbom prikažete vse oblike.",
+          "Forms are not merged (e.g. Šimec/Šimic, Krišan/Križan, Pesdirz/Pedvirz/Pezdirc count separately) — counts imply no identity of persons or families. The first 30 matches are shown by default; use the button below to show all forms.",
         )}
       </p>
+      <button
+        onClick={() => setSurnameAll((v) => !v)}
+        className="mt-2 rounded-full border border-primary/40 px-3 py-1 text-xs font-medium text-primary hover:bg-accent"
+        aria-expanded={surnameAll}
+      >
+        {surnameAll
+          ? t("Prikaži prvih 30 priimkov", "Show the first 30 surnames")
+          : t(
+              `Prikaži vse priimke (${FULL_TOTALS.deathSurnameForms} + ${FULL_TOTALS.fatherSurnameForms} oblik)`,
+              `Show all surnames (${FULL_TOTALS.deathSurnameForms} + ${FULL_TOTALS.fatherSurnameForms} forms)`,
+            )}
+      </button>
       <div className="mt-2 grid gap-3 sm:grid-cols-2">
         {(
           [

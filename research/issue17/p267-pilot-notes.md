@@ -3793,3 +3793,8 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 
 - Delovni tok `build-check.yml` ima zdaj vzporedno opravilo `parish-verifier`, ki ob vsakem PR-ju na `main` zažene `python3 scripts/p1065_verify_parish_full.py` (42 kontrol neposredno iz registrov CSV). Morebitno odstopanje med registri in generiranima TS-moduloma tako pade že v CI, ne šele ob ročnem zagonu.
 - QA 263/263 zeleno; tsc 0 napak.
+
+### §655 (P1101): Kazalo priimkov — prikaži vse oblike
+
+- Kazalo priimkov je doslej prikazalo prvih 30 zadetkov vsakega seznama (254 oblik pokojnih, 271 oblik očetov). Zdaj je pod opisom gumb »Prikaži vse priimke (254 + 271 oblik)«, ki razpre celotna seznama (upošteva tudi iskalni niz); ponovni klik vrne prikaz prvih 30. Kliki na priimek v brskalnik delujejo v obeh prikazih.
+- QA 263/263 zeleno; tsc 0, eslint 0 problemov.
