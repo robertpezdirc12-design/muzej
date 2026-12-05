@@ -2273,3 +2273,17 @@ Nov tiskan obrazec »Sterb-Buch«: datum smrti/pokopa, kraj, hišna št., ime in
 | b175 | 9. 7. 1881 | Barbara Pezek [~] | 21 | ž | 50 | Asthma |
 
 **Opažanja dela 58 (04106):** 5 gribljskih vpisov; brez oblike Pezdirc/Pezdirc (priimek pri Barbari na b175 ni zanesljivo Pezdirc).
+
+## Knjiga 04106, del 59: slike b176–b178 (avgust–november 1881)
+
+| Slika | Datum smrti | Pokojni/-a | Hiša | Spol | Starost | Vzrok / opomba |
+|---|---|---|---|---|---|---|
+| b176 | 5. 8. 1881 | Barbara Princ | 5 | ž | 8 mes. | Ruhr |
+| b176 | 8. 8. 1881 | Mathias Krizan [~] | 62 | m | 77 | Wassersucht |
+| b177 | 5. 9. 1881 | Anna Logar | 78 | ž | 1 | Masern |
+| b178 | 20. 11. 1881 | Josef Strucelj [~] | 31 | m | 64 | Asthma |
+| b178 | 22. 11. 1881 | Johann Pezek | 21 | m | 1 | Auszehrung |
+| b178 | 27. 11. 1881 | Katharina Tomažinčič [~] | 60 | ž | 71 | Altersschwäche |
+| b178 | 29. 11. 1881 | Michael [priimek ~] | 13 | m | 19 | Auszehrung |
+
+**Opažanja dela 59 (04106):** 7 gribljskih vpisov; brez gribljske oblike Pezdirc/Pezdirc. Nešteta sorodna vpis: Agnes Pezdirc (19. 11. 1881, Krasinec, h. 28, 10 dni) — le tu, brez sklepa. Priimek »Pezek« (Johann, h. 21) je zapisan dobesedno in ni združen s Pezdirc.

@@ -3355,3 +3355,9 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 - V `p271` dodan del 58 knjige 04106: slike b173–b175 (april–julij 1881), 5 gribljskih vpisov; skupaj zdaj 1300 vpisov.
 - Brez zanesljive oblike Pezdirc/Pezdirc.
 - Naslednji korak: 04106 b176 naprej.
+
+### §574 (P1020): Mrliški prepis 04106 b176–b178
+
+- V `p271` dodan del 59 knjige 04106: slike b176–b178 (avgust–november 1881), 7 gribljskih vpisov; skupaj zdaj 1307 vpisov.
+- Brez gribljske oblike Pezdirc; nešteta Agnes Pezdirc (Krasinec, nov. 1881); »Pezek« zapisan dobesedno.
+- Naslednji korak: 04106 b179 naprej.
