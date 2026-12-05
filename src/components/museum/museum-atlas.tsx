@@ -921,7 +921,24 @@ export function MuseumAtlas({
                       <td className="hidden px-3 py-2 text-xs tabular-nums text-muted-foreground lg:table-cell">
                         {(() => {
                           const f = FULL_HOUSE_MAP.get(h.no);
-                          return f ? `${f.baptisms}/${f.marriages}/${f.deaths} (${f.total})` : "—";
+                          return f ? (
+                            <button
+                              onClick={() => {
+                                try {
+                                  sessionStorage.setItem("p1067-house", h.no);
+                                } catch {
+                                  /* shramba ni na voljo */
+                                }
+                                setTab("parish");
+                              }}
+                              className="rounded px-1 font-medium text-primary hover:bg-accent hover:underline"
+                              title={t("Odpri vpise te številke v zavihku Matrike", "Open records for this number in the Parish tab")}
+                            >
+                              {f.baptisms}/{f.marriages}/{f.deaths} ({f.total})
+                            </button>
+                          ) : (
+                            "—"
+                          );
                         })()}
                       </td>
                       <td className="hidden px-3 py-2 text-xs text-muted-foreground sm:table-cell">{h.parcelRefs ?? "—"}</td>
@@ -4375,8 +4392,26 @@ function FullTranscripts1797() {
   );
   const [series, setSeries] = useState<"all" | "b" | "m" | "d">("all");
   const [rq, setRq] = useState("");
-  const [houseFilter, setHouseFilter] = useState<string | null>(null);
+  const [houseFilter, setHouseFilter] = useState<string | null>(() => {
+    // P1067: klik na štetje v tabeli hiš 1825 odpre Matrike s to hišo
+    try {
+      const v = sessionStorage.getItem("p1067-house");
+      if (v) sessionStorage.removeItem("p1067-house");
+      return v && FULL_HOUSES.some((h) => h.houseNo === v) ? v : null;
+    } catch {
+      return null;
+    }
+  });
   const [yearFilter, setYearFilter] = useState<number | null>(null);
+  useEffect(() => {
+    // P1067: ob prihodu iz tabele hiš se pomakni na brskalnik vpisov
+    if (houseFilter !== null) {
+      const id = window.setTimeout(() => {
+        document.getElementById("full-records-browser")?.scrollIntoView({ behavior: "smooth", block: "start" });
+      }, 350);
+      return () => window.clearTimeout(id);
+    }
+  }, []); // eslint-disable-line react-hooks/exhaustive-deps
   const records = useMemo(() => {
     const needle = rq.trim().toLowerCase();
     return FULL_RECORDS.filter(
