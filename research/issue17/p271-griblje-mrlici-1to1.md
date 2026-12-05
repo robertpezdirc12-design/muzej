@@ -2120,3 +2120,16 @@ Nov tiskan obrazec »Sterb-Buch«: datum smrti/pokopa, kraj, hišna št., ime in
 | b139 | 25. 8. 1876 | N. [priimek ~] (v sili krščen otrok) | 55 | m | — | in Folge schwerer Geburt |
 
 **Opažanja dela 46 (04106):** 8 gribljskih vpisov. Neštet sorodni vpis: Michael, sin Michaela Pezdirca (15. 5. 1876, Krasinec, h. 3) — le tu, brez sklepa.
+
+## Knjiga 04106, del 47: slike b140–b142 (september–december 1876)
+
+| Slika | Datum smrti | Pokojni/-a | Hiša | Spol | Starost | Vzrok / opomba |
+|---|---|---|---|---|---|---|
+| b140 | 17. 9. 1876 | Katharina Pezdirc | 53 | ž | 2 | Wassersucht |
+| b141 | 25. 10. 1876 | Maria [priimek ~] | 18 | ž | 72 | Asthma |
+| b141 | 26. 10. 1876 | Anna [priimek ~] | 8 | ž | 27 | Kindbettfieber [~] |
+| b142 | 24. 11. 1876 | Barbara Strucelj | 44 | ž | 2½ mes. | Schwäche |
+| b142 | 14. 12. 1876 | Joannes [priimek ~] | 75 | m | 50 | Asthma |
+| b142 | 17. 12. 1876 | Anna [priimek ~] | 16 | ž | 3 | Auszehrung |
+
+**Opažanja dela 47 (04106):** 6 gribljskih vpisov. Oblika »Pezdirc«: Katharina (17. 9. 1876, h. 53, 2 leti). Neštet sorodni vpis: Katharina Pezdirc (13. 9. 1876, Klošter, h. 52, 3½ leta) — le tu, brez sklepa.

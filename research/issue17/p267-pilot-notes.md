@@ -3283,3 +3283,9 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 - V `p271` dodan del 46 knjige 04106: slike b137–b139 (maj–avgust 1876), 8 gribljskih vpisov; skupaj zdaj 1231 vpisov.
 - Oblika »Pezdirc«: Katarina in Mathias (1876, obe iz očetovega imena v viru).
 - Naslednji korak: 04106 b140 naprej.
+
+### §562 (P1008): Mrliški prepis 04106 b140–b142
+
+- V `p271` dodan del 47 knjige 04106: slike b140–b142 (september–december 1876), 6 gribljskih vpisov; skupaj zdaj 1237 vpisov.
+- Oblika »Pezdirc«: Katharina (sep. 1876, h. 53); nešteta Katharina Pezdirc (Klošter, sep. 1876).
+- Naslednji korak: 04106 b143 naprej.
