@@ -3798,3 +3798,8 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 
 - Kazalo priimkov je doslej prikazalo prvih 30 zadetkov vsakega seznama (254 oblik pokojnih, 271 oblik očetov). Zdaj je pod opisom gumb »Prikaži vse priimke (254 + 271 oblik)«, ki razpre celotna seznama (upošteva tudi iskalni niz); ponovni klik vrne prikaz prvih 30. Kliki na priimek v brskalnik delujejo v obeh prikazih.
 - QA 263/263 zeleno; tsc 0, eslint 0 problemov.
+
+### §656 (P1102): Krstna imena — prikaži vse oblike
+
+- Kazalo krstnih imen je doslej prikazalo prvih 24 od 75 oblik. Zdaj ima gumb »Prikaži vsa imena (75 oblik)« / »Prikaži prvih 24 imen«; kliki na ime v brskalnik delujejo v obeh prikazih. Enak vzorec kot kazalo priimkov (P1101).
+- QA 263/263 zeleno; tsc 0, eslint 0 problemov.

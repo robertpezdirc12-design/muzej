@@ -8973,3 +8973,8 @@ Branje s22 (534595 B, 2123×1500, md5 **e66f3d8aa2ede04a793bc99f745641a1**) — 
 
 - **UI:** kazalo priimkov ima gumb za prikaz vseh oblik (254 pokojnih + 271 očetov; privzeto prvih 30), tudi ob iskanju.
 - **QA:** **263/263 zeleno**; tsc 0, eslint 0 problemov.
+
+## P1102 — KRSTNA IMENA: PRIKAŽI VSE — 2026-12-05
+
+- **UI:** kazalo krstnih imen ima gumb za prikaz vseh 75 oblik (privzeto prvih 24).
+- **QA:** **263/263 zeleno**; tsc 0, eslint 0 problemov.
