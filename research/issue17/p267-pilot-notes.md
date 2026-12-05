@@ -3549,3 +3549,9 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 - Zapisi v `parish-full-records.ts` imajo zdaj polje `hs` (vse hišne številke zapisa; pri porokah ženina in/ali neveste). Kontrola: 3157 od 3202 zapisov ima hišo; h24 = 103 zapisi (56 krstov, 41 mrličev, 6 porok). Edina razlika omembe/zapisi: h11 ima 62 omemb, a 61 zapisov (ena poroka z obema zakoncema iz h11).
 - UI: v tabeli hiš gumb »vpisi« pri vsaki hiši nastavi filter brskalnika in se pomakne nanj; aktivni filter je viden in ga je mogoče počistiti.
 - QA qa-p1051 razširjen s kontrolami hs — 263/263 zeleno; tsc + eslint 0 napak.
+
+### §611 (P1057): Priimek → vpisi in izvoz CSV v spletnem muzeju
+
+- Kazalo priimkov je zdaj klikljivo: klik na priimek nastavi iskanje brskalnika in se pomakne nanj. Kontrolne številke iskanja (UI-logika): Pedvirz 24, Pezdirc 170, Brinc 218 zadetkov.
+- Brskalnik ima gumb »Izvozi vse zadetke (CSV)« — izvoz vseh filtriranih zapisov (ne le prikazanih 100) s stolpci serija/leto/datum/knjiga/slika/hiše/zapis/podrobnosti (UTF-8 z BOM).
+- QA qa-p1051 razširjen s kontrolami iskanja po priimkih — 263/263 zeleno; tsc + eslint 0 napak.

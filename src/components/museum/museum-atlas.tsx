@@ -4599,11 +4599,21 @@ function FullTranscripts1797() {
             <div className="text-xs font-medium text-muted-foreground">{title}</div>
             <ul className="mt-2 space-y-1 text-sm">
               {list.map((s) => (
-                <li key={s.surname} className="flex items-baseline justify-between gap-2">
-                  <span className="[overflow-wrap:anywhere]">{s.surname}</span>
-                  <span className="shrink-0 tabular-nums text-muted-foreground">
-                    {s.count}× · {s.from}–{s.to}
-                  </span>
+                <li key={s.surname}>
+                  <button
+                    onClick={() => {
+                      setRq(s.surname);
+                      setHouseFilter(null);
+                      document.getElementById("full-records-browser")?.scrollIntoView({ behavior: "smooth", block: "start" });
+                    }}
+                    className="flex w-full items-baseline justify-between gap-2 rounded px-1 text-left hover:bg-accent"
+                    title={t("Prikaži zapise s tem priimkom v brskalniku", "Show records with this surname in the browser")}
+                  >
+                    <span className="[overflow-wrap:anywhere]">{s.surname}</span>
+                    <span className="shrink-0 tabular-nums text-muted-foreground">
+                      {s.count}× · {s.from}–{s.to}
+                    </span>
+                  </button>
                 </li>
               ))}
               {list.length === 0 && <li className="text-muted-foreground">{t("Ni zadetkov.", "No matches.")}</li>}
@@ -4656,7 +4666,38 @@ function FullTranscripts1797() {
         {t(
           `${records.length} zadetkov (prikazanih prvih ${shownRecords.length}). Zapisi so dobesedni prepis vira; negotova branja [~]. Pri porokah register ne navaja slike skena.`,
           `${records.length} matches (first ${shownRecords.length} shown). Records are verbatim transcriptions; uncertain readings [~]. The marriage register gives no scan image.`,
-        )}
+        )}{" "}
+        <button
+          onClick={() => {
+            const esc = (v: string) => `"${v.replace(/"/g, '""')}"`;
+            const rows = [
+              ["serija", "leto", "datum", "knjiga", "slika", "hise", "zapis", "podrobnosti"].join(","),
+              ...records.map((r) =>
+                [
+                  r.s === "b" ? "krst" : r.s === "m" ? "poroka" : "smrt",
+                  String(r.y),
+                  r.date,
+                  r.book,
+                  r.img,
+                  r.hs.join("+"),
+                  r.title,
+                  r.detail,
+                ]
+                  .map(esc)
+                  .join(","),
+              ),
+            ];
+            const url = URL.createObjectURL(new Blob(["\uFEFF" + rows.join("\n")], { type: "text/csv;charset=utf-8" }));
+            const a = document.createElement("a");
+            a.href = url;
+            a.download = "griblje-matrike-1797-1885-izbor.csv";
+            a.click();
+            URL.revokeObjectURL(url);
+          }}
+          className="font-medium text-primary hover:underline"
+        >
+          {t("Izvozi vse zadetke (CSV)", "Export all matches (CSV)")}
+        </button>
       </p>
       <div className="mt-2 max-h-96 overflow-auto rounded-lg border">
         <ul className="divide-y text-sm">

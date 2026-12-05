@@ -125,7 +125,7 @@ export function parishFullChecks(
     "P1051: FULL PARISH TRANSCRIPTS OF GRIBLJE 1797–1885 in the museum — baptisms 1586 · marriages 242 (1828–1873) · deaths 1374 · 82 house numbers, 71 in all three series · house mentions only, no genealogical conclusions",
     errors.length === 0,
     errors.length === 0
-      ? "P1051–P1056: 1586/242/1374 ✓ · 82 hiš / 71 v vseh treh ✓ · kazali 812/254 + 1500/271 ✓ · brskalnik: 3202 vpisov, povezave hiša→vpisi (h24: 103, h11: 61 zapisov/62 omemb) ✓ · demografija 1374 ✓ · sezonskost feb 138 / nov 176 / avg 155 ✓"
+      ? "P1051–P1057: 1586/242/1374 ✓ · 82 hiš / 71 v vseh treh ✓ · kazali 812/254 + 1500/271 ✓ · brskalnik: 3202 vpisov, hiša→vpisi in priimek→vpisi (Pedvirz 24, Pezdirc 170, Brinc 218) + izvoz CSV ✓ · demografija 1374 ✓ · sezonskost feb 138 / nov 176 / avg 155 ✓"
       : errors.join("; "),
   );
 }
