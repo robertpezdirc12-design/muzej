@@ -8879,3 +8879,8 @@ Branje s22 (534595 B, 2123×1500, md5 **e66f3d8aa2ede04a793bc99f745641a1**) — 
 
 - **UI:** zapisi v brskalniku nosijo vidni oznaki `[~]` (negotovo branje) in »dvojni krst« (isti dan, ista starša) iz zastavic `u`/`tw`.
 - **QA:** **263/263 zeleno**; tsc 0, eslint 0 problemov.
+
+## P1084 — FILTER PO DESETLETJU — 2026-12-05
+
+- **UI:** oznake desetletij v grafu so klikljive; brskalnik dobi filter desetletja (žeton v glavi, upoštevan v »počisti vse«).
+- **QA:** kontrola `qa-p1051` razširjena (zapisi po desetletjih = `FULL_DECADES`) — **263/263 zeleno**; tsc 0, eslint 0 problemov.

@@ -4408,6 +4408,7 @@ function FullTranscripts1797() {
   const [noHouseOnly, setNoHouseOnly] = useState(false);
   const [sortDir, setSortDir] = useState<"asc" | "desc">("asc");
   const [twinOnly, setTwinOnly] = useState(false);
+  const [decadeFilter, setDecadeFilter] = useState<number | null>(null);
   useEffect(() => {
     // P1067: ob prihodu iz tabele hiš se pomakni na brskalnik vpisov
     if (houseFilter !== null) {
@@ -4426,11 +4427,12 @@ function FullTranscripts1797() {
         (!uncertainOnly || r.u) &&
         (!noHouseOnly || r.hs.length === 0) &&
         (!twinOnly || r.tw) &&
+        (decadeFilter === null || Math.floor(r.y / 10) * 10 === decadeFilter) &&
         (yearFilter === null || r.y === yearFilter) &&
         (houseFilter === null || r.hs.includes(houseFilter)) &&
         (needle === "" || `${r.title} ${r.detail} ${r.date} ${r.book} h. ${r.house}`.toLowerCase().includes(needle)),
     );
-  }, [series, rq, houseFilter, yearFilter, bookFilter, uncertainOnly, noHouseOnly, twinOnly]);
+  }, [series, rq, houseFilter, yearFilter, bookFilter, uncertainOnly, noHouseOnly, twinOnly, decadeFilter]);
   const [recLimit, setRecLimit] = useState(100);
   const orderedRecords = sortDir === "asc" ? records : [...records].reverse();
   const shownRecords = orderedRecords.slice(0, recLimit);
@@ -4492,7 +4494,18 @@ function FullTranscripts1797() {
       <div className="mt-2 space-y-1.5 text-xs">
         {FULL_DECADES.map((d) => (
           <div key={d.decade} className="grid grid-cols-[3.5rem_1fr] items-center gap-2">
-            <span className="tabular-nums text-muted-foreground">{d.decade}.</span>
+            <button
+              onClick={() => {
+                setDecadeFilter(d.decade);
+                setYearFilter(null);
+                setRecLimit(100);
+                document.getElementById("full-records-browser")?.scrollIntoView({ behavior: "smooth", block: "start" });
+              }}
+              className="rounded px-1 text-left tabular-nums text-muted-foreground hover:bg-accent hover:text-primary"
+              title={t("Prikaži vpise desetletja v brskalniku", "Show this decade's records in the browser")}
+            >
+              {d.decade}.
+            </button>
             <div className="space-y-0.5">
               {(
                 [
@@ -4989,6 +5002,15 @@ function FullTranscripts1797() {
             {t("leto", "year")} {yearFilter} ×
           </button>
         )}
+        {decadeFilter !== null && (
+          <button
+            onClick={() => { setDecadeFilter(null); setRecLimit(100); }}
+            className="rounded-full border border-primary bg-primary px-3 py-1 text-xs font-medium text-primary-foreground"
+            aria-label={t("Počisti filter desetletja", "Clear decade filter")}
+          >
+            {t("desetletje", "decade")} {decadeFilter}. ×
+          </button>
+        )}
         <div className="ml-auto flex flex-wrap items-center gap-2">
           {(
             [
@@ -5102,7 +5124,7 @@ function FullTranscripts1797() {
         >
           {t("Izvozi vse zadetke (CSV)", "Export all matches (CSV)")}
         </button>
-        {(series !== "all" || rq.trim() !== "" || houseFilter !== null || yearFilter !== null || bookFilter !== "all" || uncertainOnly || noHouseOnly || twinOnly) && (
+        {(series !== "all" || rq.trim() !== "" || houseFilter !== null || yearFilter !== null || decadeFilter !== null || bookFilter !== "all" || uncertainOnly || noHouseOnly || twinOnly) && (
           <>
             {" · "}
             <button
@@ -5111,6 +5133,7 @@ function FullTranscripts1797() {
                 setRq("");
                 setHouseFilter(null);
                 setYearFilter(null);
+                setDecadeFilter(null);
                 setBookFilter("all");
                 setUncertainOnly(false);
                 setNoHouseOnly(false);
