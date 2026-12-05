@@ -8868,3 +8868,9 @@ Branje s22 (534595 B, 2123×1500, md5 **e66f3d8aa2ede04a793bc99f745641a1**) — 
 
 - **UI:** letne omembe Cholera/Blattern in trojni zapis Stukler v zanimivostih odprejo ustrezne zapise v brskalniku.
 - **QA:** kontrola `qa-p1051` razširjena (kliki dajo objavljena števila: 16/5/3) — **263/263 zeleno**; tsc 0, eslint 0 problemov.
+
+## P1082 — FILTER DVOJNIH KRSTOV ISTI DAN — 2026-12-05
+
+- **Generator:** krstni zapisi dobijo zastavico `tw` (10 skupin = 20 zapisov); neodvisni verifikator p1065 razširjen na **20 kontrol**.
+- **UI:** potrditveno polje v brskalniku + klikljiva opomba v zanimivostih; vključeno v »počisti vse filtre«.
+- **QA:** kontrola `qa-p1051` razširjena — **263/263 zeleno**; tsc 0, eslint 0 problemov.
