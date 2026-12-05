@@ -9008,3 +9008,8 @@ Branje s22 (534595 B, 2123×1500, md5 **e66f3d8aa2ede04a793bc99f745641a1**) — 
 
 - **UI:** tabela hiš ima filter »samo v vseh treh serijah (71)«; zgornji žeton ga klikljivo vključi in vodi do tabele.
 - **QA:** nova kontrola `series=3` = 71; **263/263 zeleno**; tsc 0, eslint 0 problemov.
+
+## P1109 — IME CSV IZ AKTIVNIH FILTROV — 2026-12-05
+
+- **UI:** CSV-izvoz poimenuje datoteko po aktivnih filtrih (npr. `griblje-matrike-mrlici-1840s-spol-f.csv`); vsebina izvoza nespremenjena.
+- **QA:** **263/263 zeleno**; tsc 0, eslint 0 problemov.

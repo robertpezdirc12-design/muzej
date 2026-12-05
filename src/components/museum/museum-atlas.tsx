@@ -5465,10 +5465,25 @@ function FullTranscripts1797() {
                   .join(","),
               ),
             ];
+            const parts = ["griblje-matrike"];
+            if (series !== "all") parts.push(series === "b" ? "krsti" : series === "m" ? "poroke" : "mrlici");
+            if (yearFilter !== null) parts.push(String(yearFilter));
+            else if (decadeFilter !== null) parts.push(`${decadeFilter}s`);
+            if (monthFilter !== "all") parts.push(monthFilter === "unknown" ? "mesec-neznan" : `mesec-${monthFilter}`);
+            if (ageFilter !== "all") parts.push(`starost-${ageFilter.replace("+", "plus")}`);
+            if (sexFilter !== "all") parts.push(`spol-${sexFilter === "unknown" ? "neznan" : sexFilter}`);
+            if (houseFilter !== null) parts.push(`hisa-${houseFilter}`);
+            if (bookFilter !== "all") parts.push(`knjiga-${bookFilter}`);
+            if (uncertainOnly) parts.push("negotova");
+            if (noHouseOnly) parts.push("brez-hise");
+            if (twinOnly) parts.push("dvojni-krsti");
+            if (bothVillageOnly) parts.push("oba-iz-gribelj");
+            if (rq.trim() !== "")
+              parts.push(rq.trim().toLowerCase().replace(/[^a-z0-9čšžćđ]+/gi, "-").replace(/^-+|-+$/g, "").slice(0, 30) || "iskanje");
             const url = URL.createObjectURL(new Blob(["\uFEFF" + rows.join("\n")], { type: "text/csv;charset=utf-8" }));
             const a = document.createElement("a");
             a.href = url;
-            a.download = "griblje-matrike-1797-1885-izbor.csv";
+            a.download = `${parts.join("-")}.csv`;
             a.click();
             URL.revokeObjectURL(url);
           }}
