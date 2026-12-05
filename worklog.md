@@ -8813,3 +8813,8 @@ Branje s22 (534595 B, 2123×1500, md5 **e66f3d8aa2ede04a793bc99f745641a1**) — 
 
 - **UI:** kartice pregleda negotovih branj (krsti/poroke/mrliči) imajo gumb »prikaži v brskalniku« — nastavi serijo + filter `[~]` iz P1069, počisti ostale filtre in se pomakne na brskalnik.
 - **QA:** **263/263 zeleno**; tsc 0, eslint 0 napak.
+
+## P1071 — FILTER »SAMO BREZ HIŠNE ŠTEVILKE« — 2026-12-05
+
+- **UI:** potrditveno polje v brskalniku vpisov: 45 zapisov brez hišne številke (krsti 11, mrliči 26, poroke 8); kombinira se z vsemi filtri in CSV-izvozom.
+- **QA:** kontrola `qa-p1051` razširjena (brez hiše po serijah = agregati vira) — **263/263 zeleno**; tsc 0, eslint 0 napak.
