@@ -4412,6 +4412,7 @@ function FullTranscripts1797() {
   const [monthFilter, setMonthFilter] = useState<string>("all");
   const [ageFilter, setAgeFilter] = useState<string>("all");
   const [sexFilter, setSexFilter] = useState<string>("all");
+  const [bothVillageOnly, setBothVillageOnly] = useState(false);
   useEffect(() => {
     // P1067: ob prihodu iz tabele hiš se pomakni na brskalnik vpisov
     if (houseFilter !== null) {
@@ -4434,11 +4435,12 @@ function FullTranscripts1797() {
         (monthFilter === "all" || (monthFilter === "unknown" ? r.mo === null : r.mo === Number(monthFilter))) &&
         (ageFilter === "all" || r.ag === ageFilter) &&
         (sexFilter === "all" || (sexFilter === "unknown" ? r.s === "d" && r.sx === null : r.sx === sexFilter)) &&
+        (!bothVillageOnly || r.bo) &&
         (yearFilter === null || r.y === yearFilter) &&
         (houseFilter === null || r.hs.includes(houseFilter)) &&
         (needle === "" || `${r.title} ${r.detail} ${r.date} ${r.book} h. ${r.house}`.toLowerCase().includes(needle)),
     );
-  }, [series, rq, houseFilter, yearFilter, bookFilter, uncertainOnly, noHouseOnly, twinOnly, decadeFilter, monthFilter, ageFilter, sexFilter]);
+  }, [series, rq, houseFilter, yearFilter, bookFilter, uncertainOnly, noHouseOnly, twinOnly, decadeFilter, monthFilter, ageFilter, sexFilter, bothVillageOnly]);
   const [recLimit, setRecLimit] = useState(100);
   const orderedRecords = sortDir === "asc" ? records : [...records].reverse();
   const shownRecords = orderedRecords.slice(0, recLimit);
@@ -4624,16 +4626,38 @@ function FullTranscripts1797() {
       </p>
       <div className="mt-2 grid grid-cols-2 gap-3 sm:grid-cols-4">
         {[
-          [t("Oboje iz Gribelj", "Both from Griblje"), FULL_MARRIAGE_STATS.bothVillage],
-          [t("Ženin z gribljevsko hišo", "Groom with Griblje house"), FULL_MARRIAGE_STATS.groomWithHouse],
-          [t("Nevesta z gribljevsko hišo", "Bride with Griblje house"), FULL_MARRIAGE_STATS.brideWithHouse],
-          [t("Brez gribljevske hiše obeh", "Neither with Griblje house"), FULL_MARRIAGE_STATS.neitherWithHouse],
-        ].map(([label, n]) => (
-          <div key={label} className="rounded-lg border bg-background/60 p-3 text-center">
-            <div className="text-2xl font-semibold tabular-nums">{n}</div>
-            <div className="text-xs text-muted-foreground">{label}</div>
-          </div>
-        ))}
+          [t("Oboje iz Gribelj", "Both from Griblje"), FULL_MARRIAGE_STATS.bothVillage, "both"],
+          [t("Ženin z gribljevsko hišo", "Groom with Griblje house"), FULL_MARRIAGE_STATS.groomWithHouse, null],
+          [t("Nevesta z gribljevsko hišo", "Bride with Griblje house"), FULL_MARRIAGE_STATS.brideWithHouse, null],
+          [t("Brez gribljevske hiše obeh", "Neither with Griblje house"), FULL_MARRIAGE_STATS.neitherWithHouse, "neither"],
+        ].map(([label, n, act]) => {
+          const inner = (
+            <>
+              <div className="text-2xl font-semibold tabular-nums">{n}</div>
+              <div className="text-xs text-muted-foreground">{label}</div>
+            </>
+          );
+          return act ? (
+            <button
+              key={label}
+              onClick={() => {
+                setSeries("m");
+                setBothVillageOnly(act === "both");
+                setNoHouseOnly(act === "neither");
+                setRecLimit(100);
+                document.getElementById("full-records-browser")?.scrollIntoView({ behavior: "smooth", block: "start" });
+              }}
+              className="rounded-lg border bg-background/60 p-3 text-center hover:bg-accent"
+              title={t("Prikaži te poroke v brskalniku", "Show these marriages in the browser")}
+            >
+              {inner}
+            </button>
+          ) : (
+            <div key={label} className="rounded-lg border bg-background/60 p-3 text-center">
+              {inner}
+            </div>
+          );
+        })}
       </div>
       <div className="mt-2 flex flex-wrap gap-2 text-xs text-muted-foreground">
         {FULL_MARRIAGE_STATS.decades.map((d) => (
@@ -5142,6 +5166,14 @@ function FullTranscripts1797() {
             />
             {t("samo dvojni krsti isti dan (20)", "same-day double baptisms only (20)")}
           </label>
+          <label className="flex cursor-pointer items-center gap-1.5 rounded-md border bg-background px-3 py-1.5 text-sm">
+            <input
+              type="checkbox"
+              checked={bothVillageOnly}
+              onChange={(e) => { setBothVillageOnly(e.target.checked); setRecLimit(100); }}
+            />
+            {t("samo oba zakonca z gribljevsko hišo (96)", "both spouses with a Griblje house only (96)")}
+          </label>
           <select
             value={monthFilter}
             onChange={(e) => { setMonthFilter(e.target.value); setRecLimit(100); }}
@@ -5230,7 +5262,7 @@ function FullTranscripts1797() {
         >
           {t("Izvozi vse zadetke (CSV)", "Export all matches (CSV)")}
         </button>
-        {(series !== "all" || rq.trim() !== "" || houseFilter !== null || yearFilter !== null || decadeFilter !== null || monthFilter !== "all" || ageFilter !== "all" || sexFilter !== "all" || bookFilter !== "all" || uncertainOnly || noHouseOnly || twinOnly) && (
+        {(series !== "all" || rq.trim() !== "" || houseFilter !== null || yearFilter !== null || decadeFilter !== null || monthFilter !== "all" || ageFilter !== "all" || sexFilter !== "all" || bookFilter !== "all" || uncertainOnly || noHouseOnly || twinOnly || bothVillageOnly) && (
           <>
             {" · "}
             <button
@@ -5247,6 +5279,7 @@ function FullTranscripts1797() {
                 setUncertainOnly(false);
                 setNoHouseOnly(false);
                 setTwinOnly(false);
+                setBothVillageOnly(false);
                 setRecLimit(100);
               }}
               className="font-medium text-primary hover:underline"

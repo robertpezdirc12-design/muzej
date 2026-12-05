@@ -3740,3 +3740,9 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 
 - V demografski tabeli »Spol po desetletjih« so oznake desetletij in vse številke spolov gumbi: klik odpre mrliče izbranega desetletja (in izbranega spola) v brskalniku prek filtrov desetletja in spola (P1084/P1088).
 - QA qa-p1051 razširjen: spol mrličev po desetletjih, izpeljan iz zapisov (`sx` + desetletje), se mora ujemati s `FULL_DEATH_DEMO.decades` za vsa desetletja — 263/263 zeleno; tsc 0, eslint 0 problemov.
+
+### §645 (P1091): Filter »oba zakonca z gribljevsko hišo«
+
+- Generator porokam doda zastavico `bo`: oba zakonca imata vpisano gribljevsko hišno številko — 96 od 242, enako kot `FULL_MARRIAGE_STATS.bothWithHouse` in oznaka registra »znotraj Gribelj«.
+- UI: potrditveno polje v brskalniku ter klikljivi kartici »Oboje iz Gribelj« (96) in »Brez gribljevske hiše obeh« (8) v pregledu izvora zakoncev; sredinski kartici (samo ženin/nevesta) ostaneta števca, ker ju iz zapisov brskalnika ni mogoče ločiti brez ugibanja.
+- QA qa-p1051 in verifikator p1065 (zdaj 26 kontrol) preverjata število `bo` — 263/263 in 26/26 zeleno; tsc 0, eslint 0 problemov; generator determinističen.

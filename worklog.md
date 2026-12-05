@@ -8917,3 +8917,9 @@ Branje s22 (534595 B, 2123×1500, md5 **e66f3d8aa2ede04a793bc99f745641a1**) — 
 
 - **UI:** celice demografske tabele (desetletje × spol) odprejo ustrezne mrliče v brskalniku.
 - **QA:** kontrola `qa-p1051` razširjena (spol×desetletje iz zapisov = demografija) — **263/263 zeleno**; tsc 0, eslint 0 problemov.
+
+## P1091 — FILTER »OBA ZAKONCA Z GRIBLJEVSKO HIŠO« — 2026-12-05
+
+- **Generator:** poroke dobijo zastavico `bo` (96/242); verifikator p1065 razširjen na **26 kontrol**.
+- **UI:** potrditveno polje v brskalniku + klikljivi kartici izvora zakoncev (oboje 96 / brez obeh 8).
+- **QA:** kontrola `qa-p1051` razširjena (`bo` = `bothWithHouse`) — **263/263 zeleno**; tsc 0, eslint 0 problemov.
