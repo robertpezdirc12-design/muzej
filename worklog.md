@@ -8674,3 +8674,11 @@ Branje s22 (534595 B, 2123×1500, md5 **e66f3d8aa2ede04a793bc99f745641a1**) — 
 - **P266+:** ① **s22 = Pag. 41/42** (md5 `e66f3d8a`) + **s23 = Pag. 43/44** (md5 `8c64fd37`) = zadnji dve notranjosti serije (19/19!) ② **OBVEZNO ponovno branje s21–s23** pred uporabo konsolidata `p263-facts-s19s23.json` ③ paleografska potrditev (issue #12): podpis duhovnika [~Kempf/Krampf?] + [~Tolhofzhig]/[~Schimig]/[~Pödiz] ④ starost neveste št. 6 (Prilojze 27).
 - deploy: GitHub-origin (žeton) + GitLab-mirror-workflow + Vercel-avtomatsko.
 
+
+## P1050 — MATRIKE PODZEMELJ/GRIBLJE 1797–1885: KRSTI + MRliči ZAKLJUČENI IN ZDRUŽENI (PR #76 → main, merge 1c56d3e) — 2026-12-05
+
+- **KRSTI (p268): 1586 gribljskih vpisov** iz 4 knjig (01729=516, 01730=352, 01731=425, 04104=293) + register CSV (p269), kazalo priimkov, časovnica 81 hiš (p270).
+- **MRliči (p271): 1374 gribljskih vpisov** iz 3 knjig (01734=342, 01735=602, 04106=430) + register CSV (p272), časovnica 79 hiš in kazalo priimkov (p273: 812 vpisov / 254 zapisov), pregled negotovih branj (p274), združena tabela hiš čez vse tri serije (p275: 82 hiš, 71 v vseh treh) in muzejski povzetek krstov/mrličev (p272).
+- **ZAKLJUČNI QA:** kronologija 1815–1821 v 01734 (dve zaporedji v vezani knjigi, 0 podvojenih vpisov); Eva avg. 1852 razrešena (ena vrstica, kraj Krasinec — ni šteta; dodana dva izpuščena gribljska vpisa, skupno nespremenjeno); Georg 4. 7. 1873 = podvojitev v viru z »Vide pag sequent.«; oblika »Pedvirz« 1842–1855 = **24 vrstic** (popravek iz 21), ostane dobesedna [~]; **celoten ponovni pregled 1845–1856** (01735 b086–b143, 348 vpisov, 13 paketov §587–§599 v p267): datumi/hiše/spoli/starosti potrjeni, datumskih [~] v obsegu 0, neenoznačni priimki/vzroki ostanejo [~].
+- **KONTROLA:** 0 točnih dvojnikov in 0 vrstic brez letnice v obeh registrih; vse generatorske skripte (p270/p272/p273/p274/p275) regenerirajo brez razlik; PR #76 MERGEABLE, checka build+sync SUCCESS, združen 2026-12-05 (merge commit 1c56d3e).
+- Delovni dnevnik: research/issue17/p267-pilot-notes.md §437–§603; vodič: p267-griblje-README.md.

@@ -3507,3 +3507,8 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 ### §603 (P1049): Združena tabela hiš čez vse tri serije
 
 - Nova datoteka `p275-griblje-hise-vse-serije.md` (generator `p275_build_skupno_hise.py`): 82 hišnih številk v vsaj eni seriji, 71 v vseh treh; največ omemb skupaj: h. 24 (103), h. 28 (85), h. 20 (76), h. 1 (75), h. 6 (74). Izrecno brez rodoslovnih sklepov — šteje le omembe v registrih.
+
+### §604 (P1050): Vpis v worklog.md in potrditev po združitvi
+
+- PR #76 združen v `main` (merge `1c56d3e`, 2026-12-05); vse ključne datoteke (p268, p271–p275) preverjeno prisotne na `main`; lint izbranih parish datotek 0 napak.
+- Zaključek matrične serije vpisan tudi v repozitorijski `worklog.md` (P1050) po konvenciji prejšnjih faz.
