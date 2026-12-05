@@ -3766,3 +3766,8 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 
 - Oddelek »Spletni muzej« v `p267-griblje-README.md` (integracija P1051–P1094) in oddelek o spletni objavi v povzetku `p272` zdaj opisujeta celoten nabor filtrov brskalnika (serija, leto, desetletje, mesec, starost, spol, hiša, knjiga, `[~]`, brez hiše, dvojni krsti, oba iz Gribelj, besedilo), žetone aktivnih filtrov, oznaki ob zapisih, sortiranje ter vse CSV-stolpce; naveden je tudi verifikator p1065 s 26 kontrolami.
 - QA 263/263 zeleno; verifikator 26/26; tsc 0 napak.
+
+### §650 (P1096): Gumb »Prikaži vse« v brskalniku
+
+- Ob gumbu »Prikaži več« (po 200) je zdaj tudi »Prikaži vse (N)«, ki v enem kliku prikaže celoten trenutni izbor (npr. vseh 3202 ali vse filtrirane zadetke) brez večkratnega klikanja.
+- QA 263/263 zeleno; tsc 0, eslint 0 problemov.

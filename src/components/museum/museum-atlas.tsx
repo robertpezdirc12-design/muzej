@@ -5428,12 +5428,18 @@ function FullTranscripts1797() {
         </ul>
       </div>
       {records.length > recLimit && (
-        <div className="mt-2 text-center">
+        <div className="mt-2 flex flex-wrap justify-center gap-2 text-center">
           <button
             onClick={() => setRecLimit((n) => n + 200)}
             className="rounded-full border border-primary/40 px-4 py-1.5 text-sm font-medium text-primary hover:bg-accent"
           >
             {t(`Prikaži več (${records.length - recLimit} še)`, `Show more (${records.length - recLimit} remaining)`)}
+          </button>
+          <button
+            onClick={() => setRecLimit(records.length)}
+            className="rounded-full border border-primary/40 px-4 py-1.5 text-sm font-medium text-primary hover:bg-accent"
+          >
+            {t(`Prikaži vse (${records.length})`, `Show all (${records.length})`)}
           </button>
         </div>
       )}
