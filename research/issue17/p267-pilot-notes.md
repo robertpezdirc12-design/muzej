@@ -3771,3 +3771,9 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 
 - Ob gumbu »Prikaži več« (po 200) je zdaj tudi »Prikaži vse (N)«, ki v enem kliku prikaže celoten trenutni izbor (npr. vseh 3202 ali vse filtrirane zadetke) brez večkratnega klikanja.
 - QA 263/263 zeleno; tsc 0, eslint 0 problemov.
+
+### §651 (P1097): Verifikator p1065 pokriva tudi agregate (31 kontrol)
+
+- Neodvisna skripta zdaj iz registrov CSV ponovno izračuna in primerja tudi celotne agregate: `FULL_DECADES` (po serijah in desetletjih), `FULL_MONTHLY` (sezonskost), `FULL_DEATH_DEMO` (starostne skupine in spol po desetletjih) ter `FULL_HOUSES` ( vsebina vseh 82 vrstic: števila po serijah, skupaj, št. serij, prvo/zadnje leto). Skupaj 31/31 zeleno, izhodna koda 0.
+- S tem so neodvisno potrjeni vsi objavljeni agregati spletnega muzeja, ne le zapisi brskalnika.
+- QA 263/263 zeleno; tsc 0 napak.

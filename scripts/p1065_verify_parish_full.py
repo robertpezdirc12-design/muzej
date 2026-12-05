@@ -130,6 +130,73 @@ if books:
             exp[sig] = n
     check('knjige', {b['signature']: b['entries'] for b in books}, exp)
 
+decades_ts = load_ts(TS1, r'export const FULL_DECADES: FullDecade[]')
+if decades_ts:
+    exp = collections.defaultdict(lambda: {'baptism': 0, 'marriage': 0, 'death': 0})
+    for r in kr:
+        y = year_of(r['datum'])
+        if y: exp[y // 10 * 10]['baptism'] += 1
+    for r in mr:
+        y = year_of(r['datum'])
+        if y: exp[y // 10 * 10]['death'] += 1
+    for r in po:
+        if r['leto'].isdigit(): exp[int(r['leto']) // 10 * 10]['marriage'] += 1
+    got = {d['decade']: {'baptism': d['baptism'], 'marriage': d['marriage'], 'death': d['death']} for d in decades_ts}
+    check('desetletja (FULL_DECADES)', got, dict(exp))
+
+monthly_ts = load_ts(TS1, r'export const FULL_MONTHLY')
+if monthly_ts:
+    def _monthly(rows):
+        c = collections.Counter(month_of(r['datum']) for r in rows)
+        return {'months': [c.get(m, 0) for m in range(1, 13)], 'unknown': c.get(None, 0)}
+    exp = {'baptism': _monthly(kr), 'marriage': _monthly(po), 'death': _monthly(mr)}
+    check('sezonskost (FULL_MONTHLY)', monthly_ts, exp)
+
+demo_ts = load_ts(TS1, r'export const FULL_DEATH_DEMO')
+if demo_ts:
+    ag = collections.Counter(age_group(r['starost']) for r in mr)
+    exp_age = [{'group': g, 'count': ag.get(g, 0)} for g in ('<1', '1-4', '5-14', '15-29', '30-49', '50-69', '70-89', '90+', 'neznano')]
+    check('demografija starost (FULL_DEATH_DEMO)', demo_ts['ageGroups'], exp_age)
+    dec = collections.defaultdict(lambda: {'male': 0, 'female': 0, 'unknown': 0})
+    for r in mr:
+        y = year_of(r['datum'])
+        if not y: continue
+        d = dec[y // 10 * 10]
+        if r['spol'] == 'm': d['male'] += 1
+        elif r['spol'] == 'ž': d['female'] += 1
+        else: d['unknown'] += 1
+    exp_dec = [{'decade': d, **dec[d]} for d in sorted(dec)]
+    check('demografija spol (FULL_DEATH_DEMO)', demo_ts['decades'], exp_dec)
+
+houses_ts = load_ts(TS1, r'export const FULL_HOUSES: FullHouse[]')
+if houses_ts:
+    hh = collections.defaultdict(lambda: {'baptism': 0, 'marriage': 0, 'death': 0, 'years': []})
+    for r in kr:
+        if r['hisa'].isdigit():
+            hh[r['hisa']]['baptism'] += 1
+            y = year_of(r['datum'])
+            if y: hh[r['hisa']]['years'].append(y)
+    for r in mr:
+        if r['hisa'].isdigit():
+            hh[r['hisa']]['death'] += 1
+            y = year_of(r['datum'])
+            if y: hh[r['hisa']]['years'].append(y)
+    for r in po:
+        for k in ('zenin_hisa_griblje', 'nevesta_hisa_griblje'):
+            v = (r[k] or '')
+            if v.isdigit():
+                hh[v]['marriage'] += 1
+                if r['leto'].isdigit(): hh[v]['years'].append(int(r['leto']))
+    exp = []
+    for no in sorted(hh, key=lambda x: int(x)):
+        h = hh[no]
+        exp.append({'houseNo': no, 'baptisms': h['baptism'], 'marriages': h['marriage'],
+                    'deaths': h['death'], 'total': h['baptism'] + h['marriage'] + h['death'],
+                    'series': sum(1 for k in ('baptism', 'marriage', 'death') if h[k]),
+                    'firstYear': min(h['years']) if h['years'] else None,
+                    'lastYear': max(h['years']) if h['years'] else None})
+    check('hiše (FULL_HOUSES)', houses_ts, exp)
+
 records = load_ts(TS2, r'export const FULL_RECORDS: FullRecord[]')
 if records:
     check('zapisi skupaj', len(records), len(kr) + len(po) + len(mr))
