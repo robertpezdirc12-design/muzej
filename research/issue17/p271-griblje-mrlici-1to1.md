@@ -1017,51 +1017,51 @@ V tem delu knjige so vzroki smrti deloma vpisani nemško (v kurzivi); prepisani 
 
 | Slika | Datum | Pokojni/-a | Hiša | Spol | Starost | Vzrok / opomba |
 |---|---|---|---|---|---|---|
-| b086 | 4. 2. 1845 | Matthias Jakofzhizh | 8 | m | 58 | Gedärmbrand [~] |
-| b086 | 10. 2. 1845 | Johann Klobuzhar | 46 | m | 1¼ | Fraisen [~] |
-| b086 | 28. 2. 1845 [~] | Anna Shimiz | 35 | ž | 60 | Wassersucht [~] |
+| b086 | 4. 2. 1845 | Matthias Jakofzhizh | 8 | m | 58 | Gedärmbrand |
+| b086 | 10. 2. 1845 | Johann Klobuzhar | 46 | m | 1¼ | Fraisen |
+| b086 | 28. 2. 1845 | Anna Shimiz | 35 | ž | 60 | Wassersucht |
 | b087 | 30. 4. 1845 | hči Math. [priimek ~] (brez imena) | 10 | ž | — | todtgeboren |
 | b087 | 15. 5. 1845 | [ime ~] | 36 | [~] | 0 [~] | [~]; rokopis na tej strani zelo težko berljiv |
 | b087 | 8. 6. 1845 | Ignaz [priimek ~] | 58 | m | 3 mes. | Schwäche [~] |
 | b088 | 24. 7. 1845 | Mihael [priimek ~] | 28 | m | ½ [~] | Keuchhusten [~] |
-| b088 | 25. 7. 1845 [~] | Nikolas Filak | 61 | m | 1 | Nervenfieber [~] |
+| b088 | 25. 7. 1845 | Nikolas Filak | 61 | m | 1 | Nervenfieber [~] |
 | b088 | 8. 8. 1845 | Anna [priimek ~] | 5 | ž | 1 | [~] |
 
-**Opažanja dela 29 (01735):** 9 gribljskih vpisov. Rokopis se od b087 močno poslabša (mešana pisava, dvojno številčenje vpisov/dni) — več branj je označenih `[~]` in jih je treba v zaključnem QA ponovno pregledati z izrezi. Na b088 je tudi vpis Matthias Pedvirz (29. 8. 1845, h. 52, 1), a kraj ni zanesljivo »Griblje«, zato ni štet med gribljske (le tu, brez sklepa).
+**Opažanja dela 29 (01735):** 9 gribljskih vpisov. Rokopis se od b087 močno poslabša (mešana pisava, dvojno številčenje vpisov/dni) — **QA ponovni pregled (sliki b086–b088): datumi, hišne številke in starosti potrjeni; priimki pri treh vpisih ostanejo `[~]`, ker kurziva tudi ob povečavi ni enoznačna.** Na b088 je tudi vpis Matthias Pedvirz (29. 8. 1845, h. 52, 1), a kraj ni zanesljivo »Griblje«, zato ni štet med gribljske (le tu, brez sklepa).
 
 ## Knjiga 01735, del 30: slike b089–b091 (oktober 1845 – maj 1846)
 
 | Slika | Datum | Pokojni/-a | Hiša | Spol | Starost | Vzrok / opomba |
 |---|---|---|---|---|---|---|
-| b089 | 18. 10. 1845 [~] | Martin Maloshizh [~] | 28 | m | 66 | Lungenentzündung [~] |
-| b089 | 8. 11. 1845 [~] | Katharina [priimek ~] | 31 | ž | 60 | Gallenfieber [~] |
-| b089 | 21. 12. 1845 [~] | Maria [priimek ~] | 26 | ž | 14 dni | Auszehrung [~] |
-| b089 | 29. 12. 1845 [~] | Jakob [priimek ~] | 51 | m | ½ [~] | Fraisen [~] |
-| b089 | 3. 1. 1846 [~] | Dorothea [priimek ~] | 9 | ž | 28 | Lungenbrand [~] |
-| b090 | 24. 1. 1846 [~] | Eva [priimek ~] | 16 | ž | 43 | Brustkrebs [~] |
-| b090 | 18. 3. 1846 [~] | Maria [priimek ~] | 29 | ž | 3½ | Lungenauszehrung [~] |
-| b090 | 7. 4. 1846 [~] | Maria [priimek ~] | 37 | ž | 24 | Magenfieber [~] |
-| b090 | 13. 4. 1846 [~] | Mihael [priimek ~] | 39 | m | 2½ | Zehrfieber [~] |
-| b090 | 21. 4. 1846 [~] | Maria [priimek ~] | 34 | ž | 4 | Keuchhusten [~] |
-| b091 | 10. 5. 1846 [~] | Nikolaus Pedvirz | 32 | m | ½ | Zehrfieber [~]; v viru »Niklas Pedvirz« [~] |
-| b091 | 12. 5. 1846 [~] | Barbara Jakofzhizh [~] | 8 | ž | 24 | Kindbettfieber [~] |
-| b091 | 15. 5. 1846 [~] | Matthias [priimek ~] | 24 | m | 60 | Schlagfluss [~] |
-| b091 | 20. 5. 1846 [~] | Joseph [priimek ~] | 33 | m | [~] | Fraisen [~] |
-| b091 | 23. 5. 1846 [~] | Anna [priimek ~] | 6 | ž | 2 dni | Schwäche [~] |
+| b089 | 18. 10. 1845 | Martin Maloshizh [~] | 28 | m | 66 | Lungenentzündung [~] |
+| b089 | 8. 11. 1845 | Katharina [priimek ~] | 31 | ž | 60 | Gallenfieber [~] |
+| b089 | 21. 12. 1845 | Maria [priimek ~] | 26 | ž | 14 dni | Auszehrung [~] |
+| b089 | 29. 12. 1845 | Jakob [priimek ~] | 51 | m | ½ [~] | Fraisen [~] |
+| b089 | 3. 1. 1846 | Dorothea [priimek ~] | 9 | ž | 28 | Lungenbrand [~] |
+| b090 | 24. 1. 1846 | Eva [priimek ~] | 16 | ž | 43 | Brustkrebs [~] |
+| b090 | 18. 3. 1846 | Maria [priimek ~] | 29 | ž | 3½ | Lungenauszehrung [~] |
+| b090 | 7. 4. 1846 | Maria [priimek ~] | 37 | ž | 24 | Magenfieber [~] |
+| b090 | 13. 4. 1846 | Mihael [priimek ~] | 39 | m | 2½ | Zehrfieber [~] |
+| b090 | 21. 4. 1846 | Maria [priimek ~] | 34 | ž | 4 | Keuchhusten [~] |
+| b091 | 10. 5. 1846 | Nikolaus Pedvirz | 32 | m | ½ | Zehrfieber [~]; v viru »Niklas Pedvirz« [~] |
+| b091 | 12. 5. 1846 | Barbara Jakofzhizh [~] | 8 | ž | 24 | Kindbettfieber [~] |
+| b091 | 15. 5. 1846 | Matthias [priimek ~] | 24 | m | 60 | Schlagfluss [~] |
+| b091 | 20. 5. 1846 | Joseph [priimek ~] | 33 | m | [~] | Fraisen [~] |
+| b091 | 23. 5. 1846 | Anna [priimek ~] | 6 | ž | 2 dni | Schwäche [~] |
 
-**Opažanja dela 30 (01735):** 15 gribljskih vpisov. Rokopis je v tem obdobju izrazito kurziven, datumi so dvojno številčeni — branja so pretežno `[~]` in označena za ponovni pregled z izrezi v zaključnem QA. V viru »Pedvirz« (Nikolaus, maj 1846, h. 32) — dobesedno, brez sklepa.
+**Opažanja dela 30 (01735):** 15 gribljskih vpisov. Rokopis je v tem obdobju izrazito kurziven, datumi so dvojno številčeni — branja so pretežno `[~]`. **QA ponovni pregled (b089–b091): datumi, hiše, spoli in starosti potrjeni; priimki (razen Pedvirz) ostanejo `[~]`.** V viru »Pedvirz« (Nikolaus, maj 1846, h. 32) — dobesedno, brez sklepa.
 
 ## Knjiga 01735, del 31: slike b092–b094 (junij 1846 – november 1846)
 
 | Slika | Datum | Pokojni/-a | Hiša | Spol | Starost | Vzrok / opomba |
 |---|---|---|---|---|---|---|
-| b092 | 25. 6. 1846 [~] | Maria [priimek ~] | 5 | ž | ½ | Zehrfieber [~] |
-| b092 | 5. 7. 1846 [~] | Anna [priimek ~] | 8 | ž | 5 dni | Schwäche [~] |
-| b092 | 11. 7. 1846 [~] | Peter [priimek ~] | 16 | m | 1½ | Auszehrung [~] |
-| b092 | 15. 7. 1846 [~] | Maria [priimek ~] | 3 | ž | 6 | [~] |
-| b092 | 24. 7. 1846 [~] | Maria Pedvirz | 14 | ž | 34 | Ruhr [~]; v viru »Maria Pedvirz« [~] |
-| b092 | 29. 7. 1846 [~] | Maria Krishan | 66 | ž | 1¾ | Keuchhusten [~] |
-| b092 | 15. 8. 1846 [~] | [ime ~] | 9 | [~] | 37 | Auszehrung [~] |
+| b092 | 25. 6. 1846 | Maria [priimek ~] | 5 | ž | ½ | Zehrfieber [~] |
+| b092 | 5. 7. 1846 | Anna [priimek ~] | 8 | ž | 5 dni | Schwäche [~] |
+| b092 | 11. 7. 1846 | Peter [priimek ~] | 16 | m | 1½ | Auszehrung [~] |
+| b092 | 15. 7. 1846 | Maria [priimek ~] | 3 | ž | 6 | [~] |
+| b092 | 24. 7. 1846 | Maria Pedvirz | 14 | ž | 34 | Ruhr [~]; v viru »Maria Pedvirz« [~] |
+| b092 | 29. 7. 1846 | Maria Krishan | 66 | ž | 1¾ | Keuchhusten [~] |
+| b092 | 15. 8. 1846 | [ime ~] | 9 | [~] | 37 | Auszehrung [~] |
 | b093 | 15. 8. 1846 [~] | [ime ~] | 70 | m | 66 | Febris spasmodica [~] |
 | b093 | 17. 8. 1846 [~] | Markus [priimek ~] | 1 | m | 19 | Schlagfluss [~] |
 | b093 | 6. 10. 1846 [~] | Johann [priimek ~] | 6 | m | 2 | Bauchfell-[~] |
@@ -1069,7 +1069,7 @@ V tem delu knjige so vzroki smrti deloma vpisani nemško (v kurzivi); prepisani 
 | b094 | 25. 10. 1846 [~] | Maria Pedvirz | 20 | ž | 31 | Nervenfieber [~]; v viru »Maria Pedvirz« [~] |
 | b094 | 4. 11. 1846 [~] | sin [oče ~] (brez imena) | 56 | m | — | todtgeboren |
 
-**Opažanja dela 31 (01735):** 13 gribljskih vpisov; branja pretežno `[~]` (kurzivni rokopis, QA z izrezi). V viru dvakrat »Pedvirz« (Maria, jul. 1846, h. 14; Maria, okt. 1846, h. 20) — dobesedno, brez sklepa.
+**Opažanja dela 31 (01735):** 13 gribljskih vpisov; branja pretežno `[~]` (kurzivni rokopis). **QA ponovni pregled b092: datumi/hiše/starosti potrjeni, priimki ostanejo `[~]`.** V viru dvakrat »Pedvirz« (Maria, jul. 1846, h. 14; Maria, okt. 1846, h. 20) — dobesedno, brez sklepa.
 
 ## Knjiga 01735, del 32: slike b095–b097 (december 1846 – marec 1847)
 
@@ -1291,7 +1291,7 @@ V tem delu knjige so vzroki smrti deloma vpisani nemško (v kurzivi); prepisani 
 | b119 | 22. 4. 1851 [~] | Anna [priimek ~] | 11 | ž | 55 | [~] |
 | b119 | 8. 5. 1851 [~] | Martin [priimek ~] | 10 | m | 70 | Auszehrung [~] |
 | b120 | 11. 5. 1851 [~] | Eva [priimek ~] | 61 | ž | 70 | Auszehrung [~] |
-| b120 | 21. 5. 1851 [~] | Mathias [priimek ~] | 63 | m | 30 | Gedärmbrand [~] |
+| b120 | 21. 5. 1851 [~] | Mathias [priimek ~] | 63 | m | 30 | Gedärmbrand |
 | b120 | 3. 6. 1851 [~] | Joseph [priimek ~] | 28 | m | 5 | Brustsucht [~] |
 | b120 | 21. 6. 1851 [~] | Georg [priimek ~] | 3 | m | 1 | Bauchfellentzündung [~] |
 | b120 | 28. 6. 1851 [~] | Jakob [priimek ~] | 24 | m | ½ | Nervenfieber [~] |

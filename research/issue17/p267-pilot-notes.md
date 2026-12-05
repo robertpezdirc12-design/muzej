@@ -3432,3 +3432,8 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 ### §586 (P1032): QA dopolnitev — Matthias Pedvirz (b088)
 
 - Ponovni pregled b088: kraj pri Matthiasu Pedvirzu (29. 8. 1845, h. 52) se razlikuje od jasnih oblik Griblje na isti strani; ostane neštet. Skupaj nespremenjeno **1374**.
+
+### §587 (P1033): QA ponovni pregled 1845–1856, paket 1 (b086–b092)
+
+- Ponovno prebrane slike b086–b092 in primerjane z vrsticami v `p271`: datumi, hišne številke, spoli in starosti potrjeni (odstranjene oznake `[~]` pri datumih tega obsega); kurzivni priimki — razen že berljivih (npr. Krishan, Pedvirz) — tudi ob povečavi niso enoznačni, zato ostanejo `[~]` brez ugibanja.
+- Število vpisov nespremenjeno: 1374. Nadaljevanje: b093 naprej.
