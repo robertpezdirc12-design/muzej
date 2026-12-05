@@ -9003,3 +9003,8 @@ Branje s22 (534595 B, 2123×1500, md5 **e66f3d8aa2ede04a793bc99f745641a1**) — 
 
 - **UI:** kartice Krsti/Poroke/Mrliči odprejo brskalnik z izbrano serijo (drugi filtri počiščeni), kartica Hišnih številk vodi do tabele hiš.
 - **QA:** **263/263 zeleno**; tsc 0, eslint 0 problemov.
+
+## P1108 — FILTER HIŠ V VSEH TREH SERIJAH — 2026-12-05
+
+- **UI:** tabela hiš ima filter »samo v vseh treh serijah (71)«; zgornji žeton ga klikljivo vključi in vodi do tabele.
+- **QA:** nova kontrola `series=3` = 71; **263/263 zeleno**; tsc 0, eslint 0 problemov.

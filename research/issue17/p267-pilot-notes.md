@@ -3828,3 +3828,8 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 
 - Števne kartice na vrhu odseka (Krsti 1586, Poroke 242, Mrliči 1374) zdaj odprejo brskalnik z izbrano serijo in počiščenimi drugimi filtri; kartica »Hišnih številk 82« se pomakne do tabele hiš (`#full-houses-table`). Vstop v brskalnik je tako mogoč neposredno iz povzetka, ne le iz agregatov pod njim.
 - QA 263/263 zeleno; tsc 0, eslint 0 problemov.
+
+### §662 (P1108): Filter hiš v vseh treh serijah
+
+- Tabela hiš ima potrditveno polje »samo v vseh treh serijah (71)«, ki prikaže le hiše z omembo v krstih, porokah in mrličih (`series === 3`); povzetek prikazanih hiš in vsote se prilagodijo. Zgornji žeton »hiš v vseh treh serijah: 71« zdaj klikljivo vključi ta filter in se pomakne do tabele.
+- QA ima novo kontrolo: število hiš s `series === 3` v `FULL_HOUSES` mora biti enako objavljenim 71; 263/263 zeleno; tsc 0, eslint 0 problemov.
