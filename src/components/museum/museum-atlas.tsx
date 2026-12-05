@@ -4661,9 +4661,22 @@ function FullTranscripts1797() {
       </div>
       <div className="mt-2 flex flex-wrap gap-2 text-xs text-muted-foreground">
         {FULL_MARRIAGE_STATS.decades.map((d) => (
-          <span key={d.decade} className="rounded-full border px-2.5 py-1 tabular-nums">
+          <button
+            key={d.decade}
+            onClick={() => {
+              setSeries("m");
+              setDecadeFilter(d.decade);
+              setYearFilter(null);
+              setBothVillageOnly(true);
+              setNoHouseOnly(false);
+              setRecLimit(100);
+              document.getElementById("full-records-browser")?.scrollIntoView({ behavior: "smooth", block: "start" });
+            }}
+            className="rounded-full border px-2.5 py-1 tabular-nums hover:bg-accent"
+            title={t("Prikaži poroke desetletja z obema iz Gribelj", "Show this decade's marriages with both spouses from Griblje")}
+          >
             {d.decade}.: {d.both}/{d.total} {t("oboje", "both")}
-          </span>
+          </button>
         ))}
       </div>
 

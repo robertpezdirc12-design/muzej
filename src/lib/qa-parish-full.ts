@@ -246,13 +246,21 @@ export function parishFullChecks(
     errors.push(`bo poroke ≠ ${FULL_MARRIAGE_STATS.bothWithHouse} (${boCount})`);
   if (FULL_RECORDS.some((r) => r.s !== "m" && r.bo)) errors.push("bo izpolnjen tudi izven porok");
 
+  // P1092: poroke z obema iz Gribelj po desetletjih iz zapisov = FULL_MARRIAGE_STATS.decades
+  for (const d of FULL_MARRIAGE_STATS.decades) {
+    const inDec = FULL_RECORDS.filter((r) => r.s === "m" && Math.floor(r.y / 10) * 10 === d.decade);
+    const nb = inDec.filter((r) => r.bo).length;
+    if (nb !== d.both || inDec.length !== d.total)
+      errors.push(`poroke ${d.decade}: zapisi oboje/skupaj ${nb}/${inDec.length} ≠ ${d.both}/${d.total}`);
+  }
+
   push(
     "qa-p1051-parish-full-1797-1885",
     "P1051: POLNI PREPISI MATRIK GRIBLJE 1797–1885 v muzeju — krsti 1586 (01729/01730/01731/04104) · poroke 242 (1828–1873) · mrliči 1374 (01734/01735/04106) · 82 hišnih številk, 71 v vseh treh serijah · samo omembe hiš, brez rodoslovnih sklepov",
     "P1051: FULL PARISH TRANSCRIPTS OF GRIBLJE 1797–1885 in the museum — baptisms 1586 · marriages 242 (1828–1873) · deaths 1374 · 82 house numbers, 71 in all three series · house mentions only, no genealogical conclusions",
     errors.length === 0,
     errors.length === 0
-      ? "P1051–P1091: 1586/242/1374 ✓ · 82 hiš / 71 v vseh treh ✓ · kazali 812/254 + 1500/271 ✓ · brskalnik: 3202 vpisov, filtri serija/leto/desetletje/mesec/starost/spol/hiša/knjiga/[~]/brez hiše (45)/dvojni krsti (20)/oba iz Gribelj (96) + oznaki [~]/dvojni krst + počisti vse + razčlenitev + sortiranje + CSV (negotovo/mesec/starost/spol/dvojni krst) + kliki knjiga/najstarejši/zanimivosti/desetletje/sezonskost/demografija/poroke→brskalnik ✓ · demografija 1374 ✓ · sezonskost feb 138 / nov 176 / avg 155 ✓ · [~] mrliči 948 ✓ · letni potek 89 let ✓ · zanimivosti: Krisan 100 ✓ · imena: Maria 247 ✓ · poroke: oboje 96/242 ✓ · verifikator p1065: 26/26 ✓ · hiše 1825×matrike: 62 ✓ · README p267 posodobljen ✓ · eslint brez opozoril ✓"
+      ? "P1051–P1092: 1586/242/1374 ✓ · 82 hiš / 71 v vseh treh ✓ · kazali 812/254 + 1500/271 ✓ · brskalnik: 3202 vpisov, filtri serija/leto/desetletje/mesec/starost/spol/hiša/knjiga/[~]/brez hiše (45)/dvojni krsti (20)/oba iz Gribelj (96) + oznaki [~]/dvojni krst + počisti vse + razčlenitev + sortiranje + CSV (negotovo/mesec/starost/spol/dvojni krst) + kliki knjiga/najstarejši/zanimivosti/desetletje/sezonskost/demografija/poroke (tudi desetletja)→brskalnik ✓ · demografija 1374 ✓ · sezonskost feb 138 / nov 176 / avg 155 ✓ · [~] mrliči 948 ✓ · letni potek 89 let ✓ · zanimivosti: Krisan 100 ✓ · imena: Maria 247 ✓ · poroke: oboje 96/242 ✓ · verifikator p1065: 26/26 ✓ · hiše 1825×matrike: 62 ✓ · README p267 posodobljen ✓ · eslint brez opozoril ✓"
       : errors.join("; "),
   );
 }
