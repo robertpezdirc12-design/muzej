@@ -41,7 +41,7 @@ import { ATLAS_HOUSES } from "@/data/atlas/houses";
 import { ATLAS_OWNERS, SHEET_GEOREFS } from "@/data/atlas/model";
 import { ATLAS_SOURCES, NEGATIVE_RESULTS, HERITAGE_UNITS } from "@/data/atlas/sources";
 import { PARISH, PARISH_BOOKS, HOUSE_VITALS, type HouseVital } from "@/data/atlas/parish";
-import { FULL_BOOKS, FULL_DEATH_DEMO, FULL_DECADES, FULL_HIGHLIGHTS, FULL_HOUSES, FULL_MONTHLY, FULL_SURNAMES_DEATH, FULL_SURNAMES_FATHER, FULL_TOTALS, FULL_UNCERTAINTY, FULL_YEARS } from "@/data/atlas/parish-full-1797";
+import { FULL_BOOKS, FULL_DEATH_DEMO, FULL_DECADES, FULL_HIGHLIGHTS, FULL_HOUSES, FULL_MONTHLY, FULL_NAMES, FULL_SURNAMES_DEATH, FULL_SURNAMES_FATHER, FULL_TOTALS, FULL_UNCERTAINTY, FULL_YEARS } from "@/data/atlas/parish-full-1797";
 import { FULL_RECORDS } from "@/data/atlas/parish-full-records";
 import {
   BAPTISM_LINE_YEARS,
@@ -4641,6 +4641,7 @@ function FullTranscripts1797() {
                     onClick={() => {
                       setRq(s.surname);
                       setHouseFilter(null);
+                      setYearFilter(null);
                       setRecLimit(100);
                       document.getElementById("full-records-browser")?.scrollIntoView({ behavior: "smooth", block: "start" });
                     }}
@@ -4688,6 +4689,35 @@ function FullTranscripts1797() {
               ))}
             </ul>
           </div>
+        ))}
+      </div>
+
+      <h4 className="mt-5 font-medium">{t("Krstna imena otrok (kot so zapisana)", "Children's baptismal names (as written)")}</h4>
+      <p className="mt-1 text-xs text-muted-foreground">
+        {t(
+          `${FULL_NAMES.counted} od ${FULL_TOTALS.baptisms} krstov ima berljivo krstno ime (${FULL_NAMES.distinct} različnih oblik; ${FULL_NAMES.unnamed} vpisov je brez imena, npr. mrtvorojeni ali krst v sili). Oblike niso združene — Catharina in Katharina, Johann in Joannes štejejo ločeno.`,
+          `${FULL_NAMES.counted} of ${FULL_TOTALS.baptisms} baptisms have a legible given name (${FULL_NAMES.distinct} distinct forms; ${FULL_NAMES.unnamed} entries have no name, e.g. stillborn or emergency baptisms). Forms are not merged — Catharina and Katharina, Johann and Joannes count separately.`,
+        )}
+      </p>
+      <div className="mt-2 grid gap-x-6 gap-y-1 text-sm sm:grid-cols-2 lg:grid-cols-3">
+        {FULL_NAMES.names.slice(0, 24).map((n) => (
+          <button
+            key={n.name}
+            onClick={() => {
+              setRq(n.name);
+              setHouseFilter(null);
+              setYearFilter(null);
+              setRecLimit(100);
+              document.getElementById("full-records-browser")?.scrollIntoView({ behavior: "smooth", block: "start" });
+            }}
+            className="flex items-baseline justify-between gap-2 rounded px-1 text-left hover:bg-accent"
+            title={t("Prikaži zapise s tem imenom v brskalniku", "Show records with this name in the browser")}
+          >
+            <span>{n.name}</span>
+            <span className="shrink-0 tabular-nums text-muted-foreground">
+              {n.count}× · {n.from}–{n.to}
+            </span>
+          </button>
         ))}
       </div>
 

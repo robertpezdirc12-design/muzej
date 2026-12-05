@@ -5004,3 +5004,466 @@ export const FULL_HIGHLIGHTS: FullHighlights = {
   ],
   "twinBaptismGroups": 10
 };
+
+export interface FullNames {
+  names: { name: string; count: number; from: number; to: number }[];
+  counted: number; unnamed: number; distinct: number;
+}
+
+export const FULL_NAMES: FullNames = {
+  "names": [
+    {
+      "name": "Maria",
+      "count": 247,
+      "from": 1797,
+      "to": 1885
+    },
+    {
+      "name": "Anna",
+      "count": 220,
+      "from": 1797,
+      "to": 1885
+    },
+    {
+      "name": "Mathias",
+      "count": 134,
+      "from": 1797,
+      "to": 1885
+    },
+    {
+      "name": "Johann",
+      "count": 94,
+      "from": 1803,
+      "to": 1885
+    },
+    {
+      "name": "Catharina",
+      "count": 78,
+      "from": 1798,
+      "to": 1882
+    },
+    {
+      "name": "Katharina",
+      "count": 70,
+      "from": 1836,
+      "to": 1885
+    },
+    {
+      "name": "Nicolaus",
+      "count": 66,
+      "from": 1798,
+      "to": 1880
+    },
+    {
+      "name": "Georg",
+      "count": 61,
+      "from": 1826,
+      "to": 1885
+    },
+    {
+      "name": "Barbara",
+      "count": 60,
+      "from": 1797,
+      "to": 1884
+    },
+    {
+      "name": "Joannes",
+      "count": 59,
+      "from": 1797,
+      "to": 1880
+    },
+    {
+      "name": "Georgius",
+      "count": 58,
+      "from": 1797,
+      "to": 1873
+    },
+    {
+      "name": "Michael",
+      "count": 50,
+      "from": 1797,
+      "to": 1885
+    },
+    {
+      "name": "Peter",
+      "count": 46,
+      "from": 1798,
+      "to": 1884
+    },
+    {
+      "name": "Marcus",
+      "count": 38,
+      "from": 1797,
+      "to": 1873
+    },
+    {
+      "name": "Dorothea",
+      "count": 29,
+      "from": 1797,
+      "to": 1881
+    },
+    {
+      "name": "Nikolaus",
+      "count": 20,
+      "from": 1845,
+      "to": 1883
+    },
+    {
+      "name": "Markus",
+      "count": 18,
+      "from": 1847,
+      "to": 1877
+    },
+    {
+      "name": "Petrus",
+      "count": 18,
+      "from": 1797,
+      "to": 1878
+    },
+    {
+      "name": "Joanes",
+      "count": 15,
+      "from": 1859,
+      "to": 1871
+    },
+    {
+      "name": "Margaretha",
+      "count": 12,
+      "from": 1819,
+      "to": 1885
+    },
+    {
+      "name": "Agnes",
+      "count": 11,
+      "from": 1827,
+      "to": 1884
+    },
+    {
+      "name": "Margareth",
+      "count": 11,
+      "from": 1836,
+      "to": 1872
+    },
+    {
+      "name": "Anton",
+      "count": 10,
+      "from": 1845,
+      "to": 1885
+    },
+    {
+      "name": "Matheus",
+      "count": 10,
+      "from": 1805,
+      "to": 1823
+    },
+    {
+      "name": "Joseph",
+      "count": 9,
+      "from": 1837,
+      "to": 1871
+    },
+    {
+      "name": "Mathe",
+      "count": 9,
+      "from": 1799,
+      "to": 1829
+    },
+    {
+      "name": "N",
+      "count": 8,
+      "from": 1849,
+      "to": 1864
+    },
+    {
+      "name": "Katarina",
+      "count": 7,
+      "from": 1826,
+      "to": 1875
+    },
+    {
+      "name": "Marko",
+      "count": 7,
+      "from": 1825,
+      "to": 1885
+    },
+    {
+      "name": "Martin",
+      "count": 7,
+      "from": 1837,
+      "to": 1885
+    },
+    {
+      "name": "Andreas",
+      "count": 6,
+      "from": 1842,
+      "to": 1868
+    },
+    {
+      "name": "Josef",
+      "count": 6,
+      "from": 1875,
+      "to": 1883
+    },
+    {
+      "name": "Jakob",
+      "count": 5,
+      "from": 1845,
+      "to": 1854
+    },
+    {
+      "name": "Jure",
+      "count": 5,
+      "from": 1798,
+      "to": 1867
+    },
+    {
+      "name": "Ana",
+      "count": 4,
+      "from": 1797,
+      "to": 1867
+    },
+    {
+      "name": "Bara",
+      "count": 4,
+      "from": 1826,
+      "to": 1866
+    },
+    {
+      "name": "Janez",
+      "count": 4,
+      "from": 1867,
+      "to": 1885
+    },
+    {
+      "name": "Margareta",
+      "count": 4,
+      "from": 1804,
+      "to": 1868
+    },
+    {
+      "name": "Mathaeus",
+      "count": 4,
+      "from": 1807,
+      "to": 1818
+    },
+    {
+      "name": "otrok",
+      "count": 4,
+      "from": 1866,
+      "to": 1871
+    },
+    {
+      "name": "Hellena",
+      "count": 3,
+      "from": 1813,
+      "to": 1840
+    },
+    {
+      "name": "Ivan",
+      "count": 3,
+      "from": 1825,
+      "to": 1828
+    },
+    {
+      "name": "Miko",
+      "count": 3,
+      "from": 1826,
+      "to": 1829
+    },
+    {
+      "name": "mrtvorojeni",
+      "count": 3,
+      "from": 1866,
+      "to": 1881
+    },
+    {
+      "name": "Antonius",
+      "count": 2,
+      "from": 1814,
+      "to": 1873
+    },
+    {
+      "name": "Dora",
+      "count": 2,
+      "from": 1826,
+      "to": 1869
+    },
+    {
+      "name": "Franciscus",
+      "count": 2,
+      "from": 1808,
+      "to": 1819
+    },
+    {
+      "name": "Josepha",
+      "count": 2,
+      "from": 1840,
+      "to": 1846
+    },
+    {
+      "name": "Margarita",
+      "count": 2,
+      "from": 1866,
+      "to": 1867
+    },
+    {
+      "name": "Margaritha",
+      "count": 2,
+      "from": 1868,
+      "to": 1883
+    },
+    {
+      "name": "Matthias",
+      "count": 2,
+      "from": 1857,
+      "to": 1858
+    },
+    {
+      "name": "Bartholomaeus",
+      "count": 1,
+      "from": 1836,
+      "to": 1836
+    },
+    {
+      "name": "Carl",
+      "count": 1,
+      "from": 1826,
+      "to": 1826
+    },
+    {
+      "name": "Cathe",
+      "count": 1,
+      "from": 1826,
+      "to": 1826
+    },
+    {
+      "name": "Clara",
+      "count": 1,
+      "from": 1836,
+      "to": 1836
+    },
+    {
+      "name": "Franziska",
+      "count": 1,
+      "from": 1856,
+      "to": 1856
+    },
+    {
+      "name": "Gregor",
+      "count": 1,
+      "from": 1849,
+      "to": 1849
+    },
+    {
+      "name": "Hyeronimus",
+      "count": 1,
+      "from": 1838,
+      "to": 1838
+    },
+    {
+      "name": "Jacobus",
+      "count": 1,
+      "from": 1862,
+      "to": 1862
+    },
+    {
+      "name": "Johan",
+      "count": 1,
+      "from": 1885,
+      "to": 1885
+    },
+    {
+      "name": "Johanna",
+      "count": 1,
+      "from": 1797,
+      "to": 1797
+    },
+    {
+      "name": "Jožef",
+      "count": 1,
+      "from": 1866,
+      "to": 1866
+    },
+    {
+      "name": "Kaspar",
+      "count": 1,
+      "from": 1846,
+      "to": 1846
+    },
+    {
+      "name": "Lukas",
+      "count": 1,
+      "from": 1846,
+      "to": 1846
+    },
+    {
+      "name": "Mare",
+      "count": 1,
+      "from": 1829,
+      "to": 1829
+    },
+    {
+      "name": "Marija",
+      "count": 1,
+      "from": 1885,
+      "to": 1885
+    },
+    {
+      "name": "Marjeta",
+      "count": 1,
+      "from": 1868,
+      "to": 1868
+    },
+    {
+      "name": "Martinus",
+      "count": 1,
+      "from": 1797,
+      "to": 1797
+    },
+    {
+      "name": "Matthaeus",
+      "count": 1,
+      "from": 1837,
+      "to": 1837
+    },
+    {
+      "name": "Nikola",
+      "count": 1,
+      "from": 1828,
+      "to": 1828
+    },
+    {
+      "name": "Paulus",
+      "count": 1,
+      "from": 1841,
+      "to": 1841
+    },
+    {
+      "name": "Rosalia",
+      "count": 1,
+      "from": 1853,
+      "to": 1853
+    },
+    {
+      "name": "Stefan",
+      "count": 1,
+      "from": 1865,
+      "to": 1865
+    },
+    {
+      "name": "Theresia",
+      "count": 1,
+      "from": 1836,
+      "to": 1836
+    },
+    {
+      "name": "Thomas",
+      "count": 1,
+      "from": 1847,
+      "to": 1847
+    }
+  ],
+  "counted": 1578,
+  "unnamed": 8,
+  "distinct": 75
+};

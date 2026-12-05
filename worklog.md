@@ -8764,3 +8764,10 @@ Branje s22 (534595 B, 2123×1500, md5 **e66f3d8aa2ede04a793bc99f745641a1**) — 
 - **Podatki:** `FULL_HIGHLIGHTS` — najvišje starosti (Maria Krisan 100 let), omembe Cholera (1873: 14) in Blattern, trojni zapis Stukler 1836, 10 dvojnih krstov isti dan.
 - **UI:** pododsek »Zanimivosti iz matrik (kot je zapisano)« v odseku polnih prepisov.
 - **QA:** kontrola `qa-p1051` razširjena — **263/263 zeleno**; tsc + eslint 0 napak.
+
+
+## P1063 — KAZALO KRSTNIH IMEN V SPLETNEM MUZEJU — 2026-12-05
+
+- **Podatki:** `FULL_NAMES` — 75 oblik krstnih imen (Maria 247, Anna 220, Mathias 134), 8 vpisov brez imena; oblike dobesedno.
+- **UI:** pododsek »Krstna imena otrok« (klikljivo v brskalnik vpisov).
+- **QA:** kontrola `qa-p1051` razširjena — **263/263 zeleno**; tsc + eslint 0 napak.
