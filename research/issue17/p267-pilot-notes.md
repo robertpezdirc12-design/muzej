@@ -3493,3 +3493,8 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 - Preverjena štetja po vrsticah: krsti 1586 (01729=516, 01730=352, 01731=425, 04104=293), mrliči 1374 (01734=342, 01735=602, 04106=430) — skladno z registri in PR-opisom. (Opomba: pri štetju je treba glave delov 04104 brati s pravilnim vzorcem — del 1 ima v naslovu letnico v oklepaju.)
 - PR #76: `MERGEABLE`, checka `build` in `sync` SUCCESS (mergeStateStatus UNSTABLE zaradi nevtralnega AI-reviewer checka).
 - Novi datoteki: `p272-griblje-krsti-mrlici-povzetek.md` (muzejski povzetek, statistika izpeljana iz prepisov) in `p272-griblje-mrlici-register.csv` + generator `p272_build_mrlici_csv.py` (1374 vrstic). `p267-griblje-README.md` dopolnjen s preglednico krstov/mrličev.
+
+### §601 (P1047): Izpeljana dokumenta mrličev + popravek števila Pedvirz
+
+- Iz registra izdelana `p273-griblje-mrlici-hise-casovnica.md` (79 hiš, 26 vpisov brez hiše) in `p273-griblje-mrlici-kazalo.md` (812 vpisov pod 254 zapisi priimkov; generator `p273_build_mrlici_derived.py`). Priimki dobesedno, brez združevanja.
+- Kazalo je pokazalo netočnost v zaključnem QA-besedilu `p271`: štetih vrstic z obliko »Pedvirz« (1842–1855) je **24**, ne 21 (prešteto iz registra: b074×2, b080, b084, b091, b092, b094, b102×2, b109×2, b110×2, b111, b118, b119, b123, b124, b125, b126, b130, b132, b136×2). Besedilo v `p271` popravljeno; oblika še vedno ostane dobesedna z `[~]`, brez sklepa.
