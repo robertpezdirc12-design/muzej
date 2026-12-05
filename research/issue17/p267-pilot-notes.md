@@ -3664,3 +3664,9 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 
 - Žetoni knjig pod števci (01729: 516 (1797–1828) itd.) so zdaj gumbi: klik nastavi filter knjige in pripadajočo serijo v brskalniku, počisti filter leta in hiše ter se pomakne na brskalnik. Enak vzorec kot kliki hiša/priimek/leto (P1056/P1057/P1060/P1067/P1070).
 - QA 263/263 zeleno; tsc 0 napak, eslint 0 napak (1 staro opozorilo).
+
+### §631 (P1077): Dokumentacija spletne objave posodobljena
+
+- Oddelek »Spletni muzej« v `p267-griblje-README.md` prenaimenovan v P1051–P1076 in dopolnjen z vsebinami faz P1062–P1076 (zanimivosti, krstna imena, izvor zakoncev, stolpec matrik v tabeli 1825 in klik hiša→Matrike, filtri knjiga/`[~]`/brez hiše, počisti vse, razčlenitev zadetkov, CSV-stolpec »negotovo«, kliki knjiga in `[~]` → brskalnik) ter navedbo neodvisnega verifikatorja p1065 (19 kontrol).
+- Naslov odseka o spletni objavi v povzetku `p272` posodobljen na P1051–P1076.
+- QA 263/263 zeleno; verifikator p1065 19/19; tsc 0 napak.
