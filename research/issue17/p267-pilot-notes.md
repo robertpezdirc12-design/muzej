@@ -3195,3 +3195,9 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 - V `p271` dodan del 31 knjige 04106: slike b092–b094 (december 1871 – april 1872), 5 gribljskih vpisov; skupaj zdaj 1135 vpisov. Slika b092 brez gribljskih vpisov.
 - Oblika »Pezdirc«: Barbara (feb. 1872, h. 50).
 - Naslednji korak: 04106 b095 naprej (daljši koraki).
+
+### §547 (P993): Mrliški prepis 04106 b095–b097
+
+- V `p271` dodan del 32 knjige 04106: slike b095–b097 (april–julij 1872), 4 gribljski vpisi; skupaj zdaj 1139 vpisov. Slika b096 brez gribljskih vpisov.
+- Oblika »Pezdirc«: Johann (jul. 1872, h. 20).
+- Naslednji korak: 04106 b098 naprej.

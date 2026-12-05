@@ -1919,3 +1919,14 @@ Nov tiskan obrazec »Sterb-Buch«: datum smrti/pokopa, kraj, hišna št., ime in
 | b094 | 29. 3. 1872 | Margareth [priimek ~] | 44 | ž | 2 dni | Schwäche |
 
 **Opažanja dela 31 (04106):** 5 gribljskih vpisov; slika b092 brez gribljskih vpisov. Oblika »Pezdirc«: Barbara (11. 2. 1872, h. 50, 3 leta).
+
+## Knjiga 04106, del 32: slike b095–b097 (april–julij 1872)
+
+| Slika | Datum smrti | Pokojni/-a | Hiša | Spol | Starost | Vzrok / opomba |
+|---|---|---|---|---|---|---|
+| b095 | 10. 4. 1872 | Johann [priimek ~] | 0 [~] | m | 64 | Asthma |
+| b095 | 16. 4. 1872 | Joseph Strucelj | 5 | m | 1 | Fraisen |
+| b095 | 2. 5. 1872 | Catharina [priimek ~] | 37 | ž | 1½ | Masern |
+| b097 | 17. 7. 1872 | Johann Pezdirc | 20 | m | 10 mes. | Ruhr |
+
+**Opažanja dela 32 (04106):** 4 gribljski vpisi; slika b096 brez gribljskih vpisov. Oblika »Pezdirc«: Johann (17. 7. 1872, h. 20, 10 mesecev). V okolici apr.–maj 1872 več vpisov z vzrokom »Masern« (ošpice) — le kot opažanje zapisa, brez sklepa.
