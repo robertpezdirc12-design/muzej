@@ -1857,3 +1857,12 @@ Nov tiskan obrazec »Sterb-Buch«: datum smrti/pokopa, kraj, hišna št., ime in
 | b079 | 16. 10. 1869 | Maria Pezdirc | 70 | ž | 2 | Zahnfieber [~] |
 
 **Opažanja dela 26 (04106):** 10 gribljskih vpisov. Oblika »Pezdirc«: Marko (2. 8. 1869, h. 20, 24 let) in Maria (16. 10. 1869, h. 70, 2 leti). Neštet sorodni vpis: Jure Pezdirc (27. 9. 1869, Krasinec, h. 3, 64 let) — le tu, brez sklepa.
+
+## Knjiga 04106, del 27: slike b080–b082 (november 1869 – april 1870)
+
+| Slika | Datum smrti | Pokojni/-a | Hiša | Spol | Starost | Vzrok / opomba |
+|---|---|---|---|---|---|---|
+| b080 | 21. 12. 1869 | N. [priimek ~] (v sili krščen otrok) | 65 | m | — | v viru »nothgetauftes Kind« |
+| b082 | 4. 4. 1870 | Janez [priimek ~] | 4 | m | 2½ | Wasserkopf [~] |
+
+**Opažanja dela 27 (04106):** 2 gribljska vpisa; slika b081 brez gribljskih vpisov. Nešteta sorodna vpisa: Maria Pezdirc (25. 12. 1869, Kaplišče, h. 10, 77 let) in Barbara Pezdirc (3. 3. 1870, Krasinec, h. 2, 64 let) — le tu, brez sklepa.
