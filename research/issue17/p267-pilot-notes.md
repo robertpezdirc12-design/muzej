@@ -3325,3 +3325,9 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 - V `p271` dodan del 53 knjige 04106: slike b158–b160 (november 1878–maj 1879), 7 gribljskih vpisov; skupaj zdaj 1275 vpisov.
 - Oblike »Pezdirc«: Markus in Peter (h. 53), Maria in Mathias (h. 40, oba 26. 5. 1879); nešteti Theresia (Gradac) in Maria (Otok).
 - Naslednji korak: 04106 b161 naprej.
+
+### §569 (P1015): Mrliški prepis 04106 b161–b163
+
+- V `p271` dodan del 54 knjige 04106: slike b161–b163 (junij–december 1879), 4 gribljski vpisi; skupaj zdaj 1279 vpisov.
+- Oblika »Pezdirc«: Markus (jun. 1879, h. 20, 74 let).
+- Naslednji korak: 04106 b164 naprej.

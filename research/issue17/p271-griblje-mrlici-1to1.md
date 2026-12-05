@@ -2213,3 +2213,14 @@ Nov tiskan obrazec »Sterb-Buch«: datum smrti/pokopa, kraj, hišna št., ime in
 | b160 | 26. 5. 1879 | Mathias Pezdirc | 40 | m | 9 [~] | Halsentzündung |
 
 **Opažanja dela 53 (04106):** 7 gribljskih vpisov. Oblika »Pezdirc«: Markus (nov. 1878, h. 53), Peter (mar. 1879, h. 53), Maria in Mathias (oba 26. 5. 1879, h. 40). Nešteta sorodna vpisa: Theresia Pezdirc (23. 3. 1879, Gradac, h. 26, 58 let) in Maria Pezdirc (12. 4. 1879, Otok, h. 1, 54 let) — le tu, brez sklepa. Kraj »Prilozje« na b160 ni štet kot Griblje.
+
+## Knjiga 04106, del 54: slike b161–b163 (junij–december 1879)
+
+| Slika | Datum smrti | Pokojni/-a | Hiša | Spol | Starost | Vzrok / opomba |
+|---|---|---|---|---|---|---|
+| b161 | 29. 6. 1879 | Markus Pezdirc | 20 | m | 74 | Altersschwäche |
+| b162 | 6. 10. 1879 | [brez imena; v sili krščen otrok] | 20 | [~] | — | brez vpisanega vzroka |
+| b163 | 13. 12. 1879 | Marko Krizan | 36 | m | 60 | Gelbsucht |
+| b163 | 12. 12. 1879 | Maria Straus [~] | 72 | ž | ½ | Fraisen |
+
+**Opažanja dela 54 (04106):** 4 gribljski vpisi; slike b161–b163 sicer večinoma negribljske. Oblika »Pezdirc«: Markus (29. 6. 1879, h. 20, 74 let). Datuma zadnjih dveh vpisov sledita zaporedju v viru (13. pred 12. decembrom).
