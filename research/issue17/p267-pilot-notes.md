@@ -3361,3 +3361,9 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 - V `p271` dodan del 59 knjige 04106: slike b176–b178 (avgust–november 1881), 7 gribljskih vpisov; skupaj zdaj 1307 vpisov.
 - Brez gribljske oblike Pezdirc; nešteta Agnes Pezdirc (Krasinec, nov. 1881); »Pezek« zapisan dobesedno.
 - Naslednji korak: 04106 b179 naprej.
+
+### §575 (P1021): Mrliški prepis 04106 b179–b181
+
+- V `p271` dodan del 60 knjige 04106: slike b179–b181 (december 1881–april 1882), 9 gribljskih vpisov; skupaj zdaj 1316 vpisov.
+- Oblika »Pezdirc«: Anna (jan. 1882, h. 20) in Miko `[~]` (apr. 1882, h. 69); neštete Anna (Gradac), Barbara in Maria (Krasinec).
+- Naslednji korak: 04106 b182 naprej.

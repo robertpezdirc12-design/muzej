@@ -2287,3 +2287,19 @@ Nov tiskan obrazec »Sterb-Buch«: datum smrti/pokopa, kraj, hišna št., ime in
 | b178 | 29. 11. 1881 | Michael [priimek ~] | 13 | m | 19 | Auszehrung |
 
 **Opažanja dela 59 (04106):** 7 gribljskih vpisov; brez gribljske oblike Pezdirc/Pezdirc. Nešteta sorodna vpis: Agnes Pezdirc (19. 11. 1881, Krasinec, h. 28, 10 dni) — le tu, brez sklepa. Priimek »Pezek« (Johann, h. 21) je zapisan dobesedno in ni združen s Pezdirc.
+
+## Knjiga 04106, del 60: slike b179–b181 (december 1881–april 1882)
+
+| Slika | Datum smrti | Pokojni/-a | Hiša | Spol | Starost | Vzrok / opomba |
+|---|---|---|---|---|---|---|
+| b179 | 7. 12. 1881 | Maria Klobučar | 45 | ž | 31 | Würmer [~] |
+| b179 | 11. 12. 1881 | Margaretha Milek | 65 | ž | 71 | Altersschwäche |
+| b179 | 13. 12. 1881 | Barbara Princ | 21 | ž | 61 | Asthma |
+| b179 | 22. 12. 1881 | Maria Klebec | 2 | ž | 27 | Lungenentzündung |
+| b180 | 10. 1. 1882 | Anna Pezdirc | 20 | ž | 5 mes. | Fraisen |
+| b181 | 22. 3. 1882 | Maria Zeljko | 1 | ž | 32 | Lungenentzündung |
+| b181 | 23. 3. 1882 | Dorothea Krizan | 3 | ž | 9 mes. | Schwäche |
+| b181 | 27. 3. 1882 | Anna Simec | 54 | ž | 40 | Auszehrung |
+| b181 | 6. 4. 1882 | Miko Pezdirc [~] | 69 | m | 44 | Gehirnentzündung [~] |
+
+**Opažanja dela 60 (04106):** 9 gribljskih vpisov. Oblika »Pezdirc«: Anna (10. 1. 1882, h. 20, 5 mes.) in verjetno Miko (6. 4. 1882, h. 69, 44 let; branje `[~]`). Nešteti sorodni vpisi: Anna Pezdirc (19. 12. 1881, Gradac, h. 18, 1 leto), Barbara Pezdirc (22. 1. 1882, Krasinec, h. 3, 2 dni) in Maria Pezdirc (9. 2. 1882, Krasinec, h. 9 [~], 36 let) — le tu, brez sklepa.
