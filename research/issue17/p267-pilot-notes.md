@@ -3730,3 +3730,8 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 - Generator mrliškemu zapisu doda `sx` iz zapisa spola (`m`/`ž`, sicer neznano) — 663 moških, 683 žensk, 28 neznanih, enako kot demografski pregled.
 - UI: spustni seznam spola v brskalniku (ženske/moški/neznan), vključen v »počisti vse filtre«; možnost »neznan« velja samo za mrliče. Ista omejitev: opis prepisov, ne rekonstrukcija prebivalstva.
 - QA qa-p1051 in verifikator p1065 (zdaj 24 kontrol) preverjata porazdelitev `sx` — 263/263 in 24/24 zeleno; tsc 0, eslint 0 problemov; generator determinističen.
+
+### §643 (P1089): Novi stolpci v CSV-izvozu
+
+- CSV-izvoz brskalnika ima zdaj tudi stolpce `mesec`, `starostna_skupina`, `spol` in `dvojni_krst` (iz polj `mo`/`ag`/`sx`/`tw`), tako da so vsi filtri brskalnika uporabni tudi pri analizi izvoženega izbora. Vrstni red in vsebina prejšnjih stolpcev se ne spreminjata (novi so za stolpcem `negotovo`).
+- QA 263/263 zeleno; tsc 0, eslint 0 problemov.
