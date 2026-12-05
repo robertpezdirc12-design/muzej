@@ -1930,3 +1930,17 @@ Nov tiskan obrazec »Sterb-Buch«: datum smrti/pokopa, kraj, hišna št., ime in
 | b097 | 17. 7. 1872 | Johann Pezdirc | 20 | m | 10 mes. | Ruhr |
 
 **Opažanja dela 32 (04106):** 4 gribljski vpisi; slika b096 brez gribljskih vpisov. Oblika »Pezdirc«: Johann (17. 7. 1872, h. 20, 10 mesecev). V okolici apr.–maj 1872 več vpisov z vzrokom »Masern« (ošpice) — le kot opažanje zapisa, brez sklepa.
+
+## Knjiga 04106, del 33: slike b098–b100 (julij–december 1872)
+
+| Slika | Datum smrti | Pokojni/-a | Hiša | Spol | Starost | Vzrok / opomba |
+|---|---|---|---|---|---|---|
+| b098 | 20. 7. 1872 | Maria [priimek ~] | 6 | ž | 8 mes. | Fraisen |
+| b098 | 25. 7. 1872 | Johann [priimek ~] | 1 | m | 1 | Fraisen |
+| b098 | 1. 8. 1872 | Andreas [priimek ~] | 7 | m | 3½ | Ruhr |
+| b098 | 11. 8. 1872 | Mathias Pezdirc | 42 | m | 83 | Altersschwäche |
+| b099 | 5. 9. 1872 | N. [priimek ~] (v sili krščen otrok) | 62 | [~] | — | v viru »nothgetauftes Kind« |
+| b099 | 6. 9. 1872 | Anna [priimek ~] | 62 | ž | 36 | [~] |
+| b099 | 10. 9. 1872 | Maria [priimek ~] | 7 | ž | 1½ | Fraisen |
+
+**Opažanja dela 33 (04106):** 7 gribljskih vpisov; slika b100 brez gribljskih vpisov. Oblika »Pezdirc«: Mathias (11. 8. 1872, h. 42, 83 let). Neštet sorodni vpis: Amalia Pezdirc (3. 8. 1872, kraj Kaplišče [~], h. 24, 7 mesecev) — le tu, brez sklepa.

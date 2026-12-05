@@ -3201,3 +3201,9 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 - V `p271` dodan del 32 knjige 04106: slike b095–b097 (april–julij 1872), 4 gribljski vpisi; skupaj zdaj 1139 vpisov. Slika b096 brez gribljskih vpisov.
 - Oblika »Pezdirc«: Johann (jul. 1872, h. 20).
 - Naslednji korak: 04106 b098 naprej.
+
+### §548 (P994): Mrliški prepis 04106 b098–b100
+
+- V `p271` dodan del 33 knjige 04106: slike b098–b100 (julij–december 1872), 7 gribljskih vpisov; skupaj zdaj 1146 vpisov. Slika b100 brez gribljskih vpisov.
+- Oblika »Pezdirc«: Mathias (avg. 1872, h. 42, 83 let); nešteta Amalia Pezdirc (1872).
+- Naslednji korak: 04106 b101 naprej.
