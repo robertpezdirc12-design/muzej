@@ -8848,3 +8848,8 @@ Branje s22 (534595 B, 2123×1500, md5 **e66f3d8aa2ede04a793bc99f745641a1**) — 
 
 - **Gradivo:** oddelek »Spletni muzej« v `p267-griblje-README.md` zajema zdaj celotno integracijo P1051–P1076 (vključno z verifikatorjem p1065 19/19); naslov odseka v `p272` posodobljen.
 - **QA:** **263/263 zeleno**; verifikator 19/19; tsc 0 napak.
+
+## P1078 — ESLINT BREZ OPOZORIL — 2026-12-05
+
+- **Koda:** odstranjena neuporabljena `eslint-disable` vrstica (P1067); eslint za datoteki matrik zdaj 0 problemov.
+- **QA:** **263/263 zeleno**; tsc 0 napak.
