@@ -2401,3 +2401,16 @@ Nov tiskan obrazec »Sterb-Buch«: datum smrti/pokopa, kraj, hišna št., ime in
 | b202 | 5. 4. 1885 | Maria Stukler [~] | 75 | ž | 57 | Asthma |
 
 **Opažanja dela 67 (04106):** 5 gribljskih vpisov; brez oblike Pezdirc/Pezdirc. Dve zaporedni vrstici »Maria Papič« (20. in 23. 2. 1885, obe h. 31, različni starosti) sta prepisani in šteti kot zapisani, brez sklepa o istovetnosti.
+
+## Knjiga 04106, del 68: slike b203–b205 (junij–oktober 1885)
+
+| Slika | Datum smrti | Pokojni/-a | Hiša | Spol | Starost | Vzrok / opomba |
+|---|---|---|---|---|---|---|
+| b203 | 6. 6. 1885 | Peter Princ | 5 | m | 1 | Auszehrung |
+| b203 | 10. 6. 1885 | Barbara Kusic | 13 | ž | 58 | Lähmung |
+| b204 | 21. 7. 1885 | Maria Simec | 54 | ž | 29 | Auszehrung |
+| b204 | 1. 8. 1885 | Johann Krizan | 63 | m | 4 mes. | Würmer |
+| b204 | 6. 8. 1885 | Janez Pezek | 21 | m | 64 | Wassersucht |
+| b205 | 15. 10. 1885 | Maria [priimek ~] | 9 | ž | 69 | Magenleiden |
+
+**Opažanja dela 68 (04106):** 6 gribljskih vpisov; brez gribljske oblike Pezdirc/Pezdirc. Nešteta sorodna vpisa: Maria Pezdirc (jun. 1885, Podzemelj; vpis v viru prečrtan) in Maria Pezdirc (20. 8. 1885, Podzemelj, h. 30, 38 let, »Vsled poroda«) — le tu, brez sklepa. Priimek »Pezek« (Janez, h. 21) zapisan dobesedno. Na b205 že slovenska glava obrazca (»Bolezen ali vzrok smrti«).

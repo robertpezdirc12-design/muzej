@@ -3409,3 +3409,9 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 - V `p271` dodan del 67 knjige 04106: slike b200–b202 (februar–april 1885), 5 gribljskih vpisov; skupaj zdaj 1365 vpisov.
 - Brez oblike Pezdirc/Pezdirc; dve vrstici Maria Papič (h. 31) šteti kot zapisani.
 - Naslednji korak: 04106 b203 naprej.
+
+### §583 (P1029): Mrliški prepis 04106 b203–b205
+
+- V `p271` dodan del 68 knjige 04106: slike b203–b205 (junij–oktober 1885), 6 gribljskih vpisov; skupaj zdaj 1371 vpisov.
+- Brez gribljske oblike Pezdirc; nešteti Maria Pezdirc (Podzemelj, ena prečrtana) in Maria Pezdirc (Podzemelj); »Pezek« dobesedno.
+- Naslednji korak: 04106 b206 naprej (zadnje slike knjige).
