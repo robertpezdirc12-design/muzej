@@ -3349,3 +3349,9 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 - V `p271` dodan del 57 knjige 04106: slike b170–b172 (oktober 1880–februar 1881), 5 gribljskih vpisov; skupaj zdaj 1295 vpisov.
 - Brez oblike Pezdirc/Pezdirc.
 - Naslednji korak: 04106 b173 naprej.
+
+### §573 (P1019): Mrliški prepis 04106 b173–b175
+
+- V `p271` dodan del 58 knjige 04106: slike b173–b175 (april–julij 1881), 5 gribljskih vpisov; skupaj zdaj 1300 vpisov.
+- Brez zanesljive oblike Pezdirc/Pezdirc.
+- Naslednji korak: 04106 b176 naprej.

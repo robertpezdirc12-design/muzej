@@ -2261,3 +2261,15 @@ Nov tiskan obrazec »Sterb-Buch«: datum smrti/pokopa, kraj, hišna št., ime in
 | b172 | 7. 2. 1881 | Maria Simec | 36 | ž | 58 | Asthma |
 
 **Opažanja dela 57 (04106):** 5 gribljskih vpisov; brez oblike Pezdirc/Pezdirc.
+
+## Knjiga 04106, del 58: slike b173–b175 (april–julij 1881)
+
+| Slika | Datum smrti | Pokojni/-a | Hiša | Spol | Starost | Vzrok / opomba |
+|---|---|---|---|---|---|---|
+| b173 | 18. 4. 1881 | Mathias Plušič [~] | 37 | m | 1 dan | Schwäche |
+| b174 | 19. 4. 1881 | Anna Kušič [~] | 37 | ž | 31 | [~] |
+| b174 | 9. 5. 1881 | Ana Simec | 15 | ž | 33 | Blattern |
+| b174 | 14. 5. 1881 | Katharina Kambič | 74 | ž | 35 | Blattern |
+| b175 | 9. 7. 1881 | Barbara Pezek [~] | 21 | ž | 50 | Asthma |
+
+**Opažanja dela 58 (04106):** 5 gribljskih vpisov; brez oblike Pezdirc/Pezdirc (priimek pri Barbari na b175 ni zanesljivo Pezdirc).
