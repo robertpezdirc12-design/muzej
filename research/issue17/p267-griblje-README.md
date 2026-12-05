@@ -54,3 +54,17 @@ Poleg porok sta zdaj prepisani tudi celotni gribljski seriji krstov in mrličev:
 | `p275-griblje-hise-vse-serije.md` | Združena tabela hiš čez krste, poroke in mrliče (generator `p275_build_skupno_hise.py`) |
 
 Zaključni QA obeh serij je dokumentiran v `p267-pilot-notes.md` (krsti §437, mrliči §585–§599); po njem sta števili 1586 in 1374 potrjeni.
+
+---
+
+## Spletni muzej (integracija P1051–P1061)
+
+Vsi zgornji prepisi so zdaj objavljeni tudi v spletnem muzeju (zavihek **Matrike** → odsek »Polni prepis matrik Gribelj 1797–1885«):
+
+- povzetek serij in števci po knjigah, vpisi po desetletjih in mesecih (sezonskost), letni grafikon 1797–1885 (klik na leto filtrira vpise),
+- demografski pregled mrličev (starostne skupine, spol po desetletjih) — opis prepisov, ne rekonstrukcija prebivalstva,
+- tabela 82 hiš skozi tri serije (gumb »vpisi« odpre zapise hiše), kazalo priimkov (klik na priimek filtrira zapise; oblike niso združene),
+- pregled negotovih branj `[~]` po serijah in poljih,
+- **brskalnik vseh 3202 vpisov** (filtri: serija, leto, hiša, priimek/besedilo) z navedbo knjige in slike ter povezavo na izvirni sken na Matricula Online in izvozom izbora v CSV.
+
+Podatke za spletno objavo generira `scripts/p1051_build_parish_full.py` iz registrov CSV (izhod: `src/data/atlas/parish-full-1797.ts` in `parish-full-records.ts`); skladnost številk preverja kontrola `qa-p1051` v `src/lib/qa-parish-full.ts` (del nabora 263 kontrol QA).
