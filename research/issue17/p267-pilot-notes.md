@@ -3415,3 +3415,10 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 - V `p271` dodan del 68 knjige 04106: slike b203–b205 (junij–oktober 1885), 6 gribljskih vpisov; skupaj zdaj 1371 vpisov.
 - Brez gribljske oblike Pezdirc; nešteti Maria Pezdirc (Podzemelj, ena prečrtana) in Maria Pezdirc (Podzemelj); »Pezek« dobesedno.
 - Naslednji korak: 04106 b206 naprej (zadnje slike knjige).
+
+### §584 (P1030): Mrliški prepis 04106 b206–b208 — knjiga in mrliška serija ZAKLJUČENI
+
+- V `p271` dodan del 69 knjige 04106: slike b206–b208 (november–december 1885), 3 gribljski vpisi; b207 brez gribljskih vpisov, b208 platnica »PODZEMELJ M 1857–1885«.
+- **Knjiga 04106 ZAKLJUČENA:** 430 gribljskih vpisov (1857–1885).
+- **Mrliška serija 1797–1885 ZAKLJUČENA:** 01734 = 342, 01735 = 602, 04106 = 430; **skupaj 1374 vpisov** v `p271`.
+- Odprto ostaja le še zaključni QA (glej seznam odprtih točk v `p271`/§-ih): kronologija 1815–1821 v 01734, možni podvojitvi (Eva h. 40, 1852; Georg h. 51, 1873), obdobje 1845–1856 z izrezi, oblika »Pedvirz«.

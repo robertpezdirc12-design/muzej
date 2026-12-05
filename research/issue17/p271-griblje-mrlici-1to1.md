@@ -2414,3 +2414,21 @@ Nov tiskan obrazec »Sterb-Buch«: datum smrti/pokopa, kraj, hišna št., ime in
 | b205 | 15. 10. 1885 | Maria [priimek ~] | 9 | ž | 69 | Magenleiden |
 
 **Opažanja dela 68 (04106):** 6 gribljskih vpisov; brez gribljske oblike Pezdirc/Pezdirc. Nešteta sorodna vpisa: Maria Pezdirc (jun. 1885, Podzemelj; vpis v viru prečrtan) in Maria Pezdirc (20. 8. 1885, Podzemelj, h. 30, 38 let, »Vsled poroda«) — le tu, brez sklepa. Priimek »Pezek« (Janez, h. 21) zapisan dobesedno. Na b205 že slovenska glava obrazca (»Bolezen ali vzrok smrti«).
+
+## Knjiga 04106, del 69: slike b206–b208 (november–december 1885; konec knjige)
+
+| Slika | Datum smrti | Pokojni/-a | Hiša | Spol | Starost | Vzrok / opomba |
+|---|---|---|---|---|---|---|
+| b206 | 22. 11. 1885 | Janez Pezek | 58 | m | 3 mes. | Gliske [~] |
+| b206 | 12. 12. 1885 | Ana Urh | 68 | ž | 6 | Božjast [~] |
+| b206 | 22. 12. 1885 | Katarina [priimek ~] | 65 | ž | 31 | Sušica; v viru »omožena Milek« |
+
+**Opažanja dela 69 (04106):** 3 gribljski vpisi. Slika b207 brez gribljskih vpisov (zadnja vpisana stran knjige, do 28. 12. 1885), b208 je platnica z napisom »PODZEMELJ M 1857–1885« brez vpisov. Oblika obrazca je tu že slovenska (»Mrtvaška knjiga«). Priimek »Pezek« (Janez, h. 58) zapisan dobesedno. Prva vrstica na b206 (Marija Pezdirc, avg. 1885) je v viru prečrtana in ni gribljska — ni šteta.
+
+## Zaključek mrliške serije Podzemelj/Griblje 1797–1885
+
+- Knjiga 01734 (1797–1828): 342 vpisov.
+- Knjiga 01735 (1829–1856): 602 vpisa.
+- Knjiga 04106 (1857–1885): 430 vpisov.
+- **Skupaj: 1374 gribljskih mrliških vpisov (1797–1885).**
+- Prepis je 1:1 po slikah; štejejo samo vpisi s krajem Griblje; negotova branja so označena `[~]`; sorodni priimki iz drugih krajev so zabeleženi le v opažanjih delov in niso šteti; brez sklepov o istovetnosti oseb.
