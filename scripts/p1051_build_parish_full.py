@@ -320,6 +320,28 @@ names_data = {'names': baptism_names, 'counted': sum(len(v) for v in _name_years
               'unnamed': len(kr) - sum(len(v) for v in _name_years.values()),
               'distinct': len(baptism_names)}
 
+
+def _has_house(v):
+    return bool((v or '').strip())
+
+
+_mdec = collections.defaultdict(lambda: {'total': 0, 'both': 0})
+for r in po:
+    if r['leto'].isdigit():
+        d = _mdec[decade(int(r['leto']))]
+        d['total'] += 1
+        if _has_house(r['zenin_hisa_griblje']) and _has_house(r['nevesta_hisa_griblje']):
+            d['both'] += 1
+marriage_stats = {
+    'total': len(po),
+    'bothVillage': sum(1 for r in po if r['znotraj_gribelj'] == 'da'),
+    'groomWithHouse': sum(1 for r in po if _has_house(r['zenin_hisa_griblje'])),
+    'brideWithHouse': sum(1 for r in po if _has_house(r['nevesta_hisa_griblje'])),
+    'bothWithHouse': sum(1 for r in po if _has_house(r['zenin_hisa_griblje']) and _has_house(r['nevesta_hisa_griblje'])),
+    'neitherWithHouse': sum(1 for r in po if not _has_house(r['zenin_hisa_griblje']) and not _has_house(r['nevesta_hisa_griblje'])),
+    'decades': [{'decade': d, **_mdec[d]} for d in sorted(_mdec)],
+}
+
 uncertainty_data = {
     'baptism': uncertainty(kr, ['datum', 'otrok', 'hisa', 'oce', 'mati', 'botri']),
     'marriage': uncertainty(po, ['datum', 'zenin', 'nevesta']),
@@ -393,6 +415,14 @@ lines = [
     '}',
     '',
     f'export const FULL_NAMES: FullNames = {ts(names_data)};',
+    '',
+    'export interface FullMarriageStats {',
+    '  total: number; bothVillage: number; groomWithHouse: number; brideWithHouse: number;',
+    '  bothWithHouse: number; neitherWithHouse: number;',
+    '  decades: { decade: number; total: number; both: number }[];',
+    '}',
+    '',
+    f'export const FULL_MARRIAGE_STATS: FullMarriageStats = {ts(marriage_stats)};',
     '',
 ]
 # --- posamezni vpisi (P1053: brskalnik vpisov) ---

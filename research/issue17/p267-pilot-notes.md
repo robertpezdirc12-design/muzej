@@ -3590,3 +3590,9 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 - Generator izvaža `FULL_NAMES`: krstna imena otrok, oblike dobesedno (75 oblik, 1578 od 1586 z berljivim imenom; 8 brez imena — mrtvorojeni/krst v sili). Najpogostejša: Maria 247, Anna 220, Mathias 134, Johann 94, Catharina 78, Katharina 70 (oblike niso združene).
 - UI: pododsek »Krstna imena otrok« (prvih 24, klikljivo v brskalnik); klik na priimek zdaj dosledno počisti tudi letni filter.
 - QA qa-p1051 razširjen — 263/263 zeleno; tsc + eslint 0 napak.
+
+### §618 (P1064): Poroke — izvor zakoncev v spletnem muzeju
+
+- Generator izvaža `FULL_MARRIAGE_STATS`: od 242 porok (1828–1873) je 96 takih, kjer sta oba zakonca z gribljevsko hišo (register ju tudi sam označuje »znotraj Gribelj«; med njimi ena z dvojno hišo 28/31), ženin z gribljevsko hišo 214, nevesta 116, brez hiše obeh 8; po desetletjih oboje: 1830.: 29/42, 1840.: 19/85, 1850.: 16/63, 1860.: 20/35.
+- UI: pododsek »Poroke 1828–1873: izvor zakoncev« s števci in desetletnimi žetoni; šteje se le vpisana gribljevska hiša.
+- QA qa-p1051 razširjen — 263/263 zeleno; tsc + eslint 0 napak.
