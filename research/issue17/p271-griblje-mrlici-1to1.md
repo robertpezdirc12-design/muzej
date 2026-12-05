@@ -1326,10 +1326,10 @@ V tem delu knjige so vzroki smrti deloma vpisani nemško (v kurzivi); prepisani 
 | b123 | 26. 4. 1852 [~] | Katharina [priimek ~] | 19 | ž | 41 | Entkräftung [~] |
 | b123 | 9. 6. 1852 [~] | Maria [priimek ~] | 21 | ž | 67 | Auszehrung [~] |
 | b123 | 8. 7. 1852 [~] | N. [priimek ~] (brez imena) | 17 | [~] | — | v viru »ungetauft« [~] |
-| b123 | 23. 7. 1852 [~] | Eva [priimek ~] | 21 | ž | 34 | Auszehrung [~] |
-| b123 | 24. 8. 1852 [~] | Eva [priimek ~] | 40 | ž | 2 | [~] |
-| b123 | 28. 8. 1852 [~] | Eva [priimek ~] | 40 | ž | 2 | [~] |
-| b123 | 7. 9. 1852 [~] | Anton Pedvirz [~] | 54 | m | 2 | Nervenfieber [~]; v viru »Anton Pedvirz« [~] |
+| b123 | 23. 7. 1852 [~] | Anna [priimek ~] | 21 | ž | 34 | Auszehrung [~]; QA-izrez: ime berljivo »Anna« (popravljeno iz »Eva«) |
+| b123 | 18. 8. 1852 [~] | Mathias [priimek ~] | 12 | m | 47½ | Gallenfieber [~]; dodano v QA (v prvem prepisu izpuščeno) |
+| b123 | 19. 8. 1852 [~] | Georg [priimek ~] | 4 | m | 1½ | Lungenfieber [~]; dodano v QA (v prvem prepisu izpuščeno) |
+| b123 | 4. 9. 1852 [~] | Anton Pedvirz [~] | 54 | m | 2 | Nervenfieber [~]; v viru »Anton Pedvirz« [~]; datum popravljen v QA (7. 9. → 4. 9.) |
 | b124 | 29. 9. 1852 [~] | Maria [priimek ~] | 31 | ž | 66 | Asthma [~] |
 | b124 | 1. 11. 1852 [~] | Katharina [priimek ~] | 19 | ž | 20 | Auszehrung [~] |
 | b124 | 9. 11. 1852 [~] | Johan [priimek ~] | 19 | m | nekaj ted. | Schwäche [~] |
@@ -1337,7 +1337,7 @@ V tem delu knjige so vzroki smrti deloma vpisani nemško (v kurzivi); prepisani 
 | b124 | 16. 11. 1852 [~] | Margareta [priimek ~] | 18 | ž | 11 | Auszehrung [~] |
 | b124 | 19. 12. 1852 [~] | Maria Pedvirz [~] | 33 | ž | 11 | Auszehrung [~]; v viru »Maria Pedvirz« [~] |
 
-**Opažanja dela 41 (01735):** 22 gribljskih vpisov; branja pretežno `[~]` (QA z izrezi). V viru »Pedvirz« [~] dvakrat (Anton h. 54; Maria h. 33; 1852) — dobesedno, brez sklepa. Dva vpisa Eva (h. 40, 2 leti) 24. in 28. 8. 1852 sta v viru ločeni vrstici — šteta oba, brez sklepa o morebitni podvojitvi (preveriti v QA).
+**Opažanja dela 41 (01735):** 22 gribljskih vpisov; branja pretežno `[~]` (QA z izrezi). V viru »Pedvirz« [~] dvakrat (Anton h. 54; Maria h. 33; 1852) — dobesedno, brez sklepa. **QA (2× izrez b123): domnevna podvojitev Eve (h. 40) razrešena — v viru je le ena vrstica Eva (28. 8. 1852, h. 40, 2 leti), njen kraj pa je »dto« za vrstico nad njo (Anna Cajnar, Krasinec), torej ni gribljska in ni šteta; v prvem prepisu je bila pomotoma šteta dvakrat med gribljske. Namesto njiju sta zdaj vpisana v prvem prepisu izpuščena gribljska vpisa Mathias (18. 8. 1852, h. 12) in Georg (19. 8. 1852, h. 4), tako da število vpisov dela ostaja 22.**
 
 ## Knjiga 01735, del 42: slike b125–b127 (januar 1853 – september 1853)
 
@@ -2432,3 +2432,11 @@ Nov tiskan obrazec »Sterb-Buch«: datum smrti/pokopa, kraj, hišna št., ime in
 - Knjiga 04106 (1857–1885): 430 vpisov.
 - **Skupaj: 1374 gribljskih mrliških vpisov (1797–1885).**
 - Prepis je 1:1 po slikah; štejejo samo vpisi s krajem Griblje; negotova branja so označena `[~]`; sorodni priimki iz drugih krajev so zabeleženi le v opažanjih delov in niso šteti; brez sklepov o istovetnosti oseb.
+
+## Zaključni QA mrliške serije (2× izrezi)
+
+- **Kronologija 1815–1821 (01734):** preverjeno z branjem glav strani in primerjavo vseh vrstic. Knjiga ima v vezavi/skenu dve kronološki tekoči zaporedji s tekočim številčenjem strani: str. 139 (b137) se začne septembra 1817 in teče do aprila 1821 (b148), nato str. 151 (b149) znova januarja 1815 in teče naprej. Primerjava imen in hišnih številk med blokoma (28 + 23 gribljskih vpisov) ne pokaže nobenega ponovljenega vpisa (0 prekrivanj ime+hiša) — ne gre za podvojen prepis, temveč za zaporedje v samem viru. Vsi vpisi ostanejo šteti, datumi dobesedno po glavah strani.
+- **Eva, avg. 1852 (01735, b123):** razrešeno — glej opažanja dela 41. Le ena vrstica, kraj Krasinec (»dto«), ni šteta; namesto dveh pomotoma štetih vpisov sta dodana dva dejanska gribljska (Mathias h. 12, Georg h. 4). Ob tem popravljena še ime »Eva« → »Anna« (23. 7. 1852, h. 21) in datum Antona Pedvirza (4. 9. 1852). Število vpisov serije se ne spremeni.
+- **Georg, 4. 7. 1873 (04106, b105/b106):** razrešeno — podvojitev v samem viru z navzkrižno referenco »Vide pag sequent.«; obe vrstici šteti kot zapisani, glej opažanja dela 35 knjige 04106.
+- **Oblike priimka (60 štetih vrstic s sorodno obliko):** zaporedje oblik v prepisu: Pesdirz (1815–1841), Peddirz (1827–1851), Pebdirz/Perdirz (1833–1836), nato Pedvirz (1842–1855, 21 vrstic). QA-pregled 2× izrezov stolpca z imeni (b074, b080, b084, b091, b094, b102, b109, b111, b119, b124, b126, b132, b136) pokaže, da črka za »Pe-« v kurzivi ostaja dvoumna (berljivo kot d/t/s) — zato vse oblike ostanejo prepisane dobesedno z `[~]`, brez normalizacije in brez sklepa, da gre za isti priimek.
+- Skupno število po QA: **1374** (nespremenjeno; −2/+2 na b123).

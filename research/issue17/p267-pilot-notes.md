@@ -3422,3 +3422,9 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 - **Knjiga 04106 ZAKLJUČENA:** 430 gribljskih vpisov (1857–1885).
 - **Mrliška serija 1797–1885 ZAKLJUČENA:** 01734 = 342, 01735 = 602, 04106 = 430; **skupaj 1374 vpisov** v `p271`.
 - Odprto ostaja le še zaključni QA (glej seznam odprtih točk v `p271`/§-ih): kronologija 1815–1821 v 01734, možni podvojitvi (Eva h. 40, 1852; Georg h. 51, 1873), obdobje 1845–1856 z izrezi, oblika »Pedvirz«.
+
+### §585 (P1031): Zaključni QA mrliške serije (2× izrezi)
+
+- Izdelani 2× izrezi (stolpec z imeni / sporni vrstici) za 01734 b137/b149/b160, 01735 b123 in vzorec »Pedvirz« (b074–b136) ter pregled 04106 b105/b106.
+- Razrešeno: (1) kronologija 1815–1821 v 01734 = dve zaporedji v viru (str. 139→1817, str. 151→1815), 0 ponovljenih gribljskih vpisov; (2) Eva h. 40 (1852) je ena sama vrstica s krajem Krasinec — ni šteta; namesto nje dodana Mathias (18. 8. 1852, h. 12) in Georg (19. 8. 1852, h. 4), popravka Anna (23. 7.) in Anton Pedvirz (4. 9.); (3) Georg 4. 7. 1873 je podvojitev v viru z »Vide pag sequent.«; (4) oblika za »Pe-« v kurzivi ostaja dvoumna — 21 vrstic »Pedvirz« (1842–1855) ostane dobesedno z `[~]`, brez normalizacije.
+- Skupaj ostaja **1374** vpisov. Odprto za morebitni poznejši QA: celoten ponovni prepis vseh `[~]` branj 1845–1856 (ta pregled je zajel sporne točke in vzorec, ne vseh vrstic).
