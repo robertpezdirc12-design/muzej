@@ -3690,3 +3690,10 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 
 - Letne omembe »Cholera« (1850/1855/1873) in »Blattern« (1874/1875/1881) v zanimivostih so gumbi: nastavijo serijo mrličev, iskani izraz, filter leta in pomik na brskalnik. Tudi trojni zapis Stukler (5. 12. 1836, h. 30) je gumb — iskanje po datumu + leto + hiša (samo priimek bi dal 5 zadetkov istega leta in hiše).
 - QA qa-p1051 razširjen: klik vsake omembe mora dati natanko objavljeno število zadetkov (16 Cholera, 5 Blattern, 3 Stukler) — 263/263 zeleno; tsc 0, eslint 0 problemov.
+
+### §636 (P1082): Filter dvojnih krstov isti dan
+
+- Generator krstnim zapisom doda zastavico `tw`: zapis je eden od dveh krstov isti dan istemu paru (datum+oče+mati, natanko 2; kot šteje `FULL_HIGHLIGHTS.twinBaptismGroups` = 10 skupin) — 20 zapisov od 1586.
+- UI: potrditveno polje »samo dvojni krsti isti dan (20)« v brskalniku (tudi v »počisti vse filtre«), opomba o dvojnih krstih v zanimivostih pa je zdaj gumb, ki ta pogled odpre. Brez sklepa o dvojčkih v današnjem pomenu, kot doslej.
+- Verifikator p1065 ima 20. kontrolo (število `tw` neodvisno iz CSV); qa-p1051 preverja `tw` = 2 × št. skupin in samo pri krstih.
+- QA 263/263 zeleno, verifikator 20/20; tsc 0, eslint 0 problemov; generator determinističen.

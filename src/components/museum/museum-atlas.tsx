@@ -4407,6 +4407,7 @@ function FullTranscripts1797() {
   const [uncertainOnly, setUncertainOnly] = useState(false);
   const [noHouseOnly, setNoHouseOnly] = useState(false);
   const [sortDir, setSortDir] = useState<"asc" | "desc">("asc");
+  const [twinOnly, setTwinOnly] = useState(false);
   useEffect(() => {
     // P1067: ob prihodu iz tabele hiš se pomakni na brskalnik vpisov
     if (houseFilter !== null) {
@@ -4424,11 +4425,12 @@ function FullTranscripts1797() {
         (bookFilter === "all" || r.book === bookFilter || (bookFilter === "m-reg" && r.s === "m")) &&
         (!uncertainOnly || r.u) &&
         (!noHouseOnly || r.hs.length === 0) &&
+        (!twinOnly || r.tw) &&
         (yearFilter === null || r.y === yearFilter) &&
         (houseFilter === null || r.hs.includes(houseFilter)) &&
         (needle === "" || `${r.title} ${r.detail} ${r.date} ${r.book} h. ${r.house}`.toLowerCase().includes(needle)),
     );
-  }, [series, rq, houseFilter, yearFilter, bookFilter, uncertainOnly, noHouseOnly]);
+  }, [series, rq, houseFilter, yearFilter, bookFilter, uncertainOnly, noHouseOnly, twinOnly]);
   const [recLimit, setRecLimit] = useState(100);
   const orderedRecords = sortDir === "asc" ? records : [...records].reverse();
   const shownRecords = orderedRecords.slice(0, recLimit);
@@ -4941,10 +4943,27 @@ function FullTranscripts1797() {
               </li>
             ))}
             <li>
-              {t(
-                `Isti dan sta bila istemu paru staršev krščena dva otroka v ${FULL_HIGHLIGHTS.twinBaptismGroups} primerih (kot zapisano; brez sklepa o dvojčkih v današnjem pomenu).`,
-                `Two children of the same parents were baptised on the same day in ${FULL_HIGHLIGHTS.twinBaptismGroups} cases (as written; no conclusion about twins in the modern sense).`,
-              )}
+              <button
+                onClick={() => {
+                  setSeries("b");
+                  setTwinOnly(true);
+                  setRq("");
+                  setYearFilter(null);
+                  setHouseFilter(null);
+                  setBookFilter("all");
+                  setUncertainOnly(false);
+                  setNoHouseOnly(false);
+                  setRecLimit(100);
+                  document.getElementById("full-records-browser")?.scrollIntoView({ behavior: "smooth", block: "start" });
+                }}
+                className="rounded px-1 text-left text-primary hover:bg-accent hover:underline"
+                title={t("Prikaži te zapise v brskalniku", "Show these records in the browser")}
+              >
+                {t(
+                  `Isti dan sta bila istemu paru staršev krščena dva otroka v ${FULL_HIGHLIGHTS.twinBaptismGroups} primerih (kot zapisano; brez sklepa o dvojčkih v današnjem pomenu).`,
+                  `Two children of the same parents were baptised on the same day in ${FULL_HIGHLIGHTS.twinBaptismGroups} cases (as written; no conclusion about twins in the modern sense).`,
+                )}
+              </button>
             </li>
           </ul>
         </div>
@@ -5029,6 +5048,14 @@ function FullTranscripts1797() {
             <option value="asc">{t("starejši najprej", "oldest first")}</option>
             <option value="desc">{t("novejši najprej", "newest first")}</option>
           </select>
+          <label className="flex cursor-pointer items-center gap-1.5 rounded-md border bg-background px-3 py-1.5 text-sm">
+            <input
+              type="checkbox"
+              checked={twinOnly}
+              onChange={(e) => { setTwinOnly(e.target.checked); setRecLimit(100); }}
+            />
+            {t("samo dvojni krsti isti dan (20)", "same-day double baptisms only (20)")}
+          </label>
           <input
             value={rq}
             onChange={(e) => { setRq(e.target.value); setRecLimit(100); }}
@@ -5075,7 +5102,7 @@ function FullTranscripts1797() {
         >
           {t("Izvozi vse zadetke (CSV)", "Export all matches (CSV)")}
         </button>
-        {(series !== "all" || rq.trim() !== "" || houseFilter !== null || yearFilter !== null || bookFilter !== "all" || uncertainOnly || noHouseOnly) && (
+        {(series !== "all" || rq.trim() !== "" || houseFilter !== null || yearFilter !== null || bookFilter !== "all" || uncertainOnly || noHouseOnly || twinOnly) && (
           <>
             {" · "}
             <button
@@ -5087,6 +5114,7 @@ function FullTranscripts1797() {
                 setBookFilter("all");
                 setUncertainOnly(false);
                 setNoHouseOnly(false);
+                setTwinOnly(false);
                 setRecLimit(100);
               }}
               className="font-medium text-primary hover:underline"

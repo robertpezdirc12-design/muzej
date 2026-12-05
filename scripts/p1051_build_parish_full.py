@@ -435,7 +435,8 @@ for r in kr:
     records.append({'s': 'b', 'y': year_of(r['datum']), 'date': r['datum'], 'book': r['knjiga'],
                     'img': r['slika'], 'house': r['hisa'], 'hs': [r['hisa']] if r['hisa'].isdigit() else [],
                     'title': r['otrok'], 'detail': detail,
-                    'u': any('[~]' in (r[f] or '') for f in ('datum', 'otrok', 'hisa', 'oce', 'mati', 'botri'))})
+                    'u': any('[~]' in (r[f] or '') for f in ('datum', 'otrok', 'hisa', 'oce', 'mati', 'botri')),
+                    'tw': bool(r['oce']) and len(_bapt_groups.get((r['datum'], r['oce'], r['mati']), [])) == 2})
 for r in po:
     houses = ' · '.join(x for x in (
         f"ženin h. {r['zenin_hisa_griblje']}" if (r['zenin_hisa_griblje'] or '').isdigit() else '',
@@ -444,7 +445,7 @@ for r in po:
     records.append({'s': 'm', 'y': int(r['leto']) if r['leto'].isdigit() else None, 'date': r['datum'],
                     'book': '', 'img': '', 'house': '', 'hs': sorted(set(mhs)),
                     'title': f"{r['zenin']} — {r['nevesta']}", 'detail': houses,
-                    'u': any('[~]' in (r[f] or '') for f in ('datum', 'zenin', 'nevesta'))})
+                    'u': any('[~]' in (r[f] or '') for f in ('datum', 'zenin', 'nevesta')), 'tw': False})
 for r in mr:
     detail = ' · '.join(x for x in (
         r['spol'], f"{r['starost']} let".replace(' let let', ' let') if r['starost'] else '',
@@ -452,7 +453,7 @@ for r in mr:
     records.append({'s': 'd', 'y': year_of(r['datum']), 'date': r['datum'], 'book': r['knjiga'],
                     'img': r['slika'], 'house': r['hisa'], 'hs': [r['hisa']] if r['hisa'].isdigit() else [],
                     'title': r['pokojni'], 'detail': detail,
-                    'u': any('[~]' in (r[f] or '') for f in ('datum', 'pokojni', 'hisa', 'spol', 'starost', 'vzrok_opomba'))})
+                    'u': any('[~]' in (r[f] or '') for f in ('datum', 'pokojni', 'hisa', 'spol', 'starost', 'vzrok_opomba')), 'tw': False})
 records = [r for r in records if r['y']]
 records.sort(key=lambda r: (r['y'], r['s'], r['date'], r['title']))
 
@@ -463,7 +464,7 @@ rlines = [
     '',
     'export interface FullRecord {',
     '  s: "b" | "m" | "d"; y: number; date: string; book: string; img: string;',
-    '  house: string; hs: string[]; title: string; detail: string; u: boolean;',
+    '  house: string; hs: string[]; title: string; detail: string; u: boolean; tw: boolean;',
     '}',
     '',
     f'export const FULL_RECORDS: FullRecord[] = {ts(records)};',

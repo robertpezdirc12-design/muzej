@@ -103,6 +103,10 @@ if records:
     )
     got_nh = tuple(sum(1 for r in records if r['s'] == s and not r['hs']) for s in 'bmd')
     check('zapisi brez hiše b/m/d', got_nh, exp_nh)
+    # P1082: dvojni krsti isti dan istemu paru (skupine po datum+oče+mati, natanko 2)
+    groups = collections.Counter((r['datum'], r['oce'], r['mati']) for r in kr if r['oce'])
+    exp_tw = 2 * sum(1 for v in groups.values() if v == 2)
+    check('zapisi dvojni krsti (tw)', sum(1 for r in records if r.get('tw')), exp_tw)
 
 years = load_ts(TS1, r'export const FULL_YEARS: FullYear[]')
 if years:

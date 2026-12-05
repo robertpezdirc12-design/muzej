@@ -188,13 +188,19 @@ export function parishFullChecks(
       errors.push(`večkratni zapis ${m.date}: ${hits.length} zadetkov namesto ${m.names.length}`);
   }
 
+  // P1082: zastavica dvojnih krstov tw (skupine isti dan + ista starša, natanko 2)
+  const twRecs = FULL_RECORDS.filter((r) => r.tw);
+  if (twRecs.length !== 2 * FULL_HIGHLIGHTS.twinBaptismGroups)
+    errors.push(`tw zapisi ≠ ${2 * FULL_HIGHLIGHTS.twinBaptismGroups} (${twRecs.length})`);
+  if (twRecs.some((r) => r.s !== "b")) errors.push("tw zapisi tudi izven krstov");
+
   push(
     "qa-p1051-parish-full-1797-1885",
     "P1051: POLNI PREPISI MATRIK GRIBLJE 1797–1885 v muzeju — krsti 1586 (01729/01730/01731/04104) · poroke 242 (1828–1873) · mrliči 1374 (01734/01735/04106) · 82 hišnih številk, 71 v vseh treh serijah · samo omembe hiš, brez rodoslovnih sklepov",
     "P1051: FULL PARISH TRANSCRIPTS OF GRIBLJE 1797–1885 in the museum — baptisms 1586 · marriages 242 (1828–1873) · deaths 1374 · 82 house numbers, 71 in all three series · house mentions only, no genealogical conclusions",
     errors.length === 0,
     errors.length === 0
-      ? "P1051–P1081: 1586/242/1374 ✓ · 82 hiš / 71 v vseh treh ✓ · kazali 812/254 + 1500/271 ✓ · brskalnik: 3202 vpisov, filtri serija/leto/hiša/knjiga/[~]/brez hiše (45) + počisti vse + razčlenitev + sortiranje + CSV negotovo + kliki knjiga/najstarejši/zanimivosti→brskalnik ✓ · demografija 1374 ✓ · sezonskost feb 138 / nov 176 / avg 155 ✓ · [~] mrliči 948 ✓ · letni potek 89 let ✓ · zanimivosti: Krisan 100 ✓ · imena: Maria 247 ✓ · poroke: oboje 96/242 ✓ · verifikator p1065: 19/19 ✓ · hiše 1825×matrike: 62 ✓ · README p267 posodobljen ✓ · eslint brez opozoril ✓"
+      ? "P1051–P1082: 1586/242/1374 ✓ · 82 hiš / 71 v vseh treh ✓ · kazali 812/254 + 1500/271 ✓ · brskalnik: 3202 vpisov, filtri serija/leto/hiša/knjiga/[~]/brez hiše (45)/dvojni krsti (20) + počisti vse + razčlenitev + sortiranje + CSV negotovo + kliki knjiga/najstarejši/zanimivosti→brskalnik ✓ · demografija 1374 ✓ · sezonskost feb 138 / nov 176 / avg 155 ✓ · [~] mrliči 948 ✓ · letni potek 89 let ✓ · zanimivosti: Krisan 100 ✓ · imena: Maria 247 ✓ · poroke: oboje 96/242 ✓ · verifikator p1065: 20/20 ✓ · hiše 1825×matrike: 62 ✓ · README p267 posodobljen ✓ · eslint brez opozoril ✓"
       : errors.join("; "),
   );
 }
