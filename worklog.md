@@ -8983,3 +8983,8 @@ Branje s22 (534595 B, 2123×1500, md5 **e66f3d8aa2ede04a793bc99f745641a1**) — 
 
 - **UI:** pod tabelo hiš skozi tri serije sta število prikazanih hiš in vsote prikazanega izbora po serijah/skupaj (posodobitev ob iskanju in sortiranju).
 - **QA:** **263/263 zeleno**; tsc 0, eslint 0 problemov.
+
+## P1104 — DOKUMENTACIJA POSODOBLJENA NA P1103 — 2026-12-05
+
+- **Gradivo:** `p267-griblje-README.md` (Spletni muzej) in `p272` povzetek opisujeta stanje P1051–P1103, vključno s CI-verifikatorjem; popravljeno pojasnilo vsot porok v §657.
+- **QA:** **263/263 zeleno**; verifikator 42/42; tsc 0 napak.
