@@ -2376,3 +2376,16 @@ Nov tiskan obrazec »Sterb-Buch«: datum smrti/pokopa, kraj, hišna št., ime in
 | b196 | 5. 10. 1884 | Maria Princ | 69 | ž | 2 mes. | Fraisen |
 
 **Opažanja dela 65 (04106):** 10 gribljskih vpisov; brez oblike Pezdirc/Pezdirc. Od b194 nov tiskan obrazec »Sterb-Register«.
+
+## Knjiga 04106, del 66: slike b197–b199 (oktober 1884–februar 1885)
+
+| Slika | Datum smrti | Pokojni/-a | Hiša | Spol | Starost | Vzrok / opomba |
+|---|---|---|---|---|---|---|
+| b197 | 28. 10. 1884 | [brez imena; v sili krščen otrok] | 78 | [~] | — | brez vpisanega vzroka |
+| b197 | 7. 11. 1884 | Mathias Bordarič [~] | 49 | m | 8 dni | Schwäche |
+| b198 | 19. 12. 1884 | Agnes [priimek ~] | 8 | ž | 1 dan | Schwäche |
+| b198 | 28. 12. 1884 | Nikolaus [priimek ~] | 76 | m | 5 | Angina |
+| b199 | 5. 1. 1885 | Mathias Dragoš | 1 | m | 10 mes. | Diphtheritis |
+| b199 | 1. 2. 1885 | Martin Papič [~] | 31 | m | 3 dni | Schwäche |
+
+**Opažanja dela 66 (04106):** 6 gribljskih vpisov; brez gribljske oblike Pezdirc/Pezdirc. Nešteta sorodna vpis: Franz Pezdirc (29. 10. 1884, Gradac, h. 26, 11 mes.) — le tu, brez sklepa.

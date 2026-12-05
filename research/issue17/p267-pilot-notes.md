@@ -3397,3 +3397,9 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 - V `p271` dodan del 65 knjige 04106: slike b194–b196 (april–oktober 1884), 10 gribljskih vpisov; skupaj zdaj 1354 vpisov.
 - Od b194 nov obrazec »Sterb-Register«; brez oblike Pezdirc/Pezdirc.
 - Naslednji korak: 04106 b197 naprej.
+
+### §581 (P1027): Mrliški prepis 04106 b197–b199
+
+- V `p271` dodan del 66 knjige 04106: slike b197–b199 (oktober 1884–februar 1885), 6 gribljskih vpisov; skupaj zdaj 1360 vpisov.
+- Brez gribljske oblike Pezdirc; neštet Franz Pezdirc (Gradac, okt. 1884).
+- Naslednji korak: 04106 b200 naprej.
