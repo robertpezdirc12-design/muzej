@@ -3289,3 +3289,9 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 - V `p271` dodan del 47 knjige 04106: slike b140–b142 (september–december 1876), 6 gribljskih vpisov; skupaj zdaj 1237 vpisov.
 - Oblika »Pezdirc«: Katharina (sep. 1876, h. 53); nešteta Katharina Pezdirc (Klošter, sep. 1876).
 - Naslednji korak: 04106 b143 naprej.
+
+### §563 (P1009): Mrliški prepis 04106 b143–b145
+
+- V `p271` dodan del 48 knjige 04106: slike b143–b145 (januar–junij 1877), 3 gribljski vpisi; skupaj zdaj 1240 vpisov. Sliki b143/b144 brez zanesljivo gribljskih vpisov.
+- Oblika »Pezdirc«: Catharina (apr. 1877, h. 42).
+- Naslednji korak: 04106 b146 naprej.

@@ -2133,3 +2133,13 @@ Nov tiskan obrazec »Sterb-Buch«: datum smrti/pokopa, kraj, hišna št., ime in
 | b142 | 17. 12. 1876 | Anna [priimek ~] | 16 | ž | 3 | Auszehrung |
 
 **Opažanja dela 47 (04106):** 6 gribljskih vpisov. Oblika »Pezdirc«: Katharina (17. 9. 1876, h. 53, 2 leti). Neštet sorodni vpis: Katharina Pezdirc (13. 9. 1876, Klošter, h. 52, 3½ leta) — le tu, brez sklepa.
+
+## Knjiga 04106, del 48: slike b143–b145 (januar–junij 1877)
+
+| Slika | Datum smrti | Pokojni/-a | Hiša | Spol | Starost | Vzrok / opomba |
+|---|---|---|---|---|---|---|
+| b145 | 29. 4. 1877 | Catharina Pezdirc | 42 | ž | 53 | Asthma |
+| b145 | 8. 5. 1877 | Barbara [priimek ~] | 18 | ž | 85 | Auszehrung |
+| b145 | 22. 6. 1877 | Maria [priimek ~] | 31 | ž | 73 | Altersschwäche |
+
+**Opažanja dela 48 (04106):** 3 gribljski vpisi; sliki b143 in b144 brez zanesljivo gribljskih vpisov. Oblika »Pezdirc«: Catharina (29. 4. 1877, h. 42, 53 let).
