@@ -4406,6 +4406,7 @@ function FullTranscripts1797() {
   const [bookFilter, setBookFilter] = useState<string>("all");
   const [uncertainOnly, setUncertainOnly] = useState(false);
   const [noHouseOnly, setNoHouseOnly] = useState(false);
+  const [sortDir, setSortDir] = useState<"asc" | "desc">("asc");
   useEffect(() => {
     // P1067: ob prihodu iz tabele hiš se pomakni na brskalnik vpisov
     if (houseFilter !== null) {
@@ -4429,7 +4430,8 @@ function FullTranscripts1797() {
     );
   }, [series, rq, houseFilter, yearFilter, bookFilter, uncertainOnly, noHouseOnly]);
   const [recLimit, setRecLimit] = useState(100);
-  const shownRecords = records.slice(0, recLimit);
+  const orderedRecords = sortDir === "asc" ? records : [...records].reverse();
+  const shownRecords = orderedRecords.slice(0, recLimit);
   const recCounts = {
     b: records.filter((r) => r.s === "b").length,
     m: records.filter((r) => r.s === "m").length,
@@ -4948,6 +4950,15 @@ function FullTranscripts1797() {
             />
             {t("samo brez hišne številke (45)", "no house number only (45)")}
           </label>
+          <select
+            value={sortDir}
+            onChange={(e) => { setSortDir(e.target.value as "asc" | "desc"); setRecLimit(100); }}
+            className="rounded-md border bg-background px-3 py-1.5 text-sm"
+            aria-label={t("Smer sortiranja", "Sort order")}
+          >
+            <option value="asc">{t("starejši najprej", "oldest first")}</option>
+            <option value="desc">{t("novejši najprej", "newest first")}</option>
+          </select>
           <input
             value={rq}
             onChange={(e) => { setRq(e.target.value); setRecLimit(100); }}
@@ -4967,7 +4978,7 @@ function FullTranscripts1797() {
             const esc = (v: string) => `"${v.replace(/"/g, '""')}"`;
             const rows = [
               ["serija", "leto", "datum", "knjiga", "slika", "hise", "negotovo", "zapis", "podrobnosti"].join(","),
-              ...records.map((r) =>
+              ...orderedRecords.map((r) =>
                 [
                   r.s === "b" ? "krst" : r.s === "m" ? "poroka" : "smrt",
                   String(r.y),

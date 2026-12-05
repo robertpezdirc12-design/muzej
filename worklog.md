@@ -8853,3 +8853,8 @@ Branje s22 (534595 B, 2123×1500, md5 **e66f3d8aa2ede04a793bc99f745641a1**) — 
 
 - **Koda:** odstranjena neuporabljena `eslint-disable` vrstica (P1067); eslint za datoteki matrik zdaj 0 problemov.
 - **QA:** **263/263 zeleno**; tsc 0 napak.
+
+## P1079 — SORTIRANJE BRSKALNIKA VPISOV — 2026-12-05
+
+- **UI:** izbira smeri sortiranja (starejši/novejši najprej) za prikaz in CSV-izvoz brskalnika.
+- **QA:** **263/263 zeleno**; tsc 0, eslint 0 problemov.

@@ -3675,3 +3675,8 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 
 - Odstranjena neuporabljena vrstica `eslint-disable-line react-hooks/exhaustive-deps` pri pomiku na brskalnik (P1067) — edino preostalo opozorilo v datotekah spletne objave matrik. `eslint` za `museum-atlas.tsx` in `qa-parish-full.ts` zdaj javi 0 problemov (prej 0 napak, 1 opozorilo).
 - QA 263/263 zeleno; tsc 0 napak.
+
+### §633 (P1079): Sortiranje brskalnika vpisov
+
+- Brskalnik ima izbiro smeri: »starejši najprej« (privzeto, kot doslej) ali »novejši najprej«. Izbrana smer velja za prikaz in za CSV-izvoz; filtri in štetja se ne spremenijo.
+- QA 263/263 zeleno; tsc 0 napak, eslint 0 problemov.
