@@ -3498,3 +3498,8 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 
 - Iz registra izdelana `p273-griblje-mrlici-hise-casovnica.md` (79 hiš, 26 vpisov brez hiše) in `p273-griblje-mrlici-kazalo.md` (812 vpisov pod 254 zapisi priimkov; generator `p273_build_mrlici_derived.py`). Priimki dobesedno, brez združevanja.
 - Kazalo je pokazalo netočnost v zaključnem QA-besedilu `p271`: štetih vrstic z obliko »Pedvirz« (1842–1855) je **24**, ne 21 (prešteto iz registra: b074×2, b080, b084, b091, b092, b094, b102×2, b109×2, b110×2, b111, b118, b119, b123, b124, b125, b126, b130, b132, b136×2). Besedilo v `p271` popravljeno; oblika še vedno ostane dobesedna z `[~]`, brez sklepa.
+
+### §602 (P1048): Pregled negotovih branj mrličev + kontrola kakovosti korpusa
+
+- Nova datoteka `p274-griblje-mrlici-negotova-branja.md` (generator `p274_build_mrlici_negotova.py`): 948/1374 vrstic ima vsaj en `[~]` — po knjigah 01734: 203/342, 01735: 591/602, 04106: 154/430; po poljih: vzrok 798, ime/priimek 229, starost 73, spol 26, hiša 13, datum le 5 (vse vsebinsko utemeljene, navedene v dokumentu; ostanejo).
+- Avtomatska kontrola obeh registrov (krsti + mrliči): **0 točnih dvojnikov**, **0 vrstic brez letnice**; števili 1586/1374 nespremenjeni.
