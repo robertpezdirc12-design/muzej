@@ -3487,3 +3487,9 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 - Prebrane b137–b143: ujemanje (tudi Anton Posalle, jun. 1856, h. 1, 28 let); odstranjene zadnje datumske `[~]`.
 - **Celoten ponovni pregled obsega b086–b143 (348 vpisov, 1845–1856) je s tem zaključen** (paketi §587–§599): datumi/hiše/spoli/starosti potrjeni (datumskih `[~]` v obsegu: 0); priimki in vzroki, ki niso enoznačni, ostanejo `[~]` (341 od 348 vrstic ima še vsaj eno tako oznako — pretežno priimek ali vzrok).
 - Skupno ostaja **1374** vpisov. S tem je zaključni QA mrliške serije v celoti opravljen; odprtih QA točk ni več.
+
+### §600 (P1046): Kontrola skladnosti in muzejski povzetek krstov/mrličev
+
+- Preverjena štetja po vrsticah: krsti 1586 (01729=516, 01730=352, 01731=425, 04104=293), mrliči 1374 (01734=342, 01735=602, 04106=430) — skladno z registri in PR-opisom. (Opomba: pri štetju je treba glave delov 04104 brati s pravilnim vzorcem — del 1 ima v naslovu letnico v oklepaju.)
+- PR #76: `MERGEABLE`, checka `build` in `sync` SUCCESS (mergeStateStatus UNSTABLE zaradi nevtralnega AI-reviewer checka).
+- Novi datoteki: `p272-griblje-krsti-mrlici-povzetek.md` (muzejski povzetek, statistika izpeljana iz prepisov) in `p272-griblje-mrlici-register.csv` + generator `p272_build_mrlici_csv.py` (1374 vrstic). `p267-griblje-README.md` dopolnjen s preglednico krstov/mrličev.

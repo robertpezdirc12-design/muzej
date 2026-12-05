@@ -1,0 +1,1375 @@
+knjiga,slika,datum,pokojni,hisa,spol,starost,vzrok_opomba
+01734,b100,22. 11. 1797,Dorothea Bederz [~],,ž,42 [~],pokop pri sv. Martinu [~]
+01734,b100,30. 12. 1797,Anna Drinez [~],74,ž,12,
+01734,b100,6. 3. 1798,Marcus Paderz,24,m,14 [~],
+01734,b100,9. 3. 1798,Michael Paderz,5 [~],m,8 [~],pokop pri sv. Vidu [~]
+01734,b100,24. 3. 1798,Maria Simez,33,ž,60,phthisis [~]
+01734,b100,3. 4. 1798,Michael Simech,,m,1,
+01734,b100,5. 4. 1798,Catharina Savab [~],7 [~],ž,31,phrenosis [~]
+01734,b100,22. 4. 1798,Dorothea ... [~],,ž,72,hectica
+01734,b100,24. 4. 1798,Georgius Kristian,23 [~],m,38 [~],
+01734,b100,26. 4. 1798,Anna Krishan,3,ž,4,
+01734,b101,10. 5. 1798,Catharina [~],5,ž,12 [~],
+01734,b101,12. 5. 1798,Joannes [~],8,m,7 [~],v viru tudi rdeča številka 39 [~]
+01734,b101,26. 5. 1798,Maria Lukinich [~],20,ž,5,
+01734,b101,30. 5. 1798,Joannes [~],6,m,5 [~],kraj zapisan »Drible«
+01734,b101,3. 6. 1798,Catharina [~],12,ž,9,
+01734,b101,16. 6. 1798,Mathias Schimegh [~],17,m,2,
+01734,b101,1. 7. 1798,Mathia Bosheg [~],12,m,2,
+01734,b101,6. 7. 1798,Michael Schimez,17,m,1,
+01734,b101,12. 7. 1798,Ana [~],7,ž,1,
+01734,b101,17. 7. 1798,Michael Fellak [~],9 (tudi 16) [~],m,2½,
+01734,b101,25. 8. 1798,Joannes [~],37,m,6,
+01734,b102,23. 9. 1798,Mathe Filak [~],9,m,3,
+01734,b102,4. 10. 1798,Dora Krishan,43,ž,54,
+01734,b102,21. 11. 1798,Georgius [~],9,m,14 [~],vpis zelo zbledel
+01734,b102,26. 11. 1798,Jure Shimuz [~],26,m,15,
+01734,b103,16. 2. 1799,Maria Krishan,9,ž,45,
+01734,b103,18. 3. 1799,Mathe [~],4,m,2 mes. [~],
+01734,b103,20. 3. 1799,Mathe Vurih [~],24,m,50,
+01734,b103,29. 4. 1799,Mare Shimaz [~],23,ž,54,
+01734,b103,4. 7. 1799,Peter [~],5,m,2,
+01734,b103,16. 7. 1799,Ivan [~],28,m,4,
+01734,b103,29. 7. 1799,Peter Pezdirc,26,m,1,
+01734,b103,10. 8. 1799,Ivan Shimaz [~],17 [~],m,1,
+01734,b103,11. 8. 1799,Georg Pezdirc,27,m,4½ mes. [~],
+01734,b104,27. 8. 1799,Dora [~],13,ž,2,dysenteria
+01734,b104,22. 9. 1799,Mathe Brinz,15,m,24,
+01734,b104,25. 9. 1799,Mare Schimaz,,ž,60,
+01734,b104,28. 10. 1799,Dora Shimez,32,ž,14,
+01734,b105,14. 12. 1799,Ana Kralj [~],10,ž,7,
+01734,b105,14. 12. 1799,Ivan Krishan,16,m,6,vermes
+01734,b105,25. 12. 1799,Chatharina Pezdirc,38,ž,80,senectus
+01734,b105,29. 12. 1799,Anna Brinz,30,ž,30,febres
+01734,b105,12. 1. 1800,Dorothea Millik [~],13,ž,63,senectus
+01734,b105,13. 2. 1800,Michael Brinz,18,m,32,febres
+01734,b105,3. 3. 1800,Osvaldus Jerman [~],14,m,60,senectus
+01734,b105,3. 3. 1800,Anna Simmez,11,ž,6,febres
+01734,b105,14. 3. 1800,Georgius [~],38,m,56,hekticus [~]
+01734,b106,18. 5. 1800,Maria Brinz,15,ž,½,vermes
+01734,b106,2. 6. 1800,Mare Shimez,17,ž,1,
+01734,b107,19. 8. 1800,Georgius Krissan,3,m,½,"Joan Kokall, coop."
+01734,b107,22. 8. 1800,Maria Maletsh [~],19,ž,60,"Joan Kokall, coop."
+01734,b107,18. 10. 1800,Ana Krishan,2,ž,71,Mich. Ost... [~]
+01734,b107,21. 11. 1800,Mathia Malesitsch [~],19,m,70,"Joan Kokall, coop."
+01734,b107,23. 1. 1801,Mathe Loporoz [~],27,m,53¾ [~],"Joan Kokall, coop."
+01734,b108,6. 2. 1801,Ana Grisin [~],7,ž,15,Mich. Ost... [~]
+01734,b108,9. 2. 1801,Marko Krisan,36,m,40 [~],"Joan Kokall, coop."
+01734,b108,20. 2. 1801,Dorothea Brinz,38 [~],ž,40,
+01734,b108,9. 3. 1801,Maria Kraal,10,ž,56,
+01734,b108,10. 3. 1801,Anna Simez,11,ž,36,
+01734,b109,14. 6. 1801,Maria Feliak [~],9,ž,1,"Joan Kokall, coop."
+01734,b109,23. 6. 1801,Georg Febiak [~],9,m,1,»eodem die«
+01734,b109,23. 6. 1801,Joan Jakofschich [~],8,m,½,»eodem die«
+01734,b109,24. 6. 1801,Mathe Brinz,18,m,3,
+01734,b109,27. 6. 1801,Anna Vukamich [~],40,ž,5,
+01734,b109,2. 7. 1801,Joanes Shimez,39,m,4,
+01734,b109,9. 7. 1801,Ana [~],30,ž,4,
+01734,b110,15. 7. 1801,Georg Brulla [~],28,m,7,Mich. Ostronich [~]
+01734,b110,19. 7. 1801,Anna Jakofschich [~],36,ž,3,»eodem die«
+01734,b110,19. 7. 1801,Catharina Brulia [~],37,ž,1½,»eodem die«
+01734,b110,23. 7. 1801,Mathe Maletsich [~],19,m,3½,»ut supra«
+01734,b110,23. 7. 1801,Anna Brinz,14,ž,4,»eodem die«
+01734,b110,23. 7. 1801,Johan Brinz,14,m,½,»eodem die«
+01734,b110,26. 7. 1801,Joanes Straus [~],5,m,5,"Johan Kokall, coop."
+01734,b110,1. 8. 1801,Johan Brinz,14,m,70,
+01734,b110,6. 8. 1801,Barbara Millek,20,ž,2 [~],Michal Ostronich [~]
+01734,b110,12. 8. 1801,Maria Brinz,14,ž,7,"Johan Kokall, coop."
+01734,b110,23. 8. 1801,Ana Pezdirc,27,ž,11,"Joanes Kokall, coop."
+01734,b110,27. 8. 1801,Cath. Deklarich [~],28,ž,2½,
+01734,b110,11. 9. 1801,Joanes Kirishan [~],23,m,7,
+01734,b111,8. 2. 1802,Chatarina Pezdirc,35,ž,60,
+01734,b111,12. 11. 1802,Ana Brintz,14,ž,60 [~],
+01734,b111,12. 12. 1802,Georgius Lukanitsch,40,m,60,Michael Ostronitsch
+01734,b111,24. 12. 1802,Ana Pozderz [~],,ž,1½,
+01734,b111,20. 1. 1803,Georgig Krishan,44,m,55,
+01734,b112,5. 3. 1803,Mathias Lukinirk [~],40,m,2,
+01734,b112,15. 3. 1803,Ana Pezdirc,40,ž,60,"M. Starika, parochus"
+01734,b112,30. 8. 1803,Dorothea Fillak,9,ž,2,
+01734,b112,27. 10./11. 1803,Mathias Strebz [~],2,m,5½,Mich. Ostronich [~]
+01734,b112,12. 12. 1803,Mathias Brintz,14,m,25,
+01734,b113,21. 1. 1804,Anna Millek,14,ž,1,
+01734,b113,7. 2. 1804,Anna Poscheg,13,ž,1,
+01734,b113,12. 3. 1804,Catharina Fillak,11,ž,65,"Staricha, parochus [~]"
+01734,b113,21. 4. 1804,Georgius Shimez,11,m,68,
+01734,b113,19. 6. 1804,Georgius Jakofzhich [~],5,m,⅙ [~],
+01734,b113,22. 6. 1804,Catharina Pezdirc,7,ž,14 dni,v viru starost »14/365«
+01734,b114,2. 1. 1805,Anna Trafschich [~],,ž,64,"Dragosevich, cop. [~]"
+01734,b114,17. 9. 1805,Matheus Suab [~],8,m,58,Franciscus Bogovich
+01734,b114,9. 10. 1805,Anna Filak,32,ž,11½,»Nicolai Filak filia«
+01734,b115,1. 12. 1805,Nikol Millig [~],18,m,8,"Joan. Kure, parochus loci"
+01734,b115,1. 12. 1805,Maria Pehlitz [~],42,ž,24,"Fran. Bogovich, coop."
+01734,b115,1. 1. 1806,Barbara Kass [~],55,ž,24,"Fran. Bogovich, coop. loci"
+01734,b115,2. 1. 1806,Georgius Jakovich [~],8,m,8,
+01734,b117,3. 3. 1806,Mathias Poseg [~],14,m,2,"Fran. Bogovich, coop. loci"
+01734,b117,2. 4. 1806,Margaritha Brinz [~],25,ž,1½,»Michaelis Brinz f.« [~]
+01734,b117,10. 5. 1806,Georgius Lukinich [~],4,m,1 mes.,v viru starost »1/12«
+01734,b118,21. 5. 1806,Georgius Klobuchar [~],45,m,¼,»Georgi … f.l.«
+01734,b118,27. 5. 1806,Gregorius Pozderoz [~],38,m,94,
+01734,b118,28. 5. 1806,Petrus Jakovich [~],8,m,3,»Petri f.« [~]
+01734,b118,2. 7. 1806,Joannes Pozderz [~],24,m,2,»Joannis Pozderz filius« [~]
+01734,b118,19. 7. 1806,Catharina Kral,10,ž,30,"Fran. Bogovich, coop. loci"
+01734,b118,21. 7. 1806,Anna Kral,10,ž,2,»Joannis Kral f.l.«
+01734,b118,4. 8. 1806,Petrus Kral,33,m,60,
+01734,b118,14. 8. 1806,Joannes [~],12,m,2,»Nicolai … f.« [~]
+01734,b118,21. 9. 1806,Mathias Krall,19,m,5,
+01734,b118,6. 9. 1806,Anna Krall,10,ž,30,vrstni red datumov kot v viru
+01734,b118,24. 12. 1806,Catharina Poseg,11,ž,35,
+01734,b116,21. 7. 1806,Dorothea Vurich,6,ž,1½,"Mathias Staricha, parochus"
+01734,b116,27. 8. 1806,Joanes Krall,10,m,1,
+01734,b116,26. 9. 1806,Anna Schimetz,24,ž,1½,
+01734,b119,16. 3. 1807,Marcus Jakovich [~],5,m,40,"Fran. Bogovich, coop. loci"
+01734,b119,31. 3. 1807,Joannes Hunich [~],,m,5,»Joannis Hunich filius« [~]
+01734,b119,31. 3. 1807,Anna Hunich [~],,ž,6,»Joannis Hunich filia« [~]
+01734,b119,14. 4. 1807,Mathias Jakovich,5,m,8,»Mathiae Jakovich f.l.«
+01734,b119,24. 4. 1807,Maria Jakovich,5,ž,3,»Michaelis Jakovich f.l.«
+01734,b119,10. 5. 1807,Nicolaus [~],1,m,8,»Nicolai … f.l.«
+01734,b119,13. 5. 1807,Michael Jakovich,6,m,2,»Michaelis Jakovich filius legitimus«
+01734,b119,14. 5. 1807,Nicolaus Posegh,16,m,1,»Nicolai Posegh f.l.«
+01734,b119,30. 8. 1807,Georgius [~],42,m,60,"Fran. Bogovich, coop."
+01734,b120,16. 8. 1807,Georg Fillak,12,m,8,"Joan. Kure, parochus loci"
+01734,b120,26. 10. 1807,Catharina Klepaz,36,ž,90,"Fran. Bogovich, coop. loci"
+01734,b120,20. 3. 1808,Joannes Krisan,30,m,65,
+01734,b120,11. 4. 1808,Anna Filak,34,ž,4,»Joannis Filak f.l.«
+01734,b121,1. 5. 1808,Dorothea Shimez,35,ž,65,
+01734,b121,27. 5. 1808,Matheus Krisan,23,m,2 dni,v viru »2 die«
+01734,b121,31. 5. 1808,Maria [~],29,ž,4,»Nicolai … filia legitima«
+01734,b121,2. 6. 1808,Joan Kambisch [~],20,m,5 dni,v viru »5 dies«
+01734,b121,4. 6. 1808,Martin Brinz,21,m,nekaj dni [~],
+01734,b121,7. 6. 1808,Anna Brinz,29,ž,30,"Fran. Bogovich, coop. loci"
+01734,b121,31. 7. 1808,Maria Krisan,21,ž,100,"Fran. Bogovich, coop. loci"
+01734,b121,11. 9. 1808,Mathe Vurich,29,m,½ [~],
+01734,b121,13. 9. 1808,Anna [~],46,ž,½,»filia legitima …« [~]
+01734,b121,24. 9. 1808,Catharina Jakofschich,5,ž,70,"Joan. Kure, parochus loci"
+01734,b122,21. 1. 1809,Mathia et Catharina Brinz,26,m/ž,8 dni,v eni vrstici vpisana oba (v viru »8 dies«)
+01734,b122,1. 4. 1809,Maria Pahor [~],32,ž,51,"Joan Kure, parochus"
+01734,b122,21. 4. 1809,Maria Galatia [~],12,ž,35,
+01734,b122,5. 4. 1809,Joan Lukinitsch [~],4,m,5,v viru datum pred vpisom 10. 4. (Krasinec)
+01734,b122,6. 5. 1809,Dorothea Pezdirc,34,ž,80,v viru »Dorothea Pezdirc«
+01734,b122,22. 5. 1809,Catharina Krischann,28,ž,48,
+01734,b122,7. 6. 1809,Catharina Luxenitsch,4,ž,14 dni,v viru »14 dies«
+01734,b122,23. 7. 1809,Michael Boscheg,16,m,80,"Vincenz Brajer, coop."
+01734,b122,13. 8. 1809,Marco Desdiz [~],37,m,[~],
+01734,b122,20. 8. 1809,Mathe Schimetz,14,m,1,
+01734,b122,18. 9. 1809,Mathia Krischan,62,m,2 dni [~],
+01734,b122,21. 9. 1809,Jorra Schimetz,35,ž,2,
+01734,b122,7. 11. 1809,Margaretha Schlager,32,ž,60,
+01734,b122,17. 11. 1809,Maria Brinz,26,ž,80,
+01734,b123,3. 3. 1810,Dorothea Schimez,51,ž,45,
+01734,b123,17. 3. 1810,Catharina Chitleg [~],18,ž,2 mes.,v viru »2 menses«
+01734,b123,10. 4. 1810,Marco Urch,,m,2 mes.,v viru »2 menses«; hišna št. ni vpisana
+01734,b123,13. 5. 1810,Maria Malleschitsch,57,ž,21,"Vincenz Brajer, coop."
+01734,b123,22. 6. 1810,Anna Malleschitsch,57,ž,1½,
+01734,b123,20. 8. 1810,Anna Fesdiz,11,ž,4,"v viru »Anna Fesdiz«; Vincenz Brajer, coop."
+01734,b124,23. 10. 1810,Nicol Fillak,32,m,45,"Michael Mallitsch, coop."
+01734,b124,25. 10. 1810,Dorothea Jachlitsch [~],43,ž,35,"Joan Kure, parochus"
+01734,b124,8. 2. 1811,Nicolaus Filak,4,m,2½,
+01734,b124,1. 3. 1811,Marcus Filak,44,m,7,
+01734,b124,4. 3. 1811,Mare Filak,44,ž,½,
+01734,b124,12. 3. 1811,Marko Filak,11,m,28,
+01734,b124,20. 3. 1811,Ivan Pezdirc,37,m,2½,v viru »Ivan Pezdirc«
+01734,b124,25. 3. 1811,Mare Krall,10,ž,1,
+01734,b124,23. 4. 1811,Ivan Strausch [~],48,m,1½,"Joan Kure, parochus"
+01734,b124,24. 4. 1811,Ivan Schimez,35,m,1,
+01734,b124,29. 4. 1811,Mathe Jakouschitsch,6,m,1½,
+01734,b124,3. 5. 1811,Mathe Brinz,26,m,6 [~],enota starosti v viru nečitljiva
+01734,b124,10. 5. 1811,Mihal Jakouschitsch,6,m,1,
+01734,b125,15. 5. 1811,Joan Brinz,20,m,6 mes.,"Michael Mallitsch, coop."
+01734,b125,25. 5. 1811,Catharina Pezdirc,52,ž,½,v viru »Cathy PesdorZ«
+01734,b125,25. 5. 1811,Ivan Kambitsch,19,m,½,
+01734,b125,10. 6. 1811,Catharina Klobuscheg [~],58,ž,40,
+01734,b125,29. 7. 1811,Georg Brinz,20,m,2½,
+01734,b125,7. 9. 1811,Joannes Tillak,22,m,50,
+01734,b125,3. 12. 1811,Marko Pezdirc,53,m,70,v viru »Marko Pezdirc«
+01734,b126,21. 1. 1812,Catharina Lubinitz [~],19,ž,65,
+01734,b126,8. 2. 1812,Anna Jakofschitsch,9,ž,1½,
+01734,b126,3. 4. 1812,Dorothea Sakofschitsch,6,ž,80,
+01734,b126,17. 4. 1812,Georg Krischan,28,m,50,
+01734,b126,5. 6. 1812,Nicol Posheg,16,m,1,
+01734,b126,14. 6. 1812,Catharina Krischan,31 [~],ž,2,
+01734,b126,27. 6. 1812,Maria Krischan,31 [~],ž,70,
+01734,b126,5. 7. 1812,Anna Jakofschitsch,6,ž,¾,
+01734,b128,20. 10. 1812,Maria Schimez,35,ž,17,»Portans aquam cecidit et post … obiit« [~]
+01734,b128,30. 10. 1812,Joan Lukinitsch,4,m,2½,hydropicus
+01734,b128,26. 11. 1812,Georg Lukinitsch,4,m,6,hydropicus
+01734,b128,3. 12. 1812,Matthäus Pezdirc,51,m,5 dni,Debilitas; v viru »Matthaus Pezdirc«
+01734,b128,28. 12. 1812,Anna Millek,24,ž,3½,hydropicus [~]
+01734,b128,15. 2. 1813,Stanislaus Pezdirc,52,m,52,"Debilitas; v viru »Stanislaus Pezdirc«; Joan Kure, parochus"
+01734,b129,5. 3. 1813,Clara Dozhkovitsch [~],,ž,42,Cancrena; hišna št. ni vpisana
+01734,b129,10. 4. 1813,Anna Krischan,,ž,70,Senectus; hišna št. ni vpisana
+01734,b130,21. 5. 1813,Maria Brulla,51,ž,41,Debilitas
+01734,b130,29. 6. 1813,Maria Keishan [~],1,ž,80,Senectus
+01734,b130,20. 7. 1813,Michaël Posheg,17,m,2 mes.,Debilitas
+01734,b130,1. 8. 1813,Georgius Brinz,20,m,6 mes.,Debilitas
+01734,b132,26. 1. 1814,Georgius Millek,18,m,4,"hydropi; Michael Mallitsch, coop."
+01734,b133,20. 5. 1814,Maria Dehlitsch,11,ž,32,hectica
+01734,b133,10. 6. 1814,Mathias Keishan,3,m,60,Senectus
+01734,b134,24. 8. 1814,Maria Wurich,7,ž,47,Calores
+01734,b134,7. 10. 1814,Anna Krischan,27,ž,28,in partu
+01734,b135,9. 10. 1814,Nicolaus Shunitsch [~],1,m,50,"febres; Michael Mallitsch, coop."
+01734,b137,29. 9. 1817,Anna Hlebaz,2,ž,60,Senectus
+01734,b137,30. 10. 1817,Catharina Krishan,57,ž,57,Senectus
+01734,b137,7. 11. 1817,Joannes Schimez,18,m,57,Asma
+01734,b137,24. 12. 1817,Georg Fillak,34,m,79,Senectus
+01734,b138,8. 1. 1818,Maria Mullig,22,ž,52,"Febris Catharhalis; Carl Kuhn, coop."
+01734,b138,29. 1. 1818,Joan Burghart,55,m,67,Senectus
+01734,b138,4. 4. 1818,Catharina Shimez,49,ž,60,Debilitas
+01734,b139,12. 4. 1818,Dorothea Philak,60,ž,60,"vzrok nemško, nečitljivo [~]"
+01734,b139,27. 6. 1818,Georgius Pesdirz,11,m,1½,»Frais« (nem.); v viru »Georgius Pesdirz«
+01734,b139,5. 9. 1818,Georgius Klobutshar,48,m,6,vzrok nemško [~]
+01734,b140,19. 11. 1818,Mathias Lukanitsch,7,m,9,vzrok nemško [~]
+01734,b140,9. 1. 1819,Jochan Milley,29,m,13 dni,»Frais« (nem.)
+01734,b141,9. 2. 1819,Mathe Shimitz,60,m,84,vzrok nemško [~]
+01734,b141,20. 2. 1819,Catharina Brinz,24,ž,78,vzrok nemško [~]
+01734,b141,26. 2. 1819,Catharina Pilla,44,ž,40,»Ex Vet… Parochio Podzemelj« [~]; vzrok nemško [~]
+01734,b141,26. 3. 1819,Maria Philak,14,ž,56,vzrok nemško [~]
+01734,b142,22. 5. 1819,Anna Brinz,24,ž,10,vzrok nemško [~]
+01734,b142,17. 7. 1819,Georg Malleshitsch,30,m,40,vzrok nemško (pljučna bolezen) [~]
+01734,b142,4. 12. 1819,[brez imena],31,,,v viru »Von Marko … ein Kind« [~]; »tott geboren« (mrtvorojen)
+01734,b143,19. 12. 1819,Michael Shunitsch,1,m,9,"vzrok nemško [~]; Carolus Kuhn, coop."
+01734,b144,15. 6. 1820,Catharina Krishan,62,ž,8 mes.,vzrok nemško [~]
+01734,b144,21. 7. 1820,Margaretha Krall,15,ž,1½,»Frais« (nem.)
+01734,b146,9. 9. 1820,Marcus Russ,44,m,50,vzrok nemško [~]
+01734,b146,28. 9. 1820,Maria Jakofschitsch,8,ž,7,»Frais« (nem.)
+01734,b147,5. 12. 1820,Georgius Selko,60,m,4 dni,»Frais« (nem.)
+01734,b147,7. 12. 1820,Catharina Selko,60,ž,22,vzrok nemško [~]
+01734,b148,17. 3. 1821,Joanes Jankel,15,m,¼,debilitas
+01734,b148,21. 4. 1821,Catarina Malleschitsch,27,ž,51,febris Catharhalis
+01734,b149,19. 1. 1815,Marcus Millek,18,m,4,hydropicus
+01734,b150,8. 2. 1815,Georgius Wurich,7,m,31½ [~],hectica
+01734,b150,17. 2. 1815,Anna Brinz,22,ž,70,Senectus
+01734,b151,24. 6. 1815,Anna Pesdirz,52,ž,50,Senectus; v viru »Anna Pesdirz«
+01734,b152,17. 9. 1815,Dorothea Pezdirc,8,ž,73,Senectus; v viru »Dorothea Pezdirc«
+01734,b153,31. 1. 1816,Joannes Strauss,48,m,60,debilitas
+01734,b153,8. 3. 1816,Mathias Gallovez,58,m,14,»A natura hecticus« [~]
+01734,b153,21. 3. 1816,Catharina Jakoftschitsch,44,ž,1,debilitas
+01734,b155,26. 8. 1816,Dorothea Krishan,62,ž,42,febres
+01734,b155,30. 8. 1816,Anna Krishan,62,ž,4,debilitas
+01734,b155,22. 9. 1816,Petrus Jakofschitsch,28,m,60,Senectus
+01734,b156,10. 10. 1816,Maria Millik,29,ž,38,In partu
+01734,b156,31. 10. 1816,Petrus Schunitsch,1,m,2,Vermes
+01734,b156,23. 11. 1816,Barbara Krishan,62,ž,82,Senectus
+01734,b158,1. 5. 1817,Joanes Brulla,45,m,56,Senectus
+01734,b158,7. 6. 1817,Marcus Krishan,3,m,20,Hectic
+01734,b158,20. 6. 1817,Maria Deithlbich [~],33,ž,24,Ptisis
+01734,b158,8. 7. 1817,Maria Krishan,3,ž,24,Ptisis [~]
+01734,b159,19. 8. 1817,Chatarina Schunitsch,49,ž,67,vzrok (nem.) [~]
+01734,b159,4. 9. 1817,Dorothea Dragosh,3,ž,3 dni [~],vzrok [~]
+01734,b159,24. 9. 1817,Nicolaus Krishan,63,m,42,vzrok (nem.) [~]
+01734,b160,7. 7. 1821,Maria Shunitsch,1,ž,3½,vzrok (nem.) [~]
+01734,b160,11. 8. 1821,Barbara Strauss,41,ž,⅔ [~],»fraiß« [~]
+01734,b161,13. 10. 1821,Maria Strauss,42,ž,2,vzrok (nem.) [~]
+01734,b161,5. 1. 1822,Dorothea Krishan,63,ž,78,vzrok (nem.) [~]; spol po imenu
+01734,b162,12. 2. 1822,Catharina Brinz,24,ž,26,vzrok (nem.) [~]
+01734,b162,10. 3. 1822 [~],Nicolaus Jakoftschitsch,8,m,6½,vzrok (nem.) [~]
+01734,b163,27. 7. 1822,Marcus Strauss,41,m,8 dni,vzrok (nem.) [~]
+01734,b163,16. 8. 1822,Dorothea Krissann,37,ž,5,vzrok (nem.) [~]
+01734,b163,18. 8. 1822,Catharina Krischam,66,ž,1½,vzrok (nem.) [~]
+01734,b164,30. 1. 1823,Stanislaus Krishan,44,m,74,vzrok (nem.) [~]
+01734,b164,10. 3. 1823,Petrus Shimez,49,m,½,Frais
+01734,b164,23. 3. 1823,Anna Krishan,37,ž,½,vzrok (nem.) [~]
+01734,b164,25. 3. 1823,Marcus Pesdirz,45,m,88,vzrok (nem.) [~]; v viru »Marcus Pesdirz«
+01734,b164,11. 4. 1823,Maria Shimez,39,ž,11,Abzehrung [~]; spol po imenu
+01734,b164,18. 4. 1823,Joannes Strauss,41,m,¾,Frais
+01734,b165,19. 4. 1823,Catharina Krishan,66,ž,60,vzrok (nem.) [~]
+01734,b165,30. 7. 1823,Jacob Lipanizh [~],58,m,72,Abzehrung [~]
+01734,b165,16. 9. 1823,Mathias Pesdirz,42,m,2,vzrok (nem.) [~]; v viru »Mathias Pesdirz«
+01734,b165,16. 9. 1823,Peter Klobushar,48,m,1½,Abzehrung [~]
+01734,b165,4. 11. 1823,Anna Jakovzhizh,13,ž,62,vzrok (nem.) [~]
+01734,b165,7. 11. 1823,Petrus Shimez,55,m,83 [~],vzrok (nem.) [~]
+01734,b166,5. 1. 1824,Anna Willik,29,ž,7 dni,Frais
+01734,b166,26. 1. 1824,Joannes Brinz,65,m,42,vzrok (nem.) [~]
+01734,b166,14. 2. 1824,Joannes Hlebez,2,m,1½ dne,vzrok (nem.) [~]
+01734,b166,19. 2. 1824,Joannes Shimez,49,m,62 [~],vzrok (nem.) [~]
+01734,b166,12. 4. 1824,Marcus Klobushar,47,m,2 dni,vzrok (nem.) [~]
+01734,b167,25. 7. 1824,Maria Brinz,23,ž,9/12,Schwäche [~]
+01734,b167,30. 8. 1824,Anna Jakofzhizh,8,ž,60,vzrok (nem.) [~]
+01734,b167,4. 9. 1824,Georg des Mathias Brinz,23,m,2,Ruhr [~]; oblika zapisa z »des« kot v viru
+01734,b167,19. 9. 1824,Nicolaus des Georg Klobushar,48,m,4,Schwäche [~]
+01734,b167,29. 9. 1824,Anna Jakofzhizh,6,ž,44,vzrok (nem.) [~]
+01734,b168,15. 11. 1824,Johann des Joh. Shimz,55,m,9,Fraisen [~]
+01734,b168,16. 12. 1824,Maria Urih,68,ž,48,vzrok (nem.) [~]
+01734,b168,14. 1. 1825,Anna Pesdirz,45,ž,45,Abzehrung [~]; v viru »Anna Pesdirz«
+01734,b169,2. 3. 1825,Johann Poshek,20,m,14,vzrok (nem.) [~]; kraj v viru popravljen v Griblje
+01734,b169,21. 3. 1825,Anna Butala,56,ž,22,vzrok (nem.) [~]
+01734,b169,8. 4. 1825,Anna Lipanizh,58,ž,36,vzrok (nem.) [~]; spol po imenu
+01734,b169,25. 4. 1825,Georg Shimz,19,m,47,vzrok (nem.) [~]
+01734,b169,30. 4. 1825,Dorothea Klobushar,48,ž,½,Fraisen [~]
+01734,b170,6. 5. 1825,Barbara Fillak,28,ž,1½,vzrok (nem.) [~]
+01734,b170,10. 5. 1825,Anna Krishan,31,ž,8,vzrok (nem.) [~]; spol po imenu
+01734,b170,7. 7. 1825,Catharina Brinz,28,ž,58,vzrok (nem.) [~]
+01734,b170,30. 7. 1825,Nicolaus Huszizh [~],44,m,26,vzrok (nem.) [~]
+01734,b171,17. 10. 1825,Peter Klobushar,46,m,50,vzrok (nem.) [~]
+01734,b171,4. 11. 1825,Georg Brinz,24,m,4,vzrok (nem.) [~]
+01734,b171,17. 11. 1825,Maria Shimz,49,ž,24,Geschwulst [~]
+01734,b171,14. 12. 1825,Stane Krajl [~],17,m,40,vzrok (nem.) [~]
+01734,b171,22. 12. 1825,Anna Wurich [~],68,ž,2 [~],Schwäche [~]
+01734,b171,24. 12. 1825,Michael Klobushar,48,m,1 dan,vzrok (nem.) [~]
+01734,b171,28. 12. 1825,Marko Klobushar,48,m,2 dni,vzrok ni vpisan
+01734,b172,9. 2. 1826,Georg Klobushar,48,m,49,vzrok (nem.) [~]
+01734,b173,4. 4. 1826,Anna Wurich [~],72,ž,1,Auszehrung [~]
+01734,b173,3. 5. 1826 [~],mrtvorojeno dete (brez imena),38,m,—,v viru »tott geboren«
+01734,b173,6. 5. 1826,Maria Mernukitsch [~],38,ž,28,vzrok (nem.) [~]
+01734,b173,2. 6. 1826,Mathias Laissen [~],66,m,17 [~],vzrok (nem.) [~]
+01734,b173,18. 6. 1826,Peter Krishan,37,m,42 [~],vzrok (nem.) [~]
+01734,b173,21. 6. 1826,Johann Rinn [~],10,m,9 mes.,Auszehrung [~]
+01734,b173,30. 6. 1826,Catharina Joschek [~],21,ž,36,Auszehrung [~]
+01734,b174,17. 7. 1826,Georg Schinitz [~],38,m,2½,vzrok (nem.) [~]
+01734,b174,28. 7. 1826,Marko Pezdirc,52,m,4 mes.,Auszehrung [~]; v viru »Marko Pezdirc«; spol po imenu
+01734,b174,2. 9. 1826,Anna Imbischitsch [~],60,ž,35,Auszehrung [~]
+01734,b174,15. 9. 1826,Catharina Hlebez,2,ž,10,Schwäche [~]
+01734,b174,20. 9. 1826,Bare Kurre,10,ž,45,Auszehrung [~]; ime »Bare« kot v viru
+01734,b175,23. 10. 1826,Georg Urich,32,m,11 mes.,vzrok (nem.) [~]
+01734,b175,6. 11. 1826,Georg Krishan,37,m,2½,Wassersucht [~]
+01734,b176,1. 12. 1826,Anne Krishan,44,ž,76,vzrok (nem.) [~]
+01734,b176,16. 1. 1827,Bara des Mathias Laissen [~],36,ž,½,Fraisen [~]; oblika zapisa z »des« kot v viru
+01734,b177,13. 3. 1827,Ive Peddirz,53,m,48,Auszehrung [~]; v viru »Ive Peddirz«
+01734,b177,9. 5. 1827,Barbara Jakofzhizh,8,ž,36,Auszehrung [~]
+01734,b177,2. 5. 1827,Catharina Brinz,26,ž,½,vzrok (nem.) [~]
+01734,b177,6. 5. 1827,Ive Brinz,26,m,26 [~],vzrok (nem.) [~]
+01734,b177,25. 5. 1827,Jure Brinz,28,m,½,vzrok (nem.) [~]
+01734,b178,1. 10. 1827,Johann Verbitsch [~],64,m,3½,Auszehrung [~]
+01734,b178,30. 11. 1827,Anna Shelko,60,ž,24,vzrok (nem.) [~]
+01734,b179,7. 12. 1827,Peter Kralj,17,m,69 [~],Auszehrung [~]
+01734,b179,29. 12. 1827,Marc Shelko,60,m,3 tedne,Würmer [~]
+01734,b179,4. 1. 1828,Maria Peddirz,51,ž,66 [~],vzrok (nem.) [~]; v viru »Maria Peddirz«
+01734,b180,22. 1. 1828,Anne Filak,64,ž,25,vzrok (nem.) [~]
+01734,b180,16. 2. 1828,Johann Milek,22,m,50,vzrok (nem.) [~]
+01734,b180,28. 2. 1828,Agnes Handlinger,59,ž,12 mes.,Schwäche [~]
+01734,b181,9. 4. 1828,Mathe Uurech [~],68,m,½ [~],vzrok (nem.) [~]
+01734,b181,1. 7. 1828,Anna Millek,29,ž,24,Abzehrung [~]
+01734,b181,14. 8. 1828,Catharina Shelko,60,ž,1 dan,Schwäche [~]
+01734,b182,6. 9. 1828,Mathe Millek,29,m,4 mes.,Fraisen [~]
+01734,b183,13. 10. 1828,Michael Jakofzhizh,8,m,70,vzrok (nem.) [~]
+01735,b002,29. 1. 1829,Johann Millek,22,m,72 [~],vzrok (nem.) [~]
+01735,b003,17. 5. 1829,Mare Jakofzhizh,13,m,1 [~],Fraisen [~]
+01735,b003,31. 5. 1829,Tom Jakofzhizh [~],5,m,60 [~],vzrok (nem.) [~]
+01735,b004,28. 7. 1829,Peter Krishan,37,m,3,Auszehrung [~]
+01735,b004,12. 8. 1829,Johann Brinz,26,m,1½,Auszehrung [~]
+01735,b005,2. 9. 1829,Anne Krishan,31,ž,4,Ruhr [~]
+01735,b005,15. 9. 1829,Peter Krishan,31,m,9 mes.,Fraisen [~]
+01735,b005,12. 10. 1829,Miha Kurre,10,m,8 dni,Fraisen [~]; ime »Miha« kot v viru
+01735,b006,12. 11. 1829,Mathe Jakofshizh,13,m,4,vzrok (nem.) [~]
+01735,b006,4. 12. 1829,Anna Urich,32,ž,2,Fraisen [~]
+01735,b007,31. 3. 1830,Marcus Dohligt [~],33,m,35,Kollik [~]
+01735,b007,10. 4. 1830,Johann Urih,68,m,24,Fraisen [~]
+01735,b007,14. 5. 1830,Georg Krishan,63,m,44,Fraisen [~]
+01735,b007,19. 5. 1830,Nicolaus Peddirz,11,m,25,Auszehrung [~]; v viru »Nicolaus Peddirz«
+01735,b008,30. 5. 1830,Anna Kashan [~],62,ž,32,Fraisen [~]
+01735,b008,2. 6. 1830,Nicolaus Flok [~],61,m,2½,Fraisen [~]
+01735,b008,4. 6. 1830,Anna Poshek,67,ž,32,Ruhr [~]
+01735,b008,10. 6. 1830,Maria Strauss,72,ž,3,Fraisen [~]
+01735,b008,8. 7. 1830,Anna Brinz,23,ž,3,Ruhr [~]
+01735,b009,5. 8. 1830,Matthias Poshek,21,m,2,Fraisen [~]
+01735,b010,14. 12. 1830,Anna Pesdirz,20,ž,24,Brand [~]; v viru »Anna Pesdirz«
+01735,b010,12. 2. 1831,Michael Kurre,10,m,37,vzrok (nem.) [~]
+01735,b010,18. 2. 1831,Michael Krishan,66,m,61,Altersschwäche [~]
+01735,b011,18. 3. 1831,Marco Krishan,66,m,6,Fraisen [~]
+01735,b011,30. 3. 1831,Anna Klobushar,46,ž,25,Nervenfieber [~]
+01735,b011,30. 3. 1831,Mathias Krishan,66,m,2,Fraisen [~]
+01735,b011,8. 4. 1831,Nicolaus Krishan,66,m,4,Fraisen [~]
+01735,b011,10. 4. 1831,Magdalena Veseligh [~],18,ž,96,Altersschwäche [~]
+01735,b011,20. 5. 1831,Cath. Brinz,24,ž,10 dni,Fraisen [~]
+01735,b011,29. 5. 1831,Johann Pesdirz,42,m,3,Fraisen [~]; v viru »Johann Pesdirz«
+01735,b011,3. 6. 1831,Marco Pesdirz,20,m,1,Abzehrung [~]; v viru »Marco Pesdirz«
+01735,b012,20. 7. 1831,Georg Pesdirz,50,m,1½,Fraisen [~]; v viru »Georg Pesdirz«
+01735,b012,14. 8. 1831,Johann Pesdirz,51,m,79,Entkräftung [~]; v viru »Johann Pesdirz«
+01735,b012,17. 8. 1831,Maria Krishan,31,ž,2 mes.,Ruhr [~]
+01735,b012,21. 8. 1831,Valentin Kramer,59,m,49,Nervenfieber [~]
+01735,b013,21. 8. 1831,Susana Kramer,59,ž,45,Auszehrung [~]
+01735,b013,25. 8. 1831,Anna Shimez,39,ž,54,Auszehrung [~]
+01735,b013,29. 8. 1831,Georg Lukinizh,7,m,10,Wassersucht [~]
+01735,b013,31. 8. 1831,Nicol. Peddirz,11,m,22,vzrok (nem.) [~]; v viru »Nicol. Peddirz«
+01735,b014,26. 9. 1831,Georg Pesdirz,11,m,54,Wassersucht [~]; v viru »Georg Pesdirz«
+01735,b014,2. 10. 1831,Dorothea Lopanz [~],54,ž,7,Scharlachfieber [~]
+01735,b016,3. 11. 1831,Barbara Strauss,45,ž,62,Altersschwäche [~]
+01735,b016,13. 11. 1831,Catharina Strauss,45,ž,11,Wassersucht [~]
+01735,b016,20. 11. 1831,Maria Shunizh,1,ž,62,Schwäche [~]
+01735,b017,3. 12. 1831,Michael Brinz,24,m,55,Wassersucht [~]
+01735,b017,5. 12. 1831,Anna Shimiz,60,ž,66,Schwäche [~]
+01735,b018,6. 1. 1832,Georg Lopanz,54,m,78,Altersschwäche [~]
+01735,b018,10. 1. 1832,Catharina Dohligt,33,ž,[~],vzrok (nem.) [~]
+01735,b019,11. 2. 1832,Marco Klobushar,47,m,57,Wassersucht [~]
+01735,b019,24. 2. 1832,Nicol. Shimiz,49,m,28,Lungenentzündung [~]
+01735,b019,29. 2. 1832,Margareth Krishan,66,ž,24,Auszehrung [~]
+01735,b019,10. 3. 1832,Nicol. Jakofzhizh,12,m,68,Altersschwäche [~]
+01735,b020,7. 4. 1832,Maria Klobushar,46,ž,56,Lungenentzündung [~]
+01735,b020,15. 5. 1832,Cath. Krishan,57,ž,61,Abzehrung [~]
+01735,b021,6. 6. 1832,Josepha Wältrich [~],60,ž,46,Wassersucht [~]
+01735,b021,23. 8. 1832,Maria Shemiz,56,ž,2,Ruhr [~]
+01735,b022,2. 9. 1832,Georg Holzel,59,m,38,Nervenfieber [~]
+01735,b022,17. 9. 1832,Anna Filak,61,ž,1½,Fraisen [~]
+01735,b022,9. 10. 1832,Dorothea Strauss,45,ž,2,Würmer [~]
+01735,b022,17. 10. 1832,Margareth Urih,32,ž,76,Altersschwäche [~]
+01735,b023,26. 10. 1832,Peter Shimoz,56,m,2 mes.,Schwäche [~]
+01735,b023,30. 10. 1832,Mathias Dohlig,33,m,70,Altersschwäche [~]
+01735,b023,30. 10. 1832,Mathias Dohlig,33,m,2,"Würmer [~]; drugi vpis istega dne in hiše, brez sklepa"
+01735,b023,12. 11. 1832,Anna Shimiz,49,ž,23,Würmer [~]
+01735,b023,21. 11. 1832,Cath. Filak,34,ž,6,Wassersucht [~]
+01735,b024,12. 12. 1832,Mathias Pesdirz,40,m,73,Wassersucht [~]; v viru »Mathias Pesdirz«
+01735,b024,25. 12. 1832,Cath. Krishan,62,ž,57,Wassersucht [~]
+01735,b024,12. 1. 1833,Nicolaus Vich,68,m,87,Lungenentzündung [~]
+01735,b025,17. 1. 1833,Maria Brinz,28,ž,20,vzrok (nem.) [~]; ime v viru popravljeno iz Nicolaus
+01735,b025,24. 1. 1833,Catharina Lopanz,54,ž,72,Altersschwäche [~]
+01735,b025,5. 2. 1833,Barbara Burghard,70,ž,68,Altersschwäche [~]
+01735,b025,6. 2. 1833,Maria Lopanz,54,ž,41,Wassersucht [~]
+01735,b026,1. 3. 1833,Barbara Lukinigh,7,ž,51,Auszehrung [~]
+01735,b026,7. 4. 1833,Catharina Filak,61,ž,59,Abzehrung [~]
+01735,b026,11. 4. 1833,Johann Dohlig,33,m,64,Abzehrung [~]
+01735,b027,19. 7. 1833,Dorothea Pebdirz,59,ž,62,Entkräftung [~]; v viru »Dorothea Pebdirz«
+01735,b027,28. 8. 1833,Marcus Filak,16,m,21,Abzehrung [~]
+01735,b027,1. 9. 1833,Mathias Pesdirz [~],54,m,10 dni,Schwäche [~]
+01735,b028,20. 10. 1833,Katarina Malezhizh [~],30,ž,60,vzrok (nem.) [~]
+01735,b028,30. 10. 1833,Nicol. Shimiz,50,m,63,Entkräftung [~]
+01735,b028,2. 12. 1833,Maria Krishan,3,ž,59,Lungenentzündung [~]
+01735,b028,6. 12. 1833,Georg Krishan,31,m,7 tednov [~],Schwäche [~]
+01735,b028,30. 12. 1833,Anna Pebdirz,41,ž,5 mes.,Auszehrung [~]; v viru »Anna Pebdirz«
+01735,b028,3. 1. 1834,Nicolaus Kambizh,23,m,52,Abzehrung [~]
+01735,b029,24. 1. 1834,Anna Filak,34,ž,60,Lungenentzündung [~]
+01735,b029,12. 3. 1834,Maria Milik,29,ž,15,Abzehrung [~]
+01735,b029,25. 3. 1834,Catharina Novak,4,ž,62,Lungenentzündung [~]
+01735,b030,29. 4. 1834,Georg Krishan,35,m,[~],Schwäche [~]
+01735,b030,25. 5. 1834,Maria Popizh,67,ž,18,vzrok (nem.) [~]
+01735,b030,30. 5. 1834,Peter Shimiz,18,m,8 dni,Schwäche [~]
+01735,b030,9. 6. 1834,Maria Pesdirz,53,ž,5 dni,Schwäche [~]; v viru »Maria Pesdirz«
+01735,b031,19. 6. 1834,Peter Poshek,67,m,2 mes.,Schwäche [~]
+01735,b031,20. 6. 1834,Anna Dohligt,33,ž,20 [~],Schwäche [~]
+01735,b031,19. 7. 1834,Peter Strauss,71,m,12,Scharlachfieber [~]
+01735,b031,30. 7. 1834,Nicolaus Mraoving [~],10,m,1,Ruhr [~]
+01735,b031,2. 8. 1834,Anna Augel [~],5,ž,11 dni,Fraisen [~]
+01735,b031,20. 8. 1834,Marius Pesdirz,40,m,3,Bräune [~]; v viru »Marius Pesdirz«
+01735,b032,30. 8. 1834,Dorothea Peddirz,40,ž,64,Ruhr [~]; v viru »Dorothea Peddirz«
+01735,b032,27. 9. 1834,Nicol. Krishan,62,m,60,Nervenfieber [~]
+01735,b032,30. 9. 1834,Nicol. Maleshizh,24,m,40,Schwäche [~]
+01735,b032,4. 10. 1834,Anna Shimiz,18,ž,73,Altersschwäche [~]
+01735,b032,28. 10. 1834,Mathias Shunzhizh [~],40,m,70,Schwäche [~]
+01735,b033,7. 12. 1834,Ursula Koll,21,ž,49,Lungenentzündung [~]
+01735,b034,23. 1. 1835,Mathias Kadishar [~],64,m,7 dni,Schwäche [~]
+01735,b034,28. 1. 1835,Johann Klobushar,48,m,26 [~],Fraisen [~]
+01735,b034,15. 2. 1835,Katharina Strauss,7,ž,61,Altersschwäche [~]
+01735,b035,8. 4. 1835,Michael Brinz,23,m,1½,Bräune [~]
+01735,b035,9. 6. 1835,Michael Shimiz,24,m,20,Auszehrung [~]
+01735,b035,14. 6. 1835,Karl Janeshizh [~],67,m,50,vzrok (nem.) [~]
+01735,b037,25. 7. 1835,Georg Urih,32,m,[~] mes.,Schwäche [~]
+01735,b037,31. 7. 1835,Kath. Jakofzhizh,6,ž,2½,Fraisen [~]
+01735,b038,24. 8. 1835,Matthias Peddirz,40,m,1½,Ruhr [~]; v viru »Matthias Peddirz«
+01735,b038,11. 10. 1835,Nicolaus Poshek,21,m,56,Abzehrung [~]
+01735,b038,28. 10. 1835,Katharina Shimiz,60,ž,60,Schwäche [~]
+01735,b038,18. 11. 1835,Kath. Jakofzhizh,13,ž,17,Auszehrung [~]
+01735,b039,16. 1. 1836,Maria Brinz,23,ž,26,Kindbettfieber [~]
+01735,b040,18. 2. 1836,Nicolaus Brinz,28,m,74,Altersschwäche [~]
+01735,b040,16. 3. 1836,Margareth Stukler [~],30,ž,1 dan,Schwäche [~]
+01735,b041,23. 7. 1836,Mathias Krishan,3,m,35,Fraisen [~]
+01735,b041,28. 7. 1836,Georg Shimiz,11,m,65,vzrok (nem.) [~]
+01735,b041,31. 7. 1836,Anna Pesdirz,40,ž,32,vzrok (nem.) [~]; v viru »Anna Pesdirz«
+01735,b041,31. 7. 1836,Mathias Krishan,63,m,29,vzrok (nem.) [~]
+01735,b042,5. 8. 1836,Anna Pesdirz,20,ž,21,vzrok (nem.) [~]; v viru »Anna Pesdirz«
+01735,b042,6. 8. 1836,Stanislaus Milek,29,m,39,vzrok (nem.) [~]
+01735,b042,7. 8. 1836,Maria Poshek,20,ž,57,vzrok (nem.) [~]
+01735,b042,11. 8. 1836,Cath. Pesdirz,41,ž,24,vzrok (nem.) [~]; v viru »Cath. Pesdirz«
+01735,b043,13. 8. 1836,Maria Brinz,23,ž,½,vzrok (nem.) [~]
+01735,b043,14. 8. 1836,Anna Pesdirz,49,ž,2,vzrok (nem.) [~]; v viru »Anna Pesdirz«
+01735,b043,15. 8. 1836,Anna Milek,29,ž,20,vzrok (nem.) [~]
+01735,b043,16. 8. 1836,Maria Stukler,30,ž,26,vzrok (nem.) [~]
+01735,b043,19. 8. 1836,Cath. Strauss,7 [~],ž,48,vzrok (nem.) [~]
+01735,b044,20. 8. 1836,Mathias Filak,34,m,71,vzrok (nem.) [~]
+01735,b044,31. 8. 1836,Maria Perdirz,41,ž,7,vzrok (nem.) [~]; v viru »Maria Perdirz«
+01735,b045,14. 10. 1836,Mathias Shimiz,19,m,1½,Würmer [~]
+01735,b046,5. 12. 1836,Nicolaus Stukler,30,m,½ ure,"»Frühzeitige Geburt« [~]; v viru v enem zapisu tri imena (Nicolaus, Joseph, Maria) Stukler, šteto kot trije vpisi"
+01735,b046,5. 12. 1836,Joseph Stukler,30,m,½ ure,»Frühzeitige Geburt« [~]
+01735,b046,5. 12. 1836,Maria Stukler,30,ž,½ ure,»Frühzeitige Geburt« [~]
+01735,b046,14. 2. 1837,Maria Shimiz,56,ž,68,Altersschwäche [~]
+01735,b047,17. 3. 1837,Mathias Pesdirz,49,m,1 mes.,Schwäche [~]; v viru »Mathias Pesdirz«
+01735,b047,3. 4. 1837,Barbara Pesdirz,41,ž,70,Abzehrung [~]; v viru »Barbara Pesdirz«
+01735,b048,8. 7. 1837,Dorothea Brinz,65,ž,54,Abzehrung [~]
+01735,b048,10. 7. 1837,Joseph Krishan,20,m,16,Keuchhusten [~]
+01735,b048,12. 8. 1837,Maria Pesdirz,20,ž,16,Abzehrung [~]; v viru »Maria Pesdirz«
+01735,b049,15. 9. 1837,Margareth Brinz,26,ž,1,Abzehrung [~]
+01735,b049,24. 9. 1837,Michael Pesdirz,50,m,4 ure,Schwäche [~]; v viru »Michael Pesdirz«
+01735,b050,13. 12. 1837,Dorothea Shimiz,49,ž,56,Lungenentzündung [~]
+01735,b050,20. 12. 1837,Jana Matuziz [~],7,ž,32,Wassersucht [~]
+01735,b050,26. 1. 1838,Anna Shimiz,19,ž,16,Abzehrung [~]
+01735,b051,25. 3. 1838,Anna Milek,22,ž,57,Abzehrung [~]
+01735,b051,7. 4. 1838,Nicolaus Filak,16,m,70,Schwäche [~]
+01735,b051,1. 5. 1838,Katharina Shimiz,19,ž,64,Altersschwäche [~]
+01735,b051,2. 6. 1838,Johann Stenzel [~],5,m,1,Fraisen [~]
+01735,b052,6. 6. 1838,sin Petra Krishana (brez imena),57,m,—,"v viru »Sohn des Peter Krishan«, todtgeboren"
+01735,b052,9. 7. 1838,Johann Jakofzhizh,6,m,54,Abzehrung [~]
+01735,b053,16. 9. 1838,Margarett Verbizha [~],64,ž,24,Fraisen [~]
+01735,b053,20. 9. 1838,Nicolaus Filak,61,m,1½,Abzehrung [~]
+01735,b053,26. 10. 1838,Catharina Hrassizh [~],37,ž,6,Fraisen [~]
+01735,b053,28. 11. 1838,Nicolaus Mavrovigh [~],27,m,59,Lungenentzündung [~]
+01735,b053,25. 12. 1838,sin Johanna Stotveya [~] (brez imena),2,m,—,Rothgelauft [~]
+01735,b054,14. 1. 1839,Matthias Hobuzhan [~],46,m,6,Scharlach [~]
+01735,b055,13. 2. 1839,Katharina Filak,34,ž,2 mes.,Keuchhusten [~]
+01735,b055,15. 2. 1839,sin Matthiasa Pesdirza (brez imena),50,m,—,"v viru »Sohn d. Matthias Pesdirz«, todtgeboren"
+01735,b056,22. 7. 1839,Johann Maloshizh [~],27,m,48,Abzehrung [~]
+01735,b057,12. 9. 1839,Anna Milich [~],22,ž,28,Abzehrung [~]
+01735,b058,24. 1. 1840,Katharina Miszing [~],10,ž,14,[~]
+01735,b058,6. 2. 1840,Marcus Pesdirz,50,m,70,Altersschwäche [~]; v viru »Marcus Pesdirz«
+01735,b059,27. 3. 1840,Michael Shimiz,49,m,61,Lungenentzündung [~]
+01735,b060,15. 4. 1840,Maria Rush [~],44,ž,64,Lungenentzündung [~]
+01735,b060,20. 4. 1840,Katharina Kral [~],17,ž,55,Wassersucht [~]
+01735,b060,21. 5. 1840,Maria Petriz [~],20,ž,2 mes.,Fraisen [~]
+01735,b061,1. 7. 1840,Martin Zhizhek [~],64,m,28 [~],Entzündliche Kolik [~]
+01735,b061,3. 7. 1840,Katharina Filak,34,ž,39,Kindbettfieber [~]
+01735,b061,9. 7. 1840,Maria Brinz,24,ž,5,Abzehrung [~]
+01735,b061,19. 7. 1840,Anna Dragoshe [~],3,ž,81,Altersschwäche [~]
+01735,b062,30. 7. 1840,Matthias Milich,29,m,10 mes.,Dünnen [~]
+01735,b062,5. 8. 1840,Nicolaus Shunizh [~],11,m,1 [~],Ruhr [~]
+01735,b062,20. 8. 1840,Peter Shunizh [~],11,m,6,Wassersucht [~]
+01735,b062,9. 9. 1840,Katharina Shimiz,18,ž,1½,Fraisen [~]
+01735,b062,14. 9. 1840,Georg Stukler [~],30,m,2,Ruhr [~]
+01735,b063,19. 9. 1840,Matthias Jakofzhizh,9,m,12,Ruhr [~]
+01735,b063,28. 9. 1840,Maria [priimek ~],27,ž,20 ur,Rothsucht [~]
+01735,b063,1. 10. 1840,Nicolaus Brinz,25,m,61,Abzehrung [~]
+01735,b063,7. 10. 1840,Nicolaus Petriz [~],41,m,3,Ruhr [~]
+01735,b064,17. 1. 1841,Catharina Brinz,23,ž,14,Gehirn-Entzündung [~]
+01735,b064,3. 2. 1841,Theresia Petshek [~],64,ž,45,Fraisen [~]
+01735,b065,20. 3. 1841,Katharina Pesdirz,52,ž,29,[~]; v viru »Katharina Pesdirz«
+01735,b065,24. 3. 1841,Georg Novak [~],4,m,20,galligte Kolik [~]
+01735,b066,6. 4. 1841,Maria Orh [~],68,ž,3,Fraisen [~]
+01735,b066,4. 5. 1841,Anna Klobuzhar [~],48,ž,24,Kindbettfieber [~]
+01735,b066,6. 5. 1841,Anna Shimiz,42,ž,60,Auszehrung [~]
+01735,b067,14. 7. 1841,Katharina Krishan,57,ž,¾ [~],Ruhr [~]
+01735,b067,26. 7. 1841,Matthias Krishan,36,m,61,Schwäche [~]
+01735,b067,8. 8. 1841,Anna Bruella [~],49,ž,1,Fraisen [~]
+01735,b068,10. 8. 1841,Matthias Krishan,3,m,55,Abzehrung [~]
+01735,b068,11. 8. 1841,Katharina Pehlizh [~],33,ž,1,Ruhr [~]
+01735,b068,15. 8. 1841,Anna Pesdirz,14,ž,1,Ruhr [~]; v viru »Anna Pesdirz«
+01735,b068,18. 8. 1841,Peter Brinz,25,m,1,Nervenfieber [~]
+01735,b068,20. 8. 1841,Maria Jakofzhizh,9,ž,1,Ruhr [~]
+01735,b069,18. 9. 1841,Maria Krall [~],27,ž,4½,Nervenfieber [~]
+01735,b069,24. 9. 1841,Maria Filak,35,ž,52,Abzehrung [~]
+01735,b069,3. 10. 1841,Josepha Zoiren [~],79,ž,1,Dünnen [~]
+01735,b070,15. 10. 1841,Margarete Brinz,26,ž,3,Keuchhusten [~]
+01735,b070,7. 11. 1841,Johann Gluzizh [~],62,m,15,Abzehrung [~]
+01735,b071,7. 1. 1842,Marius Shimiz,29,m,66,Asthma [~]
+01735,b071,11. 2. 1842,Nicolaus Jakofzhizh,9,m,46,[~]
+01735,b073,23. 4. 1842,Marius Lukanizh [~],7,m,60,Lungenentzündung [~]
+01735,b073,3. 5. 1842,Katharina Angizh [~],41,ž,29,Kindbettfieber [~]
+01735,b073,16. 5. 1842,Anna Brinz,39,ž,24,[~]
+01735,b073,16. 6. 1842,Peter Brinz,25,m,31,Abzehrung [~]
+01735,b073,16. 6. 1842,hči Marije Alle-[~] (brez imena),2,ž,—,v viru zapisana le kot hči; todt gefunden [~]
+01735,b074,10. 7. 1842,Maria Pedvirz,52,ž,1¼,Abzehrung [~]; v viru »Maria Pedvirz«
+01735,b074,25. 7. 1842,Nicolaus Pakshek [~],58,m,9 mes.,Fraisen [~]
+01735,b074,26. 7. 1842,Anna Klobuzhar,48,ž,1¼,Keuchhusten [~]
+01735,b074,13. 8. 1842,Anna Pedvirz,41,ž,1¼,Fraisen [~]; v viru »Anna Pedvirz«
+01735,b074,20. 8. 1842,Matthias Brinz,24,m,12¾ [~],[~]
+01735,b075,30. 8. 1842,Maria Stukler [~],70,ž,¾,Ruhr [~]
+01735,b075,4. 9. 1842,Margareth Klobuzhar,46,ž,1¼,Ruhr [~]
+01735,b075,11. 10. 1842,Maria Brinz,25,ž,62,Altersschwäche [~]
+01735,b076,15. 10. 1842,Maria Brinz,28,ž,10 [~],Abzehrung [~]
+01735,b076,16. 10. 1842,Georg Krishan,66,m,35,Abzehrung [~]
+01735,b076,22. 10. 1842,Dorothea Brinz,26,ž,20,Auszehrung [~]
+01735,b076,23. 10. 1842,Michael Krishan,66,m,3,Fraisen [~]
+01735,b076,10. 11. 1842,Maria Brinz,26,ž,48,Abzehrung [~]
+01735,b076,22. 11. 1842,Anna Petriz [~],11,ž,62,Lungenentzündung [~]
+01735,b077,26. 11. 1842,Barbara Shunizh,1,ž,40,Asthma [~]
+01735,b077,28. 12. 1842,Nicolaus Beula [~],40,m,36,Asthma [~]
+01735,b078,25. 2. 1843,Peter Filak,34,m,25,Wassersucht [~]
+01735,b078,2. 3. 1843,Anna Stukler,20,ž,29,Lungensucht [~]
+01735,b078,12. 3. 1843,Matthias Stukler,30,m,42,Lungenentzündung [~]
+01735,b078,11. 4. 1843,Anna Filak,34,ž,12,Fraisen [~]
+01735,b078,23. 5. 1843,Matthias Allez [~],2,m,25,Fraisen [~]
+01735,b079,19. 6. 1843,Agnes Shimiz,38,ž,27,Abzehrung [~]
+01735,b079,10. 7. 1843,Maria Petriz,54,ž,3½,Fraisen [~]; v viru »Maria Petriz«
+01735,b079,27. 7. 1843,Nicolaus Milek,65,m,4,Auszehrung [~]
+01735,b079,1. 8. 1843,Georg Dohlitsch [~],33,m,½ [~],Fraisen [~]
+01735,b080,12. 8. 1843,Bartholome Filak,61,m,7,Ruhr [~]
+01735,b080,16. 8. 1843,Matthias Shunizh,1,m,52,[~]
+01735,b080,24. 8. 1843,Maria Rushe [~],41,ž,15,Abzehrung [~]
+01735,b080,23. 9. 1843,Anna Pedvirz,52,ž,72,Altersschwäche [~]; v viru »Anna Pedvirz«
+01735,b080,5. 10. 1843,sin Johanna [priimek ~] (brez imena),6,m,—,todtgeboren
+01735,b080,7. 10. 1843,Katharina Jakofzhizh,6,ž,29,Kindbettfieber [~]
+01735,b082,2. 2. 1844,Peter Jakofzhizh,17,m,44,Abzehrung [~]
+01735,b083,28. 3. 1844,Dorothea Shimiz,60,ž,72,Wassersucht [~]
+01735,b083,10. 4. 1844,Johann Maloshizh [~],27,m,26,Lungengeschwür [~]
+01735,b083,22. 5. 1844,Maria Krishan,24,ž,57,Abzehrung [~]
+01735,b084,25. 5. 1844,Anna Krishan,66,ž,4,Wassersucht [~]
+01735,b084,26. 6. 1844,Catharina Filak,34,ž,1 1/6,Auszehrung [~]
+01735,b084,22. 7. 1844,Math. Pedvirz,53,m,½,Zehrfieber [~]; v viru »Math. Pedvirz«
+01735,b084,25. 7. 1844,Ernestine Pirshnizka [~],70,ž,26½,[~]
+01735,b084,5. 8. 1844,Martin Brinz,65,m,1 9/12,Fraisen [~]
+01735,b085,21. 8. 1844,Dorothea Klobuzhar,47,ž,68,Zehrfieber [~]
+01735,b085,26. 8. 1844,sin Georga Brinza (brez imena),28,m,—,todtgeboren
+01735,b085,28. 10. 1844,Nicolaus Musizh [~],37,m,2½,Auszehrung [~]
+01735,b085,5. 12. 1844,Nicol. Brinz,25,m,2½,Zehrfieber [~]
+01735,b086,4. 2. 1845,Matthias Jakofzhizh,8,m,58,Gedärmbrand
+01735,b086,10. 2. 1845,Johann Klobuzhar,46,m,1¼,Fraisen
+01735,b086,28. 2. 1845,Anna Shimiz,35,ž,60,Wassersucht
+01735,b087,30. 4. 1845,hči Math. [priimek ~] (brez imena),10,ž,—,todtgeboren
+01735,b087,15. 5. 1845,[ime ~],36,[~],0 [~],[~]; rokopis na tej strani zelo težko berljiv
+01735,b087,8. 6. 1845,Ignaz [priimek ~],58,m,3 mes.,Schwäche [~]
+01735,b088,24. 7. 1845,Mihael [priimek ~],28,m,½ [~],Keuchhusten [~]
+01735,b088,25. 7. 1845,Nikolas Filak,61,m,1,Nervenfieber [~]
+01735,b088,8. 8. 1845,Anna [priimek ~],5,ž,1,[~]
+01735,b089,18. 10. 1845,Martin Maloshizh [~],28,m,66,Lungenentzündung [~]
+01735,b089,8. 11. 1845,Katharina [priimek ~],31,ž,60,Gallenfieber [~]
+01735,b089,21. 12. 1845,Maria [priimek ~],26,ž,14 dni,Auszehrung [~]
+01735,b089,29. 12. 1845,Jakob [priimek ~],51,m,½ [~],Fraisen [~]
+01735,b089,3. 1. 1846,Dorothea [priimek ~],9,ž,28,Lungenbrand [~]
+01735,b090,24. 1. 1846,Eva [priimek ~],16,ž,43,Brustkrebs [~]
+01735,b090,18. 3. 1846,Maria [priimek ~],29,ž,3½,Lungenauszehrung [~]
+01735,b090,7. 4. 1846,Maria [priimek ~],37,ž,24,Magenfieber [~]
+01735,b090,13. 4. 1846,Mihael [priimek ~],39,m,2½,Zehrfieber [~]
+01735,b090,21. 4. 1846,Maria [priimek ~],34,ž,4,Keuchhusten [~]
+01735,b091,10. 5. 1846,Nikolaus Pedvirz,32,m,½,Zehrfieber [~]; v viru »Niklas Pedvirz« [~]
+01735,b091,12. 5. 1846,Barbara Jakofzhizh [~],8,ž,24,Kindbettfieber [~]
+01735,b091,15. 5. 1846,Matthias [priimek ~],24,m,60,Schlagfluss [~]
+01735,b091,20. 5. 1846,Joseph [priimek ~],33,m,[~],Fraisen [~]
+01735,b091,23. 5. 1846,Anna [priimek ~],6,ž,2 dni,Schwäche [~]
+01735,b092,25. 6. 1846,Maria [priimek ~],5,ž,½,Zehrfieber [~]
+01735,b092,5. 7. 1846,Anna [priimek ~],8,ž,5 dni,Schwäche [~]
+01735,b092,11. 7. 1846,Peter [priimek ~],16,m,1½,Auszehrung [~]
+01735,b092,15. 7. 1846,Maria [priimek ~],3,ž,6,[~]
+01735,b092,24. 7. 1846,Maria Pedvirz,14,ž,34,Ruhr [~]; v viru »Maria Pedvirz« [~]
+01735,b092,29. 7. 1846,Maria Krishan,66,ž,1¾,Keuchhusten [~]
+01735,b092,15. 8. 1846,[ime ~],9,[~],37,Auszehrung [~]
+01735,b093,15. 8. 1846,[ime ~],70,m,66,Febris spasmodica [~]
+01735,b093,17. 8. 1846,Markus [priimek ~],1,m,19,Schlagfluss [~]
+01735,b093,6. 10. 1846,Johann [priimek ~],6,m,2,Bauchfell-[~]
+01735,b094,19. 10. 1846,Lukas [priimek ~],29,m,nekaj ur,Schwäche [~]
+01735,b094,25. 10. 1846,Maria Pedvirz,20,ž,31,Nervenfieber [~]; v viru »Maria Pedvirz« [~]
+01735,b094,4. 11. 1846,sin [oče ~] (brez imena),56,m,—,todtgeboren
+01735,b095,22. 12. 1846,Matthias [priimek ~],34,m,68,Lungensucht [~]
+01735,b095,22. 12. 1846,Maria [priimek ~],34,ž,53,[~]
+01735,b095,1. 1. 1847,Jakob [priimek ~],9,m,8,Zehrfieber [~]
+01735,b095,6. 1. 1847,Georg [priimek ~],15,m,53,Auszehrung [~]
+01735,b096,19. 1. 1847,Anna [priimek ~],17,ž,4½,Entzündung [~]
+01735,b096,1847,Anna [priimek ~],64,ž,2½,Zehrfieber [~]
+01735,b096,1847,Joseph [priimek ~],51,m,4½,Fraisen [~]
+01735,b096,12. 2. 1847,Maria [priimek ~],12,ž,6,[~]
+01735,b097,25. 2. 1847,Anna [priimek ~],21,ž,24,Kindbettfieber [~]
+01735,b097,5. 3. 1847,Maria [priimek ~],3,ž,1 dan,Schwäche [~]
+01735,b097,7. 3. 1847,Dorothea [priimek ~],63,ž,61,Auszehrung [~]
+01735,b098,15. 3. 1847,Maria [priimek ~],36,ž,24 ur,Schwäche [~]
+01735,b098,6. 4. 1847,Peter [priimek ~],35,m,65,Auszehrung [~]
+01735,b098,11. 4. 1847,Martin [priimek ~],61,m,62,[~]
+01735,b098,16. 4. 1847,Johann [priimek ~],6,m,43,Lungenentzündung [~]
+01735,b098,22. 4. 1847,Anna [priimek ~],24,ž,¾,Fraisen [~]
+01735,b098,3. 5. 1847,Katharina [priimek ~],29,ž,78,Altersschwäche [~]
+01735,b098,3. 5. 1847,Andreas [priimek ~],45,m,39,Lungenentzündung [~]
+01735,b099,20. 5. 1847,Dorothea [priimek ~],51,ž,49,Auszehrung [~]
+01735,b099,9. 6. 1847,[ime ~],47,[~],58,Auszehrung [~]
+01735,b099,21. 6. 1847,Maria Jakofzhizh [~],8,ž,1,Nervenfieber [~]
+01735,b099,24. 7. 1847,Matthias [priimek ~],12,m,1,Ruhr [~]
+01735,b099,23. 8. 1847,Georg [priimek ~],6,m,14,Nervenfieber [~]
+01735,b099,25. 8. 1847,Barbara [priimek ~],35,ž,14,Zehrfieber [~]
+01735,b100,8. 9. 1847,Maria [priimek ~],36,ž,19,Kindbettfieber [~]
+01735,b100,10. 9. 1847,Maria [priimek ~],18,ž,12,Zehrfieber [~]
+01735,b100,18. 9. 1847,Mihael [priimek ~],58,m,1,Nervenfieber [~]
+01735,b100,1847,Mathias [priimek ~],32,m,70,Auszehrung [~]
+01735,b100,30. 9. 1847,Anna [priimek ~],61,ž,41,[~]
+01735,b100,17. 10. 1847,Anna [priimek ~],42,ž,37,Lungensucht [~]
+01735,b100,12. 11. 1847,Georg [priimek ~],18,m,52,Lungenentzündung [~]
+01735,b100,18. 11. 1847,Nikolaus [priimek ~],23,m,42,Zehrfieber [~]
+01735,b101,23. 12. 1847,[ime ~],52,ž,5 [~],Nervenfieber [~]
+01735,b101,19. 1. 1848,[ime ~],32,[~],2 mes.,Fraisen [~]
+01735,b101,22. 1. 1848,Maria [priimek ~],2,ž,67,Altersschwäche [~]
+01735,b101,27. 1. 1848,Mathias [priimek ~],13,m,34,[~]
+01735,b101,13. 2. 1848,Anna [priimek ~],28,ž,44,Auszehrung [~]
+01735,b101,18. 2. 1848,Anna [priimek ~],28,ž,54,[~]
+01735,b102,18. 2. 1848,hči N. Michala [~] (brez imena),54,ž,—,todtgeboren
+01735,b102,1. 5. 1848,Markus Pedvirz [~],49,m,2 ted.,Schwäche [~]; v viru »Markus Pedvirz« [~]
+01735,b102,1. 5. 1848,Maria [priimek ~],39,ž,34,[~]
+01735,b102,5. 5. 1848,Johann [priimek ~],11,m,2,[~]
+01735,b102,10. 5. 1848,Georg Pedvirz [~],49,m,½ [~],Schwäche [~]; v viru »Georg Pedvirz« [~]
+01735,b102,16. 5. 1848,Mathias [priimek ~],36,m,67,Zehrfieber [~]
+01735,b102,19. 5. 1848,Margareta [priimek ~],32,ž,1 [~],Scharlach [~]
+01735,b103,29. 5. 1848,Nikolaus [priimek ~],3,m,3,Zehrfieber [~]
+01735,b103,6. 6. 1848,Mathias [priimek ~],47,m,½,Fraisen [~]
+01735,b103,12. 6. 1848,Maria [priimek ~],39,ž,¼,[~]
+01735,b103,29. 6. 1848,Georg [priimek ~],28,m,46,Apoplexie [~]
+01735,b103,21. 8. 1848,Nikolaus [priimek ~],28,m,22,Zehrfieber [~]
+01735,b103,26. 8. 1848,Anna [priimek ~],68,ž,2½,[~]
+01735,b103,29. 8. 1848,Mathias [priimek ~],36,m,1,[~]
+01735,b103,3. 9. 1848,Michel [priimek ~],23,m,48,Lungensucht [~]
+01735,b103,5. 9. 1848,Maria [priimek ~],56,ž,½,Fraisen [~]
+01735,b103,6. 9. 1848,Agnes [priimek ~],24,ž,½,[~]
+01735,b104,14. 9. 1848,Georg [priimek ~],43,m,6,Zehrfieber [~]
+01735,b104,7. 10. 1848,Peter [priimek ~],6,m,2 mes.,Schwäche [~]
+01735,b104,9. 10. 1848,Johan [priimek ~],30,m,43,Delirium tremens [~]
+01735,b104,24. 11. 1848,Mathias [priimek ~],31,m,65,[~]
+01735,b104,1. 12. 1848,Maria [priimek ~],11,ž,7,Zehrfieber [~]
+01735,b104,31. 12. 1848,Maria [priimek ~],43,ž,31,Lungensucht [~]
+01735,b104,6. 1. 1849,Maria [priimek ~],24,ž,44,Lungenentzündung [~]
+01735,b105,28. 1. 1849,Gregor [priimek ~],51,m,3 dni,Schwäche [~]
+01735,b105,1. 3. 1849,Joseph [priimek ~],20,m,74,Apoplexie [~]
+01735,b105,4. 3. 1849,Agnes [priimek ~],70,ž,3,Fraisen [~]
+01735,b105,15. 3. 1849,Mathias [priimek ~],26,m,¾,Fraisen [~]
+01735,b105,8. 4. 1849,Johan [priimek ~],9,m,64,[~]
+01735,b106,14. 4. 1849,Georg [priimek ~],24,m,3 dni,Schwäche [~]
+01735,b106,24. 4. 1849,Markus [priimek ~],43,m,nekaj dni,Schwäche [~]
+01735,b106,7. 5. 1849,Eva [priimek ~],63,ž,31,Kindbettfieber [~]
+01735,b106,11. 5. 1849,Maria [priimek ~],35,ž,4,Masern [~]
+01735,b106,14. 5. 1849,Nikolaus [priimek ~],35,m,1½,[~]
+01735,b106,14. 5. 1849,Stefan [priimek ~],2,m,1¼,[~]
+01735,b107,15. 5. 1849,Anton [priimek ~],20,m,2,Zehrfieber [~]
+01735,b107,18. 5. 1849,Johan [priimek ~],1,m,2,[~]
+01735,b107,24. 5. 1849,Johan [priimek ~],24,m,nekaj ur,Schwäche [~]
+01735,b107,25. 5. 1849,[ime ~],3,[~],52,Masern [~]
+01735,b107,28. 5. 1849,Georg [priimek ~],39,m,1,[~]
+01735,b107,26. 5. 1849,Eva [priimek ~],11,ž,7,[~]
+01735,b107,2. 6. 1849,Katharina [priimek ~],9,ž,2,[~]
+01735,b107,7. 6. 1849,Maria [priimek ~],6,ž,65,[~]
+01735,b107,10. 6. 1849,Mathias [priimek ~],32 [~],m,3,Masern [~]
+01735,b107,13. 6. 1849,Georg [priimek ~],34 [~],m,6,[~]
+01735,b108,13. 6. 1849,Anna [priimek ~],39,ž,2 dni,[~]
+01735,b108,14. 6. 1849,Jakob [priimek ~],34,m,3 dni,[~]
+01735,b108,25. 6. 1849,Maria [priimek ~],53,ž,⅔,[~]
+01735,b108,1. 7. 1849,Eva [priimek ~],28,ž,⅓,[~]
+01735,b108,2. 7. 1849,Johan [priimek ~],36,m,2,Auszehrung [~]
+01735,b108,2. 7. 1849,Nikolaus [priimek ~],5,m,12,[~]
+01735,b108,6. 7. 1849,Johanna [priimek ~],17,ž,½,Nervenfieber [~]
+01735,b109,25. 7. 1849,Georg Pedvirz [~],41,m,3,[~]; v viru »Georg Pedvirz« [~]
+01735,b109,26. 7. 1849,Maria [priimek ~],21,ž,1,Nervenfieber [~]
+01735,b109,3. 8. 1849,Johan [priimek ~],23,m,1½,[~]
+01735,b109,12. 8. 1849,Eva Pedvirz [~],56,ž,1,Fraisen [~]; v viru »Eva Pedvirz« [~]
+01735,b110,16. 8. 1849,Margareta [priimek ~],28,ž,45,Auszehrung [~]
+01735,b110,20. 8. 1849,Johan [priimek ~],11,m,4,Schwäche [~]
+01735,b110,2. 9. 1849,Georg Pedvirz [~],50,m,1,Nervenfieber [~]; v viru »Georg Pedvirz« [~]
+01735,b110,4. 9. 1849,Mathias Pedvirz [~],42,m,2,Masern [~]; v viru »Mathias Pedvirz« [~]
+01735,b110,5. 9. 1849,Mathias [priimek ~],14,m,8,Fraisen [~]
+01735,b110,8. 9. 1849,Mathias [priimek ~],5,m,41,Altersschwäche [~]
+01735,b110,10. 9. 1849,Eva [priimek ~],34,ž,24,Fraisen [~]
+01735,b110,14. 9. 1849,Johan [priimek ~],24,m,6,Zehrfieber [~]
+01735,b110,22. 9. 1849,Maria [priimek ~],25,ž,9,Fraisen [~]
+01735,b110,24. 9. 1849,Markus [priimek ~],11,m,1½,Nervenfieber [~]
+01735,b111,29. 9. 1849,Michel [priimek ~],9,m,1,Fraisen [~]
+01735,b111,8. 10. 1849,Maria [priimek ~],28,ž,30½,[~]
+01735,b111,18. 10. 1849,N. Klobuzhar (brez imena),47,[~],—,todtgeboren
+01735,b111,18. 10. 1849,[ime ~],34,ž,29,Kindbettfieber [~]
+01735,b111,22. 10. 1849,Maria Pedvirz [~],33,ž,75,Altersschwäche [~]; v viru »Maria Pedvirz« [~]
+01735,b112,31. 10. 1849,Margareta [priimek ~],38,ž,40,Altersschwäche [~]
+01735,b112,10. 11. 1849,Maria [priimek ~],43 [~],ž,18,Lungenentzündung [~]
+01735,b112,28. 11. 1849,Mathias [priimek ~],24,m,46¾,Lungensucht [~]
+01735,b112,26. 12. 1849,Markus [priimek ~],12,m,67,Apoplexie [~]
+01735,b112,28. 12. 1849,Agnes [priimek ~],39,ž,1 dan,Schwäche [~]
+01735,b112,1850,Katharina [priimek ~],53,ž,29,Lungensucht [~]
+01735,b113,29. 1. 1850,Eva [priimek ~],1,ž,9 dni,Schwäche [~]
+01735,b113,21. 2. 1850,Joseph [priimek ~],27,m,38,Auszehrung [~]
+01735,b113,21. 2. 1850,Barbara [priimek ~],2,ž,½,Fraisen [~]
+01735,b113,9. 3. 1850,Nikolaus Filak,24,m,34,Lungensucht [~]
+01735,b113,24. 3. 1850,Eva [priimek ~],16,ž,47,Altersschwäche [~]
+01735,b114,26. 3. 1850,Georg [priimek ~],68,m,½,[~]
+01735,b114,17. 4. 1850,Nikolaus [priimek ~],18,m,24,[~]
+01735,b114,2. 6. 1850,Katharina [priimek ~],33,ž,29,Lungensucht [~]
+01735,b114,2. 6. 1850,Markus [priimek ~],28,m,1,Entzündung [~]
+01735,b115,15. 6. 1850,Dorothea [priimek ~],24,ž,[~],Schwäche [~]
+01735,b115,17. 6. 1850,Johan [priimek ~],2,m,6,Auszehrung [~]
+01735,b115,10. 7. 1850,Maria [priimek ~],3,ž,3½,[~]
+01735,b115,12. 7. 1850,Anton [priimek ~],53,m,6 ted.,Schwäche [~]
+01735,b115,14. 7. 1850,Maria [priimek ~],4,ž,13 dni,[~]
+01735,b115,24. 7. 1850,Joseph [priimek ~],34,m,1½,Auszehrung [~]
+01735,b115,27. 7. 1850,Margareta [priimek ~],26,ž,½,Fraisen [~]
+01735,b115,30. 7. 1850,[ime ~] Milek [~],63,[~],1,[~]
+01735,b115,12. 8. 1850,Eva [priimek ~],15,ž,nekaj ur,Schwäche [~]
+01735,b115,12. 8. 1850,Johan [priimek ~],2,m,67,Leberentzündung [~]
+01735,b116,23. 9. 1850,Eva [priimek ~],24,ž,23,Lungensucht [~]
+01735,b116,14. 10. 1850,Anton [priimek ~],39,m,8,Zehrfieber [~]
+01735,b116,18. 10. 1850,Nikolaus [priimek ~],66,m,1,Nervenfieber [~]
+01735,b116,21. 10. 1850,Anton [priimek ~],4,m,11,Zehrfieber [~]
+01735,b116,29. 10. 1850,Anton [priimek ~],8,m,66,[~]
+01735,b116,29. 10. 1850,Mathias [priimek ~],6,m,1½,Nervenfieber [~]
+01735,b116,31. 10. 1850,Markus [priimek ~],39,m,29,Brustsucht [~]
+01735,b116,1. 11. 1850,Michel [priimek ~],19,m,12,Auszehrung [~]
+01735,b116,1. 11. 1850,Maria [priimek ~],13,ž,3,Nervenfieber [~]
+01735,b117,10. 11. 1850,Katharina [priimek ~],52,ž,41,Cholera; vpis v viru prečrtan [~]
+01735,b117,11. 11. 1850,Martin [priimek ~],21,m,53,Lungenentzündung [~]
+01735,b117,18. 11. 1850,Mathias [priimek ~],52,m,⅓,Schwäche [~]
+01735,b117,11. 12. 1850,Dorothea [priimek ~],9,ž,66,Entkräftung [~]
+01735,b117,13. 12. 1850,Katharina [priimek ~],32,ž,23,Wassersucht [~]
+01735,b118,21. 12. 1850,Nikolaus [priimek ~],41,m,58,Gallenfieber [~]
+01735,b118,1. 1. 1851,Georg [priimek ~],60,m,47,Altersschwäche [~]
+01735,b118,16. 1. 1851,Nikolaus Pedvirz [~],20,m,2,Nervenfieber [~]; v viru »Nikolaus Pedvirz« [~]
+01735,b118,26. 1. 1851,Georg [priimek ~],48,m,4 ted.,[~]
+01735,b118,20. 2. 1851,Maria [priimek ~],32,ž,39,Magenfieber [~]
+01735,b119,25. 2. 1851,Maria [priimek ~],28,ž,80,Altersschwäche [~]
+01735,b119,13. 3. 1851,Johan [priimek ~],19,m,39,Nervenfieber [~]
+01735,b119,16. 3. 1851,Mathias Pedvirz [~],4,m,[~],Schwäche [~]; v viru »Mathias Pedvirz« [~]
+01735,b119,9. 4. 1851,Joseph [priimek ~],19,m,30,Apoplexie [~]
+01735,b119,22. 4. 1851,Anna [priimek ~],11,ž,55,[~]
+01735,b119,8. 5. 1851,Martin [priimek ~],10,m,70,Auszehrung [~]
+01735,b120,11. 5. 1851,Eva [priimek ~],61,ž,70,Auszehrung [~]
+01735,b120,21. 5. 1851,Mathias [priimek ~],63,m,30,Gedärmbrand
+01735,b120,3. 6. 1851,Joseph [priimek ~],28,m,5,Brustsucht [~]
+01735,b120,21. 6. 1851,Georg [priimek ~],3,m,1,Bauchfellentzündung [~]
+01735,b120,28. 6. 1851,Jakob [priimek ~],24,m,½,Nervenfieber [~]
+01735,b120,8. 7. 1851,Georg [priimek ~],26,m,1,[~]
+01735,b120,12. 7. 1851,Johan [priimek ~],47,m,3 mes.,[~]
+01735,b120,19. 7. 1851,Eva [priimek ~],26,ž,1,Nervenfieber [~]
+01735,b120,22. 7. 1851,Markus [priimek ~],4,m,4,Nervenfieber [~]
+01735,b120,1. 8. 1851,Anton [priimek ~],37,m,38½,Auszehrung [~]
+01735,b121,1. 8. 1851,Katharina [priimek ~],28,ž,½,Nervenfieber [~]
+01735,b121,3. 9. 1851,Maria [priimek ~],4,ž,1,Nervenfieber [~]
+01735,b121,17. 9. 1851,Joseph [priimek ~],4,m,12,Nervenfieber [~]
+01735,b121,22. 9. 1851,Markus [priimek ~],43,m,53,Magenfieber [~]
+01735,b121,30. 9. 1851,Maria [priimek ~],26,ž,40,[~]
+01735,b121,19. 11. 1851,Anton [priimek ~],7,m,49,Leberentzündung [~]
+01735,b121,24. 11. 1851,Eva [priimek ~],19,ž,48,[~]
+01735,b122,27. 12. 1851,Georg [priimek ~],33,m,34,Typhus [~]
+01735,b122,3. 1. 1852,Anton [priimek ~],4,m,6,Zehrfieber [~]
+01735,b122,15. 1. 1852,Maria [priimek ~],1,ž,20,Kindbettfieber [~]
+01735,b122,28. 2. 1852,Katharina [priimek ~],18,ž,63,Lungensucht [~]
+01735,b122,11. 4. 1852,N. [priimek ~] (brez imena),3,[~],—,todtgeboren
+01735,b122,12. 4. 1852,Jonathan [priimek ~],24,m,68,[~]
+01735,b122,15. 4. 1852,Mathias [priimek ~],13,m,3,Zehrfieber [~]
+01735,b122,15. 4. 1852,Maria [priimek ~],3,ž,2 dni,Schwäche [~]
+01735,b122,16. 4. 1852,Eva [priimek ~],34,ž,21,Kindbettfieber [~]
+01735,b123,26. 4. 1852,Katharina [priimek ~],19,ž,41,Entkräftung [~]
+01735,b123,9. 6. 1852,Maria [priimek ~],21,ž,67,Auszehrung [~]
+01735,b123,8. 7. 1852,N. [priimek ~] (brez imena),17,[~],—,v viru »ungetauft« [~]
+01735,b123,23. 7. 1852,Anna [priimek ~],21,ž,34,Auszehrung [~]; QA-izrez: ime berljivo »Anna« (popravljeno iz »Eva«)
+01735,b123,18. 8. 1852,Mathias [priimek ~],12,m,47½,Gallenfieber [~]; dodano v QA (v prvem prepisu izpuščeno)
+01735,b123,19. 8. 1852,Georg [priimek ~],4,m,1½,Lungenfieber [~]; dodano v QA (v prvem prepisu izpuščeno)
+01735,b123,4. 9. 1852,Anton Pedvirz [~],54,m,2,Nervenfieber [~]; v viru »Anton Pedvirz« [~]; datum popravljen v QA (7. 9. → 4. 9.)
+01735,b124,29. 9. 1852,Maria [priimek ~],31,ž,66,Asthma [~]
+01735,b124,1. 11. 1852,Katharina [priimek ~],19,ž,20,Auszehrung [~]
+01735,b124,9. 11. 1852,Johan [priimek ~],19,m,nekaj ted.,Schwäche [~]
+01735,b124,15. 11. 1852,Maria [priimek ~],24,ž,60,Asthma [~]
+01735,b124,16. 11. 1852,Margareta [priimek ~],18,ž,11,Auszehrung [~]
+01735,b124,19. 12. 1852,Maria Pedvirz [~],33,ž,11,Auszehrung [~]; v viru »Maria Pedvirz« [~]
+01735,b125,18. 1. 1853,Johan [priimek ~],63,m,3½,Nervenfieber [~]
+01735,b125,19. 1. 1853,Mathias Pedvirz [~],14,m,48,Magenfieber [~]; v viru »Mathias Pedvirz« [~]
+01735,b125,21. 1. 1853,Eva [priimek ~],43,ž,66,Gallenfieber [~]
+01735,b125,24. 1. 1853,Eva [priimek ~],24,ž,3 mes.,Nervenfieber [~]
+01735,b125,26. 1. 1853,Mathias [priimek ~],29,m,13,Magenfieber [~]
+01735,b125,4. 2. 1853,Maria [priimek ~],16,ž,46,Altersschwäche [~]
+01735,b125,1. 3. 1853,Johan [priimek ~],33,m,68,Entkräftung [~]
+01735,b126,15. 4. 1853,Eva [priimek ~],28,ž,¼,Zehrfieber [~]; vpis v viru prečrtan [~]
+01735,b126,19. 4. 1853,Maria [priimek ~],29,ž,45,Lungensucht [~]
+01735,b126,28. 4. 1853,Eva Pedvirz [~],34,ž,40,Auszehrung [~]; v viru »Eva Pedvirz« [~]
+01735,b126,9. 6. 1853,Nikolaus [priimek ~],34,m,60,Lungenentzündung [~]
+01735,b126,17. 6. 1853,Joseph [priimek ~],29,m,¼,Fraisen [~]
+01735,b126,24. 6. 1853,[ime ~],24,[~],80,Altersschwäche [~]
+01735,b126,25. 6. 1853,Eva [priimek ~],9,ž,1,Fraisen [~]
+01735,b126,14. 7. 1853,Maria [priimek ~],35,ž,½,[~]
+01735,b127,12. 8. 1853,Eva [priimek ~],2,ž,¼,Schwäche [~]
+01735,b127,12. 8. 1853,Georg [priimek ~],36,m,11,Ruhr [~]
+01735,b127,17. 8. 1853,Magdalena [priimek ~],53,ž,1½,Bauchfellentzündung [~]
+01735,b127,20. 8. 1853,Georg [priimek ~],4,m,54,Gallenfieber [~]
+01735,b127,23. 8. 1853,Mathias [priimek ~],29,m,74,Altersschwäche [~]
+01735,b127,25. 8. 1853,Mathias [priimek ~],10,m,42,Gallenfieber [~]
+01735,b127,30. 8. 1853,Mathias [priimek ~],44,m,58,[~]
+01735,b127,1. 9. 1853,Anton [priimek ~],31,m,½,Fraisen [~]
+01735,b127,1. 9. 1853,Markus [priimek ~],45,m,1½,Nervenfieber [~]
+01735,b128,12. 9. 1853,Katharina [priimek ~],10,ž,39,Gallenfieber [~]
+01735,b128,19. 9. 1853,Georg [priimek ~],64,m,2,Zehrfieber [~]
+01735,b128,20. 9. 1853,Mathias [priimek ~],36,m,55,Wassersucht [~]
+01735,b128,20. 9. 1853,Anton [priimek ~],17,m,38,Gallenfieber [~]
+01735,b128,1. 10. 1853,Ursula [priimek ~],19,ž,40,Altersschwäche [~]
+01735,b128,12. 10. 1853,Anton [priimek ~],34,m,43,Gallenfieber [~]
+01735,b129,19. 10. 1853,Katharina [priimek ~],18,ž,1,Nervenfieber [~]
+01735,b129,21. 10. 1853,Martin [priimek ~],70,m,52,Wassersucht [~]
+01735,b129,26. 10. 1853,Maria [priimek ~],4,ž,17,[~]
+01735,b129,17. 11. 1853,Anton [priimek ~],21,m,10,Typhus [~]
+01735,b129,1. 12. 1853,Eva [priimek ~],24,ž,25,[~]
+01735,b129,2. 12. 1853,Anton [priimek ~],49,m,3,Fraisen [~]
+01735,b130,12. 12. 1853,Markus [priimek ~],24,m,22,Auszehrung [~]
+01735,b130,16. 12. 1853,Eva Pedvirz [~],28,ž,48,[~]; v viru »Eva Pedvirz« [~]
+01735,b131,14. 2. 1854,Gertrud [priimek ~],12,ž,24,[~]
+01735,b131,21. 2. 1854,Jakob [priimek ~],24,m,32,Gallenfieber [~]
+01735,b131,2. 4. 1854,Maria [priimek ~],43,ž,[~],[~]
+01735,b131,13. 4. 1854,Nikolaus [priimek ~],18,m,1,Fraisen [~]
+01735,b132,20. 4. 1854,Maria [priimek ~],2,ž,nekaj min.,Schwäche [~]
+01735,b132,2. 5. 1854,Eva Pedvirz [~],50,ž,31,Gallenfieber [~]; v viru »Eva Pedvirz« [~]
+01735,b132,7. 5. 1854,Anton [priimek ~],7,m,49,[~]
+01735,b132,10. 5. 1854,N. [priimek ~] (otrok brez imena),19,[~],1 dan,Schwäche [~]
+01735,b132,11. 5. 1854,Georg [priimek ~],67,m,63,Gallenfieber [~]
+01735,b132,12. 5. 1854,Eva [priimek ~],12,ž,½,Nervenfieber [~]
+01735,b132,22. 5. 1854,Maria [priimek ~],28,ž,29,Auszehrung [~]
+01735,b133,23. 5. 1854,Johann [priimek ~],23,m,31,Auszehrung [~]
+01735,b133,28. 5. 1854,Markus [priimek ~],28,m,2 mes.,Schwäche [~]
+01735,b133,16. 6. 1854,Georg [priimek ~],63,m,68,Asthma [~]
+01735,b133,29. 5. 1854,Margareta [priimek ~],3,ž,[~],Nervenfieber [~]; datum po viru med vpisi junija — kronologija v viru ni stroga
+01735,b133,8. 6. 1854,Eva [priimek ~],1,ž,20,[~]
+01735,b133,24. 6. 1854,Eva [priimek ~],24,ž,[~],Schwäche [~]
+01735,b133,26. 6. 1854,Maria [priimek ~],9,ž,[~],Nervenfieber [~]
+01735,b134,21. 9. 1854,Maria [priimek ~],17,ž,68,[~]
+01735,b134,3. 10. 1854,Maria [priimek ~],43,ž,40,Gallenfieber [~]
+01735,b135,14. 11. 1854,Markus [priimek ~],63,m,66,Auszehrung [~]
+01735,b135,7. 12. 1854,Michael [priimek ~],60,m,72,Altersschwäche [~]
+01735,b135,10. 12. 1854,Maria [priimek ~],23,ž,44,[~]
+01735,b135,13. 1. 1855,[ime ~],6,m,68,Gallenfieber [~]
+01735,b135,30. 1. 1855,Maria [priimek ~],6,ž,½,Nervenfieber [~]
+01735,b136,1. 3. 1855,Maria [priimek ~],25,ž,2,Nervenfieber [~]
+01735,b136,28. 3. 1855,Georg Pedvirz [~],34,m,46,Lungenentzündung [~]; v viru »Pedvirz« [~]
+01735,b136,3. 4. 1855,Johan Pedvirz [~],41,m,3,Nervenfieber [~]; v viru »Pedvirz« [~]
+01735,b137,6. 6. 1855,Barbara [priimek ~],2,ž,2,Ruhr [~]
+01735,b137,6. 6. 1855,Maria [priimek ~],38,ž,½,Nervenfieber [~]
+01735,b137,6. 6. 1855,Georg [priimek ~],28,m,37,Lungensucht [~]
+01735,b137,10. 6. 1855,Katharina [priimek ~],6,ž,½,Fraisen [~]
+01735,b137,6. 7. 1855,Michael [priimek ~],18,m,1,Fraisen [~]
+01735,b138,12. 7. 1855,Maria [priimek ~],31,ž,1,Fraisen [~]
+01735,b138,6. 8. 1855,Markus [priimek ~],48,m,43,Cholera; v viru vzrok berljiv »Cholera«
+01735,b139,17. 8. 1855,Dorothea [priimek ~],67,ž,62,Asthma [~]
+01735,b139,21. 8. 1855,Agnes [priimek ~],28,ž,½,Schwäche [~]
+01735,b139,21. 8. 1855,Maria [priimek ~],19,ž,2½,Nervenfieber [~]
+01735,b139,22. 8. 1855,Eva [priimek ~],19,ž,8½,[~]
+01735,b139,27. 8. 1855,Michael [priimek ~],33,m,76,Gallenfieber [~]
+01735,b139,29. 8. 1855,Eva [priimek ~],3,ž,50,[~]
+01735,b139,1. 9. 1855,Markus [priimek ~],12,m,2,Fraisen [~]
+01735,b139,3. 9. 1855,Anton [priimek ~],9,m,40,Auszehrung [~]
+01735,b140,17. 9. 1855,Eva [priimek ~],26,ž,2½,Lungensucht [~]
+01735,b140,20. 9. 1855,Maria [priimek ~],29,ž,28,Wassersucht [~]
+01735,b140,17. 10. 1855,Mathias [priimek ~],34,m,¾,Fraisen [~]
+01735,b140,3. 11. 1855,Jakob [priimek ~],4,m,2,Nervenfieber [~]
+01735,b140,15. 11. 1855,Dorothea [priimek ~],49,ž,17,Wassersucht [~]
+01735,b140,18. 12. 1855,Eva [priimek ~],28,ž,41,Altersschwäche [~]
+01735,b141,27. 1. 1856,Johan [priimek ~],31,m,6 ted.,Schwäche [~]; vpis v viru prečrtan [~]
+01735,b141,21. 2. 1856,Katharina [priimek ~],26,ž,62,Asthma [~]
+01735,b141,5. 3. 1856,Eva [priimek ~],28,ž,6 dni,Schwäche [~]
+01735,b141,4. 3. 1856,Georg [priimek ~],66,m,69,Entkräftung [~]
+01735,b141,11. 3. 1856,Agnes [priimek ~],36,ž,17,Lungenentzündung [~]
+01735,b141,19. 3. 1856,Mathias [priimek ~],39,m,42,Auszehrung [~]
+01735,b141,30. 3. 1856,Johan [priimek ~],38,m,3,[~]
+01735,b141,4. 4. 1856,Eva [priimek ~],26,ž,3½,Nervenfieber [~]
+01735,b141,10. 4. 1856,[ime ~],17,m,84,Altersschwäche [~]
+01735,b142,20. 5. 1856,Johan [priimek ~],66,m,44,Magenfieber [~]
+01735,b142,26. 5. 1856,Margareta [priimek ~],18,ž,2 dni,Schwäche [~]
+01735,b142,31. 5. 1856,Jakob [priimek ~],26,m,10,[~]
+01735,b142,2. 6. 1856,Anton Posalle [~],1,m,28,"[~]; priimek v viru tujeroden [~], zapisan dobesedno"
+01735,b142,28. 7. 1856,Barbara [priimek ~],48,ž,1,Fraisen [~]
+01735,b142,28. 7. 1856,Katharina [priimek ~],4,ž,64,Entkräftung [~]
+01735,b142,8. 8. 1856,Anton [priimek ~],56,m,1,Fraisen [~]
+01735,b142,10. 8. 1856,Eva [priimek ~],44,ž,4,[~]
+01735,b142,2. 9. 1856,Maria [priimek ~],18,ž,1,[~]
+01735,b142,16. 9. 1856,Ursula [priimek ~],70,ž,40,[~]
+01735,b143,18. 9. 1856,Agnes [priimek ~],31,ž,3,Schwäche [~]
+01735,b143,1. 10. 1856,Tobias [priimek ~],26,m,64,Asthma [~]
+01735,b143,4. 11. 1856,Maria [priimek ~],73,ž,1 ted.,Schwäche [~]
+01735,b143,9. 11. 1856,Maria [priimek ~],1,ž,10,Zehrfieber [~]
+01735,b143,11. 11. 1856,Eva [priimek ~],3,ž,47,Auszehrung [~]
+01735,b143,20. 11. 1856,Katharina [priimek ~],1,ž,7,Wassersucht [~]
+01735,b143,1. 12. 1856,Anton [priimek ~],30,m,28,Auszehrung [~]
+04106,b002,26. 1. 1857,Ivan [priimek ~],60,m,66,[~]
+04106,b002,6. 2. 1857,Mathias [priimek ~],64,m,60,Asthma
+04106,b002,26. 2. 1857,Johan [priimek ~],52,m,46,"Asthma; priimek v viru podoben »Pedič« [~] — zapisan kot negotovo branje, brez sklepa"
+04106,b004,11. 8. 1857,Maria Dragač [~],12,ž,1,Keuchhusten
+04106,b005,24. 8. 1857,Georg Križan [~],36,m,1,Auszehrung
+04106,b005,31. 8. 1857,Ana [priimek ~],51,ž,3 mes.,Keuchhusten
+04106,b005,3. 9. 1857,Anna [priimek ~],45,ž,66,Magenentzündung
+04106,b006,15. 9. 1857,Georg [priimek ~],65,m,1,Abzehrung
+04106,b006,1. 12. 1857,Maria [priimek ~],[brez št. ~],ž,44,Magenentzündung [~]
+04106,b007,10. 12. 1857,Lorenza Križan [~],36,ž,73,Lungenentzündung
+04106,b008,20. 2. 1858,Maria Pezdirc [~],44,ž,49,"Zehrfieber; v viru branje priimka »Pezdirc« [~], vdova"
+04106,b008,21. 2. 1858,Anna [priimek ~],19,ž,2 dni,Frühgeburt
+04106,b008,21. 2. 1858,Maria [priimek ~],19,ž,[~],"[~]; ločena vrstica iste hiše in datuma — šteta posebej, brez sklepa"
+04106,b009,9. 4. 1858,Johann [priimek ~],19,m,7 mes.,Fraisen
+04106,b009,13. 6. 1858,Jakob [priimek ~],60,m,60,Abzehrung
+04106,b009,21. 6. 1858,N. [priimek ~] (otrok brez imena),60,[~],0,Frühgeburt
+04106,b010,9. 7. 1858,N. Križan [~] (otrok brez imena),3,[~],0,težek porod (v viru »schwere Entbindung«)
+04106,b010,1. 8. 1858,Margareth [priimek ~],2,ž,3½,Fraisen
+04106,b010,26. 9. 1858,Anna [priimek ~],44,ž,18,Kindbettfieber
+04106,b010,30. 9. 1858,Markus Pezdirc [~],50,m,8,Durchfall; v viru branje priimka »Pezdirc« [~]
+04106,b011,27. 1. 1859,Mathias [priimek ~],67,m,1,Fraisen
+04106,b012,13. 2. 1859,Barbara Dragač [~],21,ž,30,Gallenfieber
+04106,b012,7. 3. 1859,N. [priimek ~] (nedonošen otrok),47,[~],½ ure,Frühgeburt
+04106,b012,23. 3. 1859,Mathias [priimek ~],30,m,10 mes.,Fraisen
+04106,b013,16. 4. 1859,Nikolaus [priimek ~],45,m,2,Abzehrung
+04106,b013,19. 4. 1859,Ana Križan [~],51,ž,63,Gallenfieber
+04106,b013,11. 5. 1859,Georg [priimek ~],5,m,1,Fraisen
+04106,b013,21. 5. 1859,Ana [priimek ~],19,ž,[~],Frühgeburt [~]
+04106,b014,18. 5. 1859,Anna [priimek ~],73,ž,30,ob porodu (v viru »an der Entbindung«)
+04106,b014,28. 5. 1859,N. [priimek ~] (otrok brez imena),75,[~],—,Frühgeburt
+04106,b015,9. 7. 1859,Johan Pezdirc,52,m,47,Brustwassersucht [~]; v viru priimek zapisan »Pezdirc«
+04106,b015,7. 8. 1859,Johan [priimek ~],34,m,34,Typhus [~]
+04106,b015,8. 8. 1859,Georg [priimek ~],5,m,3 mes.,Abmagerung
+04106,b016,14. 8. 1859,Katharina [priimek ~],19,ž,28,Nervenfieber
+04106,b016,23. 8. 1859,Mathias [priimek ~],33,m,[~],padec z drevesa (v viru »vom Baum gefallen«)
+04106,b016,27. 8. 1859,Barbara [priimek ~],76,ž,76,Altersschwäche
+04106,b016,28. 8. 1859,Maria [priimek ~],29,ž,5,Nervenfieber
+04106,b017,30. 9. 1859,Clara Pezdirc,20,ž,23,Lungensucht; v viru priimek zapisan »Pezdirc«
+04106,b017,10. 10. 1859,Katharina [priimek ~],29,ž,3,Magenentzündung [~]
+04106,b018,24. 10. 1859,Peter Pezdirc,52,m,58,[~]; v viru priimek zapisan »Pezdirc«
+04106,b018,12. 11. 1859,Katharina [priimek ~],21,ž,69,Altersschwäche
+04106,b019,5. 12. 1859,Johan Pezdirc,49,m,18,Nervenfieber; v viru priimek zapisan »Pezdirc«
+04106,b019,14. 12. 1859,Katharina [priimek ~],65,ž,58,Magenkrampf
+04106,b020,29. 1. 1860,Nikolaus [priimek ~],55,m,27,Wassersucht
+04106,b020,24. 2. 1860,Joseph [priimek ~],6,m,40,Brustkrankheit [~]
+04106,b021,1. 5. 1860,Barbara [priimek ~],13,ž,59,Entkräftung
+04106,b021,1. 5. 1860,Mathias Pezdirc,50,m,64,"Lungenlähmung; v viru priimek zapisan »Pezdirc«, stan »Auszügler«"
+04106,b022,16. 5. 1860,Katharina [priimek ~],58,ž,8 mes.,Würmer
+04106,b024,10. 10. 1860,Barbara [priimek ~],24,ž,23,Kindbettfieber
+04106,b024,9. 11. 1860,Mathias Pezdirc,40,m,54,Abzehrung [~]; v viru priimek zapisan »Pezdirc«
+04106,b025,10. 12. 1860,Katharina [priimek ~],57,ž,6 dni,Convulsionen
+04106,b025,13. 12. 1860,Katharina [priimek ~],57,ž,37,Kindbettfieber
+04106,b026,15. 3. 1861,Georg [priimek ~],1,m,47,Wassersucht
+04106,b026,27. 3. 1861,Markus [priimek ~],68,m,46,Lungenentzündung
+04106,b026,19. 4. 1861,Katharina Pezdirc,42,ž,74½,Altersschwäche [~]; v viru priimek zapisan »Pezdirc«
+04106,b026,20. 4. 1861,Michael Pezdirc,42,m,2 dni,Schwäche; v viru priimek zapisan »Pezdirc«
+04106,b026,23. 4. 1861,Markus Pezdirc,42,m,5 dni,Schwäche; v viru priimek zapisan »Pezdirc«
+04106,b028,13. 7. 1861,Mathias [priimek ~],26,m,57,Abzehrung
+04106,b028,24. 7. 1861,Katharina Klobučar [~],48,ž,15,Abzehrung
+04106,b029,15. 8. 1861,Anna [priimek ~],13,ž,12,Abzehrung
+04106,b029,10. 10. 1861,Anna [priimek ~],44,ž,3,Ruhr
+04106,b030,16. 12. 1861,Mathias [priimek ~],67,m,2,Fraisen
+04106,b030,28. 1. 1862,Markus Križan [~],9,m,72,Marasmus senilis
+04106,b031,14. 3. 1862,Maria [priimek ~],10,ž,2,Wassersucht
+04106,b031,16. 3. 1862,Katharina [priimek ~],61,ž,57,Lungenlähmung
+04106,b031,10. 4. 1862,Nikolaus [priimek ~],3,m,10,Zahnfieber [~]; v viru opomba o nezakonskem otroku [~]
+04106,b031,24. 4. 1862,Anna Klobučar [~],47,ž,1½,Wassersucht [~]
+04106,b034,4. 9. 1862,Maria [priimek ~],1,ž,4,Durchfall
+04106,b034,17. 9. 1862,Thomas [priimek ~],63,m,28,Typhus
+04106,b034,6. 10. 1862,N. [priimek ~] (v sili krščen otrok brez imena),64,[~],—,v viru »nothgetauftes Kind« [~]
+04106,b034,13. 10. 1862,Johann Štrucelj [~],5,m,66,Abzehrung
+04106,b035,3. 1. 1863,Joanes [priimek ~],10,m,34,Gehirnentzündung
+04106,b036,13. 2. 1863,Johan [priimek ~],65,m,43,"[~]; v opombi vira pripis, ki se bere »erhängt« [~] — zapisan kot negotovo branje, brez sklepa"
+04106,b036,7. 3. 1863,Anna [priimek ~],37,ž,65,Asthma
+04106,b037,2. 5. 1863,Georg [priimek ~],53,m,5,Asthma [~]
+04106,b037,7. 5. 1863,Joanes [priimek ~],71,m,33,Magenbrand [~]
+04106,b037,13. 6. 1863,Peter [priimek ~],53,m,4,Fraisen
+04106,b037,8. 7. 1863,Michael [priimek ~],21,m,3,Durchfall
+04106,b040,24. 2. 1864,N. [priimek ~] (v sili krščen otrok brez imena),63,[~],—,v viru »nothgetauftes Kind«
+04106,b040,6. 3. 1864,Maria Križan [~],62,ž,57,Asthma
+04106,b040,7. 3. 1864,Mathias [priimek ~],19,m,63,Asthma
+04106,b040,23. 3. 1864,Maria Klepec [~],2,ž,2,Wassersucht; kraj v viru »Griblje« z dodatkom [~]
+04106,b040,26. 3. 1864,Georg [priimek ~],45,m,73,Altersschwäche
+04106,b041,9. 4. 1864,Michael Pezdirc,14,m,6 mes.,Schwäche [~]; v viru priimek zapisan »Pezdirc«
+04106,b041,24. 4. 1864,Georg [priimek ~],5,m,70,Altersschwäche
+04106,b041,4. 5. 1864,Anna [priimek ~],1,ž,22,Abzehrung
+04106,b042,7. 5. 1864,Mathias [priimek ~],16,m,56,Gehirnentzündung
+04106,b042,16. 5. 1864,Mathias [priimek ~],34,m,63,Altersschwäche
+04106,b042,16. 5. 1864,Peter [priimek ~],18,m,64,Altersschwäche
+04106,b042,17. 5. 1864,Peter [priimek ~],1,m,1,Fraisen
+04106,b042,22. 5. 1864,Maria [priimek ~],67,ž,6 mes.,Fraisen
+04106,b042,22. 6. 1864,Anna [priimek ~],71,ž,1,Abzehrung
+04106,b044,2. 9. 1864,Joanes [priimek ~],3,m,1½ mes.,Schwäche
+04106,b044,12. 9. 1864,Mathias [priimek ~],27,m,1 mes.,Schwäche
+04106,b045,4. 12. 1864,N. [priimek ~] (v sili krščen otrok brez imena),1,[~],½ ure,Frühgeburt
+04106,b045,2. 12. 1864,Anna Pezdirc,14,ž,17 [~],Abzehrung; v viru priimek zapisan »Pezdirc«
+04106,b046,16. 1. 1865,Maria Križan [~],3,ž,81,Marasmus senilis
+04106,b047,29. 1. 1865,Katarina [priimek ~],68,ž,51,Abzehrung
+04106,b047,2. 2. 1865,Anna [priimek ~],23,ž,56,Asthma
+04106,b047,10. 2. 1865,Barbara Pezdirc [~],50,ž,1,[~]; branje priimka »Pezdirc« negotovo [~]
+04106,b047,15. 2. 1865,Anna [priimek ~],37,ž,27,Wassersucht
+04106,b047,10. 3. 1865,Maria [priimek ~],15,ž,43,Lungensucht [~]
+04106,b047,11. 3. 1865,Anna [priimek ~],37,ž,2 mes.,[~]
+04106,b047,19. 3. 1865,Jernej [priimek ~],28,m,25,Lungensucht
+04106,b048,6. 4. 1865,Nikolaus [priimek ~],70,m,46,Typhus
+04106,b048,24. 4. 1865,Barbara [priimek ~],2,ž,3 dni,Schwäche
+04106,b049,25. 5. 1865,Mathias [priimek ~],67,m,26,Abzehrung
+04106,b050,18. 9. 1865,Michael [priimek ~],72,m,6 dni,Schwäche
+04106,b050,25. 11. 1865,Anna [priimek ~],19,ž,2,Wassersucht
+04106,b051,28. 12. 1865,Maria Pezdirc,14,ž,66,Altersschwäche; v viru priimek zapisan »Pezdirc«
+04106,b052,10. 3. 1866,Anna [priimek ~],19,ž,64,Altersschwäche
+04106,b053,26. 3. 1866,Maria [priimek ~],41,ž,22,Abzehrung
+04106,b055,17. 5. 1866,Mathias Pezdirc,14,m,1,Fraisen; v viru priimek zapisan »Pezdirc«
+04106,b056,6. 6. 1866,Katarina [priimek ~],34,ž,6½,Masern
+04106,b056,8. 6. 1866,Štefan [priimek ~],3,m,3 mes.,Fraisen
+04106,b056,29. 6. 1866,Maria [priimek ~],1,ž,3 mes.,Fraisen
+04106,b057,12. 7. 1866,Mathias [priimek ~],37,m,14,Abzehrung
+04106,b057,15. 7. 1866,Jure [priimek ~],13,m,2,Fraisen
+04106,b058,12. 9. 1866,Maria Klobučar [~],47,ž,3½,Durchfall
+04106,b058,16. 9. 1866,Maria Klobučar [~],48,ž,47½,Abzehrung
+04106,b058,17. 9. 1866,Johan [priimek ~],34,m,3,Fraisen
+04106,b059,[~] 1866 (pokop 2. 11. 1866),N. [priimek ~] (mrtvorojeni otrok),58,[~],—,v viru »todtgeborenes Kind«
+04106,b060,25. 11. 1866,N. Pezdirc (v sili krščen otrok brez imena),33,[~],—,"Frühgeburt; priimek iz očetovega imena v viru (Janez Pezdirc) — dobesedno, brez sklepa"
+04106,b061,9. 1. 1867,Georg [priimek ~],60,m,6,Fraisen
+04106,b061,19. 1. 1867,Anna [priimek ~],2,ž,57,Asthma
+04106,b062,19. 1. 1867,Ana Pezdirc,40,ž,1,Schwäche [~]
+04106,b062,28. 1. 1867,Barbara [priimek ~],44,ž,68,Asthma
+04106,b062,3. 2. 1867,Katarina Pezdirc,40,ž,27,Lungensucht [~]
+04106,b063,17. 2. 1867,Marcus [~] Brinz [~],74,m,36,Asthma
+04106,b063,18. 4. 1867,Janez Klobučar,48,m,64,Asthma
+04106,b064,29. 5. 1867,Mathias [priimek ~],13,m,66,Asthma
+04106,b064,3. 6. 1867,Matias [priimek ~],44,m,1½,Fraisen
+04106,b064,14. 6. 1867,Anna [priimek ~],56,ž,57,Asthma
+04106,b066,5. 8. 1867,Maria Pezdirc,46,ž,6 mes.,Schwäche [~]
+04106,b067,30. 9. 1867,Maria [priimek ~],68,ž,54½,Nerven- [~]
+04106,b067,6. 11. 1867,Nicolaus [priimek ~],18,m,2½,Ruhr
+04106,b068,28. 11. 1867,Andrej [priimek ~],7,m,1 mes.,Fraisen
+04106,b068,27. 12. 1867,Marko [priimek ~],51,m,1½,Fraisen
+04106,b071,20. 4. 1868,Georg [priimek ~],54,m,48,Asthma
+04106,b071,10. 5. 1868,Georg [priimek ~],54,m,68,Altersschwäche [~]
+04106,b071,23. 5. 1868,Johann Pezdirc,50,m,5½ mes.,Fraisen
+04106,b072,10. 8. 1868,Martha [priimek ~],36,ž,16½,Gehirnentzündung [~]
+04106,b073,23. 8. 1868,Maria [priimek ~],65,ž,6 dni,Schwäche [~]
+04106,b073,29. 8. 1868,Maria [priimek ~],60,ž,68,Altersschwäche [~]
+04106,b073,31. 8. 1868,Anna [priimek ~],26,ž,3½,Durchfall
+04106,b073,8. 10. 1868,N. [priimek ~] (v sili krščen otrok),15,m,—,v viru »nothgetauftes Kind«
+04106,b074,28. 10. 1868,Anna [priimek ~],13,ž,63,Altersschwäche
+04106,b074,4. 12. 1868,Maria [priimek ~],50,ž,1½,Fraisen
+04106,b075,13. 12. 1868,Marko [priimek ~],41,m,46,Lungenentzündung
+04106,b075,13. 12. 1868,Miklo [~] Križan [~],35,m,57,Lungenentzündung
+04106,b075,26. 12. 1868,Agnes [priimek ~],13,ž,1,[~]
+04106,b075,1. 1. 1869,Anna [priimek ~],22,ž,22,Gehirnentzündung [~]
+04106,b076,24. 2. 1869,Micula [~] [priimek ~],—,m,60,Asthma
+04106,b076,11. 3. 1869,Georg [priimek ~],13,m,62,Asthma
+04106,b077,1. 5. 1869,Mihael [priimek ~],12,m,27,[~]
+04106,b077,27. 6. 1869,Georg [priimek ~],68,m,44½,Auszehrung [~]
+04106,b077,30. 6. 1869,Anna [priimek ~],22,ž,57,Asthma
+04106,b077,13. 7. 1869,Joanes [priimek ~],49,m,3½,Fraisen
+04106,b078,2. 8. 1869,Marko Pezdirc,20,m,24,[~]
+04106,b079,26. 9. 1869,Janez [priimek ~],73,m,18,Lungensucht [~]
+04106,b079,30. 9. 1869,Marjeta [priimek ~],47,ž,1,Keuchhusten [~]
+04106,b079,11. 10. 1869,Katharina [priimek ~],72,ž,1,Fraisen
+04106,b079,16. 10. 1869,Anna [priimek ~],28,ž,5 mes.,Fraisen
+04106,b079,16. 10. 1869,Maria Pezdirc,70,ž,2,Zahnfieber [~]
+04106,b080,21. 12. 1869,N. [priimek ~] (v sili krščen otrok),65,m,—,v viru »nothgetauftes Kind«
+04106,b082,4. 4. 1870,Janez [priimek ~],4,m,2½,Wasserkopf [~]
+04106,b083,24. 4. 1870,Johann [priimek ~],22,m,55,Lungenentzündung [~]
+04106,b083,31. 5. 1870,Anna Klobučar,48,ž,18,Lungensucht
+04106,b084,18. 6. 1870,Maria Pezdirc,40,ž,64,Altersschwäche
+04106,b084,[~] 1870 (pokop 23. 7. 1870),N. [priimek ~] (mrtvorojeni otrok),72,[~],—,v viru »todtgeborenes Kind«
+04106,b084,8. 9. 1870,Maria [priimek ~],68,ž,58,Altersschwäche
+04106,b085,9. 9. 1870,Johann [priimek ~],28,m,½ mes.,Fraisen
+04106,b085,3. 10. 1870,Maria Pezdirc,20,ž,1,Fraisen
+04106,b085,22. 10. 1870,Janez [priimek ~],32,m,1¾,Auszehrung
+04106,b085,14. 11. 1870,Peter [priimek ~],51,m,76,Altersschwäche
+04106,b086,3. 12. 1870,Janez Klobučar,46,m,2,Zahnfieber [~]
+04106,b087,4. 2. 1871,Catharina [priimek ~],29,ž,49,Wassersucht [~]
+04106,b087,6. 3. 1871,Maria [priimek ~],33,ž,60,Asthma
+04106,b087,25. 3. 1871,Maria [priimek ~],13,ž,14,Lungensucht [~]
+04106,b088,3. 4. 1871,Georg [priimek ~],23,m,74,Lungenlähmung [~]
+04106,b088,25. 5. 1871,Nicolaus [priimek ~],68,m,65,Auszehrung [~]
+04106,b089,1. 6. 1871,Markus [priimek ~],72,m,72,Altersschwäche
+04106,b090,9. 9. 1871,Georg [priimek ~],28,m,5½,Gehirnentzündung [~]
+04106,b091,18. 10. 1871,N. [priimek ~] (v sili krščen otrok),65,m,—,v viru »nothgetauftes Kind«
+04106,b091,28. 10. 1871,Anna [priimek ~],2,ž,54,Typhus [~]
+04106,b091,5. 12. 1871,Dorothea [priimek ~],8,ž,85,Altersschwäche
+04106,b093,11. 2. 1872,Barbara Pezdirc,50,ž,3,Fraisen
+04106,b093,18. 2. 1872,Anna Križan,66,ž,66,typhöse Lungenentzündung [~]
+04106,b094,3. 3. 1872,Mathias [priimek ~],11,m,2 mes.,Fraisen
+04106,b094,22. 3. 1872,Johann [priimek ~],44,m,[~],Lungenlähmung
+04106,b094,29. 3. 1872,Margareth [priimek ~],44,ž,2 dni,Schwäche
+04106,b095,10. 4. 1872,Johann [priimek ~],0 [~],m,64,Asthma
+04106,b095,16. 4. 1872,Joseph Strucelj,5,m,1,Fraisen
+04106,b095,2. 5. 1872,Catharina [priimek ~],37,ž,1½,Masern
+04106,b097,17. 7. 1872,Johann Pezdirc,20,m,10 mes.,Ruhr
+04106,b098,20. 7. 1872,Maria [priimek ~],6,ž,8 mes.,Fraisen
+04106,b098,25. 7. 1872,Johann [priimek ~],1,m,1,Fraisen
+04106,b098,1. 8. 1872,Andreas [priimek ~],7,m,3½,Ruhr
+04106,b098,11. 8. 1872,Mathias Pezdirc,42,m,83,Altersschwäche
+04106,b099,5. 9. 1872,N. [priimek ~] (v sili krščen otrok),62,[~],—,v viru »nothgetauftes Kind«
+04106,b099,6. 9. 1872,Anna [priimek ~],62,ž,36,[~]
+04106,b099,10. 9. 1872,Maria [priimek ~],7,ž,1½,Fraisen
+04106,b102,8. 1. 1873,Anna Pezdirc,52,ž,54,Zahnfieber [~]
+04106,b102,10. 1. 1873,Michael [priimek ~],73,m,19,Auszehrung
+04106,b102,17. 1. 1873,Anna [priimek ~],37,ž,14,Fraisen
+04106,b102,22. 1. 1873,Barbara Strucelj,44,ž,2¼,Gallen- [~]
+04106,b102,24. 1. 1873,N. [priimek ~] (mrtvorojeni otrok),65,[~],—,v viru »todtgeborenes«
+04106,b102,30. 1. 1873,Margaretha [priimek ~],65,ž,32,in Folge der Entbindung
+04106,b103,4. 3. 1873,Maria [priimek ~],37,ž,46,Wassersucht
+04106,b105,23. 4. 1873,Marcus [priimek ~],13,m,10 dni,Schwäche
+04106,b105,26. 4. 1873,Maria [priimek ~],13,ž,28,in Folge der Entbindung
+04106,b105,4. 7. 1873,Georg [priimek ~],51,m,1,Fraisen
+04106,b106,18. 6. 1873,Anton [priimek ~],49,m,4 dni,Schwäche
+04106,b106,4. 7. 1873,Georg [priimek ~],51,m,1,Fraisen
+04106,b106,13. 7. 1873,Johan Križan,3,m,1¼,[~]
+04106,b107,29. 7. 1873,Georg Pezdirc,11,m,76,Wassersucht
+04106,b107,2. 8. 1873,Maria [priimek ~],7,ž,24,Schlagfluss [~]
+04106,b107,8. 8. 1873,Kath. [priimek ~],10,ž,72,Altersschwäche
+04106,b107,14. 8. 1873,Katharina Pezdirc,40,ž,1,Würmer [~]
+04106,b108,24. 8. 1873,Maria [priimek ~],37,ž,5 mes.,Fraisen
+04106,b109,8. 9. 1873,Kath. [priimek ~],43,ž,2½,Auszehrung; kraj v viru »Grible/Krasinec« [~]
+04106,b109,8. 9. 1873,Maria Križan,63,ž,47,Auszehrung
+04106,b109,8. 9. 1873,Anna Požek,28,ž,28,Cholera
+04106,b109,11. 9. 1873,Maria Požek,28,ž,2,Cholera
+04106,b111,17. 9. 1873,Maria [priimek ~],37,ž,87,Cholera
+04106,b111,18. 9. 1873,Anna [priimek ~],33,ž,5½,Cholera
+04106,b111,19. 9. 1873,Anna Brine,24,ž,51,Cholera
+04106,b112,20. 9. 1873,Peter Brine,24,m,39,Cholera
+04106,b113,25. 9. 1873,Katharina [priimek ~],30,ž,13,Cholera
+04106,b113,26. 9. 1873,Maria Millek,22,ž,33,an der Entbindung [~]
+04106,b113,26. 9. 1873,Anna [priimek ~],30,ž,52,Cholera
+04106,b113,28. 9. 1873,Mathias [priimek ~],50,m,50,Cholera
+04106,b113,30. 9. 1873,Marcus [priimek ~],10,m,94,Auszehrung
+04106,b116,19. 10. 1873,Mathias [priimek ~],69,m,29,Cholera
+04106,b116,21. 10. 1873,Nicolaus [priimek ~],43,m,62,Cholera
+04106,b116,24. 10. 1873,Katharina [priimek ~],7,ž,1,Cholera
+04106,b116,24. 10. 1873,Dorothea Brine,74,ž,60,Cholera
+04106,b116,2. 11. 1873,Mathias [priimek ~],11,m,63,Cholera; stolpca kraja in imena v viru zamenjana
+04106,b118,15. 11. 1873,Mathias [priimek ~],74,m,3 mes.,Husten [~]
+04106,b119,16. 12. 1873,Mathias Brine,23,m,94,Altersschwäche
+04106,b119,24. 12. 1873,Johann [priimek ~],2,m,64,Asthma
+04106,b119,31. 12. 1873,Maria Brine,26,ž,52,Auszehrung
+04106,b119,9. 1. 1874,Katharina Zunic,11,ž,16 dni,Fraisen
+04106,b120,21. 2. 1874,Maria Brine,24,ž,4,Fraisen
+04106,b120,28. 3. 1874,Maria Brine,28,ž,62,Lungenentzündung
+04106,b121,9. 4. 1874,Mathias Brine,64,m,7,Fraisen
+04106,b121,30. 4. 1874,Michael [priimek ~],25,m,62,Asthma
+04106,b122,25. 5. 1874,Mitto [priimek ~],64,m,8½,Fieber
+04106,b122,26. 5. 1874,N. [priimek ~] (mrtvorojeni otrok),72,m,—,v viru »todtgeborenes Kind«
+04106,b122,27. 5. 1874,Johann Pezdirc,50,m,17,"Blattern; priimek iz očetovega imena v viru (Marcus Pezdirc) — dobesedno, brez sklepa"
+04106,b123,3. 6. 1874,Mathias [priimek ~],34,m,1,Blattern
+04106,b123,25. 6. 1874,Joannes Brine,69,m,56,Lungenentzündung
+04106,b125,12. 8. 1874,Johann [priimek ~],71,m,19,Nervenfieber [~]
+04106,b125,16. 8. 1874,Maria Klobučar,48,ž,2,Fraisen
+04106,b125,24. 8. 1874,Johann [priimek ~],6,m,25,Typhus
+04106,b125,25. 8. 1874,Katharina Križan,33,ž,60,Wassersucht
+04106,b125,28. 8. 1874,Maria [priimek ~],72,ž,82,Altersschwäche
+04106,b126,12. 9. 1874,Katharina [priimek ~],34,ž,73,Altersschwäche
+04106,b126,16. 9. 1874,Johann [priimek ~],64,m,1,Ruhr
+04106,b126,10. 10. 1874,Maria Kambič,73,ž,52,Blut- [~]
+04106,b126,10. 11. 1874,Michael [priimek ~],57,m,1,Fraisen
+04106,b127,24. 11. 1874,Catharina [priimek ~],19,ž,46,Asthma
+04106,b127,28. 11. 1874,Mathias Millek,29,m,71,Altersschwäche
+04106,b128,6. 3. 1875,Georg Pezdirc,59,m,40,Asthma
+04106,b128,8. 3. 1875,Mathias [priimek ~],45,m,2 mes.,[~]
+04106,b128,9. 3. 1875,Catharina Kambič,29,ž,68,Schlagfluss
+04106,b129,21. 3. 1875,Maria [priimek ~],31,ž,24½,Auszehrung
+04106,b129,21. 3. 1875,Anna Kralj,17,ž,24,Blattern
+04106,b130,13. 5. 1875,Maria Milek,22,ž,4½,[~]
+04106,b131,19. 6. 1875,Joanes [priimek ~],72,m,5 dni,Schwäche
+04106,b132,2. 10. 1875,Joanes [priimek ~],5,m,34,[~]
+04106,b133,26. 10. 1875,Georg [priimek ~],69,m,27,Fraisen
+04106,b134,24. 12. 1875,Catharina Zunic (geb. Pezdirc),11,ž,65,Asthma; oblika »Pezdirc« kot dekliški priimek v viru
+04106,b135,15. 2. 1876,Michael Lukanič,7,m,65,Schwäche
+04106,b135,18. 2. 1876,Maria [priimek ~],41,ž,56,Asthma
+04106,b136,29. 3. 1876,Maria Pezdirc,53,ž,62,Lungenlähmung
+04106,b136,12. 4. 1876,Anna Klobučar,46,ž,2,Masern
+04106,b136,14. 4. 1876,Johann Brine,22,m,5,[~]
+04106,b136,14. 5. 1876,Margaretha Filak,34,ž,9,Durchfall
+04106,b137,17. 5. 1876,Katarina Pezdirc,70,ž,6½,"Wassersucht; priimek iz očetovega imena v viru (Mathias Pezdirc) — dobesedno, brez sklepa"
+04106,b137,17. 5. 1876,Peter Brine,26,m,36,Lungenentzündung
+04106,b137,27. 5. 1876,Mathias Klobučar,46,m,72,Asthma
+04106,b137,28. 5. 1876,Anton [priimek ~],12,m,2½,Keuchhusten [~]
+04106,b137,18. 6. 1876,Peter [priimek ~],49,m,6,Keuchhusten [~]
+04106,b138,23. 6. 1876,Mathias Pezdirc,20,m,2 mes.,"Fraisen; priimek iz očetovega imena v viru (Peter Pezdirc) — dobesedno, brez sklepa"
+04106,b138,28. 6. 1876,Catharina [priimek ~],64,ž,1,Fraisen
+04106,b139,25. 8. 1876,N. [priimek ~] (v sili krščen otrok),55,m,—,in Folge schwerer Geburt
+04106,b140,17. 9. 1876,Katharina Pezdirc,53,ž,2,Wassersucht
+04106,b141,25. 10. 1876,Maria [priimek ~],18,ž,72,Asthma
+04106,b141,26. 10. 1876,Anna [priimek ~],8,ž,27,Kindbettfieber [~]
+04106,b142,24. 11. 1876,Barbara Strucelj,44,ž,2½ mes.,Schwäche
+04106,b142,14. 12. 1876,Joannes [priimek ~],75,m,50,Asthma
+04106,b142,17. 12. 1876,Anna [priimek ~],16,ž,3,Auszehrung
+04106,b145,29. 4. 1877,Catharina Pezdirc,42,ž,53,Asthma
+04106,b145,8. 5. 1877,Barbara [priimek ~],18,ž,85,Auszehrung
+04106,b145,22. 6. 1877,Maria [priimek ~],31,ž,73,Altersschwäche
+04106,b146,2. 8. 1877,Catharina [priimek ~],8,ž,9½ mes.,Durchfall
+04106,b147,1. 10. 1877,Barbara [priimek ~],62,ž,3,Keuchhusten [~]
+04106,b147,4. 10. 1877,Johann [priimek ~],57,m,2,Keuchhusten [~]
+04106,b147,15. 10. 1877,Maria Pezdirc,53,ž,1,Wassersucht
+04106,b147,17. 10. 1877,Anna [priimek ~],6,ž,3,Keuchhusten [~]
+04106,b148,1. 11. 1877,Catharina Dragos,12,ž,71,Altersschwäche
+04106,b149,5. 1. 1878,Theresia Simic,18,ž,41,Schlagfluss
+04106,b149,19. 1. 1878,Mathias Pezdirc,70,m,6,Keuchhusten [~]
+04106,b149,21. 2. 1878,Marcus [priimek ~],10,m,47,Asthma
+04106,b150,11. 3. 1878,Johann Klobučar,48,m,35,Auszehrung
+04106,b152,7. 4. 1878,Maria Krizan [~],66,ž,39 [~],[~]
+04106,b152,9. 4. 1878,Maria Simec [~],53,ž,1½,Auszehrung
+04106,b153,18. 4. 1878,Nikolaus [priimek ~],9,m,2 [~],Schwäche [~]
+04106,b153,21. 4. 1878,Anna Krizan [~],3,ž,57,Asthma
+04106,b153,25. 4. 1878,[brez imena; v sili krščen otrok],44,[~],—,Schwäche; oče Mathias [priimek ~]
+04106,b153,1. 5. 1878,Johann Filak,16,m,2,Masern
+04106,b153,2. 5. 1878,Johann Pezdirc,70,m,9 [~],Auszehrung
+04106,b153,3. 5. 1878,Johann Kralj [~],17,m,36,Lungenentzündung
+04106,b154,5. 5. 1878,Maria Simec,28,ž,37,Lungenentzündung
+04106,b154,6. 5. 1878,Anna Zeljko [~],1,ž,37,In Folge der Entbindung
+04106,b155,26. 6. 1878,Barbara Pezdirc,14,ž,10 mes.,Ruhr [~]
+04106,b155,29. 6. 1878,Johann [priimek ~],33,m,3,Auszehrung
+04106,b155,12. 8. 1878,Katharina Pezdirc,20,ž,10 mes.,Masern
+04106,b155,16. 8. 1878,Marcus Pezdirc,30,m,55,Cholitis [~]; vpis v viru prečrtan
+04106,b156,20. 10. 1878,Anna Muc [~],15,ž,5,Fraisen
+04106,b157,1. 11. 1878,Johann [priimek ~],77,m,41,Asthma
+04106,b157,8. 11. 1878,Mathias Pezdirc,14,m,44,Typhus
+04106,b157,15. 11. 1878,Maria Lozar [~],57,ž,17 [~],Gehirnentzündung [~]
+04106,b158,23. 11. 1878,Markus Pezdirc,53,m,41,Wassersucht
+04106,b158,22. 1. 1879,Peter Simec,36,m,82,Asthma
+04106,b158,26. 1. 1879,Anna Zeljko [~],1,ž,2½,Fraisen
+04106,b159,6. 3. 1879,Peter Pezdirc,53,m,½,Fraisen
+04106,b159,10. 3. 1879,Anna Kambič [~],24,ž,33,In Folge der Entbindung
+04106,b160,26. 5. 1879,Maria Pezdirc,40,ž,37,Halsentzündung
+04106,b160,26. 5. 1879,Mathias Pezdirc,40,m,9 [~],Halsentzündung
+04106,b161,29. 6. 1879,Markus Pezdirc,20,m,74,Altersschwäche
+04106,b162,6. 10. 1879,[brez imena; v sili krščen otrok],20,[~],—,brez vpisanega vzroka
+04106,b163,13. 12. 1879,Marko Krizan,36,m,60,Gelbsucht
+04106,b163,12. 12. 1879,Maria Straus [~],72,ž,½,Fraisen
+04106,b164,3. 1. 1880,Anna Kure [~],10,ž,50,Asthma
+04106,b164,6. 1. 1880,Johann Krizan,3,m,2,Fraisen
+04106,b164,10. 1. 1880,Mathias Novak,61,m,72,Gehirnschlag [~]
+04106,b165,16. 2. 1880,Katharina Strucelj [~],5,ž,70,[~]
+04106,b166,26. 3. 1880,Anna Simec,34,ž,63,Asthma
+04106,b166,3. 4. 1880,Jakob Gabrijan [~],20,m,2½,Fraisen
+04106,b168,25. 8. 1880,Johann Klobučar,47,m,11 mes.,Fraisen
+04106,b169,29. 8. 1880,Georg Milek [~],22,m,1,Fraisen
+04106,b169,3. 9. 1880,Ana Klebec [~],2,ž,7 mes.,Fraisen
+04106,b169,15. 9. 1880,Nicolaus Kure,10,m,3 dni,Schwäche
+04106,b169,15. 9. 1880,Ana Pezdirc,42,ž,2 mes.,Fraisen
+04106,b170,9. 10. 1880,Jakob Kukar,27,m,70,Altersschwäche
+04106,b170,20. 10. 1880,Ana Simec,18,ž,1½,Fraisen
+04106,b171,5. 1. 1881,Margaretha Kralj,17,ž,59,Lungenentzündung [~]
+04106,b172,23. 1. 1881,Anna Princ [~],41,ž,63,Wassersucht
+04106,b172,7. 2. 1881,Maria Simec,36,ž,58,Asthma
+04106,b173,18. 4. 1881,Mathias Plušič [~],37,m,1 dan,Schwäche
+04106,b174,19. 4. 1881,Anna Kušič [~],37,ž,31,[~]
+04106,b174,9. 5. 1881,Ana Simec,15,ž,33,Blattern
+04106,b174,14. 5. 1881,Katharina Kambič,74,ž,35,Blattern
+04106,b175,9. 7. 1881,Barbara Pezek [~],21,ž,50,Asthma
+04106,b176,5. 8. 1881,Barbara Princ,5,ž,8 mes.,Ruhr
+04106,b176,8. 8. 1881,Mathias Krizan [~],62,m,77,Wassersucht
+04106,b177,5. 9. 1881,Anna Logar,78,ž,1,Masern
+04106,b178,20. 11. 1881,Josef Strucelj [~],31,m,64,Asthma
+04106,b178,22. 11. 1881,Johann Pezek,21,m,1,Auszehrung
+04106,b178,27. 11. 1881,Katharina Tomažinčič [~],60,ž,71,Altersschwäche
+04106,b178,29. 11. 1881,Michael [priimek ~],13,m,19,Auszehrung
+04106,b179,7. 12. 1881,Maria Klobučar,45,ž,31,Würmer [~]
+04106,b179,11. 12. 1881,Margaretha Milek,65,ž,71,Altersschwäche
+04106,b179,13. 12. 1881,Barbara Princ,21,ž,61,Asthma
+04106,b179,22. 12. 1881,Maria Klebec,2,ž,27,Lungenentzündung
+04106,b180,10. 1. 1882,Anna Pezdirc,20,ž,5 mes.,Fraisen
+04106,b181,22. 3. 1882,Maria Zeljko,1,ž,32,Lungenentzündung
+04106,b181,23. 3. 1882,Dorothea Krizan,3,ž,9 mes.,Schwäche
+04106,b181,27. 3. 1882,Anna Simec,54,ž,40,Auszehrung
+04106,b181,6. 4. 1882,Miko Pezdirc [~],69,m,44,Gehirnentzündung [~]
+04106,b182,13. 4. 1882,Mathias [priimek ~],73,m,2 mes.,Schwäche
+04106,b183,1. 6. 1882 [~],Katharina Zeljko,1,ž,2 mes.,Fraisen
+04106,b183,3. 6. 1882,Anna [priimek ~],8,ž,10 mes.,Fraisen
+04106,b183,3. 7. 1882,Michael Kusic [~],37,m,74,Wassersucht
+04106,b183,15. 7. 1882,Peter Mavrin [~],10,m,45,Tuberculose
+04106,b184,1. 8. 1882,Mathias Simec,34,m,20,Tuberculose
+04106,b184,20. 8. 1882,Maria Milek,63,ž,7,Auszehrung
+04106,b184,25. 8. 1882,Agnes Simec,55,ž,1½,Wassersucht
+04106,b184,17. 9. 1882,Nikolaus Urh [~],68,m,7,Ruhr
+04106,b185,11. 12. 1882,Nicolaus [priimek ~],13,m,21 dni,Fraisen
+04106,b185,24. 12. 1882,Catharina Pezdirc,50,ž,83,Marasmus
+04106,b186,2. 1. 1883,Barbara Urh,68,ž,2 dni,Schwäche
+04106,b186,12. 1. 1883,Mathias Urh,68,m,12 dni,Schwäche
+04106,b186,20. 1. 1883,Anna Pezdirc,20,ž,70,Asthma
+04106,b186,10. 2. 1883,Martin Klemenič [~],36,m,13,Angina [~]
+04106,b188,25. 6. 1883,Anton Simec,35,m,12 dni,Schwäche
+04106,b189,21. 7. 1883,Johann Krizan,36,m,79,Asthma
+04106,b189,24. 8. 1883,Juraj Bordarič [~],49,m,2,Halsentzündung
+04106,b191,5. 10. 1883,Barbara Pezdirc,21,ž,1 mes.,Fraisen
+04106,b192,25. 11. 1883,Josef Logar,78,m,3 [~],Diphtheritis
+04106,b192,9. 12. 1883,Maria Kusic,37,ž,3,Diphtheritis
+04106,b192,15. 12. 1883,Peter Klobučar,47,m,69,Lungenentzündung
+04106,b192,20. 1. 1884,Johann Krizan,63,m,73,Asthma
+04106,b192,24. 1. 1884,Johann [priimek ~],27,m,2,Keuchhusten
+04106,b193,16. 2. 1884,Katharina [priimek ~],8,ž,58,Lungenentzündung
+04106,b193,3. 3. 1884,Katharina [priimek ~],13,ž,1 dan,Schwäche
+04106,b193,18. 3. 1884,Anton Kure,62,m,1,Fraisen
+04106,b193,25. 3. 1884,Margaretha [priimek ~],8,ž,1,Diphtheritis
+04106,b194,13. 4. 1884,Anna Krizan,63,ž,4 mes.,Würmer
+04106,b194,15. 5. 1884,Barbara Dragoš [~],4,ž,1 mes.,Würmer
+04106,b194,20. 5. 1884,Katharina Klobučar,47,ž,33,Lungenentzündung
+04106,b195,29. 7. 1884,Barbara [priimek ~],16,ž,1½,Fraisen
+04106,b196,17. 8. 1884,Johann [priimek ~],43,m,8 mes.,Würmer
+04106,b196,19. 8. 1884,Mathias [priimek ~],64,m,23,Verunglückt [~]
+04106,b196,20. 8. 1884,Barbara Klobučar,46,ž,2,Wassersucht
+04106,b196,27. 9. 1884,Janez Milek,65,m,2,Ruhr
+04106,b196,27. 9. 1884,Katharina Klobučar,47,ž,1½ [~],Fraisen
+04106,b196,5. 10. 1884,Maria Princ,69,ž,2 mes.,Fraisen
+04106,b197,28. 10. 1884,[brez imena; v sili krščen otrok],78,[~],—,brez vpisanega vzroka
+04106,b197,7. 11. 1884,Mathias Bordarič [~],49,m,8 dni,Schwäche
+04106,b198,19. 12. 1884,Agnes [priimek ~],8,ž,1 dan,Schwäche
+04106,b198,28. 12. 1884,Nikolaus [priimek ~],76,m,5,Angina
+04106,b199,5. 1. 1885,Mathias Dragoš,1,m,10 mes.,Diphtheritis
+04106,b199,1. 2. 1885,Martin Papič [~],31,m,3 dni,Schwäche
+04106,b200,19. 2. 1885,Maria Krizan,62,ž,60,Asthma
+04106,b201,20. 2. 1885,Maria Papič,31,ž,25,Lungenfieber [~]
+04106,b201,23. 2. 1885,Maria Papič,31,ž,13 [~],Fraisen
+04106,b202,16. 3. 1885,Anna Papič,21,ž,12 mes.,Fraisen
+04106,b202,5. 4. 1885,Maria Stukler [~],75,ž,57,Asthma
+04106,b203,6. 6. 1885,Peter Princ,5,m,1,Auszehrung
+04106,b203,10. 6. 1885,Barbara Kusic,13,ž,58,Lähmung
+04106,b204,21. 7. 1885,Maria Simec,54,ž,29,Auszehrung
+04106,b204,1. 8. 1885,Johann Krizan,63,m,4 mes.,Würmer
+04106,b204,6. 8. 1885,Janez Pezek,21,m,64,Wassersucht
+04106,b205,15. 10. 1885,Maria [priimek ~],9,ž,69,Magenleiden
+04106,b206,22. 11. 1885,Janez Pezek,58,m,3 mes.,Gliske [~]
+04106,b206,12. 12. 1885,Ana Urh,68,ž,6,Božjast [~]
+04106,b206,22. 12. 1885,Katarina [priimek ~],65,ž,31,Sušica; v viru »omožena Milek«
