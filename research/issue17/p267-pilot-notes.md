@@ -3266,3 +3266,8 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 - V `p271` dodan del 43 knjige 04106: slike b128–b130 (januar–junij 1875), 6 gribljskih vpisov; skupaj zdaj 1213 vpisov.
 - Oblika »Pezdirc«: Georg (mar. 1875, h. 59); nešteta Catharina Pezdirc (Otok, feb. 1875).
 - Naslednji korak: 04106 b131 naprej.
+
+### §559 (P1005): Mrliški prepis 04106 b131–b133
+
+- V `p271` dodan del 44 knjige 04106: slike b131–b133 (junij–december 1875), 3 gribljski vpisi; skupaj zdaj 1216 vpisov.
+- Naslednji korak: 04106 b134 naprej.

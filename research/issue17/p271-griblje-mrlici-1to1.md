@@ -2081,3 +2081,13 @@ Nov tiskan obrazec »Sterb-Buch«: datum smrti/pokopa, kraj, hišna št., ime in
 | b130 | 13. 5. 1875 | Maria Milek | 22 | ž | 4½ | [~] |
 
 **Opažanja dela 43 (04106):** 6 gribljskih vpisov. Oblika »Pezdirc«: Georg (6. 3. 1875, h. 59, 40 let). Neštet sorodni vpis: Catharina Pezdirc (22. 2. 1875, Otok, h. 1, 13 let) — le tu, brez sklepa.
+
+## Knjiga 04106, del 44: slike b131–b133 (junij–december 1875)
+
+| Slika | Datum smrti | Pokojni/-a | Hiša | Spol | Starost | Vzrok / opomba |
+|---|---|---|---|---|---|---|
+| b131 | 19. 6. 1875 | Joanes [priimek ~] | 72 | m | 5 dni | Schwäche |
+| b132 | 2. 10. 1875 | Joanes [priimek ~] | 5 | m | 34 | [~] |
+| b133 | 26. 10. 1875 | Georg [priimek ~] | 69 | m | 27 | Fraisen |
+
+**Opažanja dela 44 (04106):** 3 gribljski vpisi.
