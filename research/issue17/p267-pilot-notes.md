@@ -3543,3 +3543,9 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 - Generator p1051 izvaža `FULL_MONTHLY`: vpisi po koledarskih mesecih (mesec bran iz zapisa datuma; dvoumni zapisi, npr. »30. 7./1. 8.«, in zapisi brez meseca = neznano: krsti 7, poroke 1, mrliči 7). Opažanja iz vira: poroke februar 138/242 (pustni čas), krsti vrh november (176), mrliči vrh avgust (155).
 - UI: grafikon »Vpisi po mesecih« + zapisi v brskalniku zdaj povezujejo na ustrezno knjigo na Matricula Online (URL po signaturi iz PARISH_BOOKS).
 - QA qa-p1051 razširjen z mesečnimi vsotami in vrhovi — 263/263 zeleno; tsc + eslint 0 napak.
+
+### §610 (P1056): Povezava hiša → vpisi v spletnem muzeju
+
+- Zapisi v `parish-full-records.ts` imajo zdaj polje `hs` (vse hišne številke zapisa; pri porokah ženina in/ali neveste). Kontrola: 3157 od 3202 zapisov ima hišo; h24 = 103 zapisi (56 krstov, 41 mrličev, 6 porok). Edina razlika omembe/zapisi: h11 ima 62 omemb, a 61 zapisov (ena poroka z obema zakoncema iz h11).
+- UI: v tabeli hiš gumb »vpisi« pri vsaki hiši nastavi filter brskalnika in se pomakne nanj; aktivni filter je viden in ga je mogoče počistiti.
+- QA qa-p1051 razširjen s kontrolami hs — 263/263 zeleno; tsc + eslint 0 napak.

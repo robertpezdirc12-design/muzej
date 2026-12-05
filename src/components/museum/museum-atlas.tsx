@@ -4360,14 +4360,16 @@ function FullTranscripts1797() {
   );
   const [series, setSeries] = useState<"all" | "b" | "m" | "d">("all");
   const [rq, setRq] = useState("");
+  const [houseFilter, setHouseFilter] = useState<string | null>(null);
   const records = useMemo(() => {
     const needle = rq.trim().toLowerCase();
     return FULL_RECORDS.filter(
       (r) =>
         (series === "all" || r.s === series) &&
+        (houseFilter === null || r.hs.includes(houseFilter)) &&
         (needle === "" || `${r.title} ${r.detail} ${r.date} ${r.book} h. ${r.house}`.toLowerCase().includes(needle)),
     );
-  }, [series, rq]);
+  }, [series, rq, houseFilter]);
   const shownRecords = records.slice(0, 100);
   const maxDec = Math.max(...FULL_DECADES.map((d) => Math.max(d.baptism, d.marriage, d.death)));
   return (
@@ -4536,6 +4538,7 @@ function FullTranscripts1797() {
               <th className="px-3 py-2 text-right">{t("Mrliči", "Deaths")}</th>
               <th className="px-3 py-2 text-right">{t("Skupaj", "Total")}</th>
               <th className="px-3 py-2 text-right">{t("Obdobje omemb", "Mention span")}</th>
+              <th className="px-3 py-2" />
             </tr>
           </thead>
           <tbody>
@@ -4548,6 +4551,17 @@ function FullTranscripts1797() {
                 <td className="px-3 py-1.5 text-right font-semibold tabular-nums">{h.total}</td>
                 <td className="px-3 py-1.5 text-right tabular-nums text-muted-foreground">
                   {h.firstYear}–{h.lastYear}
+                </td>
+                <td className="px-3 py-1.5 text-right">
+                  <button
+                    onClick={() => {
+                      setHouseFilter(h.houseNo);
+                      document.getElementById("full-records-browser")?.scrollIntoView({ behavior: "smooth", block: "start" });
+                    }}
+                    className="rounded-full border border-primary/40 px-2.5 py-0.5 text-xs text-primary hover:bg-accent"
+                  >
+                    {t("vpisi", "records")}
+                  </button>
                 </td>
               </tr>
             ))}
@@ -4598,8 +4612,17 @@ function FullTranscripts1797() {
         ))}
       </div>
 
-      <div className="mt-5 flex flex-wrap items-center gap-2">
+      <div id="full-records-browser" className="mt-5 flex flex-wrap items-center gap-2 scroll-mt-24">
         <h4 className="font-medium">{t("Brskalnik vpisov", "Record browser")}</h4>
+        {houseFilter !== null && (
+          <button
+            onClick={() => setHouseFilter(null)}
+            className="rounded-full border border-primary bg-primary px-3 py-1 text-xs font-medium text-primary-foreground"
+            aria-label={t("Počisti filter hiše", "Clear house filter")}
+          >
+            {t("hiša", "house")} {houseFilter} ×
+          </button>
+        )}
         <div className="ml-auto flex flex-wrap items-center gap-2">
           {(
             [
