@@ -8838,3 +8838,8 @@ Branje s22 (534595 B, 2123×1500, md5 **e66f3d8aa2ede04a793bc99f745641a1**) — 
 
 - **UI:** CSV-izvoz brskalnika vsebuje stolpec `negotovo` (da/ne) iz zastavice `u`.
 - **QA:** **263/263 zeleno**; tsc 0, eslint 0 napak.
+
+## P1076 — KLIK KNJIGA → BRSKALNIK — 2026-12-05
+
+- **UI:** žetoni knjig pod števci so klikljivi — nastavijo filter knjige in serije v brskalniku ter se pomaknejo nanj.
+- **QA:** **263/263 zeleno**; tsc 0, eslint 0 napak.

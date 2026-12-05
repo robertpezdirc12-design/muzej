@@ -3659,3 +3659,8 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 
 - Izvoz vseh zadetkov (CSV) ima zdaj med hišami in zapisom stolpec `negotovo` (`da`/`ne`) iz zastavice `u` (P1069), tako da je negotovost branja ohranjena tudi v izvoženih podatkih in se izbor da analizirati izven muzeja.
 - QA 263/263 zeleno; tsc 0 napak, eslint 0 napak (1 staro opozorilo).
+
+### §630 (P1076): Klik na knjigo → brskalnik vpisov
+
+- Žetoni knjig pod števci (01729: 516 (1797–1828) itd.) so zdaj gumbi: klik nastavi filter knjige in pripadajočo serijo v brskalniku, počisti filter leta in hiše ter se pomakne na brskalnik. Enak vzorec kot kliki hiša/priimek/leto (P1056/P1057/P1060/P1067/P1070).
+- QA 263/263 zeleno; tsc 0 napak, eslint 0 napak (1 staro opozorilo).
