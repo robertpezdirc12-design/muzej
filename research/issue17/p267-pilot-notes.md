@@ -3481,3 +3481,9 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 ### §598 (P1044): QA ponovni pregled, paket 12 (b133–b136)
 
 - Prebrane b133–b136: ujemanje; odstranjene datumske `[~]`; priimki ostanejo `[~]`. Skupaj 1374. Nadaljevanje: b137 naprej (zadnji paket do b143).
+
+### §599 (P1045): QA ponovni pregled, paket 13 (b137–b143) — pregled 1845–1856 ZAKLJUČEN
+
+- Prebrane b137–b143: ujemanje (tudi Anton Posalle, jun. 1856, h. 1, 28 let); odstranjene zadnje datumske `[~]`.
+- **Celoten ponovni pregled obsega b086–b143 (348 vpisov, 1845–1856) je s tem zaključen** (paketi §587–§599): datumi/hiše/spoli/starosti potrjeni (datumskih `[~]` v obsegu: 0); priimki in vzroki, ki niso enoznačni, ostanejo `[~]` (341 od 348 vrstic ima še vsaj eno tako oznako — pretežno priimek ali vzrok).
+- Skupno ostaja **1374** vpisov. S tem je zaključni QA mrliške serije v celoti opravljen; odprtih QA točk ni več.

@@ -1437,69 +1437,69 @@ V tem delu knjige so vzroki smrti deloma vpisani nemško (v kurzivi); prepisani 
 
 | Slika | Datum | Pokojni/-a | Hiša | Spol | Starost | Vzrok / opomba |
 |---|---|---|---|---|---|---|
-| b137 | 6. 6. 1855 [~] | Barbara [priimek ~] | 2 | ž | 2 | Ruhr [~] |
-| b137 | 6. 6. 1855 [~] | Maria [priimek ~] | 38 | ž | ½ | Nervenfieber [~] |
-| b137 | 6. 6. 1855 [~] | Georg [priimek ~] | 28 | m | 37 | Lungensucht [~] |
-| b137 | 10. 6. 1855 [~] | Katharina [priimek ~] | 6 | ž | ½ | Fraisen [~] |
-| b137 | 6. 7. 1855 [~] | Michael [priimek ~] | 18 | m | 1 | Fraisen [~] |
-| b138 | 12. 7. 1855 [~] | Maria [priimek ~] | 31 | ž | 1 | Fraisen [~] |
-| b138 | 6. 8. 1855 [~] | Markus [priimek ~] | 48 | m | 43 | Cholera; v viru vzrok berljiv »Cholera« |
-| b139 | 17. 8. 1855 [~] | Dorothea [priimek ~] | 67 | ž | 62 | Asthma [~] |
-| b139 | 21. 8. 1855 [~] | Agnes [priimek ~] | 28 | ž | ½ | Schwäche [~] |
-| b139 | 21. 8. 1855 [~] | Maria [priimek ~] | 19 | ž | 2½ | Nervenfieber [~] |
-| b139 | 22. 8. 1855 [~] | Eva [priimek ~] | 19 | ž | 8½ | [~] |
-| b139 | 27. 8. 1855 [~] | Michael [priimek ~] | 33 | m | 76 | Gallenfieber [~] |
-| b139 | 29. 8. 1855 [~] | Eva [priimek ~] | 3 | ž | 50 | [~] |
-| b139 | 1. 9. 1855 [~] | Markus [priimek ~] | 12 | m | 2 | Fraisen [~] |
-| b139 | 3. 9. 1855 [~] | Anton [priimek ~] | 9 | m | 40 | Auszehrung [~] |
+| b137 | 6. 6. 1855 | Barbara [priimek ~] | 2 | ž | 2 | Ruhr [~] |
+| b137 | 6. 6. 1855 | Maria [priimek ~] | 38 | ž | ½ | Nervenfieber [~] |
+| b137 | 6. 6. 1855 | Georg [priimek ~] | 28 | m | 37 | Lungensucht [~] |
+| b137 | 10. 6. 1855 | Katharina [priimek ~] | 6 | ž | ½ | Fraisen [~] |
+| b137 | 6. 7. 1855 | Michael [priimek ~] | 18 | m | 1 | Fraisen [~] |
+| b138 | 12. 7. 1855 | Maria [priimek ~] | 31 | ž | 1 | Fraisen [~] |
+| b138 | 6. 8. 1855 | Markus [priimek ~] | 48 | m | 43 | Cholera; v viru vzrok berljiv »Cholera« |
+| b139 | 17. 8. 1855 | Dorothea [priimek ~] | 67 | ž | 62 | Asthma [~] |
+| b139 | 21. 8. 1855 | Agnes [priimek ~] | 28 | ž | ½ | Schwäche [~] |
+| b139 | 21. 8. 1855 | Maria [priimek ~] | 19 | ž | 2½ | Nervenfieber [~] |
+| b139 | 22. 8. 1855 | Eva [priimek ~] | 19 | ž | 8½ | [~] |
+| b139 | 27. 8. 1855 | Michael [priimek ~] | 33 | m | 76 | Gallenfieber [~] |
+| b139 | 29. 8. 1855 | Eva [priimek ~] | 3 | ž | 50 | [~] |
+| b139 | 1. 9. 1855 | Markus [priimek ~] | 12 | m | 2 | Fraisen [~] |
+| b139 | 3. 9. 1855 | Anton [priimek ~] | 9 | m | 40 | Auszehrung [~] |
 
-**Opažanja dela 46 (01735):** 15 gribljskih vpisov; branja pretežno `[~]` (QA z izrezi). Vzrok »Cholera« pri Markusu (h. 48, avg. 1855) v viru berljiv brez `[~]` pri vzroku; priimek ostaja `[~]`.
+**Opažanja dela 46 (01735):** 15 gribljskih vpisov; branja pretežno `[~]` (QA z izrezi). Vzrok »Cholera« pri Markusu (h. 48, avg. 1855) v viru berljiv brez `[~]` pri vzroku; priimek ostaja `[~]`. **QA ponovni pregled b137–b143: datumi/hiše/starosti potrjeni (tudi Anton Posalle, jun. 1856, h. 1); priimki ostanejo `[~]`.**
 
 ## Knjiga 01735, del 47: slike b140–b142 (september 1855 – september 1856)
 
 | Slika | Datum | Pokojni/-a | Hiša | Spol | Starost | Vzrok / opomba |
 |---|---|---|---|---|---|---|
-| b140 | 17. 9. 1855 [~] | Eva [priimek ~] | 26 | ž | 2½ | Lungensucht [~] |
-| b140 | 20. 9. 1855 [~] | Maria [priimek ~] | 29 | ž | 28 | Wassersucht [~] |
-| b140 | 17. 10. 1855 [~] | Mathias [priimek ~] | 34 | m | ¾ | Fraisen [~] |
-| b140 | 3. 11. 1855 [~] | Jakob [priimek ~] | 4 | m | 2 | Nervenfieber [~] |
-| b140 | 15. 11. 1855 [~] | Dorothea [priimek ~] | 49 | ž | 17 | Wassersucht [~] |
-| b140 | 18. 12. 1855 [~] | Eva [priimek ~] | 28 | ž | 41 | Altersschwäche [~] |
-| b141 | 27. 1. 1856 [~] | Johan [priimek ~] | 31 | m | 6 ted. | Schwäche [~]; vpis v viru prečrtan [~] |
-| b141 | 21. 2. 1856 [~] | Katharina [priimek ~] | 26 | ž | 62 | Asthma [~] |
-| b141 | 5. 3. 1856 [~] | Eva [priimek ~] | 28 | ž | 6 dni | Schwäche [~] |
-| b141 | 4. 3. 1856 [~] | Georg [priimek ~] | 66 | m | 69 | Entkräftung [~] |
-| b141 | 11. 3. 1856 [~] | Agnes [priimek ~] | 36 | ž | 17 | Lungenentzündung [~] |
-| b141 | 19. 3. 1856 [~] | Mathias [priimek ~] | 39 | m | 42 | Auszehrung [~] |
-| b141 | 30. 3. 1856 [~] | Johan [priimek ~] | 38 | m | 3 | [~] |
-| b141 | 4. 4. 1856 [~] | Eva [priimek ~] | 26 | ž | 3½ | Nervenfieber [~] |
-| b141 | 10. 4. 1856 [~] | [ime ~] | 17 | m | 84 | Altersschwäche [~] |
-| b142 | 20. 5. 1856 [~] | Johan [priimek ~] | 66 | m | 44 | Magenfieber [~] |
-| b142 | 26. 5. 1856 [~] | Margareta [priimek ~] | 18 | ž | 2 dni | Schwäche [~] |
-| b142 | 31. 5. 1856 [~] | Jakob [priimek ~] | 26 | m | 10 | [~] |
-| b142 | 2. 6. 1856 [~] | Anton Posalle [~] | 1 | m | 28 | [~]; priimek v viru tujeroden [~], zapisan dobesedno |
-| b142 | 28. 7. 1856 [~] | Barbara [priimek ~] | 48 | ž | 1 | Fraisen [~] |
-| b142 | 28. 7. 1856 [~] | Katharina [priimek ~] | 4 | ž | 64 | Entkräftung [~] |
-| b142 | 8. 8. 1856 [~] | Anton [priimek ~] | 56 | m | 1 | Fraisen [~] |
-| b142 | 10. 8. 1856 [~] | Eva [priimek ~] | 44 | ž | 4 | [~] |
-| b142 | 2. 9. 1856 [~] | Maria [priimek ~] | 18 | ž | 1 | [~] |
-| b142 | 16. 9. 1856 [~] | Ursula [priimek ~] | 70 | ž | 40 | [~] |
+| b140 | 17. 9. 1855 | Eva [priimek ~] | 26 | ž | 2½ | Lungensucht [~] |
+| b140 | 20. 9. 1855 | Maria [priimek ~] | 29 | ž | 28 | Wassersucht [~] |
+| b140 | 17. 10. 1855 | Mathias [priimek ~] | 34 | m | ¾ | Fraisen [~] |
+| b140 | 3. 11. 1855 | Jakob [priimek ~] | 4 | m | 2 | Nervenfieber [~] |
+| b140 | 15. 11. 1855 | Dorothea [priimek ~] | 49 | ž | 17 | Wassersucht [~] |
+| b140 | 18. 12. 1855 | Eva [priimek ~] | 28 | ž | 41 | Altersschwäche [~] |
+| b141 | 27. 1. 1856 | Johan [priimek ~] | 31 | m | 6 ted. | Schwäche [~]; vpis v viru prečrtan [~] |
+| b141 | 21. 2. 1856 | Katharina [priimek ~] | 26 | ž | 62 | Asthma [~] |
+| b141 | 5. 3. 1856 | Eva [priimek ~] | 28 | ž | 6 dni | Schwäche [~] |
+| b141 | 4. 3. 1856 | Georg [priimek ~] | 66 | m | 69 | Entkräftung [~] |
+| b141 | 11. 3. 1856 | Agnes [priimek ~] | 36 | ž | 17 | Lungenentzündung [~] |
+| b141 | 19. 3. 1856 | Mathias [priimek ~] | 39 | m | 42 | Auszehrung [~] |
+| b141 | 30. 3. 1856 | Johan [priimek ~] | 38 | m | 3 | [~] |
+| b141 | 4. 4. 1856 | Eva [priimek ~] | 26 | ž | 3½ | Nervenfieber [~] |
+| b141 | 10. 4. 1856 | [ime ~] | 17 | m | 84 | Altersschwäche [~] |
+| b142 | 20. 5. 1856 | Johan [priimek ~] | 66 | m | 44 | Magenfieber [~] |
+| b142 | 26. 5. 1856 | Margareta [priimek ~] | 18 | ž | 2 dni | Schwäche [~] |
+| b142 | 31. 5. 1856 | Jakob [priimek ~] | 26 | m | 10 | [~] |
+| b142 | 2. 6. 1856 | Anton Posalle [~] | 1 | m | 28 | [~]; priimek v viru tujeroden [~], zapisan dobesedno |
+| b142 | 28. 7. 1856 | Barbara [priimek ~] | 48 | ž | 1 | Fraisen [~] |
+| b142 | 28. 7. 1856 | Katharina [priimek ~] | 4 | ž | 64 | Entkräftung [~] |
+| b142 | 8. 8. 1856 | Anton [priimek ~] | 56 | m | 1 | Fraisen [~] |
+| b142 | 10. 8. 1856 | Eva [priimek ~] | 44 | ž | 4 | [~] |
+| b142 | 2. 9. 1856 | Maria [priimek ~] | 18 | ž | 1 | [~] |
+| b142 | 16. 9. 1856 | Ursula [priimek ~] | 70 | ž | 40 | [~] |
 
-**Opažanja dela 47 (01735):** 25 gribljskih vpisov; branja pretežno `[~]` (QA z izrezi). V tem delu oblika »Pedvirz« med zanesljivo gribljskimi vpisi ni bila prepoznana — to ni dokaz odsotnosti, le stanje branja s celotnih slik.
+**Opažanja dela 47 (01735):** 25 gribljskih vpisov; branja pretežno `[~]` (QA z izrezi). V tem delu oblika »Pedvirz« med zanesljivo gribljskimi vpisi ni bila prepoznana — to ni dokaz odsotnosti, le stanje branja s celotnih slik. **QA ponovni pregled b137–b143: datumi/hiše/starosti potrjeni (tudi Anton Posalle, jun. 1856, h. 1); priimki ostanejo `[~]`.**
 
 ## Knjiga 01735, del 48 (zadnji): slike b143–b146 (september 1856 – konec knjige)
 
 | Slika | Datum | Pokojni/-a | Hiša | Spol | Starost | Vzrok / opomba |
 |---|---|---|---|---|---|---|
-| b143 | 18. 9. 1856 [~] | Agnes [priimek ~] | 31 | ž | 3 | Schwäche [~] |
-| b143 | 1. 10. 1856 [~] | Tobias [priimek ~] | 26 | m | 64 | Asthma [~] |
-| b143 | 4. 11. 1856 [~] | Maria [priimek ~] | 73 | ž | 1 ted. | Schwäche [~] |
-| b143 | 9. 11. 1856 [~] | Maria [priimek ~] | 1 | ž | 10 | Zehrfieber [~] |
-| b143 | 11. 11. 1856 [~] | Eva [priimek ~] | 3 | ž | 47 | Auszehrung [~] |
-| b143 | 20. 11. 1856 [~] | Katharina [priimek ~] | 1 | ž | 7 | Wassersucht [~] |
-| b143 | 1. 12. 1856 [~] | Anton [priimek ~] | 30 | m | 28 | Auszehrung [~] |
+| b143 | 18. 9. 1856 | Agnes [priimek ~] | 31 | ž | 3 | Schwäche [~] |
+| b143 | 1. 10. 1856 | Tobias [priimek ~] | 26 | m | 64 | Asthma [~] |
+| b143 | 4. 11. 1856 | Maria [priimek ~] | 73 | ž | 1 ted. | Schwäche [~] |
+| b143 | 9. 11. 1856 | Maria [priimek ~] | 1 | ž | 10 | Zehrfieber [~] |
+| b143 | 11. 11. 1856 | Eva [priimek ~] | 3 | ž | 47 | Auszehrung [~] |
+| b143 | 20. 11. 1856 | Katharina [priimek ~] | 1 | ž | 7 | Wassersucht [~] |
+| b143 | 1. 12. 1856 | Anton [priimek ~] | 30 | m | 28 | Auszehrung [~] |
 
-**Opažanja dela 48 (01735):** 7 gribljskih vpisov. Slika b144: prazen obrazec + vložen mrliški list (Todten Schein, 1862, drug kraj) — brez vpisov za Griblje, ni štet. Slika b145: vložen papir (1865) med praznima obrazcema — brez vpisov. Slika b146: zadnja platnica z nalepko »Podzemelj M 1829–1856«.
+**Opažanja dela 48 (01735):** 7 gribljskih vpisov. Slika b144: prazen obrazec + vložen mrliški list (Todten Schein, 1862, drug kraj) — brez vpisov za Griblje, ni štet. Slika b145: vložen papir (1865) med praznima obrazcema — brez vpisov. Slika b146: zadnja platnica z nalepko »Podzemelj M 1829–1856«. **QA ponovni pregled b137–b143: datumi/hiše/starosti potrjeni (tudi Anton Posalle, jun. 1856, h. 1); priimki ostanejo `[~]`.**
 
 ## Zaključek knjige 01735 (1829–1856)
 
@@ -2439,5 +2439,6 @@ Nov tiskan obrazec »Sterb-Buch«: datum smrti/pokopa, kraj, hišna št., ime in
 - **Eva, avg. 1852 (01735, b123):** razrešeno — glej opažanja dela 41. Le ena vrstica, kraj Krasinec (»dto«), ni šteta; namesto dveh pomotoma štetih vpisov sta dodana dva dejanska gribljska (Mathias h. 12, Georg h. 4). Ob tem popravljena še ime »Eva« → »Anna« (23. 7. 1852, h. 21) in datum Antona Pedvirza (4. 9. 1852). Število vpisov serije se ne spremeni.
 - **Georg, 4. 7. 1873 (04106, b105/b106):** razrešeno — podvojitev v samem viru z navzkrižno referenco »Vide pag sequent.«; obe vrstici šteti kot zapisani, glej opažanja dela 35 knjige 04106.
 - **Oblike priimka (60 štetih vrstic s sorodno obliko):** zaporedje oblik v prepisu: Pesdirz (1815–1841), Peddirz (1827–1851), Pebdirz/Perdirz (1833–1836), nato Pedvirz (1842–1855, 21 vrstic). QA-pregled 2× izrezov stolpca z imeni (b074, b080, b084, b091, b094, b102, b109, b111, b119, b124, b126, b132, b136) pokaže, da črka za »Pe-« v kurzivi ostaja dvoumna (berljivo kot d/t/s) — zato vse oblike ostanejo prepisane dobesedno z `[~]`, brez normalizacije in brez sklepa, da gre za isti priimek.
+- **Celoten ponovni pregled 1845–1856 (01735, b086–b143):** opravljen v paketih 1–13 (§587–§599 v `p267`). Vseh 348 gribljskih vpisov tega obsega je bilo vrstico za vrstico primerjanih s slikami: datumi, hišne številke, spoli in starosti potrjeni (datumske oznake `[~]` v tem obsegu odstranjene); kurzivni priimki in vzroki, ki tudi ob ponovnem branju niso enoznačni, ostanejo `[~]` brez ugibanja. Število vpisov se ni spremenilo.
 - Skupno število po QA: **1374** (nespremenjeno; −2/+2 na b123).
 - **Matthias Pedvirz, 29. 8. 1845 (01735, b088, h. 52):** ponovno pregledano — zapis kraja se tudi ob povečavi razlikuje od jasnih oblik »Griblje« v sosednjih vrsticah iste strani (npr. vrstice 24. 7. in 8. 8. 1845), zato vpis ostane neštet, le zabeležen v opažanjih dela 29, brez sklepa.
