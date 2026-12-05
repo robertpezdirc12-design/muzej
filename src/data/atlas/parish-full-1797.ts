@@ -5467,3 +5467,50 @@ export const FULL_NAMES: FullNames = {
   "unnamed": 8,
   "distinct": 75
 };
+
+export interface FullMarriageStats {
+  total: number; bothVillage: number; groomWithHouse: number; brideWithHouse: number;
+  bothWithHouse: number; neitherWithHouse: number;
+  decades: { decade: number; total: number; both: number }[];
+}
+
+export const FULL_MARRIAGE_STATS: FullMarriageStats = {
+  "total": 242,
+  "bothVillage": 96,
+  "groomWithHouse": 214,
+  "brideWithHouse": 116,
+  "bothWithHouse": 96,
+  "neitherWithHouse": 8,
+  "decades": [
+    {
+      "decade": 1820,
+      "total": 4,
+      "both": 4
+    },
+    {
+      "decade": 1830,
+      "total": 42,
+      "both": 29
+    },
+    {
+      "decade": 1840,
+      "total": 85,
+      "both": 19
+    },
+    {
+      "decade": 1850,
+      "total": 63,
+      "both": 16
+    },
+    {
+      "decade": 1860,
+      "total": 35,
+      "both": 20
+    },
+    {
+      "decade": 1870,
+      "total": 13,
+      "both": 8
+    }
+  ]
+};

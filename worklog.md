@@ -8771,3 +8771,10 @@ Branje s22 (534595 B, 2123×1500, md5 **e66f3d8aa2ede04a793bc99f745641a1**) — 
 - **Podatki:** `FULL_NAMES` — 75 oblik krstnih imen (Maria 247, Anna 220, Mathias 134), 8 vpisov brez imena; oblike dobesedno.
 - **UI:** pododsek »Krstna imena otrok« (klikljivo v brskalnik vpisov).
 - **QA:** kontrola `qa-p1051` razširjena — **263/263 zeleno**; tsc + eslint 0 napak.
+
+
+## P1064 — POROKE: IZVOR ZAKONCEV V SPLETNEM MUZEJU — 2026-12-05
+
+- **Podatki:** `FULL_MARRIAGE_STATS` — oboje iz Gribelj 96/242, ženin z gribljevsko hišo 214, nevesta 116, brez obeh 8 (z razčlenitvijo po desetletjih).
+- **UI:** pododsek »Poroke 1828–1873: izvor zakoncev« v odseku polnih prepisov.
+- **QA:** kontrola `qa-p1051` razširjena — **263/263 zeleno**; tsc + eslint 0 napak.

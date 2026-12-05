@@ -41,7 +41,7 @@ import { ATLAS_HOUSES } from "@/data/atlas/houses";
 import { ATLAS_OWNERS, SHEET_GEOREFS } from "@/data/atlas/model";
 import { ATLAS_SOURCES, NEGATIVE_RESULTS, HERITAGE_UNITS } from "@/data/atlas/sources";
 import { PARISH, PARISH_BOOKS, HOUSE_VITALS, type HouseVital } from "@/data/atlas/parish";
-import { FULL_BOOKS, FULL_DEATH_DEMO, FULL_DECADES, FULL_HIGHLIGHTS, FULL_HOUSES, FULL_MONTHLY, FULL_NAMES, FULL_SURNAMES_DEATH, FULL_SURNAMES_FATHER, FULL_TOTALS, FULL_UNCERTAINTY, FULL_YEARS } from "@/data/atlas/parish-full-1797";
+import { FULL_BOOKS, FULL_DEATH_DEMO, FULL_DECADES, FULL_HIGHLIGHTS, FULL_HOUSES, FULL_MARRIAGE_STATS, FULL_MONTHLY, FULL_NAMES, FULL_SURNAMES_DEATH, FULL_SURNAMES_FATHER, FULL_TOTALS, FULL_UNCERTAINTY, FULL_YEARS } from "@/data/atlas/parish-full-1797";
 import { FULL_RECORDS } from "@/data/atlas/parish-full-records";
 import {
   BAPTISM_LINE_YEARS,
@@ -4504,6 +4504,34 @@ function FullTranscripts1797() {
               ))}
             </div>
           </div>
+        ))}
+      </div>
+
+      <h4 className="mt-5 font-medium">{t("Poroke 1828–1873: izvor zakoncev", "Marriages 1828–1873: origin of the spouses")}</h4>
+      <p className="mt-1 text-xs text-muted-foreground">
+        {t(
+          "Šteje se vpisana gribljevska hišna številka zakonca; kraj brez številke ali iz drugega kraja tu ni štet kot gribljevski. Register sam označuje poroko kot znotraj Gribelj, kadar sta oba iz vasi.",
+          "A spouse counts as from Griblje when a Griblje house number is recorded; a place without a number or another village does not count here. The register itself marks a marriage as within Griblje when both spouses are from the village.",
+        )}
+      </p>
+      <div className="mt-2 grid grid-cols-2 gap-3 sm:grid-cols-4">
+        {[
+          [t("Oboje iz Gribelj", "Both from Griblje"), FULL_MARRIAGE_STATS.bothVillage],
+          [t("Ženin z gribljevsko hišo", "Groom with Griblje house"), FULL_MARRIAGE_STATS.groomWithHouse],
+          [t("Nevesta z gribljevsko hišo", "Bride with Griblje house"), FULL_MARRIAGE_STATS.brideWithHouse],
+          [t("Brez gribljevske hiše obeh", "Neither with Griblje house"), FULL_MARRIAGE_STATS.neitherWithHouse],
+        ].map(([label, n]) => (
+          <div key={label} className="rounded-lg border bg-background/60 p-3 text-center">
+            <div className="text-2xl font-semibold tabular-nums">{n}</div>
+            <div className="text-xs text-muted-foreground">{label}</div>
+          </div>
+        ))}
+      </div>
+      <div className="mt-2 flex flex-wrap gap-2 text-xs text-muted-foreground">
+        {FULL_MARRIAGE_STATS.decades.map((d) => (
+          <span key={d.decade} className="rounded-full border px-2.5 py-1 tabular-nums">
+            {d.decade}.: {d.both}/{d.total} {t("oboje", "both")}
+          </span>
         ))}
       </div>
 
