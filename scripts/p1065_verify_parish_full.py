@@ -50,6 +50,27 @@ def year_of(datum):
     return int(m.group(0)) if m else None
 
 
+MONTH_NAMES = {'januar': 1, 'februar': 2, 'marec': 3, 'april': 4, 'maj': 5, 'junij': 6,
+               'julij': 7, 'avgust': 8, 'september': 9, 'oktober': 10, 'november': 11,
+               'december': 12, 'jan': 1, 'feb': 2, 'mar': 3, 'apr': 4, 'mai': 5, 'jun': 6,
+               'jul': 7, 'aug': 8, 'sep': 9, 'sept': 9, 'okt': 10, 'nov': 11, 'dec': 12, 'dez': 12}
+
+
+def month_of(datum):
+    x = (datum or '').replace('[~]', '').lower()
+    p = x.split()
+    if len(p) >= 2:
+        m = p[1].strip('.,')
+        if m.isdigit() and 1 <= int(m) <= 12:
+            return int(m)
+        if m in MONTH_NAMES:
+            return MONTH_NAMES[m]
+    for w in x.replace('.', ' ').split():
+        if w in MONTH_NAMES:
+            return MONTH_NAMES[w]
+    return None
+
+
 kr = list(csv.DictReader(open(BASE / 'p269-griblje-krsti-register.csv', encoding='utf-8')))
 mr = list(csv.DictReader(open(BASE / 'p272-griblje-mrlici-register.csv', encoding='utf-8')))
 po = list(csv.DictReader(open(BASE / 'p267-griblje-register.csv', encoding='utf-8')))
@@ -107,6 +128,18 @@ if records:
     groups = collections.Counter((r['datum'], r['oce'], r['mati']) for r in kr if r['oce'])
     exp_tw = 2 * sum(1 for v in groups.values() if v == 2)
     check('zapisi dvojni krsti (tw)', sum(1 for r in records if r.get('tw')), exp_tw)
+    # P1085: mesec zapisa (mo) po serijah, iz CSV (neznan = None)
+    got_mo = {
+        s: ([sum(1 for r in records if r['s'] == s and r.get('mo') == m) for m in range(1, 13)],
+            sum(1 for r in records if r['s'] == s and r.get('mo') is None))
+        for s in 'bmd'
+    }
+    exp_mo = {
+        s: ([sum(1 for r in rows if month_of(r['datum']) == m) for m in range(1, 13)],
+            sum(1 for r in rows if month_of(r['datum']) is None))
+        for s, rows in (('b', kr), ('m', po), ('d', mr))
+    }
+    check('zapisi meseci (mo) b/m/d', got_mo, exp_mo)
 
 years = load_ts(TS1, r'export const FULL_YEARS: FullYear[]')
 if years:

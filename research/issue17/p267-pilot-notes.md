@@ -3707,3 +3707,9 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 
 - Oznake desetletij v grafu »Vpisi po desetletjih« so gumbi: nastavijo filter desetletja v brskalniku (počistijo filter posameznega leta) in se pomaknejo na brskalnik; aktivno desetletje je v glavi brskalnika vidno kot žeton z možnostjo počiščenja, upošteva ga tudi »počisti vse filtre«.
 - QA qa-p1051 razširjen: zapisi, združeni po desetletjih iz let zapisa, se morajo po serijah ujemati s `FULL_DECADES` za vseh 10 desetletij — 263/263 zeleno; tsc 0, eslint 0 problemov.
+
+### §639 (P1085): Filter po mesecu v brskalniku
+
+- Generator vsakemu zapisu doda `mo` — številka meseca iz datuma, z isto logiko kot sezonskost (P1055): dvoumni ali manjkajoči meseci so `null` (neznan), brez ugibanja. Porazdelitve po serijah se natančno ujemajo s `FULL_MONTHLY` (npr. poroke februar 138, krsti november 176, mrliči avgust 155; neznan: 7/1/7).
+- UI: spustni seznam mesecev (januar–december + »mesec neznan«) v brskalniku; kombinira se z vsemi filtri in je vključen v »počisti vse filtre«.
+- QA qa-p1051 in verifikator p1065 (zdaj 21 kontrol) oba preverjata porazdelitev `mo` po serijah in mesecih iz primarnih podatkov — 263/263 in 21/21 zeleno; tsc 0, eslint 0 problemov; generator determinističen.
