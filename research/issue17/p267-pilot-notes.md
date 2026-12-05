@@ -3596,3 +3596,8 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 - Generator izvaža `FULL_MARRIAGE_STATS`: od 242 porok (1828–1873) je 96 takih, kjer sta oba zakonca z gribljevsko hišo (register ju tudi sam označuje »znotraj Gribelj«; med njimi ena z dvojno hišo 28/31), ženin z gribljevsko hišo 214, nevesta 116, brez hiše obeh 8; po desetletjih oboje: 1830.: 29/42, 1840.: 19/85, 1850.: 16/63, 1860.: 20/35.
 - UI: pododsek »Poroke 1828–1873: izvor zakoncev« s števci in desetletnimi žetoni; šteje se le vpisana gribljevska hiša.
 - QA qa-p1051 razširjen — 263/263 zeleno; tsc + eslint 0 napak.
+
+### §619 (P1065): Neodvisni verifikator spletne objave
+
+- Nova skripta `scripts/p1065_verify_parish_full.py`: brez uvoza generatorja ponovno izračuna številke iz registrov CSV in jih primerja z obema TS-moduloma (16 kontrol: vsote, knjige, hiše, zapisi 3202, h24, Maria Krisan, leta, [~], imena, poroke) — vse zelene, izhodna koda 0.
+- Ponovni zagon generatorja p1051 brez razlik (determinističnost potrjena).
