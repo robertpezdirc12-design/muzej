@@ -3833,3 +3833,8 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 
 - Tabela hiš ima potrditveno polje »samo v vseh treh serijah (71)«, ki prikaže le hiše z omembo v krstih, porokah in mrličih (`series === 3`); povzetek prikazanih hiš in vsote se prilagodijo. Zgornji žeton »hiš v vseh treh serijah: 71« zdaj klikljivo vključi ta filter in se pomakne do tabele.
 - QA ima novo kontrolo: število hiš s `series === 3` v `FULL_HOUSES` mora biti enako objavljenim 71; 263/263 zeleno; tsc 0, eslint 0 problemov.
+
+### §663 (P1109): Ime CSV-datoteke iz aktivnih filtrov
+
+- CSV-izvoz zdaj sestavi ime datoteke iz aktivnih filtrov, npr. `griblje-matrike-mrlici-1840s-spol-f.csv` ali `griblje-matrike-hisa-24.csv` (serija, leto/desetletje, mesec, starost, spol, hiša, knjiga, `[~]`, brez hiše, dvojni krsti, oba iz Gribelj, očiščeno iskalno besedilo). Brez filtrov ostane osnovno ime `griblje-matrike.csv`. Vsebina in stolpci izvoza so nespremenjeni.
+- QA 263/263 zeleno; tsc 0, eslint 0 problemov.
