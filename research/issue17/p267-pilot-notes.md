@@ -3469,3 +3469,7 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 ### §595 (P1041): QA ponovni pregled, paket 9 (b121–b124)
 
 - Prebrani b121–b122 (b123–b124 že QA v §585): ujemanje po datumu/hiši/spolu/starosti; odstranjene datumske `[~]`; priimki ostanejo `[~]`. Skupaj 1374. Nadaljevanje: b125 naprej.
+
+### §596 (P1042): QA ponovni pregled, paket 10 (b125–b128)
+
+- Prebrane b125–b128: ujemanje; potrjena Pedvirz-vpisa (Mathias, jan. 1853, h. 14; Eva, apr. 1853, h. 34) in nešteta Eva Pedvirz (9. 8. 1853, h. 4, kraj ni Griblje). Odstranjene datumske `[~]`; priimki ostanejo `[~]`. Skupaj 1374. Nadaljevanje: b129 naprej.
