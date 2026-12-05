@@ -3537,3 +3537,9 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 - Generator p1051 izvaža `FULL_DEATH_DEMO`: starostne skupine mrličev (<1: 219, 1–4: 304, 5–14: 125, 15–29: 137, 30–49: 192, 50–69: 246, 70–89: 93, 90+: 6, neznano: 52; vsota 1374) in spol po desetletjih (skupaj m 663, ž 683, neznano 28). Pravila razvrščanja dokumentirana v generatorju (meseci/dni => <1; ulomek => cel del let; neberljivo => neznano) — opis prepisov, ne rekonstrukcija prebivalstva.
 - UI: pododsek »Mrliči: starost in spol« (stolpci starostnih skupin + tabela spola po desetletjih).
 - QA qa-p1051 razširjen z demografskimi kontrolami — 263/263 zeleno; tsc + eslint 0 napak.
+
+### §609 (P1055): Sezonskost vpisov in povezave na vir v spletnem muzeju
+
+- Generator p1051 izvaža `FULL_MONTHLY`: vpisi po koledarskih mesecih (mesec bran iz zapisa datuma; dvoumni zapisi, npr. »30. 7./1. 8.«, in zapisi brez meseca = neznano: krsti 7, poroke 1, mrliči 7). Opažanja iz vira: poroke februar 138/242 (pustni čas), krsti vrh november (176), mrliči vrh avgust (155).
+- UI: grafikon »Vpisi po mesecih« + zapisi v brskalniku zdaj povezujejo na ustrezno knjigo na Matricula Online (URL po signaturi iz PARISH_BOOKS).
+- QA qa-p1051 razširjen z mesečnimi vsotami in vrhovi — 263/263 zeleno; tsc + eslint 0 napak.

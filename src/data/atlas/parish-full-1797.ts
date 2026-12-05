@@ -4231,3 +4231,59 @@ export const FULL_DEATH_DEMO: FullDeathDemo = {
   ],
   "ageUnknown": 52
 };
+
+export interface FullMonthly { months: number[]; unknown: number }
+
+export const FULL_MONTHLY: Record<"baptism" | "marriage" | "death", FullMonthly> = {
+  "baptism": {
+    "months": [
+      140,
+      125,
+      130,
+      118,
+      125,
+      90,
+      100,
+      122,
+      145,
+      166,
+      176,
+      142
+    ],
+    "unknown": 7
+  },
+  "marriage": {
+    "months": [
+      22,
+      138,
+      4,
+      2,
+      15,
+      11,
+      4,
+      9,
+      3,
+      4,
+      29,
+      0
+    ],
+    "unknown": 1
+  },
+  "death": {
+    "months": [
+      98,
+      85,
+      115,
+      116,
+      140,
+      110,
+      119,
+      155,
+      135,
+      108,
+      81,
+      105
+    ],
+    "unknown": 7
+  }
+};

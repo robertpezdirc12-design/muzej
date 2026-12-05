@@ -203,6 +203,36 @@ demo_decades = [{'decade': d, **demo_dec[d]} for d in sorted(demo_dec)]
 death_demo = {'ageGroups': demo_age, 'decades': demo_decades,
               'ageUnknown': age_counts.get('neznano', 0)}
 
+MONTH_NAMES = {'januar': 1, 'februar': 2, 'marec': 3, 'april': 4, 'maj': 5, 'junij': 6,
+               'julij': 7, 'avgust': 8, 'september': 9, 'oktober': 10, 'november': 11,
+               'december': 12, 'jan': 1, 'feb': 2, 'mar': 3, 'apr': 4, 'mai': 5, 'jun': 6,
+               'jul': 7, 'aug': 8, 'sep': 9, 'sept': 9, 'okt': 10, 'nov': 11, 'dec': 12, 'dez': 12}
+
+
+def month_of(datum):
+    """Mesec iz zapisa datuma; dvoumni zapisi (npr. '30. 7./1. 8.') in zapisi
+    brez meseca vrnejo None (steti posebej kot neznano, brez ugibanja)."""
+    x = (datum or '').replace('[~]', '').lower()
+    p = x.split()
+    if len(p) >= 2:
+        m = p[1].strip('.,')
+        if m.isdigit() and 1 <= int(m) <= 12:
+            return int(m)
+        if m in MONTH_NAMES:
+            return MONTH_NAMES[m]
+    for w in x.replace('.', ' ').split():
+        if w in MONTH_NAMES:
+            return MONTH_NAMES[w]
+    return None
+
+
+def monthly(rows):
+    c = collections.Counter(month_of(r['datum']) for r in rows)
+    return {'months': [c.get(m, 0) for m in range(1, 13)], 'unknown': c.get(None, 0)}
+
+
+monthly_data = {'baptism': monthly(kr), 'marriage': monthly(po), 'death': monthly(mr)}
+
 
 def ts(obj):
     return json.dumps(obj, ensure_ascii=False, indent=2)
@@ -241,6 +271,10 @@ lines = [
     '}',
     '',
     f'export const FULL_DEATH_DEMO: FullDeathDemo = {ts(death_demo)};',
+    '',
+    'export interface FullMonthly { months: number[]; unknown: number }',
+    '',
+    f'export const FULL_MONTHLY: Record<"baptism" | "marriage" | "death", FullMonthly> = {ts(monthly_data)};',
     '',
 ]
 # --- posamezni vpisi (P1053: brskalnik vpisov) ---
