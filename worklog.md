@@ -8724,3 +8724,9 @@ Branje s22 (534595 B, 2123×1500, md5 **e66f3d8aa2ede04a793bc99f745641a1**) — 
 - **Podatki:** zapisi v brskalniku imajo polje `hs` (hišne številke zapisa); 3157/3202 zapisov s hišo; h24 = 103 zapisi, h11 = 61 zapisov / 62 omemb.
 - **UI:** gumb »vpisi« v tabeli hiš filtrira brskalnik na izbrano hišo (z vidnim, počistljivim filtrom in pomikom).
 - **QA:** kontrola `qa-p1051` razširjena — **263/263 zeleno**; tsc + eslint 0 napak.
+
+
+## P1057 — PRIIMEK → VPISI + IZVOZ CSV V SPLETNEM MUZEJU — 2026-12-05
+
+- **UI:** klik na priimek v kazalu filtrira brskalnik vpisov; nov gumb »Izvozi vse zadetke (CSV)« izvozi vse filtrirane zapise.
+- **QA:** kontrola `qa-p1051` razširjena z iskalnimi številkami (Pedvirz 24, Pezdirc 170, Brinc 218) — **263/263 zeleno**; tsc + eslint 0 napak.
