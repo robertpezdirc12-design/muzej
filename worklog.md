@@ -8682,3 +8682,10 @@ Branje s22 (534595 B, 2123×1500, md5 **e66f3d8aa2ede04a793bc99f745641a1**) — 
 - **ZAKLJUČNI QA:** kronologija 1815–1821 v 01734 (dve zaporedji v vezani knjigi, 0 podvojenih vpisov); Eva avg. 1852 razrešena (ena vrstica, kraj Krasinec — ni šteta; dodana dva izpuščena gribljska vpisa, skupno nespremenjeno); Georg 4. 7. 1873 = podvojitev v viru z »Vide pag sequent.«; oblika »Pedvirz« 1842–1855 = **24 vrstic** (popravek iz 21), ostane dobesedna [~]; **celoten ponovni pregled 1845–1856** (01735 b086–b143, 348 vpisov, 13 paketov §587–§599 v p267): datumi/hiše/spoli/starosti potrjeni, datumskih [~] v obsegu 0, neenoznačni priimki/vzroki ostanejo [~].
 - **KONTROLA:** 0 točnih dvojnikov in 0 vrstic brez letnice v obeh registrih; vse generatorske skripte (p270/p272/p273/p274/p275) regenerirajo brez razlik; PR #76 MERGEABLE, checka build+sync SUCCESS, združen 2026-12-05 (merge commit 1c56d3e).
 - Delovni dnevnik: research/issue17/p267-pilot-notes.md §437–§603; vodič: p267-griblje-README.md.
+
+
+## P1051 — POLNI PREPISI MATRIK 1797–1885 V SPLETNEM MUZEJU — 2026-12-05
+
+- **Generator:** `scripts/p1051_build_parish_full.py` (iz registrov p269/p267/p272) → `src/data/atlas/parish-full-1797.ts` (agregati po knjigah, desetletjih in 82 hišah; determinističen).
+- **UI:** odsek »Polni prepis matrik Gribelj 1797–1885« v zavihku Matrike (števci 1586 krstov / 242 porok / 1374 mrličev, stolpci po desetletjih, iskalna tabela hiš z obdobjem omemb; opozorilo brez rodoslovnih sklepov).
+- **QA:** nova kontrola `qa-p1051` v `src/lib/qa-parish-full.ts`, registrirana v runQA — **263/263 zeleno**; tsc + eslint 0 napak. Lokalni `next build` OOM (4 GB okolje) — CI build je dokončna potrditev.

@@ -41,6 +41,7 @@ import { ATLAS_HOUSES } from "@/data/atlas/houses";
 import { ATLAS_OWNERS, SHEET_GEOREFS } from "@/data/atlas/model";
 import { ATLAS_SOURCES, NEGATIVE_RESULTS, HERITAGE_UNITS } from "@/data/atlas/sources";
 import { PARISH, PARISH_BOOKS, HOUSE_VITALS, type HouseVital } from "@/data/atlas/parish";
+import { FULL_BOOKS, FULL_DECADES, FULL_HOUSES, FULL_TOTALS } from "@/data/atlas/parish-full-1797";
 import {
   BAPTISM_LINE_YEARS,
   BAPTISM_LINE_TOTALS,
@@ -4339,6 +4340,124 @@ function ParishForensics() {
   );
 }
 
+/** P1051: polni prepisi 1797–1885 — agregati (samo omembe hiš; brez rodoslovnih sklepov). */
+function FullTranscripts1797() {
+  const { t } = useLang();
+  const [q, setQ] = useState("");
+  const houses = useMemo(
+    () => FULL_HOUSES.filter((h) => q.trim() === "" || h.houseNo.includes(q.trim())),
+    [q],
+  );
+  const maxDec = Math.max(...FULL_DECADES.map((d) => Math.max(d.baptism, d.marriage, d.death)));
+  return (
+    <div className="rounded-xl border bg-card/60 p-5">
+      <h3 className="flex items-center gap-2 font-serif text-lg font-semibold">
+        <BookOpen className="h-4 w-4 text-primary" aria-hidden />
+        {t("Polni prepis matrik Gribelj 1797–1885", "Full parish transcripts of Griblje, 1797–1885")}
+      </h3>
+      <p className="mt-2 text-sm text-muted-foreground">
+        {t(
+          "Zaključen dobesedni prepis vseh gribljevskih vpisov: krsti 1797–1885 in mrliči 1797–1885 ter poroke 1828–1873. Negotova branja so v virih označena z [~]. Tabela šteje zgolj omembe hišnih številk — ista številka skozi čas sama po sebi ne dokazuje iste rodbine.",
+          "Completed verbatim transcription of all Griblje entries: baptisms and deaths 1797–1885 and marriages 1828–1873. Uncertain readings are marked [~] in the sources. The table counts house-number mentions only — the same number over time does not by itself prove the same family.",
+        )}
+      </p>
+      <div className="mt-4 grid grid-cols-2 gap-3 sm:grid-cols-4">
+        {[
+          [t("Krsti", "Baptisms"), FULL_TOTALS.baptisms],
+          [t("Poroke", "Marriages"), FULL_TOTALS.marriages],
+          [t("Mrliči", "Deaths"), FULL_TOTALS.deaths],
+          [t("Hišnih številk", "House numbers"), FULL_TOTALS.houses],
+        ].map(([label, n]) => (
+          <div key={label} className="rounded-lg border bg-background/60 p-3 text-center">
+            <div className="text-2xl font-semibold tabular-nums">{n}</div>
+            <div className="text-xs text-muted-foreground">{label}</div>
+          </div>
+        ))}
+      </div>
+      <div className="mt-3 flex flex-wrap gap-2 text-xs text-muted-foreground">
+        {FULL_BOOKS.map((b) => (
+          <span key={b.signature} className="rounded-full border px-2.5 py-1">
+            {b.signature}: {b.entries} ({b.from}–{b.to})
+          </span>
+        ))}
+        <span className="rounded-full border px-2.5 py-1">
+          {t("hiš v vseh treh serijah", "houses in all three series")}: {FULL_TOTALS.housesAllSeries}
+        </span>
+      </div>
+
+      <h4 className="mt-5 font-medium">{t("Vpisi po desetletjih", "Entries by decade")}</h4>
+      <div className="mt-2 space-y-1.5 text-xs">
+        {FULL_DECADES.map((d) => (
+          <div key={d.decade} className="grid grid-cols-[3.5rem_1fr] items-center gap-2">
+            <span className="tabular-nums text-muted-foreground">{d.decade}.</span>
+            <div className="space-y-0.5">
+              {(
+                [
+                  ["baptism", d.baptism, "bg-emerald-600/70"],
+                  ["marriage", d.marriage, "bg-amber-600/70"],
+                  ["death", d.death, "bg-rose-700/60"],
+                ] as const
+              ).map(([k, n, cls]) => (
+                <div key={k} className="flex items-center gap-2">
+                  <div className={`h-2 rounded ${cls}`} style={{ width: `${Math.max(1, (n / maxDec) * 100)}%` }} />
+                  <span className="tabular-nums text-muted-foreground">{n}</span>
+                </div>
+              ))}
+            </div>
+          </div>
+        ))}
+      </div>
+      <div className="mt-1.5 flex gap-4 text-xs text-muted-foreground">
+        <span><span className="mr-1 inline-block h-2 w-2 rounded bg-emerald-600/70" />{t("krsti", "baptisms")}</span>
+        <span><span className="mr-1 inline-block h-2 w-2 rounded bg-amber-600/70" />{t("poroke", "marriages")}</span>
+        <span><span className="mr-1 inline-block h-2 w-2 rounded bg-rose-700/60" />{t("mrliči", "deaths")}</span>
+      </div>
+
+      <div className="mt-5 flex flex-wrap items-center gap-2">
+        <h4 className="font-medium">{t("Hiše skozi tri serije", "Houses across the three series")}</h4>
+        <input
+          value={q}
+          onChange={(e) => setQ(e.target.value)}
+          placeholder={t("Išči hišno številko …", "Search house number …")}
+          className="ml-auto w-48 rounded-md border bg-background px-3 py-1.5 text-sm"
+          aria-label={t("Išči hišno številko", "Search house number")}
+        />
+      </div>
+      <div className="mt-2 max-h-96 overflow-auto rounded-lg border">
+        <table className="w-full text-sm">
+          <thead className="sticky top-0 bg-card text-left text-xs text-muted-foreground">
+            <tr>
+              <th className="px-3 py-2">{t("Hiša", "House")}</th>
+              <th className="px-3 py-2 text-right">{t("Krsti", "Baptisms")}</th>
+              <th className="px-3 py-2 text-right">{t("Poroke", "Marriages")}</th>
+              <th className="px-3 py-2 text-right">{t("Mrliči", "Deaths")}</th>
+              <th className="px-3 py-2 text-right">{t("Skupaj", "Total")}</th>
+              <th className="px-3 py-2 text-right">{t("Obdobje omemb", "Mention span")}</th>
+            </tr>
+          </thead>
+          <tbody>
+            {houses.map((h) => (
+              <tr key={h.houseNo} className="border-t">
+                <td className="px-3 py-1.5 font-medium tabular-nums">{h.houseNo}</td>
+                <td className="px-3 py-1.5 text-right tabular-nums">{h.baptisms || "—"}</td>
+                <td className="px-3 py-1.5 text-right tabular-nums">{h.marriages || "—"}</td>
+                <td className="px-3 py-1.5 text-right tabular-nums">{h.deaths || "—"}</td>
+                <td className="px-3 py-1.5 text-right font-semibold tabular-nums">{h.total}</td>
+                <td className="px-3 py-1.5 text-right tabular-nums text-muted-foreground">
+                  {h.firstYear}–{h.lastYear}
+                </td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+        {houses.length === 0 && (
+          <p className="p-3 text-sm text-muted-foreground">{t("Ni zadetkov.", "No matches.")}</p>
+        )}
+      </div>
+    </div>
+  );
+}
+
 function ParishTab() {
   const { lang, t } = useLang();
   const [type, setType] = useState<"all" | "baptism" | "marriage" | "death">("all");
@@ -4403,6 +4522,9 @@ function ParishTab() {
           </a>
         </div>
       </div>
+
+      {/* P1051: polni prepisi matrik 1797–1885 (krsti/mrliči komplet + poroke) */}
+      <FullTranscripts1797 />
 
       {/* P236: sinteza krstne predzgodovine 04104 (1871–1885) */}
       <BaptismLineSynthesis />
