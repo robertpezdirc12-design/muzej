@@ -3337,3 +3337,9 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 - V `p271` dodan del 55 knjige 04106: slike b164–b166 (januar–april 1880), 6 gribljskih vpisov; skupaj zdaj 1285 vpisov.
 - Brez oblike Pezdirc/Pezdirc.
 - Naslednji korak: 04106 b167 naprej.
+
+### §571 (P1017): Mrliški prepis 04106 b167–b169
+
+- V `p271` dodan del 56 knjige 04106: slike b167–b169 (maj–september 1880), 5 gribljskih vpisov; skupaj zdaj 1290 vpisov. Slika b167 brez gribljskih vpisov.
+- Oblika »Pezdirc«: Ana (sep. 1880, h. 42); nešteta Peter (Kaplišče) in Katharina (Krasinec).
+- Naslednji korak: 04106 b170 naprej.

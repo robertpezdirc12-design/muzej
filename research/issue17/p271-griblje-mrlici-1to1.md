@@ -2237,3 +2237,15 @@ Nov tiskan obrazec »Sterb-Buch«: datum smrti/pokopa, kraj, hišna št., ime in
 | b166 | 3. 4. 1880 | Jakob Gabrijan [~] | 20 | m | 2½ | Fraisen |
 
 **Opažanja dela 55 (04106):** 6 gribljskih vpisov; brez oblike Pezdirc/Pezdirc.
+
+## Knjiga 04106, del 56: slike b167–b169 (maj–september 1880)
+
+| Slika | Datum smrti | Pokojni/-a | Hiša | Spol | Starost | Vzrok / opomba |
+|---|---|---|---|---|---|---|
+| b168 | 25. 8. 1880 | Johann Klobučar | 47 | m | 11 mes. | Fraisen |
+| b169 | 29. 8. 1880 | Georg Milek [~] | 22 | m | 1 | Fraisen |
+| b169 | 3. 9. 1880 | Ana Klebec [~] | 2 | ž | 7 mes. | Fraisen |
+| b169 | 15. 9. 1880 | Nicolaus Kure | 10 | m | 3 dni | Schwäche |
+| b169 | 15. 9. 1880 | Ana Pezdirc | 42 | ž | 2 mes. | Fraisen |
+
+**Opažanja dela 56 (04106):** 5 gribljskih vpisov; slika b167 brez gribljskih vpisov. Oblika »Pezdirc«: Ana (15. 9. 1880, h. 42, 2 meseca). Nešteta sorodna vpisa: Peter Pezdirc (14. 8. 1880, Kaplišče, h. 4, 74 let) in Katharina Pezdirc (14. 8. 1880, Krasinec, h. 28, 2 leti) — le tu, brez sklepa.
