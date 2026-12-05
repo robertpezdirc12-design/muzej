@@ -8993,3 +8993,8 @@ Branje s22 (534595 B, 2123×1500, md5 **e66f3d8aa2ede04a793bc99f745641a1**) — 
 
 - **UI:** obarvani stolpci v prikazu vpisov po desetletjih odprejo izbrano serijo znotraj desetletja v brskalniku; oznaka desetletja še naprej odpre vse serije.
 - **QA:** **263/263 zeleno**; tsc 0, eslint 0 problemov.
+
+## P1106 — POVZETEK OBDOBJA IN DELEŽA ZADETKOV — 2026-12-05
+
+- **UI:** vrstica zadetkov v brskalniku navede obdobje zadetkov in delež vseh 3202 vpisov (poleg razčlenitve po serijah).
+- **QA:** **263/263 zeleno**; tsc 0, eslint 0 problemov.
