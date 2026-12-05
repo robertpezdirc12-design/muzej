@@ -177,6 +177,14 @@ if records:
     exp_ag = collections.Counter(age_group(r['starost']) for r in mr)
     check('zapisi starostne skupine (ag)', dict(got_ag), dict(exp_ag))
     check('zapisi ag samo mrliči', sum(1 for r in records if r['s'] != 'd' and r.get('ag') is not None), 0)
+    # P1088: spol mrličev (sx: m/f/neznan)
+    got_sx = (sum(1 for r in records if r['s'] == 'd' and r.get('sx') == 'm'),
+              sum(1 for r in records if r['s'] == 'd' and r.get('sx') == 'f'),
+              sum(1 for r in records if r['s'] == 'd' and r.get('sx') is None))
+    exp_sx = (sum(1 for r in mr if r['spol'] == 'm'),
+              sum(1 for r in mr if r['spol'] == 'ž'),
+              sum(1 for r in mr if r['spol'] not in ('m', 'ž')))
+    check('zapisi spol (sx) m/f/neznan', got_sx, exp_sx)
 
 years = load_ts(TS1, r'export const FULL_YEARS: FullYear[]')
 if years:
