@@ -1,4 +1,4 @@
-import { FULL_BOOKS, FULL_DECADES, FULL_HOUSES, FULL_SURNAMES_DEATH, FULL_SURNAMES_FATHER, FULL_TOTALS } from "@/data/atlas/parish-full-1797";
+import { FULL_BOOKS, FULL_DEATH_DEMO, FULL_DECADES, FULL_HOUSES, FULL_SURNAMES_DEATH, FULL_SURNAMES_FATHER, FULL_TOTALS } from "@/data/atlas/parish-full-1797";
 import { FULL_RECORDS } from "@/data/atlas/parish-full-records";
 
 /**
@@ -93,13 +93,27 @@ export function parishFullChecks(
     if (r.s !== "m" && (!r.book || !r.img)) errors.push(`vpisi: ${r.s} zapis brez knjige/slike (${r.title})`);
   }
 
+  // P1054: demografija mrličev (opis prepisov, brez rekonstrukcije prebivalstva)
+  const ageSum = FULL_DEATH_DEMO.ageGroups.reduce((a, g) => a + g.count, 0);
+  if (ageSum !== 1374) errors.push(`starostne skupine ≠ 1374 (${ageSum})`);
+  const ageOf = (g: string) => FULL_DEATH_DEMO.ageGroups.find((x) => x.group === g)?.count;
+  if (ageOf("<1") !== 219 || ageOf("1-4") !== 304 || ageOf("90+") !== 6 || ageOf("neznano") !== 52)
+    errors.push(`starostne skupine neskladne (<1=${ageOf("<1")}, 1-4=${ageOf("1-4")}, 90+=${ageOf("90+")}, neznano=${ageOf("neznano")})`);
+  const sexSum = FULL_DEATH_DEMO.decades.reduce(
+    (a, d) => ({ m: a.m + d.male, f: a.f + d.female, u: a.u + d.unknown }),
+    { m: 0, f: 0, u: 0 },
+  );
+  if (sexSum.m !== 663 || sexSum.f !== 683 || sexSum.u !== 28)
+    errors.push(`spol skupaj ≠ 663/683/28 (${sexSum.m}/${sexSum.f}/${sexSum.u})`);
+  if (FULL_DEATH_DEMO.ageUnknown !== 52) errors.push(`ageUnknown ≠ 52 (${FULL_DEATH_DEMO.ageUnknown})`);
+
   push(
     "qa-p1051-parish-full-1797-1885",
     "P1051: POLNI PREPISI MATRIK GRIBLJE 1797–1885 v muzeju — krsti 1586 (01729/01730/01731/04104) · poroke 242 (1828–1873) · mrliči 1374 (01734/01735/04106) · 82 hišnih številk, 71 v vseh treh serijah · samo omembe hiš, brez rodoslovnih sklepov",
     "P1051: FULL PARISH TRANSCRIPTS OF GRIBLJE 1797–1885 in the museum — baptisms 1586 · marriages 242 (1828–1873) · deaths 1374 · 82 house numbers, 71 in all three series · house mentions only, no genealogical conclusions",
     errors.length === 0,
     errors.length === 0
-      ? "P1051–P1053: 1586/242/1374 ✓ · knjige 516/352/425/293 + 342/602/430 ✓ · 82 hiš / 71 v vseh treh ✓ · kazali 812/254 + 1500/271 ✓ · brskalnik: 3202 vpisov 1797–1885 (Maria Krisan 100 let ✓) ✓"
+      ? "P1051–P1054: 1586/242/1374 ✓ · 82 hiš / 71 v vseh treh ✓ · kazali 812/254 + 1500/271 ✓ · brskalnik: 3202 vpisov ✓ · demografija mrličev: starost vsota 1374 (<1: 219, 1–4: 304, 90+: 6, neznano: 52), spol 663/683/28 ✓"
       : errors.join("; "),
   );
 }

@@ -8703,3 +8703,10 @@ Branje s22 (534595 B, 2123×1500, md5 **e66f3d8aa2ede04a793bc99f745641a1**) — 
 - **Podatki:** generator p1051 izvaža `parish-full-records.ts` — vseh **3202 vpisov** (1586 krstov, 242 porok, 1374 mrličev) z datumom, knjigo/sliko, hišo in dobesedno vsebino.
 - **UI:** »Brskalnik vpisov« (filter po seriji + iskanje po imenu/hiši/besedilu, navedba vira pri vsakem zapisu).
 - **QA:** kontrola `qa-p1051` razširjena na posamezne vpise (skupaj 3202; Maria Krisan 100 let) — **263/263 zeleno**; tsc + eslint 0 napak.
+
+
+## P1054 — DEMOGRAFSKI PREGLED Mrličev 1797–1885 V SPLETNEM MUZEJU — 2026-12-05
+
+- **Podatki:** `FULL_DEATH_DEMO` iz registra mrličev — starostne skupine (<1: 219, 1–4: 304, 50–69: 246, 90+: 6, neznano: 52) in spol po desetletjih (663 m / 683 ž / 28 neznano); vsoti preverjeno 1374.
+- **UI:** pododsek »Mrliči: starost in spol« v odseku polnih prepisov, z izrecno omejitvijo: opis prepisov, ne demografska rekonstrukcija.
+- **QA:** kontrola `qa-p1051` razširjena — **263/263 zeleno**; tsc + eslint 0 napak.

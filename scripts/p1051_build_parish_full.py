@@ -146,6 +146,64 @@ totals['fatherSurnameEntries'] = sum(s['count'] for s in surnames_father)
 totals['fatherSurnameForms'] = len(surnames_father)
 
 
+AGE_GROUPS = ['<1', '1-4', '5-14', '15-29', '30-49', '50-69', '70-89', '90+', 'neznano']
+
+
+def age_group(starost):
+    """Starostna skupina iz zapisa starosti; neberljivo/nejasno = 'neznano'.
+    Pravila: omemba mesecev/dni/tednov/ur => <1; ulomek leta => cel del let;
+    stevilo => leta. Brez ugibanja pri nejasnih zapisih."""
+    import re as _re
+    x = (starost or '').replace('[~]', '').strip(' .;')
+    if x in ('', '—', '-'):
+        return 'neznano'
+    low = x.lower()
+    if any(k in low for k in ('mes', 'dni', 'dan', 'tedn', 'wochen', 'ur', 'nekaj')):
+        return '<1'
+    frac = {'¼': 0.25, '½': 0.5, '¾': 0.75, '⅙': 1 / 6, '⅔': 2 / 3, '⅓': 1 / 3}
+    m = _re.fullmatch(r'(\d+)\s*([¼½¾⅙⅔⅓])', x)
+    if m:
+        v = int(m.group(1)) + frac[m.group(2)]
+    elif x in frac:
+        v = frac[x]
+    elif _re.fullmatch(r'\d+/\d+', x):
+        a, b = x.split('/')
+        v = int(a) / int(b)
+    elif _re.fullmatch(r'\d+([.,]\d+)?', x):
+        v = float(x.replace(',', '.'))
+    else:
+        return 'neznano'
+    if v < 1:
+        return '<1'
+    y = int(v)
+    if y <= 4: return '1-4'
+    if y <= 14: return '5-14'
+    if y <= 29: return '15-29'
+    if y <= 49: return '30-49'
+    if y <= 69: return '50-69'
+    if y <= 89: return '70-89'
+    return '90+'
+
+
+age_counts = collections.Counter(age_group(r['starost']) for r in mr)
+demo_age = [{'group': g, 'count': age_counts.get(g, 0)} for g in AGE_GROUPS]
+demo_dec = collections.defaultdict(lambda: {'male': 0, 'female': 0, 'unknown': 0})
+for r in mr:
+    y = year_of(r['datum'])
+    if not y:
+        continue
+    d = demo_dec[decade(y)]
+    if r['spol'] == 'm':
+        d['male'] += 1
+    elif r['spol'] == 'ž':
+        d['female'] += 1
+    else:
+        d['unknown'] += 1
+demo_decades = [{'decade': d, **demo_dec[d]} for d in sorted(demo_dec)]
+death_demo = {'ageGroups': demo_age, 'decades': demo_decades,
+              'ageUnknown': age_counts.get('neznano', 0)}
+
+
 def ts(obj):
     return json.dumps(obj, ensure_ascii=False, indent=2)
 
@@ -175,6 +233,14 @@ lines = [
     f'export const FULL_SURNAMES_DEATH: FullSurname[] = {ts(surnames_death)};',
     '',
     f'export const FULL_SURNAMES_FATHER: FullSurname[] = {ts(surnames_father)};',
+    '',
+    'export interface FullDeathDemo {',
+    '  ageGroups: { group: string; count: number }[];',
+    '  decades: { decade: number; male: number; female: number; unknown: number }[];',
+    '  ageUnknown: number;',
+    '}',
+    '',
+    f'export const FULL_DEATH_DEMO: FullDeathDemo = {ts(death_demo)};',
     '',
 ]
 # --- posamezni vpisi (P1053: brskalnik vpisov) ---

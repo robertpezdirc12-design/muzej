@@ -41,7 +41,7 @@ import { ATLAS_HOUSES } from "@/data/atlas/houses";
 import { ATLAS_OWNERS, SHEET_GEOREFS } from "@/data/atlas/model";
 import { ATLAS_SOURCES, NEGATIVE_RESULTS, HERITAGE_UNITS } from "@/data/atlas/sources";
 import { PARISH, PARISH_BOOKS, HOUSE_VITALS, type HouseVital } from "@/data/atlas/parish";
-import { FULL_BOOKS, FULL_DECADES, FULL_HOUSES, FULL_SURNAMES_DEATH, FULL_SURNAMES_FATHER, FULL_TOTALS } from "@/data/atlas/parish-full-1797";
+import { FULL_BOOKS, FULL_DEATH_DEMO, FULL_DECADES, FULL_HOUSES, FULL_SURNAMES_DEATH, FULL_SURNAMES_FATHER, FULL_TOTALS } from "@/data/atlas/parish-full-1797";
 import { FULL_RECORDS } from "@/data/atlas/parish-full-records";
 import {
   BAPTISM_LINE_YEARS,
@@ -4432,6 +4432,53 @@ function FullTranscripts1797() {
         <span><span className="mr-1 inline-block h-2 w-2 rounded bg-emerald-600/70" />{t("krsti", "baptisms")}</span>
         <span><span className="mr-1 inline-block h-2 w-2 rounded bg-amber-600/70" />{t("poroke", "marriages")}</span>
         <span><span className="mr-1 inline-block h-2 w-2 rounded bg-rose-700/60" />{t("mrliči", "deaths")}</span>
+      </div>
+
+      <h4 className="mt-5 font-medium">{t("Mrliči: starost in spol", "Deaths: age and sex")}</h4>
+      <p className="mt-1 text-xs text-muted-foreground">
+        {t(
+          `Starost je razvrščena iz zapisa v vpišu (meseci/dni = manj kot 1 leto); pri ${FULL_DEATH_DEMO.ageUnknown} vpisih starost ni berljiva in je šteta posebej. Gre za opis prepisov, ne za demografsko rekonstrukcijo prebivalstva.`,
+          `Age is grouped from the entry's own record (months/days = under 1 year); for ${FULL_DEATH_DEMO.ageUnknown} entries the age is illegible and counted separately. This describes the transcripts, not a demographic reconstruction of the population.`,
+        )}
+      </p>
+      <div className="mt-2 grid gap-3 sm:grid-cols-2">
+        <div className="rounded-lg border bg-background/60 p-3">
+          <div className="text-xs font-medium text-muted-foreground">{t("Starostne skupine (vsa leta)", "Age groups (all years)")}</div>
+          <div className="mt-2 space-y-1 text-xs">
+            {FULL_DEATH_DEMO.ageGroups.map((g) => (
+              <div key={g.group} className="grid grid-cols-[4.5rem_1fr_2.5rem] items-center gap-2">
+                <span className="tabular-nums text-muted-foreground">
+                  {g.group === "neznano" ? t("neznano", "unknown") : `${g.group} ${t("let", "yrs")}`}
+                </span>
+                <div className="h-2 rounded bg-rose-700/60" style={{ width: `${Math.max(1, (g.count / 304) * 100)}%` }} />
+                <span className="text-right tabular-nums">{g.count}</span>
+              </div>
+            ))}
+          </div>
+        </div>
+        <div className="rounded-lg border bg-background/60 p-3">
+          <div className="text-xs font-medium text-muted-foreground">{t("Spol po desetletjih", "Sex by decade")}</div>
+          <table className="mt-2 w-full text-xs">
+            <thead className="text-left text-muted-foreground">
+              <tr>
+                <th className="py-0.5">{t("Desetletje", "Decade")}</th>
+                <th className="py-0.5 text-right">{t("moški", "male")}</th>
+                <th className="py-0.5 text-right">{t("ženske", "female")}</th>
+                <th className="py-0.5 text-right">{t("neznano", "unknown")}</th>
+              </tr>
+            </thead>
+            <tbody>
+              {FULL_DEATH_DEMO.decades.map((d) => (
+                <tr key={d.decade} className="border-t">
+                  <td className="py-0.5 tabular-nums">{d.decade}.</td>
+                  <td className="py-0.5 text-right tabular-nums">{d.male}</td>
+                  <td className="py-0.5 text-right tabular-nums">{d.female}</td>
+                  <td className="py-0.5 text-right tabular-nums">{d.unknown || "—"}</td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
       </div>
 
       <div className="mt-5 flex flex-wrap items-center gap-2">
