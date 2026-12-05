@@ -1062,32 +1062,32 @@ V tem delu knjige so vzroki smrti deloma vpisani nemško (v kurzivi); prepisani 
 | b092 | 24. 7. 1846 | Maria Pedvirz | 14 | ž | 34 | Ruhr [~]; v viru »Maria Pedvirz« [~] |
 | b092 | 29. 7. 1846 | Maria Krishan | 66 | ž | 1¾ | Keuchhusten [~] |
 | b092 | 15. 8. 1846 | [ime ~] | 9 | [~] | 37 | Auszehrung [~] |
-| b093 | 15. 8. 1846 [~] | [ime ~] | 70 | m | 66 | Febris spasmodica [~] |
-| b093 | 17. 8. 1846 [~] | Markus [priimek ~] | 1 | m | 19 | Schlagfluss [~] |
-| b093 | 6. 10. 1846 [~] | Johann [priimek ~] | 6 | m | 2 | Bauchfell-[~] |
-| b094 | 19. 10. 1846 [~] | Lukas [priimek ~] | 29 | m | nekaj ur | Schwäche [~] |
-| b094 | 25. 10. 1846 [~] | Maria Pedvirz | 20 | ž | 31 | Nervenfieber [~]; v viru »Maria Pedvirz« [~] |
-| b094 | 4. 11. 1846 [~] | sin [oče ~] (brez imena) | 56 | m | — | todtgeboren |
+| b093 | 15. 8. 1846 | [ime ~] | 70 | m | 66 | Febris spasmodica [~] |
+| b093 | 17. 8. 1846 | Markus [priimek ~] | 1 | m | 19 | Schlagfluss [~] |
+| b093 | 6. 10. 1846 | Johann [priimek ~] | 6 | m | 2 | Bauchfell-[~] |
+| b094 | 19. 10. 1846 | Lukas [priimek ~] | 29 | m | nekaj ur | Schwäche [~] |
+| b094 | 25. 10. 1846 | Maria Pedvirz | 20 | ž | 31 | Nervenfieber [~]; v viru »Maria Pedvirz« [~] |
+| b094 | 4. 11. 1846 | sin [oče ~] (brez imena) | 56 | m | — | todtgeboren |
 
-**Opažanja dela 31 (01735):** 13 gribljskih vpisov; branja pretežno `[~]` (kurzivni rokopis). **QA ponovni pregled b092: datumi/hiše/starosti potrjeni, priimki ostanejo `[~]`.** V viru dvakrat »Pedvirz« (Maria, jul. 1846, h. 14; Maria, okt. 1846, h. 20) — dobesedno, brez sklepa.
+**Opažanja dela 31 (01735):** 13 gribljskih vpisov; branja pretežno `[~]` (kurzivni rokopis). **QA ponovni pregled b092–b094: datumi/hiše/starosti potrjeni, priimki ostanejo `[~]`.** V viru dvakrat »Pedvirz« (Maria, jul. 1846, h. 14; Maria, okt. 1846, h. 20) — dobesedno, brez sklepa.
 
 ## Knjiga 01735, del 32: slike b095–b097 (december 1846 – marec 1847)
 
 | Slika | Datum | Pokojni/-a | Hiša | Spol | Starost | Vzrok / opomba |
 |---|---|---|---|---|---|---|
-| b095 | 22. 12. 1846 [~] | Matthias [priimek ~] | 34 | m | 68 | Lungensucht [~] |
-| b095 | 22. 12. 1846 [~] | Maria [priimek ~] | 34 | ž | 53 | [~] |
-| b095 | 1. 1. 1847 [~] | Jakob [priimek ~] | 9 | m | 8 | Zehrfieber [~] |
-| b095 | 6. 1. 1847 [~] | Georg [priimek ~] | 15 | m | 53 | Auszehrung [~] |
-| b096 | 19. 1. 1847 [~] | Anna [priimek ~] | 17 | ž | 4½ | Entzündung [~] |
-| b096 | 1847 [~] | Anna [priimek ~] | 64 | ž | 2½ | Zehrfieber [~] |
-| b096 | 1847 [~] | Joseph [priimek ~] | 51 | m | 4½ | Fraisen [~] |
-| b096 | 12. 2. 1847 [~] | Maria [priimek ~] | 12 | ž | 6 | [~] |
+| b095 | 22. 12. 1846 | Matthias [priimek ~] | 34 | m | 68 | Lungensucht [~] |
+| b095 | 22. 12. 1846 | Maria [priimek ~] | 34 | ž | 53 | [~] |
+| b095 | 1. 1. 1847 | Jakob [priimek ~] | 9 | m | 8 | Zehrfieber [~] |
+| b095 | 6. 1. 1847 | Georg [priimek ~] | 15 | m | 53 | Auszehrung [~] |
+| b096 | 19. 1. 1847 | Anna [priimek ~] | 17 | ž | 4½ | Entzündung [~] |
+| b096 | 1847 | Anna [priimek ~] | 64 | ž | 2½ | Zehrfieber [~] |
+| b096 | 1847 | Joseph [priimek ~] | 51 | m | 4½ | Fraisen [~] |
+| b096 | 12. 2. 1847 | Maria [priimek ~] | 12 | ž | 6 | [~] |
 | b097 | 25. 2. 1847 [~] | Anna [priimek ~] | 21 | ž | 24 | Kindbettfieber [~] |
 | b097 | 5. 3. 1847 [~] | Maria [priimek ~] | 3 | ž | 1 dan | Schwäche [~] |
 | b097 | 7. 3. 1847 [~] | Dorothea [priimek ~] | 63 | ž | 61 | Auszehrung [~] |
 
-**Opažanja dela 32 (01735):** 11 gribljskih vpisov; branja skoraj v celoti `[~]` zaradi kurzivnega rokopisa — prednostna skupina za ponovni pregled z izrezi v zaključnem QA knjige 01735.
+**Opažanja dela 32 (01735):** 11 gribljskih vpisov; branja skoraj v celoti `[~]` zaradi kurzivnega rokopisa — prednostna skupina za ponovni pregled z izrezi v zaključnem QA knjige 01735. **QA ponovni pregled b095–b096: datumi/hiše/starosti potrjeni; priimki ostanejo `[~]`.**
 
 ## Knjiga 01735, del 33: slike b098–b100 (marec 1847 – november 1847)
 
