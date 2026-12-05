@@ -3477,3 +3477,7 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 ### §597 (P1043): QA ponovni pregled, paket 11 (b129–b132)
 
 - Prebrane b129–b132: ujemanje; odstranjene datumske `[~]`; priimki ostanejo `[~]`. Skupaj 1374. Nadaljevanje: b133 naprej.
+
+### §598 (P1044): QA ponovni pregled, paket 12 (b133–b136)
+
+- Prebrane b133–b136: ujemanje; odstranjene datumske `[~]`; priimki ostanejo `[~]`. Skupaj 1374. Nadaljevanje: b137 naprej (zadnji paket do b143).

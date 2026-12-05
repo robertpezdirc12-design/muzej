@@ -1406,32 +1406,32 @@ V tem delu knjige so vzroki smrti deloma vpisani nemško (v kurzivi); prepisani 
 | b132 | 11. 5. 1854 | Georg [priimek ~] | 67 | m | 63 | Gallenfieber [~] |
 | b132 | 12. 5. 1854 | Eva [priimek ~] | 12 | ž | ½ | Nervenfieber [~] |
 | b132 | 22. 5. 1854 | Maria [priimek ~] | 28 | ž | 29 | Auszehrung [~] |
-| b133 | 23. 5. 1854 [~] | Johann [priimek ~] | 23 | m | 31 | Auszehrung [~] |
-| b133 | 28. 5. 1854 [~] | Markus [priimek ~] | 28 | m | 2 mes. | Schwäche [~] |
-| b133 | 16. 6. 1854 [~] | Georg [priimek ~] | 63 | m | 68 | Asthma [~] |
-| b133 | 29. 5. 1854 [~] | Margareta [priimek ~] | 3 | ž | [~] | Nervenfieber [~]; datum po viru med vpisi junija — kronologija v viru ni stroga |
-| b133 | 8. 6. 1854 [~] | Eva [priimek ~] | 1 | ž | 20 | [~] |
-| b133 | 24. 6. 1854 [~] | Eva [priimek ~] | 24 | ž | [~] | Schwäche [~] |
-| b133 | 26. 6. 1854 [~] | Maria [priimek ~] | 9 | ž | [~] | Nervenfieber [~] |
+| b133 | 23. 5. 1854 | Johann [priimek ~] | 23 | m | 31 | Auszehrung [~] |
+| b133 | 28. 5. 1854 | Markus [priimek ~] | 28 | m | 2 mes. | Schwäche [~] |
+| b133 | 16. 6. 1854 | Georg [priimek ~] | 63 | m | 68 | Asthma [~] |
+| b133 | 29. 5. 1854 | Margareta [priimek ~] | 3 | ž | [~] | Nervenfieber [~]; datum po viru med vpisi junija — kronologija v viru ni stroga |
+| b133 | 8. 6. 1854 | Eva [priimek ~] | 1 | ž | 20 | [~] |
+| b133 | 24. 6. 1854 | Eva [priimek ~] | 24 | ž | [~] | Schwäche [~] |
+| b133 | 26. 6. 1854 | Maria [priimek ~] | 9 | ž | [~] | Nervenfieber [~] |
 
-**Opažanja dela 44 (01735):** 18 gribljskih vpisov; branja pretežno `[~]` (QA z izrezi). V viru »Pedvirz« [~] (Eva, maj 1854, h. 50) — dobesedno, brez sklepa. **QA ponovni pregled b129–b132: datumi/hiše/starosti potrjeni (tudi Eva Pedvirz dec. 1853 in maj 1854); priimki ostanejo `[~]`.**
+**Opažanja dela 44 (01735):** 18 gribljskih vpisov; branja pretežno `[~]` (QA z izrezi). V viru »Pedvirz« [~] (Eva, maj 1854, h. 50) — dobesedno, brez sklepa. **QA ponovni pregled b129–b132: datumi/hiše/starosti potrjeni (tudi Eva Pedvirz dec. 1853 in maj 1854); priimki ostanejo `[~]`.** **QA ponovni pregled b133–b136: datumi/hiše/starosti potrjeni (tudi Georg in Johan Pedvirz, mar.–apr. 1855); priimki ostanejo `[~]`.**
 
 ## Knjiga 01735, del 45: slike b134–b136 (avgust 1854 – april 1855)
 
 | Slika | Datum | Pokojni/-a | Hiša | Spol | Starost | Vzrok / opomba |
 |---|---|---|---|---|---|---|
-| b134 | 21. 9. 1854 [~] | Maria [priimek ~] | 17 | ž | 68 | [~] |
-| b134 | 3. 10. 1854 [~] | Maria [priimek ~] | 43 | ž | 40 | Gallenfieber [~] |
-| b135 | 14. 11. 1854 [~] | Markus [priimek ~] | 63 | m | 66 | Auszehrung [~] |
-| b135 | 7. 12. 1854 [~] | Michael [priimek ~] | 60 | m | 72 | Altersschwäche [~] |
-| b135 | 10. 12. 1854 [~] | Maria [priimek ~] | 23 | ž | 44 | [~] |
-| b135 | 13. 1. 1855 [~] | [ime ~] | 6 | m | 68 | Gallenfieber [~] |
-| b135 | 30. 1. 1855 [~] | Maria [priimek ~] | 6 | ž | ½ | Nervenfieber [~] |
-| b136 | 1. 3. 1855 [~] | Maria [priimek ~] | 25 | ž | 2 | Nervenfieber [~] |
-| b136 | 28. 3. 1855 [~] | Georg Pedvirz [~] | 34 | m | 46 | Lungenentzündung [~]; v viru »Pedvirz« [~] |
-| b136 | 3. 4. 1855 [~] | Johan Pedvirz [~] | 41 | m | 3 | Nervenfieber [~]; v viru »Pedvirz« [~] |
+| b134 | 21. 9. 1854 | Maria [priimek ~] | 17 | ž | 68 | [~] |
+| b134 | 3. 10. 1854 | Maria [priimek ~] | 43 | ž | 40 | Gallenfieber [~] |
+| b135 | 14. 11. 1854 | Markus [priimek ~] | 63 | m | 66 | Auszehrung [~] |
+| b135 | 7. 12. 1854 | Michael [priimek ~] | 60 | m | 72 | Altersschwäche [~] |
+| b135 | 10. 12. 1854 | Maria [priimek ~] | 23 | ž | 44 | [~] |
+| b135 | 13. 1. 1855 | [ime ~] | 6 | m | 68 | Gallenfieber [~] |
+| b135 | 30. 1. 1855 | Maria [priimek ~] | 6 | ž | ½ | Nervenfieber [~] |
+| b136 | 1. 3. 1855 | Maria [priimek ~] | 25 | ž | 2 | Nervenfieber [~] |
+| b136 | 28. 3. 1855 | Georg Pedvirz [~] | 34 | m | 46 | Lungenentzündung [~]; v viru »Pedvirz« [~] |
+| b136 | 3. 4. 1855 | Johan Pedvirz [~] | 41 | m | 3 | Nervenfieber [~]; v viru »Pedvirz« [~] |
 
-**Opažanja dela 45 (01735):** 10 gribljskih vpisov; branja pretežno `[~]` (QA z izrezi). V viru »Pedvirz« [~] dvakrat (Georg h. 34; Johan h. 41; 1855).
+**Opažanja dela 45 (01735):** 10 gribljskih vpisov; branja pretežno `[~]` (QA z izrezi). V viru »Pedvirz« [~] dvakrat (Georg h. 34; Johan h. 41; 1855). **QA ponovni pregled b133–b136: datumi/hiše/starosti potrjeni (tudi Georg in Johan Pedvirz, mar.–apr. 1855); priimki ostanejo `[~]`.**
 
 ## Knjiga 01735, del 46: slike b137–b139 (junij 1855 – september 1855)
 
