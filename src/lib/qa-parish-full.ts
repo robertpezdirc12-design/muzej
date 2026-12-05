@@ -140,13 +140,24 @@ export function parishFullChecks(
   if (uCount("b") + uCount("m") + uCount("d") !== 1333)
     errors.push(`u skupaj ≠ 1333 (${uCount("b") + uCount("m") + uCount("d")})`);
 
+  // P1071: zapisi brez hišne številke (hs prazen) = agregati vira
+  const nhCount = (s: string) => FULL_RECORDS.filter((r) => r.s === s && r.hs.length === 0).length;
+  if (nhCount("b") !== FULL_TOTALS.entriesNoHouseBaptism)
+    errors.push(`brez hiše krsti ≠ ${FULL_TOTALS.entriesNoHouseBaptism} (${nhCount("b")})`);
+  if (nhCount("d") !== FULL_TOTALS.entriesNoHouseDeath)
+    errors.push(`brez hiše mrliči ≠ ${FULL_TOTALS.entriesNoHouseDeath} (${nhCount("d")})`);
+  if (nhCount("m") !== FULL_MARRIAGE_STATS.neitherWithHouse)
+    errors.push(`brez hiše poroke ≠ ${FULL_MARRIAGE_STATS.neitherWithHouse} (${nhCount("m")})`);
+  if (nhCount("b") + nhCount("m") + nhCount("d") !== 45)
+    errors.push(`brez hiše skupaj ≠ 45 (${nhCount("b") + nhCount("m") + nhCount("d")})`);
+
   push(
     "qa-p1051-parish-full-1797-1885",
     "P1051: POLNI PREPISI MATRIK GRIBLJE 1797–1885 v muzeju — krsti 1586 (01729/01730/01731/04104) · poroke 242 (1828–1873) · mrliči 1374 (01734/01735/04106) · 82 hišnih številk, 71 v vseh treh serijah · samo omembe hiš, brez rodoslovnih sklepov",
     "P1051: FULL PARISH TRANSCRIPTS OF GRIBLJE 1797–1885 in the museum — baptisms 1586 · marriages 242 (1828–1873) · deaths 1374 · 82 house numbers, 71 in all three series · house mentions only, no genealogical conclusions",
     errors.length === 0,
     errors.length === 0
-      ? "P1051–P1070: 1586/242/1374 ✓ · 82 hiš / 71 v vseh treh ✓ · kazali 812/254 + 1500/271 ✓ · brskalnik: 3202 vpisov, filtri serija/leto/hiša/knjiga/[~], klik [~]→brskalnik ✓ · demografija 1374 ✓ · sezonskost feb 138 / nov 176 / avg 155 ✓ · [~] mrliči 948 ✓ · letni potek 89 let ✓ · zanimivosti: Krisan 100 ✓ · imena: Maria 247 ✓ · poroke: oboje 96/242 ✓ · verifikator p1065: 16/16 ✓ · hiše 1825×matrike: 62 ✓"
+      ? "P1051–P1071: 1586/242/1374 ✓ · 82 hiš / 71 v vseh treh ✓ · kazali 812/254 + 1500/271 ✓ · brskalnik: 3202 vpisov, filtri serija/leto/hiša/knjiga/[~]/brez hiše (45) ✓ · demografija 1374 ✓ · sezonskost feb 138 / nov 176 / avg 155 ✓ · [~] mrliči 948 ✓ · letni potek 89 let ✓ · zanimivosti: Krisan 100 ✓ · imena: Maria 247 ✓ · poroke: oboje 96/242 ✓ · verifikator p1065: 16/16 ✓ · hiše 1825×matrike: 62 ✓"
       : errors.join("; "),
   );
 }

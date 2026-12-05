@@ -3631,3 +3631,9 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 
 - Vsaka od treh kartic v pododseku »Negotova branja [~]« (krsti 245, poroke 140, mrliči 948) ima gumb »prikaži v brskalniku«: nastavi filter serije in stikalo »samo negotova branja [~]« (P1069), počisti filtre hiše, leta, knjige in iskanja ter se pomakne na brskalnik vpisov.
 - Podatkovno brez sprememb; QA qa-p1051 povzetek posodobljen na P1051–P1070 — 263/263 zeleno; tsc 0 napak, eslint 0 napak (1 staro opozorilo).
+
+### §625 (P1071): Filter »samo brez hišne številke« v brskalniku vpisov
+
+- Brskalnik ima potrditveno polje »samo brez hišne številke (45)«: zapisi, pri katerih vir hišne številke ne navaja — krsti 11, mrliči 26, poroke brez gribljevske hiše obeh zakoncev 8. Dopolnjuje hišni filter in kaže meje popolnosti vira, brez sklepanja o razlogih.
+- QA qa-p1051 razširjen: števila zapisov s praznim `hs` po serijah se morajo ujemati z agregati (`entriesNoHouseBaptism/Death`, `neitherWithHouse`); skupaj 45 od 3202 (3157 z vsaj eno hišo, enako kot P1056).
+- QA 263/263 zeleno; tsc 0 napak, eslint 0 napak (1 staro opozorilo).

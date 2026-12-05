@@ -4405,6 +4405,7 @@ function FullTranscripts1797() {
   const [yearFilter, setYearFilter] = useState<number | null>(null);
   const [bookFilter, setBookFilter] = useState<string>("all");
   const [uncertainOnly, setUncertainOnly] = useState(false);
+  const [noHouseOnly, setNoHouseOnly] = useState(false);
   useEffect(() => {
     // P1067: ob prihodu iz tabele hiš se pomakni na brskalnik vpisov
     if (houseFilter !== null) {
@@ -4421,11 +4422,12 @@ function FullTranscripts1797() {
         (series === "all" || r.s === series) &&
         (bookFilter === "all" || r.book === bookFilter || (bookFilter === "m-reg" && r.s === "m")) &&
         (!uncertainOnly || r.u) &&
+        (!noHouseOnly || r.hs.length === 0) &&
         (yearFilter === null || r.y === yearFilter) &&
         (houseFilter === null || r.hs.includes(houseFilter)) &&
         (needle === "" || `${r.title} ${r.detail} ${r.date} ${r.book} h. ${r.house}`.toLowerCase().includes(needle)),
     );
-  }, [series, rq, houseFilter, yearFilter, bookFilter, uncertainOnly]);
+  }, [series, rq, houseFilter, yearFilter, bookFilter, uncertainOnly, noHouseOnly]);
   const [recLimit, setRecLimit] = useState(100);
   const shownRecords = records.slice(0, recLimit);
   const maxDec = Math.max(...FULL_DECADES.map((d) => Math.max(d.baptism, d.marriage, d.death)));
@@ -4920,6 +4922,14 @@ function FullTranscripts1797() {
               onChange={(e) => { setUncertainOnly(e.target.checked); setRecLimit(100); }}
             />
             {t("samo negotova branja [~] (1333)", "uncertain readings only [~] (1333)")}
+          </label>
+          <label className="flex cursor-pointer items-center gap-1.5 rounded-md border bg-background px-3 py-1.5 text-sm">
+            <input
+              type="checkbox"
+              checked={noHouseOnly}
+              onChange={(e) => { setNoHouseOnly(e.target.checked); setRecLimit(100); }}
+            />
+            {t("samo brez hišne številke (45)", "no house number only (45)")}
           </label>
           <input
             value={rq}
