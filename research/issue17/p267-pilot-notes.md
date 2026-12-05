@@ -3555,3 +3555,9 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 - Kazalo priimkov je zdaj klikljivo: klik na priimek nastavi iskanje brskalnika in se pomakne nanj. Kontrolne številke iskanja (UI-logika): Pedvirz 24, Pezdirc 170, Brinc 218 zadetkov.
 - Brskalnik ima gumb »Izvozi vse zadetke (CSV)« — izvoz vseh filtriranih zapisov (ne le prikazanih 100) s stolpci serija/leto/datum/knjiga/slika/hiše/zapis/podrobnosti (UTF-8 z BOM).
 - QA qa-p1051 razširjen s kontrolami iskanja po priimkih — 263/263 zeleno; tsc + eslint 0 napak.
+
+### §612 (P1058): Pregled negotovih branj v spletnem muzeju
+
+- Generator p1051 izvaža `FULL_UNCERTAINTY`: vpisi z vsaj enim `[~]` po serijah in poljih. Mrliči 948/1374 (vzrok 798, ime 229, starost 73, spol 26, hiša 13, datum 5 — točno kot p274), krsti 245/1586 (botri 193, mati 84, oče 46, datum 8, otrok 2, hiša 0), poroke 140/242 (ženin 117, nevesta 107, datum 9).
+- UI: pododsek »Negotova branja [~] — preglednost prepisa« s tabelami po serijah/poljih in pojasnilom, da datumi in hiše ostajajo skoraj povsem zanesljivi.
+- QA qa-p1051 razširjen s kontrolami [~] — 263/263 zeleno; tsc + eslint 0 napak.

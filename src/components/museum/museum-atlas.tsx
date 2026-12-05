@@ -41,7 +41,7 @@ import { ATLAS_HOUSES } from "@/data/atlas/houses";
 import { ATLAS_OWNERS, SHEET_GEOREFS } from "@/data/atlas/model";
 import { ATLAS_SOURCES, NEGATIVE_RESULTS, HERITAGE_UNITS } from "@/data/atlas/sources";
 import { PARISH, PARISH_BOOKS, HOUSE_VITALS, type HouseVital } from "@/data/atlas/parish";
-import { FULL_BOOKS, FULL_DEATH_DEMO, FULL_DECADES, FULL_HOUSES, FULL_MONTHLY, FULL_SURNAMES_DEATH, FULL_SURNAMES_FATHER, FULL_TOTALS } from "@/data/atlas/parish-full-1797";
+import { FULL_BOOKS, FULL_DEATH_DEMO, FULL_DECADES, FULL_HOUSES, FULL_MONTHLY, FULL_SURNAMES_DEATH, FULL_SURNAMES_FATHER, FULL_TOTALS, FULL_UNCERTAINTY } from "@/data/atlas/parish-full-1797";
 import { FULL_RECORDS } from "@/data/atlas/parish-full-records";
 import {
   BAPTISM_LINE_YEARS,
@@ -4617,6 +4617,37 @@ function FullTranscripts1797() {
                 </li>
               ))}
               {list.length === 0 && <li className="text-muted-foreground">{t("Ni zadetkov.", "No matches.")}</li>}
+            </ul>
+          </div>
+        ))}
+      </div>
+
+      <h4 className="mt-5 font-medium">{t("Negotova branja [~] — preglednost prepisa", "Uncertain readings [~] — transcription transparency")}</h4>
+      <p className="mt-1 text-xs text-muted-foreground">
+        {t(
+          "Oznaka [~] pomeni, da je rokopis na tem mestu neenoznačno berljiv; prepis takih mest ne ugiba, ampak negotovost obdrži. Datumi in hišne številke so skoraj povsem zanesljivi — negotovost je večinoma pri kurzivno pisanih imenih in vzrokih smrti.",
+          "The mark [~] means the handwriting is ambiguous at that point; the transcription does not guess but keeps the uncertainty. Dates and house numbers are almost fully reliable — uncertainty lies mostly in cursive names and causes of death.",
+        )}
+      </p>
+      <div className="mt-2 grid gap-3 sm:grid-cols-3">
+        {(
+          [
+            ["baptism", t("Krsti", "Baptisms")],
+            ["marriage", t("Poroke", "Marriages")],
+            ["death", t("Mrliči", "Deaths")],
+          ] as const
+        ).map(([k, label]) => (
+          <div key={k} className="min-w-0 rounded-lg border bg-background/60 p-3">
+            <div className="text-xs font-medium text-muted-foreground">
+              {label}: {FULL_UNCERTAINTY[k].withUncertain}/{FULL_UNCERTAINTY[k].total} {t("z vsaj enim [~]", "with at least one [~]")}
+            </div>
+            <ul className="mt-2 space-y-1 text-xs">
+              {FULL_UNCERTAINTY[k].fields.map((f) => (
+                <li key={f.field} className="flex items-baseline justify-between gap-2">
+                  <span className="font-mono [overflow-wrap:anywhere]">{f.field}</span>
+                  <span className="shrink-0 tabular-nums">{f.count}</span>
+                </li>
+              ))}
             </ul>
           </div>
         ))}
