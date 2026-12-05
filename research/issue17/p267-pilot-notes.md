@@ -3637,3 +3637,8 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 - Brskalnik ima potrditveno polje »samo brez hišne številke (45)«: zapisi, pri katerih vir hišne številke ne navaja — krsti 11, mrliči 26, poroke brez gribljevske hiše obeh zakoncev 8. Dopolnjuje hišni filter in kaže meje popolnosti vira, brez sklepanja o razlogih.
 - QA qa-p1051 razširjen: števila zapisov s praznim `hs` po serijah se morajo ujemati z agregati (`entriesNoHouseBaptism/Death`, `neitherWithHouse`); skupaj 45 od 3202 (3157 z vsaj eno hišo, enako kot P1056).
 - QA 263/263 zeleno; tsc 0 napak, eslint 0 napak (1 staro opozorilo).
+
+### §626 (P1072): Gumb »Počisti vse filtre« v brskalniku vpisov
+
+- Ob števcu zadetkov in CSV-izvozu se pokaže povezava »Počisti vse filtre«, kadar je aktiven vsaj en filter (serija, iskanje, hiša, leto, knjiga, `[~]`, brez hiše); z enim klikom ponastavi vse in paginacijo. S tem je nabor filtrov brskalnika (P1053–P1071) zaključen tudi z vidika uporabe.
+- Podatkovno brez sprememb; QA 263/263 zeleno; tsc 0 napak, eslint 0 napak (1 staro opozorilo).

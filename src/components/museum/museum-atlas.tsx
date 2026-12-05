@@ -4976,6 +4976,26 @@ function FullTranscripts1797() {
         >
           {t("Izvozi vse zadetke (CSV)", "Export all matches (CSV)")}
         </button>
+        {(series !== "all" || rq.trim() !== "" || houseFilter !== null || yearFilter !== null || bookFilter !== "all" || uncertainOnly || noHouseOnly) && (
+          <>
+            {" · "}
+            <button
+              onClick={() => {
+                setSeries("all");
+                setRq("");
+                setHouseFilter(null);
+                setYearFilter(null);
+                setBookFilter("all");
+                setUncertainOnly(false);
+                setNoHouseOnly(false);
+                setRecLimit(100);
+              }}
+              className="font-medium text-primary hover:underline"
+            >
+              {t("Počisti vse filtre", "Clear all filters")}
+            </button>
+          </>
+        )}
       </p>
       <div className="mt-2 max-h-96 overflow-auto rounded-lg border">
         <ul className="divide-y text-sm">
