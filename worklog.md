@@ -8874,3 +8874,8 @@ Branje s22 (534595 B, 2123×1500, md5 **e66f3d8aa2ede04a793bc99f745641a1**) — 
 - **Generator:** krstni zapisi dobijo zastavico `tw` (10 skupin = 20 zapisov); neodvisni verifikator p1065 razširjen na **20 kontrol**.
 - **UI:** potrditveno polje v brskalniku + klikljiva opomba v zanimivostih; vključeno v »počisti vse filtre«.
 - **QA:** kontrola `qa-p1051` razširjena — **263/263 zeleno**; tsc 0, eslint 0 problemov.
+
+## P1083 — OZNAKI [~] IN »DVOJNI KRST« OB ZAPISIH — 2026-12-05
+
+- **UI:** zapisi v brskalniku nosijo vidni oznaki `[~]` (negotovo branje) in »dvojni krst« (isti dan, ista starša) iz zastavic `u`/`tw`.
+- **QA:** **263/263 zeleno**; tsc 0, eslint 0 problemov.
