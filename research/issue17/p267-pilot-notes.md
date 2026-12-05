@@ -3685,3 +3685,8 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 
 - Vrstice »Najvišje zapisane starosti ob smrti« (Maria Krisan 100 let idr.) so gumbi: nastavijo serijo mrličev, iskanje po imenu, filter leta in hiše ter se pomaknejo na brskalnik. Kombinacija ime+leto+hiša je potrebna, ker samo ime pri dveh zapisih ni enolično (menovca istega imena).
 - QA qa-p1051 razširjen: za vsakega od 5 najstarejših mora kombinacija (serija, leto, hiša, ime) dati natanko 1 zapis — 263/263 zeleno; tsc 0, eslint 0 problemov.
+
+### §635 (P1081): Omembe bolezni in trojni zapis klikljivi v zanimivostih
+
+- Letne omembe »Cholera« (1850/1855/1873) in »Blattern« (1874/1875/1881) v zanimivostih so gumbi: nastavijo serijo mrličev, iskani izraz, filter leta in pomik na brskalnik. Tudi trojni zapis Stukler (5. 12. 1836, h. 30) je gumb — iskanje po datumu + leto + hiša (samo priimek bi dal 5 zadetkov istega leta in hiše).
+- QA qa-p1051 razširjen: klik vsake omembe mora dati natanko objavljeno število zadetkov (16 Cholera, 5 Blattern, 3 Stukler) — 263/263 zeleno; tsc 0, eslint 0 problemov.

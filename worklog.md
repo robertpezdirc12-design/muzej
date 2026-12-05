@@ -8863,3 +8863,8 @@ Branje s22 (534595 B, 2123×1500, md5 **e66f3d8aa2ede04a793bc99f745641a1**) — 
 
 - **UI:** vrstice najstarejših pokojnih v zanimivostih odprejo točen zapis v brskalniku (ime+leto+hiša).
 - **QA:** kontrola `qa-p1051` razširjena (vsak od 5 = natanko 1 zadetek) — **263/263 zeleno**; tsc 0, eslint 0 problemov.
+
+## P1081 — ZANIMIVOSTI KLIKLJIVE (BOLEZNI, Stukler) — 2026-12-05
+
+- **UI:** letne omembe Cholera/Blattern in trojni zapis Stukler v zanimivostih odprejo ustrezne zapise v brskalniku.
+- **QA:** kontrola `qa-p1051` razširjena (kliki dajo objavljena števila: 16/5/3) — **263/263 zeleno**; tsc 0, eslint 0 problemov.
