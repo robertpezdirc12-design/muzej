@@ -8895,3 +8895,9 @@ Branje s22 (534595 B, 2123×1500, md5 **e66f3d8aa2ede04a793bc99f745641a1**) — 
 
 - **UI:** stolpci sezonskosti (mesec × serija) odprejo ustrezne vpise v brskalniku (serija + filter meseca).
 - **QA:** **263/263 zeleno**; tsc 0, eslint 0 problemov.
+
+## P1087 — FILTER PO STAROSTNI SKUPINI OB SMRTI — 2026-12-05
+
+- **Generator:** mrliči dobijo polje `ag` (starostna skupina kot P1054); verifikator p1065 razširjen na **23 kontrol**.
+- **UI:** spustni seznam starostnih skupin v brskalniku + klikljivi stolpci v demografskem pregledu.
+- **QA:** kontrola `qa-p1051` razširjena (`ag` = `FULL_DEATH_DEMO`) — **263/263 zeleno**; tsc 0, eslint 0 problemov.

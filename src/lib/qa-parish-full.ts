@@ -217,13 +217,20 @@ export function parishFullChecks(
   moCheck("m", FULL_MONTHLY.marriage, "poroke");
   moCheck("d", FULL_MONTHLY.death, "mrliči");
 
+  // P1087: starostna skupina mrličev (ag) = FULL_DEATH_DEMO.ageGroups; drugje null
+  for (const g of FULL_DEATH_DEMO.ageGroups) {
+    const n = FULL_RECORDS.filter((r) => r.s === "d" && r.ag === g.group).length;
+    if (n !== g.count) errors.push(`starostna skupina ${g.group}: ${n} ≠ ${g.count}`);
+  }
+  if (FULL_RECORDS.some((r) => r.s !== "d" && r.ag !== null)) errors.push("ag izpolnjen tudi izven mrličev");
+
   push(
     "qa-p1051-parish-full-1797-1885",
     "P1051: POLNI PREPISI MATRIK GRIBLJE 1797–1885 v muzeju — krsti 1586 (01729/01730/01731/04104) · poroke 242 (1828–1873) · mrliči 1374 (01734/01735/04106) · 82 hišnih številk, 71 v vseh treh serijah · samo omembe hiš, brez rodoslovnih sklepov",
     "P1051: FULL PARISH TRANSCRIPTS OF GRIBLJE 1797–1885 in the museum — baptisms 1586 · marriages 242 (1828–1873) · deaths 1374 · 82 house numbers, 71 in all three series · house mentions only, no genealogical conclusions",
     errors.length === 0,
     errors.length === 0
-      ? "P1051–P1086: 1586/242/1374 ✓ · 82 hiš / 71 v vseh treh ✓ · kazali 812/254 + 1500/271 ✓ · brskalnik: 3202 vpisov, filtri serija/leto/desetletje/mesec/hiša/knjiga/[~]/brez hiše (45)/dvojni krsti (20) + oznaki [~]/dvojni krst + počisti vse + razčlenitev + sortiranje + CSV negotovo + kliki knjiga/najstarejši/zanimivosti/desetletje/sezonskost→brskalnik ✓ · demografija 1374 ✓ · sezonskost feb 138 / nov 176 / avg 155 ✓ · [~] mrliči 948 ✓ · letni potek 89 let ✓ · zanimivosti: Krisan 100 ✓ · imena: Maria 247 ✓ · poroke: oboje 96/242 ✓ · verifikator p1065: 21/21 ✓ · hiše 1825×matrike: 62 ✓ · README p267 posodobljen ✓ · eslint brez opozoril ✓"
+      ? "P1051–P1087: 1586/242/1374 ✓ · 82 hiš / 71 v vseh treh ✓ · kazali 812/254 + 1500/271 ✓ · brskalnik: 3202 vpisov, filtri serija/leto/desetletje/mesec/starost/hiša/knjiga/[~]/brez hiše (45)/dvojni krsti (20) + oznaki [~]/dvojni krst + počisti vse + razčlenitev + sortiranje + CSV negotovo + kliki knjiga/najstarejši/zanimivosti/desetletje/sezonskost/demografija→brskalnik ✓ · demografija 1374 ✓ · sezonskost feb 138 / nov 176 / avg 155 ✓ · [~] mrliči 948 ✓ · letni potek 89 let ✓ · zanimivosti: Krisan 100 ✓ · imena: Maria 247 ✓ · poroke: oboje 96/242 ✓ · verifikator p1065: 23/23 ✓ · hiše 1825×matrike: 62 ✓ · README p267 posodobljen ✓ · eslint brez opozoril ✓"
       : errors.join("; "),
   );
 }

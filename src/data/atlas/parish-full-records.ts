@@ -4,7 +4,7 @@
 
 export interface FullRecord {
   s: "b" | "m" | "d"; y: number; date: string; book: string; img: string;
-  house: string; hs: string[]; title: string; detail: string; u: boolean; tw: boolean; mo: number | null;
+  house: string; hs: string[]; title: string; detail: string; u: boolean; tw: boolean; mo: number | null; ag: string | null;
 }
 
 export const FULL_RECORDS: FullRecord[] = [
@@ -22,7 +22,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Nicolaus Križan · mati: (samo priimek) Felich · botri: Georgius Poderz, Dorothea Princz",
     "u": false,
     "tw": false,
-    "mo": 11
+    "mo": 11,
+    "ag": null
   },
   {
     "s": "b",
@@ -38,7 +39,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Joannes Straus · mati: Barbara Pederz · botri: Stanislaus Krishan, Maria Pederez",
     "u": false,
     "tw": false,
-    "mo": 5
+    "mo": 5,
+    "ag": null
   },
   {
     "s": "b",
@@ -54,7 +56,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Andreas Princz [~] · mati: Dorothea, roj. Paulichich [~] · botri: Marcus Pederer, Dorothea Simec",
     "u": true,
     "tw": false,
-    "mo": 10
+    "mo": 10,
+    "ag": null
   },
   {
     "s": "b",
@@ -70,7 +73,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Joannes Brinc · mati: Anna Križan · botri: Georgius Šimec, Marina ... [~]",
     "u": true,
     "tw": false,
-    "mo": 12
+    "mo": 12,
+    "ag": null
   },
   {
     "s": "b",
@@ -86,7 +90,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Georgius Leparez · mati: Catharina Vupar · botri: Joanes Pederz, Anna Pederz",
     "u": false,
     "tw": false,
-    "mo": 2
+    "mo": 2,
+    "ag": null
   },
   {
     "s": "b",
@@ -102,7 +107,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Georgius Jutkovich [~] · mati: Catharina Papchich · botri: Georgius Pederz, Catharina Simez",
     "u": true,
     "tw": false,
-    "mo": 7
+    "mo": 7,
+    "ag": null
   },
   {
     "s": "b",
@@ -116,7 +122,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Nicolaus ... [~] · mati: Maria Kreimannin [~] · botri: ... [~]",
     "u": true,
     "tw": false,
-    "mo": 11
+    "mo": 11,
+    "ag": null
   },
   {
     "s": "b",
@@ -130,7 +137,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Michael Brankal · mati: Margaretha Stichite [~] · botri: [~], Rosalia Pille... [~]",
     "u": true,
     "tw": false,
-    "mo": 5
+    "mo": 5,
+    "ag": null
   },
   {
     "s": "b",
@@ -146,7 +154,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Georgius Jastlevich · mati: Ana Vranesich · botri: Mathias Klepetz, Barbara Klepetz",
     "u": false,
     "tw": false,
-    "mo": 3
+    "mo": 3,
+    "ag": null
   },
   {
     "s": "b",
@@ -162,7 +171,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Matthias Jurich · mati: Margaretha Simich · botri: Georgius Paderz, Dorothea Paderz",
     "u": false,
     "tw": false,
-    "mo": 2
+    "mo": 2,
+    "ag": null
   },
   {
     "s": "b",
@@ -178,7 +188,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Nicolaus Punitich · mati: Dorothea Horvath · botri: Michael Jakovchich, Anna Jakovchich",
     "u": false,
     "tw": false,
-    "mo": 1
+    "mo": 1,
+    "ag": null
   },
   {
     "s": "b",
@@ -194,7 +205,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Georgius Šimec · mati: Catharina Felich · botri: Joannes Gelich, Anna Jakovchich",
     "u": false,
     "tw": false,
-    "mo": 3
+    "mo": 3,
+    "ag": null
   },
   {
     "s": "b",
@@ -210,7 +222,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Nicolaus Filak · mati: Anna Staresinich · botri: Nicolaus Jakovchich, Maria Jurich",
     "u": false,
     "tw": false,
-    "mo": 12
+    "mo": 12,
+    "ag": null
   },
   {
     "s": "b",
@@ -226,7 +239,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Georgius Šimec · mati: Anna Šimec · botri: Joanes Pederz, Dorothea Pederez",
     "u": false,
     "tw": false,
-    "mo": 8
+    "mo": 8,
+    "ag": null
   },
   {
     "s": "b",
@@ -242,7 +256,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Georgius Šimec · mati: Catharina · botri: Georgius Šimec, Maria Poseg",
     "u": false,
     "tw": false,
-    "mo": 8
+    "mo": 8,
+    "ag": null
   },
   {
     "s": "b",
@@ -258,7 +273,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Stanislaus Millek · mati: Maria Jastovshich · botri: Michael Poseg, Anna Jastovshich",
     "u": false,
     "tw": false,
-    "mo": 5
+    "mo": 5,
+    "ag": null
   },
   {
     "s": "b",
@@ -274,7 +290,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Michael Segina · mati: Anna Hombitsch [~] · botri: Petrus Horvath, Barbara Hobanich",
     "u": true,
     "tw": false,
-    "mo": 7
+    "mo": 7,
+    "ag": null
   },
   {
     "s": "b",
@@ -290,7 +307,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Mathias Brinc · mati: Catharina Posseg · botri: Mathias Križan, Maria Rus",
     "u": false,
     "tw": false,
-    "mo": 8
+    "mo": 8,
+    "ag": null
   },
   {
     "s": "b",
@@ -306,7 +324,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Joannes Shimez · mati: Anna, roj. Vefastitich · botri: Nicolaus Jakovchich, Catharina Shimez",
     "u": true,
     "tw": false,
-    "mo": 10
+    "mo": 10,
+    "ag": null
   },
   {
     "s": "b",
@@ -322,7 +341,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Mathias Jastovshich · mati: Dora, roj. Luzovich · botri: Michael Jakovchich, Catharina Filich",
     "u": true,
     "tw": false,
-    "mo": 10
+    "mo": 10,
+    "ag": null
   },
   {
     "s": "b",
@@ -338,7 +358,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Stanislaus Pederz · mati: Barbara Posegg · botri: Michael Posegg, Maria Pederz",
     "u": true,
     "tw": false,
-    "mo": 1
+    "mo": 1,
+    "ag": null
   },
   {
     "s": "d",
@@ -352,7 +373,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 42 [~] let · pokop pri sv. Martinu [~]",
     "u": true,
     "tw": false,
-    "mo": 11
+    "mo": 11,
+    "ag": "30-49"
   },
   {
     "s": "d",
@@ -368,7 +390,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 12 let",
     "u": true,
     "tw": false,
-    "mo": 12
+    "mo": 12,
+    "ag": "5-14"
   },
   {
     "s": "b",
@@ -384,7 +407,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Michael Jasovchich · mati: Anna, roj. Horvatchich · botri: Joannes ... [~], Anna Krishan",
     "u": true,
     "tw": false,
-    "mo": 6
+    "mo": 6,
+    "ag": null
   },
   {
     "s": "b",
@@ -400,7 +424,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Joannes Shimez · mati: Maria Poteg · botri: Joanes Pederez, Ana Pederez",
     "u": false,
     "tw": false,
-    "mo": 2
+    "mo": 2,
+    "ag": null
   },
   {
     "s": "b",
@@ -416,7 +441,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Mathias Filak · mati: Anna Post... [~] · botri: Georgius Post, Anna Simez",
     "u": true,
     "tw": false,
-    "mo": 1
+    "mo": 1,
+    "ag": null
   },
   {
     "s": "b",
@@ -432,7 +458,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Nicolaus Brincz · mati: Dora Klepez · botri: Michael Boscheg, Catharina Krishan",
     "u": false,
     "tw": false,
-    "mo": 7
+    "mo": 7,
+    "ag": null
   },
   {
     "s": "b",
@@ -448,7 +475,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Jure Pederz · mati: Ana Šimec · botri: Mathias Filak, Catharina Klobuchar",
     "u": false,
     "tw": false,
-    "mo": 7
+    "mo": 7,
+    "ag": null
   },
   {
     "s": "b",
@@ -462,7 +490,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Stanez Pederz · mati: Barbara Posheg · botri: Ivan Pewenz [~], Maria Posheg",
     "u": true,
     "tw": false,
-    "mo": 11
+    "mo": 11,
+    "ag": null
   },
   {
     "s": "b",
@@ -478,7 +507,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Joanes Pederz · mati: Maria Simonich · botri: Marcus Rust, Margaretha Olich",
     "u": false,
     "tw": false,
-    "mo": 3
+    "mo": 3,
+    "ag": null
   },
   {
     "s": "b",
@@ -494,7 +524,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Mathe Dehlich · mati: Catharina Maleshich · botri: Mathe Krishan, Maria Russ",
     "u": false,
     "tw": false,
-    "mo": 9
+    "mo": 9,
+    "ag": null
   },
   {
     "s": "b",
@@ -510,7 +541,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Joannes Krishan · mati: Catharina, roj. Musz · botri: Nicolaus Brincz, Margaretha ... [~]",
     "u": true,
     "tw": false,
-    "mo": 4
+    "mo": 4,
+    "ag": null
   },
   {
     "s": "b",
@@ -526,7 +558,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Nicolaus Jurojevchich · mati: Catharina Krijchan · botri: Mathias Jaslichich [~], Dora Kral",
     "u": true,
     "tw": false,
-    "mo": 12
+    "mo": 12,
+    "ag": null
   },
   {
     "s": "b",
@@ -542,7 +575,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Mathe Jaslevich · mati: Ana Pederz · botri: Stane Klepez, Maria Klepez",
     "u": false,
     "tw": false,
-    "mo": 9
+    "mo": 9,
+    "ag": null
   },
   {
     "s": "b",
@@ -558,7 +592,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Ivan Hlebez · mati: Catharina Krijchan · botri: Jure Shimez, Mare Kral",
     "u": false,
     "tw": false,
-    "mo": 8
+    "mo": 8,
+    "ag": null
   },
   {
     "s": "b",
@@ -574,7 +609,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Michael Jorgevchich · mati: Barbara, roj. Brincz · botri: Mathias Jastovshich, Barbara Stareshinich",
     "u": false,
     "tw": false,
-    "mo": 7
+    "mo": 7,
+    "ag": null
   },
   {
     "s": "b",
@@ -590,7 +626,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Michael Krijchan · mati: Catharina Strube · botri: Nicolaus Fillak, Catharina Pederz",
     "u": false,
     "tw": false,
-    "mo": 11
+    "mo": 11,
+    "ag": null
   },
   {
     "s": "b",
@@ -606,7 +643,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Paulus Maletich [~] · mati: Catharina Križan · botri: Marcus Pederz, Catharina Križan",
     "u": true,
     "tw": false,
-    "mo": 3
+    "mo": 3,
+    "ag": null
   },
   {
     "s": "b",
@@ -622,7 +660,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Nicolaus Shimaz · mati: Maria Klepez · botri: Gregorius Pederz, Ana Krijchan",
     "u": false,
     "tw": false,
-    "mo": 12
+    "mo": 12,
+    "ag": null
   },
   {
     "s": "b",
@@ -638,7 +677,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Joannes Filič · mati: Maria, roj. Križan · botri: Joannes Vith, Anna Jakovchich",
     "u": false,
     "tw": false,
-    "mo": 11
+    "mo": 11,
+    "ag": null
   },
   {
     "s": "d",
@@ -654,7 +694,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 2 let",
     "u": true,
     "tw": false,
-    "mo": 7
+    "mo": 7,
+    "ag": "1-4"
   },
   {
     "s": "d",
@@ -670,7 +711,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 12 [~] let",
     "u": true,
     "tw": false,
-    "mo": 5
+    "mo": 5,
+    "ag": "5-14"
   },
   {
     "s": "d",
@@ -686,7 +728,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 7 [~] let · v viru tudi rdeča številka 39 [~]",
     "u": true,
     "tw": false,
-    "mo": 5
+    "mo": 5,
+    "ag": "5-14"
   },
   {
     "s": "d",
@@ -702,7 +745,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 1 let",
     "u": true,
     "tw": false,
-    "mo": 7
+    "mo": 7,
+    "ag": "1-4"
   },
   {
     "s": "d",
@@ -718,7 +762,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 2 let",
     "u": true,
     "tw": false,
-    "mo": 6
+    "mo": 6,
+    "ag": "1-4"
   },
   {
     "s": "d",
@@ -732,7 +777,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 2½ let",
     "u": true,
     "tw": false,
-    "mo": 7
+    "mo": 7,
+    "ag": "1-4"
   },
   {
     "s": "d",
@@ -748,7 +794,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 14 [~] let · vpis zelo zbledel",
     "u": true,
     "tw": false,
-    "mo": 11
+    "mo": 11,
+    "ag": "5-14"
   },
   {
     "s": "d",
@@ -762,7 +809,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 72 let · hectica",
     "u": true,
     "tw": false,
-    "mo": 4
+    "mo": 4,
+    "ag": "70-89"
   },
   {
     "s": "d",
@@ -778,7 +826,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 3 let",
     "u": true,
     "tw": false,
-    "mo": 9
+    "mo": 9,
+    "ag": "1-4"
   },
   {
     "s": "d",
@@ -794,7 +843,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 60 let · phthisis [~]",
     "u": true,
     "tw": false,
-    "mo": 3
+    "mo": 3,
+    "ag": "50-69"
   },
   {
     "s": "d",
@@ -808,7 +858,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 38 [~] let",
     "u": true,
     "tw": false,
-    "mo": 4
+    "mo": 4,
+    "ag": "30-49"
   },
   {
     "s": "d",
@@ -824,7 +875,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 6 let",
     "u": true,
     "tw": false,
-    "mo": 8
+    "mo": 8,
+    "ag": "5-14"
   },
   {
     "s": "d",
@@ -840,7 +892,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 15 let",
     "u": true,
     "tw": false,
-    "mo": 11
+    "mo": 11,
+    "ag": "15-29"
   },
   {
     "s": "d",
@@ -856,7 +909,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 4 let",
     "u": false,
     "tw": false,
-    "mo": 4
+    "mo": 4,
+    "ag": "1-4"
   },
   {
     "s": "d",
@@ -872,7 +926,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 5 let",
     "u": true,
     "tw": false,
-    "mo": 5
+    "mo": 5,
+    "ag": "5-14"
   },
   {
     "s": "d",
@@ -886,7 +941,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 1 let",
     "u": false,
     "tw": false,
-    "mo": 4
+    "mo": 4,
+    "ag": "1-4"
   },
   {
     "s": "d",
@@ -902,7 +958,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 9 let",
     "u": true,
     "tw": false,
-    "mo": 6
+    "mo": 6,
+    "ag": "5-14"
   },
   {
     "s": "d",
@@ -918,7 +975,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 5 [~] let · kraj zapisan »Drible«",
     "u": true,
     "tw": false,
-    "mo": 5
+    "mo": 5,
+    "ag": "5-14"
   },
   {
     "s": "d",
@@ -934,7 +992,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 54 let",
     "u": false,
     "tw": false,
-    "mo": 10
+    "mo": 10,
+    "ag": "50-69"
   },
   {
     "s": "d",
@@ -948,7 +1007,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 31 let · phrenosis [~]",
     "u": true,
     "tw": false,
-    "mo": 4
+    "mo": 4,
+    "ag": "30-49"
   },
   {
     "s": "d",
@@ -964,7 +1024,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 14 [~] let",
     "u": true,
     "tw": false,
-    "mo": 3
+    "mo": 3,
+    "ag": "5-14"
   },
   {
     "s": "d",
@@ -980,7 +1041,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 1 let",
     "u": false,
     "tw": false,
-    "mo": 7
+    "mo": 7,
+    "ag": "1-4"
   },
   {
     "s": "d",
@@ -994,7 +1056,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 8 [~] let · pokop pri sv. Vidu [~]",
     "u": true,
     "tw": false,
-    "mo": 3
+    "mo": 3,
+    "ag": "5-14"
   },
   {
     "s": "b",
@@ -1010,7 +1073,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Jure Strufs · mati: Dora Pederz · botri: Marco Rufs, Mare Pederz",
     "u": false,
     "tw": false,
-    "mo": 3
+    "mo": 3,
+    "ag": null
   },
   {
     "s": "b",
@@ -1026,7 +1090,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Mathe Shimaz · mati: Catharina Jurjevchich · botri: Marco Rufs, Ana Shimaz",
     "u": false,
     "tw": false,
-    "mo": 6
+    "mo": 6,
+    "ag": null
   },
   {
     "s": "b",
@@ -1042,7 +1107,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Marco Pederz · mati: Dora Chomitsch [~] · botri: Jure Krijchan, Ana Urich",
     "u": true,
     "tw": false,
-    "mo": 1
+    "mo": 1,
+    "ag": null
   },
   {
     "s": "b",
@@ -1058,7 +1124,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Michael Bosheg · mati: Mare Priyanovich · botri: Jure Shimaz, Dora ... [~]",
     "u": true,
     "tw": false,
-    "mo": 6
+    "mo": 6,
+    "ag": null
   },
   {
     "s": "b",
@@ -1074,7 +1141,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Moriz Shimez · mati: Ana Kambitch · botri: Nicloy Jarofchich, Catharina Fillak",
     "u": false,
     "tw": false,
-    "mo": 5
+    "mo": 5,
+    "ag": null
   },
   {
     "s": "b",
@@ -1090,7 +1158,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Micha Brincz · mati: Ana Jankovich · botri: Michael Postheg, Catharina Krishan",
     "u": false,
     "tw": false,
-    "mo": 7
+    "mo": 7,
+    "ag": null
   },
   {
     "s": "b",
@@ -1106,7 +1175,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Mico Postheg · mati: Catharina ... [~] · botri: Ivan ... [~], ... [~]",
     "u": true,
     "tw": false,
-    "mo": 8
+    "mo": 8,
+    "ag": null
   },
   {
     "s": "b",
@@ -1122,7 +1192,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Ivan Schimez · mati: Mare Bosheg · botri: Ivan Pestan, Ana Pestan",
     "u": false,
     "tw": false,
-    "mo": 3
+    "mo": 3,
+    "ag": null
   },
   {
     "s": "b",
@@ -1138,7 +1209,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Ivan Besderz · mati: Marinna ... [~] · botri: Ivan ... [~], Dora ... [~]",
     "u": true,
     "tw": false,
-    "mo": 5
+    "mo": 5,
+    "ag": null
   },
   {
     "s": "b",
@@ -1154,7 +1226,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Mathe Tillak · mati: Ana Josefchich · botri: Nicola Josefchich, Mare Vurh",
     "u": false,
     "tw": false,
-    "mo": 5
+    "mo": 5,
+    "ag": null
   },
   {
     "s": "b",
@@ -1170,7 +1243,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Joannes Vith · mati: Maria, roj. ... [~] · botri: Martinus Prodan, Maria ... [~]",
     "u": true,
     "tw": false,
-    "mo": 2
+    "mo": 2,
+    "ag": null
   },
   {
     "s": "b",
@@ -1186,7 +1260,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Nicolaus Filak · mati: Catharina, roj. Pederz · botri: Mathias Vith, Dora Stareshimez",
     "u": true,
     "tw": false,
-    "mo": 2
+    "mo": 2,
+    "ag": null
   },
   {
     "s": "b",
@@ -1202,7 +1277,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Jure Shimez · mati: Catharina Fillak · botri: Mathe Fillak, Ane Jakofchich",
     "u": false,
     "tw": false,
-    "mo": 8
+    "mo": 8,
+    "ag": null
   },
   {
     "s": "b",
@@ -1218,7 +1294,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Ivan Cuzinich · mati: Ana Zachorich · botri: Jure Gersin, Ana Vinkovich",
     "u": false,
     "tw": false,
-    "mo": 11
+    "mo": 11,
+    "ag": null
   },
   {
     "s": "b",
@@ -1234,7 +1311,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Mathe Josefchich · mati: Dora Burlovich [~] · botri: Michael Josefchich, Ana Fillak",
     "u": true,
     "tw": false,
-    "mo": 1
+    "mo": 1,
+    "ag": null
   },
   {
     "s": "b",
@@ -1250,7 +1328,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Mico Sunitch · mati: Maria Horvath · botri: Mico Josefchich, Ana Josefchich",
     "u": false,
     "tw": false,
-    "mo": 8
+    "mo": 8,
+    "ag": null
   },
   {
     "s": "b",
@@ -1266,7 +1345,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Mathias Brinz · mati: Catharina Bosheg · botri: Mathe Krishan, Mare Russ",
     "u": false,
     "tw": false,
-    "mo": 12
+    "mo": 12,
+    "ag": null
   },
   {
     "s": "d",
@@ -1280,7 +1360,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 1 let",
     "u": true,
     "tw": false,
-    "mo": 8
+    "mo": 8,
+    "ag": "1-4"
   },
   {
     "s": "d",
@@ -1296,7 +1377,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 4½ mes. [~] let",
     "u": true,
     "tw": false,
-    "mo": 8
+    "mo": 8,
+    "ag": "<1"
   },
   {
     "s": "d",
@@ -1312,7 +1394,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 7 let",
     "u": true,
     "tw": false,
-    "mo": 12
+    "mo": 12,
+    "ag": "5-14"
   },
   {
     "s": "d",
@@ -1328,7 +1411,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 6 let · vermes",
     "u": false,
     "tw": false,
-    "mo": 12
+    "mo": 12,
+    "ag": "5-14"
   },
   {
     "s": "d",
@@ -1344,7 +1428,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 45 let",
     "u": false,
     "tw": false,
-    "mo": 2
+    "mo": 2,
+    "ag": "30-49"
   },
   {
     "s": "d",
@@ -1360,7 +1445,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 4 let",
     "u": true,
     "tw": false,
-    "mo": 7
+    "mo": 7,
+    "ag": "1-4"
   },
   {
     "s": "d",
@@ -1376,7 +1462,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 2 mes. [~] let",
     "u": true,
     "tw": false,
-    "mo": 3
+    "mo": 3,
+    "ag": "<1"
   },
   {
     "s": "d",
@@ -1392,7 +1479,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 50 let",
     "u": true,
     "tw": false,
-    "mo": 3
+    "mo": 3,
+    "ag": "50-69"
   },
   {
     "s": "d",
@@ -1408,7 +1496,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 24 let",
     "u": false,
     "tw": false,
-    "mo": 9
+    "mo": 9,
+    "ag": "15-29"
   },
   {
     "s": "d",
@@ -1424,7 +1513,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 80 let · senectus",
     "u": false,
     "tw": false,
-    "mo": 12
+    "mo": 12,
+    "ag": "70-89"
   },
   {
     "s": "d",
@@ -1438,7 +1528,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 60 let",
     "u": false,
     "tw": false,
-    "mo": 9
+    "mo": 9,
+    "ag": "50-69"
   },
   {
     "s": "d",
@@ -1454,7 +1545,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 2 let · dysenteria",
     "u": true,
     "tw": false,
-    "mo": 8
+    "mo": 8,
+    "ag": "1-4"
   },
   {
     "s": "d",
@@ -1470,7 +1562,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 14 let",
     "u": false,
     "tw": false,
-    "mo": 10
+    "mo": 10,
+    "ag": "5-14"
   },
   {
     "s": "d",
@@ -1486,7 +1579,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 30 let · febres",
     "u": false,
     "tw": false,
-    "mo": 12
+    "mo": 12,
+    "ag": "30-49"
   },
   {
     "s": "d",
@@ -1502,7 +1596,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 54 let",
     "u": true,
     "tw": false,
-    "mo": 4
+    "mo": 4,
+    "ag": "50-69"
   },
   {
     "s": "d",
@@ -1518,7 +1613,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 1 let",
     "u": false,
     "tw": false,
-    "mo": 7
+    "mo": 7,
+    "ag": "1-4"
   },
   {
     "s": "d",
@@ -1534,7 +1630,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 2 let",
     "u": true,
     "tw": false,
-    "mo": 7
+    "mo": 7,
+    "ag": "1-4"
   },
   {
     "s": "b",
@@ -1550,7 +1647,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Georgius Leparec · mati: Catharina Zainar · botri: Joan Buzlia [~], Maria Pederz",
     "u": true,
     "tw": false,
-    "mo": 3
+    "mo": 3,
+    "ag": null
   },
   {
     "s": "b",
@@ -1566,7 +1664,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Nicolaus Feliak · mati: Anna Kambitsch · botri: Joan Vuteri [~], Ana Jakovchich",
     "u": true,
     "tw": false,
-    "mo": 6
+    "mo": 6,
+    "ag": null
   },
   {
     "s": "b",
@@ -1582,7 +1681,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Michael Jakovchich · mati: Anna Galovez · botri: Joan Millek, Anna Simich",
     "u": false,
     "tw": false,
-    "mo": 9
+    "mo": 9,
+    "ag": null
   },
   {
     "s": "b",
@@ -1598,7 +1698,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Joannes Filak · mati: Maria Križan · botri: Nicolaus Jasovchich, Maria Vasej [~]",
     "u": true,
     "tw": true,
-    "mo": 2
+    "mo": 2,
+    "ag": null
   },
   {
     "s": "b",
@@ -1614,7 +1715,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Joannes Filak · mati: Maria Križan · botri: Nicolaus Jasovchich, Maria Vasej [~]",
     "u": true,
     "tw": true,
-    "mo": 2
+    "mo": 2,
+    "ag": null
   },
   {
     "s": "b",
@@ -1630,7 +1732,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Stanislaus Millek · mati: Maria, roj. Jakovchich · botri: Michael Perek, Anna Jakovchich",
     "u": false,
     "tw": false,
-    "mo": 1
+    "mo": 1,
+    "ag": null
   },
   {
     "s": "b",
@@ -1646,7 +1749,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Thomas Pederz · mati: Maria Boshek · botri: Gregorius Pederz, Ana Pederz",
     "u": false,
     "tw": false,
-    "mo": 9
+    "mo": 9,
+    "ag": null
   },
   {
     "s": "b",
@@ -1662,7 +1766,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Mathias Jakovchich · mati: Dorothea Bushovez · botri: Nicolaus Bushovez, Maria Felliak",
     "u": false,
     "tw": false,
-    "mo": 2
+    "mo": 2,
+    "ag": null
   },
   {
     "s": "b",
@@ -1678,7 +1783,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Mathe Križan · mati: Catharina Mihelič · botri: Marko Simetz, Anna Feliak",
     "u": false,
     "tw": false,
-    "mo": 2
+    "mo": 2,
+    "ag": null
   },
   {
     "s": "b",
@@ -1694,7 +1800,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Nicolaus Jakovčič · mati: Ana Brinc · botri: Joannes Feliak, Ana Shimec",
     "u": false,
     "tw": false,
-    "mo": 11
+    "mo": 11,
+    "ag": null
   },
   {
     "s": "b",
@@ -1710,7 +1817,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Joan Simez · mati: Anna Delebitsch · botri: Nicolaus Jalovchich [~], Anna Simez",
     "u": true,
     "tw": false,
-    "mo": 5
+    "mo": 5,
+    "ag": null
   },
   {
     "s": "b",
@@ -1726,7 +1834,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Mathias Dehlich · mati: Catharina Malleshich · botri: Mathias Krishan, Ana Krishan",
     "u": false,
     "tw": false,
-    "mo": 9
+    "mo": 9,
+    "ag": null
   },
   {
     "s": "b",
@@ -1742,7 +1851,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Georgius Šimec · mati: Anna Šimec · botri: Marko Pederz, Anna Pederz",
     "u": false,
     "tw": false,
-    "mo": 8
+    "mo": 8,
+    "ag": null
   },
   {
     "s": "b",
@@ -1758,7 +1868,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Michael Juritsch · mati: Maria Horvat · botri: Nicolaus Jakovčič, Dorothea Jakovčič",
     "u": true,
     "tw": false,
-    "mo": 10
+    "mo": 10,
+    "ag": null
   },
   {
     "s": "d",
@@ -1774,7 +1885,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 63 let · senectus",
     "u": true,
     "tw": false,
-    "mo": 1
+    "mo": 1,
+    "ag": "50-69"
   },
   {
     "s": "d",
@@ -1790,7 +1902,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 32 let · febres",
     "u": false,
     "tw": false,
-    "mo": 2
+    "mo": 2,
+    "ag": "30-49"
   },
   {
     "s": "d",
@@ -1806,7 +1919,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 56 let · hekticus [~]",
     "u": true,
     "tw": false,
-    "mo": 3
+    "mo": 3,
+    "ag": "50-69"
   },
   {
     "s": "d",
@@ -1822,7 +1936,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 71 let · Mich. Ost... [~]",
     "u": true,
     "tw": false,
-    "mo": 10
+    "mo": 10,
+    "ag": "70-89"
   },
   {
     "s": "d",
@@ -1838,7 +1953,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · ½ let · vermes",
     "u": false,
     "tw": false,
-    "mo": 5
+    "mo": 5,
+    "ag": "<1"
   },
   {
     "s": "d",
@@ -1854,7 +1970,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · ½ let · Joan Kokall, coop.",
     "u": false,
     "tw": false,
-    "mo": 8
+    "mo": 8,
+    "ag": "<1"
   },
   {
     "s": "d",
@@ -1870,7 +1987,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 1 let",
     "u": false,
     "tw": false,
-    "mo": 6
+    "mo": 6,
+    "ag": "1-4"
   },
   {
     "s": "d",
@@ -1886,7 +2004,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 70 let · Joan Kokall, coop.",
     "u": true,
     "tw": false,
-    "mo": 11
+    "mo": 11,
+    "ag": "70-89"
   },
   {
     "s": "d",
@@ -1902,7 +2021,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 60 let · Joan Kokall, coop.",
     "u": true,
     "tw": false,
-    "mo": 8
+    "mo": 8,
+    "ag": "50-69"
   },
   {
     "s": "d",
@@ -1918,7 +2038,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 6 let · febres",
     "u": false,
     "tw": false,
-    "mo": 3
+    "mo": 3,
+    "ag": "5-14"
   },
   {
     "s": "d",
@@ -1934,7 +2055,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 60 let · senectus",
     "u": true,
     "tw": false,
-    "mo": 3
+    "mo": 3,
+    "ag": "50-69"
   },
   {
     "s": "b",
@@ -1950,7 +2072,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Georgius Križan · mati: Margaretha Peris · botri: Gregorius Pederz, Anna Jepat [~]",
     "u": true,
     "tw": false,
-    "mo": 11
+    "mo": 11,
+    "ag": null
   },
   {
     "s": "b",
@@ -1966,7 +2089,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Nicolaus Feliak · mati: Catharina Bahor · botri: Peter Simez, Ana Theresia Bahor",
     "u": false,
     "tw": false,
-    "mo": 8
+    "mo": 8,
+    "ag": null
   },
   {
     "s": "b",
@@ -1982,7 +2106,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Mathias Fyljak · mati: Ana Jakovchich · botri: Joanes Urih, Ane Jakovchich",
     "u": false,
     "tw": false,
-    "mo": 8
+    "mo": 8,
+    "ag": null
   },
   {
     "s": "b",
@@ -1998,7 +2123,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Nicolaus Šimec · mati: Maria Klepec · botri: Stanislaus Krisan, Dorothea Pederz",
     "u": false,
     "tw": false,
-    "mo": 4
+    "mo": 4,
+    "ag": null
   },
   {
     "s": "b",
@@ -2014,7 +2140,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Stanislaus Pederz · mati: Barbar Peteg · botri: Marko Ruus, Maria Pederz",
     "u": false,
     "tw": false,
-    "mo": 8
+    "mo": 8,
+    "ag": null
   },
   {
     "s": "b",
@@ -2030,7 +2157,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Johan Milek · mati: Barbara ... [~] · botri: Michael Poseg, Anna Jakovchich",
     "u": true,
     "tw": false,
-    "mo": 7
+    "mo": 7,
+    "ag": null
   },
   {
     "s": "b",
@@ -2046,7 +2174,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Matheus Krisan · mati: Dorothea Vunich · botri: Johan Pederz, Dorothea Pederz",
     "u": false,
     "tw": false,
-    "mo": 9
+    "mo": 9,
+    "ag": null
   },
   {
     "s": "b",
@@ -2062,7 +2191,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Nicolaus Urh · mati: Maria Pederz · botri: Marcus Pederz, Maria Pederez",
     "u": false,
     "tw": false,
-    "mo": 5
+    "mo": 5,
+    "ag": null
   },
   {
     "s": "b",
@@ -2078,7 +2208,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Marcus Pederz · mati: Dorothea Zhernich · botri: Mathias Krishan, Margaretha Urich",
     "u": false,
     "tw": false,
-    "mo": 2
+    "mo": 2,
+    "ag": null
   },
   {
     "s": "b",
@@ -2094,7 +2225,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Joan Brinz · mati: Anna Juraseschich · botri: Mathe Krisan, Maria Ruus",
     "u": false,
     "tw": false,
-    "mo": 3
+    "mo": 3,
+    "ag": null
   },
   {
     "s": "b",
@@ -2110,7 +2242,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Micael Pereg · mati: Maria Vranovich · botri: Joan Millek, Anne Simetz",
     "u": false,
     "tw": false,
-    "mo": 6
+    "mo": 6,
+    "ag": null
   },
   {
     "s": "b",
@@ -2126,7 +2259,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Joan Straus · mati: Barbara Pederz · botri: Joan Pederz, Maria Krisan",
     "u": false,
     "tw": false,
-    "mo": 2
+    "mo": 2,
+    "ag": null
   },
   {
     "s": "b",
@@ -2142,7 +2276,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Joanis Kraal · mati: Chatharina Klepez · botri: Mathe Simetz, Catharina Hlebez",
     "u": false,
     "tw": false,
-    "mo": 5
+    "mo": 5,
+    "ag": null
   },
   {
     "s": "b",
@@ -2158,7 +2293,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Georgius Krisan · mati: Catharina Busalia · botri: Nicolaus Brinz, Maria Urih",
     "u": false,
     "tw": false,
-    "mo": 7
+    "mo": 7,
+    "ag": null
   },
   {
     "s": "b",
@@ -2174,7 +2310,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Mathe Krisan · mati: Chatharina Dehlich · botri: Johan Felich, Anna Simetz",
     "u": false,
     "tw": false,
-    "mo": 11
+    "mo": 11,
+    "ag": null
   },
   {
     "s": "b",
@@ -2190,7 +2327,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Nicolaus Waleschich · mati: Catharina Krisan · botri: Marcus Pederz, Catharina Krisan",
     "u": false,
     "tw": false,
-    "mo": 3
+    "mo": 3,
+    "ag": null
   },
   {
     "s": "b",
@@ -2206,7 +2344,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Joannes Urh · mati: Maria Klepec · botri: Joanes Feliak, Catharina Pederz",
     "u": false,
     "tw": false,
-    "mo": 5
+    "mo": 5,
+    "ag": null
   },
   {
     "s": "b",
@@ -2222,7 +2361,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Joan Lukemitch · mati: Anna Bahenitsch · botri: Jure Simez, Anna Pederz",
     "u": false,
     "tw": false,
-    "mo": 1
+    "mo": 1,
+    "ag": null
   },
   {
     "s": "d",
@@ -2238,7 +2378,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 70 let",
     "u": false,
     "tw": false,
-    "mo": 8
+    "mo": 8,
+    "ag": "70-89"
   },
   {
     "s": "d",
@@ -2254,7 +2395,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 36 let",
     "u": false,
     "tw": false,
-    "mo": 3
+    "mo": 3,
+    "ag": "30-49"
   },
   {
     "s": "d",
@@ -2270,7 +2412,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 7 let",
     "u": true,
     "tw": false,
-    "mo": 9
+    "mo": 9,
+    "ag": "5-14"
   },
   {
     "s": "d",
@@ -2286,7 +2429,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 7 let · Johan Kokall, coop.",
     "u": false,
     "tw": false,
-    "mo": 8
+    "mo": 8,
+    "ag": "5-14"
   },
   {
     "s": "d",
@@ -2302,7 +2446,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 1 let · Joan Kokall, coop.",
     "u": true,
     "tw": false,
-    "mo": 6
+    "mo": 6,
+    "ag": "1-4"
   },
   {
     "s": "d",
@@ -2318,7 +2463,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 7 let · Mich. Ostronich [~]",
     "u": true,
     "tw": false,
-    "mo": 7
+    "mo": 7,
+    "ag": "5-14"
   },
   {
     "s": "d",
@@ -2334,7 +2480,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 3 let · »eodem die«",
     "u": true,
     "tw": false,
-    "mo": 7
+    "mo": 7,
+    "ag": "1-4"
   },
   {
     "s": "d",
@@ -2350,7 +2497,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 1½ let · »eodem die«",
     "u": true,
     "tw": false,
-    "mo": 7
+    "mo": 7,
+    "ag": "1-4"
   },
   {
     "s": "d",
@@ -2366,7 +2514,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 4 let",
     "u": false,
     "tw": false,
-    "mo": 7
+    "mo": 7,
+    "ag": "1-4"
   },
   {
     "s": "d",
@@ -2380,7 +2529,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 40 let",
     "u": true,
     "tw": false,
-    "mo": 2
+    "mo": 2,
+    "ag": "30-49"
   },
   {
     "s": "d",
@@ -2396,7 +2546,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 53¾ [~] let · Joan Kokall, coop.",
     "u": true,
     "tw": false,
-    "mo": 1
+    "mo": 1,
+    "ag": "50-69"
   },
   {
     "s": "d",
@@ -2412,7 +2563,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 1 let · »eodem die«",
     "u": true,
     "tw": false,
-    "mo": 6
+    "mo": 6,
+    "ag": "1-4"
   },
   {
     "s": "d",
@@ -2428,7 +2580,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · ½ let · »eodem die«",
     "u": true,
     "tw": false,
-    "mo": 6
+    "mo": 6,
+    "ag": "<1"
   },
   {
     "s": "d",
@@ -2444,7 +2597,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 4 let · »eodem die«",
     "u": false,
     "tw": false,
-    "mo": 7
+    "mo": 7,
+    "ag": "1-4"
   },
   {
     "s": "d",
@@ -2460,7 +2614,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · ½ let · »eodem die«",
     "u": false,
     "tw": false,
-    "mo": 7
+    "mo": 7,
+    "ag": "<1"
   },
   {
     "s": "d",
@@ -2476,7 +2631,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 3½ let · »ut supra«",
     "u": true,
     "tw": false,
-    "mo": 7
+    "mo": 7,
+    "ag": "1-4"
   },
   {
     "s": "d",
@@ -2492,7 +2648,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 11 let · Joanes Kokall, coop.",
     "u": false,
     "tw": false,
-    "mo": 8
+    "mo": 8,
+    "ag": "5-14"
   },
   {
     "s": "d",
@@ -2508,7 +2665,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 3 let",
     "u": false,
     "tw": false,
-    "mo": 6
+    "mo": 6,
+    "ag": "1-4"
   },
   {
     "s": "d",
@@ -2524,7 +2682,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 5 let · Johan Kokall, coop.",
     "u": true,
     "tw": false,
-    "mo": 7
+    "mo": 7,
+    "ag": "5-14"
   },
   {
     "s": "d",
@@ -2540,7 +2699,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 5 let",
     "u": true,
     "tw": false,
-    "mo": 6
+    "mo": 6,
+    "ag": "5-14"
   },
   {
     "s": "d",
@@ -2556,7 +2716,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 2½ let",
     "u": true,
     "tw": false,
-    "mo": 8
+    "mo": 8,
+    "ag": "1-4"
   },
   {
     "s": "d",
@@ -2572,7 +2733,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 15 let · Mich. Ost... [~]",
     "u": true,
     "tw": false,
-    "mo": 2
+    "mo": 2,
+    "ag": "15-29"
   },
   {
     "s": "d",
@@ -2588,7 +2750,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 2 [~] let · Michal Ostronich [~]",
     "u": true,
     "tw": false,
-    "mo": 8
+    "mo": 8,
+    "ag": "1-4"
   },
   {
     "s": "d",
@@ -2604,7 +2767,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 40 [~] let · Joan Kokall, coop.",
     "u": true,
     "tw": false,
-    "mo": 2
+    "mo": 2,
+    "ag": "30-49"
   },
   {
     "s": "d",
@@ -2620,7 +2784,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 56 let",
     "u": false,
     "tw": false,
-    "mo": 3
+    "mo": 3,
+    "ag": "50-69"
   },
   {
     "s": "d",
@@ -2636,7 +2801,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 4 let",
     "u": true,
     "tw": false,
-    "mo": 7
+    "mo": 7,
+    "ag": "1-4"
   },
   {
     "s": "b",
@@ -2652,7 +2818,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Georgius Klobučar · mati: Catharina · botri: Joannes Pederz, Maria Križan",
     "u": false,
     "tw": false,
-    "mo": 10
+    "mo": 10,
+    "ag": null
   },
   {
     "s": "b",
@@ -2668,7 +2835,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Joanes Urih · mati: Maria ... [~] · botri: Joanes Shtraus, Ana Filijak",
     "u": true,
     "tw": false,
-    "mo": 11
+    "mo": 11,
+    "ag": null
   },
   {
     "s": "b",
@@ -2684,7 +2852,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Mathias Dehlich · mati: Catharina Malleshirk · botri: Stanislaus Kirishan, Catharina Kirishan",
     "u": false,
     "tw": false,
-    "mo": 6
+    "mo": 6,
+    "ag": null
   },
   {
     "s": "b",
@@ -2700,7 +2869,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Mathias Brintz · mati: Catharina Poscheg · botri: Mathias Križan, Ana Križan",
     "u": false,
     "tw": false,
-    "mo": 9
+    "mo": 9,
+    "ag": null
   },
   {
     "s": "b",
@@ -2716,7 +2886,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Mathias Schimety · mati: Catharina Jurajefschitsch · botri: Georgig Schimetz, Ana Krischan",
     "u": false,
     "tw": false,
-    "mo": 9
+    "mo": 9,
+    "ag": null
   },
   {
     "s": "b",
@@ -2732,7 +2903,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Nicolaus Jakovčič · mati: Anna Brinc · botri: Joannes Filak, Catharina Šimec",
     "u": false,
     "tw": false,
-    "mo": 10
+    "mo": 10,
+    "ag": null
   },
   {
     "s": "b",
@@ -2748,7 +2920,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Joannes Pefsdiertz · mati: Maria Poscheg · botri: Joanes Pefsdierz, Anna Pefsdierz",
     "u": false,
     "tw": false,
-    "mo": 11
+    "mo": 11,
+    "ag": null
   },
   {
     "s": "b",
@@ -2764,7 +2937,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Joannes Drulla · mati: Maria Pedierz · botri: Petro Schimetz, Catharina Loparz",
     "u": false,
     "tw": false,
-    "mo": 5
+    "mo": 5,
+    "ag": null
   },
   {
     "s": "b",
@@ -2780,7 +2954,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Joannes Milleg · mati: Ana Malefitsch · botri: Michael Posheg, Ana Janofeschitsch",
     "u": false,
     "tw": false,
-    "mo": 9
+    "mo": 9,
+    "ag": null
   },
   {
     "s": "b",
@@ -2796,7 +2971,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Nicolaus Brinc · mati: Catharina Križan · botri: Michael Poschek, Catharina Krischan",
     "u": false,
     "tw": false,
-    "mo": 8
+    "mo": 8,
+    "ag": null
   },
   {
     "s": "b",
@@ -2812,7 +2988,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Petrus Kralj · mati: Helena · botri: Mathias Schimetz, Catharina Hebetz",
     "u": false,
     "tw": false,
-    "mo": 11
+    "mo": 11,
+    "ag": null
   },
   {
     "s": "d",
@@ -2828,7 +3005,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 60 [~] let",
     "u": true,
     "tw": false,
-    "mo": 11
+    "mo": 11,
+    "ag": "50-69"
   },
   {
     "s": "d",
@@ -2844,7 +3022,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 60 let · Michael Ostronitsch",
     "u": false,
     "tw": false,
-    "mo": 12
+    "mo": 12,
+    "ag": "50-69"
   },
   {
     "s": "d",
@@ -2858,7 +3037,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 1½ let",
     "u": true,
     "tw": false,
-    "mo": 12
+    "mo": 12,
+    "ag": "1-4"
   },
   {
     "s": "d",
@@ -2874,7 +3054,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 60 let",
     "u": false,
     "tw": false,
-    "mo": 2
+    "mo": 2,
+    "ag": "50-69"
   },
   {
     "s": "b",
@@ -2890,7 +3071,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Nicolaus Požek · mati: Catharina Klobučar · botri: Stanislaus Mileg, Ana Zwilleg",
     "u": false,
     "tw": true,
-    "mo": 1
+    "mo": 1,
+    "ag": null
   },
   {
     "s": "b",
@@ -2906,7 +3088,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Nicolaus Požek · mati: Catharina Klobučar · botri: Stanislaus Mileg, Ana Zwilleg",
     "u": false,
     "tw": true,
-    "mo": 1
+    "mo": 1,
+    "ag": null
   },
   {
     "s": "b",
@@ -2922,7 +3105,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Nicolaus Feljak · mati: Ana Kambič · botri: Joannes Urih, Ana Jakovchich",
     "u": false,
     "tw": false,
-    "mo": 1
+    "mo": 1,
+    "ag": null
   },
   {
     "s": "b",
@@ -2938,7 +3122,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Nicolaus Mallefitsch · mati: Catharina Križan · botri: Joannes Straus, Dora Križan",
     "u": false,
     "tw": false,
-    "mo": 11
+    "mo": 11,
+    "ag": null
   },
   {
     "s": "b",
@@ -2954,7 +3139,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Marcus Kukinich · mati: Barbara Horvath · botri: Georgius Shimez, Dorothea Shimez",
     "u": false,
     "tw": false,
-    "mo": 1
+    "mo": 1,
+    "ag": null
   },
   {
     "s": "b",
@@ -2970,7 +3156,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Joannes Straus · mati: Barbara Pefsdierz · botri: Martin Rufs, Maria Pefsdierz",
     "u": false,
     "tw": false,
-    "mo": 10
+    "mo": 10,
+    "ag": null
   },
   {
     "s": "b",
@@ -2986,7 +3173,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Joannes Luxanitsch · mati: Anna Bahoritsch · botri: Michael Janofschich, Maria Rufs",
     "u": false,
     "tw": false,
-    "mo": 10
+    "mo": 10,
+    "ag": null
   },
   {
     "s": "b",
@@ -3002,7 +3190,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Joannes Filak · mati: Maria Križan · botri: Nicolaus Jakovčič, Maria Urh",
     "u": false,
     "tw": false,
-    "mo": 11
+    "mo": 11,
+    "ag": null
   },
   {
     "s": "b",
@@ -3018,7 +3207,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Stanislaus Millek · mati: Maria Jakovčič · botri: Michael Jakovčič, Maria Požek",
     "u": false,
     "tw": false,
-    "mo": 2
+    "mo": 2,
+    "ag": null
   },
   {
     "s": "b",
@@ -3034,7 +3224,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Michael Brinc · mati: Anna Jurajefschich · botri: Nicolag Brintz, Barbara Pefsdierz",
     "u": false,
     "tw": false,
-    "mo": 2
+    "mo": 2,
+    "ag": null
   },
   {
     "s": "b",
@@ -3050,7 +3241,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Nicolaus Schunitsch · mati: Maria Hervath · botri: Michael Jakofschich, Anna Jakofschich",
     "u": false,
     "tw": false,
-    "mo": 2
+    "mo": 2,
+    "ag": null
   },
   {
     "s": "b",
@@ -3066,7 +3258,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Mathias Jakovčič · mati: Dorothea Dukovec · botri: Joannes Filak, Ana Jakovčič",
     "u": false,
     "tw": false,
-    "mo": 1
+    "mo": 1,
+    "ag": null
   },
   {
     "s": "b",
@@ -3082,7 +3275,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Georgius Šimec · mati: Dorothea Berkopez · botri: Georgius Šimec, Maria Klobučar",
     "u": false,
     "tw": false,
-    "mo": 10
+    "mo": 10,
+    "ag": null
   },
   {
     "s": "b",
@@ -3098,7 +3292,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Mathias Pefsdiertz · mati: Dorothea Dragosch · botri: Petru Dragosch, Maria Pefsdiertz",
     "u": false,
     "tw": false,
-    "mo": 11
+    "mo": 11,
+    "ag": null
   },
   {
     "s": "b",
@@ -3114,7 +3309,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Mathias Filak · mati: Ana Jakovčič · botri: Joannes Urh, Ana Jakovčič",
     "u": false,
     "tw": false,
-    "mo": 12
+    "mo": 12,
+    "ag": null
   },
   {
     "s": "b",
@@ -3128,7 +3324,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Marcus Schimetz · mati: Anna Pefsdierz · botri: Nicolaus Jakovčič, Ana Filak",
     "u": false,
     "tw": false,
-    "mo": 8
+    "mo": 8,
+    "ag": null
   },
   {
     "s": "b",
@@ -3144,7 +3341,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Juri Šimec · mati: Katharina Filak · botri: Miho Jakofschich, Anne Fillak",
     "u": false,
     "tw": false,
-    "mo": 12
+    "mo": 12,
+    "ag": null
   },
   {
     "s": "b",
@@ -3160,7 +3358,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Georgius Šimec · mati: Anna Pefsdierz · botri: Georgius Pefsdierz, Dorothea Pefsdierz",
     "u": false,
     "tw": false,
-    "mo": 8
+    "mo": 8,
+    "ag": null
   },
   {
     "s": "b",
@@ -3176,7 +3375,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Mathias Brinc · mati: Catharina Požek · botri: Georgius Križan, Maria Križan",
     "u": false,
     "tw": false,
-    "mo": 12
+    "mo": 12,
+    "ag": null
   },
   {
     "s": "b",
@@ -3192,7 +3392,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Georgius Pefsdiertz · mati: Catharina Filak · botri: Nicolaus Jakovčič, Ana Filak",
     "u": false,
     "tw": false,
-    "mo": 12
+    "mo": 12,
+    "ag": null
   },
   {
     "s": "d",
@@ -3208,7 +3409,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 25 let",
     "u": false,
     "tw": false,
-    "mo": 12
+    "mo": 12,
+    "ag": "15-29"
   },
   {
     "s": "d",
@@ -3224,7 +3426,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 60 let · M. Starika, parochus",
     "u": false,
     "tw": false,
-    "mo": 3
+    "mo": 3,
+    "ag": "50-69"
   },
   {
     "s": "d",
@@ -3240,7 +3443,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 55 let",
     "u": false,
     "tw": false,
-    "mo": 1
+    "mo": 1,
+    "ag": "50-69"
   },
   {
     "s": "d",
@@ -3256,7 +3460,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 5½ let · Mich. Ostronich [~]",
     "u": true,
     "tw": false,
-    "mo": null
+    "mo": null,
+    "ag": "5-14"
   },
   {
     "s": "d",
@@ -3272,7 +3477,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 2 let",
     "u": false,
     "tw": false,
-    "mo": 8
+    "mo": 8,
+    "ag": "1-4"
   },
   {
     "s": "d",
@@ -3288,7 +3494,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 2 let",
     "u": true,
     "tw": false,
-    "mo": 3
+    "mo": 3,
+    "ag": "1-4"
   },
   {
     "s": "b",
@@ -3304,7 +3511,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Nicolaus Požek · mati: Catharina Klobučar · botri: Stanislaus Millek, Ana Šimec",
     "u": false,
     "tw": false,
-    "mo": 11
+    "mo": 11,
+    "ag": null
   },
   {
     "s": "b",
@@ -3320,7 +3528,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Joannes Kraelgel · mati: Katharina Križan · botri: Joannes ... [~], Katharina Kambič",
     "u": true,
     "tw": false,
-    "mo": 12
+    "mo": 12,
+    "ag": null
   },
   {
     "s": "b",
@@ -3336,7 +3545,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Marcus Pederz · mati: Dorothea Černič · botri: Nicolaus Vurich, Dorothea Križan",
     "u": false,
     "tw": false,
-    "mo": 1
+    "mo": 1,
+    "ag": null
   },
   {
     "s": "b",
@@ -3352,7 +3562,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Mathias Križan · mati: Dorothea Vurič · botri: Joannes Pederz, Dora Pefsdiertz",
     "u": false,
     "tw": false,
-    "mo": 10
+    "mo": 10,
+    "ag": null
   },
   {
     "s": "b",
@@ -3368,7 +3579,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Michael Brinc · mati: Anna Jurajevčič · botri: Nicolaus Brinc, Dora Pefsdiertz",
     "u": false,
     "tw": false,
-    "mo": 10
+    "mo": 10,
+    "ag": null
   },
   {
     "s": "b",
@@ -3384,7 +3596,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Marcus Šimec · mati: Ana Filak · botri: Georgius Šimec, Margareta Klobučar",
     "u": false,
     "tw": false,
-    "mo": 12
+    "mo": 12,
+    "ag": null
   },
   {
     "s": "b",
@@ -3400,7 +3613,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Joannes Fillak · mati: Dorothea Šimec · botri: Petrus Šimec, Ana Teresia Lohner [~]",
     "u": true,
     "tw": false,
-    "mo": 4
+    "mo": 4,
+    "ag": null
   },
   {
     "s": "b",
@@ -3416,7 +3630,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Marcus Lobutschar · mati: Dorothea Križan · botri: Georgius Rus, Ana Pederz",
     "u": false,
     "tw": false,
-    "mo": 1
+    "mo": 1,
+    "ag": null
   },
   {
     "s": "b",
@@ -3432,7 +3647,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Marcus Pefsdiertz · mati: Anna Tvitkovitsch · botri: Marcus Rus, Maria Pefsdiertz",
     "u": false,
     "tw": false,
-    "mo": 11
+    "mo": 11,
+    "ag": null
   },
   {
     "s": "b",
@@ -3448,7 +3664,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Petrus Brinc · mati: Dorothea Malešič · botri: Marcus Pefsdiertz, Dora Šimec",
     "u": false,
     "tw": false,
-    "mo": 6
+    "mo": 6,
+    "ag": null
   },
   {
     "s": "b",
@@ -3462,7 +3679,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Mathias Jurajevčič · mati: Maria Jagscha · botri: Marcus Jaglitsch, Maria Jurajefschitsch",
     "u": false,
     "tw": false,
-    "mo": 9
+    "mo": 9,
+    "ag": null
   },
   {
     "s": "b",
@@ -3478,7 +3696,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Nicolaus Feliak · mati: Ana Starešinič · botri: Joannes ... [~], Ana Jakov... [~]",
     "u": true,
     "tw": false,
-    "mo": 12
+    "mo": 12,
+    "ag": null
   },
   {
     "s": "b",
@@ -3494,7 +3713,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Michael Šimec · mati: Dorothea Luzanič · botri: Petrus Pefsdiertz, Dora Pefsdiertz",
     "u": false,
     "tw": false,
-    "mo": 11
+    "mo": 11,
+    "ag": null
   },
   {
     "s": "b",
@@ -3510,7 +3730,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Stanislaus Pefsdiertz · mati: Barbara Požek · botri: Marcus Rus, Dora Pefsdiertz",
     "u": false,
     "tw": true,
-    "mo": 5
+    "mo": 5,
+    "ag": null
   },
   {
     "s": "b",
@@ -3526,7 +3747,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Stanislaus Pefsdiertz · mati: Barbara Požek · botri: Marcus Rus, Dora Pefsdiertz",
     "u": false,
     "tw": true,
-    "mo": 5
+    "mo": 5,
+    "ag": null
   },
   {
     "s": "b",
@@ -3542,7 +3764,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Michael Požek · mati: Maria Pefsdiertz · botri: Stanislaus Milek, Anna Šimec",
     "u": false,
     "tw": false,
-    "mo": 8
+    "mo": 8,
+    "ag": null
   },
   {
     "s": "b",
@@ -3558,7 +3781,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Nicolaus Šimec · mati: Maria Klepec · botri: Joannes Pederz, Maria Rus",
     "u": false,
     "tw": false,
-    "mo": 5
+    "mo": 5,
+    "ag": null
   },
   {
     "s": "b",
@@ -3574,7 +3798,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Nicolaus Vurich · mati: Maria Pefsdiertz · botri: Petrus Pefsdiertz, Dora Pefsdiertz",
     "u": false,
     "tw": false,
-    "mo": 3
+    "mo": 3,
+    "ag": null
   },
   {
     "s": "b",
@@ -3590,7 +3815,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Nicolaus Šunič · mati: Maria Hervath · botri: Michael Jakovčič, Anna Jakovčič",
     "u": false,
     "tw": false,
-    "mo": 10
+    "mo": 10,
+    "ag": null
   },
   {
     "s": "b",
@@ -3606,7 +3832,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Michael Jakovčič · mati: Ana Galovec · botri: Joannes Luzanič, Maria Mellek",
     "u": false,
     "tw": false,
-    "mo": 4
+    "mo": 4,
+    "ag": null
   },
   {
     "s": "b",
@@ -3622,7 +3849,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Joannes Pefsdiertz · mati: Maria Požek · botri: Joannes Pefsdiertz, Ana Pefsdiertz",
     "u": false,
     "tw": false,
-    "mo": 11
+    "mo": 11,
+    "ag": null
   },
   {
     "s": "d",
@@ -3638,7 +3866,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 65 let · Staricha, parochus [~]",
     "u": true,
     "tw": false,
-    "mo": 3
+    "mo": 3,
+    "ag": "50-69"
   },
   {
     "s": "d",
@@ -3654,7 +3883,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · ⅙ [~] let",
     "u": true,
     "tw": false,
-    "mo": 6
+    "mo": 6,
+    "ag": "<1"
   },
   {
     "s": "d",
@@ -3670,7 +3900,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 1 let",
     "u": false,
     "tw": false,
-    "mo": 1
+    "mo": 1,
+    "ag": "1-4"
   },
   {
     "s": "d",
@@ -3686,7 +3917,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 68 let",
     "u": false,
     "tw": false,
-    "mo": 4
+    "mo": 4,
+    "ag": "50-69"
   },
   {
     "s": "d",
@@ -3702,7 +3934,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 14 dni let · v viru starost »14/365«",
     "u": false,
     "tw": false,
-    "mo": 6
+    "mo": 6,
+    "ag": "<1"
   },
   {
     "s": "d",
@@ -3718,7 +3951,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 1 let",
     "u": false,
     "tw": false,
-    "mo": 2
+    "mo": 2,
+    "ag": "1-4"
   },
   {
     "s": "b",
@@ -3734,7 +3968,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Joannes Jakovčič · mati: Anna Kambič · botri: Joannes Filak, Dorothea Jakovčič",
     "u": false,
     "tw": false,
-    "mo": 3
+    "mo": 3,
+    "ag": null
   },
   {
     "s": "b",
@@ -3750,7 +3985,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Nicolaus Brinz · mati: Catharina Križan · botri: Georgius Križan, Maria Poshek",
     "u": false,
     "tw": false,
-    "mo": 5
+    "mo": 5,
+    "ag": null
   },
   {
     "s": "b",
@@ -3766,7 +4002,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Stanislaus Millek · mati: Maria Jakovčič · botri: Michael Jakovčič, Maria Požek",
     "u": false,
     "tw": false,
-    "mo": 11
+    "mo": 11,
+    "ag": null
   },
   {
     "s": "b",
@@ -3782,7 +4019,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Mathias Dehlich · mati: Catharina Malešič · botri: Marcus Rus, Dorothea Križan",
     "u": false,
     "tw": false,
-    "mo": 2
+    "mo": 2,
+    "ag": null
   },
   {
     "s": "b",
@@ -3798,7 +4036,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Michael Poseg · mati: Margaritha G... [~] · botri: Joannes Milek, Anna Šimec",
     "u": true,
     "tw": false,
-    "mo": 11
+    "mo": 11,
+    "ag": null
   },
   {
     "s": "b",
@@ -3814,7 +4053,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Peter Pezdirc · mati: Anna Starešinič · botri: Michael Vurič, Anna Križan",
     "u": false,
     "tw": false,
-    "mo": 8
+    "mo": 8,
+    "ag": null
   },
   {
     "s": "b",
@@ -3830,7 +4070,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Mathias Georgius Malešič · mati: Catharina Berkopez · botri: Mathias Križan, Maria Šimec",
     "u": false,
     "tw": false,
-    "mo": 1
+    "mo": 1,
+    "ag": null
   },
   {
     "s": "b",
@@ -3846,7 +4087,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Matthias Poderzau · mati: Dorothea Dragoš · botri: Matheus Dragoš, Margaritha Pezdirc",
     "u": false,
     "tw": false,
-    "mo": 11
+    "mo": 11,
+    "ag": null
   },
   {
     "s": "b",
@@ -3862,7 +4104,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Matheus Križan · mati: Catharina Cuerich · botri: Joanes Simec, Maria Fielak",
     "u": false,
     "tw": false,
-    "mo": 4
+    "mo": 4,
+    "ag": null
   },
   {
     "s": "b",
@@ -3878,7 +4121,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Georgius Klobučar · mati: Catharina Jalecka · botri: Joannes Pedersou, Margaritha Rust",
     "u": false,
     "tw": false,
-    "mo": 12
+    "mo": 12,
+    "ag": null
   },
   {
     "s": "b",
@@ -3894,7 +4138,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Marin Nessar · mati: Barbara Peris · botri: Mathias ... [~], Elisabeth ... [~]",
     "u": true,
     "tw": false,
-    "mo": 12
+    "mo": 12,
+    "ag": null
   },
   {
     "s": "b",
@@ -3910,7 +4155,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Joannes Brula · mati: Margaritha Peheroch · botri: Joannes Pederz, Dorothea Simon",
     "u": false,
     "tw": false,
-    "mo": 11
+    "mo": 11,
+    "ag": null
   },
   {
     "s": "b",
@@ -3926,7 +4172,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Nicolaus Križan · mati: Dorothea Felak · botri: Nicolaus Brinc, Anna Pezdirc",
     "u": false,
     "tw": false,
-    "mo": 11
+    "mo": 11,
+    "ag": null
   },
   {
     "s": "b",
@@ -3942,7 +4189,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Michael Jakovčič · mati: Anna Kovačič · botri: Joannes Millek, Mathias ... [~]",
     "u": true,
     "tw": false,
-    "mo": 7
+    "mo": 7,
+    "ag": null
   },
   {
     "s": "b",
@@ -3958,7 +4206,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Marcus Dehlich · mati: Margaritha Zainer · botri: Stanislaus Krischan, Margaritha Križan",
     "u": false,
     "tw": false,
-    "mo": 11
+    "mo": 11,
+    "ag": null
   },
   {
     "s": "b",
@@ -3974,7 +4223,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Georgius Poderz · mati: Anna Križan · botri: Joannes Poderz, Anna Šimec",
     "u": false,
     "tw": false,
-    "mo": 11
+    "mo": 11,
+    "ag": null
   },
   {
     "s": "b",
@@ -3990,7 +4240,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Joannes Vov... [~] · mati: Margaritha Klepec · botri: Joannes Felak, Barbara ... [~]",
     "u": true,
     "tw": false,
-    "mo": 12
+    "mo": 12,
+    "ag": null
   },
   {
     "s": "b",
@@ -4006,7 +4257,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Georgius Križan · mati: Anna Križan · botri: Mathias Klobučar, Dorothea Križan",
     "u": false,
     "tw": false,
-    "mo": 4
+    "mo": 4,
+    "ag": null
   },
   {
     "s": "b",
@@ -4022,7 +4274,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Matheus Križan · mati: Maria Dragoš · botri: Joannes Felak, Anna Šimec",
     "u": false,
     "tw": false,
-    "mo": 9
+    "mo": 9,
+    "ag": null
   },
   {
     "s": "b",
@@ -4038,7 +4291,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Nicolaus Jakovčič · mati: Anna Brinc · botri: Nicolaus Felak, Catharina Šimec",
     "u": false,
     "tw": false,
-    "mo": 12
+    "mo": 12,
+    "ag": null
   },
   {
     "s": "b",
@@ -4054,7 +4308,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Joannes Millek · mati: Ana Malešič · botri: Michael Poshek, Ana Jakovčič",
     "u": false,
     "tw": false,
-    "mo": 2
+    "mo": 2,
+    "ag": null
   },
   {
     "s": "d",
@@ -4070,7 +4325,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 24 let · Fran. Bogovich, coop.",
     "u": true,
     "tw": false,
-    "mo": 12
+    "mo": 12,
+    "ag": "15-29"
   },
   {
     "s": "d",
@@ -4086,7 +4342,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 8 let · Joan. Kure, parochus loci",
     "u": true,
     "tw": false,
-    "mo": 12
+    "mo": 12,
+    "ag": "5-14"
   },
   {
     "s": "d",
@@ -4102,7 +4359,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 58 let · Franciscus Bogovich",
     "u": true,
     "tw": false,
-    "mo": 9
+    "mo": 9,
+    "ag": "50-69"
   },
   {
     "s": "d",
@@ -4116,7 +4374,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 64 let · Dragosevich, cop. [~]",
     "u": true,
     "tw": false,
-    "mo": 1
+    "mo": 1,
+    "ag": "50-69"
   },
   {
     "s": "d",
@@ -4132,7 +4391,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 11½ let · »Nicolai Filak filia«",
     "u": false,
     "tw": false,
-    "mo": 10
+    "mo": 10,
+    "ag": "5-14"
   },
   {
     "s": "b",
@@ -4148,7 +4408,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Joannes Millek · mati: Anna Malešič · botri: Michael Jakovčič, Maria Požek",
     "u": false,
     "tw": false,
-    "mo": 11
+    "mo": 11,
+    "ag": null
   },
   {
     "s": "b",
@@ -4164,7 +4425,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Marcus Pezdirc · mati: Dorothea Zhaunich · botri: Matheus Križan, Margaritha Urih",
     "u": false,
     "tw": false,
-    "mo": 9
+    "mo": 9,
+    "ag": null
   },
   {
     "s": "b",
@@ -4180,7 +4442,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Matheus Tomas · mati: Catharina Juragevich · botri: Marcus ... [~]",
     "u": true,
     "tw": false,
-    "mo": 11
+    "mo": 11,
+    "ag": null
   },
   {
     "s": "b",
@@ -4196,7 +4459,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Nicolaus Požek · mati: Catharina Klobučar · botri: Stanislaus Millek, Catharina Klobučar",
     "u": false,
     "tw": false,
-    "mo": 12
+    "mo": 12,
+    "ag": null
   },
   {
     "s": "b",
@@ -4212,7 +4476,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Mathias Stepanich · mati: Maria Kondizh · botri: Antonius ... [~], Margaritha ... [~]",
     "u": true,
     "tw": false,
-    "mo": 11
+    "mo": 11,
+    "ag": null
   },
   {
     "s": "b",
@@ -4228,7 +4493,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Michael Požek · mati: Maria Pezdirc · botri: Joannes ... [~], Maria ... [~]",
     "u": true,
     "tw": false,
-    "mo": 11
+    "mo": 11,
+    "ag": null
   },
   {
     "s": "b",
@@ -4244,7 +4510,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Michael Brinz · mati: Anna Juragevich · botri: Nicolaus Brinc, Barbara Pezdirc",
     "u": false,
     "tw": false,
-    "mo": 7
+    "mo": 7,
+    "ag": null
   },
   {
     "s": "b",
@@ -4260,7 +4527,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Nicolaus Malešič · mati: Catharina Križan · botri: Marcus Pezdirc, Dorothea Križan",
     "u": false,
     "tw": false,
-    "mo": 7
+    "mo": 7,
+    "ag": null
   },
   {
     "s": "b",
@@ -4276,7 +4544,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Mathaeus Jakovčič · mati: Dorothea Bukovsen · botri: Michael Jakovčič, Anna Filak",
     "u": false,
     "tw": false,
-    "mo": 1
+    "mo": 1,
+    "ag": null
   },
   {
     "s": "b",
@@ -4292,7 +4561,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Nicolaus Filak · mati: Catharina Bahor · botri: Petrus Simez, Maria Jurih",
     "u": false,
     "tw": false,
-    "mo": 7
+    "mo": 7,
+    "ag": null
   },
   {
     "s": "b",
@@ -4308,7 +4578,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Matheus Filak · mati: Anna Jakovčič · botri: Joannes Pezdirc, Maria Rus",
     "u": false,
     "tw": false,
-    "mo": 5
+    "mo": 5,
+    "ag": null
   },
   {
     "s": "b",
@@ -4324,7 +4595,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Joannes Lukinitsch · mati: Anna Bahoritsch · botri: Michael Jakovčič, Anna Rus",
     "u": false,
     "tw": false,
-    "mo": 4
+    "mo": 4,
+    "ag": null
   },
   {
     "s": "d",
@@ -4340,7 +4612,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 24 let · Fran. Bogovich, coop. loci",
     "u": true,
     "tw": false,
-    "mo": 1
+    "mo": 1,
+    "ag": "15-29"
   },
   {
     "s": "d",
@@ -4356,7 +4629,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 1 mes. let · v viru starost »1/12«",
     "u": true,
     "tw": false,
-    "mo": 5
+    "mo": 5,
+    "ag": "<1"
   },
   {
     "s": "d",
@@ -4372,7 +4646,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 2 let · »Nicolai … f.« [~]",
     "u": true,
     "tw": false,
-    "mo": 8
+    "mo": 8,
+    "ag": "1-4"
   },
   {
     "s": "d",
@@ -4388,7 +4663,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 30 let · Fran. Bogovich, coop. loci",
     "u": false,
     "tw": false,
-    "mo": 7
+    "mo": 7,
+    "ag": "30-49"
   },
   {
     "s": "d",
@@ -4404,7 +4680,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 8 let",
     "u": true,
     "tw": false,
-    "mo": 1
+    "mo": 1,
+    "ag": "5-14"
   },
   {
     "s": "d",
@@ -4420,7 +4697,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 1½ let · »Michaelis Brinz f.« [~]",
     "u": true,
     "tw": false,
-    "mo": 4
+    "mo": 4,
+    "ag": "1-4"
   },
   {
     "s": "d",
@@ -4436,7 +4714,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 2 let · »Joannis Pozderz filius« [~]",
     "u": true,
     "tw": false,
-    "mo": 7
+    "mo": 7,
+    "ag": "1-4"
   },
   {
     "s": "d",
@@ -4452,7 +4731,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · ¼ let · »Georgi … f.l.«",
     "u": true,
     "tw": false,
-    "mo": 5
+    "mo": 5,
+    "ag": "<1"
   },
   {
     "s": "d",
@@ -4468,7 +4748,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 2 let · »Joannis Kral f.l.«",
     "u": false,
     "tw": false,
-    "mo": 7
+    "mo": 7,
+    "ag": "1-4"
   },
   {
     "s": "d",
@@ -4484,7 +4765,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 1½ let · Mathias Staricha, parochus",
     "u": false,
     "tw": false,
-    "mo": 7
+    "mo": 7,
+    "ag": "1-4"
   },
   {
     "s": "d",
@@ -4500,7 +4782,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 5 let",
     "u": false,
     "tw": false,
-    "mo": 9
+    "mo": 9,
+    "ag": "5-14"
   },
   {
     "s": "d",
@@ -4516,7 +4799,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 35 let",
     "u": false,
     "tw": false,
-    "mo": 12
+    "mo": 12,
+    "ag": "30-49"
   },
   {
     "s": "d",
@@ -4532,7 +4816,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 1½ let",
     "u": false,
     "tw": false,
-    "mo": 9
+    "mo": 9,
+    "ag": "1-4"
   },
   {
     "s": "d",
@@ -4548,7 +4833,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 94 let",
     "u": true,
     "tw": false,
-    "mo": 5
+    "mo": 5,
+    "ag": "90+"
   },
   {
     "s": "d",
@@ -4564,7 +4850,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 1 let",
     "u": false,
     "tw": false,
-    "mo": 8
+    "mo": 8,
+    "ag": "1-4"
   },
   {
     "s": "d",
@@ -4580,7 +4867,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 3 let · »Petri f.« [~]",
     "u": true,
     "tw": false,
-    "mo": 5
+    "mo": 5,
+    "ag": "1-4"
   },
   {
     "s": "d",
@@ -4596,7 +4884,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 2 let · Fran. Bogovich, coop. loci",
     "u": true,
     "tw": false,
-    "mo": 3
+    "mo": 3,
+    "ag": "1-4"
   },
   {
     "s": "d",
@@ -4612,7 +4901,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 60 let",
     "u": false,
     "tw": false,
-    "mo": 8
+    "mo": 8,
+    "ag": "50-69"
   },
   {
     "s": "d",
@@ -4628,7 +4918,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 30 let · vrstni red datumov kot v viru",
     "u": false,
     "tw": false,
-    "mo": 9
+    "mo": 9,
+    "ag": "30-49"
   },
   {
     "s": "b",
@@ -4644,7 +4935,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Nicolaus Filak · mati: Anna Staresinič · botri: Joannes Tomas, Anna Jakovčič",
     "u": false,
     "tw": false,
-    "mo": 12
+    "mo": 12,
+    "ag": null
   },
   {
     "s": "b",
@@ -4660,7 +4952,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Georgius Klebushar · mati: Catharina Horvath · botri: Joannes Pedierz, Maria Rus",
     "u": false,
     "tw": false,
-    "mo": 12
+    "mo": 12,
+    "ag": null
   },
   {
     "s": "b",
@@ -4676,7 +4969,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: ... Križan [~] · mati: Catharina Mihelič · botri: Georgius Tomas, Maria Filak",
     "u": true,
     "tw": false,
-    "mo": 10
+    "mo": 10,
+    "ag": null
   },
   {
     "s": "b",
@@ -4692,7 +4986,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Joannes Vukanich · mati: Anna Bohonich · botri: Michael Jakovčič, Maria Križan",
     "u": false,
     "tw": false,
-    "mo": 4
+    "mo": 4,
+    "ag": null
   },
   {
     "s": "b",
@@ -4708,7 +5003,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Joannes Klebez · mati: Maria Brinc · botri: Matheus Jakoščič, Gertrud Krall",
     "u": false,
     "tw": false,
-    "mo": 5
+    "mo": 5,
+    "ag": null
   },
   {
     "s": "b",
@@ -4724,7 +5020,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Nicolaus Jakovčič · mati: Anna Brinc · botri: Joannes Filak, Anna Šimec",
     "u": false,
     "tw": false,
-    "mo": 2
+    "mo": 2,
+    "ag": null
   },
   {
     "s": "b",
@@ -4740,7 +5037,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Joannes Millek · mati: Maria Šimec · botri: Michael Jakovčič",
     "u": false,
     "tw": false,
-    "mo": 5
+    "mo": 5,
+    "ag": null
   },
   {
     "s": "b",
@@ -4756,7 +5054,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Georgius Križan · mati: Dorothea Križan · botri: Joannes Šimec, Dorothea Pezdirc",
     "u": false,
     "tw": false,
-    "mo": 10
+    "mo": 10,
+    "ag": null
   },
   {
     "s": "b",
@@ -4772,7 +5071,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: ... Pederz · mati: Maria Porhey · botri: Petrus Pedierz, Anna Grisin",
     "u": false,
     "tw": false,
-    "mo": 10
+    "mo": 10,
+    "ag": null
   },
   {
     "s": "b",
@@ -4788,7 +5088,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Jakobus Stipanich · mati: Anna · botri: Petrus Pezdirc, Maria Rus",
     "u": false,
     "tw": false,
-    "mo": 4
+    "mo": 4,
+    "ag": null
   },
   {
     "s": "b",
@@ -4804,7 +5105,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Matheus Jaklitsch · mati: Catharina Malešič · botri: Stanislaus Križan, Dorothea Križan",
     "u": false,
     "tw": false,
-    "mo": 11
+    "mo": 11,
+    "ag": null
   },
   {
     "s": "b",
@@ -4820,7 +5122,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Stanislaus Pezdirc · mati: Barbara Požek · botri: Marcus Rus, Maria Pezdirc",
     "u": false,
     "tw": false,
-    "mo": 3
+    "mo": 3,
+    "ag": null
   },
   {
     "s": "b",
@@ -4836,7 +5139,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Matheus Križan · mati: Dorothea Urikh · botri: Marcus Pezdirc, Anna Pezdirc",
     "u": false,
     "tw": false,
-    "mo": 2
+    "mo": 2,
+    "ag": null
   },
   {
     "s": "d",
@@ -4852,7 +5156,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 8 let · »Nicolai … f.l.«",
     "u": true,
     "tw": false,
-    "mo": 5
+    "mo": 5,
+    "ag": "5-14"
   },
   {
     "s": "d",
@@ -4868,7 +5173,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 2 let · »Michaelis Jakovich filius legitimus«",
     "u": false,
     "tw": false,
-    "mo": 5
+    "mo": 5,
+    "ag": "1-4"
   },
   {
     "s": "d",
@@ -4884,7 +5190,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 8 let · »Mathiae Jakovich f.l.«",
     "u": false,
     "tw": false,
-    "mo": 4
+    "mo": 4,
+    "ag": "5-14"
   },
   {
     "s": "d",
@@ -4900,7 +5207,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 1 let · »Nicolai Posegh f.l.«",
     "u": false,
     "tw": false,
-    "mo": 5
+    "mo": 5,
+    "ag": "1-4"
   },
   {
     "s": "d",
@@ -4916,7 +5224,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 40 let · Fran. Bogovich, coop. loci",
     "u": true,
     "tw": false,
-    "mo": 3
+    "mo": 3,
+    "ag": "30-49"
   },
   {
     "s": "d",
@@ -4932,7 +5241,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 8 let · Joan. Kure, parochus loci",
     "u": false,
     "tw": false,
-    "mo": 8
+    "mo": 8,
+    "ag": "5-14"
   },
   {
     "s": "d",
@@ -4948,7 +5258,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 3 let · »Michaelis Jakovich f.l.«",
     "u": false,
     "tw": false,
-    "mo": 4
+    "mo": 4,
+    "ag": "1-4"
   },
   {
     "s": "d",
@@ -4964,7 +5275,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 90 let · Fran. Bogovich, coop. loci",
     "u": false,
     "tw": false,
-    "mo": 10
+    "mo": 10,
+    "ag": "90+"
   },
   {
     "s": "d",
@@ -4980,7 +5292,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 60 let · Fran. Bogovich, coop.",
     "u": true,
     "tw": false,
-    "mo": 8
+    "mo": 8,
+    "ag": "50-69"
   },
   {
     "s": "d",
@@ -4994,7 +5307,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 6 let · »Joannis Hunich filia« [~]",
     "u": true,
     "tw": false,
-    "mo": 3
+    "mo": 3,
+    "ag": "5-14"
   },
   {
     "s": "d",
@@ -5008,7 +5322,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 5 let · »Joannis Hunich filius« [~]",
     "u": true,
     "tw": false,
-    "mo": 3
+    "mo": 3,
+    "ag": "5-14"
   },
   {
     "s": "b",
@@ -5024,7 +5339,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Mathaeus Pezdirc · mati: Dorothea Dragoš · botri: Petrus Dragoš, Anna Pezdirc",
     "u": false,
     "tw": false,
-    "mo": 4
+    "mo": 4,
+    "ag": null
   },
   {
     "s": "b",
@@ -5040,7 +5356,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Georgius Simacz · mati: Catharina Filak · botri: Nicolaus Jakovčič, Anna Filak",
     "u": false,
     "tw": false,
-    "mo": 7
+    "mo": 7,
+    "ag": null
   },
   {
     "s": "b",
@@ -5056,7 +5373,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Mathaeus Besdirz · mati: Maria Masich · botri: Martinus Pasdirz [~], Anna Malešič [~]",
     "u": true,
     "tw": false,
-    "mo": 10
+    "mo": 10,
+    "ag": null
   },
   {
     "s": "b",
@@ -5072,7 +5390,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Joannes Urich · mati: Maria Klepec · botri: Joannes Straus, Maria Filak",
     "u": false,
     "tw": false,
-    "mo": 7
+    "mo": 7,
+    "ag": null
   },
   {
     "s": "b",
@@ -5088,7 +5407,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Joannes Jakovčič · mati: Anna Kambiž · botri: Michael Jakovčič, Anna Filak",
     "u": false,
     "tw": false,
-    "mo": 9
+    "mo": 9,
+    "ag": null
   },
   {
     "s": "b",
@@ -5104,7 +5424,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Matheus Filak · mati: Anna Panz · botri: Joannes Pezdirc, Maria Kusan [~]",
     "u": true,
     "tw": false,
-    "mo": 10
+    "mo": 10,
+    "ag": null
   },
   {
     "s": "b",
@@ -5120,7 +5441,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: ... Šimec [~] · mati: Anna Pezdirc · botri: Joannes Fillak, Catharina Kral",
     "u": true,
     "tw": false,
-    "mo": 10
+    "mo": 10,
+    "ag": null
   },
   {
     "s": "b",
@@ -5136,7 +5458,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Nicolaus Šimec · mati: Maria Klepec · botri: Stanislaus ... [~], Maria Pezderz",
     "u": true,
     "tw": false,
-    "mo": 2
+    "mo": 2,
+    "ag": null
   },
   {
     "s": "b",
@@ -5152,7 +5475,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Michael Požek · mati: Maria Pezdirc · botri: Marcus Križan, Anna Simacz",
     "u": false,
     "tw": false,
-    "mo": 10
+    "mo": 10,
+    "ag": null
   },
   {
     "s": "b",
@@ -5168,7 +5492,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Nicolaus Sunich · mati: Maria Jamcinich · botri: Michael Jakovčič, Maria Filak",
     "u": false,
     "tw": false,
-    "mo": 8
+    "mo": 8,
+    "ag": null
   },
   {
     "s": "b",
@@ -5184,7 +5509,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Peter Seselirz · mati: Anna Staresinič · botri: Nicolaus Vurich, Maria Križan",
     "u": false,
     "tw": false,
-    "mo": 11
+    "mo": 11,
+    "ag": null
   },
   {
     "s": "b",
@@ -5200,7 +5526,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Michael Brinc · mati: Anna Jurajepshich · botri: Nicolaus Brinc, Barbara Pezdirc",
     "u": false,
     "tw": false,
-    "mo": 5
+    "mo": 5,
+    "ag": null
   },
   {
     "s": "b",
@@ -5216,7 +5543,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Marcus Pezdirc · mati: Anna Citkovich · botri: Marcus Rus, Anna Pezdirc",
     "u": false,
     "tw": false,
-    "mo": 3
+    "mo": 3,
+    "ag": null
   },
   {
     "s": "b",
@@ -5232,7 +5560,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Georgius Križan · mati: Anna Križan · botri: Nicolaus Križan, Dorothea Klobučar",
     "u": false,
     "tw": false,
-    "mo": 5
+    "mo": 5,
+    "ag": null
   },
   {
     "s": "b",
@@ -5248,7 +5577,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Joannes Millek · mati: Anna Malešič · botri: Michael Jakovčič, Maria Požek",
     "u": false,
     "tw": false,
-    "mo": 11
+    "mo": 11,
+    "ag": null
   },
   {
     "s": "b",
@@ -5264,7 +5594,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Nicolaus Kambiž · mati: Catharina Požek · botri: Matheus Križan, Maria Rus",
     "u": false,
     "tw": false,
-    "mo": 4
+    "mo": 4,
+    "ag": null
   },
   {
     "s": "b",
@@ -5280,7 +5611,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Joannes Besdirz · mati: Maria Požek · botri: Joannes Pezdirc, Maria Pezdirc",
     "u": false,
     "tw": false,
-    "mo": 11
+    "mo": 11,
+    "ag": null
   },
   {
     "s": "b",
@@ -5296,7 +5628,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Matheus Jakovčič · mati: Dorothea Dragoš · botri: Joannes Millek, Dorothea Jakovčič",
     "u": false,
     "tw": false,
-    "mo": 5
+    "mo": 5,
+    "ag": null
   },
   {
     "s": "b",
@@ -5312,7 +5645,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Nicolaus Hurich · mati: Maria Pezdirc · botri: Petrus Pezdirc, Dorothea Pezdirc",
     "u": false,
     "tw": false,
-    "mo": 2
+    "mo": 2,
+    "ag": null
   },
   {
     "s": "d",
@@ -5328,7 +5662,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 65 let",
     "u": false,
     "tw": false,
-    "mo": 5
+    "mo": 5,
+    "ag": "50-69"
   },
   {
     "s": "d",
@@ -5344,7 +5679,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 4 let · »Joannis Filak f.l.«",
     "u": false,
     "tw": false,
-    "mo": 4
+    "mo": 4,
+    "ag": "1-4"
   },
   {
     "s": "d",
@@ -5360,7 +5696,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · ½ [~] let",
     "u": true,
     "tw": false,
-    "mo": 9
+    "mo": 9,
+    "ag": "<1"
   },
   {
     "s": "d",
@@ -5376,7 +5713,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · ½ let · »filia legitima …« [~]",
     "u": true,
     "tw": false,
-    "mo": 9
+    "mo": 9,
+    "ag": "<1"
   },
   {
     "s": "d",
@@ -5392,7 +5730,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 5 dni let · v viru »5 dies«",
     "u": true,
     "tw": false,
-    "mo": 6
+    "mo": 6,
+    "ag": "<1"
   },
   {
     "s": "d",
@@ -5408,7 +5747,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 65 let",
     "u": false,
     "tw": false,
-    "mo": 3
+    "mo": 3,
+    "ag": "50-69"
   },
   {
     "s": "d",
@@ -5424,7 +5764,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 70 let · Joan. Kure, parochus loci",
     "u": false,
     "tw": false,
-    "mo": 9
+    "mo": 9,
+    "ag": "70-89"
   },
   {
     "s": "d",
@@ -5440,7 +5781,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 2 dni let · v viru »2 die«",
     "u": false,
     "tw": false,
-    "mo": 5
+    "mo": 5,
+    "ag": "<1"
   },
   {
     "s": "d",
@@ -5456,7 +5798,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 4 let · »Nicolai … filia legitima«",
     "u": true,
     "tw": false,
-    "mo": 5
+    "mo": 5,
+    "ag": "1-4"
   },
   {
     "s": "d",
@@ -5472,7 +5815,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 100 let · Fran. Bogovich, coop. loci",
     "u": false,
     "tw": false,
-    "mo": 7
+    "mo": 7,
+    "ag": "90+"
   },
   {
     "s": "d",
@@ -5488,7 +5832,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · nekaj dni [~] let",
     "u": true,
     "tw": false,
-    "mo": 6
+    "mo": 6,
+    "ag": "<1"
   },
   {
     "s": "d",
@@ -5504,7 +5849,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 30 let · Fran. Bogovich, coop. loci",
     "u": false,
     "tw": false,
-    "mo": 6
+    "mo": 6,
+    "ag": "30-49"
   },
   {
     "s": "b",
@@ -5520,7 +5866,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Joannes Straus · mati: Maria Pezdirc · botri: Petrus Pezdirc, Maria Križan",
     "u": false,
     "tw": false,
-    "mo": 4
+    "mo": 4,
+    "ag": null
   },
   {
     "s": "b",
@@ -5536,7 +5883,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Georgius Križan · mati: Anna Križan · botri: Marcus Klobučar, Dorothea Križan",
     "u": false,
     "tw": false,
-    "mo": 9
+    "mo": 9,
+    "ag": null
   },
   {
     "s": "b",
@@ -5552,7 +5900,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Nicolaus Malešič · mati: Maria Filak · botri: Matheus Križan, Maria Straus",
     "u": false,
     "tw": false,
-    "mo": 10
+    "mo": 10,
+    "ag": null
   },
   {
     "s": "b",
@@ -5568,7 +5917,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Petrus Križan · mati: Maria Millek · botri: Mathias Dechlitsch, Dora Pezdirc",
     "u": false,
     "tw": false,
-    "mo": 9
+    "mo": 9,
+    "ag": null
   },
   {
     "s": "b",
@@ -5584,7 +5934,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Martinus Šimec · mati: Anna Filak · botri: Joannes Pedierz, Maria Klebušar",
     "u": false,
     "tw": false,
-    "mo": 1
+    "mo": 1,
+    "ag": null
   },
   {
     "s": "b",
@@ -5600,7 +5951,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Joannes Lukenitsch · mati: Anna Bauritsch · botri: Marcus Rus, Catharina Schin... [~]",
     "u": true,
     "tw": false,
-    "mo": 5
+    "mo": 5,
+    "ag": null
   },
   {
     "s": "b",
@@ -5616,7 +5968,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Nicolaus Brinc · mati: Catharina Križan · botri: Nicolaus Križan, Maria Požek",
     "u": false,
     "tw": false,
-    "mo": 1
+    "mo": 1,
+    "ag": null
   },
   {
     "s": "b",
@@ -5632,7 +5985,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Joannes Millek · mati: Maria Šimec · botri: Matheus Jakovčič, Maria Križan",
     "u": false,
     "tw": false,
-    "mo": 12
+    "mo": 12,
+    "ag": null
   },
   {
     "s": "b",
@@ -5648,7 +6002,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Marcus Pezdirc · mati: Dorothea Tschernitsch · botri: Matheus Križan, Maria Urik",
     "u": false,
     "tw": false,
-    "mo": 2
+    "mo": 2,
+    "ag": null
   },
   {
     "s": "b",
@@ -5664,7 +6019,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Marcus Sunenitsch · mati: Barbara Horvath · botri: Michael Jakovčič, Anna Schinitsch",
     "u": false,
     "tw": false,
-    "mo": 1
+    "mo": 1,
+    "ag": null
   },
   {
     "s": "b",
@@ -5680,7 +6036,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Marco Felezh · mati: Dora Križan · botri: Matheus Križan",
     "u": false,
     "tw": false,
-    "mo": 4
+    "mo": 4,
+    "ag": null
   },
   {
     "s": "b",
@@ -5696,7 +6053,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Marcus Klebušar · mati: Dorothea Križan · botri: Joannes Besdirz, Maria Križan",
     "u": false,
     "tw": false,
-    "mo": 2
+    "mo": 2,
+    "ag": null
   },
   {
     "s": "b",
@@ -5712,7 +6070,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Matheus Križan · mati: Dora Urik · botri: Marcus Pezdirc, Anna Pezdirc",
     "u": false,
     "tw": false,
-    "mo": 7
+    "mo": 7,
+    "ag": null
   },
   {
     "s": "b",
@@ -5728,7 +6087,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Michael Schimetz · mati: Dora Kusaritsch · botri: Mathias Pezdirc, Maria Pezdirc",
     "u": false,
     "tw": false,
-    "mo": 1
+    "mo": 1,
+    "ag": null
   },
   {
     "s": "b",
@@ -5744,7 +6104,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Matheus Križan · mati: Maria Fragosch · botri: Joannes Filak, Anna Šimec",
     "u": false,
     "tw": false,
-    "mo": 11
+    "mo": 11,
+    "ag": null
   },
   {
     "s": "b",
@@ -5760,7 +6121,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Daniel Millek · mati: Maria Jakovčič · botri: Nicolaus Jakovčič, Maria Požek",
     "u": false,
     "tw": false,
-    "mo": 2
+    "mo": 2,
+    "ag": null
   },
   {
     "s": "d",
@@ -5776,7 +6138,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 51 let · Joan Kure, parochus",
     "u": true,
     "tw": false,
-    "mo": 4
+    "mo": 4,
+    "ag": "50-69"
   },
   {
     "s": "d",
@@ -5792,7 +6155,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · [~] let",
     "u": true,
     "tw": false,
-    "mo": 8
+    "mo": 8,
+    "ag": "neznano"
   },
   {
     "s": "d",
@@ -5808,7 +6172,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 80 let",
     "u": false,
     "tw": false,
-    "mo": 11
+    "mo": 11,
+    "ag": "70-89"
   },
   {
     "s": "d",
@@ -5824,7 +6189,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 2 dni [~] let",
     "u": true,
     "tw": false,
-    "mo": 9
+    "mo": 9,
+    "ag": "<1"
   },
   {
     "s": "d",
@@ -5840,7 +6206,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 1 let",
     "u": false,
     "tw": false,
-    "mo": 8
+    "mo": 8,
+    "ag": "1-4"
   },
   {
     "s": "d",
@@ -5856,7 +6223,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m/ž · 8 dni let · v eni vrstici vpisana oba (v viru »8 dies«)",
     "u": false,
     "tw": false,
-    "mo": 1
+    "mo": 1,
+    "ag": "<1"
   },
   {
     "s": "d",
@@ -5872,7 +6240,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 35 let",
     "u": true,
     "tw": false,
-    "mo": 4
+    "mo": 4,
+    "ag": "30-49"
   },
   {
     "s": "d",
@@ -5888,7 +6257,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 2 let",
     "u": false,
     "tw": false,
-    "mo": 9
+    "mo": 9,
+    "ag": "1-4"
   },
   {
     "s": "d",
@@ -5904,7 +6274,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 48 let",
     "u": false,
     "tw": false,
-    "mo": 5
+    "mo": 5,
+    "ag": "30-49"
   },
   {
     "s": "d",
@@ -5920,7 +6291,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 80 let · Vincenz Brajer, coop.",
     "u": false,
     "tw": false,
-    "mo": 7
+    "mo": 7,
+    "ag": "70-89"
   },
   {
     "s": "d",
@@ -5936,7 +6308,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 5 let · v viru datum pred vpisom 10. 4. (Krasinec)",
     "u": true,
     "tw": false,
-    "mo": 4
+    "mo": 4,
+    "ag": "5-14"
   },
   {
     "s": "d",
@@ -5952,7 +6325,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 80 let · v viru »Dorothea Pezdirc«",
     "u": false,
     "tw": false,
-    "mo": 5
+    "mo": 5,
+    "ag": "70-89"
   },
   {
     "s": "d",
@@ -5968,7 +6342,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 60 let",
     "u": false,
     "tw": false,
-    "mo": 11
+    "mo": 11,
+    "ag": "50-69"
   },
   {
     "s": "d",
@@ -5984,7 +6359,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 14 dni let · v viru »14 dies«",
     "u": false,
     "tw": false,
-    "mo": 6
+    "mo": 6,
+    "ag": "<1"
   },
   {
     "s": "b",
@@ -6000,7 +6376,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Martinus Brinc · mati: Dorothea Jurajevčič · botri: Stanislaus Križan, Catharina Požek",
     "u": false,
     "tw": false,
-    "mo": 10
+    "mo": 10,
+    "ag": null
   },
   {
     "s": "b",
@@ -6016,7 +6393,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Nicolaus Brinc · mati: Catharina Križan · botri: Nicolaus Križan, Maria Križan",
     "u": false,
     "tw": false,
-    "mo": 8
+    "mo": 8,
+    "ag": null
   },
   {
     "s": "b",
@@ -6032,7 +6410,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Georgius Križan · mati: Dora Križan · botri: Nicolaus Šimec, Dorothea Pezdirc",
     "u": false,
     "tw": false,
-    "mo": 6
+    "mo": 6,
+    "ag": null
   },
   {
     "s": "b",
@@ -6048,7 +6427,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Nicolaus Šimec · mati: Maria Klepec · botri: Petrus Pezdirc, Maria Križan",
     "u": false,
     "tw": false,
-    "mo": 6
+    "mo": 6,
+    "ag": null
   },
   {
     "s": "b",
@@ -6064,7 +6444,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Nicolaus Brinc · mati: Maria Klebec · botri: Nicolaus Brinc, Maria Pezdirc",
     "u": false,
     "tw": false,
-    "mo": 12
+    "mo": 12,
+    "ag": null
   },
   {
     "s": "b",
@@ -6078,7 +6459,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Joannes ... [~] · mati: Anna ... [~] · botri: Marcus ... [~], Anna Šimec",
     "u": true,
     "tw": false,
-    "mo": 6
+    "mo": 6,
+    "ag": null
   },
   {
     "s": "b",
@@ -6094,7 +6476,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Matheus Jakovčič · mati: Dora Dragoš · botri: Stanislaus Milek, Anna Šimec",
     "u": false,
     "tw": false,
-    "mo": 2
+    "mo": 2,
+    "ag": null
   },
   {
     "s": "b",
@@ -6110,7 +6493,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Joannes Millek · mati: Maria Brinc · botri: Georgius Pezdirc, Barbara Jakovčič",
     "u": false,
     "tw": false,
-    "mo": 6
+    "mo": 6,
+    "ag": null
   },
   {
     "s": "b",
@@ -6126,7 +6510,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Joannes Jakovčič · mati: Dorothea Jakovčič · botri: Stanislaus Millek, Anna Šimec",
     "u": false,
     "tw": false,
-    "mo": 9
+    "mo": 9,
+    "ag": null
   },
   {
     "s": "b",
@@ -6142,7 +6527,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Georgius Milach · mati: Catharina · botri: Nicolaus Urik, Anna Šimec",
     "u": false,
     "tw": false,
-    "mo": 2
+    "mo": 2,
+    "ag": null
   },
   {
     "s": "b",
@@ -6158,7 +6544,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Nicolaus Kambiž · mati: Catharina Požek · botri: Georgius Križan, Maria Križan",
     "u": false,
     "tw": false,
-    "mo": 12
+    "mo": 12,
+    "ag": null
   },
   {
     "s": "b",
@@ -6174,7 +6561,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Michael Požek · mati: Maria Pezdirc · botri: Joannes Šimec, Maria Mileg",
     "u": false,
     "tw": false,
-    "mo": 6
+    "mo": 6,
+    "ag": null
   },
   {
     "s": "b",
@@ -6190,7 +6578,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Matheus Pezdirc · mati: Maria Jaklič · botri: Joannes Pezdirc, Dorothea Pezdirc",
     "u": false,
     "tw": false,
-    "mo": 11
+    "mo": 11,
+    "ag": null
   },
   {
     "s": "b",
@@ -6206,7 +6595,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Joannes Pezdirc · mati: Maria Požek · botri: Matheus Pezdirc, Anna Pezdirc",
     "u": false,
     "tw": false,
-    "mo": 11
+    "mo": 11,
+    "ag": null
   },
   {
     "s": "b",
@@ -6222,7 +6612,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Matheus ... [~] · mati: Barbara Gerdeschitsch · botri: Georgius Klebušar, Dorothea Jakovčič",
     "u": true,
     "tw": false,
-    "mo": 12
+    "mo": 12,
+    "ag": null
   },
   {
     "s": "b",
@@ -6238,7 +6629,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Nicolaus Jakovčič · mati: Anna Brinc · botri: Joannes Filak, Anna Šimec",
     "u": false,
     "tw": false,
-    "mo": 7
+    "mo": 7,
+    "ag": null
   },
   {
     "s": "b",
@@ -6254,7 +6646,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Matheus Križan · mati: Catharina Mihelič · botri: Petrus Filak, Anna Filak",
     "u": true,
     "tw": false,
-    "mo": 7
+    "mo": 7,
+    "ag": null
   },
   {
     "s": "b",
@@ -6270,7 +6663,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Mathaeus Jakovčič · mati: Dorothea Bukovez · botri: Joannes Klebec, Anna Filak",
     "u": false,
     "tw": false,
-    "mo": 9
+    "mo": 9,
+    "ag": null
   },
   {
     "s": "b",
@@ -6286,7 +6680,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Jakobus Stipanič · mati: Anna Kambič · botri: Petrus Pezdirc, Anna Klepec",
     "u": false,
     "tw": false,
-    "mo": 11
+    "mo": 11,
+    "ag": null
   },
   {
     "s": "b",
@@ -6302,7 +6697,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Nicolaus Šimec · mati: Maria Horvath · botri: Matheus Jakovčič, Maria Križan",
     "u": false,
     "tw": false,
-    "mo": 11
+    "mo": 11,
+    "ag": null
   },
   {
     "s": "b",
@@ -6318,7 +6714,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Martinus Galathin · mati: Maria Ott · botri: Georgius Šimec, Dora Filak",
     "u": false,
     "tw": false,
-    "mo": 12
+    "mo": 12,
+    "ag": null
   },
   {
     "s": "b",
@@ -6334,7 +6731,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Matheus Šimec · mati: Catharina Jurajevčič · botri: Stanislaus Križan, Anna Šimec",
     "u": false,
     "tw": false,
-    "mo": 12
+    "mo": 12,
+    "ag": null
   },
   {
     "s": "b",
@@ -6350,7 +6748,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Georgius Zwitkovitsch · mati: Maria Schona · botri: Joannes Jurajevčič, Maria Tomas",
     "u": false,
     "tw": false,
-    "mo": 10
+    "mo": 10,
+    "ag": null
   },
   {
     "s": "b",
@@ -6366,7 +6765,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Joannes Brula · mati: Maria Pezdirc · botri: Georgius Lapauz, Maria Šimec",
     "u": false,
     "tw": false,
-    "mo": 10
+    "mo": 10,
+    "ag": null
   },
   {
     "s": "b",
@@ -6382,7 +6782,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Petrus Križan · mati: Maria Adleritsch · botri: Matheus ... [~], Dora Pezderka",
     "u": true,
     "tw": false,
-    "mo": 11
+    "mo": 11,
+    "ag": null
   },
   {
     "s": "b",
@@ -6398,7 +6799,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Michael Brinc · mati: Dorothea Steier · botri: Georgius Križan, Barbara Besdirz",
     "u": false,
     "tw": false,
-    "mo": 5
+    "mo": 5,
+    "ag": null
   },
   {
     "s": "b",
@@ -6414,7 +6816,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Nicolaus Urik · mati: Maria Pezdirc · botri: Joannes Pezdirc",
     "u": false,
     "tw": false,
-    "mo": 2
+    "mo": 2,
+    "ag": null
   },
   {
     "s": "b",
@@ -6430,7 +6833,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Stanislaus Kral · mati: Catharina Lukinič · botri: Joannes Lukinič, Maria Kral",
     "u": false,
     "tw": false,
-    "mo": 9
+    "mo": 9,
+    "ag": null
   },
   {
     "s": "d",
@@ -6444,7 +6848,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 2 mes. let · v viru »2 menses«; hišna št. ni vpisana",
     "u": false,
     "tw": false,
-    "mo": 4
+    "mo": 4,
+    "ag": "<1"
   },
   {
     "s": "d",
@@ -6460,7 +6865,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 21 let · Vincenz Brajer, coop.",
     "u": false,
     "tw": false,
-    "mo": 5
+    "mo": 5,
+    "ag": "15-29"
   },
   {
     "s": "d",
@@ -6476,7 +6882,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 2 mes. let · v viru »2 menses«",
     "u": true,
     "tw": false,
-    "mo": 3
+    "mo": 3,
+    "ag": "<1"
   },
   {
     "s": "d",
@@ -6492,7 +6899,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 4 let · v viru »Anna Fesdiz«; Vincenz Brajer, coop.",
     "u": false,
     "tw": false,
-    "mo": 8
+    "mo": 8,
+    "ag": "1-4"
   },
   {
     "s": "d",
@@ -6508,7 +6916,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 1½ let",
     "u": false,
     "tw": false,
-    "mo": 6
+    "mo": 6,
+    "ag": "1-4"
   },
   {
     "s": "d",
@@ -6524,7 +6933,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 45 let · Michael Mallitsch, coop.",
     "u": false,
     "tw": false,
-    "mo": 10
+    "mo": 10,
+    "ag": "30-49"
   },
   {
     "s": "d",
@@ -6540,7 +6950,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 35 let · Joan Kure, parochus",
     "u": true,
     "tw": false,
-    "mo": 10
+    "mo": 10,
+    "ag": "30-49"
   },
   {
     "s": "d",
@@ -6556,7 +6967,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 45 let",
     "u": false,
     "tw": false,
-    "mo": 3
+    "mo": 3,
+    "ag": "30-49"
   },
   {
     "s": "b",
@@ -6572,7 +6984,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: ... Križan · mati: Anna Križan · botri: Nicolaus Križan, Dora Klobučar",
     "u": false,
     "tw": false,
-    "mo": 12
+    "mo": 12,
+    "ag": null
   },
   {
     "s": "b",
@@ -6588,7 +7001,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Georgius Šimec · mati: Margaretha Marentič · botri: Petrus Klobučar, Maria Pezdirc",
     "u": false,
     "tw": false,
-    "mo": 9
+    "mo": 9,
+    "ag": null
   },
   {
     "s": "b",
@@ -6604,7 +7018,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Joannes Šimec · mati: Anna Pezdirc · botri: Petrus Pezdirc, Maria Križan",
     "u": false,
     "tw": false,
-    "mo": 4
+    "mo": 4,
+    "ag": null
   },
   {
     "s": "b",
@@ -6620,7 +7035,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Nicolaus Leparec · mati: Maria Brinc · botri: Petrus Pezdirc, Maria Križan",
     "u": false,
     "tw": false,
-    "mo": 9
+    "mo": 9,
+    "ag": null
   },
   {
     "s": "b",
@@ -6636,7 +7052,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Josephus Shupkitsch · mati: Maria ... [~] · botri: Paulus Pozman [~]",
     "u": true,
     "tw": false,
-    "mo": 9
+    "mo": 9,
+    "ag": null
   },
   {
     "s": "b",
@@ -6652,7 +7069,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Nicolaus Križan · mati: Dorothea Filak · botri: Nicolaus Brinc, Maria Pezdirc",
     "u": false,
     "tw": false,
-    "mo": 3
+    "mo": 3,
+    "ag": null
   },
   {
     "s": "b",
@@ -6668,7 +7086,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Marcus Lukinič · mati: Dora Horvat · botri: Michael Jakovčič, Anna Šimec",
     "u": false,
     "tw": false,
-    "mo": 9
+    "mo": 9,
+    "ag": null
   },
   {
     "s": "b",
@@ -6684,7 +7103,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Nicolaus Brula · mati: Anna Jurajevčič · botri: Joannes Pezdirc, Maria Šimec",
     "u": false,
     "tw": false,
-    "mo": 9
+    "mo": 9,
+    "ag": null
   },
   {
     "s": "b",
@@ -6700,7 +7120,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Marius Filak · mati: Maria Starešinič · botri: Nicolaus Jakovčič, Maria Urik",
     "u": false,
     "tw": false,
-    "mo": 1
+    "mo": 1,
+    "ag": null
   },
   {
     "s": "b",
@@ -6716,7 +7137,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Georgius Klobučar · mati: Catharina Fald · botri: Joannes Pezdirc, Maria Križan",
     "u": false,
     "tw": false,
-    "mo": 3
+    "mo": 3,
+    "ag": null
   },
   {
     "s": "b",
@@ -6732,7 +7154,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Marcus Pezdirc · mati: Dorothea Tschernitsch · botri: Matheus Križan, Maria Pezdirc",
     "u": false,
     "tw": false,
-    "mo": 11
+    "mo": 11,
+    "ag": null
   },
   {
     "s": "b",
@@ -6748,7 +7171,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Matheus Križan · mati: Dora Urik · botri: Matheus Pezdirc, Maria Šimonič",
     "u": false,
     "tw": false,
-    "mo": 11
+    "mo": 11,
+    "ag": null
   },
   {
     "s": "b",
@@ -6764,7 +7188,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Marcus Šimec · mati: Anna Kral · botri: Marcus Šimec, Maria Klobučar",
     "u": false,
     "tw": false,
-    "mo": 10
+    "mo": 10,
+    "ag": null
   },
   {
     "s": "b",
@@ -6780,7 +7205,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Marcus Šimec · mati: Anna Filak · botri: Petrus Klobučar, Maria Pezdirc",
     "u": false,
     "tw": false,
-    "mo": 4
+    "mo": 4,
+    "ag": null
   },
   {
     "s": "b",
@@ -6796,7 +7222,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: ... Jakovčič · mati: Dora Dragoš · botri: Stanislaus Millek, Anna Šimec",
     "u": false,
     "tw": false,
-    "mo": 12
+    "mo": 12,
+    "ag": null
   },
   {
     "s": "b",
@@ -6812,7 +7239,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Joannes Millek · mati: Anna Malešič · botri: Michael Požek, Maria Križan",
     "u": false,
     "tw": false,
-    "mo": 3
+    "mo": 3,
+    "ag": null
   },
   {
     "s": "b",
@@ -6828,7 +7256,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Georgius Malešič · mati: Catharina Muorin · botri: Petrus Šimec, Dora Križan",
     "u": false,
     "tw": false,
-    "mo": 5
+    "mo": 5,
+    "ag": null
   },
   {
     "s": "b",
@@ -6844,7 +7273,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Nicolaus Urik · mati: Maria Pezdirc · botri: Petrus Pezdirc, Maria Pezdirc",
     "u": false,
     "tw": false,
-    "mo": 3
+    "mo": 3,
+    "ag": null
   },
   {
     "s": "b",
@@ -6860,7 +7290,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Nicolaus Požek · mati: Catharina Šimec · botri: Joannes Šimec, Anna Millek",
     "u": false,
     "tw": false,
-    "mo": 8
+    "mo": 8,
+    "ag": null
   },
   {
     "s": "b",
@@ -6876,7 +7307,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Joannes Wurich · mati: Maria Klepec · botri: Georgius Straus, Maria Filak",
     "u": false,
     "tw": false,
-    "mo": 7
+    "mo": 7,
+    "ag": null
   },
   {
     "s": "b",
@@ -6892,7 +7324,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Matheus Filak · mati: Anna Jakovčič · botri: Joannes Pezdirc, Maria Rus",
     "u": false,
     "tw": false,
-    "mo": 2
+    "mo": 2,
+    "ag": null
   },
   {
     "s": "d",
@@ -6908,7 +7341,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 7 let",
     "u": false,
     "tw": false,
-    "mo": 3
+    "mo": 3,
+    "ag": "5-14"
   },
   {
     "s": "d",
@@ -6924,7 +7358,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 1 let",
     "u": false,
     "tw": false,
-    "mo": 5
+    "mo": 5,
+    "ag": "1-4"
   },
   {
     "s": "d",
@@ -6940,7 +7375,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 40 let",
     "u": true,
     "tw": false,
-    "mo": 6
+    "mo": 6,
+    "ag": "30-49"
   },
   {
     "s": "d",
@@ -6956,7 +7392,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 28 let",
     "u": false,
     "tw": false,
-    "mo": 3
+    "mo": 3,
+    "ag": "15-29"
   },
   {
     "s": "d",
@@ -6972,7 +7409,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 6 mes. let · Michael Mallitsch, coop.",
     "u": false,
     "tw": false,
-    "mo": 5
+    "mo": 5,
+    "ag": "<1"
   },
   {
     "s": "d",
@@ -6988,7 +7426,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 2½ let · v viru »Ivan Pezdirc«",
     "u": false,
     "tw": false,
-    "mo": 3
+    "mo": 3,
+    "ag": "1-4"
   },
   {
     "s": "d",
@@ -7004,7 +7443,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 1½ let · Joan Kure, parochus",
     "u": true,
     "tw": false,
-    "mo": 4
+    "mo": 4,
+    "ag": "1-4"
   },
   {
     "s": "d",
@@ -7020,7 +7460,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 1 let",
     "u": false,
     "tw": false,
-    "mo": 4
+    "mo": 4,
+    "ag": "1-4"
   },
   {
     "s": "d",
@@ -7036,7 +7477,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 1 let",
     "u": false,
     "tw": false,
-    "mo": 3
+    "mo": 3,
+    "ag": "1-4"
   },
   {
     "s": "d",
@@ -7052,7 +7494,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · ½ let · v viru »Cathy PesdorZ«",
     "u": false,
     "tw": false,
-    "mo": 5
+    "mo": 5,
+    "ag": "<1"
   },
   {
     "s": "d",
@@ -7068,7 +7511,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · ½ let",
     "u": false,
     "tw": false,
-    "mo": 5
+    "mo": 5,
+    "ag": "<1"
   },
   {
     "s": "d",
@@ -7084,7 +7528,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 1½ let",
     "u": false,
     "tw": false,
-    "mo": 4
+    "mo": 4,
+    "ag": "1-4"
   },
   {
     "s": "d",
@@ -7100,7 +7545,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 2½ let",
     "u": false,
     "tw": false,
-    "mo": 7
+    "mo": 7,
+    "ag": "1-4"
   },
   {
     "s": "d",
@@ -7116,7 +7562,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 70 let · v viru »Marko Pezdirc«",
     "u": false,
     "tw": false,
-    "mo": 12
+    "mo": 12,
+    "ag": "70-89"
   },
   {
     "s": "d",
@@ -7132,7 +7579,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 6 [~] let · enota starosti v viru nečitljiva",
     "u": true,
     "tw": false,
-    "mo": 5
+    "mo": 5,
+    "ag": "5-14"
   },
   {
     "s": "d",
@@ -7148,7 +7596,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · ½ let",
     "u": false,
     "tw": false,
-    "mo": 3
+    "mo": 3,
+    "ag": "<1"
   },
   {
     "s": "d",
@@ -7164,7 +7613,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 50 let",
     "u": false,
     "tw": false,
-    "mo": 9
+    "mo": 9,
+    "ag": "50-69"
   },
   {
     "s": "d",
@@ -7180,7 +7630,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 2½ let",
     "u": false,
     "tw": false,
-    "mo": 2
+    "mo": 2,
+    "ag": "1-4"
   },
   {
     "s": "b",
@@ -7196,7 +7647,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Stanislaus Kraill · mati: Catharina Lukinič · botri: Joannes Lukinič, Catharina Šimec",
     "u": false,
     "tw": false,
-    "mo": 11
+    "mo": 11,
+    "ag": null
   },
   {
     "s": "b",
@@ -7212,7 +7664,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Stanislaus Millek · mati: Maria Jakovčič · botri: Matheus Jakovčič, Catharina Požek",
     "u": false,
     "tw": false,
-    "mo": 10
+    "mo": 10,
+    "ag": null
   },
   {
     "s": "b",
@@ -7228,7 +7681,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Georgius Klobučar · mati: Catharina Urik · botri: Joannes Pezdirc, Maria Križan",
     "u": false,
     "tw": false,
-    "mo": 6
+    "mo": 6,
+    "ag": null
   },
   {
     "s": "b",
@@ -7244,7 +7698,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Matheus Pezdirc · mati: Dorothea Dragoš · botri: Petrus Dragoš, Dorothea Ulich",
     "u": false,
     "tw": false,
-    "mo": 11
+    "mo": 11,
+    "ag": null
   },
   {
     "s": "b",
@@ -7260,7 +7715,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Nicolaus Brinc · mati: Maria Klebec · botri: Nicolaus Brinc, Dora Pezdirc",
     "u": false,
     "tw": false,
-    "mo": 6
+    "mo": 6,
+    "ag": null
   },
   {
     "s": "b",
@@ -7276,7 +7732,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Petrus Pezdirc · mati: Anna Marešinič · botri: Nicolaus Urik, Maria Križan",
     "u": false,
     "tw": false,
-    "mo": 6
+    "mo": 6,
+    "ag": null
   },
   {
     "s": "b",
@@ -7292,7 +7749,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Joannes Križan · mati: Anna Tašič · botri: Georgius Šimec, Anna Filak",
     "u": false,
     "tw": false,
-    "mo": 4
+    "mo": 4,
+    "ag": null
   },
   {
     "s": "b",
@@ -7308,7 +7766,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Michael Šimec · mati: Dorothea Lukinič · botri: Petrus Pezdirc, Dorothea Pezdirc",
     "u": false,
     "tw": false,
-    "mo": 10
+    "mo": 10,
+    "ag": null
   },
   {
     "s": "b",
@@ -7324,7 +7783,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Nicolaus Brinc · mati: Catharina Križan · botri: Nicolaus Križan, Maria Križan",
     "u": false,
     "tw": false,
-    "mo": 5
+    "mo": 5,
+    "ag": null
   },
   {
     "s": "b",
@@ -7340,7 +7800,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: ... Filak · mati: Anna Kambič · botri: Nicolaus Jakovčič, Catharina Šimec",
     "u": false,
     "tw": false,
-    "mo": 2
+    "mo": 2,
+    "ag": null
   },
   {
     "s": "b",
@@ -7356,7 +7817,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: ... Brinc · mati: Dorothea Jurajevčič · botri: Marcus Rus, Catharina Požek",
     "u": false,
     "tw": false,
-    "mo": 1
+    "mo": 1,
+    "ag": null
   },
   {
     "s": "b",
@@ -7372,7 +7834,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: ... Millek · mati: Maria Šimec · botri: Michael Požek, Anna Šimec",
     "u": false,
     "tw": false,
-    "mo": 2
+    "mo": 2,
+    "ag": null
   },
   {
     "s": "b",
@@ -7388,7 +7851,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Matheus Pezdirc · mati: Maria Saklarič · botri: Marcus Pezdirc, Maria Pezdirc",
     "u": false,
     "tw": false,
-    "mo": 11
+    "mo": 11,
+    "ag": null
   },
   {
     "s": "b",
@@ -7404,7 +7868,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Joannes Jakovčič · mati: Anna Kambiž · botri: Michael Jakovčič, Maria Filak",
     "u": false,
     "tw": false,
-    "mo": 12
+    "mo": 12,
+    "ag": null
   },
   {
     "s": "b",
@@ -7420,7 +7885,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Joannes Jankovič · mati: Dorothea Jakovčič · botri: Stanislaus Millek, Anna Šimec",
     "u": false,
     "tw": false,
-    "mo": 7
+    "mo": 7,
+    "ag": null
   },
   {
     "s": "b",
@@ -7436,7 +7902,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Nicolaus Šunič · mati: Maria Horvat · botri: Joannes Jakovčič, Maria Križan",
     "u": false,
     "tw": false,
-    "mo": 5
+    "mo": 5,
+    "ag": null
   },
   {
     "s": "b",
@@ -7452,7 +7919,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Matheus Križan · mati: Catharina Purič · botri: Nicolaus Filak, Anna Filak",
     "u": false,
     "tw": false,
-    "mo": 6
+    "mo": 6,
+    "ag": null
   },
   {
     "s": "b",
@@ -7466,7 +7934,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Ignatius Lipp · mati: Gertrud Magyar · botri: Antonius Ott, Maria Križan",
     "u": false,
     "tw": false,
-    "mo": 6
+    "mo": 6,
+    "ag": null
   },
   {
     "s": "d",
@@ -7480,7 +7949,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 2 let",
     "u": true,
     "tw": false,
-    "mo": 6
+    "mo": 6,
+    "ag": "1-4"
   },
   {
     "s": "d",
@@ -7496,7 +7966,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 50 let",
     "u": false,
     "tw": false,
-    "mo": 4
+    "mo": 4,
+    "ag": "50-69"
   },
   {
     "s": "d",
@@ -7512,7 +7983,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 17 let · »Portans aquam cecidit et post … obiit« [~]",
     "u": true,
     "tw": false,
-    "mo": 10
+    "mo": 10,
+    "ag": "15-29"
   },
   {
     "s": "d",
@@ -7528,7 +8000,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 65 let",
     "u": true,
     "tw": false,
-    "mo": 1
+    "mo": 1,
+    "ag": "50-69"
   },
   {
     "s": "d",
@@ -7544,7 +8017,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 6 let · hydropicus",
     "u": false,
     "tw": false,
-    "mo": 11
+    "mo": 11,
+    "ag": "5-14"
   },
   {
     "s": "d",
@@ -7558,7 +8032,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 70 let",
     "u": true,
     "tw": false,
-    "mo": 6
+    "mo": 6,
+    "ag": "70-89"
   },
   {
     "s": "d",
@@ -7574,7 +8049,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 3½ let · hydropicus [~]",
     "u": true,
     "tw": false,
-    "mo": 12
+    "mo": 12,
+    "ag": "1-4"
   },
   {
     "s": "d",
@@ -7590,7 +8066,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 5 dni let · Debilitas; v viru »Matthaus Pezdirc«",
     "u": false,
     "tw": false,
-    "mo": 12
+    "mo": 12,
+    "ag": "<1"
   },
   {
     "s": "d",
@@ -7606,7 +8083,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 80 let",
     "u": false,
     "tw": false,
-    "mo": 4
+    "mo": 4,
+    "ag": "70-89"
   },
   {
     "s": "d",
@@ -7622,7 +8100,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 2½ let · hydropicus",
     "u": false,
     "tw": false,
-    "mo": 10
+    "mo": 10,
+    "ag": "1-4"
   },
   {
     "s": "d",
@@ -7638,7 +8117,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 1 let",
     "u": false,
     "tw": false,
-    "mo": 6
+    "mo": 6,
+    "ag": "1-4"
   },
   {
     "s": "d",
@@ -7654,7 +8134,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · ¾ let",
     "u": false,
     "tw": false,
-    "mo": 7
+    "mo": 7,
+    "ag": "<1"
   },
   {
     "s": "d",
@@ -7670,7 +8151,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 1½ let",
     "u": false,
     "tw": false,
-    "mo": 2
+    "mo": 2,
+    "ag": "1-4"
   },
   {
     "s": "b",
@@ -7684,7 +8166,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Nicolaus Požek · mati: Catharina Šimec · botri: Stanislaus Millek, Maria Urik",
     "u": false,
     "tw": false,
-    "mo": 11
+    "mo": 11,
+    "ag": null
   },
   {
     "s": "b",
@@ -7700,7 +8183,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Matheus Jakovčič · mati: Dora Dragoš · botri: Stanislaus Millek, Anna Šimec",
     "u": false,
     "tw": false,
-    "mo": 4
+    "mo": 4,
+    "ag": null
   },
   {
     "s": "b",
@@ -7716,7 +8200,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Michael Požek · mati: Maria Pezdirc · botri: Stanislaus Millek, Maria Millek",
     "u": false,
     "tw": false,
-    "mo": 5
+    "mo": 5,
+    "ag": null
   },
   {
     "s": "b",
@@ -7732,7 +8217,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Georgius Klobučar · mati: Catharina Urik · botri: Marcus Rus, Dora Urik",
     "u": false,
     "tw": false,
-    "mo": 4
+    "mo": 4,
+    "ag": null
   },
   {
     "s": "b",
@@ -7748,7 +8234,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Georgius Šimec · mati: Maria Marentič · botri: Joannes Pezdirc, Maria Klobučar",
     "u": false,
     "tw": false,
-    "mo": 1
+    "mo": 1,
+    "ag": null
   },
   {
     "s": "b",
@@ -7764,7 +8251,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Joannes Pezdirc · mati: Maria Požek · botri: Matheus Pezdirc, Dorothea Purič",
     "u": false,
     "tw": false,
-    "mo": 2
+    "mo": 2,
+    "ag": null
   },
   {
     "s": "b",
@@ -7780,7 +8268,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Marcus Lukinič · mati: Dora Horvat · botri: Nicolaus Šunič, Anna Šimec",
     "u": false,
     "tw": false,
-    "mo": 11
+    "mo": 11,
+    "ag": null
   },
   {
     "s": "b",
@@ -7796,7 +8285,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Jakobus Stipanič · mati: Anna Kambiž · botri: Marcus Rus, Anna Pezdirc",
     "u": false,
     "tw": false,
-    "mo": 3
+    "mo": 3,
+    "ag": null
   },
   {
     "s": "b",
@@ -7812,7 +8302,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Matheus Filak · mati: Anna Jakovčič · botri: Joannes Pezdirc, Maria Rus",
     "u": false,
     "tw": false,
-    "mo": 7
+    "mo": 7,
+    "ag": null
   },
   {
     "s": "b",
@@ -7828,7 +8319,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Joannes Brinc · mati: Maria Straus · botri: Nicolaus Križan, Maria Križan",
     "u": false,
     "tw": false,
-    "mo": 3
+    "mo": 3,
+    "ag": null
   },
   {
     "s": "b",
@@ -7844,7 +8336,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Joannes Malešič · mati: Catharina Jakovčič · botri: Matheus Križan, Anna Straus",
     "u": false,
     "tw": false,
-    "mo": 3
+    "mo": 3,
+    "ag": null
   },
   {
     "s": "b",
@@ -7860,7 +8353,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Thomas Oswald · mati: Lucia Rusec · botri: Matheus Filak, Maria Urik",
     "u": false,
     "tw": false,
-    "mo": 3
+    "mo": 3,
+    "ag": null
   },
   {
     "s": "b",
@@ -7876,7 +8370,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Joannes Križan · mati: Anna Tašič · botri: Petrus Filak, Catharina Šimec",
     "u": false,
     "tw": false,
-    "mo": 11
+    "mo": 11,
+    "ag": null
   },
   {
     "s": "b",
@@ -7892,7 +8387,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Georgius Cvitkovič · mati: Maria Šunič · botri: Matheus Jurajevčič, Maria Tomas",
     "u": false,
     "tw": false,
-    "mo": 5
+    "mo": 5,
+    "ag": null
   },
   {
     "s": "b",
@@ -7908,7 +8404,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Georgius Šimec · mati: Catharina Filak · botri: Nicolaus Jakovčič, Anna Filak",
     "u": false,
     "tw": false,
-    "mo": 2
+    "mo": 2,
+    "ag": null
   },
   {
     "s": "b",
@@ -7924,7 +8421,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Marcus Šimec · mati: Anna Filak · botri: Marcus Klobučar, Dora Pezdirc",
     "u": false,
     "tw": false,
-    "mo": 11
+    "mo": 11,
+    "ag": null
   },
   {
     "s": "b",
@@ -7940,7 +8438,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Matheus Križan · mati: Dorothea Urik · botri: Marcus Pezdirc, Maria Pezdirc",
     "u": false,
     "tw": false,
-    "mo": 9
+    "mo": 9,
+    "ag": null
   },
   {
     "s": "b",
@@ -7956,7 +8455,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Michael Brinc · mati: Barbara Steier · botri: Nicolaus Brinc, Barbara Pezdirc",
     "u": false,
     "tw": false,
-    "mo": 1
+    "mo": 1,
+    "ag": null
   },
   {
     "s": "b",
@@ -7972,7 +8472,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Georgius Križan · mati: Dorothea Križan · botri: Nicolaus Šimec, Dorothea Pezdirc",
     "u": false,
     "tw": false,
-    "mo": 5
+    "mo": 5,
+    "ag": null
   },
   {
     "s": "d",
@@ -7988,7 +8489,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 6 mes. let · Debilitas",
     "u": false,
     "tw": false,
-    "mo": 8
+    "mo": 8,
+    "ag": "<1"
   },
   {
     "s": "d",
@@ -8002,7 +8504,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 70 let · Senectus; hišna št. ni vpisana",
     "u": false,
     "tw": false,
-    "mo": 4
+    "mo": 4,
+    "ag": "70-89"
   },
   {
     "s": "d",
@@ -8018,7 +8521,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 52 let · Debilitas; v viru »Stanislaus Pezdirc«; Joan Kure, parochus",
     "u": false,
     "tw": false,
-    "mo": 2
+    "mo": 2,
+    "ag": "50-69"
   },
   {
     "s": "d",
@@ -8034,7 +8538,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 2 mes. let · Debilitas",
     "u": false,
     "tw": false,
-    "mo": 7
+    "mo": 7,
+    "ag": "<1"
   },
   {
     "s": "d",
@@ -8050,7 +8555,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 41 let · Debilitas",
     "u": false,
     "tw": false,
-    "mo": 5
+    "mo": 5,
+    "ag": "30-49"
   },
   {
     "s": "d",
@@ -8066,7 +8572,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 80 let · Senectus",
     "u": true,
     "tw": false,
-    "mo": 6
+    "mo": 6,
+    "ag": "70-89"
   },
   {
     "s": "d",
@@ -8080,7 +8587,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 42 let · Cancrena; hišna št. ni vpisana",
     "u": true,
     "tw": false,
-    "mo": 3
+    "mo": 3,
+    "ag": "30-49"
   },
   {
     "s": "b",
@@ -8096,7 +8604,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Michael Brinc · mati: Barbara Steier · botri: Nicolaus Brinc, Dora Pezdirc",
     "u": false,
     "tw": false,
-    "mo": 8
+    "mo": 8,
+    "ag": null
   },
   {
     "s": "b",
@@ -8112,7 +8621,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Joannes Klebec · mati: Maria Brinc · botri: Georgius Pezdirc, Dora Jakovčič",
     "u": false,
     "tw": false,
-    "mo": 2
+    "mo": 2,
+    "ag": null
   },
   {
     "s": "b",
@@ -8128,7 +8638,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Nicolaus Urik · mati: Maria Pezdirc · botri: Petrus Urik, Dora Pezdirc",
     "u": false,
     "tw": false,
-    "mo": 4
+    "mo": 4,
+    "ag": null
   },
   {
     "s": "b",
@@ -8144,7 +8655,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Marcus Klobučar · mati: Dora Križan · botri: Marcus Rus, Anna Pezdirc",
     "u": false,
     "tw": false,
-    "mo": 5
+    "mo": 5,
+    "ag": null
   },
   {
     "s": "b",
@@ -8160,7 +8672,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Matheus Pezdirc · mati: Maria Jakovčič · botri: Joannes Pezdirc, Dora Pezdirc",
     "u": false,
     "tw": false,
-    "mo": 10
+    "mo": 10,
+    "ag": null
   },
   {
     "s": "b",
@@ -8176,7 +8689,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Marcus Brinc · mati: Dora Cvitkovič · botri: Michael Požek, Maria Kraill",
     "u": false,
     "tw": false,
-    "mo": 10
+    "mo": 10,
+    "ag": null
   },
   {
     "s": "b",
@@ -8192,7 +8706,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Petrus Filak · mati: Maria Šimec · botri: Marcus Rus, Dorothea Urik",
     "u": false,
     "tw": false,
-    "mo": 9
+    "mo": 9,
+    "ag": null
   },
   {
     "s": "b",
@@ -8208,7 +8723,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Georgius Straus · mati: Anna Dragoš · botri: Petrus Pezdirc, Maria Rus",
     "u": false,
     "tw": false,
-    "mo": 2
+    "mo": 2,
+    "ag": null
   },
   {
     "s": "b",
@@ -8224,7 +8740,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Georgius Križan · mati: Anna Križan · botri: Nicolaus Križan, Maria Kraill",
     "u": false,
     "tw": false,
-    "mo": 10
+    "mo": 10,
+    "ag": null
   },
   {
     "s": "b",
@@ -8240,7 +8757,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Joannes Šimec · mati: Anna Pezdirc · botri: Petrus Pezdirc, Maria Rus",
     "u": false,
     "tw": false,
-    "mo": 2
+    "mo": 2,
+    "ag": null
   },
   {
     "s": "b",
@@ -8256,7 +8774,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Matheus Šunič · mati: Dora Gerdešič · botri: Michael Jakovčič, Catharina Klobučar",
     "u": false,
     "tw": false,
-    "mo": 1
+    "mo": 1,
+    "ag": null
   },
   {
     "s": "b",
@@ -8272,7 +8791,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Blasius Rezar · mati: Maria Požek · botri: Joannes Hočevar, Maria Hočevar",
     "u": false,
     "tw": false,
-    "mo": 10
+    "mo": 10,
+    "ag": null
   },
   {
     "s": "d",
@@ -8288,7 +8808,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 60 let · Senectus",
     "u": false,
     "tw": false,
-    "mo": 6
+    "mo": 6,
+    "ag": "50-69"
   },
   {
     "s": "d",
@@ -8304,7 +8825,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 32 let · hectica",
     "u": false,
     "tw": false,
-    "mo": 5
+    "mo": 5,
+    "ag": "30-49"
   },
   {
     "s": "d",
@@ -8320,7 +8842,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 47 let · Calores",
     "u": false,
     "tw": false,
-    "mo": 8
+    "mo": 8,
+    "ag": "30-49"
   },
   {
     "s": "d",
@@ -8336,7 +8859,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 4 let · hydropi; Michael Mallitsch, coop.",
     "u": false,
     "tw": false,
-    "mo": 1
+    "mo": 1,
+    "ag": "1-4"
   },
   {
     "s": "d",
@@ -8352,7 +8876,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 28 let · in partu",
     "u": false,
     "tw": false,
-    "mo": 10
+    "mo": 10,
+    "ag": "15-29"
   },
   {
     "s": "d",
@@ -8368,7 +8893,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 50 let · febres; Michael Mallitsch, coop.",
     "u": true,
     "tw": false,
-    "mo": 10
+    "mo": 10,
+    "ag": "50-69"
   },
   {
     "s": "b",
@@ -8384,7 +8910,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Matheus Križan · mati: Dora Urik · botri: Matheus Pezdirc, Anna Pezdirc",
     "u": false,
     "tw": false,
-    "mo": 12
+    "mo": 12,
+    "ag": null
   },
   {
     "s": "b",
@@ -8400,7 +8927,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Joannes Millek · mati: Anna Malešič · botri: Michael Požek, Maria Križan",
     "u": false,
     "tw": false,
-    "mo": 1
+    "mo": 1,
+    "ag": null
   },
   {
     "s": "b",
@@ -8416,7 +8944,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Matheus Hudič · mati: Dora Klepec · botri: Matheus Križan, Anna Jakovčič",
     "u": false,
     "tw": false,
-    "mo": 2
+    "mo": 2,
+    "ag": null
   },
   {
     "s": "b",
@@ -8432,7 +8961,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Matheus Jakovčič · mati: Dora Dragoš · botri: Stanislaus Millek, Anna Šimec",
     "u": false,
     "tw": false,
-    "mo": 10
+    "mo": 10,
+    "ag": null
   },
   {
     "s": "b",
@@ -8448,7 +8978,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Georgius Križan · mati: Catharina Jaklič · botri: Nicolaus Križan, Maria Kraill",
     "u": false,
     "tw": false,
-    "mo": 10
+    "mo": 10,
+    "ag": null
   },
   {
     "s": "b",
@@ -8464,7 +8995,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Joannes Brinc · mati: Maria Straus · botri: Nicolaus Križan, Maria Križan",
     "u": false,
     "tw": false,
-    "mo": 12
+    "mo": 12,
+    "ag": null
   },
   {
     "s": "b",
@@ -8480,7 +9012,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Nicolaus Brinc · mati: Catharina Križan · botri: Nicolaus Križan, Maria Križan",
     "u": false,
     "tw": false,
-    "mo": 9
+    "mo": 9,
+    "ag": null
   },
   {
     "s": "b",
@@ -8496,7 +9029,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Petrus Križan · mati: Maria Millek · botri: Matheus Dehlič, Dora Pezdirc",
     "u": false,
     "tw": false,
-    "mo": 4
+    "mo": 4,
+    "ag": null
   },
   {
     "s": "d",
@@ -8512,7 +9046,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 70 let · Senectus",
     "u": false,
     "tw": false,
-    "mo": 2
+    "mo": 2,
+    "ag": "70-89"
   },
   {
     "s": "d",
@@ -8528,7 +9063,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 73 let · Senectus; v viru »Dorothea Pezdirc«",
     "u": false,
     "tw": false,
-    "mo": 9
+    "mo": 9,
+    "ag": "70-89"
   },
   {
     "s": "d",
@@ -8544,7 +9080,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 4 let · hydropicus",
     "u": false,
     "tw": false,
-    "mo": 1
+    "mo": 1,
+    "ag": "1-4"
   },
   {
     "s": "d",
@@ -8560,7 +9097,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 50 let · Senectus; v viru »Anna Pesdirz«",
     "u": false,
     "tw": false,
-    "mo": 6
+    "mo": 6,
+    "ag": "50-69"
   },
   {
     "s": "d",
@@ -8576,7 +9114,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 31½ [~] let · hectica",
     "u": true,
     "tw": false,
-    "mo": 2
+    "mo": 2,
+    "ag": "30-49"
   },
   {
     "s": "b",
@@ -8592,7 +9131,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Nicolaus Leparec · mati: Maria Brinc · botri: Joannes Pezdirc, Maria Pezdirc",
     "u": false,
     "tw": false,
-    "mo": 6
+    "mo": 6,
+    "ag": null
   },
   {
     "s": "b",
@@ -8608,7 +9148,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Joannes Pezdirc · mati: Maria Požek · botri: Joannes Pezdirc, Maria Pezdirc",
     "u": false,
     "tw": false,
-    "mo": 8
+    "mo": 8,
+    "ag": null
   },
   {
     "s": "b",
@@ -8624,7 +9165,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Joannes Jakovčič · mati: Anna Kambiž · botri: Michael Jakovčič, Anna Dragoš",
     "u": false,
     "tw": false,
-    "mo": 7
+    "mo": 7,
+    "ag": null
   },
   {
     "s": "b",
@@ -8640,7 +9182,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Georgius Klobučar · mati: Catharina Urik · botri: Petrus Urik, Maria Rus",
     "u": false,
     "tw": false,
-    "mo": 5
+    "mo": 5,
+    "ag": null
   },
   {
     "s": "b",
@@ -8656,7 +9199,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Nicolaus Šimec · mati: Maria Klepec · botri: Stanislaus Križan, Dora Urik",
     "u": false,
     "tw": false,
-    "mo": 6
+    "mo": 6,
+    "ag": null
   },
   {
     "s": "b",
@@ -8672,7 +9216,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Georgius Križan · mati: Dorothea Križan · botri: Marcus Pezdirc, Maria Šimec",
     "u": false,
     "tw": false,
-    "mo": 8
+    "mo": 8,
+    "ag": null
   },
   {
     "s": "b",
@@ -8688,7 +9233,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Joannes Jakovčič · mati: Dorothea Jakovčič · botri: Marcus Dragoš, Anna Pezdirc",
     "u": false,
     "tw": false,
-    "mo": 10
+    "mo": 10,
+    "ag": null
   },
   {
     "s": "b",
@@ -8704,7 +9250,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Georgius Pezdirc · mati: Anna Križan · botri: Petrus Pezdirc, Anna Šimec",
     "u": false,
     "tw": false,
-    "mo": 11
+    "mo": 11,
+    "ag": null
   },
   {
     "s": "b",
@@ -8720,7 +9267,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Stanislaus Millek · mati: Maria Jakovčič · botri: Michael Jakovčič, Anna Požek",
     "u": false,
     "tw": false,
-    "mo": 9
+    "mo": 9,
+    "ag": null
   },
   {
     "s": "b",
@@ -8736,7 +9284,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Petrus Pezdirc · mati: Anna Starešinič · botri: Nicolaus Urik, Maria Rus",
     "u": false,
     "tw": false,
-    "mo": 12
+    "mo": 12,
+    "ag": null
   },
   {
     "s": "b",
@@ -8752,7 +9301,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Georgius Šimec · mati: Margaretha Marentič · botri: Joannes Pezdirc, Maria Klobučar",
     "u": false,
     "tw": false,
-    "mo": 7
+    "mo": 7,
+    "ag": null
   },
   {
     "s": "d",
@@ -8768,7 +9318,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 38 let · In partu",
     "u": false,
     "tw": false,
-    "mo": 10
+    "mo": 10,
+    "ag": "30-49"
   },
   {
     "s": "d",
@@ -8784,7 +9335,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 1 let · debilitas",
     "u": false,
     "tw": false,
-    "mo": 3
+    "mo": 3,
+    "ag": "1-4"
   },
   {
     "s": "d",
@@ -8800,7 +9352,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 60 let · Senectus",
     "u": false,
     "tw": false,
-    "mo": 9
+    "mo": 9,
+    "ag": "50-69"
   },
   {
     "s": "d",
@@ -8816,7 +9369,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 82 let · Senectus",
     "u": false,
     "tw": false,
-    "mo": 11
+    "mo": 11,
+    "ag": "70-89"
   },
   {
     "s": "d",
@@ -8832,7 +9386,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 42 let · febres",
     "u": false,
     "tw": false,
-    "mo": 8
+    "mo": 8,
+    "ag": "30-49"
   },
   {
     "s": "d",
@@ -8848,7 +9403,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 4 let · debilitas",
     "u": false,
     "tw": false,
-    "mo": 8
+    "mo": 8,
+    "ag": "1-4"
   },
   {
     "s": "d",
@@ -8864,7 +9420,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 60 let · debilitas",
     "u": false,
     "tw": false,
-    "mo": 1
+    "mo": 1,
+    "ag": "50-69"
   },
   {
     "s": "d",
@@ -8880,7 +9437,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 2 let · Vermes",
     "u": false,
     "tw": false,
-    "mo": 10
+    "mo": 10,
+    "ag": "1-4"
   },
   {
     "s": "d",
@@ -8896,7 +9454,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 14 let · »A natura hecticus« [~]",
     "u": true,
     "tw": false,
-    "mo": 3
+    "mo": 3,
+    "ag": "5-14"
   },
   {
     "s": "b",
@@ -8912,7 +9471,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Nicolaus Brula · mati: Anna Jurajevčič · botri: Nicolaus Šimec, Maria Pesdirz",
     "u": false,
     "tw": false,
-    "mo": 9
+    "mo": 9,
+    "ag": null
   },
   {
     "s": "b",
@@ -8928,7 +9488,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Michael Brinc · mati: Barbara Steier · botri: Matheus Križan, Barbara Pesdirz",
     "u": false,
     "tw": false,
-    "mo": 11
+    "mo": 11,
+    "ag": null
   },
   {
     "s": "b",
@@ -8944,7 +9505,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Michael Šimec · mati: Dorothea Kopez [~] · botri: Joannes Pesdirz, Dora Pesdirz",
     "u": true,
     "tw": false,
-    "mo": 3
+    "mo": 3,
+    "ag": null
   },
   {
     "s": "b",
@@ -8960,7 +9522,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Michael Kune · mati: Barbara Jankovitsch · botri: Michael Jakovčič, Catharina Malešič",
     "u": false,
     "tw": false,
-    "mo": 1
+    "mo": 1,
+    "ag": null
   },
   {
     "s": "b",
@@ -8976,7 +9539,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Michael Posseg · mati: Maria Pesdirz · botri: Petrus Klobučar, Maria Millek",
     "u": false,
     "tw": false,
-    "mo": 8
+    "mo": 8,
+    "ag": null
   },
   {
     "s": "b",
@@ -8992,7 +9556,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Stanislaus Kral · mati: Catharina Luxenitsch · botri: Michael Šimec, Dora Jakovčič",
     "u": false,
     "tw": false,
-    "mo": 3
+    "mo": 3,
+    "ag": null
   },
   {
     "s": "b",
@@ -9008,7 +9573,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Georgius Strauss · mati: Anna Dragoš · botri: Joannes Pesdirz, Maria Rus",
     "u": false,
     "tw": false,
-    "mo": 9
+    "mo": 9,
+    "ag": null
   },
   {
     "s": "b",
@@ -9024,7 +9590,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Marcus Križan · mati: Catharina Brinc · botri: Petrus Filak, Maria Wurich",
     "u": false,
     "tw": false,
-    "mo": 6
+    "mo": 6,
+    "ag": null
   },
   {
     "s": "b",
@@ -9040,7 +9607,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Joannes Šimec · mati: Anna Pesdirz · botri: Petrus Pesdirz, Maria Rus",
     "u": false,
     "tw": false,
-    "mo": 6
+    "mo": 6,
+    "ag": null
   },
   {
     "s": "b",
@@ -9056,7 +9624,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Nicolaus Brinc · mati: Maria Klebec · botri: Matheus Pesdirz, Barbara Pesdirz",
     "u": false,
     "tw": false,
-    "mo": 8
+    "mo": 8,
+    "ag": null
   },
   {
     "s": "d",
@@ -9072,7 +9641,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 56 let · Senectus",
     "u": false,
     "tw": false,
-    "mo": 5
+    "mo": 5,
+    "ag": "50-69"
   },
   {
     "s": "d",
@@ -9088,7 +9658,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 67 let · vzrok (nem.) [~]",
     "u": true,
     "tw": false,
-    "mo": 8
+    "mo": 8,
+    "ag": "50-69"
   },
   {
     "s": "d",
@@ -9104,7 +9675,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 24 let · Ptisis",
     "u": true,
     "tw": false,
-    "mo": 6
+    "mo": 6,
+    "ag": "15-29"
   },
   {
     "s": "d",
@@ -9120,7 +9692,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 79 let · Senectus",
     "u": false,
     "tw": false,
-    "mo": 12
+    "mo": 12,
+    "ag": "70-89"
   },
   {
     "s": "d",
@@ -9136,7 +9709,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 42 let · vzrok (nem.) [~]",
     "u": true,
     "tw": false,
-    "mo": 9
+    "mo": 9,
+    "ag": "30-49"
   },
   {
     "s": "d",
@@ -9152,7 +9726,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 60 let · Senectus",
     "u": false,
     "tw": false,
-    "mo": 9
+    "mo": 9,
+    "ag": "50-69"
   },
   {
     "s": "d",
@@ -9168,7 +9743,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 57 let · Senectus",
     "u": false,
     "tw": false,
-    "mo": 10
+    "mo": 10,
+    "ag": "50-69"
   },
   {
     "s": "d",
@@ -9184,7 +9760,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 3 dni [~] let · vzrok [~]",
     "u": true,
     "tw": false,
-    "mo": 9
+    "mo": 9,
+    "ag": "<1"
   },
   {
     "s": "d",
@@ -9200,7 +9777,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 57 let · Asma",
     "u": false,
     "tw": false,
-    "mo": 11
+    "mo": 11,
+    "ag": "50-69"
   },
   {
     "s": "d",
@@ -9216,7 +9794,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 20 let · Hectic",
     "u": false,
     "tw": false,
-    "mo": 6
+    "mo": 6,
+    "ag": "15-29"
   },
   {
     "s": "d",
@@ -9232,7 +9811,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 24 let · Ptisis [~]",
     "u": true,
     "tw": false,
-    "mo": 7
+    "mo": 7,
+    "ag": "15-29"
   },
   {
     "s": "b",
@@ -9248,7 +9828,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Nicolaus Križan · mati: Catharina Mihelčič · botri: Nicolaus Brinc, Anna Pesdirz",
     "u": false,
     "tw": false,
-    "mo": 2
+    "mo": 2,
+    "ag": null
   },
   {
     "s": "b",
@@ -9264,7 +9845,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Georgius Križan · mati: Maria Jaklič · botri: Michael Križan, Anna Stipanič",
     "u": false,
     "tw": false,
-    "mo": 7
+    "mo": 7,
+    "ag": null
   },
   {
     "s": "b",
@@ -9280,7 +9862,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Michael Pousheg · mati: Catharina Šimec · botri: Stanislaus Millek, Maria Urik",
     "u": false,
     "tw": false,
-    "mo": 6
+    "mo": 6,
+    "ag": null
   },
   {
     "s": "b",
@@ -9296,7 +9879,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Matheus Pezdirc · mati: Maria Jaklovič · botri: Joannes Pezdirc, Catharina Pezdirc",
     "u": false,
     "tw": false,
-    "mo": 12
+    "mo": 12,
+    "ag": null
   },
   {
     "s": "b",
@@ -9312,7 +9896,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Joannes Millek · mati: Anna Malešič · botri: Georgius Malešič, Maria Križan",
     "u": false,
     "tw": false,
-    "mo": 6
+    "mo": 6,
+    "ag": null
   },
   {
     "s": "b",
@@ -9328,7 +9913,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Petrus Filak · mati: Maria Šimec · botri: Petrus Pezdirc, Maria Russ",
     "u": false,
     "tw": false,
-    "mo": 9
+    "mo": 9,
+    "ag": null
   },
   {
     "s": "b",
@@ -9344,7 +9930,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Petrus Križan · mati: Maria Millek · botri: Michael Dehlič, Catharina Pezdirc",
     "u": false,
     "tw": false,
-    "mo": 12
+    "mo": 12,
+    "ag": null
   },
   {
     "s": "b",
@@ -9360,7 +9947,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Nicolaus Strauss · mati: Anna Brinc · botri: Marcus Russ, Dorothea Urik",
     "u": false,
     "tw": false,
-    "mo": 10
+    "mo": 10,
+    "ag": null
   },
   {
     "s": "b",
@@ -9376,7 +9964,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Marcus Šimec · mati: Anna Filak · botri: Joannes Pezdirc, Maria Klobučar",
     "u": false,
     "tw": false,
-    "mo": 9
+    "mo": 9,
+    "ag": null
   },
   {
     "s": "b",
@@ -9392,7 +9981,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Stanislaus Millek · mati: Anna Urbas · botri: Michael Jakovčič, Catharina Požek",
     "u": false,
     "tw": false,
-    "mo": 12
+    "mo": 12,
+    "ag": null
   },
   {
     "s": "b",
@@ -9408,7 +9998,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Matheus Šunič · mati: Barbara Jenderšič · botri: Georgius Klobučar, Dorothea Jakovčič",
     "u": false,
     "tw": false,
-    "mo": 2
+    "mo": 2,
+    "ag": null
   },
   {
     "s": "b",
@@ -9424,7 +10015,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Joannes Brinc · mati: Maria Strauss · botri: Nicolaus Križan, Maria Križan",
     "u": false,
     "tw": false,
-    "mo": 5
+    "mo": 5,
+    "ag": null
   },
   {
     "s": "b",
@@ -9440,7 +10032,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Joannes Malešič · mati: Catharina Sajovitz · botri: Georgius Strauss, Dorothea Križan",
     "u": false,
     "tw": false,
-    "mo": 7
+    "mo": 7,
+    "ag": null
   },
   {
     "s": "b",
@@ -9456,7 +10049,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Georgius Klobučar · mati: Catharina Urik · botri: Joannes Pezdirc, Maria Russ",
     "u": false,
     "tw": false,
-    "mo": 9
+    "mo": 9,
+    "ag": null
   },
   {
     "s": "b",
@@ -9472,7 +10066,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Georgius Šimec · mati: Margaretha Marenčič · botri: Joannes Pezdirc, Maria Klobučar",
     "u": false,
     "tw": false,
-    "mo": 11
+    "mo": 11,
+    "ag": null
   },
   {
     "s": "b",
@@ -9488,7 +10083,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Mathias Verbič · mati: Anna Šimec · botri: Georgius Šimec, Anna Šimec",
     "u": false,
     "tw": false,
-    "mo": 9
+    "mo": 9,
+    "ag": null
   },
   {
     "s": "b",
@@ -9504,7 +10100,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Joannes Pezdirc · mati: Maria Požeg · botri: Mathaeus Pezdirc, Anna Pezdirc",
     "u": false,
     "tw": false,
-    "mo": 10
+    "mo": 10,
+    "ag": null
   },
   {
     "s": "b",
@@ -9520,7 +10117,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Matheus Filak · mati: Anna Jakovčič · botri: Joannes Pesdirz, Maria Rus",
     "u": false,
     "tw": false,
-    "mo": 5
+    "mo": 5,
+    "ag": null
   },
   {
     "s": "b",
@@ -9536,7 +10134,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Georgius Požeg · mati: Dorothea Brinc · botri: Georgius Malešič, Dorothea Pezdirc",
     "u": false,
     "tw": false,
-    "mo": 9
+    "mo": 9,
+    "ag": null
   },
   {
     "s": "b",
@@ -9552,7 +10151,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Matheus Jakovčič · mati: Dorothea Dragoš · botri: Petrus Dragoš, Catharina Dragoš",
     "u": false,
     "tw": false,
-    "mo": 2
+    "mo": 2,
+    "ag": null
   },
   {
     "s": "d",
@@ -9568,7 +10168,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 60 let · vzrok nemško, nečitljivo [~]",
     "u": true,
     "tw": false,
-    "mo": 4
+    "mo": 4,
+    "ag": "50-69"
   },
   {
     "s": "d",
@@ -9584,7 +10185,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 9 let · vzrok nemško [~]",
     "u": true,
     "tw": false,
-    "mo": 11
+    "mo": 11,
+    "ag": "5-14"
   },
   {
     "s": "d",
@@ -9600,7 +10202,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 1½ let · »Frais« (nem.); v viru »Georgius Pesdirz«",
     "u": false,
     "tw": false,
-    "mo": 6
+    "mo": 6,
+    "ag": "1-4"
   },
   {
     "s": "d",
@@ -9616,7 +10219,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 67 let · Senectus",
     "u": false,
     "tw": false,
-    "mo": 1
+    "mo": 1,
+    "ag": "50-69"
   },
   {
     "s": "d",
@@ -9632,7 +10236,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 60 let · Debilitas",
     "u": false,
     "tw": false,
-    "mo": 4
+    "mo": 4,
+    "ag": "50-69"
   },
   {
     "s": "d",
@@ -9648,7 +10253,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 6 let · vzrok nemško [~]",
     "u": true,
     "tw": false,
-    "mo": 9
+    "mo": 9,
+    "ag": "5-14"
   },
   {
     "s": "d",
@@ -9664,7 +10270,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 52 let · Febris Catharhalis; Carl Kuhn, coop.",
     "u": false,
     "tw": false,
-    "mo": 1
+    "mo": 1,
+    "ag": "50-69"
   },
   {
     "s": "b",
@@ -9680,7 +10287,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Nicolaus Križan · mati: Catharina Malešič · botri: Nicolaus Brinc, Dorothea Urik",
     "u": false,
     "tw": false,
-    "mo": 10
+    "mo": 10,
+    "ag": null
   },
   {
     "s": "b",
@@ -9696,7 +10304,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Marcus Brinc · mati: Dorothea Jurajevčič · botri: Michael Požeg, Catharina Požek",
     "u": false,
     "tw": false,
-    "mo": 5
+    "mo": 5,
+    "ag": null
   },
   {
     "s": "b",
@@ -9712,7 +10321,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Matheus Križan · mati: Dorothea Urik · botri: Petrus Pezdirc, Dora Pezdirc",
     "u": false,
     "tw": false,
-    "mo": 2
+    "mo": 2,
+    "ag": null
   },
   {
     "s": "b",
@@ -9728,7 +10338,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Petrus Pesdirz · mati: Anna Starešinič · botri: Georgius Vurič, Maria Russ",
     "u": false,
     "tw": false,
-    "mo": 10
+    "mo": 10,
+    "ag": null
   },
   {
     "s": "b",
@@ -9744,7 +10355,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Marcus Klobučar · mati: Dorothea Križan · botri: Petrus Pezdirc, Maria Russ",
     "u": false,
     "tw": false,
-    "mo": 5
+    "mo": 5,
+    "ag": null
   },
   {
     "s": "b",
@@ -9760,7 +10372,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Georgius Križan · mati: Dorothea Križan · botri: Nicolaus Šimec, Dorothea Pezdirc",
     "u": false,
     "tw": false,
-    "mo": 5
+    "mo": 5,
+    "ag": null
   },
   {
     "s": "b",
@@ -9776,7 +10389,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Nicolaus Kral · mati: Anna Filak · botri: Petrus Filak, Catharina Šimec",
     "u": false,
     "tw": false,
-    "mo": 4
+    "mo": 4,
+    "ag": null
   },
   {
     "s": "b",
@@ -9792,7 +10406,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Joannes Šimec · mati: Anna Pesdirz · botri: Petrus Pesdirz, Maria Russ",
     "u": false,
     "tw": false,
-    "mo": 12
+    "mo": 12,
+    "ag": null
   },
   {
     "s": "b",
@@ -9808,7 +10423,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Georgius Strauss · mati: Anna Dragoš · botri: Marcus Russ, Dorothea Urik",
     "u": false,
     "tw": false,
-    "mo": 11
+    "mo": 11,
+    "ag": null
   },
   {
     "s": "b",
@@ -9824,7 +10440,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Matheus Jakovčič · mati: Dorothea Dragoš · botri: Marcus Dragoš, Maria Dragoš",
     "u": false,
     "tw": false,
-    "mo": 6
+    "mo": 6,
+    "ag": null
   },
   {
     "s": "b",
@@ -9840,7 +10457,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Nicolaus Vurič · mati: Maria Pezdirc · botri: Joannes Pezdirc, Dora Pezdirc",
     "u": false,
     "tw": false,
-    "mo": 7
+    "mo": 7,
+    "ag": null
   },
   {
     "s": "b",
@@ -9856,7 +10474,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Michael Šimec · mati: Dorothea Lukinič · botri: Joannes Pezdirc, Dora Pezdirc",
     "u": false,
     "tw": false,
-    "mo": 8
+    "mo": 8,
+    "ag": null
   },
   {
     "s": "b",
@@ -9872,7 +10491,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Michael Kurre · mati: Barbara Jankovič · botri: Michael Jakovčič, Catharina Malešič",
     "u": false,
     "tw": false,
-    "mo": 5
+    "mo": 5,
+    "ag": null
   },
   {
     "s": "b",
@@ -9888,7 +10508,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Franz Pichler · mati: Hellena Janklin · botri: Sebastian Leitner, Magdalena ... [~]",
     "u": true,
     "tw": false,
-    "mo": 5
+    "mo": 5,
+    "ag": null
   },
   {
     "s": "b",
@@ -9904,7 +10525,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Marcus Strauss · mati: Maria Malešič · botri: Marcus Russ, Dorothea Vurič",
     "u": false,
     "tw": false,
-    "mo": 9
+    "mo": 9,
+    "ag": null
   },
   {
     "s": "d",
@@ -9920,7 +10542,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 40 let · vzrok nemško (pljučna bolezen) [~]",
     "u": true,
     "tw": false,
-    "mo": 7
+    "mo": 7,
+    "ag": "30-49"
   },
   {
     "s": "d",
@@ -9936,7 +10559,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 9 let · vzrok nemško [~]; Carolus Kuhn, coop.",
     "u": true,
     "tw": false,
-    "mo": 12
+    "mo": 12,
+    "ag": "5-14"
   },
   {
     "s": "d",
@@ -9952,7 +10576,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 78 let · vzrok nemško [~]",
     "u": true,
     "tw": false,
-    "mo": 2
+    "mo": 2,
+    "ag": "70-89"
   },
   {
     "s": "d",
@@ -9968,7 +10593,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 10 let · vzrok nemško [~]",
     "u": true,
     "tw": false,
-    "mo": 5
+    "mo": 5,
+    "ag": "5-14"
   },
   {
     "s": "d",
@@ -9984,7 +10610,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 40 let · »Ex Vet… Parochio Podzemelj« [~]; vzrok nemško [~]",
     "u": true,
     "tw": false,
-    "mo": 2
+    "mo": 2,
+    "ag": "30-49"
   },
   {
     "s": "d",
@@ -10000,7 +10627,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 56 let · vzrok nemško [~]",
     "u": true,
     "tw": false,
-    "mo": 3
+    "mo": 3,
+    "ag": "50-69"
   },
   {
     "s": "d",
@@ -10016,7 +10644,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "v viru »Von Marko … ein Kind« [~]; »tott geboren« (mrtvorojen)",
     "u": true,
     "tw": false,
-    "mo": 12
+    "mo": 12,
+    "ag": "neznano"
   },
   {
     "s": "d",
@@ -10032,7 +10661,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 13 dni let · »Frais« (nem.)",
     "u": false,
     "tw": false,
-    "mo": 1
+    "mo": 1,
+    "ag": "<1"
   },
   {
     "s": "d",
@@ -10048,7 +10678,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 84 let · vzrok nemško [~]",
     "u": true,
     "tw": false,
-    "mo": 2
+    "mo": 2,
+    "ag": "70-89"
   },
   {
     "s": "b",
@@ -10064,7 +10695,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Josephus Šelko · mati: Anna Šimec · botri: Marcus Pesdirz, Dora Pesdirz",
     "u": false,
     "tw": false,
-    "mo": 12
+    "mo": 12,
+    "ag": null
   },
   {
     "s": "b",
@@ -10080,7 +10712,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Michael Pošeg · mati: Maria Pesdirz · botri: Petrus Klobučar, Anna Millek",
     "u": false,
     "tw": false,
-    "mo": 2
+    "mo": 2,
+    "ag": null
   },
   {
     "s": "b",
@@ -10096,7 +10729,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Marcus Lukenič · mati: Barbara Jarnevič · botri: Matheus Jakovčič, Dorothea Jakovčič",
     "u": false,
     "tw": false,
-    "mo": 3
+    "mo": 3,
+    "ag": null
   },
   {
     "s": "b",
@@ -10112,7 +10746,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Martin Novak · mati: Anna Stubler · botri: Matheus Stubler, Maria Stubler",
     "u": false,
     "tw": false,
-    "mo": 11
+    "mo": 11,
+    "ag": null
   },
   {
     "s": "b",
@@ -10128,7 +10763,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Stanislaus Millek · mati: Anna Urbas · botri: Joannes Jakovčič, Catharina Pošeg",
     "u": false,
     "tw": false,
-    "mo": 2
+    "mo": 2,
+    "ag": null
   },
   {
     "s": "b",
@@ -10144,7 +10780,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Mathias Jakovčič · mati: Dorothea Dragoš · botri: Marcus Dragoš, Anna Dragoš",
     "u": false,
     "tw": false,
-    "mo": 9
+    "mo": 9,
+    "ag": null
   },
   {
     "s": "b",
@@ -10160,7 +10797,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Nicolaus Strauss · mati: Anna Brinc · botri: Petrus Urik, Barbara Kušič",
     "u": false,
     "tw": false,
-    "mo": 11
+    "mo": 11,
+    "ag": null
   },
   {
     "s": "b",
@@ -10176,7 +10814,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Joannes Jakovčič · mati: Anna Kambič · botri: Petrus Dragoš, Dorothea Jakovčič",
     "u": false,
     "tw": false,
-    "mo": 3
+    "mo": 3,
+    "ag": null
   },
   {
     "s": "b",
@@ -10192,7 +10831,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Nicolaus Brinc · mati: Maria Klebec · botri: Matheus Pesdirz, Barbara Pesdirz",
     "u": false,
     "tw": false,
-    "mo": 10
+    "mo": 10,
+    "ag": null
   },
   {
     "s": "b",
@@ -10208,7 +10848,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Matheus Šunič · mati: Barbara Gerdešič · botri: Georgius Klobučar, Dora Jakovčič",
     "u": false,
     "tw": false,
-    "mo": 1
+    "mo": 1,
+    "ag": null
   },
   {
     "s": "b",
@@ -10224,7 +10865,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Joannes Brinc · mati: Maria Strauss · botri: Nicolaus Križan, Catharina Kambič",
     "u": false,
     "tw": false,
-    "mo": 2
+    "mo": 2,
+    "ag": null
   },
   {
     "s": "b",
@@ -10240,7 +10882,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Nicolaus Leparec · mati: Maria Brinc · botri: Petrus Pederz, Maria Verbič",
     "u": false,
     "tw": false,
-    "mo": 2
+    "mo": 2,
+    "ag": null
   },
   {
     "s": "b",
@@ -10256,7 +10899,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Michael Brinc · mati: Barbara Steier · botri: Georgius Križan, Maria Pesdirz",
     "u": false,
     "tw": false,
-    "mo": 1
+    "mo": 1,
+    "ag": null
   },
   {
     "s": "b",
@@ -10272,7 +10916,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Nicolaus Brula · mati: Anna Jurajevčič · botri: Nicolaus Šimec, Maria Pesdirz",
     "u": false,
     "tw": false,
-    "mo": 10
+    "mo": 10,
+    "ag": null
   },
   {
     "s": "b",
@@ -10288,7 +10933,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Georgius Klobučar · mati: Catharina Urik · botri: Petrus Urik, Barbara Kušič",
     "u": false,
     "tw": false,
-    "mo": 7
+    "mo": 7,
+    "ag": null
   },
   {
     "s": "b",
@@ -10304,7 +10950,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Petrus Urik · mati: Dorothea Pesdirz · botri: Matheus Filak, Maria Russ",
     "u": false,
     "tw": false,
-    "mo": 2
+    "mo": 2,
+    "ag": null
   },
   {
     "s": "d",
@@ -10320,7 +10967,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 8 mes. let · vzrok nemško [~]",
     "u": true,
     "tw": false,
-    "mo": 6
+    "mo": 6,
+    "ag": "<1"
   },
   {
     "s": "d",
@@ -10336,7 +10984,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 1½ let · »Frais« (nem.)",
     "u": false,
     "tw": false,
-    "mo": 7
+    "mo": 7,
+    "ag": "1-4"
   },
   {
     "s": "d",
@@ -10352,7 +11001,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 7 let · »Frais« (nem.)",
     "u": false,
     "tw": false,
-    "mo": 9
+    "mo": 9,
+    "ag": "5-14"
   },
   {
     "s": "d",
@@ -10368,7 +11018,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 4 dni let · »Frais« (nem.)",
     "u": false,
     "tw": false,
-    "mo": 12
+    "mo": 12,
+    "ag": "<1"
   },
   {
     "s": "d",
@@ -10384,7 +11035,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 22 let · vzrok nemško [~]",
     "u": true,
     "tw": false,
-    "mo": 12
+    "mo": 12,
+    "ag": "15-29"
   },
   {
     "s": "d",
@@ -10400,7 +11052,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 50 let · vzrok nemško [~]",
     "u": true,
     "tw": false,
-    "mo": 9
+    "mo": 9,
+    "ag": "50-69"
   },
   {
     "s": "b",
@@ -10416,7 +11069,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Mathaeus Pesdirz · mati: Maria Jaklevič · botri: Joannes Pesdirz, Anna Pesdirz",
     "u": false,
     "tw": false,
-    "mo": 9
+    "mo": 9,
+    "ag": null
   },
   {
     "s": "b",
@@ -10432,7 +11086,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Matheus Križan · mati: Dorothea Urik · botri: Petrus Urik, Catharina Klobučar",
     "u": false,
     "tw": false,
-    "mo": 5
+    "mo": 5,
+    "ag": null
   },
   {
     "s": "b",
@@ -10448,7 +11103,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Georgius Požeg · mati: Dorothea Brinc · botri: Matheus Stubler, Dora Pesdirz",
     "u": false,
     "tw": false,
-    "mo": 3
+    "mo": 3,
+    "ag": null
   },
   {
     "s": "b",
@@ -10464,7 +11120,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Stanislaus Kral · mati: Catharina Lukinič · botri: Nicolaus Šimec, Dora Jakovčič",
     "u": false,
     "tw": false,
-    "mo": 11
+    "mo": 11,
+    "ag": null
   },
   {
     "s": "b",
@@ -10480,7 +11137,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Marcus Šimec · mati: Anna Filak · botri: Joannes Pesdirz, Barbara Pesdirz",
     "u": false,
     "tw": false,
-    "mo": 3
+    "mo": 3,
+    "ag": null
   },
   {
     "s": "b",
@@ -10496,7 +11154,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Georgius Križan · mati: Margaretha Jaklič · botri: Marcus Klobučar, Anna Stipanič",
     "u": false,
     "tw": false,
-    "mo": 4
+    "mo": 4,
+    "ag": null
   },
   {
     "s": "b",
@@ -10512,7 +11171,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Nicolaus Križan · mati: Catharina Malešič · botri: Nicolaus Brinc, Dora Urik",
     "u": false,
     "tw": false,
-    "mo": 5
+    "mo": 5,
+    "ag": null
   },
   {
     "s": "b",
@@ -10528,7 +11188,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Petrus Filak · mati: Maria Šimec · botri: Nicolaus Kušič, Dorothea Urik",
     "u": false,
     "tw": false,
-    "mo": 3
+    "mo": 3,
+    "ag": null
   },
   {
     "s": "b",
@@ -10544,7 +11205,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Marcus Brinc · mati: Dorothea Jurajevčič · botri: Michael Pošeg, Catharina Pošeg",
     "u": false,
     "tw": false,
-    "mo": 8
+    "mo": 8,
+    "ag": null
   },
   {
     "s": "b",
@@ -10560,7 +11222,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Matheus Verbič · mati: Anna Šimec · botri: Josephus Šelko, Barbara Hufič",
     "u": false,
     "tw": false,
-    "mo": 5
+    "mo": 5,
+    "ag": null
   },
   {
     "s": "b",
@@ -10576,7 +11239,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Nicolaus Pošeg · mati: Catharina Šimec · botri: Stanislaus Millek, Maria Vurič",
     "u": false,
     "tw": false,
-    "mo": 7
+    "mo": 7,
+    "ag": null
   },
   {
     "s": "b",
@@ -10592,7 +11256,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Georgius Šimec · mati: Margaretha Marenčič · botri: Michael Šimec, Maria Klobučar",
     "u": false,
     "tw": false,
-    "mo": 10
+    "mo": 10,
+    "ag": null
   },
   {
     "s": "d",
@@ -10608,7 +11273,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · ⅔ [~] let · »fraiß« [~]",
     "u": true,
     "tw": false,
-    "mo": 8
+    "mo": 8,
+    "ag": "<1"
   },
   {
     "s": "d",
@@ -10624,7 +11290,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 2 let · vzrok (nem.) [~]",
     "u": true,
     "tw": false,
-    "mo": 10
+    "mo": 10,
+    "ag": "1-4"
   },
   {
     "s": "d",
@@ -10640,7 +11307,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · ¼ let · debilitas",
     "u": false,
     "tw": false,
-    "mo": 3
+    "mo": 3,
+    "ag": "<1"
   },
   {
     "s": "d",
@@ -10656,7 +11324,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 51 let · febris Catharhalis",
     "u": false,
     "tw": false,
-    "mo": 4
+    "mo": 4,
+    "ag": "50-69"
   },
   {
     "s": "d",
@@ -10672,7 +11341,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 3½ let · vzrok (nem.) [~]",
     "u": true,
     "tw": false,
-    "mo": 7
+    "mo": 7,
+    "ag": "1-4"
   },
   {
     "s": "b",
@@ -10688,7 +11358,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Josephus Šelko · mati: Maria Jurajevčič · botri: Petrus Pesdirz, Dorothea Pesdirz",
     "u": false,
     "tw": false,
-    "mo": 10
+    "mo": 10,
+    "ag": null
   },
   {
     "s": "b",
@@ -10704,7 +11375,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Mathaeus Brinc · mati: Maria Veselič · botri: Marcus Šimec, Maria Russ",
     "u": false,
     "tw": false,
-    "mo": 4
+    "mo": 4,
+    "ag": null
   },
   {
     "s": "b",
@@ -10720,7 +11392,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Michael Šimec · mati: Dorothea Lukinič · botri: Joannes Pesdirz, Dorothea Pesdirz",
     "u": false,
     "tw": false,
-    "mo": 5
+    "mo": 5,
+    "ag": null
   },
   {
     "s": "b",
@@ -10736,7 +11409,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Georgius Vurič · mati: Anna Jakovčič · botri: Joannes Pederz, Catharina Pederz",
     "u": false,
     "tw": false,
-    "mo": 9
+    "mo": 9,
+    "ag": null
   },
   {
     "s": "b",
@@ -10752,7 +11426,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Michael Brinc · mati: Barbara Steuer · botri: Georgius Križan, Catharina Pesderz",
     "u": false,
     "tw": false,
-    "mo": 11
+    "mo": 11,
+    "ag": null
   },
   {
     "s": "b",
@@ -10768,7 +11443,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Nicolaus Strauss · mati: Anna Brinc · botri: Nicolaus Hufič, Dorothea Vurič",
     "u": false,
     "tw": false,
-    "mo": 7
+    "mo": 7,
+    "ag": null
   },
   {
     "s": "b",
@@ -10784,7 +11460,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Mathias Šunič · mati: Barbara Gerdešič · botri: Matheus Jakovčič, Catharina Vurič",
     "u": false,
     "tw": false,
-    "mo": 11
+    "mo": 11,
+    "ag": null
   },
   {
     "s": "b",
@@ -10800,7 +11477,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Georgius Strauss · mati: Anna Dragoš · botri: Joannes Pesdirz, Maria Russ",
     "u": false,
     "tw": false,
-    "mo": 9
+    "mo": 9,
+    "ag": null
   },
   {
     "s": "b",
@@ -10816,7 +11494,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Joannes Brinc · mati: Maria Strauss · botri: Nicolaus Križan, Catharina Kambič",
     "u": false,
     "tw": false,
-    "mo": 5
+    "mo": 5,
+    "ag": null
   },
   {
     "s": "b",
@@ -10832,7 +11511,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Georgius Križan · mati: Dorothea Križan · botri: Nicolaus Šimec, Dorothea Pesdirz",
     "u": false,
     "tw": false,
-    "mo": 12
+    "mo": 12,
+    "ag": null
   },
   {
     "s": "b",
@@ -10848,7 +11528,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Franz Dichner · mati: Hellena Jankiel · botri: Josephus Kromajer, Hellena ... [~]",
     "u": true,
     "tw": false,
-    "mo": 7
+    "mo": 7,
+    "ag": null
   },
   {
     "s": "b",
@@ -10864,7 +11545,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Georgius Klobučar · mati: Katarina Urik · botri: Joannes Pesterz, Barbara Hufič",
     "u": false,
     "tw": false,
-    "mo": 5
+    "mo": 5,
+    "ag": null
   },
   {
     "s": "b",
@@ -10880,7 +11562,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Joannes Šimec · mati: Anna Pesderz · botri: Nicolaus Vurič, Maria Križan",
     "u": false,
     "tw": false,
-    "mo": 12
+    "mo": 12,
+    "ag": null
   },
   {
     "s": "b",
@@ -10896,7 +11579,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Petrus Križan · mati: Maria Millek · botri: Mathias Pesdirz, Catharina Dehlič",
     "u": false,
     "tw": false,
-    "mo": 8
+    "mo": 8,
+    "ag": null
   },
   {
     "s": "b",
@@ -10912,7 +11596,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Nicolaus Hušič · mati: Barbara Petech · botri: Marcus Pesdirz, Dorothea Pesdirz",
     "u": false,
     "tw": false,
-    "mo": 4
+    "mo": 4,
+    "ag": null
   },
   {
     "s": "d",
@@ -10928,7 +11613,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 6½ let · vzrok (nem.) [~]",
     "u": true,
     "tw": false,
-    "mo": 3
+    "mo": 3,
+    "ag": "5-14"
   },
   {
     "s": "d",
@@ -10944,7 +11630,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 26 let · vzrok (nem.) [~]",
     "u": true,
     "tw": false,
-    "mo": 2
+    "mo": 2,
+    "ag": "15-29"
   },
   {
     "s": "d",
@@ -10960,7 +11647,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 5 let · vzrok (nem.) [~]",
     "u": true,
     "tw": false,
-    "mo": 8
+    "mo": 8,
+    "ag": "5-14"
   },
   {
     "s": "d",
@@ -10976,7 +11664,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 1½ let · vzrok (nem.) [~]",
     "u": true,
     "tw": false,
-    "mo": 8
+    "mo": 8,
+    "ag": "1-4"
   },
   {
     "s": "d",
@@ -10992,7 +11681,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 8 dni let · vzrok (nem.) [~]",
     "u": true,
     "tw": false,
-    "mo": 7
+    "mo": 7,
+    "ag": "<1"
   },
   {
     "s": "d",
@@ -11008,7 +11698,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 78 let · vzrok (nem.) [~]; spol po imenu",
     "u": true,
     "tw": false,
-    "mo": 1
+    "mo": 1,
+    "ag": "70-89"
   },
   {
     "s": "b",
@@ -11024,7 +11715,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Georgius Šimec · mati: Maria Marenčič · botri: Matheus Klobučar, Dorothea Šimec",
     "u": false,
     "tw": false,
-    "mo": 12
+    "mo": 12,
+    "ag": null
   },
   {
     "s": "b",
@@ -11040,7 +11732,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Michael Kurre · mati: Barbara Jankovič · botri: Michael Jakovčič, Catharina Malešič",
     "u": false,
     "tw": false,
-    "mo": 1
+    "mo": 1,
+    "ag": null
   },
   {
     "s": "b",
@@ -11056,7 +11749,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Nicolaus Loparz · mati: Maria Brinc · botri: Joannes Pesdirz, Maria Pesdirz",
     "u": false,
     "tw": false,
-    "mo": 8
+    "mo": 8,
+    "ag": null
   },
   {
     "s": "b",
@@ -11072,7 +11766,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Georgius Križan · mati: Maria Jaklič · botri: Marcus Klobučar, Anna Stipanič",
     "u": false,
     "tw": false,
-    "mo": 8
+    "mo": 8,
+    "ag": null
   },
   {
     "s": "b",
@@ -11088,7 +11783,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Mathias Brinc · mati: Maria Veselič · botri: Marcus Šimec, Maria Križan",
     "u": false,
     "tw": false,
-    "mo": 11
+    "mo": 11,
+    "ag": null
   },
   {
     "s": "b",
@@ -11104,7 +11800,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Petrus Vurič · mati: Dorothea Pesderz · botri: Mathias Filak, Maria Russ",
     "u": false,
     "tw": false,
-    "mo": 3
+    "mo": 3,
+    "ag": null
   },
   {
     "s": "b",
@@ -11120,7 +11817,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Matheus Stubler · mati: Anna Malešič · botri: Nicolaus Šimec, Dorothea Križan",
     "u": false,
     "tw": false,
-    "mo": 6
+    "mo": 6,
+    "ag": null
   },
   {
     "s": "b",
@@ -11136,7 +11834,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Petrus Filak · mati: Maria Šimec · botri: Nicolaus Hufič, Dorothea Vurič",
     "u": false,
     "tw": false,
-    "mo": 10
+    "mo": 10,
+    "ag": null
   },
   {
     "s": "b",
@@ -11152,7 +11851,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Mathias Pesdirz · mati: Catharina Muc · botri: Matheus Pesdirz, Barbara Hufič",
     "u": false,
     "tw": false,
-    "mo": 10
+    "mo": 10,
+    "ag": null
   },
   {
     "s": "b",
@@ -11168,7 +11868,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Matheus Filak · mati: Catharina Pesdirz · botri: Petrus Vurič, Maria Russ",
     "u": false,
     "tw": false,
-    "mo": 9
+    "mo": 9,
+    "ag": null
   },
   {
     "s": "b",
@@ -11184,7 +11885,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Matheus Jakovčič · mati: Dorothea Dragoš · botri: Maria Dragoš, Anna Jakovčič",
     "u": false,
     "tw": false,
-    "mo": 10
+    "mo": 10,
+    "ag": null
   },
   {
     "s": "b",
@@ -11200,7 +11902,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Stanislaus Millek · mati: Anna Urbas · botri: Nicolaus Pošeg, Catharina Malešič",
     "u": false,
     "tw": false,
-    "mo": 12
+    "mo": 12,
+    "ag": null
   },
   {
     "s": "b",
@@ -11216,7 +11919,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Petrus Pesdirz · mati: Anna Starešinič · botri: Nicolaus Hufič, Anna Vurič",
     "u": false,
     "tw": false,
-    "mo": 9
+    "mo": 9,
+    "ag": null
   },
   {
     "s": "b",
@@ -11232,7 +11936,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Mathias Križan · mati: Dorothea Urik · botri: Joannes Pesderz, Catharina Klobučar",
     "u": false,
     "tw": false,
-    "mo": 2
+    "mo": 2,
+    "ag": null
   },
   {
     "s": "d",
@@ -11248,7 +11953,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · ½ let · Frais",
     "u": false,
     "tw": false,
-    "mo": 3
+    "mo": 3,
+    "ag": "<1"
   },
   {
     "s": "d",
@@ -11264,7 +11970,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 11 let · Abzehrung [~]; spol po imenu",
     "u": true,
     "tw": false,
-    "mo": 4
+    "mo": 4,
+    "ag": "5-14"
   },
   {
     "s": "d",
@@ -11280,7 +11987,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 2 let · vzrok (nem.) [~]; v viru »Mathias Pesdirz«",
     "u": true,
     "tw": false,
-    "mo": 9
+    "mo": 9,
+    "ag": "1-4"
   },
   {
     "s": "d",
@@ -11296,7 +12004,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 1½ let · Abzehrung [~]",
     "u": true,
     "tw": false,
-    "mo": 9
+    "mo": 9,
+    "ag": "1-4"
   },
   {
     "s": "d",
@@ -11312,7 +12021,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · ¾ let · Frais",
     "u": false,
     "tw": false,
-    "mo": 4
+    "mo": 4,
+    "ag": "<1"
   },
   {
     "s": "d",
@@ -11328,7 +12038,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 60 let · vzrok (nem.) [~]",
     "u": true,
     "tw": false,
-    "mo": 4
+    "mo": 4,
+    "ag": "50-69"
   },
   {
     "s": "d",
@@ -11344,7 +12055,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · ½ let · vzrok (nem.) [~]",
     "u": true,
     "tw": false,
-    "mo": 3
+    "mo": 3,
+    "ag": "<1"
   },
   {
     "s": "d",
@@ -11360,7 +12072,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 88 let · vzrok (nem.) [~]; v viru »Marcus Pesdirz«",
     "u": true,
     "tw": false,
-    "mo": 3
+    "mo": 3,
+    "ag": "70-89"
   },
   {
     "s": "d",
@@ -11376,7 +12089,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 74 let · vzrok (nem.) [~]",
     "u": true,
     "tw": false,
-    "mo": 1
+    "mo": 1,
+    "ag": "70-89"
   },
   {
     "s": "d",
@@ -11392,7 +12106,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 72 let · Abzehrung [~]",
     "u": true,
     "tw": false,
-    "mo": 7
+    "mo": 7,
+    "ag": "70-89"
   },
   {
     "s": "d",
@@ -11408,7 +12123,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 62 let · vzrok (nem.) [~]",
     "u": true,
     "tw": false,
-    "mo": 11
+    "mo": 11,
+    "ag": "50-69"
   },
   {
     "s": "d",
@@ -11424,7 +12140,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 83 [~] let · vzrok (nem.) [~]",
     "u": true,
     "tw": false,
-    "mo": 11
+    "mo": 11,
+    "ag": "70-89"
   },
   {
     "s": "b",
@@ -11440,7 +12157,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Mathaeus Pesdirz · mati: Maria Jaklevič · botri: Joannes Pesdirz, Dorothea Pesdirz",
     "u": false,
     "tw": false,
-    "mo": 11
+    "mo": 11,
+    "ag": null
   },
   {
     "s": "b",
@@ -11456,7 +12174,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Michael Pošeg · mati: Maria Pesderz · botri: Petrus Klobučar, Anna Millek",
     "u": false,
     "tw": false,
-    "mo": 2
+    "mo": 2,
+    "ag": null
   },
   {
     "s": "b",
@@ -11472,7 +12191,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Joannes Strucelj · mati: Anna Jakovčič · botri: Joannes Klebec, Anna Filak",
     "u": false,
     "tw": false,
-    "mo": 10
+    "mo": 10,
+    "ag": null
   },
   {
     "s": "b",
@@ -11488,7 +12208,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Petrus Križan · mati: Maria Millek · botri: Michael Dehlič, Catharina Pesderz",
     "u": false,
     "tw": false,
-    "mo": 4
+    "mo": 4,
+    "ag": null
   },
   {
     "s": "b",
@@ -11504,7 +12225,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Nicolaus Pošeg · mati: Catharina Šimec · botri: ... [~], Maria Urik",
     "u": true,
     "tw": false,
-    "mo": 10
+    "mo": 10,
+    "ag": null
   },
   {
     "s": "b",
@@ -11520,7 +12242,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Michael Šimec · mati: Dorothea Lukinič · botri: Maria Pesderz, Dorothea Pesderz",
     "u": false,
     "tw": false,
-    "mo": 5
+    "mo": 5,
+    "ag": null
   },
   {
     "s": "b",
@@ -11536,7 +12259,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Matheus Verbič · mati: Anna Šimec · botri: Nicolaus Hufič, Catharina Šelko",
     "u": false,
     "tw": false,
-    "mo": 5
+    "mo": 5,
+    "ag": null
   },
   {
     "s": "b",
@@ -11552,7 +12276,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Marcus Brinc · mati: Dorothea Jurajevčič · botri: Michael Pošeg, Dorothea Pošek",
     "u": false,
     "tw": false,
-    "mo": 11
+    "mo": 11,
+    "ag": null
   },
   {
     "s": "b",
@@ -11568,7 +12293,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Nicolaus Križan · mati: Catharina Malešič · botri: Petrus Urik, Catharina Brinc",
     "u": false,
     "tw": false,
-    "mo": 2
+    "mo": 2,
+    "ag": null
   },
   {
     "s": "b",
@@ -11584,7 +12310,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Georgius Pošeg · mati: Dorothea Brinc · botri: Matheus Stubler, Dorothea Pesderz",
     "u": false,
     "tw": false,
-    "mo": 5
+    "mo": 5,
+    "ag": null
   },
   {
     "s": "b",
@@ -11600,7 +12327,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Georgius Klobučar · mati: Catharina Urik · botri: Petrus Urik, Maria Russ",
     "u": false,
     "tw": false,
-    "mo": 12
+    "mo": 12,
+    "ag": null
   },
   {
     "s": "b",
@@ -11616,7 +12344,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Joannes Brinc · mati: Catharina Strauss · botri: Nicolaus Kambič, Catharina Obernak",
     "u": false,
     "tw": false,
-    "mo": 9
+    "mo": 9,
+    "ag": null
   },
   {
     "s": "b",
@@ -11632,7 +12361,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Georgius Strauss · mati: Anna Dragoš · botri: Nicolaus Hufič, Dorothea Urik",
     "u": false,
     "tw": false,
-    "mo": 9
+    "mo": 9,
+    "ag": null
   },
   {
     "s": "b",
@@ -11648,7 +12378,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Stanislaus Kral · mati: Catharina Lukanič · botri: Nicolaus Šimec, Dorothea Jurajevčič",
     "u": false,
     "tw": false,
-    "mo": 7
+    "mo": 7,
+    "ag": null
   },
   {
     "s": "d",
@@ -11664,7 +12395,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 2 dni let · vzrok (nem.) [~]",
     "u": true,
     "tw": false,
-    "mo": 4
+    "mo": 4,
+    "ag": "<1"
   },
   {
     "s": "d",
@@ -11680,7 +12412,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 1½ dne let · vzrok (nem.) [~]",
     "u": true,
     "tw": false,
-    "mo": 2
+    "mo": 2,
+    "ag": "neznano"
   },
   {
     "s": "d",
@@ -11696,7 +12429,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 9 let · Fraisen [~]",
     "u": true,
     "tw": false,
-    "mo": 11
+    "mo": 11,
+    "ag": "5-14"
   },
   {
     "s": "d",
@@ -11712,7 +12446,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 48 let · vzrok (nem.) [~]",
     "u": true,
     "tw": false,
-    "mo": 12
+    "mo": 12,
+    "ag": "30-49"
   },
   {
     "s": "d",
@@ -11728,7 +12463,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 62 [~] let · vzrok (nem.) [~]",
     "u": true,
     "tw": false,
-    "mo": 2
+    "mo": 2,
+    "ag": "50-69"
   },
   {
     "s": "d",
@@ -11744,7 +12480,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 4 let · Schwäche [~]",
     "u": true,
     "tw": false,
-    "mo": 9
+    "mo": 9,
+    "ag": "1-4"
   },
   {
     "s": "d",
@@ -11760,7 +12497,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 9/12 let · Schwäche [~]",
     "u": true,
     "tw": false,
-    "mo": 7
+    "mo": 7,
+    "ag": "<1"
   },
   {
     "s": "d",
@@ -11776,7 +12514,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 42 let · vzrok (nem.) [~]",
     "u": true,
     "tw": false,
-    "mo": 1
+    "mo": 1,
+    "ag": "30-49"
   },
   {
     "s": "d",
@@ -11792,7 +12531,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 44 let · vzrok (nem.) [~]",
     "u": true,
     "tw": false,
-    "mo": 9
+    "mo": 9,
+    "ag": "30-49"
   },
   {
     "s": "d",
@@ -11808,7 +12548,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 60 let · vzrok (nem.) [~]",
     "u": true,
     "tw": false,
-    "mo": 8
+    "mo": 8,
+    "ag": "50-69"
   },
   {
     "s": "d",
@@ -11824,7 +12565,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 2 let · Ruhr [~]; oblika zapisa z »des« kot v viru",
     "u": true,
     "tw": false,
-    "mo": 9
+    "mo": 9,
+    "ag": "1-4"
   },
   {
     "s": "d",
@@ -11840,7 +12582,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 7 dni let · Frais",
     "u": false,
     "tw": false,
-    "mo": 1
+    "mo": 1,
+    "ag": "<1"
   },
   {
     "s": "b",
@@ -11856,7 +12599,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Mihael Brinc · mati: Barbara Štajer · botri: Georgius Križan, Barbara Pesdirz",
     "u": false,
     "tw": false,
-    "mo": 7
+    "mo": 7,
+    "ag": null
   },
   {
     "s": "b",
@@ -11872,7 +12616,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Nicolaus Urik · mati: Maria Pesdirz · botri: Mathias Pesdirz, Catharina Pesdirz",
     "u": false,
     "tw": false,
-    "mo": 12
+    "mo": 12,
+    "ag": null
   },
   {
     "s": "b",
@@ -11888,7 +12633,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Mihael Hufič · mati: Barbara Peleh · botri: Peter Urik, Dorothea Pesdirz",
     "u": false,
     "tw": false,
-    "mo": 10
+    "mo": 10,
+    "ag": null
   },
   {
     "s": "b",
@@ -11904,7 +12650,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Mathe Šunič · mati: Barbara Križan · botri: —",
     "u": false,
     "tw": false,
-    "mo": 9
+    "mo": 9,
+    "ag": null
   },
   {
     "s": "b",
@@ -11920,7 +12667,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Georgius Verih · mati: Anna Jakovčič · botri: Mathe Pesdirz, Anna Šimec",
     "u": false,
     "tw": false,
-    "mo": 11
+    "mo": 11,
+    "ag": null
   },
   {
     "s": "b",
@@ -11936,7 +12684,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Mathias Jakovčič · mati: Dorothea Dragoš · botri: Joannes Jakovčič, Anna Dragoš",
     "u": false,
     "tw": false,
-    "mo": 10
+    "mo": 10,
+    "ag": null
   },
   {
     "s": "b",
@@ -11952,7 +12701,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Josephus Šelko · mati: Maria Šunič · botri: Marcus [~], Maria Pesdirz",
     "u": true,
     "tw": false,
-    "mo": 4
+    "mo": 4,
+    "ag": null
   },
   {
     "s": "b",
@@ -11968,7 +12718,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Mathe Brinc · mati: Maria Veselič · botri: Nicolaus Loparz, Barbara Hufič",
     "u": false,
     "tw": false,
-    "mo": 12
+    "mo": 12,
+    "ag": null
   },
   {
     "s": "b",
@@ -11984,7 +12735,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Peter Urik · mati: Dorothea Pesdirz · botri: Mathe Filak, Maria Krišan",
     "u": false,
     "tw": false,
-    "mo": 9
+    "mo": 9,
+    "ag": null
   },
   {
     "s": "b",
@@ -12000,7 +12752,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Jure Klobučar · mati: Catharina Urik · botri: Peter Urik, Maria Russ",
     "u": false,
     "tw": false,
-    "mo": 12
+    "mo": 12,
+    "ag": null
   },
   {
     "s": "b",
@@ -12016,7 +12769,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Joannes Šimec · mati: Anna Pesdirz · botri: Nicolaus Hufič, Maria Urik",
     "u": false,
     "tw": false,
-    "mo": 1
+    "mo": 1,
+    "ag": null
   },
   {
     "s": "b",
@@ -12032,7 +12786,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Nicolaus Strauss · mati: Anna Brinc · botri: Petrus Urik, Barbara Hufič",
     "u": false,
     "tw": false,
-    "mo": 2
+    "mo": 2,
+    "ag": null
   },
   {
     "s": "b",
@@ -12048,7 +12803,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Georgius Križan · mati: Dorothea Križan · botri: Nicolaus Šimec, Dorothea Pesdirz",
     "u": false,
     "tw": false,
-    "mo": 10
+    "mo": 10,
+    "ag": null
   },
   {
     "s": "b",
@@ -12064,7 +12820,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Marcus Strauss · mati: Maria Malešič · botri: Petrus Urik, Barbara Hufič",
     "u": false,
     "tw": false,
-    "mo": 1
+    "mo": 1,
+    "ag": null
   },
   {
     "s": "b",
@@ -12080,7 +12837,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Mihael Kure · mati: Barbara Jankovič · botri: Ivan ... [~], Anna Malešič",
     "u": true,
     "tw": false,
-    "mo": 9
+    "mo": 9,
+    "ag": null
   },
   {
     "s": "d",
@@ -12096,7 +12854,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 8 let · vzrok (nem.) [~]; spol po imenu",
     "u": true,
     "tw": false,
-    "mo": 5
+    "mo": 5,
+    "ag": "5-14"
   },
   {
     "s": "d",
@@ -12112,7 +12871,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 45 let · Abzehrung [~]; v viru »Anna Pesdirz«",
     "u": true,
     "tw": false,
-    "mo": 1
+    "mo": 1,
+    "ag": "30-49"
   },
   {
     "s": "d",
@@ -12128,7 +12888,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 40 let · vzrok (nem.) [~]",
     "u": true,
     "tw": false,
-    "mo": 12
+    "mo": 12,
+    "ag": "30-49"
   },
   {
     "s": "d",
@@ -12144,7 +12905,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 50 let · vzrok (nem.) [~]",
     "u": true,
     "tw": false,
-    "mo": 10
+    "mo": 10,
+    "ag": "50-69"
   },
   {
     "s": "d",
@@ -12160,7 +12922,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 24 let · Geschwulst [~]",
     "u": true,
     "tw": false,
-    "mo": 11
+    "mo": 11,
+    "ag": "15-29"
   },
   {
     "s": "d",
@@ -12176,7 +12939,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 14 let · vzrok (nem.) [~]; kraj v viru popravljen v Griblje",
     "u": true,
     "tw": false,
-    "mo": 3
+    "mo": 3,
+    "ag": "5-14"
   },
   {
     "s": "d",
@@ -12192,7 +12956,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 22 let · vzrok (nem.) [~]",
     "u": true,
     "tw": false,
-    "mo": 3
+    "mo": 3,
+    "ag": "15-29"
   },
   {
     "s": "d",
@@ -12208,7 +12973,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 2 [~] let · Schwäche [~]",
     "u": true,
     "tw": false,
-    "mo": 12
+    "mo": 12,
+    "ag": "1-4"
   },
   {
     "s": "d",
@@ -12224,7 +12990,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 1 dan let · vzrok (nem.) [~]",
     "u": true,
     "tw": false,
-    "mo": 12
+    "mo": 12,
+    "ag": "<1"
   },
   {
     "s": "d",
@@ -12240,7 +13007,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 47 let · vzrok (nem.) [~]",
     "u": true,
     "tw": false,
-    "mo": 4
+    "mo": 4,
+    "ag": "30-49"
   },
   {
     "s": "d",
@@ -12256,7 +13024,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 2 dni let · vzrok ni vpisan",
     "u": false,
     "tw": false,
-    "mo": 12
+    "mo": 12,
+    "ag": "<1"
   },
   {
     "s": "d",
@@ -12272,7 +13041,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · ½ let · Fraisen [~]",
     "u": true,
     "tw": false,
-    "mo": 4
+    "mo": 4,
+    "ag": "<1"
   },
   {
     "s": "d",
@@ -12288,7 +13058,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 26 let · vzrok (nem.) [~]",
     "u": true,
     "tw": false,
-    "mo": 7
+    "mo": 7,
+    "ag": "15-29"
   },
   {
     "s": "d",
@@ -12304,7 +13075,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 4 let · vzrok (nem.) [~]",
     "u": true,
     "tw": false,
-    "mo": 11
+    "mo": 11,
+    "ag": "1-4"
   },
   {
     "s": "d",
@@ -12320,7 +13092,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 1½ let · vzrok (nem.) [~]",
     "u": true,
     "tw": false,
-    "mo": 5
+    "mo": 5,
+    "ag": "1-4"
   },
   {
     "s": "d",
@@ -12336,7 +13109,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 58 let · vzrok (nem.) [~]",
     "u": true,
     "tw": false,
-    "mo": 7
+    "mo": 7,
+    "ag": "50-69"
   },
   {
     "s": "d",
@@ -12352,7 +13126,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 36 let · vzrok (nem.) [~]; spol po imenu",
     "u": true,
     "tw": false,
-    "mo": 4
+    "mo": 4,
+    "ag": "30-49"
   },
   {
     "s": "b",
@@ -12368,7 +13143,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Mathias Jakovčič · mati: Barbara Šimec · botri: Mathias Pesdirz, Anna Šimec",
     "u": false,
     "tw": false,
-    "mo": 1
+    "mo": 1,
+    "ag": null
   },
   {
     "s": "b",
@@ -12384,7 +13160,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Mathe Križan · mati: Dora Vreh · botri: Joannes Pesdirz, Catharina Klobučar",
     "u": false,
     "tw": false,
-    "mo": 7
+    "mo": 7,
+    "ag": null
   },
   {
     "s": "b",
@@ -12400,7 +13177,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Mathe Stubler · mati: Anna Malešič · botri: Jure Križan, Maria Šimec",
     "u": false,
     "tw": false,
-    "mo": 7
+    "mo": 7,
+    "ag": null
   },
   {
     "s": "b",
@@ -12416,7 +13194,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Peter Krišan · mati: Anna Adlešič · botri: Mathias Šimec, Maria Filak",
     "u": false,
     "tw": false,
-    "mo": 5
+    "mo": 5,
+    "ag": null
   },
   {
     "s": "b",
@@ -12432,7 +13211,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Peter Pesdirz · mati: Anna Starešinič · botri: Jure Urik, Barbara Struzel",
     "u": false,
     "tw": false,
-    "mo": 3
+    "mo": 3,
+    "ag": null
   },
   {
     "s": "b",
@@ -12448,7 +13228,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Peter Križan · mati: Maria Millek · botri: Marko Pesdirz, Catharina Dehlič",
     "u": false,
     "tw": false,
-    "mo": 8
+    "mo": 8,
+    "ag": null
   },
   {
     "s": "b",
@@ -12464,7 +13245,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Georg Brinc · mati: Maria Pesdirz · botri: Miko Križan, Maria Pesdirz",
     "u": false,
     "tw": false,
-    "mo": 10
+    "mo": 10,
+    "ag": null
   },
   {
     "s": "b",
@@ -12480,7 +13262,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Peter Filak · mati: Maria Šimec · botri: Joannes Pesdirz, Maria Šugel",
     "u": false,
     "tw": false,
-    "mo": 2
+    "mo": 2,
+    "ag": null
   },
   {
     "s": "b",
@@ -12496,7 +13279,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Miko Loparz · mati: Maria Brinc · botri: Joannes Pesdirz, Maria Pesdirz",
     "u": false,
     "tw": false,
-    "mo": 9
+    "mo": 9,
+    "ag": null
   },
   {
     "s": "b",
@@ -12512,7 +13296,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Johann Brinc · mati: Maria Šimec · botri: Miko Kambič, Katra Križan",
     "u": false,
     "tw": false,
-    "mo": 10
+    "mo": 10,
+    "ag": null
   },
   {
     "s": "b",
@@ -12528,7 +13313,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Jure Pošeg · mati: Dora Brinc · botri: Marko Pesdirz, Anna Stubler",
     "u": false,
     "tw": false,
-    "mo": 11
+    "mo": 11,
+    "ag": null
   },
   {
     "s": "b",
@@ -12544,7 +13330,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Miko Šimec · mati: Maria Jakovčič · botri: Mathe Pesdirz, Maria Šelko",
     "u": false,
     "tw": false,
-    "mo": 12
+    "mo": 12,
+    "ag": null
   },
   {
     "s": "b",
@@ -12560,7 +13347,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Jure Križan · mati: Margaretha Jaklič · botri: Josephus Šelko, Dora Klobučar",
     "u": false,
     "tw": false,
-    "mo": 8
+    "mo": 8,
+    "ag": null
   },
   {
     "s": "b",
@@ -12576,7 +13364,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Mathe Filak · mati: Catharina Pesdirz · botri: Mathe Stunzel, Dora Urik",
     "u": false,
     "tw": false,
-    "mo": 9
+    "mo": 9,
+    "ag": null
   },
   {
     "s": "b",
@@ -12592,7 +13381,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Nicolaus Brula · mati: Anna Jurajevčič · botri: Nicolaus Šimec, Maria Brinc",
     "u": false,
     "tw": false,
-    "mo": 5
+    "mo": 5,
+    "ag": null
   },
   {
     "s": "b",
@@ -12608,7 +13398,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Johann Jamnik · mati: Maria ... [~] · botri: Mathe Šimec, Anna Šimec",
     "u": true,
     "tw": false,
-    "mo": 10
+    "mo": 10,
+    "ag": null
   },
   {
     "s": "d",
@@ -12624,7 +13415,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 76 let · vzrok (nem.) [~]",
     "u": true,
     "tw": false,
-    "mo": 12
+    "mo": 12,
+    "ag": "70-89"
   },
   {
     "s": "d",
@@ -12640,7 +13432,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 10 let · Schwäche [~]",
     "u": true,
     "tw": false,
-    "mo": 9
+    "mo": 9,
+    "ag": "5-14"
   },
   {
     "s": "d",
@@ -12656,7 +13449,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 2½ let · vzrok (nem.) [~]",
     "u": true,
     "tw": false,
-    "mo": 7
+    "mo": 7,
+    "ag": "1-4"
   },
   {
     "s": "d",
@@ -12672,7 +13466,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 42 [~] let · vzrok (nem.) [~]",
     "u": true,
     "tw": false,
-    "mo": 6
+    "mo": 6,
+    "ag": "30-49"
   },
   {
     "s": "d",
@@ -12688,7 +13483,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 17 [~] let · vzrok (nem.) [~]",
     "u": true,
     "tw": false,
-    "mo": 6
+    "mo": 6,
+    "ag": "15-29"
   },
   {
     "s": "d",
@@ -12704,7 +13500,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 35 let · Auszehrung [~]",
     "u": true,
     "tw": false,
-    "mo": 9
+    "mo": 9,
+    "ag": "30-49"
   },
   {
     "s": "d",
@@ -12720,7 +13517,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 45 let · Auszehrung [~]; ime »Bare« kot v viru",
     "u": true,
     "tw": false,
-    "mo": 9
+    "mo": 9,
+    "ag": "30-49"
   },
   {
     "s": "d",
@@ -12736,7 +13534,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 9 mes. let · Auszehrung [~]",
     "u": true,
     "tw": false,
-    "mo": 6
+    "mo": 6,
+    "ag": "<1"
   },
   {
     "s": "d",
@@ -12752,7 +13551,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 11 mes. let · vzrok (nem.) [~]",
     "u": true,
     "tw": false,
-    "mo": 10
+    "mo": 10,
+    "ag": "<1"
   },
   {
     "s": "d",
@@ -12768,7 +13568,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 4 mes. let · Auszehrung [~]; v viru »Marko Pezdirc«; spol po imenu",
     "u": true,
     "tw": false,
-    "mo": 7
+    "mo": 7,
+    "ag": "<1"
   },
   {
     "s": "d",
@@ -12784,7 +13585,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · — let · v viru »tott geboren«",
     "u": true,
     "tw": false,
-    "mo": 5
+    "mo": 5,
+    "ag": "neznano"
   },
   {
     "s": "d",
@@ -12800,7 +13602,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 36 let · Auszehrung [~]",
     "u": true,
     "tw": false,
-    "mo": 6
+    "mo": 6,
+    "ag": "30-49"
   },
   {
     "s": "d",
@@ -12816,7 +13619,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 1 let · Auszehrung [~]",
     "u": true,
     "tw": false,
-    "mo": 4
+    "mo": 4,
+    "ag": "1-4"
   },
   {
     "s": "d",
@@ -12832,7 +13636,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 2½ let · Wassersucht [~]",
     "u": true,
     "tw": false,
-    "mo": 11
+    "mo": 11,
+    "ag": "1-4"
   },
   {
     "s": "d",
@@ -12848,7 +13653,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 28 let · vzrok (nem.) [~]",
     "u": true,
     "tw": false,
-    "mo": 5
+    "mo": 5,
+    "ag": "15-29"
   },
   {
     "s": "d",
@@ -12864,7 +13670,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 49 let · vzrok (nem.) [~]",
     "u": true,
     "tw": false,
-    "mo": 2
+    "mo": 2,
+    "ag": "30-49"
   },
   {
     "s": "b",
@@ -12880,7 +13687,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Jure Vireth · mati: Anna Jakovčič · botri: Mathe Šimec, Anna Pesdirz",
     "u": false,
     "tw": false,
-    "mo": 10
+    "mo": 10,
+    "ag": null
   },
   {
     "s": "b",
@@ -12896,7 +13704,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Mathe Brinc · mati: Maria Veselič · botri: Miko Loparz, Maria Križan",
     "u": false,
     "tw": false,
-    "mo": 5
+    "mo": 5,
+    "ag": null
   },
   {
     "s": "b",
@@ -12912,7 +13721,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Josephus Šelko · mati: Maria Jurajevčič · botri: Mathe Peddirz, Maria Peddirz",
     "u": false,
     "tw": false,
-    "mo": 12
+    "mo": 12,
+    "ag": null
   },
   {
     "s": "b",
@@ -12928,7 +13738,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Mathe Verbič · mati: Anna Hofman · botri: Mathe Stunzel, Maria Šelko",
     "u": false,
     "tw": false,
-    "mo": 9
+    "mo": 9,
+    "ag": null
   },
   {
     "s": "b",
@@ -12944,7 +13755,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Michal Brinc · mati: Barbara Štajer · botri: Jure Križan, Catharina Peddirz",
     "u": false,
     "tw": false,
-    "mo": 11
+    "mo": 11,
+    "ag": null
   },
   {
     "s": "b",
@@ -12960,7 +13772,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Marko Strauss · mati: Maria Malešič · botri: Peter Urik, Barbara Struzel",
     "u": false,
     "tw": false,
-    "mo": 3
+    "mo": 3,
+    "ag": null
   },
   {
     "s": "b",
@@ -12976,7 +13789,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Johann Ziegler · mati: Ursula ... [~] · botri: Josephus Šelko, Dora Klobučar",
     "u": true,
     "tw": false,
-    "mo": 5
+    "mo": 5,
+    "ag": null
   },
   {
     "s": "b",
@@ -12992,7 +13806,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Mathe Šunič · mati: Barbara Gerdešič · botri: Mihal Jakovčič, Dora Jakovčič",
     "u": false,
     "tw": false,
-    "mo": 4
+    "mo": 4,
+    "ag": null
   },
   {
     "s": "b",
@@ -13008,7 +13823,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Miko Pošeg · mati: Catharina Kotojc · botri: Miko Urik, Anna Milek",
     "u": false,
     "tw": false,
-    "mo": 11
+    "mo": 11,
+    "ag": null
   },
   {
     "s": "b",
@@ -13024,7 +13840,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Mathias Handler · mati: Theresia Pesher · botri: Petrus Starešinič, Catharina Staudacher",
     "u": false,
     "tw": false,
-    "mo": 12
+    "mo": 12,
+    "ag": null
   },
   {
     "s": "b",
@@ -13040,7 +13857,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Mathe Šimec · mati: Anna Jaklevič · botri: Mathe Jakovčič, Dora Urek",
     "u": false,
     "tw": false,
-    "mo": 12
+    "mo": 12,
+    "ag": null
   },
   {
     "s": "b",
@@ -13056,7 +13874,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Miko Križan · mati: Catharina (brez priimka v viru) · botri: Peter Urik, Maria Brinc",
     "u": false,
     "tw": false,
-    "mo": 4
+    "mo": 4,
+    "ag": null
   },
   {
     "s": "b",
@@ -13072,7 +13891,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Pane Milek · mati: Anna Urbas · botri: Miko Pošek, Catharina Malešič",
     "u": false,
     "tw": false,
-    "mo": 3
+    "mo": 3,
+    "ag": null
   },
   {
     "s": "b",
@@ -13088,7 +13908,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Jure Pesdirz · mati: Anna Dragoš · botri: Joannes Peddirz, Barbara Strucelj",
     "u": false,
     "tw": false,
-    "mo": 10
+    "mo": 10,
+    "ag": null
   },
   {
     "s": "b",
@@ -13104,7 +13925,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Mathe Pesdirz · mati: Catharina Muc · botri: Mathe Pesdirz, Barbara Strucelj",
     "u": false,
     "tw": false,
-    "mo": 2
+    "mo": 2,
+    "ag": null
   },
   {
     "s": "d",
@@ -13120,7 +13942,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 3½ let · Auszehrung [~]",
     "u": true,
     "tw": false,
-    "mo": 10
+    "mo": 10,
+    "ag": "1-4"
   },
   {
     "s": "d",
@@ -13136,7 +13959,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 48 let · Auszehrung [~]; v viru »Ive Peddirz«",
     "u": true,
     "tw": false,
-    "mo": 3
+    "mo": 3,
+    "ag": "30-49"
   },
   {
     "s": "d",
@@ -13152,7 +13976,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · ½ let · Fraisen [~]; oblika zapisa z »des« kot v viru",
     "u": true,
     "tw": false,
-    "mo": 1
+    "mo": 1,
+    "ag": "<1"
   },
   {
     "s": "d",
@@ -13168,7 +13993,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · ½ let · vzrok (nem.) [~]",
     "u": true,
     "tw": false,
-    "mo": 5
+    "mo": 5,
+    "ag": "<1"
   },
   {
     "s": "d",
@@ -13184,7 +14010,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · ½ let · vzrok (nem.) [~]",
     "u": true,
     "tw": false,
-    "mo": 5
+    "mo": 5,
+    "ag": "<1"
   },
   {
     "s": "d",
@@ -13200,7 +14027,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 3 tedne let · Würmer [~]",
     "u": true,
     "tw": false,
-    "mo": 12
+    "mo": 12,
+    "ag": "<1"
   },
   {
     "s": "d",
@@ -13216,7 +14044,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 24 let · vzrok (nem.) [~]",
     "u": true,
     "tw": false,
-    "mo": 11
+    "mo": 11,
+    "ag": "15-29"
   },
   {
     "s": "d",
@@ -13232,7 +14061,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 26 [~] let · vzrok (nem.) [~]",
     "u": true,
     "tw": false,
-    "mo": 5
+    "mo": 5,
+    "ag": "15-29"
   },
   {
     "s": "d",
@@ -13248,7 +14078,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 69 [~] let · Auszehrung [~]",
     "u": true,
     "tw": false,
-    "mo": 12
+    "mo": 12,
+    "ag": "50-69"
   },
   {
     "s": "d",
@@ -13264,7 +14095,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 36 let · Auszehrung [~]",
     "u": true,
     "tw": false,
-    "mo": 5
+    "mo": 5,
+    "ag": "30-49"
   },
   {
     "s": "b",
@@ -13280,7 +14112,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Jure Šelko · mati: Maria Jaklevič · botri: Anton Malešič, Catharina Peddirz",
     "u": false,
     "tw": false,
-    "mo": 8
+    "mo": 8,
+    "ag": null
   },
   {
     "s": "b",
@@ -13296,7 +14129,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Mathe Jakovčič · mati: Dora Hajde · botri: Ivan Jakovčič, Anna Hajde",
     "u": false,
     "tw": false,
-    "mo": 9
+    "mo": 9,
+    "ag": null
   },
   {
     "s": "b",
@@ -13312,7 +14146,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Joannes Brinc · mati: Maria Strauss · botri: Miko Kambič, Catharina Križan",
     "u": false,
     "tw": false,
-    "mo": 3
+    "mo": 3,
+    "ag": null
   },
   {
     "s": "b",
@@ -13328,7 +14163,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Joannes Janovčič · mati: Catharina Šimec · botri: Peter Šimec, Dora Janovčič",
     "u": false,
     "tw": false,
-    "mo": 3
+    "mo": 3,
+    "ag": null
   },
   {
     "s": "b",
@@ -13344,7 +14180,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Peter Šimec · mati: Maria Sterbenz · botri: Peter Peddirz, Barbara Jakovčič",
     "u": false,
     "tw": false,
-    "mo": 1
+    "mo": 1,
+    "ag": null
   },
   {
     "s": "b",
@@ -13360,7 +14197,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Mathe Stubel · mati: Barbara Adlešič · botri: Marko Peddirz, Dora Pesdirz",
     "u": false,
     "tw": false,
-    "mo": 5
+    "mo": 5,
+    "ag": null
   },
   {
     "s": "b",
@@ -13376,7 +14214,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Mathe Pesdirz · mati: Maria Jaklevič · botri: Marko Pesdirz, Maria Brinc",
     "u": false,
     "tw": false,
-    "mo": 10
+    "mo": 10,
+    "ag": null
   },
   {
     "s": "b",
@@ -13392,7 +14231,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Miko Peddirz · mati: Catharina Jakovčič · botri: Peter Peddirz, Anna Šimec",
     "u": false,
     "tw": false,
-    "mo": 10
+    "mo": 10,
+    "ag": null
   },
   {
     "s": "b",
@@ -13408,7 +14248,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Nikola Vrek · mati: Maria Peddirz · botri: Nikola Pošek, Dora Peddirz",
     "u": false,
     "tw": false,
-    "mo": 1
+    "mo": 1,
+    "ag": null
   },
   {
     "s": "b",
@@ -13424,7 +14265,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Ivan Strucelj · mati: Anna Jakovčič · botri: Ivan ... [~], Anna Filak",
     "u": true,
     "tw": false,
-    "mo": 12
+    "mo": 12,
+    "ag": null
   },
   {
     "s": "b",
@@ -13440,7 +14282,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Michael Kurre · mati: Barbara Pesderz · botri: Michael Jakovčič, Catharina Malešič",
     "u": false,
     "tw": false,
-    "mo": 4
+    "mo": 4,
+    "ag": null
   },
   {
     "s": "b",
@@ -13456,7 +14299,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Mathe Milek · mati: Anna Zajner · botri: Miko Pošek, Dora Pošek",
     "u": false,
     "tw": false,
-    "mo": 4
+    "mo": 4,
+    "ag": null
   },
   {
     "s": "b",
@@ -13472,7 +14316,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Peter Urik · mati: Dora Peddirz · botri: Mathe Filak, Maria Krišan",
     "u": false,
     "tw": false,
-    "mo": 7
+    "mo": 7,
+    "ag": null
   },
   {
     "s": "b",
@@ -13488,7 +14333,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Jure Brinc · mati: Maria Pesderz · botri: Mathe Pesdirz, Anna Križan",
     "u": false,
     "tw": false,
-    "mo": 4
+    "mo": 4,
+    "ag": null
   },
   {
     "s": "b",
@@ -13504,7 +14350,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Marko Peddirz · mati: Anna Pošek · botri: Marko Klobučar, Catharina Milek",
     "u": false,
     "tw": false,
-    "mo": 1
+    "mo": 1,
+    "ag": null
   },
   {
     "s": "b",
@@ -13520,7 +14367,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Joannes Fischer · mati: Johanna Šunič · botri: Johanna ... [~], Aloysia Richter",
     "u": true,
     "tw": false,
-    "mo": 12
+    "mo": 12,
+    "ag": null
   },
   {
     "s": "b",
@@ -13536,7 +14384,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Mathe Peddirz · mati: Maria Filak · botri: Josephus Šelko, Dora Križan",
     "u": false,
     "tw": false,
-    "mo": 4
+    "mo": 4,
+    "ag": null
   },
   {
     "s": "d",
@@ -13552,7 +14401,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 24 let · Abzehrung [~]",
     "u": true,
     "tw": false,
-    "mo": 7
+    "mo": 7,
+    "ag": "15-29"
   },
   {
     "s": "d",
@@ -13568,7 +14418,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 70 let · vzrok (nem.) [~]",
     "u": true,
     "tw": false,
-    "mo": 10
+    "mo": 10,
+    "ag": "70-89"
   },
   {
     "s": "d",
@@ -13584,7 +14435,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 1 dan let · Schwäche [~]",
     "u": true,
     "tw": false,
-    "mo": 8
+    "mo": 8,
+    "ag": "<1"
   },
   {
     "s": "d",
@@ -13600,7 +14452,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 50 let · vzrok (nem.) [~]",
     "u": true,
     "tw": false,
-    "mo": 2
+    "mo": 2,
+    "ag": "50-69"
   },
   {
     "s": "d",
@@ -13616,7 +14469,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 25 let · vzrok (nem.) [~]",
     "u": true,
     "tw": false,
-    "mo": 1
+    "mo": 1,
+    "ag": "15-29"
   },
   {
     "s": "d",
@@ -13632,7 +14486,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 12 mes. let · Schwäche [~]",
     "u": true,
     "tw": false,
-    "mo": 2
+    "mo": 2,
+    "ag": "<1"
   },
   {
     "s": "d",
@@ -13648,7 +14503,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 66 [~] let · vzrok (nem.) [~]; v viru »Maria Peddirz«",
     "u": true,
     "tw": false,
-    "mo": 1
+    "mo": 1,
+    "ag": "50-69"
   },
   {
     "s": "d",
@@ -13664,7 +14520,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 4 mes. let · Fraisen [~]",
     "u": true,
     "tw": false,
-    "mo": 9
+    "mo": 9,
+    "ag": "<1"
   },
   {
     "s": "d",
@@ -13680,7 +14537,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · ½ [~] let · vzrok (nem.) [~]",
     "u": true,
     "tw": false,
-    "mo": 4
+    "mo": 4,
+    "ag": "<1"
   },
   {
     "s": "m",
@@ -13697,7 +14555,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ženin h. 61 · nevesta h. 22",
     "u": true,
     "tw": false,
-    "mo": 5
+    "mo": 5,
+    "ag": null
   },
   {
     "s": "b",
@@ -13713,7 +14572,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Mathe Filak · mati: **Catharina Pesdirz** · botri: Peter Ulich, Maria Rus",
     "u": false,
     "tw": false,
-    "mo": 10
+    "mo": 10,
+    "ag": null
   },
   {
     "s": "b",
@@ -13729,7 +14589,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Nikola Fillak · mati: Catharina Millik · botri: Marko Krišan, Anne Šimic",
     "u": false,
     "tw": false,
-    "mo": 9
+    "mo": 9,
+    "ag": null
   },
   {
     "s": "b",
@@ -13745,7 +14606,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Jure Cvitkovič · mati: Catharina Rosmann · botri: Andreas Pidirz, Maria Tomc",
     "u": false,
     "tw": false,
-    "mo": 2
+    "mo": 2,
+    "ag": null
   },
   {
     "s": "b",
@@ -13761,7 +14623,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Stanislaus Millek · mati: Anna Urbaš · botri: Nicolaus Pošek, Catharina Malešič",
     "u": false,
     "tw": false,
-    "mo": 11
+    "mo": 11,
+    "ag": null
   },
   {
     "s": "b",
@@ -13777,7 +14640,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: — · mati: — · botri: —",
     "u": true,
     "tw": false,
-    "mo": 6
+    "mo": 6,
+    "ag": null
   },
   {
     "s": "b",
@@ -13793,7 +14657,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Nicolaus Strauss · mati: Anna Milič · botri: **Joannes Pesdirz** (boter), Barbara Kruzel",
     "u": false,
     "tw": false,
-    "mo": 10
+    "mo": 10,
+    "ag": null
   },
   {
     "s": "b",
@@ -13809,7 +14674,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Jure Pošek · mati: Dora Brinc · botri: **Mathias Pesdirz** (boter), Anna Malešič",
     "u": false,
     "tw": false,
-    "mo": 4
+    "mo": 4,
+    "ag": null
   },
   {
     "s": "b",
@@ -13825,7 +14691,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Joseph Šelko · mati: Maria Jurajevčič · botri: **Marcus Pesdirz**, **Maria Pesdirz**",
     "u": false,
     "tw": false,
-    "mo": 10
+    "mo": 10,
+    "ag": null
   },
   {
     "s": "b",
@@ -13841,7 +14708,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Jure Krišan · mati: Margaretha Jaklič · botri: Joseph Šelko, Anne Klobučar",
     "u": false,
     "tw": false,
-    "mo": 9
+    "mo": 9,
+    "ag": null
   },
   {
     "s": "b",
@@ -13857,7 +14725,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Peter Krišan · mati: Anna Adlešič · botri: Michael Šimic, Maria Filak",
     "u": false,
     "tw": false,
-    "mo": 1
+    "mo": 1,
+    "ag": null
   },
   {
     "s": "b",
@@ -13873,7 +14742,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Mathe Brinz · mati: Maria Dehlič · botri: Georgius Krišan, **Catharina Pesdirz** (botra)",
     "u": false,
     "tw": false,
-    "mo": 1
+    "mo": 1,
+    "ag": null
   },
   {
     "s": "b",
@@ -13889,7 +14759,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Mathe Jakoščič · mati: Bara Šimic · botri: Mathe Šimic, **Mare Pesdirz** (botra)",
     "u": false,
     "tw": false,
-    "mo": 4
+    "mo": 4,
+    "ag": null
   },
   {
     "s": "b",
@@ -13905,7 +14776,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Michael Kurre · mati: Catharina Pidirz · botri: Ivan Malešič, Dora Jakoščič",
     "u": false,
     "tw": false,
-    "mo": 10
+    "mo": 10,
+    "ag": null
   },
   {
     "s": "d",
@@ -13921,7 +14793,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 8 dni let · Fraisen [~]; ime »Miha« kot v viru",
     "u": true,
     "tw": false,
-    "mo": 10
+    "mo": 10,
+    "ag": "<1"
   },
   {
     "s": "d",
@@ -13937,7 +14810,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 4 let · vzrok (nem.) [~]",
     "u": true,
     "tw": false,
-    "mo": 11
+    "mo": 11,
+    "ag": "1-4"
   },
   {
     "s": "d",
@@ -13953,7 +14827,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 1½ let · Auszehrung [~]",
     "u": true,
     "tw": false,
-    "mo": 8
+    "mo": 8,
+    "ag": "1-4"
   },
   {
     "s": "d",
@@ -13969,7 +14844,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 9 mes. let · Fraisen [~]",
     "u": true,
     "tw": false,
-    "mo": 9
+    "mo": 9,
+    "ag": "<1"
   },
   {
     "s": "d",
@@ -13985,7 +14861,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 1 [~] let · Fraisen [~]",
     "u": true,
     "tw": false,
-    "mo": 5
+    "mo": 5,
+    "ag": "1-4"
   },
   {
     "s": "d",
@@ -14001,7 +14878,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 4 let · Ruhr [~]",
     "u": true,
     "tw": false,
-    "mo": 9
+    "mo": 9,
+    "ag": "1-4"
   },
   {
     "s": "d",
@@ -14017,7 +14895,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 3 let · Auszehrung [~]",
     "u": true,
     "tw": false,
-    "mo": 7
+    "mo": 7,
+    "ag": "1-4"
   },
   {
     "s": "d",
@@ -14033,7 +14912,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 72 [~] let · vzrok (nem.) [~]",
     "u": true,
     "tw": false,
-    "mo": 1
+    "mo": 1,
+    "ag": "70-89"
   },
   {
     "s": "d",
@@ -14049,7 +14929,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 60 [~] let · vzrok (nem.) [~]",
     "u": true,
     "tw": false,
-    "mo": 5
+    "mo": 5,
+    "ag": "50-69"
   },
   {
     "s": "d",
@@ -14065,7 +14946,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 2 let · Fraisen [~]",
     "u": true,
     "tw": false,
-    "mo": 12
+    "mo": 12,
+    "ag": "1-4"
   },
   {
     "s": "m",
@@ -14082,7 +14964,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ženin h. 62 · nevesta h. 22",
     "u": false,
     "tw": false,
-    "mo": 3
+    "mo": 3,
+    "ag": null
   },
   {
     "s": "m",
@@ -14099,7 +14982,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ženin h. 5 · nevesta h. 19",
     "u": true,
     "tw": false,
-    "mo": 2
+    "mo": 2,
+    "ag": null
   },
   {
     "s": "m",
@@ -14116,7 +15000,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ženin h. 37 · nevesta h. 20",
     "u": true,
     "tw": false,
-    "mo": 2
+    "mo": 2,
+    "ag": null
   },
   {
     "s": "b",
@@ -14132,7 +15017,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Mathias Brinc · mati: Maria Veselič · botri: Mathias Strucelj, Anna Loparz",
     "u": false,
     "tw": false,
-    "mo": 9
+    "mo": 9,
+    "ag": null
   },
   {
     "s": "b",
@@ -14148,7 +15034,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Peter Filak · mati: Maria Šinc · botri: Mathias Strucelj, Dorothea Vith",
     "u": false,
     "tw": false,
-    "mo": 3
+    "mo": 3,
+    "ag": null
   },
   {
     "s": "b",
@@ -14164,7 +15051,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Michael Husič · mati: Catharina Krišan · botri: —",
     "u": false,
     "tw": false,
-    "mo": 4
+    "mo": 4,
+    "ag": null
   },
   {
     "s": "b",
@@ -14180,7 +15068,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Johann Brinc · mati: Maria Strauss · botri: Nicolaus Krišan, Catharina Kambič",
     "u": false,
     "tw": false,
-    "mo": 6
+    "mo": 6,
+    "ag": null
   },
   {
     "s": "b",
@@ -14196,7 +15085,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Mathias Klobučar · mati: Anna Horvat · botri: Mathias Pedirz, Barbara Krišan",
     "u": false,
     "tw": false,
-    "mo": 9
+    "mo": 9,
+    "ag": null
   },
   {
     "s": "b",
@@ -14212,7 +15102,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Michael Deklič · mati: Maria Malešič · botri: Mathias Krišan, Maria Rus",
     "u": false,
     "tw": false,
-    "mo": 1
+    "mo": 1,
+    "ag": null
   },
   {
     "s": "b",
@@ -14228,7 +15119,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: **Mathias Pidirz** · mati: Catharina Muc · botri: Mathias Strucelj, **Maria Pidirz**",
     "u": false,
     "tw": false,
-    "mo": 3
+    "mo": 3,
+    "ag": null
   },
   {
     "s": "b",
@@ -14244,7 +15136,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Johann Wittrich · mati: Josepha Vetahnik · botri: [~]",
     "u": true,
     "tw": false,
-    "mo": 6
+    "mo": 6,
+    "ag": null
   },
   {
     "s": "b",
@@ -14260,7 +15153,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: **Marcus Pidirz** · mati: Anna Pinko · botri: Mathias Klobučar, Catharina Filak",
     "u": false,
     "tw": false,
-    "mo": 3
+    "mo": 3,
+    "ag": null
   },
   {
     "s": "b",
@@ -14276,7 +15170,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Nicolaus Šimic · mati: Maria Jakoščič · botri: **Georg Pesdirz** (boter), Maria Šelko",
     "u": false,
     "tw": false,
-    "mo": 1
+    "mo": 1,
+    "ag": null
   },
   {
     "s": "b",
@@ -14292,7 +15187,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Marcus Jurajščič · mati: Margaretha Jurajščič [~] · botri: [~]",
     "u": true,
     "tw": false,
-    "mo": 6
+    "mo": 6,
+    "ag": null
   },
   {
     "s": "b",
@@ -14308,7 +15204,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Marcus Strac · mati: Maria Malešič · botri: Mathias Strucelj, Dora Vuk",
     "u": false,
     "tw": false,
-    "mo": 12
+    "mo": 12,
+    "ag": null
   },
   {
     "s": "b",
@@ -14324,7 +15221,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Georg Strauss · mati: Anna Dragoš · botri: Mathias Strucelj, Dorothea Vuk",
     "u": false,
     "tw": false,
-    "mo": 8
+    "mo": 8,
+    "ag": null
   },
   {
     "s": "b",
@@ -14340,7 +15238,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Nicolaus Pošek · mati: Catharina Hotujc · botri: Nicolaus Vurič, Anna Millek",
     "u": false,
     "tw": false,
-    "mo": 2
+    "mo": 2,
+    "ag": null
   },
   {
     "s": "b",
@@ -14356,7 +15255,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Georgius Cvitkovič · mati: Katharina Rosmann · botri: **Andreas Pidirz** (boter), Anna Tomz",
     "u": false,
     "tw": false,
-    "mo": 5
+    "mo": 5,
+    "ag": null
   },
   {
     "s": "b",
@@ -14372,7 +15272,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Georg Vuk · mati: Anna Jakoščič · botri: Mathias Šimic, Maria Pedirz",
     "u": false,
     "tw": false,
-    "mo": 9
+    "mo": 9,
+    "ag": null
   },
   {
     "s": "b",
@@ -14388,7 +15289,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Michael Brinc · mati: Barbara Stojer · botri: Georg Krišan, Anna Milk",
     "u": false,
     "tw": false,
-    "mo": null
+    "mo": null,
+    "ag": null
   },
   {
     "s": "b",
@@ -14404,7 +15306,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Mathias Struber · mati: Anna Malešič · botri: Mathias Šimic, Dora Krišan",
     "u": false,
     "tw": false,
-    "mo": 11
+    "mo": 11,
+    "ag": null
   },
   {
     "s": "b",
@@ -14420,7 +15323,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Mathias Jakoščič · mati: Barbara Šimic · botri: Mathias Šimic, **Maria Pidirz** (botra)",
     "u": false,
     "tw": false,
-    "mo": 9
+    "mo": 9,
+    "ag": null
   },
   {
     "s": "d",
@@ -14436,7 +15340,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 24 let · Fraisen [~]",
     "u": true,
     "tw": false,
-    "mo": 4
+    "mo": 4,
+    "ag": "15-29"
   },
   {
     "s": "d",
@@ -14452,7 +15357,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 3 let · Fraisen [~]",
     "u": true,
     "tw": false,
-    "mo": 6
+    "mo": 6,
+    "ag": "1-4"
   },
   {
     "s": "d",
@@ -14468,7 +15374,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 24 let · Brand [~]; v viru »Anna Pesdirz«",
     "u": true,
     "tw": false,
-    "mo": 12
+    "mo": 12,
+    "ag": "15-29"
   },
   {
     "s": "d",
@@ -14484,7 +15391,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 44 let · Fraisen [~]",
     "u": true,
     "tw": false,
-    "mo": 5
+    "mo": 5,
+    "ag": "30-49"
   },
   {
     "s": "d",
@@ -14500,7 +15408,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 25 let · Auszehrung [~]; v viru »Nicolaus Peddirz«",
     "u": true,
     "tw": false,
-    "mo": 5
+    "mo": 5,
+    "ag": "15-29"
   },
   {
     "s": "d",
@@ -14516,7 +15425,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 2½ let · Fraisen [~]",
     "u": true,
     "tw": false,
-    "mo": 6
+    "mo": 6,
+    "ag": "1-4"
   },
   {
     "s": "d",
@@ -14532,7 +15442,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 32 let · Fraisen [~]",
     "u": true,
     "tw": false,
-    "mo": 5
+    "mo": 5,
+    "ag": "30-49"
   },
   {
     "s": "d",
@@ -14548,7 +15459,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 35 let · Kollik [~]",
     "u": true,
     "tw": false,
-    "mo": 3
+    "mo": 3,
+    "ag": "30-49"
   },
   {
     "s": "d",
@@ -14564,7 +15476,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 32 let · Ruhr [~]",
     "u": true,
     "tw": false,
-    "mo": 6
+    "mo": 6,
+    "ag": "30-49"
   },
   {
     "s": "d",
@@ -14580,7 +15493,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 2 let · Fraisen [~]",
     "u": true,
     "tw": false,
-    "mo": 8
+    "mo": 8,
+    "ag": "1-4"
   },
   {
     "s": "d",
@@ -14596,7 +15510,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 3 let · Ruhr [~]",
     "u": true,
     "tw": false,
-    "mo": 7
+    "mo": 7,
+    "ag": "1-4"
   },
   {
     "s": "m",
@@ -14613,7 +15528,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ženin h. 15 · nevesta h. 22",
     "u": true,
     "tw": false,
-    "mo": 2
+    "mo": 2,
+    "ag": null
   },
   {
     "s": "b",
@@ -14629,7 +15545,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Nicolaus Loparz · mati: Maria Brinc · botri: **Johann Pidirz**, **Maria Pidirz**",
     "u": false,
     "tw": false,
-    "mo": 6
+    "mo": 6,
+    "ag": null
   },
   {
     "s": "b",
@@ -14645,7 +15562,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Michael Kurre · mati: **Catharina Pidirz** · botri: Johann Malešič, Dorothea Jakoščič",
     "u": false,
     "tw": false,
-    "mo": 4
+    "mo": 4,
+    "ag": null
   },
   {
     "s": "b",
@@ -14661,7 +15579,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Georg Pošek · mati: Dorothea Brinc · botri: **Maria Pidirz** (botra), Anna Stubler",
     "u": false,
     "tw": false,
-    "mo": 11
+    "mo": 11,
+    "ag": null
   },
   {
     "s": "b",
@@ -14677,7 +15596,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Georg Brinc · mati: **Maria Pesdirz** · botri: —",
     "u": false,
     "tw": false,
-    "mo": 3
+    "mo": 3,
+    "ag": null
   },
   {
     "s": "b",
@@ -14693,7 +15613,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Josue Munzal · mati: Anna Jakoščič · botri: Mathe Filak, Anna Klobučar",
     "u": false,
     "tw": false,
-    "mo": 10
+    "mo": 10,
+    "ag": null
   },
   {
     "s": "b",
@@ -14709,7 +15630,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Peter Šimic · mati: Maria Šterbenc · botri: **Mathias Pidirz** (boter), Barbara Jakoščič",
     "u": false,
     "tw": false,
-    "mo": 4
+    "mo": 4,
+    "ag": null
   },
   {
     "s": "b",
@@ -14725,7 +15647,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Mathias Skala · mati: Catharina Muc · botri: **Mathias Pidirz** (boter), Catharina Palčič",
     "u": false,
     "tw": false,
-    "mo": 10
+    "mo": 10,
+    "ag": null
   },
   {
     "s": "b",
@@ -14741,7 +15664,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: **Mathias Pesdirz** · mati: Maria Filak · botri: Joseph Šelko, Catharina Krišan",
     "u": false,
     "tw": false,
-    "mo": 2
+    "mo": 2,
+    "ag": null
   },
   {
     "s": "b",
@@ -14757,7 +15681,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Mathias Šimic · mati: Anna Jaklevič · botri: Mathias Jakoščič, Maria Milek",
     "u": false,
     "tw": false,
-    "mo": 11
+    "mo": 11,
+    "ag": null
   },
   {
     "s": "b",
@@ -14773,7 +15698,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Nicolaus Filak · mati: Catharina Milič · botri: Johann Šimic, Catharina Krišan",
     "u": false,
     "tw": false,
-    "mo": 4
+    "mo": 4,
+    "ag": null
   },
   {
     "s": "b",
@@ -14789,7 +15715,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Peter Vrik · mati: **Dorothea Pidirz** · botri: Mathias Filak, Maria Rus",
     "u": false,
     "tw": false,
-    "mo": 8
+    "mo": 8,
+    "ag": null
   },
   {
     "s": "b",
@@ -14805,7 +15732,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Mathias Verbičar · mati: Anna Rosmann · botri: Joseph Šelko, Barbara Strucelj",
     "u": false,
     "tw": false,
-    "mo": 1
+    "mo": 1,
+    "ag": null
   },
   {
     "s": "b",
@@ -14821,7 +15749,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Peter Krišan · mati: Anna Adlešič · botri: Michael Šimic, Maria Filak",
     "u": false,
     "tw": false,
-    "mo": 1
+    "mo": 1,
+    "ag": null
   },
   {
     "s": "b",
@@ -14837,7 +15766,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Nicolaus Veith · mati: **Maria Pesdirz** · botri: Nicolaus Pošek, Dorothea Pesdirz",
     "u": false,
     "tw": false,
-    "mo": 1
+    "mo": 1,
+    "ag": null
   },
   {
     "s": "d",
@@ -14853,7 +15783,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 96 let · Altersschwäche [~]",
     "u": true,
     "tw": false,
-    "mo": 4
+    "mo": 4,
+    "ag": "90+"
   },
   {
     "s": "d",
@@ -14869,7 +15800,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 37 let · vzrok (nem.) [~]",
     "u": true,
     "tw": false,
-    "mo": 2
+    "mo": 2,
+    "ag": "30-49"
   },
   {
     "s": "d",
@@ -14885,7 +15817,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 11 let · Wassersucht [~]",
     "u": true,
     "tw": false,
-    "mo": 11
+    "mo": 11,
+    "ag": "5-14"
   },
   {
     "s": "d",
@@ -14901,7 +15834,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 79 let · Entkräftung [~]; v viru »Johann Pesdirz«",
     "u": true,
     "tw": false,
-    "mo": 8
+    "mo": 8,
+    "ag": "70-89"
   },
   {
     "s": "d",
@@ -14917,7 +15851,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 2 mes. let · Ruhr [~]",
     "u": true,
     "tw": false,
-    "mo": 8
+    "mo": 8,
+    "ag": "<1"
   },
   {
     "s": "d",
@@ -14933,7 +15868,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 61 let · Altersschwäche [~]",
     "u": true,
     "tw": false,
-    "mo": 2
+    "mo": 2,
+    "ag": "50-69"
   },
   {
     "s": "d",
@@ -14949,7 +15885,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 6 let · Fraisen [~]",
     "u": true,
     "tw": false,
-    "mo": 3
+    "mo": 3,
+    "ag": "5-14"
   },
   {
     "s": "d",
@@ -14965,7 +15902,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 7 let · Scharlachfieber [~]",
     "u": true,
     "tw": false,
-    "mo": 10
+    "mo": 10,
+    "ag": "5-14"
   },
   {
     "s": "d",
@@ -14981,7 +15919,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 62 let · Schwäche [~]",
     "u": true,
     "tw": false,
-    "mo": 11
+    "mo": 11,
+    "ag": "50-69"
   },
   {
     "s": "d",
@@ -14997,7 +15936,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 10 dni let · Fraisen [~]",
     "u": true,
     "tw": false,
-    "mo": 5
+    "mo": 5,
+    "ag": "<1"
   },
   {
     "s": "d",
@@ -15013,7 +15953,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 1½ let · Fraisen [~]; v viru »Georg Pesdirz«",
     "u": true,
     "tw": false,
-    "mo": 7
+    "mo": 7,
+    "ag": "1-4"
   },
   {
     "s": "d",
@@ -15029,7 +15970,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 45 let · Auszehrung [~]",
     "u": true,
     "tw": false,
-    "mo": 8
+    "mo": 8,
+    "ag": "30-49"
   },
   {
     "s": "d",
@@ -15045,7 +15987,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 49 let · Nervenfieber [~]",
     "u": true,
     "tw": false,
-    "mo": 8
+    "mo": 8,
+    "ag": "30-49"
   },
   {
     "s": "d",
@@ -15061,7 +16004,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 54 let · Auszehrung [~]",
     "u": true,
     "tw": false,
-    "mo": 8
+    "mo": 8,
+    "ag": "50-69"
   },
   {
     "s": "d",
@@ -15077,7 +16021,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 54 let · Wassersucht [~]; v viru »Georg Pesdirz«",
     "u": true,
     "tw": false,
-    "mo": 9
+    "mo": 9,
+    "ag": "50-69"
   },
   {
     "s": "d",
@@ -15093,7 +16038,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 3 let · Fraisen [~]; v viru »Johann Pesdirz«",
     "u": true,
     "tw": false,
-    "mo": 5
+    "mo": 5,
+    "ag": "1-4"
   },
   {
     "s": "d",
@@ -15109,7 +16055,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 10 let · Wassersucht [~]",
     "u": true,
     "tw": false,
-    "mo": 8
+    "mo": 8,
+    "ag": "5-14"
   },
   {
     "s": "d",
@@ -15125,7 +16072,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 62 let · Altersschwäche [~]",
     "u": true,
     "tw": false,
-    "mo": 11
+    "mo": 11,
+    "ag": "50-69"
   },
   {
     "s": "d",
@@ -15141,7 +16089,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 55 let · Wassersucht [~]",
     "u": true,
     "tw": false,
-    "mo": 12
+    "mo": 12,
+    "ag": "50-69"
   },
   {
     "s": "d",
@@ -15157,7 +16106,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 1 let · Abzehrung [~]; v viru »Marco Pesdirz«",
     "u": true,
     "tw": false,
-    "mo": 6
+    "mo": 6,
+    "ag": "1-4"
   },
   {
     "s": "d",
@@ -15173,7 +16123,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 25 let · Nervenfieber [~]",
     "u": true,
     "tw": false,
-    "mo": 3
+    "mo": 3,
+    "ag": "15-29"
   },
   {
     "s": "d",
@@ -15189,7 +16140,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 2 let · Fraisen [~]",
     "u": true,
     "tw": false,
-    "mo": 3
+    "mo": 3,
+    "ag": "1-4"
   },
   {
     "s": "d",
@@ -15205,7 +16157,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 22 let · vzrok (nem.) [~]; v viru »Nicol. Peddirz«",
     "u": true,
     "tw": false,
-    "mo": 8
+    "mo": 8,
+    "ag": "15-29"
   },
   {
     "s": "d",
@@ -15221,7 +16174,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 66 let · Schwäche [~]",
     "u": true,
     "tw": false,
-    "mo": 12
+    "mo": 12,
+    "ag": "50-69"
   },
   {
     "s": "d",
@@ -15237,7 +16191,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 4 let · Fraisen [~]",
     "u": true,
     "tw": false,
-    "mo": 4
+    "mo": 4,
+    "ag": "1-4"
   },
   {
     "s": "m",
@@ -15254,7 +16209,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ženin h. 50 · nevesta h. 34",
     "u": false,
     "tw": false,
-    "mo": 2
+    "mo": 2,
+    "ag": null
   },
   {
     "s": "m",
@@ -15270,7 +16226,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "nevesta h. 47",
     "u": false,
     "tw": false,
-    "mo": 2
+    "mo": 2,
+    "ag": null
   },
   {
     "s": "m",
@@ -15287,7 +16244,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ženin h. 48 · nevesta h. 2",
     "u": false,
     "tw": false,
-    "mo": 8
+    "mo": 8,
+    "ag": null
   },
   {
     "s": "m",
@@ -15304,7 +16262,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ženin h. 46 · nevesta h. 8",
     "u": true,
     "tw": false,
-    "mo": 8
+    "mo": 8,
+    "ag": null
   },
   {
     "s": "m",
@@ -15321,7 +16280,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ženin h. 3 · nevesta h. 33",
     "u": false,
     "tw": false,
-    "mo": 1
+    "mo": 1,
+    "ag": null
   },
   {
     "s": "m",
@@ -15337,7 +16297,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ženin h. 22",
     "u": true,
     "tw": false,
-    "mo": 2
+    "mo": 2,
+    "ag": null
   },
   {
     "s": "m",
@@ -15354,7 +16315,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ženin h. 20 · nevesta h. 27",
     "u": true,
     "tw": false,
-    "mo": 2
+    "mo": 2,
+    "ag": null
   },
   {
     "s": "m",
@@ -15370,7 +16332,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ženin h. 56",
     "u": false,
     "tw": false,
-    "mo": 2
+    "mo": 2,
+    "ag": null
   },
   {
     "s": "m",
@@ -15387,7 +16350,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ženin h. 1 · nevesta h. 11",
     "u": false,
     "tw": false,
-    "mo": 2
+    "mo": 2,
+    "ag": null
   },
   {
     "s": "m",
@@ -15403,7 +16367,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ženin h. 65",
     "u": true,
     "tw": false,
-    "mo": 2
+    "mo": 2,
+    "ag": null
   },
   {
     "s": "b",
@@ -15419,7 +16384,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Marcus Strauss · mati: Maria Malešič · botri: Mathias Strucelj, Dorothea Vuk",
     "u": false,
     "tw": false,
-    "mo": 12
+    "mo": 12,
+    "ag": null
   },
   {
     "s": "b",
@@ -15435,7 +16401,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Nicolaus Strauss · mati: Anna Brinc · botri: Mathias Strucelj, Dorothea Vuk",
     "u": false,
     "tw": false,
-    "mo": 12
+    "mo": 12,
+    "ag": null
   },
   {
     "s": "b",
@@ -15451,7 +16418,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Joseph Jakoščič · mati: Katharina [~] · botri: Johann [~], [~]",
     "u": true,
     "tw": false,
-    "mo": 2
+    "mo": 2,
+    "ag": null
   },
   {
     "s": "b",
@@ -15467,7 +16435,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Peter Šimic · mati: Maria Butala · botri: Mathias Stubler, Dorothea Krišan",
     "u": false,
     "tw": false,
-    "mo": 8
+    "mo": 8,
+    "ag": null
   },
   {
     "s": "b",
@@ -15483,7 +16452,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Mathias Filak · mati: **Catharina Pesdirz** · botri: Mathias Strucelj, Dorothea Vurič",
     "u": false,
     "tw": false,
-    "mo": 10
+    "mo": 10,
+    "ag": null
   },
   {
     "s": "b",
@@ -15499,7 +16469,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Joseph Šelko · mati: Maria Jurajevčič · botri: **Johann Pidirz**, **Anna Pesdirz**",
     "u": false,
     "tw": false,
-    "mo": 11
+    "mo": 11,
+    "ag": null
   },
   {
     "s": "b",
@@ -15515,7 +16486,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Johann Klobučar · mati: Anna Klebec · botri: Mathias Strucelj, Dorothea Pedirz",
     "u": false,
     "tw": false,
-    "mo": 9
+    "mo": 9,
+    "ag": null
   },
   {
     "s": "b",
@@ -15531,7 +16503,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Michael Husič · mati: Catharina Krišan · botri: **Johann Pidirz** (boter), Maria Deklič",
     "u": false,
     "tw": false,
-    "mo": 1
+    "mo": 1,
+    "ag": null
   },
   {
     "s": "b",
@@ -15547,7 +16520,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Mathias Klobučar · mati: Catharina Jakoščič · botri: **Peter Pidirz** (boter), Barbara Kruzel",
     "u": false,
     "tw": false,
-    "mo": 10
+    "mo": 10,
+    "ag": null
   },
   {
     "s": "b",
@@ -15563,7 +16537,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Nicolaus Šimic · mati: Maria Jakoščič · botri: Joseph Šelko, Catharina Petric",
     "u": false,
     "tw": false,
-    "mo": 10
+    "mo": 10,
+    "ag": null
   },
   {
     "s": "b",
@@ -15579,7 +16554,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Mathias Šimic · mati: **Maria Pesdirz** · botri: Mathias Stubler, Dorothea Krišan",
     "u": false,
     "tw": false,
-    "mo": 4
+    "mo": 4,
+    "ag": null
   },
   {
     "s": "b",
@@ -15595,7 +16571,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Georg Brinc · mati: **Maria Pesdirz** · botri: —",
     "u": false,
     "tw": false,
-    "mo": 1
+    "mo": 1,
+    "ag": null
   },
   {
     "s": "b",
@@ -15611,7 +16588,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: **Mathias Pidirz** · mati: Maria Jaklevič · botri: **Marco Pidirz**, Maria Brinc",
     "u": false,
     "tw": false,
-    "mo": 4
+    "mo": 4,
+    "ag": null
   },
   {
     "s": "b",
@@ -15627,7 +16605,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Michael Deklič · mati: Maria Malešič · botri: Mathias Strucelj, Catharina Husič",
     "u": false,
     "tw": false,
-    "mo": 10
+    "mo": 10,
+    "ag": null
   },
   {
     "s": "d",
@@ -15643,7 +16622,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · [~] let · vzrok (nem.) [~]",
     "u": true,
     "tw": false,
-    "mo": 1
+    "mo": 1,
+    "ag": "neznano"
   },
   {
     "s": "d",
@@ -15659,7 +16639,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 68 let · Altersschwäche [~]",
     "u": true,
     "tw": false,
-    "mo": 3
+    "mo": 3,
+    "ag": "50-69"
   },
   {
     "s": "d",
@@ -15675,7 +16656,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 57 let · Wassersucht [~]",
     "u": true,
     "tw": false,
-    "mo": 2
+    "mo": 2,
+    "ag": "50-69"
   },
   {
     "s": "d",
@@ -15691,7 +16673,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 23 let · Würmer [~]",
     "u": true,
     "tw": false,
-    "mo": 11
+    "mo": 11,
+    "ag": "15-29"
   },
   {
     "s": "d",
@@ -15707,7 +16690,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 73 let · Wassersucht [~]; v viru »Mathias Pesdirz«",
     "u": true,
     "tw": false,
-    "mo": 12
+    "mo": 12,
+    "ag": "70-89"
   },
   {
     "s": "d",
@@ -15723,7 +16707,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 61 let · Abzehrung [~]",
     "u": true,
     "tw": false,
-    "mo": 5
+    "mo": 5,
+    "ag": "50-69"
   },
   {
     "s": "d",
@@ -15739,7 +16724,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 76 let · Altersschwäche [~]",
     "u": true,
     "tw": false,
-    "mo": 10
+    "mo": 10,
+    "ag": "70-89"
   },
   {
     "s": "d",
@@ -15755,7 +16741,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 1½ let · Fraisen [~]",
     "u": true,
     "tw": false,
-    "mo": 9
+    "mo": 9,
+    "ag": "1-4"
   },
   {
     "s": "d",
@@ -15771,7 +16758,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 38 let · Nervenfieber [~]",
     "u": true,
     "tw": false,
-    "mo": 9
+    "mo": 9,
+    "ag": "30-49"
   },
   {
     "s": "d",
@@ -15787,7 +16775,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 6 let · Wassersucht [~]",
     "u": true,
     "tw": false,
-    "mo": 11
+    "mo": 11,
+    "ag": "5-14"
   },
   {
     "s": "d",
@@ -15803,7 +16792,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 2 let · Ruhr [~]",
     "u": true,
     "tw": false,
-    "mo": 8
+    "mo": 8,
+    "ag": "1-4"
   },
   {
     "s": "d",
@@ -15819,7 +16809,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 28 let · Lungenentzündung [~]",
     "u": true,
     "tw": false,
-    "mo": 2
+    "mo": 2,
+    "ag": "15-29"
   },
   {
     "s": "d",
@@ -15835,7 +16826,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 57 let · Wassersucht [~]",
     "u": true,
     "tw": false,
-    "mo": 12
+    "mo": 12,
+    "ag": "50-69"
   },
   {
     "s": "d",
@@ -15851,7 +16843,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 2 mes. let · Schwäche [~]",
     "u": true,
     "tw": false,
-    "mo": 10
+    "mo": 10,
+    "ag": "<1"
   },
   {
     "s": "d",
@@ -15867,7 +16860,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 24 let · Auszehrung [~]",
     "u": true,
     "tw": false,
-    "mo": 2
+    "mo": 2,
+    "ag": "15-29"
   },
   {
     "s": "d",
@@ -15883,7 +16877,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 70 let · Altersschwäche [~]",
     "u": true,
     "tw": false,
-    "mo": 10
+    "mo": 10,
+    "ag": "70-89"
   },
   {
     "s": "d",
@@ -15899,7 +16894,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 2 let · Würmer [~]; drugi vpis istega dne in hiše, brez sklepa",
     "u": true,
     "tw": false,
-    "mo": 10
+    "mo": 10,
+    "ag": "1-4"
   },
   {
     "s": "d",
@@ -15915,7 +16911,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 78 let · Altersschwäche [~]",
     "u": true,
     "tw": false,
-    "mo": 1
+    "mo": 1,
+    "ag": "70-89"
   },
   {
     "s": "d",
@@ -15931,7 +16928,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 46 let · Wassersucht [~]",
     "u": true,
     "tw": false,
-    "mo": 6
+    "mo": 6,
+    "ag": "30-49"
   },
   {
     "s": "d",
@@ -15947,7 +16945,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 56 let · Lungenentzündung [~]",
     "u": true,
     "tw": false,
-    "mo": 4
+    "mo": 4,
+    "ag": "50-69"
   },
   {
     "s": "d",
@@ -15963,7 +16962,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 2 let · Würmer [~]",
     "u": true,
     "tw": false,
-    "mo": 10
+    "mo": 10,
+    "ag": "1-4"
   },
   {
     "s": "m",
@@ -15980,7 +16980,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ženin h. 22 · nevesta h. 35",
     "u": false,
     "tw": false,
-    "mo": 2
+    "mo": 2,
+    "ag": null
   },
   {
     "s": "m",
@@ -15997,7 +16998,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ženin h. 56 · nevesta h. 61",
     "u": false,
     "tw": false,
-    "mo": 6
+    "mo": 6,
+    "ag": null
   },
   {
     "s": "m",
@@ -16014,7 +17016,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ženin h. 2 · nevesta h. 42",
     "u": false,
     "tw": false,
-    "mo": 2
+    "mo": 2,
+    "ag": null
   },
   {
     "s": "m",
@@ -16031,7 +17034,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ženin h. 36 · nevesta h. 25",
     "u": false,
     "tw": false,
-    "mo": 2
+    "mo": 2,
+    "ag": null
   },
   {
     "s": "b",
@@ -16047,7 +17051,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: **Georg Pesdirz** · mati: Catharina Starošinič · botri: Marcus Strauss, Maria Krišan",
     "u": false,
     "tw": false,
-    "mo": 6
+    "mo": 6,
+    "ag": null
   },
   {
     "s": "b",
@@ -16063,7 +17068,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: **Mathias Pesdirz** · mati: Maria Filak · botri: Joseph Šelko, Anna Krišan",
     "u": false,
     "tw": false,
-    "mo": 2
+    "mo": 2,
+    "ag": null
   },
   {
     "s": "b",
@@ -16079,7 +17085,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Peter Krišan · mati: Anna Ablašič · botri: Georg Šimic, Dorothea Šimic",
     "u": false,
     "tw": false,
-    "mo": 11
+    "mo": 11,
+    "ag": null
   },
   {
     "s": "b",
@@ -16095,7 +17102,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Johann Brinc · mati: Maria Strauss · botri: Nicolaus Krišan, Catharina Brinc",
     "u": false,
     "tw": false,
-    "mo": 11
+    "mo": 11,
+    "ag": null
   },
   {
     "s": "b",
@@ -16111,7 +17119,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Mathias Strucelj · mati: Bara Petek · botri: **Maria Pidirz**, **Dorothea Pidirz**",
     "u": false,
     "tw": false,
-    "mo": 5
+    "mo": 5,
+    "ag": null
   },
   {
     "s": "b",
@@ -16127,7 +17136,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: **Georg Pidirz** · mati: Anna Lopan · botri: Georg Johann Pedirz, **Maria Pidirz**",
     "u": false,
     "tw": false,
-    "mo": 8
+    "mo": 8,
+    "ag": null
   },
   {
     "s": "b",
@@ -16143,7 +17153,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Mathe Brinc · mati: Maria Veselič · botri: Mathias Strucelj, **Anna Pidirz**",
     "u": false,
     "tw": false,
-    "mo": 7
+    "mo": 7,
+    "ag": null
   },
   {
     "s": "b",
@@ -16159,7 +17170,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Peter Kišan [Krišan] · mati: Nona Deklič · botri: Mathias Munič, Catharina Filak",
     "u": false,
     "tw": false,
-    "mo": 11
+    "mo": 11,
+    "ag": null
   },
   {
     "s": "d",
@@ -16175,7 +17187,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 51 let · Auszehrung [~]",
     "u": true,
     "tw": false,
-    "mo": 3
+    "mo": 3,
+    "ag": "50-69"
   },
   {
     "s": "d",
@@ -16191,7 +17204,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 10 dni let · Schwäche [~]",
     "u": true,
     "tw": false,
-    "mo": 9
+    "mo": 9,
+    "ag": "<1"
   },
   {
     "s": "d",
@@ -16207,7 +17221,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 64 let · Abzehrung [~]",
     "u": true,
     "tw": false,
-    "mo": 4
+    "mo": 4,
+    "ag": "50-69"
   },
   {
     "s": "d",
@@ -16223,7 +17238,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 87 let · Lungenentzündung [~]",
     "u": true,
     "tw": false,
-    "mo": 1
+    "mo": 1,
+    "ag": "70-89"
   },
   {
     "s": "d",
@@ -16239,7 +17255,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 20 let · vzrok (nem.) [~]; ime v viru popravljeno iz Nicolaus",
     "u": true,
     "tw": false,
-    "mo": 1
+    "mo": 1,
+    "ag": "15-29"
   },
   {
     "s": "d",
@@ -16255,7 +17272,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 62 let · Entkräftung [~]; v viru »Dorothea Pebdirz«",
     "u": true,
     "tw": false,
-    "mo": 7
+    "mo": 7,
+    "ag": "50-69"
   },
   {
     "s": "d",
@@ -16271,7 +17289,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 59 let · Lungenentzündung [~]",
     "u": true,
     "tw": false,
-    "mo": 12
+    "mo": 12,
+    "ag": "50-69"
   },
   {
     "s": "d",
@@ -16287,7 +17306,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 60 let · vzrok (nem.) [~]",
     "u": true,
     "tw": false,
-    "mo": 10
+    "mo": 10,
+    "ag": "50-69"
   },
   {
     "s": "d",
@@ -16303,7 +17323,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 72 let · Altersschwäche [~]",
     "u": true,
     "tw": false,
-    "mo": 1
+    "mo": 1,
+    "ag": "70-89"
   },
   {
     "s": "d",
@@ -16319,7 +17340,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 21 let · Abzehrung [~]",
     "u": true,
     "tw": false,
-    "mo": 8
+    "mo": 8,
+    "ag": "15-29"
   },
   {
     "s": "d",
@@ -16335,7 +17357,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 63 let · Entkräftung [~]",
     "u": true,
     "tw": false,
-    "mo": 10
+    "mo": 10,
+    "ag": "50-69"
   },
   {
     "s": "d",
@@ -16351,7 +17374,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 5 mes. let · Auszehrung [~]; v viru »Anna Pebdirz«",
     "u": true,
     "tw": false,
-    "mo": 12
+    "mo": 12,
+    "ag": "<1"
   },
   {
     "s": "d",
@@ -16367,7 +17391,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 68 let · Altersschwäche [~]",
     "u": true,
     "tw": false,
-    "mo": 2
+    "mo": 2,
+    "ag": "50-69"
   },
   {
     "s": "d",
@@ -16383,7 +17408,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 7 tednov [~] let · Schwäche [~]",
     "u": true,
     "tw": false,
-    "mo": 12
+    "mo": 12,
+    "ag": "<1"
   },
   {
     "s": "d",
@@ -16399,7 +17425,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 41 let · Wassersucht [~]",
     "u": true,
     "tw": false,
-    "mo": 2
+    "mo": 2,
+    "ag": "30-49"
   },
   {
     "s": "d",
@@ -16415,7 +17442,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 59 let · Abzehrung [~]",
     "u": true,
     "tw": false,
-    "mo": 4
+    "mo": 4,
+    "ag": "50-69"
   },
   {
     "s": "m",
@@ -16431,7 +17459,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ženin h. 60",
     "u": false,
     "tw": false,
-    "mo": 10
+    "mo": 10,
+    "ag": null
   },
   {
     "s": "m",
@@ -16447,7 +17476,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "nevesta h. 10",
     "u": true,
     "tw": false,
-    "mo": 2
+    "mo": 2,
+    "ag": null
   },
   {
     "s": "m",
@@ -16463,7 +17493,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ženin h. 28",
     "u": false,
     "tw": false,
-    "mo": 11
+    "mo": 11,
+    "ag": null
   },
   {
     "s": "m",
@@ -16480,7 +17511,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ženin h. 53 · nevesta h. 24",
     "u": false,
     "tw": false,
-    "mo": 2
+    "mo": 2,
+    "ag": null
   },
   {
     "s": "m",
@@ -16497,7 +17529,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ženin h. 50 · nevesta h. 49",
     "u": false,
     "tw": false,
-    "mo": 2
+    "mo": 2,
+    "ag": null
   },
   {
     "s": "b",
@@ -16513,7 +17546,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: **Mathias Pesdirz** · mati: Catharina Muc · botri: Mathias Strucelj, **Maria Pidirz**",
     "u": false,
     "tw": false,
-    "mo": 11
+    "mo": 11,
+    "ag": null
   },
   {
     "s": "b",
@@ -16529,7 +17563,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: **Mathias Perdirz** [Pesdirz] · mati: Maria Filak · botri: Johann Klobučar, Dorothea Krišan",
     "u": false,
     "tw": false,
-    "mo": 11
+    "mo": 11,
+    "ag": null
   },
   {
     "s": "b",
@@ -16545,7 +17580,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Mathias Pesdirz · mati: Maria Husič · botri: Georg Vuk, Bartolomej Strucelj",
     "u": false,
     "tw": false,
-    "mo": 10
+    "mo": 10,
+    "ag": null
   },
   {
     "s": "b",
@@ -16561,7 +17597,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Nicolaus Filak · mati: Catharina Milič · botri: Mario Krišan, Anna Brinc",
     "u": false,
     "tw": false,
-    "mo": 2
+    "mo": 2,
+    "ag": null
   },
   {
     "s": "b",
@@ -16577,7 +17614,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Mathias Mrasing · mati: **Catharina Pidirz** · botri: Johann Malešič, Dorothea Jakoščič",
     "u": false,
     "tw": false,
-    "mo": 7
+    "mo": 7,
+    "ag": null
   },
   {
     "s": "b",
@@ -16593,7 +17631,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Georg Brinc · mati: Anna Filak · botri: Mathias Krišan, **Maria Pidirz**",
     "u": false,
     "tw": false,
-    "mo": 9
+    "mo": 9,
+    "ag": null
   },
   {
     "s": "b",
@@ -16609,7 +17648,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Peter Šimic · mati: Maria Sterbenc · botri: **Mathias Pidirz** (boter), Barbara Jakoščič",
     "u": false,
     "tw": false,
-    "mo": 5
+    "mo": 5,
+    "ag": null
   },
   {
     "s": "b",
@@ -16625,7 +17665,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Nicolaus Milič · mati: Margaretha Brdanič · botri: Nicolaus Pošek, **Anna Pesdirz**",
     "u": false,
     "tw": false,
-    "mo": 10
+    "mo": 10,
+    "ag": null
   },
   {
     "s": "b",
@@ -16641,7 +17682,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Johann Strucelj · mati: Anna Jakoščič · botri: Mathias Strucelj, Anna Klebec",
     "u": false,
     "tw": false,
-    "mo": 8
+    "mo": 8,
+    "ag": null
   },
   {
     "s": "b",
@@ -16657,7 +17699,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Mathias Klobučar · mati: Catharina Jakoščič · botri: **Peter Pedirz** (boter), Barbara Strucelj",
     "u": false,
     "tw": false,
-    "mo": 11
+    "mo": 11,
+    "ag": null
   },
   {
     "s": "b",
@@ -16673,7 +17716,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Nicolaus Krišan · mati: Catharina Filak · botri: Nicolaus Milič, Maria Russ",
     "u": false,
     "tw": false,
-    "mo": 4
+    "mo": 4,
+    "ag": null
   },
   {
     "s": "b",
@@ -16689,7 +17733,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Mathias Stubler · mati: Anna Malešič · botri: Peter Šimic, Dorothea Krišan",
     "u": false,
     "tw": false,
-    "mo": 1
+    "mo": 1,
+    "ag": null
   },
   {
     "s": "b",
@@ -16705,7 +17750,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Mathias Jakoščič · mati: Barbara Šimic · botri: Mathias Šimic, **Anna Pidirz**",
     "u": false,
     "tw": false,
-    "mo": 10
+    "mo": 10,
+    "ag": null
   },
   {
     "s": "b",
@@ -16721,7 +17767,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: **Johann Pesdirz** · mati: Maria Jakoščič · botri: **Mathias Pidirz**, Maria Filak",
     "u": false,
     "tw": false,
-    "mo": 10
+    "mo": 10,
+    "ag": null
   },
   {
     "s": "b",
@@ -16737,7 +17784,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Mathias Brinc · mati: Maria Deklič · botri: Georg Krišan, Catharina Munič",
     "u": false,
     "tw": false,
-    "mo": 5
+    "mo": 5,
+    "ag": null
   },
   {
     "s": "b",
@@ -16753,7 +17801,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: **Johann Pesdirz** · mati: Maria Brinc · botri: **Mathias Pidirz**, Catharina Klobučar",
     "u": false,
     "tw": false,
-    "mo": 6
+    "mo": 6,
+    "ag": null
   },
   {
     "s": "b",
@@ -16769,7 +17818,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Mathias Šunič · mati: Catharina Jakoščič · botri: **Mathias Pedirz** (boter), Catharina Dragoš",
     "u": false,
     "tw": false,
-    "mo": 12
+    "mo": 12,
+    "ag": null
   },
   {
     "s": "b",
@@ -16785,7 +17835,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Georg Strauss · mati: Anna Dragoš · botri: Peter Vuk, Barbara Strucelj",
     "u": false,
     "tw": false,
-    "mo": 3
+    "mo": 3,
+    "ag": null
   },
   {
     "s": "b",
@@ -16801,7 +17852,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Michael Deklič · mati: Maria Malešič · botri: Michael Husič, Maria Russ",
     "u": false,
     "tw": false,
-    "mo": 6
+    "mo": 6,
+    "ag": null
   },
   {
     "s": "b",
@@ -16817,7 +17869,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Johann Milič · mati: Anna Šimic · botri: Michael Husič, Maria Pošek",
     "u": false,
     "tw": false,
-    "mo": 9
+    "mo": 9,
+    "ag": null
   },
   {
     "s": "b",
@@ -16833,7 +17886,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: — · mati: Hellena [~] · botri: Mathias Kohan, Anna Kral",
     "u": true,
     "tw": false,
-    "mo": 3
+    "mo": 3,
+    "ag": null
   },
   {
     "s": "b",
@@ -16849,7 +17903,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Georg Pošek · mati: Dorothea Brinc · botri: Mathias Pidirz, Anna Malešič",
     "u": false,
     "tw": false,
-    "mo": 3
+    "mo": 3,
+    "ag": null
   },
   {
     "s": "b",
@@ -16865,7 +17920,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Johann Krišan · mati: Anna Krišan · botri: **Johann Pedirz** (boter), Dorothea Klobučar",
     "u": false,
     "tw": false,
-    "mo": 12
+    "mo": 12,
+    "ag": null
   },
   {
     "s": "d",
@@ -16881,7 +17937,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 15 let · Abzehrung [~]",
     "u": true,
     "tw": false,
-    "mo": 3
+    "mo": 3,
+    "ag": "15-29"
   },
   {
     "s": "d",
@@ -16897,7 +17954,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 2 mes. let · Schwäche [~]",
     "u": true,
     "tw": false,
-    "mo": 6
+    "mo": 6,
+    "ag": "<1"
   },
   {
     "s": "d",
@@ -16913,7 +17971,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 12 let · Scharlachfieber [~]",
     "u": true,
     "tw": false,
-    "mo": 7
+    "mo": 7,
+    "ag": "5-14"
   },
   {
     "s": "d",
@@ -16929,7 +17988,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 11 dni let · Fraisen [~]",
     "u": true,
     "tw": false,
-    "mo": 8
+    "mo": 8,
+    "ag": "<1"
   },
   {
     "s": "d",
@@ -16945,7 +18005,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 20 [~] let · Schwäche [~]",
     "u": true,
     "tw": false,
-    "mo": 6
+    "mo": 6,
+    "ag": "15-29"
   },
   {
     "s": "d",
@@ -16961,7 +18022,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 3 let · Bräune [~]; v viru »Marius Pesdirz«",
     "u": true,
     "tw": false,
-    "mo": 8
+    "mo": 8,
+    "ag": "1-4"
   },
   {
     "s": "d",
@@ -16977,7 +18039,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 60 let · Lungenentzündung [~]",
     "u": true,
     "tw": false,
-    "mo": 1
+    "mo": 1,
+    "ag": "50-69"
   },
   {
     "s": "d",
@@ -16993,7 +18056,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 62 let · Lungenentzündung [~]",
     "u": true,
     "tw": false,
-    "mo": 3
+    "mo": 3,
+    "ag": "50-69"
   },
   {
     "s": "d",
@@ -17009,7 +18073,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 18 let · vzrok (nem.) [~]",
     "u": true,
     "tw": false,
-    "mo": 5
+    "mo": 5,
+    "ag": "15-29"
   },
   {
     "s": "d",
@@ -17025,7 +18090,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 60 let · Nervenfieber [~]",
     "u": true,
     "tw": false,
-    "mo": 9
+    "mo": 9,
+    "ag": "50-69"
   },
   {
     "s": "d",
@@ -17041,7 +18107,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 70 let · Schwäche [~]",
     "u": true,
     "tw": false,
-    "mo": 10
+    "mo": 10,
+    "ag": "70-89"
   },
   {
     "s": "d",
@@ -17057,7 +18124,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · [~] let · Schwäche [~]",
     "u": true,
     "tw": false,
-    "mo": 4
+    "mo": 4,
+    "ag": "neznano"
   },
   {
     "s": "d",
@@ -17073,7 +18141,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 52 let · Abzehrung [~]",
     "u": true,
     "tw": false,
-    "mo": 1
+    "mo": 1,
+    "ag": "50-69"
   },
   {
     "s": "d",
@@ -17089,7 +18158,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 8 dni let · Schwäche [~]",
     "u": true,
     "tw": false,
-    "mo": 5
+    "mo": 5,
+    "ag": "<1"
   },
   {
     "s": "d",
@@ -17105,7 +18175,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 1 let · Ruhr [~]",
     "u": true,
     "tw": false,
-    "mo": 7
+    "mo": 7,
+    "ag": "1-4"
   },
   {
     "s": "d",
@@ -17121,7 +18192,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 64 let · Ruhr [~]; v viru »Dorothea Peddirz«",
     "u": true,
     "tw": false,
-    "mo": 8
+    "mo": 8,
+    "ag": "50-69"
   },
   {
     "s": "d",
@@ -17137,7 +18209,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 40 let · Schwäche [~]",
     "u": true,
     "tw": false,
-    "mo": 9
+    "mo": 9,
+    "ag": "30-49"
   },
   {
     "s": "d",
@@ -17153,7 +18226,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 73 let · Altersschwäche [~]",
     "u": true,
     "tw": false,
-    "mo": 10
+    "mo": 10,
+    "ag": "70-89"
   },
   {
     "s": "d",
@@ -17169,7 +18243,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 49 let · Lungenentzündung [~]",
     "u": true,
     "tw": false,
-    "mo": 12
+    "mo": 12,
+    "ag": "30-49"
   },
   {
     "s": "d",
@@ -17185,7 +18260,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 5 dni let · Schwäche [~]; v viru »Maria Pesdirz«",
     "u": true,
     "tw": false,
-    "mo": 6
+    "mo": 6,
+    "ag": "<1"
   },
   {
     "s": "m",
@@ -17202,7 +18278,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ženin h. 68 · nevesta h. 51",
     "u": true,
     "tw": false,
-    "mo": 2
+    "mo": 2,
+    "ag": null
   },
   {
     "s": "b",
@@ -17218,7 +18295,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Johann Klobučar · mati: Anna Klebec · botri: Mathias Strucelj, **Catharina Pedirz**",
     "u": false,
     "tw": false,
-    "mo": 2
+    "mo": 2,
+    "ag": null
   },
   {
     "s": "b",
@@ -17234,7 +18312,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: **Marcus Pesdirz** · mati: Anna Malešič · botri: Mathias Klobučar, Margaretha Filak",
     "u": false,
     "tw": false,
-    "mo": 10
+    "mo": 10,
+    "ag": null
   },
   {
     "s": "b",
@@ -17250,7 +18329,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Mathias Verbičar · mati: Anna Hofmann · botri: Joseph Kelko, Barbara Krišan",
     "u": false,
     "tw": false,
-    "mo": 1
+    "mo": 1,
+    "ag": null
   },
   {
     "s": "b",
@@ -17266,7 +18346,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Peter Krišan · mati: Anna Ablašič · botri: Peter Filak, Dorothea Šimic",
     "u": false,
     "tw": false,
-    "mo": 3
+    "mo": 3,
+    "ag": null
   },
   {
     "s": "b",
@@ -17282,7 +18363,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Michael Deklič · mati: Maria Malešič · botri: Michael Husič, Maria Russ",
     "u": false,
     "tw": false,
-    "mo": 7
+    "mo": 7,
+    "ag": null
   },
   {
     "s": "b",
@@ -17298,7 +18380,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Johann Pedirz · mati: Maria Brinc · botri: **Mathias Pedirz**, Catharina Klobučar",
     "u": false,
     "tw": false,
-    "mo": 6
+    "mo": 6,
+    "ag": null
   },
   {
     "s": "b",
@@ -17314,7 +18397,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Mathias Mrasing · mati: **Katharina Pesdirz** · botri: Johann Malešič, Dorothea Jakoščič",
     "u": false,
     "tw": false,
-    "mo": 6
+    "mo": 6,
+    "ag": null
   },
   {
     "s": "b",
@@ -17330,7 +18414,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Marcus Strauss · mati: Maria Malešič · botri: Peter Vuk, Barbara Strucelj",
     "u": false,
     "tw": false,
-    "mo": 3
+    "mo": 3,
+    "ag": null
   },
   {
     "s": "b",
@@ -17346,7 +18431,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Mathias Filak · mati: **Katharina Pesdirz** · botri: Peter Vuk, Barbara Strucelj",
     "u": false,
     "tw": false,
-    "mo": 10
+    "mo": 10,
+    "ag": null
   },
   {
     "s": "b",
@@ -17362,7 +18448,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Georg Vuk · mati: Anna Jakoščič · botri: Mathias Šimic, Maria Pedirz",
     "u": false,
     "tw": false,
-    "mo": 4
+    "mo": 4,
+    "ag": null
   },
   {
     "s": "b",
@@ -17378,7 +18465,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Mathias Brinc · mati: Maria Deklič · botri: Georg Munič, Dorothea Krišan",
     "u": false,
     "tw": false,
-    "mo": 12
+    "mo": 12,
+    "ag": null
   },
   {
     "s": "b",
@@ -17394,7 +18482,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: **Georg Pesdirz** · mati: Katharina Starošinič · botri: Mathias Straz, Barbara Strucelj",
     "u": false,
     "tw": false,
-    "mo": 12
+    "mo": 12,
+    "ag": null
   },
   {
     "s": "b",
@@ -17410,7 +18499,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Joseph Kelko · mati: Maria Jurajevčič · botri: **Johann Pedirz**, **Catharina Pedirz**",
     "u": false,
     "tw": false,
-    "mo": 9
+    "mo": 9,
+    "ag": null
   },
   {
     "s": "b",
@@ -17426,7 +18516,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Peter Šimic · mati: Maria Sterbenc · botri: **Peter Pidirz**, Barbara Jakoščič",
     "u": false,
     "tw": false,
-    "mo": 6
+    "mo": 6,
+    "ag": null
   },
   {
     "s": "b",
@@ -17442,7 +18533,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Nicolaus Strauss · mati: Anna Princ [Brinc] · botri: Peter Vuk, Maria Russ",
     "u": false,
     "tw": false,
-    "mo": 7
+    "mo": 7,
+    "ag": null
   },
   {
     "s": "b",
@@ -17458,7 +18550,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Mathias Šimic · mati: Anna Jaklevič · botri: Mathias Jakoščič, Maria Millek",
     "u": false,
     "tw": false,
-    "mo": 1
+    "mo": 1,
+    "ag": null
   },
   {
     "s": "b",
@@ -17474,7 +18567,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Michael Husič · mati: Katharina Krišan · botri: **Marcus Pedirz**, Maria Deklič",
     "u": false,
     "tw": false,
-    "mo": 9
+    "mo": 9,
+    "ag": null
   },
   {
     "s": "b",
@@ -17490,7 +18584,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Peter Vrik · mati: **Dorothea Pesdirz** · botri: Mathias Filak, Maria Krišan",
     "u": false,
     "tw": false,
-    "mo": 7
+    "mo": 7,
+    "ag": null
   },
   {
     "s": "b",
@@ -17506,7 +18601,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Johann Jakoščič · mati: Catharina Šinic · botri: Marcus Dragoš, Dorothea Jakoščič",
     "u": false,
     "tw": false,
-    "mo": 1
+    "mo": 1,
+    "ag": null
   },
   {
     "s": "d",
@@ -17522,7 +18618,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 56 let · Abzehrung [~]",
     "u": true,
     "tw": false,
-    "mo": 10
+    "mo": 10,
+    "ag": "50-69"
   },
   {
     "s": "d",
@@ -17538,7 +18635,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 50 let · vzrok (nem.) [~]",
     "u": true,
     "tw": false,
-    "mo": 6
+    "mo": 6,
+    "ag": "50-69"
   },
   {
     "s": "d",
@@ -17554,7 +18652,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 61 let · Altersschwäche [~]",
     "u": true,
     "tw": false,
-    "mo": 2
+    "mo": 2,
+    "ag": "50-69"
   },
   {
     "s": "d",
@@ -17570,7 +18669,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 17 let · Auszehrung [~]",
     "u": true,
     "tw": false,
-    "mo": 11
+    "mo": 11,
+    "ag": "15-29"
   },
   {
     "s": "d",
@@ -17586,7 +18686,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 7 dni let · Schwäche [~]",
     "u": true,
     "tw": false,
-    "mo": 1
+    "mo": 1,
+    "ag": "<1"
   },
   {
     "s": "d",
@@ -17602,7 +18703,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 1½ let · Ruhr [~]; v viru »Matthias Peddirz«",
     "u": true,
     "tw": false,
-    "mo": 8
+    "mo": 8,
+    "ag": "1-4"
   },
   {
     "s": "d",
@@ -17618,7 +18720,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · [~] mes. let · Schwäche [~]",
     "u": true,
     "tw": false,
-    "mo": 7
+    "mo": 7,
+    "ag": "<1"
   },
   {
     "s": "d",
@@ -17634,7 +18737,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 26 [~] let · Fraisen [~]",
     "u": true,
     "tw": false,
-    "mo": 1
+    "mo": 1,
+    "ag": "15-29"
   },
   {
     "s": "d",
@@ -17650,7 +18754,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 60 let · Schwäche [~]",
     "u": true,
     "tw": false,
-    "mo": 10
+    "mo": 10,
+    "ag": "50-69"
   },
   {
     "s": "d",
@@ -17666,7 +18771,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 2½ let · Fraisen [~]",
     "u": true,
     "tw": false,
-    "mo": 7
+    "mo": 7,
+    "ag": "1-4"
   },
   {
     "s": "d",
@@ -17682,7 +18788,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 1½ let · Bräune [~]",
     "u": true,
     "tw": false,
-    "mo": 4
+    "mo": 4,
+    "ag": "1-4"
   },
   {
     "s": "d",
@@ -17698,7 +18805,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 20 let · Auszehrung [~]",
     "u": true,
     "tw": false,
-    "mo": 6
+    "mo": 6,
+    "ag": "15-29"
   },
   {
     "s": "b",
@@ -17714,7 +18822,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Johann Brinc · mati: Maria Franz · botri: Mathias Brinc, Maria Milch",
     "u": false,
     "tw": false,
-    "mo": 8
+    "mo": 8,
+    "ag": null
   },
   {
     "s": "b",
@@ -17730,7 +18839,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Mathias Krišan · mati: Maria Milich · botri: Johann Brinc, Dorothea Vuk",
     "u": false,
     "tw": false,
-    "mo": 6
+    "mo": 6,
+    "ag": null
   },
   {
     "s": "b",
@@ -17746,7 +18856,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Georg Brinc · mati: Anna Filak · botri: Nicolaus Filak, **Maria Pedirz**",
     "u": false,
     "tw": false,
-    "mo": 8
+    "mo": 8,
+    "ag": null
   },
   {
     "s": "b",
@@ -17762,7 +18873,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Mathias Brinc · mati: Maria Veselič · botri: Nicolaus Lopan, Barbara Strucelj",
     "u": false,
     "tw": false,
-    "mo": 1
+    "mo": 1,
+    "ag": null
   },
   {
     "s": "b",
@@ -17778,7 +18890,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Nicolaus Filak · mati: Catharina Milch · botri: Marcus Krišan, Anna Šimic",
     "u": false,
     "tw": false,
-    "mo": 11
+    "mo": 11,
+    "ag": null
   },
   {
     "s": "b",
@@ -17794,7 +18907,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Mathias Stubler · mati: Anna Malešič · botri: Mathias Krišan, Anna Šimic",
     "u": false,
     "tw": false,
-    "mo": 3
+    "mo": 3,
+    "ag": null
   },
   {
     "s": "b",
@@ -17810,7 +18924,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: **Georg Pedirz** · mati: Anna Loparz · botri: **Mathias Pedirz**, Dorothea Vuk",
     "u": false,
     "tw": false,
-    "mo": 1
+    "mo": 1,
+    "ag": null
   },
   {
     "s": "b",
@@ -17826,7 +18941,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Johann Jakoščič · mati: Catharina Šimic · botri: Marcus Dragoš, Dorothea Jakoščič",
     "u": false,
     "tw": false,
-    "mo": 9
+    "mo": 9,
+    "ag": null
   },
   {
     "s": "b",
@@ -17842,7 +18958,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Georg Pošek · mati: Dorothea Brinc · botri: Johann Staudacher, **Catharina Pedirz**",
     "u": false,
     "tw": false,
-    "mo": 9
+    "mo": 9,
+    "ag": null
   },
   {
     "s": "b",
@@ -17858,7 +18975,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Mathias Verbičar · mati: Anna Rožman · botri: Mathias Strucelj, Maria Šelko",
     "u": false,
     "tw": false,
-    "mo": 5
+    "mo": 5,
+    "ag": null
   },
   {
     "s": "b",
@@ -17874,7 +18992,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: **Mathias Pedirz** · mati: Maria Filak · botri: Johann Klobučar, Anna Krišan",
     "u": false,
     "tw": false,
-    "mo": 8
+    "mo": 8,
+    "ag": null
   },
   {
     "s": "b",
@@ -17890,7 +19009,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Peter Krišan · mati: Anna Deklič · botri: Miko Krišan, **Catharina Pedirz**",
     "u": false,
     "tw": false,
-    "mo": 1
+    "mo": 1,
+    "ag": null
   },
   {
     "s": "b",
@@ -17906,7 +19026,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: (oče ni vpisan) · mati: Anna Šimič · botri: Johann Malešič, Anna Milch",
     "u": false,
     "tw": false,
-    "mo": 7
+    "mo": 7,
+    "ag": null
   },
   {
     "s": "b",
@@ -17922,7 +19043,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Hijeronimus von Thianich · mati: Anna Strauss · botri: Georg Gerdešič, Maria von Thianich",
     "u": false,
     "tw": false,
-    "mo": 12
+    "mo": 12,
+    "ag": null
   },
   {
     "s": "b",
@@ -17938,7 +19060,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Nicolaus Krišan · mati: Katharina Filak · botri: Mathias Strucelj, Anna Milich",
     "u": false,
     "tw": false,
-    "mo": 5
+    "mo": 5,
+    "ag": null
   },
   {
     "s": "d",
@@ -17954,7 +19077,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 24 let · vzrok (nem.) [~]; v viru »Cath. Pesdirz«",
     "u": true,
     "tw": false,
-    "mo": 8
+    "mo": 8,
+    "ag": "15-29"
   },
   {
     "s": "d",
@@ -17970,7 +19094,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · ½ let · vzrok (nem.) [~]",
     "u": true,
     "tw": false,
-    "mo": 8
+    "mo": 8,
+    "ag": "<1"
   },
   {
     "s": "d",
@@ -17986,7 +19111,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 1½ let · Würmer [~]",
     "u": true,
     "tw": false,
-    "mo": 10
+    "mo": 10,
+    "ag": "1-4"
   },
   {
     "s": "d",
@@ -18002,7 +19128,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 2 let · vzrok (nem.) [~]; v viru »Anna Pesdirz«",
     "u": true,
     "tw": false,
-    "mo": 8
+    "mo": 8,
+    "ag": "1-4"
   },
   {
     "s": "d",
@@ -18018,7 +19145,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 20 let · vzrok (nem.) [~]",
     "u": true,
     "tw": false,
-    "mo": 8
+    "mo": 8,
+    "ag": "15-29"
   },
   {
     "s": "d",
@@ -18034,7 +19162,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 26 let · Kindbettfieber [~]",
     "u": true,
     "tw": false,
-    "mo": 1
+    "mo": 1,
+    "ag": "15-29"
   },
   {
     "s": "d",
@@ -18050,7 +19179,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 1 dan let · Schwäche [~]",
     "u": true,
     "tw": false,
-    "mo": 3
+    "mo": 3,
+    "ag": "<1"
   },
   {
     "s": "d",
@@ -18066,7 +19196,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 26 let · vzrok (nem.) [~]",
     "u": true,
     "tw": false,
-    "mo": 8
+    "mo": 8,
+    "ag": "15-29"
   },
   {
     "s": "d",
@@ -18082,7 +19213,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 74 let · Altersschwäche [~]",
     "u": true,
     "tw": false,
-    "mo": 2
+    "mo": 2,
+    "ag": "70-89"
   },
   {
     "s": "d",
@@ -18096,7 +19228,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 48 let · vzrok (nem.) [~]",
     "u": true,
     "tw": false,
-    "mo": 8
+    "mo": 8,
+    "ag": "30-49"
   },
   {
     "s": "d",
@@ -18112,7 +19245,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 71 let · vzrok (nem.) [~]",
     "u": true,
     "tw": false,
-    "mo": 8
+    "mo": 8,
+    "ag": "70-89"
   },
   {
     "s": "d",
@@ -18128,7 +19262,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 35 let · Fraisen [~]",
     "u": true,
     "tw": false,
-    "mo": 7
+    "mo": 7,
+    "ag": "30-49"
   },
   {
     "s": "d",
@@ -18144,7 +19279,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 65 let · vzrok (nem.) [~]",
     "u": true,
     "tw": false,
-    "mo": 7
+    "mo": 7,
+    "ag": "50-69"
   },
   {
     "s": "d",
@@ -18160,7 +19296,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 32 let · vzrok (nem.) [~]; v viru »Anna Pesdirz«",
     "u": true,
     "tw": false,
-    "mo": 7
+    "mo": 7,
+    "ag": "30-49"
   },
   {
     "s": "d",
@@ -18176,7 +19313,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 29 let · vzrok (nem.) [~]",
     "u": true,
     "tw": false,
-    "mo": 7
+    "mo": 7,
+    "ag": "15-29"
   },
   {
     "s": "d",
@@ -18192,7 +19330,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 7 let · vzrok (nem.) [~]; v viru »Maria Perdirz«",
     "u": true,
     "tw": false,
-    "mo": 8
+    "mo": 8,
+    "ag": "5-14"
   },
   {
     "s": "d",
@@ -18208,7 +19347,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · ½ ure let · »Frühzeitige Geburt« [~]",
     "u": true,
     "tw": false,
-    "mo": 12
+    "mo": 12,
+    "ag": "<1"
   },
   {
     "s": "d",
@@ -18224,7 +19364,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · ½ ure let · »Frühzeitige Geburt« [~]",
     "u": true,
     "tw": false,
-    "mo": 12
+    "mo": 12,
+    "ag": "<1"
   },
   {
     "s": "d",
@@ -18240,7 +19381,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · ½ ure let · »Frühzeitige Geburt« [~]; v viru v enem zapisu tri imena (Nicolaus, Joseph, Maria) Stukler, šteto kot trije vpisi",
     "u": true,
     "tw": false,
-    "mo": 12
+    "mo": 12,
+    "ag": "<1"
   },
   {
     "s": "d",
@@ -18256,7 +19398,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 21 let · vzrok (nem.) [~]; v viru »Anna Pesdirz«",
     "u": true,
     "tw": false,
-    "mo": 8
+    "mo": 8,
+    "ag": "15-29"
   },
   {
     "s": "d",
@@ -18272,7 +19415,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 39 let · vzrok (nem.) [~]",
     "u": true,
     "tw": false,
-    "mo": 8
+    "mo": 8,
+    "ag": "30-49"
   },
   {
     "s": "d",
@@ -18288,7 +19432,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 57 let · vzrok (nem.) [~]",
     "u": true,
     "tw": false,
-    "mo": 8
+    "mo": 8,
+    "ag": "50-69"
   },
   {
     "s": "m",
@@ -18305,7 +19450,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ženin h. 63 · nevesta h. 9",
     "u": false,
     "tw": false,
-    "mo": 2
+    "mo": 2,
+    "ag": null
   },
   {
     "s": "m",
@@ -18321,7 +19467,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ženin h. 25",
     "u": false,
     "tw": false,
-    "mo": 2
+    "mo": 2,
+    "ag": null
   },
   {
     "s": "m",
@@ -18338,7 +19485,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ženin h. 9 · nevesta h. 63",
     "u": false,
     "tw": false,
-    "mo": 2
+    "mo": 2,
+    "ag": null
   },
   {
     "s": "m",
@@ -18355,7 +19503,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ženin h. 29 · nevesta h. 39",
     "u": false,
     "tw": false,
-    "mo": 4
+    "mo": 4,
+    "ag": null
   },
   {
     "s": "m",
@@ -18372,7 +19521,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ženin h. 67 · nevesta h. 7",
     "u": true,
     "tw": false,
-    "mo": 5
+    "mo": 5,
+    "ag": null
   },
   {
     "s": "m",
@@ -18389,7 +19539,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ženin h. 20 · nevesta h. 63",
     "u": true,
     "tw": false,
-    "mo": 11
+    "mo": 11,
+    "ag": null
   },
   {
     "s": "m",
@@ -18406,7 +19557,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ženin h. 41 · nevesta h. 26",
     "u": false,
     "tw": false,
-    "mo": 11
+    "mo": 11,
+    "ag": null
   },
   {
     "s": "b",
@@ -18422,7 +19574,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Mathias Brinc · mati: Maria Deklič · botri: Mathias Šunič, Anna Krischan",
     "u": false,
     "tw": false,
-    "mo": 11
+    "mo": 11,
+    "ag": null
   },
   {
     "s": "b",
@@ -18438,7 +19591,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Johann Krischan · mati: Anna Krischan · botri: Mathias Klobučar, **Maria Pedirz**",
     "u": false,
     "tw": false,
-    "mo": 7
+    "mo": 7,
+    "ag": null
   },
   {
     "s": "b",
@@ -18454,7 +19608,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Johann Strucelj · mati: Katharina Agnič · botri: Mathias Filak, Maria Klebec",
     "u": false,
     "tw": false,
-    "mo": 4
+    "mo": 4,
+    "ag": null
   },
   {
     "s": "b",
@@ -18470,7 +19625,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Peter Krischan · mati: Anna Deklič · botri: Mathias Filak, Maria Filak",
     "u": false,
     "tw": false,
-    "mo": 9
+    "mo": 9,
+    "ag": null
   },
   {
     "s": "b",
@@ -18486,7 +19642,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Mathias Mrasing · mati: **Catharina Pedirz** · botri: Johann Malešič, Dorothea Jakoščič",
     "u": false,
     "tw": false,
-    "mo": 10
+    "mo": 10,
+    "ag": null
   },
   {
     "s": "b",
@@ -18502,7 +19659,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Johann Tošer · mati: Hellena Strauss · botri: [~], [~]",
     "u": true,
     "tw": false,
-    "mo": 4
+    "mo": 4,
+    "ag": null
   },
   {
     "s": "b",
@@ -18518,7 +19676,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: **Mathias Pesdirz** · mati: Katharina Muz · botri: Mathias Strucelj, **Maria Pedirz**",
     "u": false,
     "tw": false,
-    "mo": 9
+    "mo": 9,
+    "ag": null
   },
   {
     "s": "b",
@@ -18534,7 +19693,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Mathias Jakoščič · mati: Barbara Šimic · botri: **Peter Pedirz**, Anna Šimic",
     "u": false,
     "tw": false,
-    "mo": 10
+    "mo": 10,
+    "ag": null
   },
   {
     "s": "b",
@@ -18550,7 +19710,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Nicolaus Milch · mati: Margaretha Prodarič · botri: Johann Malešič, **Anna Pesdirz**",
     "u": false,
     "tw": false,
-    "mo": 9
+    "mo": 9,
+    "ag": null
   },
   {
     "s": "b",
@@ -18566,7 +19727,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: **Mathias Pedirz** · mati: Maria Husič · botri: Georg Vuk, Barbara Strucelj",
     "u": false,
     "tw": false,
-    "mo": 9
+    "mo": 9,
+    "ag": null
   },
   {
     "s": "b",
@@ -18582,7 +19744,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Mathias Krišan · mati: Anna Jakoščič · botri: Nicolaus Milch, Katharina Klobučar",
     "u": false,
     "tw": false,
-    "mo": 3
+    "mo": 3,
+    "ag": null
   },
   {
     "s": "b",
@@ -18598,7 +19761,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Mathias Klobučar · mati: Katharina Jakoščič · botri: **Mathias Pedirz**, Barbara Kruzel",
     "u": false,
     "tw": false,
-    "mo": 1
+    "mo": 1,
+    "ag": null
   },
   {
     "s": "b",
@@ -18614,7 +19778,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: **Georg Pedirz** · mati: Anna Brinc · botri: Mathias Strucelj, Maria Strauss",
     "u": false,
     "tw": false,
-    "mo": 10
+    "mo": 10,
+    "ag": null
   },
   {
     "s": "b",
@@ -18630,7 +19795,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Johann Milch · mati: Anna Šimic · botri: Michael Pošek, Katharina Husič",
     "u": false,
     "tw": false,
-    "mo": 4
+    "mo": 4,
+    "ag": null
   },
   {
     "s": "b",
@@ -18646,7 +19812,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: **Johann Peddirz** · mati: Maria Jakoščič · botri: Joseph Kelko, Katharina Filak",
     "u": false,
     "tw": false,
-    "mo": 2
+    "mo": 2,
+    "ag": null
   },
   {
     "s": "d",
@@ -18662,7 +19829,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 16 let · Keuchhusten [~]",
     "u": true,
     "tw": false,
-    "mo": 7
+    "mo": 7,
+    "ag": "15-29"
   },
   {
     "s": "d",
@@ -18678,7 +19846,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 16 let · Abzehrung [~]; v viru »Maria Pesdirz«",
     "u": true,
     "tw": false,
-    "mo": 8
+    "mo": 8,
+    "ag": "15-29"
   },
   {
     "s": "d",
@@ -18694,7 +19863,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 56 let · Lungenentzündung [~]",
     "u": true,
     "tw": false,
-    "mo": 12
+    "mo": 12,
+    "ag": "50-69"
   },
   {
     "s": "d",
@@ -18710,7 +19880,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 68 let · Altersschwäche [~]",
     "u": true,
     "tw": false,
-    "mo": 2
+    "mo": 2,
+    "ag": "50-69"
   },
   {
     "s": "d",
@@ -18726,7 +19897,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 1 let · Abzehrung [~]",
     "u": true,
     "tw": false,
-    "mo": 9
+    "mo": 9,
+    "ag": "1-4"
   },
   {
     "s": "d",
@@ -18742,7 +19914,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 1 mes. let · Schwäche [~]; v viru »Mathias Pesdirz«",
     "u": true,
     "tw": false,
-    "mo": 3
+    "mo": 3,
+    "ag": "<1"
   },
   {
     "s": "d",
@@ -18758,7 +19931,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 32 let · Wassersucht [~]",
     "u": true,
     "tw": false,
-    "mo": 12
+    "mo": 12,
+    "ag": "30-49"
   },
   {
     "s": "d",
@@ -18774,7 +19948,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 4 ure let · Schwäche [~]; v viru »Michael Pesdirz«",
     "u": true,
     "tw": false,
-    "mo": 9
+    "mo": 9,
+    "ag": "<1"
   },
   {
     "s": "d",
@@ -18790,7 +19965,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 70 let · Abzehrung [~]; v viru »Barbara Pesdirz«",
     "u": true,
     "tw": false,
-    "mo": 4
+    "mo": 4,
+    "ag": "70-89"
   },
   {
     "s": "d",
@@ -18806,7 +19982,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 54 let · Abzehrung [~]",
     "u": true,
     "tw": false,
-    "mo": 7
+    "mo": 7,
+    "ag": "50-69"
   },
   {
     "s": "m",
@@ -18822,7 +19999,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "nevesta h. 36",
     "u": false,
     "tw": false,
-    "mo": 2
+    "mo": 2,
+    "ag": null
   },
   {
     "s": "m",
@@ -18839,7 +20017,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ženin h. 63 · nevesta h. 34",
     "u": false,
     "tw": false,
-    "mo": 2
+    "mo": 2,
+    "ag": null
   },
   {
     "s": "m",
@@ -18855,7 +20034,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ženin h. 11 · nevesta h. 11",
     "u": true,
     "tw": false,
-    "mo": 9
+    "mo": 9,
+    "ag": null
   },
   {
     "s": "m",
@@ -18871,7 +20051,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "nevesta h. 17",
     "u": false,
     "tw": false,
-    "mo": 2
+    "mo": 2,
+    "ag": null
   },
   {
     "s": "m",
@@ -18888,7 +20069,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ženin h. 60 · nevesta h. 29",
     "u": true,
     "tw": false,
-    "mo": 5
+    "mo": 5,
+    "ag": null
   },
   {
     "s": "b",
@@ -18904,7 +20086,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Johann Brinc · mati: Maria Strauss · botri: Mathias Krischan, Maria Brinc",
     "u": false,
     "tw": false,
-    "mo": 12
+    "mo": 12,
+    "ag": null
   },
   {
     "s": "b",
@@ -18920,7 +20103,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Mathias Kubleš · mati: Anna Malešič · botri: Peter Šimic, Dorothea Krischan",
     "u": false,
     "tw": false,
-    "mo": 12
+    "mo": 12,
+    "ag": null
   },
   {
     "s": "b",
@@ -18936,7 +20120,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Hyeronimus von Thianich · mati: Anna Strauss · botri: [~] (organist), [~]",
     "u": true,
     "tw": false,
-    "mo": 4
+    "mo": 4,
+    "ag": null
   },
   {
     "s": "b",
@@ -18952,7 +20137,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Peter Brinc · mati: Maria Jaklevič · botri: **Marcus Pedirz**, Maria Milch",
     "u": false,
     "tw": false,
-    "mo": 2
+    "mo": 2,
+    "ag": null
   },
   {
     "s": "b",
@@ -18968,7 +20154,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Marcus Strauss · mati: Maria Malešič · botri: Mathias Strucelj, Dorothea Vuk",
     "u": false,
     "tw": false,
-    "mo": 12
+    "mo": 12,
+    "ag": null
   },
   {
     "s": "b",
@@ -18984,7 +20171,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: **Johann Peddirz** · mati: Maria Brinc · botri: **Mathias Pedirz**, Katharina Klobučar",
     "u": false,
     "tw": false,
-    "mo": 1
+    "mo": 1,
+    "ag": null
   },
   {
     "s": "b",
@@ -19000,7 +20188,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Georg Brinc · mati: Anna Filak · botri: Nicolaus Filak, **Maria Pedirz**",
     "u": false,
     "tw": false,
-    "mo": 12
+    "mo": 12,
+    "ag": null
   },
   {
     "s": "b",
@@ -19016,7 +20205,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Michael Deklič · mati: Maria Malešič · botri: Mathias Strucelj, Katharina Husič",
     "u": false,
     "tw": false,
-    "mo": 1
+    "mo": 1,
+    "ag": null
   },
   {
     "s": "b",
@@ -19032,7 +20222,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Mathias Brinc · mati: Anna Šimic · botri: Mathias Strucelj, **Anna Pedirz**",
     "u": false,
     "tw": false,
-    "mo": 1
+    "mo": 1,
+    "ag": null
   },
   {
     "s": "b",
@@ -19048,7 +20239,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Johann Klobučar · mati: Anna Klebec · botri: Mathias Strucelj, **Katharina Pedirz**",
     "u": false,
     "tw": false,
-    "mo": 3
+    "mo": 3,
+    "ag": null
   },
   {
     "s": "b",
@@ -19064,7 +20256,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Marcus Vuk · mati: Maria Starošinič · botri: **Marcus Pedirz**, Anna Pošek",
     "u": false,
     "tw": false,
-    "mo": 1
+    "mo": 1,
+    "ag": null
   },
   {
     "s": "b",
@@ -19080,7 +20273,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Joseph Kelko · mati: Maria Jurajščič · botri: **Johann Pedirz**, Katharina Pedirz",
     "u": false,
     "tw": false,
-    "mo": 3
+    "mo": 3,
+    "ag": null
   },
   {
     "s": "b",
@@ -19096,7 +20290,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Marcus Brinc · mati: Dorothea Šimic · botri: Michael Pošek, Maria Pošek",
     "u": false,
     "tw": false,
-    "mo": 11
+    "mo": 11,
+    "ag": null
   },
   {
     "s": "b",
@@ -19112,7 +20307,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Mathias Strucelj · mati: Barbara Peteh · botri: Peter Vuk, **Katharina Pedirz**",
     "u": false,
     "tw": false,
-    "mo": 2
+    "mo": 2,
+    "ag": null
   },
   {
     "s": "b",
@@ -19128,7 +20324,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Mathias Šimic · mati: Anna Jakoščič · botri: Mathias Jakoščič, Maria Milch",
     "u": false,
     "tw": false,
-    "mo": 10
+    "mo": 10,
+    "ag": null
   },
   {
     "s": "b",
@@ -19144,7 +20341,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: **Marcus Pedirz** · mati: Anna Jakoščič · botri: Nicolaus Milch, Katharina Klobučar",
     "u": false,
     "tw": false,
-    "mo": 6
+    "mo": 6,
+    "ag": null
   },
   {
     "s": "b",
@@ -19160,7 +20358,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Mathias Filak · mati: **Catharina Pedirz** · botri: Peter Vuk, Barbara Strucelj",
     "u": false,
     "tw": false,
-    "mo": 10
+    "mo": 10,
+    "ag": null
   },
   {
     "s": "b",
@@ -19176,7 +20375,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Mathias Munič · mati: Catharina Jakoščič · botri: **Peter Pedirz**, Catharina Dragoš",
     "u": false,
     "tw": false,
-    "mo": 10
+    "mo": 10,
+    "ag": null
   },
   {
     "s": "b",
@@ -19192,7 +20392,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: **Johann Pedirz** · mati: Maria Jakoščič · botri: Joseph Kelko, Katharina Filak",
     "u": false,
     "tw": false,
-    "mo": 3
+    "mo": 3,
+    "ag": null
   },
   {
     "s": "b",
@@ -19208,7 +20409,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Michael Husič · mati: Catharina Krischan · botri: **Marcus Pedirz**, Maria Deklič",
     "u": false,
     "tw": false,
-    "mo": 9
+    "mo": 9,
+    "ag": null
   },
   {
     "s": "d",
@@ -19224,7 +20426,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 64 let · Altersschwäche [~]",
     "u": true,
     "tw": false,
-    "mo": 5
+    "mo": 5,
+    "ag": "50-69"
   },
   {
     "s": "d",
@@ -19240,7 +20443,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 24 let · Fraisen [~]",
     "u": true,
     "tw": false,
-    "mo": 9
+    "mo": 9,
+    "ag": "15-29"
   },
   {
     "s": "d",
@@ -19256,7 +20460,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 1 let · Fraisen [~]",
     "u": true,
     "tw": false,
-    "mo": 6
+    "mo": 6,
+    "ag": "1-4"
   },
   {
     "s": "d",
@@ -19272,7 +20477,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 1½ let · Abzehrung [~]",
     "u": true,
     "tw": false,
-    "mo": 9
+    "mo": 9,
+    "ag": "1-4"
   },
   {
     "s": "d",
@@ -19288,7 +20494,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · — let · Rothgelauft [~]",
     "u": true,
     "tw": false,
-    "mo": 12
+    "mo": 12,
+    "ag": "neznano"
   },
   {
     "s": "d",
@@ -19304,7 +20511,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 57 let · Abzehrung [~]",
     "u": true,
     "tw": false,
-    "mo": 3
+    "mo": 3,
+    "ag": "50-69"
   },
   {
     "s": "d",
@@ -19320,7 +20528,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 16 let · Abzehrung [~]",
     "u": true,
     "tw": false,
-    "mo": 1
+    "mo": 1,
+    "ag": "15-29"
   },
   {
     "s": "d",
@@ -19336,7 +20545,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 6 let · Fraisen [~]",
     "u": true,
     "tw": false,
-    "mo": 10
+    "mo": 10,
+    "ag": "5-14"
   },
   {
     "s": "d",
@@ -19352,7 +20562,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 59 let · Lungenentzündung [~]",
     "u": true,
     "tw": false,
-    "mo": 11
+    "mo": 11,
+    "ag": "50-69"
   },
   {
     "s": "d",
@@ -19368,7 +20579,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · — let · v viru »Sohn des Peter Krishan«, todtgeboren",
     "u": false,
     "tw": false,
-    "mo": 6
+    "mo": 6,
+    "ag": "neznano"
   },
   {
     "s": "d",
@@ -19384,7 +20596,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 70 let · Schwäche [~]",
     "u": true,
     "tw": false,
-    "mo": 4
+    "mo": 4,
+    "ag": "70-89"
   },
   {
     "s": "d",
@@ -19400,7 +20613,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 54 let · Abzehrung [~]",
     "u": true,
     "tw": false,
-    "mo": 7
+    "mo": 7,
+    "ag": "50-69"
   },
   {
     "s": "m",
@@ -19417,7 +20631,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ženin h. 67 · nevesta h. 64",
     "u": false,
     "tw": false,
-    "mo": 2
+    "mo": 2,
+    "ag": null
   },
   {
     "s": "m",
@@ -19433,7 +20648,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ženin h. 24",
     "u": false,
     "tw": false,
-    "mo": 11
+    "mo": 11,
+    "ag": null
   },
   {
     "s": "b",
@@ -19449,7 +20665,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Peter Šimic · mati: Maria Sterbenc · botri: **Mathias Pedirz**, Barbara Jakoščič",
     "u": false,
     "tw": false,
-    "mo": 2
+    "mo": 2,
+    "ag": null
   },
   {
     "s": "b",
@@ -19465,7 +20682,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Mathias Brinc · mati: Maria Deklič · botri: Mathias Munic, Anna Krischan",
     "u": false,
     "tw": false,
-    "mo": 9
+    "mo": 9,
+    "ag": null
   },
   {
     "s": "b",
@@ -19481,7 +20699,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Johann Krischan · mati: Anna Krischan · botri: **Johann Pedirz**, Katharina Klobučar",
     "u": false,
     "tw": false,
-    "mo": 9
+    "mo": 9,
+    "ag": null
   },
   {
     "s": "b",
@@ -19497,7 +20716,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Johann Strucelj · mati: Katharina Agnič · botri: Mathias Filak, Anna Klebec",
     "u": false,
     "tw": false,
-    "mo": 4
+    "mo": 4,
+    "ag": null
   },
   {
     "s": "b",
@@ -19513,7 +20733,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Peter Vuk · mati: **Dorothea Pedirz** · botri: Mathias Strucelj, Katharina Filak",
     "u": false,
     "tw": false,
-    "mo": 11
+    "mo": 11,
+    "ag": null
   },
   {
     "s": "b",
@@ -19529,7 +20750,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Nicolaus Strauss · mati: Anna Brinc · botri: Marcus Strucelj, Dorothea Vuk",
     "u": false,
     "tw": false,
-    "mo": 4
+    "mo": 4,
+    "ag": null
   },
   {
     "s": "b",
@@ -19545,7 +20767,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Nicolaus Milch · mati: Margaretha Brodarec · botri: **Marcus Pedirz**, Catharina Malešič",
     "u": false,
     "tw": false,
-    "mo": 10
+    "mo": 10,
+    "ag": null
   },
   {
     "s": "b",
@@ -19561,7 +20784,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Marcus Brinc · mati: Dorothea Bukovz · botri: Georg Munič, **Anna Pedirz**",
     "u": false,
     "tw": false,
-    "mo": 4
+    "mo": 4,
+    "ag": null
   },
   {
     "s": "b",
@@ -19577,7 +20801,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Mathias Klobučar · mati: Katharina Jakoščič · botri: **Peter Pedirz**, Barbara Strucelj",
     "u": false,
     "tw": false,
-    "mo": 1
+    "mo": 1,
+    "ag": null
   },
   {
     "s": "b",
@@ -19593,7 +20818,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Peter Jakoščič · mati: Maria Krischan · botri: Mathias Šunič, Anna Dragoš",
     "u": false,
     "tw": false,
-    "mo": 1
+    "mo": 1,
+    "ag": null
   },
   {
     "s": "b",
@@ -19609,7 +20835,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Peter Šimic · mati: Anna Jakoščič · botri: Marcus Strauss, Katharina Klobučar",
     "u": false,
     "tw": false,
-    "mo": 12
+    "mo": 12,
+    "ag": null
   },
   {
     "s": "b",
@@ -19625,7 +20852,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: **Mathias Pedirz** · mati: Maria Filak · botri: Mathias Krischan, Anna Klobučar",
     "u": false,
     "tw": false,
-    "mo": 9
+    "mo": 9,
+    "ag": null
   },
   {
     "s": "b",
@@ -19641,7 +20869,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Michael Husič · mati: Katharina Krischan · botri: **Mathias Pedirz**, Maria Deklič",
     "u": false,
     "tw": false,
-    "mo": 11
+    "mo": 11,
+    "ag": null
   },
   {
     "s": "b",
@@ -19657,7 +20886,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: **Georg Pedirz** · mati: Anna Lopary · botri: Peter Vuk, **Maria Pedirz**",
     "u": false,
     "tw": false,
-    "mo": 10
+    "mo": 10,
+    "ag": null
   },
   {
     "s": "b",
@@ -19673,7 +20903,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Johann Milch · mati: Anna Šimic · botri: Michael Pošek, Anna Krischan",
     "u": false,
     "tw": false,
-    "mo": 6
+    "mo": 6,
+    "ag": null
   },
   {
     "s": "b",
@@ -19689,7 +20920,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Mathias Milch · mati: Maria Šimic · botri: Georg Pošek, Maria Brinc",
     "u": false,
     "tw": false,
-    "mo": 10
+    "mo": 10,
+    "ag": null
   },
   {
     "s": "b",
@@ -19705,7 +20937,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Mathias Verbičar · mati: Anna Rožman · botri: Joseph Kelko, Barbara Strucelj",
     "u": false,
     "tw": false,
-    "mo": 12
+    "mo": 12,
+    "ag": null
   },
   {
     "s": "b",
@@ -19721,7 +20954,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Nicolaus Krischan · mati: Katharina Filak · botri: Mathias Strucelj, Maria Milch",
     "u": false,
     "tw": false,
-    "mo": 7
+    "mo": 7,
+    "ag": null
   },
   {
     "s": "b",
@@ -19737,7 +20971,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Mathias Mrasing · mati: **Katharina Pedirz** · botri: Anton Lušar, Dorothea Jakoščič",
     "u": false,
     "tw": false,
-    "mo": 10
+    "mo": 10,
+    "ag": null
   },
   {
     "s": "b",
@@ -19753,7 +20988,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Johann Jakoščič · mati: Katharina Šimic · botri: Marcus Dragoš, Maria Jakoščič",
     "u": false,
     "tw": false,
-    "mo": 9
+    "mo": 9,
+    "ag": null
   },
   {
     "s": "b",
@@ -19769,7 +21005,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: (oče ni vpisan) · mati: Anna [~] · botri: Johann Malešič, Katharina Malešič",
     "u": true,
     "tw": false,
-    "mo": 4
+    "mo": 4,
+    "ag": null
   },
   {
     "s": "d",
@@ -19785,7 +21022,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 28 let · Abzehrung [~]",
     "u": true,
     "tw": false,
-    "mo": 9
+    "mo": 9,
+    "ag": "15-29"
   },
   {
     "s": "d",
@@ -19801,7 +21039,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 2 mes. let · Keuchhusten [~]",
     "u": true,
     "tw": false,
-    "mo": 2
+    "mo": 2,
+    "ag": "<1"
   },
   {
     "s": "d",
@@ -19817,7 +21056,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 6 let · Scharlach [~]",
     "u": true,
     "tw": false,
-    "mo": 1
+    "mo": 1,
+    "ag": "5-14"
   },
   {
     "s": "d",
@@ -19833,7 +21073,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · — let · v viru »Sohn d. Matthias Pesdirz«, todtgeboren",
     "u": false,
     "tw": false,
-    "mo": 2
+    "mo": 2,
+    "ag": "neznano"
   },
   {
     "s": "d",
@@ -19849,7 +21090,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 48 let · Abzehrung [~]",
     "u": true,
     "tw": false,
-    "mo": 7
+    "mo": 7,
+    "ag": "30-49"
   },
   {
     "s": "m",
@@ -19865,7 +21107,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ženin h. 27",
     "u": true,
     "tw": false,
-    "mo": 1
+    "mo": 1,
+    "ag": null
   },
   {
     "s": "m",
@@ -19882,7 +21125,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ženin h. 32 · nevesta h. 29",
     "u": false,
     "tw": false,
-    "mo": 1
+    "mo": 1,
+    "ag": null
   },
   {
     "s": "m",
@@ -19899,7 +21143,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ženin h. 8 · nevesta h. 39",
     "u": false,
     "tw": false,
-    "mo": 1
+    "mo": 1,
+    "ag": null
   },
   {
     "s": "m",
@@ -19916,7 +21161,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ženin h. 45 · nevesta h. 22",
     "u": true,
     "tw": false,
-    "mo": 1
+    "mo": 1,
+    "ag": null
   },
   {
     "s": "m",
@@ -19933,7 +21179,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ženin h. 39 · nevesta h. 8",
     "u": false,
     "tw": false,
-    "mo": 1
+    "mo": 1,
+    "ag": null
   },
   {
     "s": "m",
@@ -19949,7 +21196,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ženin h. 67",
     "u": true,
     "tw": false,
-    "mo": 2
+    "mo": 2,
+    "ag": null
   },
   {
     "s": "m",
@@ -19966,7 +21214,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ženin h. 55 · nevesta h. 67",
     "u": false,
     "tw": false,
-    "mo": 2
+    "mo": 2,
+    "ag": null
   },
   {
     "s": "b",
@@ -19982,7 +21231,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Peter Krischan · mati: Anna Šimic · botri: **Johann Pedirz**, Katharina Krischan",
     "u": false,
     "tw": false,
-    "mo": 10
+    "mo": 10,
+    "ag": null
   },
   {
     "s": "b",
@@ -19998,7 +21248,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Peter Krischan · mati: Anna Deklič · botri: Mathias Filak, Katharina Krischan",
     "u": false,
     "tw": false,
-    "mo": 5
+    "mo": 5,
+    "ag": null
   },
   {
     "s": "b",
@@ -20014,7 +21265,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Mathias Filak · mati: **Katharina Pedirz** · botri: Peter Vuk, Barbara Strucelj",
     "u": false,
     "tw": false,
-    "mo": 6
+    "mo": 6,
+    "ag": null
   },
   {
     "s": "b",
@@ -20030,7 +21282,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Georg Vuk · mati: Anna Jakoščič · botri: Mathias Šimic, **Maria Pedirz**",
     "u": false,
     "tw": false,
-    "mo": 11
+    "mo": 11,
+    "ag": null
   },
   {
     "s": "b",
@@ -20046,7 +21299,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: **Marcus Pedirz** · mati: Anna Krischan · botri: Mathias Klobučar, Margaretha Milch",
     "u": false,
     "tw": false,
-    "mo": 3
+    "mo": 3,
+    "ag": null
   },
   {
     "s": "b",
@@ -20062,7 +21316,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Johann Krischan · mati: Anna Filak · botri: **Mathias Pedirz**, Anna Šimic",
     "u": false,
     "tw": false,
-    "mo": 11
+    "mo": 11,
+    "ag": null
   },
   {
     "s": "b",
@@ -20078,7 +21333,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: **Mathias Pedirz** · mati: Maria Husič · botri: Georg Vuk, Barbara Strucelj",
     "u": false,
     "tw": false,
-    "mo": 7
+    "mo": 7,
+    "ag": null
   },
   {
     "s": "b",
@@ -20094,7 +21350,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: **Johann Pedirz** · mati: Maria Jakoščič · botri: Johann Klobučar, Maria Kelko",
     "u": false,
     "tw": false,
-    "mo": 11
+    "mo": 11,
+    "ag": null
   },
   {
     "s": "b",
@@ -20110,7 +21367,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Nicolaus Bula · mati: Katharina Milch · botri: Peter Šimic, Katharina Filak",
     "u": false,
     "tw": false,
-    "mo": 7
+    "mo": 7,
+    "ag": null
   },
   {
     "s": "b",
@@ -20126,7 +21384,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Georg Pošek · mati: Maria Šmajgl · botri: Mathias Klobučar, Margaretha Milch",
     "u": false,
     "tw": false,
-    "mo": 11
+    "mo": 11,
+    "ag": null
   },
   {
     "s": "b",
@@ -20142,7 +21401,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Johann Tošer · mati: Hellena Strauss · botri: [~], [~]",
     "u": true,
     "tw": false,
-    "mo": 1
+    "mo": 1,
+    "ag": null
   },
   {
     "s": "b",
@@ -20158,7 +21418,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Michael Deklič · mati: Maria Malešič · botri: Michael Husič, Barbara Strucelj",
     "u": false,
     "tw": false,
-    "mo": 6
+    "mo": 6,
+    "ag": null
   },
   {
     "s": "b",
@@ -20174,7 +21435,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Hijeronimus von Thianich · mati: Anna Strauss · botri: Joseph [~], Maria [~]",
     "u": true,
     "tw": false,
-    "mo": 8
+    "mo": 8,
+    "ag": null
   },
   {
     "s": "b",
@@ -20190,7 +21452,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Mathias Brinc · mati: Anna Šimic · botri: Mathias Šimic, Maria Lopary",
     "u": false,
     "tw": false,
-    "mo": 2
+    "mo": 2,
+    "ag": null
   },
   {
     "s": "b",
@@ -20206,7 +21469,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Peter Jakoščič · mati: Maria Krischan · botri: Marcus Dragoš, Barbara Šunič",
     "u": false,
     "tw": false,
-    "mo": 8
+    "mo": 8,
+    "ag": null
   },
   {
     "s": "b",
@@ -20222,7 +21486,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Mathias Šunič · mati: Catharina Jakoščič · botri: Marcus Dragoš, **Catharina Pedirz**",
     "u": false,
     "tw": false,
-    "mo": 12
+    "mo": 12,
+    "ag": null
   },
   {
     "s": "b",
@@ -20238,7 +21503,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Christian [~] · mati: Theresia Ziegler · botri: [~], [~]",
     "u": true,
     "tw": false,
-    "mo": 11
+    "mo": 11,
+    "ag": null
   },
   {
     "s": "b",
@@ -20254,7 +21520,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Mathias Krischan · mati: Maria Milch · botri: Peter Vuk, Maria Brinc",
     "u": false,
     "tw": false,
-    "mo": 8
+    "mo": 8,
+    "ag": null
   },
   {
     "s": "b",
@@ -20270,7 +21537,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Peter Brinc · mati: Maria Jakoščič · botri: **Marcus Pedirz**, Maria Milch",
     "u": false,
     "tw": false,
-    "mo": 8
+    "mo": 8,
+    "ag": null
   },
   {
     "s": "d",
@@ -20286,7 +21554,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 61 let · Abzehrung [~]",
     "u": true,
     "tw": false,
-    "mo": 10
+    "mo": 10,
+    "ag": "50-69"
   },
   {
     "s": "d",
@@ -20302,7 +21571,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 28 [~] let · Entzündliche Kolik [~]",
     "u": true,
     "tw": false,
-    "mo": 7
+    "mo": 7,
+    "ag": "15-29"
   },
   {
     "s": "d",
@@ -20318,7 +21588,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 2 let · Ruhr [~]",
     "u": true,
     "tw": false,
-    "mo": 9
+    "mo": 9,
+    "ag": "1-4"
   },
   {
     "s": "d",
@@ -20334,7 +21605,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 64 let · Lungenentzündung [~]",
     "u": true,
     "tw": false,
-    "mo": 4
+    "mo": 4,
+    "ag": "50-69"
   },
   {
     "s": "d",
@@ -20350,7 +21622,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 81 let · Altersschwäche [~]",
     "u": true,
     "tw": false,
-    "mo": 7
+    "mo": 7,
+    "ag": "70-89"
   },
   {
     "s": "d",
@@ -20366,7 +21639,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 12 let · Ruhr [~]",
     "u": true,
     "tw": false,
-    "mo": 9
+    "mo": 9,
+    "ag": "5-14"
   },
   {
     "s": "d",
@@ -20382,7 +21656,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 55 let · Wassersucht [~]",
     "u": true,
     "tw": false,
-    "mo": 4
+    "mo": 4,
+    "ag": "50-69"
   },
   {
     "s": "d",
@@ -20398,7 +21673,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 6 let · Wassersucht [~]",
     "u": true,
     "tw": false,
-    "mo": 8
+    "mo": 8,
+    "ag": "5-14"
   },
   {
     "s": "d",
@@ -20414,7 +21690,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 2 mes. let · Fraisen [~]",
     "u": true,
     "tw": false,
-    "mo": 5
+    "mo": 5,
+    "ag": "<1"
   },
   {
     "s": "d",
@@ -20430,7 +21707,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 14 let · [~]",
     "u": true,
     "tw": false,
-    "mo": 1
+    "mo": 1,
+    "ag": "5-14"
   },
   {
     "s": "d",
@@ -20446,7 +21724,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 61 let · Lungenentzündung [~]",
     "u": true,
     "tw": false,
-    "mo": 3
+    "mo": 3,
+    "ag": "50-69"
   },
   {
     "s": "d",
@@ -20462,7 +21741,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 20 ur let · Rothsucht [~]",
     "u": true,
     "tw": false,
-    "mo": 9
+    "mo": 9,
+    "ag": "<1"
   },
   {
     "s": "d",
@@ -20478,7 +21758,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 39 let · Kindbettfieber [~]",
     "u": true,
     "tw": false,
-    "mo": 7
+    "mo": 7,
+    "ag": "30-49"
   },
   {
     "s": "d",
@@ -20494,7 +21775,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 10 mes. let · Dünnen [~]",
     "u": true,
     "tw": false,
-    "mo": 7
+    "mo": 7,
+    "ag": "<1"
   },
   {
     "s": "d",
@@ -20510,7 +21792,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 1 [~] let · Ruhr [~]",
     "u": true,
     "tw": false,
-    "mo": 8
+    "mo": 8,
+    "ag": "1-4"
   },
   {
     "s": "d",
@@ -20526,7 +21809,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 70 let · Altersschwäche [~]; v viru »Marcus Pesdirz«",
     "u": true,
     "tw": false,
-    "mo": 2
+    "mo": 2,
+    "ag": "70-89"
   },
   {
     "s": "d",
@@ -20542,7 +21826,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 3 let · Ruhr [~]",
     "u": true,
     "tw": false,
-    "mo": 10
+    "mo": 10,
+    "ag": "1-4"
   },
   {
     "s": "d",
@@ -20558,7 +21843,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 5 let · Abzehrung [~]",
     "u": true,
     "tw": false,
-    "mo": 7
+    "mo": 7,
+    "ag": "5-14"
   },
   {
     "s": "d",
@@ -20574,7 +21860,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 1½ let · Fraisen [~]",
     "u": true,
     "tw": false,
-    "mo": 9
+    "mo": 9,
+    "ag": "1-4"
   },
   {
     "s": "m",
@@ -20590,7 +21877,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ženin h. 47",
     "u": false,
     "tw": false,
-    "mo": 2
+    "mo": 2,
+    "ag": null
   },
   {
     "s": "m",
@@ -20606,7 +21894,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ženin h. 74",
     "u": false,
     "tw": false,
-    "mo": 8
+    "mo": 8,
+    "ag": null
   },
   {
     "s": "m",
@@ -20623,7 +21912,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ženin h. 34 · nevesta h. 45",
     "u": false,
     "tw": false,
-    "mo": 8
+    "mo": 8,
+    "ag": null
   },
   {
     "s": "m",
@@ -20639,7 +21929,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "nevesta h. 36",
     "u": false,
     "tw": false,
-    "mo": 7
+    "mo": 7,
+    "ag": null
   },
   {
     "s": "b",
@@ -20655,7 +21946,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Peter Jakoščič · mati: Maria Krischan · botri: Georg Šunič, Anna Dragoš",
     "u": false,
     "tw": false,
-    "mo": 12
+    "mo": 12,
+    "ag": null
   },
   {
     "s": "b",
@@ -20671,7 +21963,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Johann Strucelj · mati: Katharina Agnič · botri: Mathias Strucelj, Anna Klebec",
     "u": false,
     "tw": false,
-    "mo": 11
+    "mo": 11,
+    "ag": null
   },
   {
     "s": "b",
@@ -20687,7 +21980,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Mathias Klobučar · mati: Katharina Jakoščič · botri: **Peter Pedirz**, Barbara Strucelj",
     "u": false,
     "tw": false,
-    "mo": 3
+    "mo": 3,
+    "ag": null
   },
   {
     "s": "b",
@@ -20703,7 +21997,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Marcus Dragoš · mati: Katharina Dragoš · botri: Peter Jakoščič, Barbara Jakoščič",
     "u": false,
     "tw": false,
-    "mo": 8
+    "mo": 8,
+    "ag": null
   },
   {
     "s": "b",
@@ -20719,7 +22014,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Mathias Kubleš · mati: Anna Malešič · botri: Georg Krischan, Anna Šimic",
     "u": false,
     "tw": false,
-    "mo": 11
+    "mo": 11,
+    "ag": null
   },
   {
     "s": "b",
@@ -20735,7 +22031,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Mathias Filak · mati: Anna Gregorič · botri: **Mathias Pedirz**, Katharina Starošinič",
     "u": false,
     "tw": false,
-    "mo": 1
+    "mo": 1,
+    "ag": null
   },
   {
     "s": "b",
@@ -20751,7 +22048,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: **Johann Pedirz** · mati: Maria Brinc · botri: Peter Klobučar, Anna Klepec",
     "u": false,
     "tw": false,
-    "mo": 2
+    "mo": 2,
+    "ag": null
   },
   {
     "s": "b",
@@ -20767,7 +22065,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: **Mathias Pedirz** · mati: Maria Filak · botri: Johann Klobučar, Dorothea Krischan",
     "u": false,
     "tw": false,
-    "mo": 12
+    "mo": 12,
+    "ag": null
   },
   {
     "s": "b",
@@ -20783,7 +22082,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Mathias Mrasing · mati: Catharina Jakoščič · botri: **Mathias Pedirz**, Anna Jakoščič",
     "u": false,
     "tw": false,
-    "mo": 5
+    "mo": 5,
+    "ag": null
   },
   {
     "s": "b",
@@ -20799,7 +22099,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Nicolaus Milch · mati: Margaretha Brodarec · botri: **Marcus Pedirz**, Katharina Malešič",
     "u": false,
     "tw": false,
-    "mo": 12
+    "mo": 12,
+    "ag": null
   },
   {
     "s": "b",
@@ -20815,7 +22116,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: **Johann Pedirz** · mati: Katharina Milch · botri: Mathias Strucelj, Anna Vuk",
     "u": false,
     "tw": false,
-    "mo": 3
+    "mo": 3,
+    "ag": null
   },
   {
     "s": "b",
@@ -20831,7 +22133,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Mathias Jakoščič · mati: Barbara Šimic · botri: **Mathias Pedirz**, Anna Šimic",
     "u": false,
     "tw": false,
-    "mo": 2
+    "mo": 2,
+    "ag": null
   },
   {
     "s": "b",
@@ -20847,7 +22150,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: **Georg Pedirz** · mati: Anna Brinc · botri: Mathias Strauss, Barbara Strucelj",
     "u": false,
     "tw": false,
-    "mo": 4
+    "mo": 4,
+    "ag": null
   },
   {
     "s": "b",
@@ -20863,7 +22167,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Nicolaus Filak · mati: Catharina Milch · botri: Marcus Krischan, Anna Šimic",
     "u": false,
     "tw": false,
-    "mo": 1
+    "mo": 1,
+    "ag": null
   },
   {
     "s": "b",
@@ -20879,7 +22184,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Johann Klobučar · mati: Anna Klepec · botri: Mathias Strucelj, **Katharina Pedirz**",
     "u": false,
     "tw": false,
-    "mo": 4
+    "mo": 4,
+    "ag": null
   },
   {
     "s": "b",
@@ -20895,7 +22201,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Peter Šimic · mati: Maria Sterbenc · botri: **Johann Pedirz**, Barbara Jakoščič",
     "u": false,
     "tw": false,
-    "mo": 5
+    "mo": 5,
+    "ag": null
   },
   {
     "s": "b",
@@ -20911,7 +22218,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Marcus Brinc · mati: Dorothea Bukovec · botri: Mathias Šunič, **Anna Pedirz**",
     "u": false,
     "tw": false,
-    "mo": 6
+    "mo": 6,
+    "ag": null
   },
   {
     "s": "b",
@@ -20927,7 +22235,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Nicolaus Krischan · mati: Katharina Filak · botri: Mathias Strucelj, Margaretha Milch",
     "u": false,
     "tw": false,
-    "mo": 11
+    "mo": 11,
+    "ag": null
   },
   {
     "s": "b",
@@ -20943,7 +22252,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Marcus Pošek · mati: Katharina Brodarec · botri: Mathias Milch, Katharina Klobučar",
     "u": false,
     "tw": false,
-    "mo": 11
+    "mo": 11,
+    "ag": null
   },
   {
     "s": "b",
@@ -20959,7 +22269,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Mathias Filak · mati: Anna Strauss · botri: Peter Vuk, Barbara Strucelj",
     "u": false,
     "tw": false,
-    "mo": 8
+    "mo": 8,
+    "ag": null
   },
   {
     "s": "b",
@@ -20975,7 +22286,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Johann Malešič · mati: Anna Štegina · botri: Georg Krischan, Margaretha Milch",
     "u": false,
     "tw": false,
-    "mo": 4
+    "mo": 4,
+    "ag": null
   },
   {
     "s": "b",
@@ -20991,7 +22303,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Mathias Brinc · mati: Maria Deklič · botri: Georg Krischan, Maria Šunič",
     "u": false,
     "tw": false,
-    "mo": 10
+    "mo": 10,
+    "ag": null
   },
   {
     "s": "d",
@@ -21007,7 +22320,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 55 let · Abzehrung [~]",
     "u": true,
     "tw": false,
-    "mo": 8
+    "mo": 8,
+    "ag": "50-69"
   },
   {
     "s": "d",
@@ -21023,7 +22337,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 1 let · Ruhr [~]",
     "u": true,
     "tw": false,
-    "mo": 8
+    "mo": 8,
+    "ag": "1-4"
   },
   {
     "s": "d",
@@ -21039,7 +22354,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · ¾ [~] let · Ruhr [~]",
     "u": true,
     "tw": false,
-    "mo": 7
+    "mo": 7,
+    "ag": "<1"
   },
   {
     "s": "d",
@@ -21055,7 +22371,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 3 let · Keuchhusten [~]",
     "u": true,
     "tw": false,
-    "mo": 10
+    "mo": 10,
+    "ag": "1-4"
   },
   {
     "s": "d",
@@ -21071,7 +22388,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 1 let · Ruhr [~]; v viru »Anna Pesdirz«",
     "u": true,
     "tw": false,
-    "mo": 8
+    "mo": 8,
+    "ag": "1-4"
   },
   {
     "s": "d",
@@ -21087,7 +22405,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 14 let · Gehirn-Entzündung [~]",
     "u": true,
     "tw": false,
-    "mo": 1
+    "mo": 1,
+    "ag": "5-14"
   },
   {
     "s": "d",
@@ -21103,7 +22422,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 1 let · Nervenfieber [~]",
     "u": true,
     "tw": false,
-    "mo": 8
+    "mo": 8,
+    "ag": "1-4"
   },
   {
     "s": "d",
@@ -21119,7 +22439,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 4½ let · Nervenfieber [~]",
     "u": true,
     "tw": false,
-    "mo": 9
+    "mo": 9,
+    "ag": "1-4"
   },
   {
     "s": "d",
@@ -21135,7 +22456,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 29 let · [~]; v viru »Katharina Pesdirz«",
     "u": true,
     "tw": false,
-    "mo": 3
+    "mo": 3,
+    "ag": "15-29"
   },
   {
     "s": "d",
@@ -21151,7 +22473,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 1 let · Ruhr [~]",
     "u": true,
     "tw": false,
-    "mo": 8
+    "mo": 8,
+    "ag": "1-4"
   },
   {
     "s": "d",
@@ -21167,7 +22490,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 20 let · galligte Kolik [~]",
     "u": true,
     "tw": false,
-    "mo": 3
+    "mo": 3,
+    "ag": "15-29"
   },
   {
     "s": "d",
@@ -21183,7 +22507,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 52 let · Abzehrung [~]",
     "u": true,
     "tw": false,
-    "mo": 9
+    "mo": 9,
+    "ag": "50-69"
   },
   {
     "s": "d",
@@ -21199,7 +22524,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 61 let · Schwäche [~]",
     "u": true,
     "tw": false,
-    "mo": 7
+    "mo": 7,
+    "ag": "50-69"
   },
   {
     "s": "d",
@@ -21215,7 +22541,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 1 let · Dünnen [~]",
     "u": true,
     "tw": false,
-    "mo": 10
+    "mo": 10,
+    "ag": "1-4"
   },
   {
     "s": "d",
@@ -21231,7 +22558,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 45 let · Fraisen [~]",
     "u": true,
     "tw": false,
-    "mo": 2
+    "mo": 2,
+    "ag": "30-49"
   },
   {
     "s": "d",
@@ -21247,7 +22575,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 24 let · Kindbettfieber [~]",
     "u": true,
     "tw": false,
-    "mo": 5
+    "mo": 5,
+    "ag": "15-29"
   },
   {
     "s": "d",
@@ -21263,7 +22592,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 3 let · Fraisen [~]",
     "u": true,
     "tw": false,
-    "mo": 4
+    "mo": 4,
+    "ag": "1-4"
   },
   {
     "s": "d",
@@ -21279,7 +22609,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 60 let · Auszehrung [~]",
     "u": true,
     "tw": false,
-    "mo": 5
+    "mo": 5,
+    "ag": "50-69"
   },
   {
     "s": "d",
@@ -21295,7 +22626,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 15 let · Abzehrung [~]",
     "u": true,
     "tw": false,
-    "mo": 11
+    "mo": 11,
+    "ag": "15-29"
   },
   {
     "s": "d",
@@ -21311,7 +22643,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 1 let · Fraisen [~]",
     "u": true,
     "tw": false,
-    "mo": 8
+    "mo": 8,
+    "ag": "1-4"
   },
   {
     "s": "m",
@@ -21328,7 +22661,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ženin h. 44 · nevesta h. 26",
     "u": true,
     "tw": false,
-    "mo": 1
+    "mo": 1,
+    "ag": null
   },
   {
     "s": "m",
@@ -21344,7 +22678,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ženin h. 17",
     "u": false,
     "tw": false,
-    "mo": 5
+    "mo": 5,
+    "ag": null
   },
   {
     "s": "m",
@@ -21361,7 +22696,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ženin h. 48 · nevesta h. 42",
     "u": false,
     "tw": false,
-    "mo": 6
+    "mo": 6,
+    "ag": null
   },
   {
     "s": "m",
@@ -21377,7 +22713,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "nevesta h. 63",
     "u": true,
     "tw": false,
-    "mo": 2
+    "mo": 2,
+    "ag": null
   },
   {
     "s": "m",
@@ -21394,7 +22731,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ženin h. 52 · nevesta h. 21",
     "u": false,
     "tw": false,
-    "mo": 6
+    "mo": 6,
+    "ag": null
   },
   {
     "s": "m",
@@ -21410,7 +22748,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "nevesta h. 52",
     "u": false,
     "tw": false,
-    "mo": 1
+    "mo": 1,
+    "ag": null
   },
   {
     "s": "b",
@@ -21426,7 +22765,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Nicolaus Bula · mati: Katharina Milch · botri: Peter Šimic, Maria Filak",
     "u": false,
     "tw": false,
-    "mo": 7
+    "mo": 7,
+    "ag": null
   },
   {
     "s": "b",
@@ -21442,7 +22782,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Michael Husič · mati: Katharina Krischan · botri: **Mathias Pedirz**, Maria Deklič",
     "u": false,
     "tw": false,
-    "mo": 9
+    "mo": 9,
+    "ag": null
   },
   {
     "s": "b",
@@ -21458,7 +22799,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Marcus Brinc · mati: Dorothea Šimic · botri: Marcus Pošek, Maria Šimic",
     "u": false,
     "tw": false,
-    "mo": 11
+    "mo": 11,
+    "ag": null
   },
   {
     "s": "b",
@@ -21474,7 +22816,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Johann Klobučar · mati: **Maria Pedirz** · botri: Mathias Strucelj, **Katharina Pedirz**",
     "u": false,
     "tw": false,
-    "mo": 10
+    "mo": 10,
+    "ag": null
   },
   {
     "s": "b",
@@ -21490,7 +22833,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: (oče ni vpisan) · mati: Katharina Kralj · botri: Peter Vuk, Dorothea Pošek",
     "u": false,
     "tw": false,
-    "mo": 1
+    "mo": 1,
+    "ag": null
   },
   {
     "s": "b",
@@ -21506,7 +22850,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Mathias Verbičar · mati: Anna Rožman · botri: Mathias Strucelj, [~]",
     "u": true,
     "tw": false,
-    "mo": 11
+    "mo": 11,
+    "ag": null
   },
   {
     "s": "b",
@@ -21522,7 +22867,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Johann Milch · mati: Anna Šimic · botri: Michael Husič, Barbara Pošek",
     "u": false,
     "tw": false,
-    "mo": 2
+    "mo": 2,
+    "ag": null
   },
   {
     "s": "b",
@@ -21538,7 +22884,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Mathias Šunič · mati: **Katharina Pedirz** · botri: Marcus Dragoš, **Anna Pedirz**",
     "u": false,
     "tw": false,
-    "mo": 10
+    "mo": 10,
+    "ag": null
   },
   {
     "s": "b",
@@ -21554,7 +22901,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Mathias Šimic · mati: Anna Jakoščič · botri: Mathias Milch, Barbara Jakoščič",
     "u": false,
     "tw": false,
-    "mo": 3
+    "mo": 3,
+    "ag": null
   },
   {
     "s": "b",
@@ -21570,7 +22918,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Marcus Husič · mati: Katharina Brinc · botri: Johann Klobučar, Anna Strauss",
     "u": false,
     "tw": false,
-    "mo": 4
+    "mo": 4,
+    "ag": null
   },
   {
     "s": "b",
@@ -21586,7 +22935,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Marcus Vuk · mati: Maria Starošinič · botri: **Mathias Pedirz**, Anna Pošek",
     "u": false,
     "tw": false,
-    "mo": 5
+    "mo": 5,
+    "ag": null
   },
   {
     "s": "b",
@@ -21602,7 +22952,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Johann Klebec · mati: **Anna Pedirz** · botri: Peter Jakoščič, Katharina Šunič",
     "u": false,
     "tw": false,
-    "mo": 8
+    "mo": 8,
+    "ag": null
   },
   {
     "s": "b",
@@ -21618,7 +22969,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: **Mathias Pedirz** · mati: Katharina Muz · botri: Mathias Strucelj, Maria Klobučar",
     "u": false,
     "tw": false,
-    "mo": 3
+    "mo": 3,
+    "ag": null
   },
   {
     "s": "b",
@@ -21634,7 +22986,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Peter Šimic · mati: Anna Jakoščič · botri: Mathias Klobučar, Maria Strauss",
     "u": false,
     "tw": false,
-    "mo": 3
+    "mo": 3,
+    "ag": null
   },
   {
     "s": "b",
@@ -21650,7 +23003,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Michael Jakoščič · mati: Barbara Šimic · botri: Marcus Dragoš, Katharina Jakoščič",
     "u": false,
     "tw": false,
-    "mo": 6
+    "mo": 6,
+    "ag": null
   },
   {
     "s": "b",
@@ -21666,7 +23020,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Peter Brinc · mati: Maria Jakoščič · botri: Mathias Milch, Katharina Pošek",
     "u": false,
     "tw": false,
-    "mo": 12
+    "mo": 12,
+    "ag": null
   },
   {
     "s": "b",
@@ -21682,7 +23037,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Georg Šimonig · mati: Katharina Pošek · botri: Peter Jakoščič, Dorothea Jakoščič",
     "u": false,
     "tw": false,
-    "mo": 7
+    "mo": 7,
+    "ag": null
   },
   {
     "s": "b",
@@ -21698,7 +23054,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Johann Kralj · mati: Margaretha Jakša · botri: Johann Milch, Katharina Pošek",
     "u": false,
     "tw": false,
-    "mo": 4
+    "mo": 4,
+    "ag": null
   },
   {
     "s": "d",
@@ -21714,7 +23071,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 48 let · Abzehrung [~]",
     "u": true,
     "tw": false,
-    "mo": 11
+    "mo": 11,
+    "ag": "30-49"
   },
   {
     "s": "d",
@@ -21730,7 +23088,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 1¼ let · Abzehrung [~]; v viru »Maria Pedvirz«",
     "u": true,
     "tw": false,
-    "mo": 7
+    "mo": 7,
+    "ag": "1-4"
   },
   {
     "s": "d",
@@ -21746,7 +23105,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 62 let · Altersschwäche [~]",
     "u": true,
     "tw": false,
-    "mo": 10
+    "mo": 10,
+    "ag": "50-69"
   },
   {
     "s": "d",
@@ -21762,7 +23122,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 46 let · [~]",
     "u": true,
     "tw": false,
-    "mo": 2
+    "mo": 2,
+    "ag": "30-49"
   },
   {
     "s": "d",
@@ -21778,7 +23139,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 1¼ let · Fraisen [~]; v viru »Anna Pedvirz«",
     "u": true,
     "tw": false,
-    "mo": 8
+    "mo": 8,
+    "ag": "1-4"
   },
   {
     "s": "d",
@@ -21794,7 +23156,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 10 [~] let · Abzehrung [~]",
     "u": true,
     "tw": false,
-    "mo": 10
+    "mo": 10,
+    "ag": "5-14"
   },
   {
     "s": "d",
@@ -21810,7 +23173,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 35 let · Abzehrung [~]",
     "u": true,
     "tw": false,
-    "mo": 10
+    "mo": 10,
+    "ag": "30-49"
   },
   {
     "s": "d",
@@ -21826,7 +23190,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 24 let · [~]",
     "u": true,
     "tw": false,
-    "mo": 5
+    "mo": 5,
+    "ag": "15-29"
   },
   {
     "s": "d",
@@ -21842,7 +23207,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 31 let · Abzehrung [~]",
     "u": true,
     "tw": false,
-    "mo": 6
+    "mo": 6,
+    "ag": "30-49"
   },
   {
     "s": "d",
@@ -21858,7 +23224,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · — let · v viru zapisana le kot hči; todt gefunden [~]",
     "u": true,
     "tw": false,
-    "mo": 6
+    "mo": 6,
+    "ag": "neznano"
   },
   {
     "s": "d",
@@ -21874,7 +23241,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 12¾ [~] let · [~]",
     "u": true,
     "tw": false,
-    "mo": 8
+    "mo": 8,
+    "ag": "5-14"
   },
   {
     "s": "d",
@@ -21890,7 +23258,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 20 let · Auszehrung [~]",
     "u": true,
     "tw": false,
-    "mo": 10
+    "mo": 10,
+    "ag": "15-29"
   },
   {
     "s": "d",
@@ -21906,7 +23275,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 62 let · Lungenentzündung [~]",
     "u": true,
     "tw": false,
-    "mo": 11
+    "mo": 11,
+    "ag": "50-69"
   },
   {
     "s": "d",
@@ -21922,7 +23292,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 3 let · Fraisen [~]",
     "u": true,
     "tw": false,
-    "mo": 10
+    "mo": 10,
+    "ag": "1-4"
   },
   {
     "s": "d",
@@ -21938,7 +23309,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 60 let · Lungenentzündung [~]",
     "u": true,
     "tw": false,
-    "mo": 4
+    "mo": 4,
+    "ag": "50-69"
   },
   {
     "s": "d",
@@ -21954,7 +23326,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 9 mes. let · Fraisen [~]",
     "u": true,
     "tw": false,
-    "mo": 7
+    "mo": 7,
+    "ag": "<1"
   },
   {
     "s": "d",
@@ -21970,7 +23343,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 40 let · Asthma [~]",
     "u": true,
     "tw": false,
-    "mo": 11
+    "mo": 11,
+    "ag": "30-49"
   },
   {
     "s": "d",
@@ -21986,7 +23360,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 1¼ let · Keuchhusten [~]",
     "u": true,
     "tw": false,
-    "mo": 7
+    "mo": 7,
+    "ag": "1-4"
   },
   {
     "s": "d",
@@ -22002,7 +23377,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 36 let · Asthma [~]",
     "u": true,
     "tw": false,
-    "mo": 12
+    "mo": 12,
+    "ag": "30-49"
   },
   {
     "s": "d",
@@ -22018,7 +23394,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 29 let · Kindbettfieber [~]",
     "u": true,
     "tw": false,
-    "mo": 5
+    "mo": 5,
+    "ag": "15-29"
   },
   {
     "s": "d",
@@ -22034,7 +23411,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · ¾ let · Ruhr [~]",
     "u": true,
     "tw": false,
-    "mo": 8
+    "mo": 8,
+    "ag": "<1"
   },
   {
     "s": "d",
@@ -22050,7 +23428,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 1¼ let · Ruhr [~]",
     "u": true,
     "tw": false,
-    "mo": 9
+    "mo": 9,
+    "ag": "1-4"
   },
   {
     "s": "d",
@@ -22066,7 +23445,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 66 let · Asthma [~]",
     "u": true,
     "tw": false,
-    "mo": 1
+    "mo": 1,
+    "ag": "50-69"
   },
   {
     "s": "m",
@@ -22082,7 +23462,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "nevesta h. 28",
     "u": true,
     "tw": false,
-    "mo": 5
+    "mo": 5,
+    "ag": null
   },
   {
     "s": "m",
@@ -22098,7 +23479,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "nevesta h. 1",
     "u": true,
     "tw": false,
-    "mo": 2
+    "mo": 2,
+    "ag": null
   },
   {
     "s": "m",
@@ -22114,7 +23496,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ženin h. 41",
     "u": true,
     "tw": false,
-    "mo": 8
+    "mo": 8,
+    "ag": null
   },
   {
     "s": "m",
@@ -22130,7 +23513,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ženin h. 29",
     "u": false,
     "tw": false,
-    "mo": 8
+    "mo": 8,
+    "ag": null
   },
   {
     "s": "b",
@@ -22146,7 +23530,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Peter Jakoščič · mati: Maria Krischan · botri: Marcus Dragoš, Katharina Šunič",
     "u": false,
     "tw": false,
-    "mo": 5
+    "mo": 5,
+    "ag": null
   },
   {
     "s": "b",
@@ -22162,7 +23547,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Marcus Pošek · mati: Katharina Brodarec · botri: Peter Klobučar, Margaretha Milch",
     "u": false,
     "tw": false,
-    "mo": 8
+    "mo": 8,
+    "ag": null
   },
   {
     "s": "b",
@@ -22178,7 +23564,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Johann Milch · mati: Anna Šimic · botri: Michael Husič, Barbara Pošek",
     "u": false,
     "tw": false,
-    "mo": 11
+    "mo": 11,
+    "ag": null
   },
   {
     "s": "b",
@@ -22194,7 +23581,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Peter Krischan · mati: Anna Deklič · botri: Nicolaus Krischan, Anna Filak",
     "u": false,
     "tw": false,
-    "mo": 8
+    "mo": 8,
+    "ag": null
   },
   {
     "s": "b",
@@ -22210,7 +23598,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Hijeronimus von Thianich · mati: Anna Strauss · botri: Joseph [~], Maria [~]",
     "u": true,
     "tw": false,
-    "mo": 5
+    "mo": 5,
+    "ag": null
   },
   {
     "s": "b",
@@ -22226,7 +23615,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Michael Deklič · mati: Maria Malešič · botri: Michael Husič, Barbara Strucelj",
     "u": false,
     "tw": false,
-    "mo": 2
+    "mo": 2,
+    "ag": null
   },
   {
     "s": "b",
@@ -22242,7 +23632,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Mathias Brinc · mati: Maria Deklič · botri: Georg Šimonig, Dorothea Krischan",
     "u": false,
     "tw": false,
-    "mo": 10
+    "mo": 10,
+    "ag": null
   },
   {
     "s": "b",
@@ -22258,7 +23649,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Mathias Filak · mati: Anna Strauss · botri: Mathias Strucelj, Dorothea Vuk",
     "u": false,
     "tw": false,
-    "mo": 4
+    "mo": 4,
+    "ag": null
   },
   {
     "s": "b",
@@ -22274,7 +23666,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Peter Šimic · mati: Anna Milch · botri: Peter Klobučar, Maria Strauss",
     "u": false,
     "tw": false,
-    "mo": 9
+    "mo": 9,
+    "ag": null
   },
   {
     "s": "b",
@@ -22290,7 +23683,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Johann Krischan · mati: Anna Krischan · botri: Mathias Klobučar, **Maria Pedirz**",
     "u": false,
     "tw": false,
-    "mo": 4
+    "mo": 4,
+    "ag": null
   },
   {
     "s": "b",
@@ -22306,7 +23700,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: **Mathias Pedirz** · mati: Maria Husič · botri: Mathias Strucelj, Barbara Jakoščič",
     "u": false,
     "tw": false,
-    "mo": 4
+    "mo": 4,
+    "ag": null
   },
   {
     "s": "b",
@@ -22322,7 +23717,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Johann Pošek · mati: Anna Šunič · botri: Mathias Milch, Maria Vuk",
     "u": false,
     "tw": false,
-    "mo": 10
+    "mo": 10,
+    "ag": null
   },
   {
     "s": "b",
@@ -22338,7 +23734,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: **Marcus Pedirz** · mati: Anna Krischan · botri: Mathias Klobučar, Margaretha Milch",
     "u": false,
     "tw": false,
-    "mo": 9
+    "mo": 9,
+    "ag": null
   },
   {
     "s": "b",
@@ -22354,7 +23751,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Mathias Klobučar · mati: Katharina Jakoščič · botri: Mathias Strucelj, **Anna Pedirz**",
     "u": false,
     "tw": false,
-    "mo": 11
+    "mo": 11,
+    "ag": null
   },
   {
     "s": "b",
@@ -22370,7 +23768,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: **Johann Pedirz** · mati: Maria Jakoščič · botri: Johann Klobučar, Maria Kelko",
     "u": false,
     "tw": false,
-    "mo": 3
+    "mo": 3,
+    "ag": null
   },
   {
     "s": "d",
@@ -22386,7 +23785,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · ½ [~] let · Fraisen [~]",
     "u": true,
     "tw": false,
-    "mo": 8
+    "mo": 8,
+    "ag": "<1"
   },
   {
     "s": "d",
@@ -22402,7 +23802,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 3½ let · Fraisen [~]; v viru »Maria Petriz«",
     "u": true,
     "tw": false,
-    "mo": 7
+    "mo": 7,
+    "ag": "1-4"
   },
   {
     "s": "d",
@@ -22418,7 +23819,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 12 let · Fraisen [~]",
     "u": true,
     "tw": false,
-    "mo": 4
+    "mo": 4,
+    "ag": "5-14"
   },
   {
     "s": "d",
@@ -22434,7 +23836,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 42 let · Lungenentzündung [~]",
     "u": true,
     "tw": false,
-    "mo": 3
+    "mo": 3,
+    "ag": "30-49"
   },
   {
     "s": "d",
@@ -22450,7 +23853,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 7 let · Ruhr [~]",
     "u": true,
     "tw": false,
-    "mo": 8
+    "mo": 8,
+    "ag": "5-14"
   },
   {
     "s": "d",
@@ -22466,7 +23870,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 52 let · [~]",
     "u": true,
     "tw": false,
-    "mo": 8
+    "mo": 8,
+    "ag": "50-69"
   },
   {
     "s": "d",
@@ -22482,7 +23887,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 27 let · Abzehrung [~]",
     "u": true,
     "tw": false,
-    "mo": 6
+    "mo": 6,
+    "ag": "15-29"
   },
   {
     "s": "d",
@@ -22498,7 +23904,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 29 let · Lungensucht [~]",
     "u": true,
     "tw": false,
-    "mo": 3
+    "mo": 3,
+    "ag": "15-29"
   },
   {
     "s": "d",
@@ -22514,7 +23921,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 25 let · Fraisen [~]",
     "u": true,
     "tw": false,
-    "mo": 5
+    "mo": 5,
+    "ag": "15-29"
   },
   {
     "s": "d",
@@ -22530,7 +23938,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 72 let · Altersschwäche [~]; v viru »Anna Pedvirz«",
     "u": true,
     "tw": false,
-    "mo": 9
+    "mo": 9,
+    "ag": "70-89"
   },
   {
     "s": "d",
@@ -22546,7 +23955,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 15 let · Abzehrung [~]",
     "u": true,
     "tw": false,
-    "mo": 8
+    "mo": 8,
+    "ag": "15-29"
   },
   {
     "s": "d",
@@ -22562,7 +23972,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 25 let · Wassersucht [~]",
     "u": true,
     "tw": false,
-    "mo": 2
+    "mo": 2,
+    "ag": "15-29"
   },
   {
     "s": "d",
@@ -22578,7 +23989,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 4 let · Auszehrung [~]",
     "u": true,
     "tw": false,
-    "mo": 7
+    "mo": 7,
+    "ag": "1-4"
   },
   {
     "s": "d",
@@ -22594,7 +24006,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · — let · todtgeboren",
     "u": false,
     "tw": false,
-    "mo": 10
+    "mo": 10,
+    "ag": "neznano"
   },
   {
     "s": "d",
@@ -22610,7 +24023,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 29 let · Kindbettfieber [~]",
     "u": true,
     "tw": false,
-    "mo": 10
+    "mo": 10,
+    "ag": "15-29"
   },
   {
     "s": "m",
@@ -22626,7 +24040,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ženin h. 30",
     "u": true,
     "tw": false,
-    "mo": 5
+    "mo": 5,
+    "ag": null
   },
   {
     "s": "m",
@@ -22642,7 +24057,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "nevesta h. 45",
     "u": true,
     "tw": false,
-    "mo": 10
+    "mo": 10,
+    "ag": null
   },
   {
     "s": "m",
@@ -22659,7 +24075,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ženin h. 6 · nevesta h. 75",
     "u": false,
     "tw": false,
-    "mo": 11
+    "mo": 11,
+    "ag": null
   },
   {
     "s": "m",
@@ -22676,7 +24093,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ženin h. 36 · nevesta h. 44",
     "u": true,
     "tw": false,
-    "mo": 2
+    "mo": 2,
+    "ag": null
   },
   {
     "s": "m",
@@ -22693,7 +24111,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ženin h. 26 · nevesta h. 48",
     "u": false,
     "tw": false,
-    "mo": 2
+    "mo": 2,
+    "ag": null
   },
   {
     "s": "m",
@@ -22709,7 +24128,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "nevesta h. 20",
     "u": true,
     "tw": false,
-    "mo": 2
+    "mo": 2,
+    "ag": null
   },
   {
     "s": "m",
@@ -22725,7 +24145,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "nevesta h. 25",
     "u": false,
     "tw": false,
-    "mo": 2
+    "mo": 2,
+    "ag": null
   },
   {
     "s": "m",
@@ -22741,7 +24162,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ženin h. 42",
     "u": false,
     "tw": false,
-    "mo": 2
+    "mo": 2,
+    "ag": null
   },
   {
     "s": "b",
@@ -22757,7 +24179,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Mathias Brinc · mati: Anna Šimic · botri: **Georg Pedirz**, Anna Pedirz",
     "u": false,
     "tw": false,
-    "mo": 6
+    "mo": 6,
+    "ag": null
   },
   {
     "s": "b",
@@ -22773,7 +24196,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Mathias Filak · mati: Anna Strauss · botri: Michael Husič, Barbara Strucelj",
     "u": false,
     "tw": false,
-    "mo": 11
+    "mo": 11,
+    "ag": null
   },
   {
     "s": "b",
@@ -22789,7 +24213,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Johann Klobučar · mati: **Maria Pedirz** · botri: **Mathias Pedirz**, Barbara Strauss",
     "u": false,
     "tw": false,
-    "mo": 11
+    "mo": 11,
+    "ag": null
   },
   {
     "s": "b",
@@ -22805,7 +24230,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: **Johann Pedirz** · mati: Maria Brinc · botri: **Georg Pedirz**, Katharina Klobučar",
     "u": false,
     "tw": false,
-    "mo": 1
+    "mo": 1,
+    "ag": null
   },
   {
     "s": "b",
@@ -22821,7 +24247,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Wenzel Prajs · mati: Barbara Batinick · botri: [~], [~]",
     "u": true,
     "tw": false,
-    "mo": 3
+    "mo": 3,
+    "ag": null
   },
   {
     "s": "b",
@@ -22837,7 +24264,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Peter Klobučar · mati: Dorothea Dragoš · botri: Marcus Pošek, Barbara Strucelj",
     "u": false,
     "tw": false,
-    "mo": 9
+    "mo": 9,
+    "ag": null
   },
   {
     "s": "b",
@@ -22853,7 +24281,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: (oče ni vpisan) · mati: Katharina Kralj · botri: [~], [~]",
     "u": true,
     "tw": false,
-    "mo": 5
+    "mo": 5,
+    "ag": null
   },
   {
     "s": "b",
@@ -22869,7 +24298,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Johann Klepec · mati: **Anna Pedirz** · botri: Peter Jakoščič, Catharina Šimonig",
     "u": false,
     "tw": false,
-    "mo": 7
+    "mo": 7,
+    "ag": null
   },
   {
     "s": "b",
@@ -22885,7 +24315,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Marcus Dragoš · mati: Catharina Dragoš · botri: Peter Jakoščič, Barbara [~]",
     "u": true,
     "tw": false,
-    "mo": 9
+    "mo": 9,
+    "ag": null
   },
   {
     "s": "b",
@@ -22901,7 +24332,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: **Georg Pedirz** · mati: Anna Lopary · botri: **Georg Pedirz**, Maria Vuk",
     "u": false,
     "tw": false,
-    "mo": 7
+    "mo": 7,
+    "ag": null
   },
   {
     "s": "b",
@@ -22917,7 +24349,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Johann Krischan · mati: Anna Filak · botri: **Mathias Pedirz**, Anna Šimic",
     "u": false,
     "tw": false,
-    "mo": 2
+    "mo": 2,
+    "ag": null
   },
   {
     "s": "b",
@@ -22933,7 +24366,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Georg Šimonig · mati: Katharina Pošek · botri: Michael Jakoščič, Maria Jakoščič",
     "u": false,
     "tw": false,
-    "mo": 3
+    "mo": 3,
+    "ag": null
   },
   {
     "s": "b",
@@ -22949,7 +24383,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Johann Kralj · mati: Margaretha Jakša · botri: Johann Milch, Katharina Pošek",
     "u": false,
     "tw": false,
-    "mo": 5
+    "mo": 5,
+    "ag": null
   },
   {
     "s": "b",
@@ -22965,7 +24400,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Johann Jakoščič · mati: Anna Dragoš · botri: Johann Dragoš, Sara Jakoščič",
     "u": false,
     "tw": false,
-    "mo": 9
+    "mo": 9,
+    "ag": null
   },
   {
     "s": "b",
@@ -22981,7 +24417,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: **Georg Pedirz** · mati: Anna Brinc · botri: Marcus Strauss, Anna Strauss",
     "u": false,
     "tw": false,
-    "mo": 1
+    "mo": 1,
+    "ag": null
   },
   {
     "s": "b",
@@ -22997,7 +24434,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Johann Strucelj · mati: Catharina Agnič · botri: Mathias Strauss, Anna Klebec",
     "u": false,
     "tw": false,
-    "mo": 8
+    "mo": 8,
+    "ag": null
   },
   {
     "s": "b",
@@ -23013,7 +24451,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Marcus Husič · mati: Maria Stubler · botri: Nicolaus Strauss, Maria Klobučar",
     "u": false,
     "tw": false,
-    "mo": 1
+    "mo": 1,
+    "ag": null
   },
   {
     "s": "b",
@@ -23029,7 +24468,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Marcus Brinc · mati: Dorothea Bukovz · botri: Georg Šimonig, Anna Pošek",
     "u": false,
     "tw": false,
-    "mo": 3
+    "mo": 3,
+    "ag": null
   },
   {
     "s": "b",
@@ -23045,7 +24485,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Michael Deklič · mati: Maria Malešič · botri: Michael Husič, Barbara Strucelj",
     "u": false,
     "tw": false,
-    "mo": 9
+    "mo": 9,
+    "ag": null
   },
   {
     "s": "b",
@@ -23061,7 +24502,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Nicolaus Muz · mati: Catharina Tomz · botri: Peter Šimic, Catharina Pošek",
     "u": false,
     "tw": false,
-    "mo": 8
+    "mo": 8,
+    "ag": null
   },
   {
     "s": "b",
@@ -23077,7 +24519,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Nicolaus Filak · mati: Catharina Milch · botri: Marcus Krischan, Maria Šimic",
     "u": false,
     "tw": false,
-    "mo": 8
+    "mo": 8,
+    "ag": null
   },
   {
     "s": "b",
@@ -23093,7 +24536,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Mathias Jakoščič · mati: Barbara Šimic · botri: Mathias Šimic, **Anna Pedirz**",
     "u": false,
     "tw": false,
-    "mo": 5
+    "mo": 5,
+    "ag": null
   },
   {
     "s": "d",
@@ -23109,7 +24553,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 26 let · Lungengeschwür [~]",
     "u": true,
     "tw": false,
-    "mo": 4
+    "mo": 4,
+    "ag": "15-29"
   },
   {
     "s": "d",
@@ -23125,7 +24570,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 44 let · Abzehrung [~]",
     "u": true,
     "tw": false,
-    "mo": 2
+    "mo": 2,
+    "ag": "30-49"
   },
   {
     "s": "d",
@@ -23141,7 +24587,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 68 let · Zehrfieber [~]",
     "u": true,
     "tw": false,
-    "mo": 8
+    "mo": 8,
+    "ag": "50-69"
   },
   {
     "s": "d",
@@ -23157,7 +24604,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 57 let · Abzehrung [~]",
     "u": true,
     "tw": false,
-    "mo": 5
+    "mo": 5,
+    "ag": "50-69"
   },
   {
     "s": "d",
@@ -23173,7 +24621,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · ½ let · Zehrfieber [~]; v viru »Math. Pedvirz«",
     "u": true,
     "tw": false,
-    "mo": 7
+    "mo": 7,
+    "ag": "<1"
   },
   {
     "s": "d",
@@ -23189,7 +24638,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 4 let · Wassersucht [~]",
     "u": true,
     "tw": false,
-    "mo": 5
+    "mo": 5,
+    "ag": "1-4"
   },
   {
     "s": "d",
@@ -23205,7 +24655,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 26½ let · [~]",
     "u": true,
     "tw": false,
-    "mo": 7
+    "mo": 7,
+    "ag": "15-29"
   },
   {
     "s": "d",
@@ -23221,7 +24672,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 1 1/6 let · Auszehrung [~]",
     "u": true,
     "tw": false,
-    "mo": 6
+    "mo": 6,
+    "ag": "neznano"
   },
   {
     "s": "d",
@@ -23237,7 +24689,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · — let · todtgeboren",
     "u": false,
     "tw": false,
-    "mo": 8
+    "mo": 8,
+    "ag": "neznano"
   },
   {
     "s": "d",
@@ -23253,7 +24706,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 2½ let · Auszehrung [~]",
     "u": true,
     "tw": false,
-    "mo": 10
+    "mo": 10,
+    "ag": "1-4"
   },
   {
     "s": "d",
@@ -23269,7 +24723,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 72 let · Wassersucht [~]",
     "u": true,
     "tw": false,
-    "mo": 3
+    "mo": 3,
+    "ag": "70-89"
   },
   {
     "s": "d",
@@ -23285,7 +24740,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 2½ let · Zehrfieber [~]",
     "u": true,
     "tw": false,
-    "mo": 12
+    "mo": 12,
+    "ag": "1-4"
   },
   {
     "s": "d",
@@ -23301,7 +24757,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 1 9/12 let · Fraisen [~]",
     "u": true,
     "tw": false,
-    "mo": 8
+    "mo": 8,
+    "ag": "neznano"
   },
   {
     "s": "m",
@@ -23317,7 +24774,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "nevesta h. 45",
     "u": false,
     "tw": false,
-    "mo": 2
+    "mo": 2,
+    "ag": null
   },
   {
     "s": "m",
@@ -23333,7 +24791,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ženin h. 7",
     "u": true,
     "tw": false,
-    "mo": 2
+    "mo": 2,
+    "ag": null
   },
   {
     "s": "m",
@@ -23349,7 +24808,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ženin h. 50",
     "u": false,
     "tw": false,
-    "mo": 2
+    "mo": 2,
+    "ag": null
   },
   {
     "s": "m",
@@ -23365,7 +24825,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ženin h. 32",
     "u": true,
     "tw": false,
-    "mo": 2
+    "mo": 2,
+    "ag": null
   },
   {
     "s": "m",
@@ -23381,7 +24842,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ženin h. 10",
     "u": true,
     "tw": false,
-    "mo": 2
+    "mo": 2,
+    "ag": null
   },
   {
     "s": "m",
@@ -23397,7 +24859,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "nevesta h. 8",
     "u": false,
     "tw": false,
-    "mo": 2
+    "mo": 2,
+    "ag": null
   },
   {
     "s": "m",
@@ -23414,7 +24877,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ženin h. 51 · nevesta h. 24",
     "u": true,
     "tw": false,
-    "mo": 2
+    "mo": 2,
+    "ag": null
   },
   {
     "s": "m",
@@ -23430,7 +24894,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ženin h. 34",
     "u": true,
     "tw": false,
-    "mo": 11
+    "mo": 11,
+    "ag": null
   },
   {
     "s": "m",
@@ -23446,7 +24911,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ženin h. 35",
     "u": true,
     "tw": false,
-    "mo": 2
+    "mo": 2,
+    "ag": null
   },
   {
     "s": "m",
@@ -23462,7 +24928,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "nevesta h. 17",
     "u": true,
     "tw": false,
-    "mo": 1
+    "mo": 1,
+    "ag": null
   },
   {
     "s": "b",
@@ -23478,7 +24945,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: (oče ni vpisan) · mati: Anna Krischan · botri: Johann Kralj, Maria Pošek",
     "u": false,
     "tw": false,
-    "mo": 1
+    "mo": 1,
+    "ag": null
   },
   {
     "s": "b",
@@ -23494,7 +24962,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Nicolaus Bula · mati: Catharina Milch · botri: Nicolaus Krischan, Anna Šimic",
     "u": false,
     "tw": false,
-    "mo": 1
+    "mo": 1,
+    "ag": null
   },
   {
     "s": "b",
@@ -23510,7 +24979,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Mathias Milch · mati: Maria Šimic · botri: Michael Jurajčič, Maria Pošek",
     "u": false,
     "tw": false,
-    "mo": 1
+    "mo": 1,
+    "ag": null
   },
   {
     "s": "b",
@@ -23526,7 +24996,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Johann Jakoščič · mati: Maria Weiß · botri: Marcus Dragoš, Katharina [~]",
     "u": true,
     "tw": false,
-    "mo": 8
+    "mo": 8,
+    "ag": null
   },
   {
     "s": "b",
@@ -23542,7 +25013,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Johann Tošer · mati: Helena Strauss · botri: [~], [~]",
     "u": true,
     "tw": false,
-    "mo": 12
+    "mo": 12,
+    "ag": null
   },
   {
     "s": "b",
@@ -23558,7 +25030,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Martin Brinc · mati: Dorothea Lieberig · botri: Georg [~], [~]",
     "u": true,
     "tw": false,
-    "mo": 11
+    "mo": 11,
+    "ag": null
   },
   {
     "s": "b",
@@ -23574,7 +25047,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Johann Lirič · mati: Maria Klobučar · botri: Mathias Krischan, Anna Lirič",
     "u": false,
     "tw": false,
-    "mo": 6
+    "mo": 6,
+    "ag": null
   },
   {
     "s": "b",
@@ -23590,7 +25064,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Mathias Šimic · mati: Catharina Pedirz · botri: Mathias [~], Catharina [~]",
     "u": true,
     "tw": false,
-    "mo": 12
+    "mo": 12,
+    "ag": null
   },
   {
     "s": "b",
@@ -23606,7 +25081,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Peter Šimic · mati: Maria Sterbenc · botri: **Johann Pedirz**, Barbara Jakoščič",
     "u": false,
     "tw": false,
-    "mo": 4
+    "mo": 4,
+    "ag": null
   },
   {
     "s": "b",
@@ -23622,7 +25098,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Nicolaus Milch · mati: Margaretha Brodarec · botri: **Marcus Pedirz**, Catharina Malešič",
     "u": false,
     "tw": false,
-    "mo": 2
+    "mo": 2,
+    "ag": null
   },
   {
     "s": "b",
@@ -23638,7 +25115,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: **Andreas Pedirz** · mati: Maria Filak · botri: **Markus Pedirz**, Martin Krischan",
     "u": false,
     "tw": false,
-    "mo": 7
+    "mo": 7,
+    "ag": null
   },
   {
     "s": "b",
@@ -23654,7 +25132,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: **Marcus Pedirz** · mati: Anna Krischan · botri: Michael Milch [~], [~]",
     "u": true,
     "tw": false,
-    "mo": 10
+    "mo": 10,
+    "ag": null
   },
   {
     "s": "b",
@@ -23670,7 +25149,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: **Johann Pedirz** · mati: Maria Jakoščič · botri: Joseph Kelko, Maria Klobučar",
     "u": false,
     "tw": false,
-    "mo": 3
+    "mo": 3,
+    "ag": null
   },
   {
     "s": "b",
@@ -23686,7 +25166,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Georg Pošek · mati: Maria Šmajgl · botri: Mathias Klobučar, Margaretha Milch",
     "u": false,
     "tw": false,
-    "mo": 4
+    "mo": 4,
+    "ag": null
   },
   {
     "s": "b",
@@ -23702,7 +25183,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: **Georg Pedirz** · mati: Catharina Starošinič · botri: **Mathias Pedirz**, **Maria Pedirz**",
     "u": false,
     "tw": false,
-    "mo": 1
+    "mo": 1,
+    "ag": null
   },
   {
     "s": "b",
@@ -23718,7 +25200,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: N. N. (neznan) · mati: Maria Ochwalt · botri: [~], [~]",
     "u": true,
     "tw": false,
-    "mo": 1
+    "mo": 1,
+    "ag": null
   },
   {
     "s": "b",
@@ -23734,7 +25217,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Georg Brinc · mati: Anna Filak · botri: Georg [~], Maria [~]",
     "u": true,
     "tw": false,
-    "mo": 10
+    "mo": 10,
+    "ag": null
   },
   {
     "s": "b",
@@ -23748,7 +25232,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: [~] · mati: Anna [~] · botri: Georg [~], Maria [~]",
     "u": true,
     "tw": false,
-    "mo": 8
+    "mo": 8,
+    "ag": null
   },
   {
     "s": "b",
@@ -23764,7 +25249,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Michael Jurajčič · mati: Maria Jaklevič · botri: Mathias Milch, **Anna Pedirz**",
     "u": false,
     "tw": false,
-    "mo": 1
+    "mo": 1,
+    "ag": null
   },
   {
     "s": "b",
@@ -23780,7 +25266,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: — (oče ni vpisan) · mati: Barbara Lirič · botri: Joseph [~], Maria Klobučar",
     "u": true,
     "tw": false,
-    "mo": 8
+    "mo": 8,
+    "ag": null
   },
   {
     "s": "b",
@@ -23796,7 +25283,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Marcus Pošek · mati: Catharina Brodarec · botri: Mathias Milch, Dorothea Klobučar",
     "u": false,
     "tw": false,
-    "mo": 3
+    "mo": 3,
+    "ag": null
   },
   {
     "s": "b",
@@ -23812,7 +25300,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Nicolaus Krischan · mati: Catharina Filak · botri: Mathias Milch, Barbara Strucelj",
     "u": false,
     "tw": false,
-    "mo": 3
+    "mo": 3,
+    "ag": null
   },
   {
     "s": "b",
@@ -23828,7 +25317,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: **Johann Pedirz** · mati: Anna Pošek · botri: Mathias Strucelj, Catharina Pošek",
     "u": false,
     "tw": false,
-    "mo": 5
+    "mo": 5,
+    "ag": null
   },
   {
     "s": "d",
@@ -23844,7 +25334,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 1¼ let · Fraisen",
     "u": false,
     "tw": false,
-    "mo": 2
+    "mo": 2,
+    "ag": "1-4"
   },
   {
     "s": "d",
@@ -23860,7 +25351,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "[~] · 0 [~] let · [~]; rokopis na tej strani zelo težko berljiv",
     "u": true,
     "tw": false,
-    "mo": 5
+    "mo": 5,
+    "ag": "<1"
   },
   {
     "s": "d",
@@ -23876,7 +25368,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 66 let · Lungenentzündung [~]",
     "u": true,
     "tw": false,
-    "mo": 10
+    "mo": 10,
+    "ag": "50-69"
   },
   {
     "s": "d",
@@ -23892,7 +25385,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 14 dni let · Auszehrung [~]",
     "u": true,
     "tw": false,
-    "mo": 12
+    "mo": 12,
+    "ag": "<1"
   },
   {
     "s": "d",
@@ -23908,7 +25402,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · ½ [~] let · Keuchhusten [~]",
     "u": true,
     "tw": false,
-    "mo": 7
+    "mo": 7,
+    "ag": "<1"
   },
   {
     "s": "d",
@@ -23924,7 +25419,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 1 let · Nervenfieber [~]",
     "u": true,
     "tw": false,
-    "mo": 7
+    "mo": 7,
+    "ag": "1-4"
   },
   {
     "s": "d",
@@ -23940,7 +25436,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 60 let · Wassersucht",
     "u": false,
     "tw": false,
-    "mo": 2
+    "mo": 2,
+    "ag": "50-69"
   },
   {
     "s": "d",
@@ -23956,7 +25453,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · ½ [~] let · Fraisen [~]",
     "u": true,
     "tw": false,
-    "mo": 12
+    "mo": 12,
+    "ag": "<1"
   },
   {
     "s": "d",
@@ -23972,7 +25470,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · — let · todtgeboren",
     "u": false,
     "tw": false,
-    "mo": 4
+    "mo": 4,
+    "ag": "neznano"
   },
   {
     "s": "d",
@@ -23988,7 +25487,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 58 let · Gedärmbrand",
     "u": false,
     "tw": false,
-    "mo": 2
+    "mo": 2,
+    "ag": "50-69"
   },
   {
     "s": "d",
@@ -24004,7 +25504,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 60 let · Gallenfieber [~]",
     "u": true,
     "tw": false,
-    "mo": 11
+    "mo": 11,
+    "ag": "50-69"
   },
   {
     "s": "d",
@@ -24020,7 +25521,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 3 mes. let · Schwäche [~]",
     "u": true,
     "tw": false,
-    "mo": 6
+    "mo": 6,
+    "ag": "<1"
   },
   {
     "s": "d",
@@ -24036,7 +25538,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 1 let · [~]",
     "u": true,
     "tw": false,
-    "mo": 8
+    "mo": 8,
+    "ag": "1-4"
   },
   {
     "s": "m",
@@ -24052,7 +25555,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ženin h. 11",
     "u": true,
     "tw": false,
-    "mo": 6
+    "mo": 6,
+    "ag": null
   },
   {
     "s": "m",
@@ -24068,7 +25572,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ženin h. 14",
     "u": true,
     "tw": false,
-    "mo": 6
+    "mo": 6,
+    "ag": null
   },
   {
     "s": "m",
@@ -24085,7 +25590,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ženin h. 64 · nevesta h. 3",
     "u": true,
     "tw": false,
-    "mo": 7
+    "mo": 7,
+    "ag": null
   },
   {
     "s": "m",
@@ -24101,7 +25607,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ženin h. 7",
     "u": true,
     "tw": false,
-    "mo": 2
+    "mo": 2,
+    "ag": null
   },
   {
     "s": "m",
@@ -24117,7 +25624,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ženin h. 12",
     "u": true,
     "tw": false,
-    "mo": 2
+    "mo": 2,
+    "ag": null
   },
   {
     "s": "m",
@@ -24133,7 +25641,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ženin h. 60",
     "u": true,
     "tw": false,
-    "mo": 6
+    "mo": 6,
+    "ag": null
   },
   {
     "s": "m",
@@ -24149,7 +25658,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "nevesta h. 35",
     "u": true,
     "tw": false,
-    "mo": 6
+    "mo": 6,
+    "ag": null
   },
   {
     "s": "m",
@@ -24165,7 +25675,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ženin h. 28",
     "u": true,
     "tw": false,
-    "mo": 6
+    "mo": 6,
+    "ag": null
   },
   {
     "s": "m",
@@ -24181,7 +25692,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ženin h. 27",
     "u": true,
     "tw": false,
-    "mo": 6
+    "mo": 6,
+    "ag": null
   },
   {
     "s": "b",
@@ -24197,7 +25709,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: **Marcus Pedirz** · mati: Katharina [~] · botri: Mathias Milch, Dorothea Klobučar",
     "u": true,
     "tw": false,
-    "mo": 9
+    "mo": 9,
+    "ag": null
   },
   {
     "s": "b",
@@ -24213,7 +25726,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Johann Krischan · mati: Anna Krischan · botri: Joseph [~], Katharina Klobučar",
     "u": true,
     "tw": false,
-    "mo": 7
+    "mo": 7,
+    "ag": null
   },
   {
     "s": "b",
@@ -24229,7 +25743,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Johann [~] · mati: Maria [~] · botri: **Marcus Pedirz**, [~]",
     "u": true,
     "tw": false,
-    "mo": 9
+    "mo": 9,
+    "ag": null
   },
   {
     "s": "b",
@@ -24245,7 +25760,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: — (nezakonski) · mati: Katharina [~] · botri: [~], Maria [~]",
     "u": true,
     "tw": false,
-    "mo": 11
+    "mo": 11,
+    "ag": null
   },
   {
     "s": "b",
@@ -24261,7 +25777,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Anton Šimic · mati: Anna Milch · botri: Mathias Stubler, Maria Urih",
     "u": false,
     "tw": false,
-    "mo": 11
+    "mo": 11,
+    "ag": null
   },
   {
     "s": "b",
@@ -24277,7 +25794,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Martin [~] · mati: Katharina [~] · botri: [~], [~]",
     "u": true,
     "tw": false,
-    "mo": 9
+    "mo": 9,
+    "ag": null
   },
   {
     "s": "b",
@@ -24293,7 +25811,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: — (nezakonski) · mati: Anna [~] · botri: Georg [~], Katharina [~]",
     "u": true,
     "tw": false,
-    "mo": 10
+    "mo": 10,
+    "ag": null
   },
   {
     "s": "b",
@@ -24309,7 +25828,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Mathias [~] · mati: Maria [~] · botri: Nicolaus Milch, [~]",
     "u": true,
     "tw": false,
-    "mo": 3
+    "mo": 3,
+    "ag": null
   },
   {
     "s": "b",
@@ -24325,7 +25845,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Michael Husič · mati: Katharina Krischan · botri: **Mathias Pedirz**, Maria Deklič",
     "u": false,
     "tw": false,
-    "mo": 7
+    "mo": 7,
+    "ag": null
   },
   {
     "s": "b",
@@ -24341,7 +25862,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Johann Strucelj · mati: Katharina Agnič · botri: Michael [~], Katharina [~]",
     "u": true,
     "tw": false,
-    "mo": 6
+    "mo": 6,
+    "ag": null
   },
   {
     "s": "b",
@@ -24357,7 +25879,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Mathias [~] · mati: Maria [~] · botri: Mathias [~], [~]",
     "u": true,
     "tw": false,
-    "mo": 11
+    "mo": 11,
+    "ag": null
   },
   {
     "s": "b",
@@ -24373,7 +25896,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Johann Jakoščič · mati: Anna Dragoš · botri: Johann [~], Katharina [~]",
     "u": true,
     "tw": false,
-    "mo": 1
+    "mo": 1,
+    "ag": null
   },
   {
     "s": "b",
@@ -24389,7 +25913,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Georg Ludwig · mati: Maria [~] · botri: [~], [~]",
     "u": true,
     "tw": false,
-    "mo": 1
+    "mo": 1,
+    "ag": null
   },
   {
     "s": "b",
@@ -24405,7 +25930,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Georg Šimic · mati: Katharina Pošek · botri: Johann [~], Katharina [~]",
     "u": true,
     "tw": false,
-    "mo": 12
+    "mo": 12,
+    "ag": null
   },
   {
     "s": "b",
@@ -24421,7 +25947,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: — (nezakonski) · mati: Anna Leljak · botri: Jakob [~], Anna [~]",
     "u": true,
     "tw": false,
-    "mo": 12
+    "mo": 12,
+    "ag": null
   },
   {
     "s": "b",
@@ -24437,7 +25964,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Mathias Klobučar · mati: Katharina Jakoščič · botri: Andreas Pedirz, Anna Pošek",
     "u": false,
     "tw": false,
-    "mo": 2
+    "mo": 2,
+    "ag": null
   },
   {
     "s": "b",
@@ -24453,7 +25981,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Marcus Vuk · mati: Maria Starošinič · botri: **Mathias Pedirz**, Anna Pošek",
     "u": false,
     "tw": false,
-    "mo": 3
+    "mo": 3,
+    "ag": null
   },
   {
     "s": "b",
@@ -24469,7 +25998,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Michael Jakoščič · mati: Barbara [~] · botri: Johann Jakoščič, [~]",
     "u": true,
     "tw": false,
-    "mo": 5
+    "mo": 5,
+    "ag": null
   },
   {
     "s": "b",
@@ -24485,7 +26015,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Hijeronimus von Thianich · mati: Anna Strauss · botri: Georg [~], Maria [~]",
     "u": true,
     "tw": false,
-    "mo": 8
+    "mo": 8,
+    "ag": null
   },
   {
     "s": "b",
@@ -24501,7 +26032,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Johann Bull · mati: Margaretha [~] · botri: Peter Šimic, Anna Milch",
     "u": true,
     "tw": false,
-    "mo": 10
+    "mo": 10,
+    "ag": null
   },
   {
     "s": "b",
@@ -24517,7 +26049,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Mathias Filak · mati: Anna Gregorič · botri: Mathias [~], [~]",
     "u": true,
     "tw": false,
-    "mo": 1
+    "mo": 1,
+    "ag": null
   },
   {
     "s": "b",
@@ -24533,7 +26066,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Michael Jurajščič · mati: Maria [~] · botri: Mathias Milch, Anna Pedirz",
     "u": true,
     "tw": false,
-    "mo": 10
+    "mo": 10,
+    "ag": null
   },
   {
     "s": "b",
@@ -24549,7 +26083,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Mathias **Šimic** · mati: Anna Jaklevič · botri: Mathias Milch, Barbara Jakoščič",
     "u": false,
     "tw": false,
-    "mo": 11
+    "mo": 11,
+    "ag": null
   },
   {
     "s": "b",
@@ -24565,7 +26100,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Martin Filak · mati: Anna Strauß · botri: **Mathias Pedirz** [~], [~]",
     "u": true,
     "tw": false,
-    "mo": 12
+    "mo": 12,
+    "ag": null
   },
   {
     "s": "b",
@@ -24581,7 +26117,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Mathias [~] · mati: Margaretha [~] · botri: **Michael Pedirz**, Maria Starašinič",
     "u": true,
     "tw": false,
-    "mo": 12
+    "mo": 12,
+    "ag": null
   },
   {
     "s": "d",
@@ -24597,7 +26134,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · ½ let · Zehrfieber [~]; v viru »Niklas Pedvirz« [~]",
     "u": true,
     "tw": false,
-    "mo": 5
+    "mo": 5,
+    "ag": "<1"
   },
   {
     "s": "d",
@@ -24613,7 +26151,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 1½ let · Auszehrung [~]",
     "u": true,
     "tw": false,
-    "mo": 7
+    "mo": 7,
+    "ag": "1-4"
   },
   {
     "s": "d",
@@ -24629,7 +26168,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 24 let · Kindbettfieber [~]",
     "u": true,
     "tw": false,
-    "mo": 5
+    "mo": 5,
+    "ag": "15-29"
   },
   {
     "s": "d",
@@ -24645,7 +26185,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 2½ let · Zehrfieber [~]",
     "u": true,
     "tw": false,
-    "mo": 4
+    "mo": 4,
+    "ag": "1-4"
   },
   {
     "s": "d",
@@ -24661,7 +26202,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 60 let · Schlagfluss [~]",
     "u": true,
     "tw": false,
-    "mo": 5
+    "mo": 5,
+    "ag": "50-69"
   },
   {
     "s": "d",
@@ -24677,7 +26219,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 6 let · [~]",
     "u": true,
     "tw": false,
-    "mo": 7
+    "mo": 7,
+    "ag": "5-14"
   },
   {
     "s": "d",
@@ -24693,7 +26236,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "[~] · 37 let · Auszehrung [~]",
     "u": true,
     "tw": false,
-    "mo": 8
+    "mo": 8,
+    "ag": "30-49"
   },
   {
     "s": "d",
@@ -24709,7 +26253,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 66 let · Febris spasmodica [~]",
     "u": true,
     "tw": false,
-    "mo": 8
+    "mo": 8,
+    "ag": "50-69"
   },
   {
     "s": "d",
@@ -24725,7 +26270,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 19 let · Schlagfluss [~]",
     "u": true,
     "tw": false,
-    "mo": 8
+    "mo": 8,
+    "ag": "15-29"
   },
   {
     "s": "d",
@@ -24741,7 +26287,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 3½ let · Lungenauszehrung [~]",
     "u": true,
     "tw": false,
-    "mo": 3
+    "mo": 3,
+    "ag": "1-4"
   },
   {
     "s": "d",
@@ -24757,7 +26304,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · nekaj ur let · Schwäche [~]",
     "u": true,
     "tw": false,
-    "mo": 10
+    "mo": 10,
+    "ag": "<1"
   },
   {
     "s": "d",
@@ -24773,7 +26321,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · [~] let · Fraisen [~]",
     "u": true,
     "tw": false,
-    "mo": 5
+    "mo": 5,
+    "ag": "neznano"
   },
   {
     "s": "d",
@@ -24789,7 +26338,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 4 let · Keuchhusten [~]",
     "u": true,
     "tw": false,
-    "mo": 4
+    "mo": 4,
+    "ag": "1-4"
   },
   {
     "s": "d",
@@ -24805,7 +26355,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 53 let · [~]",
     "u": true,
     "tw": false,
-    "mo": 12
+    "mo": 12,
+    "ag": "50-69"
   },
   {
     "s": "d",
@@ -24821,7 +26372,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 68 let · Lungensucht [~]",
     "u": true,
     "tw": false,
-    "mo": 12
+    "mo": 12,
+    "ag": "50-69"
   },
   {
     "s": "d",
@@ -24837,7 +26389,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 2 dni let · Schwäche [~]",
     "u": true,
     "tw": false,
-    "mo": 5
+    "mo": 5,
+    "ag": "<1"
   },
   {
     "s": "d",
@@ -24853,7 +26406,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 43 let · Brustkrebs [~]",
     "u": true,
     "tw": false,
-    "mo": 1
+    "mo": 1,
+    "ag": "30-49"
   },
   {
     "s": "d",
@@ -24869,7 +26423,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 34 let · Ruhr [~]; v viru »Maria Pedvirz« [~]",
     "u": true,
     "tw": false,
-    "mo": 7
+    "mo": 7,
+    "ag": "30-49"
   },
   {
     "s": "d",
@@ -24885,7 +26440,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 31 let · Nervenfieber [~]; v viru »Maria Pedvirz« [~]",
     "u": true,
     "tw": false,
-    "mo": 10
+    "mo": 10,
+    "ag": "30-49"
   },
   {
     "s": "d",
@@ -24901,7 +26457,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · ½ let · Zehrfieber [~]",
     "u": true,
     "tw": false,
-    "mo": 6
+    "mo": 6,
+    "ag": "<1"
   },
   {
     "s": "d",
@@ -24917,7 +26474,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 1¾ let · Keuchhusten [~]",
     "u": true,
     "tw": false,
-    "mo": 7
+    "mo": 7,
+    "ag": "1-4"
   },
   {
     "s": "d",
@@ -24933,7 +26491,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 28 let · Lungenbrand [~]",
     "u": true,
     "tw": false,
-    "mo": 1
+    "mo": 1,
+    "ag": "15-29"
   },
   {
     "s": "d",
@@ -24949,7 +26508,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · — let · todtgeboren",
     "u": false,
     "tw": false,
-    "mo": 11
+    "mo": 11,
+    "ag": "neznano"
   },
   {
     "s": "d",
@@ -24965,7 +26525,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 5 dni let · Schwäche [~]",
     "u": true,
     "tw": false,
-    "mo": 7
+    "mo": 7,
+    "ag": "<1"
   },
   {
     "s": "d",
@@ -24981,7 +26542,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 2 let · Bauchfell-[~]",
     "u": true,
     "tw": false,
-    "mo": 10
+    "mo": 10,
+    "ag": "1-4"
   },
   {
     "s": "d",
@@ -24997,7 +26559,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 24 let · Magenfieber [~]",
     "u": true,
     "tw": false,
-    "mo": 4
+    "mo": 4,
+    "ag": "15-29"
   },
   {
     "s": "m",
@@ -25013,7 +26576,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ženin h. 37",
     "u": true,
     "tw": false,
-    "mo": 6
+    "mo": 6,
+    "ag": null
   },
   {
     "s": "m",
@@ -25030,7 +26594,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ženin h. 61 · nevesta h. 73",
     "u": true,
     "tw": false,
-    "mo": 3
+    "mo": 3,
+    "ag": null
   },
   {
     "s": "m",
@@ -25046,7 +26611,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ženin h. 8",
     "u": true,
     "tw": false,
-    "mo": 8
+    "mo": 8,
+    "ag": null
   },
   {
     "s": "m",
@@ -25062,7 +26628,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ženin h. 36",
     "u": true,
     "tw": false,
-    "mo": 2
+    "mo": 2,
+    "ag": null
   },
   {
     "s": "m",
@@ -25078,7 +26645,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ženin h. 8",
     "u": true,
     "tw": false,
-    "mo": 11
+    "mo": 11,
+    "ag": null
   },
   {
     "s": "m",
@@ -25094,7 +26662,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ženin h. 16",
     "u": true,
     "tw": false,
-    "mo": 2
+    "mo": 2,
+    "ag": null
   },
   {
     "s": "m",
@@ -25108,7 +26677,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "",
     "u": true,
     "tw": false,
-    "mo": 1
+    "mo": 1,
+    "ag": null
   },
   {
     "s": "m",
@@ -25124,7 +26694,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ženin h. 56",
     "u": true,
     "tw": false,
-    "mo": 3
+    "mo": 3,
+    "ag": null
   },
   {
     "s": "m",
@@ -25140,7 +26711,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ženin h. 30",
     "u": true,
     "tw": false,
-    "mo": 5
+    "mo": 5,
+    "ag": null
   },
   {
     "s": "m",
@@ -25157,7 +26729,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ženin h. 75 · nevesta h. 67",
     "u": true,
     "tw": false,
-    "mo": 5
+    "mo": 5,
+    "ag": null
   },
   {
     "s": "m",
@@ -25173,7 +26746,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ženin h. 52",
     "u": true,
     "tw": false,
-    "mo": 8
+    "mo": 8,
+    "ag": null
   },
   {
     "s": "b",
@@ -25189,7 +26763,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Andreas Jakoščič · mati: Maria Krischan · botri: Georg Jakoščič, Barbara Jakoščič",
     "u": false,
     "tw": false,
-    "mo": 2
+    "mo": 2,
+    "ag": null
   },
   {
     "s": "b",
@@ -25205,7 +26780,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Jakob [~] · mati: Maria [~] · botri: Georg [~], Maria [~]",
     "u": true,
     "tw": false,
-    "mo": 10
+    "mo": 10,
+    "ag": null
   },
   {
     "s": "b",
@@ -25221,7 +26797,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Joseph Plut · mati: Maria [~] · botri: Joseph [~], Maria [~]",
     "u": true,
     "tw": false,
-    "mo": 3
+    "mo": 3,
+    "ag": null
   },
   {
     "s": "b",
@@ -25237,7 +26814,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Georg Pedirz · mati: Katharina [~] · botri: Mathias Pedirz, Maria Pedirz",
     "u": true,
     "tw": false,
-    "mo": 10
+    "mo": 10,
+    "ag": null
   },
   {
     "s": "b",
@@ -25253,7 +26831,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: **Markus Pedirz** · mati: Anna [~] · botri: Michael [~], Katharina Pedirz",
     "u": true,
     "tw": false,
-    "mo": 3
+    "mo": 3,
+    "ag": null
   },
   {
     "s": "b",
@@ -25269,7 +26848,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Johann [~] · mati: Katharina [~] · botri: Joseph **Plat**, Katharina [~]",
     "u": true,
     "tw": false,
-    "mo": 11
+    "mo": 11,
+    "ag": null
   },
   {
     "s": "b",
@@ -25285,7 +26865,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Johann Krischan · mati: Anna Filak · botri: Johann [~], Katharina [~]",
     "u": true,
     "tw": false,
-    "mo": 12
+    "mo": 12,
+    "ag": null
   },
   {
     "s": "b",
@@ -25301,7 +26882,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Martin Husič · mati: Maria Stubler · botri: Mathias [~], Anna [~]",
     "u": true,
     "tw": false,
-    "mo": 2
+    "mo": 2,
+    "ag": null
   },
   {
     "s": "b",
@@ -25317,7 +26899,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Johann [~] · mati: Anna Pedirz · botri: Mathias Šunič, Maria Jakoščič",
     "u": true,
     "tw": false,
-    "mo": 5
+    "mo": 5,
+    "ag": null
   },
   {
     "s": "b",
@@ -25331,7 +26914,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Georg Stubler · mati: Anna Stubler · botri: Johann [~], Katharina [~]",
     "u": true,
     "tw": false,
-    "mo": 8
+    "mo": 8,
+    "ag": null
   },
   {
     "s": "b",
@@ -25347,7 +26931,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Lorenz [~] · mati: Agnes Strauß · botri: Johann [~], [~]",
     "u": true,
     "tw": false,
-    "mo": 7
+    "mo": 7,
+    "ag": null
   },
   {
     "s": "b",
@@ -25363,7 +26948,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Joseph [~] · mati: Anna [~] · botri: Jakob [~], Katharina Štrucelj",
     "u": true,
     "tw": false,
-    "mo": 10
+    "mo": 10,
+    "ag": null
   },
   {
     "s": "b",
@@ -25379,7 +26965,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: — (nezakonski) · mati: Antonia Novak · botri: Mathias [~], Maria [~]",
     "u": true,
     "tw": false,
-    "mo": 3
+    "mo": 3,
+    "ag": null
   },
   {
     "s": "b",
@@ -25395,7 +26982,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Martin Rogančič · mati: Katharina [~] · botri: Georg [~], [~]",
     "u": true,
     "tw": false,
-    "mo": 5
+    "mo": 5,
+    "ag": null
   },
   {
     "s": "b",
@@ -25411,7 +26999,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Nicolaus Milch · mati: Katharina [~] · botri: Anton [~], Katharina [~]",
     "u": true,
     "tw": false,
-    "mo": 10
+    "mo": 10,
+    "ag": null
   },
   {
     "s": "b",
@@ -25427,7 +27016,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Georg Lustik · mati: Katharina Puja · botri: Joseph Švab, Katharina Novak",
     "u": false,
     "tw": false,
-    "mo": 4
+    "mo": 4,
+    "ag": null
   },
   {
     "s": "b",
@@ -25443,7 +27033,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Nicolaus Milch · mati: Margaretha Ludwig · botri: **Markus Pedirz**, Anna Ruban",
     "u": false,
     "tw": false,
-    "mo": 6
+    "mo": 6,
+    "ag": null
   },
   {
     "s": "b",
@@ -25459,7 +27050,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Anton Pštirč · mati: Maria Filak · botri: **Marcus Pedirz**, Maria Krischan",
     "u": false,
     "tw": false,
-    "mo": 1
+    "mo": 1,
+    "ag": null
   },
   {
     "s": "b",
@@ -25475,7 +27067,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Michael [~] · mati: Maria [~] · botri: Johann [~], Katharina [~]",
     "u": true,
     "tw": false,
-    "mo": 12
+    "mo": 12,
+    "ag": null
   },
   {
     "s": "b",
@@ -25491,7 +27084,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Mathias **Šimic** · mati: Katharina **Pedirz** · botri: Johann **Plat**, Aloysia [~]",
     "u": true,
     "tw": false,
-    "mo": 11
+    "mo": 11,
+    "ag": null
   },
   {
     "s": "b",
@@ -25507,7 +27101,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Markus Krischan · mati: Maria [~] · botri: Mathias Klobučar, Katharina Pošek",
     "u": true,
     "tw": false,
-    "mo": 8
+    "mo": 8,
+    "ag": null
   },
   {
     "s": "b",
@@ -25523,7 +27118,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Nicolaus [~] · mati: Maria [~] · botri: Mathias Novak, Maria [~]",
     "u": true,
     "tw": false,
-    "mo": 12
+    "mo": 12,
+    "ag": null
   },
   {
     "s": "b",
@@ -25539,7 +27135,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Johann Jakoščič · mati: Anna Dragoš · botri: Johann [~], Katharina [~]",
     "u": true,
     "tw": false,
-    "mo": 10
+    "mo": 10,
+    "ag": null
   },
   {
     "s": "b",
@@ -25555,7 +27152,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Markus [~] · mati: Anna [~] · botri: Anton [~], Maria [~]",
     "u": true,
     "tw": false,
-    "mo": 6
+    "mo": 6,
+    "ag": null
   },
   {
     "s": "b",
@@ -25571,7 +27169,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: **Marcus Pedirz** · mati: Katharina [~] · botri: Johann [~], Katharina [~]",
     "u": true,
     "tw": false,
-    "mo": 2
+    "mo": 2,
+    "ag": null
   },
   {
     "s": "b",
@@ -25587,7 +27186,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Mathias Ludwig · mati: Katharina Pošek · botri: Markus Jakoščič, Maria Stubler",
     "u": false,
     "tw": false,
-    "mo": 7
+    "mo": 7,
+    "ag": null
   },
   {
     "s": "b",
@@ -25603,7 +27203,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Markus Simonič · mati: Maria [~] · botri: Jakob [~], Maria [~]",
     "u": true,
     "tw": false,
-    "mo": 12
+    "mo": 12,
+    "ag": null
   },
   {
     "s": "d",
@@ -25619,7 +27220,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 8 let · Zehrfieber [~]",
     "u": true,
     "tw": false,
-    "mo": 1
+    "mo": 1,
+    "ag": "5-14"
   },
   {
     "s": "d",
@@ -25635,7 +27237,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 12 let · Zehrfieber [~]",
     "u": true,
     "tw": false,
-    "mo": 9
+    "mo": 9,
+    "ag": "5-14"
   },
   {
     "s": "d",
@@ -25651,7 +27254,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 62 let · [~]",
     "u": true,
     "tw": false,
-    "mo": 4
+    "mo": 4,
+    "ag": "50-69"
   },
   {
     "s": "d",
@@ -25667,7 +27271,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 52 let · Lungenentzündung [~]",
     "u": true,
     "tw": false,
-    "mo": 11
+    "mo": 11,
+    "ag": "50-69"
   },
   {
     "s": "d",
@@ -25683,7 +27288,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 6 let · [~]",
     "u": true,
     "tw": false,
-    "mo": 2
+    "mo": 2,
+    "ag": "5-14"
   },
   {
     "s": "d",
@@ -25699,7 +27305,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 24 ur let · Schwäche [~]",
     "u": true,
     "tw": false,
-    "mo": 3
+    "mo": 3,
+    "ag": "<1"
   },
   {
     "s": "d",
@@ -25715,7 +27322,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 43 let · Lungenentzündung [~]",
     "u": true,
     "tw": false,
-    "mo": 4
+    "mo": 4,
+    "ag": "30-49"
   },
   {
     "s": "d",
@@ -25731,7 +27339,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 37 let · Lungensucht [~]",
     "u": true,
     "tw": false,
-    "mo": 10
+    "mo": 10,
+    "ag": "30-49"
   },
   {
     "s": "d",
@@ -25747,7 +27356,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 42 let · Zehrfieber [~]",
     "u": true,
     "tw": false,
-    "mo": 11
+    "mo": 11,
+    "ag": "30-49"
   },
   {
     "s": "d",
@@ -25763,7 +27373,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 1 let · Nervenfieber [~]",
     "u": true,
     "tw": false,
-    "mo": 9
+    "mo": 9,
+    "ag": "1-4"
   },
   {
     "s": "d",
@@ -25779,7 +27390,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 2½ let · Zehrfieber [~]",
     "u": true,
     "tw": false,
-    "mo": null
+    "mo": null,
+    "ag": "1-4"
   },
   {
     "s": "d",
@@ -25795,7 +27407,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 4½ let · Fraisen [~]",
     "u": true,
     "tw": false,
-    "mo": null
+    "mo": null,
+    "ag": "1-4"
   },
   {
     "s": "d",
@@ -25811,7 +27424,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 70 let · Auszehrung [~]",
     "u": true,
     "tw": false,
-    "mo": null
+    "mo": null,
+    "ag": "70-89"
   },
   {
     "s": "d",
@@ -25827,7 +27441,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 4½ let · Entzündung [~]",
     "u": true,
     "tw": false,
-    "mo": 1
+    "mo": 1,
+    "ag": "1-4"
   },
   {
     "s": "d",
@@ -25843,7 +27458,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 49 let · Auszehrung [~]",
     "u": true,
     "tw": false,
-    "mo": 5
+    "mo": 5,
+    "ag": "30-49"
   },
   {
     "s": "d",
@@ -25859,7 +27475,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 1 let · Nervenfieber [~]",
     "u": true,
     "tw": false,
-    "mo": 6
+    "mo": 6,
+    "ag": "1-4"
   },
   {
     "s": "d",
@@ -25875,7 +27492,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · ¾ let · Fraisen [~]",
     "u": true,
     "tw": false,
-    "mo": 4
+    "mo": 4,
+    "ag": "<1"
   },
   {
     "s": "d",
@@ -25891,7 +27509,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 5 [~] let · Nervenfieber [~]",
     "u": true,
     "tw": false,
-    "mo": 12
+    "mo": 12,
+    "ag": "5-14"
   },
   {
     "s": "d",
@@ -25907,7 +27526,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 14 let · Nervenfieber [~]",
     "u": true,
     "tw": false,
-    "mo": 8
+    "mo": 8,
+    "ag": "5-14"
   },
   {
     "s": "d",
@@ -25923,7 +27543,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 1 let · Ruhr [~]",
     "u": true,
     "tw": false,
-    "mo": 7
+    "mo": 7,
+    "ag": "1-4"
   },
   {
     "s": "d",
@@ -25939,7 +27560,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 24 let · Kindbettfieber [~]",
     "u": true,
     "tw": false,
-    "mo": 2
+    "mo": 2,
+    "ag": "15-29"
   },
   {
     "s": "d",
@@ -25955,7 +27577,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 14 let · Zehrfieber [~]",
     "u": true,
     "tw": false,
-    "mo": 8
+    "mo": 8,
+    "ag": "5-14"
   },
   {
     "s": "d",
@@ -25971,7 +27594,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 39 let · Lungenentzündung [~]",
     "u": true,
     "tw": false,
-    "mo": 5
+    "mo": 5,
+    "ag": "30-49"
   },
   {
     "s": "d",
@@ -25987,7 +27611,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 78 let · Altersschwäche [~]",
     "u": true,
     "tw": false,
-    "mo": 5
+    "mo": 5,
+    "ag": "70-89"
   },
   {
     "s": "d",
@@ -26003,7 +27628,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 41 let · [~]",
     "u": true,
     "tw": false,
-    "mo": 9
+    "mo": 9,
+    "ag": "30-49"
   },
   {
     "s": "d",
@@ -26019,7 +27645,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 1 dan let · Schwäche [~]",
     "u": true,
     "tw": false,
-    "mo": 3
+    "mo": 3,
+    "ag": "<1"
   },
   {
     "s": "d",
@@ -26035,7 +27662,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 53 let · Auszehrung [~]",
     "u": true,
     "tw": false,
-    "mo": 1
+    "mo": 1,
+    "ag": "50-69"
   },
   {
     "s": "d",
@@ -26051,7 +27679,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 65 let · Auszehrung [~]",
     "u": true,
     "tw": false,
-    "mo": 4
+    "mo": 4,
+    "ag": "50-69"
   },
   {
     "s": "d",
@@ -26067,7 +27696,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 61 let · Auszehrung [~]",
     "u": true,
     "tw": false,
-    "mo": 3
+    "mo": 3,
+    "ag": "50-69"
   },
   {
     "s": "d",
@@ -26083,7 +27713,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 19 let · Kindbettfieber [~]",
     "u": true,
     "tw": false,
-    "mo": 9
+    "mo": 9,
+    "ag": "15-29"
   },
   {
     "s": "d",
@@ -26099,7 +27730,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "[~] · 58 let · Auszehrung [~]",
     "u": true,
     "tw": false,
-    "mo": 6
+    "mo": 6,
+    "ag": "50-69"
   },
   {
     "s": "m",
@@ -26115,7 +27747,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ženin h. 2",
     "u": true,
     "tw": false,
-    "mo": 2
+    "mo": 2,
+    "ag": null
   },
   {
     "s": "m",
@@ -26131,7 +27764,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ženin h. 6",
     "u": true,
     "tw": false,
-    "mo": 2
+    "mo": 2,
+    "ag": null
   },
   {
     "s": "m",
@@ -26147,7 +27781,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ženin h. 32",
     "u": true,
     "tw": false,
-    "mo": 2
+    "mo": 2,
+    "ag": null
   },
   {
     "s": "m",
@@ -26163,7 +27798,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ženin h. 4",
     "u": true,
     "tw": false,
-    "mo": 2
+    "mo": 2,
+    "ag": null
   },
   {
     "s": "m",
@@ -26180,7 +27816,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ženin h. 21 · nevesta h. 75",
     "u": true,
     "tw": false,
-    "mo": 5
+    "mo": 5,
+    "ag": null
   },
   {
     "s": "m",
@@ -26196,7 +27833,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ženin h. 28",
     "u": true,
     "tw": false,
-    "mo": 2
+    "mo": 2,
+    "ag": null
   },
   {
     "s": "m",
@@ -26212,7 +27850,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ženin h. 21",
     "u": true,
     "tw": false,
-    "mo": 2
+    "mo": 2,
+    "ag": null
   },
   {
     "s": "m",
@@ -26228,7 +27867,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ženin h. 35",
     "u": true,
     "tw": false,
-    "mo": 2
+    "mo": 2,
+    "ag": null
   },
   {
     "s": "m",
@@ -26244,7 +27884,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ženin h. 2",
     "u": true,
     "tw": false,
-    "mo": 2
+    "mo": 2,
+    "ag": null
   },
   {
     "s": "m",
@@ -26260,7 +27901,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ženin h. 16",
     "u": true,
     "tw": false,
-    "mo": 2
+    "mo": 2,
+    "ag": null
   },
   {
     "s": "m",
@@ -26277,7 +27919,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ženin h. 34 · nevesta h. 31",
     "u": true,
     "tw": false,
-    "mo": 10
+    "mo": 10,
+    "ag": null
   },
   {
     "s": "m",
@@ -26291,7 +27934,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "",
     "u": true,
     "tw": false,
-    "mo": 2
+    "mo": 2,
+    "ag": null
   },
   {
     "s": "b",
@@ -26307,7 +27951,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Jakob Klobučar · mati: [~] Kovač [~] · botri: Joseph Kovač, Regina [~]",
     "u": true,
     "tw": false,
-    "mo": 10
+    "mo": 10,
+    "ag": null
   },
   {
     "s": "b",
@@ -26323,7 +27968,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Anton Jakoščič · mati: Anna Štegina · botri: Georg Jakoščič, Anna Jakoščič",
     "u": false,
     "tw": false,
-    "mo": 11
+    "mo": 11,
+    "ag": null
   },
   {
     "s": "b",
@@ -26339,7 +27985,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Joseph Šimic · mati: Maria Jakoščič · botri: Johann Krischan, Maria [~]",
     "u": true,
     "tw": false,
-    "mo": 1
+    "mo": 1,
+    "ag": null
   },
   {
     "s": "b",
@@ -26355,7 +28002,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Jakob Ruban · mati: Maria Leljak · botri: Jakob Klobučar, Anna [~]",
     "u": true,
     "tw": false,
-    "mo": 1
+    "mo": 1,
+    "ag": null
   },
   {
     "s": "b",
@@ -26371,7 +28019,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Anton Jakoščič · mati: Maria Krischan · botri: Georg Švenig, Katharina Dragoš",
     "u": false,
     "tw": false,
-    "mo": 9
+    "mo": 9,
+    "ag": null
   },
   {
     "s": "b",
@@ -26387,7 +28036,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Markus Jakoščič · mati: Katharina Pošek · botri: Johann [~], Katharina [~]",
     "u": true,
     "tw": false,
-    "mo": 11
+    "mo": 11,
+    "ag": null
   },
   {
     "s": "b",
@@ -26403,7 +28053,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: **Mathias Pedirz** · mati: Maria Husič · botri: Mathias [~], Barbara Jakoščič",
     "u": true,
     "tw": false,
-    "mo": 2
+    "mo": 2,
+    "ag": null
   },
   {
     "s": "b",
@@ -26419,7 +28070,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Markus [~] · mati: Katharina [~] · botri: Mathias Milch, Dorothea Klobučar",
     "u": true,
     "tw": false,
-    "mo": 10
+    "mo": 10,
+    "ag": null
   },
   {
     "s": "b",
@@ -26435,7 +28087,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Markus Mihelič · mati: Katharina Mihelič · botri: Georg [~], Maria [~]",
     "u": true,
     "tw": false,
-    "mo": 2
+    "mo": 2,
+    "ag": null
   },
   {
     "s": "b",
@@ -26451,7 +28104,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: **Markus Pedirz** · mati: Anna Jakoščič · botri: Nikolaus Milch, Katharina Klobučar",
     "u": false,
     "tw": false,
-    "mo": 11
+    "mo": 11,
+    "ag": null
   },
   {
     "s": "b",
@@ -26467,7 +28121,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: **Johann Pedirz** · mati: Maria Lerinc · botri: **Georg Pedirz**, Dorothea Klobučar",
     "u": false,
     "tw": false,
-    "mo": 5
+    "mo": 5,
+    "ag": null
   },
   {
     "s": "b",
@@ -26483,7 +28138,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Mathias Klobučar · mati: Maria Šulbe · botri: Georg [~], Katharina [~]",
     "u": true,
     "tw": false,
-    "mo": 1
+    "mo": 1,
+    "ag": null
   },
   {
     "s": "b",
@@ -26499,7 +28155,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Hieronymus von Thianich · mati: Anna Strauss · botri: Joseph [~], Maria [~]",
     "u": true,
     "tw": false,
-    "mo": 11
+    "mo": 11,
+    "ag": null
   },
   {
     "s": "b",
@@ -26515,7 +28172,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Johann Lirič · mati: Maria Klobučar · botri: Mathias Krischan, Maria Pedirz",
     "u": false,
     "tw": false,
-    "mo": 6
+    "mo": 6,
+    "ag": null
   },
   {
     "s": "b",
@@ -26531,7 +28189,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Georg Jakoščič · mati: Anna Husič · botri: Anton Jakoščič, Anna [~]",
     "u": true,
     "tw": false,
-    "mo": 11
+    "mo": 11,
+    "ag": null
   },
   {
     "s": "b",
@@ -26547,7 +28206,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Jakob Anders · mati: Anna [~] · botri: Johann Krischan, Margaretha Milch",
     "u": true,
     "tw": false,
-    "mo": 1
+    "mo": 1,
+    "ag": null
   },
   {
     "s": "b",
@@ -26563,7 +28223,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Johann Pošek · mati: Barbara Dragoš · botri: Mathias Milch, Eva [~]",
     "u": true,
     "tw": false,
-    "mo": 5
+    "mo": 5,
+    "ag": null
   },
   {
     "s": "b",
@@ -26579,7 +28240,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Georg Šulbe · mati: Maria Švenig · botri: Markus Jakoščič, Maria [~]",
     "u": true,
     "tw": false,
-    "mo": 1
+    "mo": 1,
+    "ag": null
   },
   {
     "s": "b",
@@ -26595,7 +28257,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Peter Klobučar · mati: Dorothea Dragoš · botri: Joseph [~], Katharina Pošek",
     "u": true,
     "tw": false,
-    "mo": 1
+    "mo": 1,
+    "ag": null
   },
   {
     "s": "b",
@@ -26611,7 +28274,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Anton Šimic · mati: Anna Milch · botri: Mathias Klobučar, Maria Strauß",
     "u": false,
     "tw": false,
-    "mo": 4
+    "mo": 4,
+    "ag": null
   },
   {
     "s": "b",
@@ -26627,7 +28291,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Nikolaus Krischan · mati: Katharina Filak · botri: Mathias [~], Maria Milch",
     "u": true,
     "tw": false,
-    "mo": 5
+    "mo": 5,
+    "ag": null
   },
   {
     "s": "b",
@@ -26643,7 +28308,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Georg [~] · mati: Helena [~] · botri: Anton [~], Anna [~]",
     "u": true,
     "tw": false,
-    "mo": 9
+    "mo": 9,
+    "ag": null
   },
   {
     "s": "b",
@@ -26659,7 +28325,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Mathias Klobučar · mati: Katharina Jakoščič · botri: Mathias Pošek, **Anna Pedirz**",
     "u": false,
     "tw": false,
-    "mo": 6
+    "mo": 6,
+    "ag": null
   },
   {
     "s": "b",
@@ -26675,7 +28342,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Peter Novak · mati: Anna [~] · botri: Mathias Mamutič, Maria [~]",
     "u": true,
     "tw": false,
-    "mo": 2
+    "mo": 2,
+    "ag": null
   },
   {
     "s": "b",
@@ -26691,7 +28359,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Mathias Novak · mati: Katharina [~] · botri: Mathias Mamutič, Maria Gregorič",
     "u": true,
     "tw": false,
-    "mo": 3
+    "mo": 3,
+    "ag": null
   },
   {
     "s": "b",
@@ -26707,7 +28376,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: **Johann Pedirz** · mati: Maria Jakoščič · botri: Johann Klobučar, Maria Šulbe",
     "u": false,
     "tw": false,
-    "mo": 4
+    "mo": 4,
+    "ag": null
   },
   {
     "s": "b",
@@ -26723,7 +28393,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Georg [~] · mati: Anna Tonc · botri: Michael Pedirz, Eva Milch",
     "u": true,
     "tw": false,
-    "mo": 4
+    "mo": 4,
+    "ag": null
   },
   {
     "s": "b",
@@ -26739,7 +28410,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Mathias [~] · mati: Maria Jakoščič · botri: Nikolaus Gregorič, Katharina Mihalič",
     "u": true,
     "tw": false,
-    "mo": 5
+    "mo": 5,
+    "ag": null
   },
   {
     "s": "b",
@@ -26755,7 +28427,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: **Johann Pedirz** · mati: Anna Pošek · botri: Mathias Schwab, Maria Šimic",
     "u": false,
     "tw": false,
-    "mo": 6
+    "mo": 6,
+    "ag": null
   },
   {
     "s": "b",
@@ -26771,7 +28444,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Georg Jakoščič · mati: Barbara Jakoščič · botri: Markus Jakoščič, Anna Mihalič",
     "u": false,
     "tw": false,
-    "mo": 9
+    "mo": 9,
+    "ag": null
   },
   {
     "s": "d",
@@ -26787,7 +28461,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 7 let · Zehrfieber [~]",
     "u": true,
     "tw": false,
-    "mo": 12
+    "mo": 12,
+    "ag": "5-14"
   },
   {
     "s": "d",
@@ -26803,7 +28478,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 34 let · [~]",
     "u": true,
     "tw": false,
-    "mo": 5
+    "mo": 5,
+    "ag": "30-49"
   },
   {
     "s": "d",
@@ -26819,7 +28495,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 2 ted. let · Schwäche [~]; v viru »Markus Pedvirz« [~]",
     "u": true,
     "tw": false,
-    "mo": 5
+    "mo": 5,
+    "ag": "neznano"
   },
   {
     "s": "d",
@@ -26835,7 +28512,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · ½ [~] let · Schwäche [~]; v viru »Georg Pedvirz« [~]",
     "u": true,
     "tw": false,
-    "mo": 5
+    "mo": 5,
+    "ag": "<1"
   },
   {
     "s": "d",
@@ -26851,7 +28529,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · ¼ let · [~]",
     "u": true,
     "tw": false,
-    "mo": 6
+    "mo": 6,
+    "ag": "<1"
   },
   {
     "s": "d",
@@ -26867,7 +28546,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 44 let · Auszehrung [~]",
     "u": true,
     "tw": false,
-    "mo": 2
+    "mo": 2,
+    "ag": "30-49"
   },
   {
     "s": "d",
@@ -26883,7 +28563,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 6 let · Zehrfieber [~]",
     "u": true,
     "tw": false,
-    "mo": 9
+    "mo": 9,
+    "ag": "5-14"
   },
   {
     "s": "d",
@@ -26899,7 +28580,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 67 let · Zehrfieber [~]",
     "u": true,
     "tw": false,
-    "mo": 5
+    "mo": 5,
+    "ag": "50-69"
   },
   {
     "s": "d",
@@ -26915,7 +28597,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 54 let · [~]",
     "u": true,
     "tw": false,
-    "mo": 2
+    "mo": 2,
+    "ag": "50-69"
   },
   {
     "s": "d",
@@ -26931,7 +28614,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · — let · todtgeboren",
     "u": true,
     "tw": false,
-    "mo": 2
+    "mo": 2,
+    "ag": "neznano"
   },
   {
     "s": "d",
@@ -26947,7 +28631,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "[~] · 2 mes. let · Fraisen [~]",
     "u": true,
     "tw": false,
-    "mo": 1
+    "mo": 1,
+    "ag": "<1"
   },
   {
     "s": "d",
@@ -26963,7 +28648,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 1 [~] let · Scharlach [~]",
     "u": true,
     "tw": false,
-    "mo": 5
+    "mo": 5,
+    "ag": "1-4"
   },
   {
     "s": "d",
@@ -26979,7 +28665,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 22 let · Zehrfieber [~]",
     "u": true,
     "tw": false,
-    "mo": 8
+    "mo": 8,
+    "ag": "15-29"
   },
   {
     "s": "d",
@@ -26995,7 +28682,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 67 let · Altersschwäche [~]",
     "u": true,
     "tw": false,
-    "mo": 1
+    "mo": 1,
+    "ag": "50-69"
   },
   {
     "s": "d",
@@ -27011,7 +28699,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 65 let · [~]",
     "u": true,
     "tw": false,
-    "mo": 11
+    "mo": 11,
+    "ag": "50-69"
   },
   {
     "s": "d",
@@ -27027,7 +28716,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 2½ let · [~]",
     "u": true,
     "tw": false,
-    "mo": 8
+    "mo": 8,
+    "ag": "1-4"
   },
   {
     "s": "d",
@@ -27043,7 +28733,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 34 let · [~]",
     "u": true,
     "tw": false,
-    "mo": 1
+    "mo": 1,
+    "ag": "30-49"
   },
   {
     "s": "d",
@@ -27059,7 +28750,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 3 let · Zehrfieber [~]",
     "u": true,
     "tw": false,
-    "mo": 5
+    "mo": 5,
+    "ag": "1-4"
   },
   {
     "s": "d",
@@ -27075,7 +28767,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 46 let · Apoplexie [~]",
     "u": true,
     "tw": false,
-    "mo": 6
+    "mo": 6,
+    "ag": "30-49"
   },
   {
     "s": "d",
@@ -27091,7 +28784,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 1 let · [~]",
     "u": true,
     "tw": false,
-    "mo": 8
+    "mo": 8,
+    "ag": "1-4"
   },
   {
     "s": "d",
@@ -27107,7 +28801,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 48 let · Lungensucht [~]",
     "u": true,
     "tw": false,
-    "mo": 9
+    "mo": 9,
+    "ag": "30-49"
   },
   {
     "s": "d",
@@ -27123,7 +28818,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 31 let · Lungensucht [~]",
     "u": true,
     "tw": false,
-    "mo": 12
+    "mo": 12,
+    "ag": "30-49"
   },
   {
     "s": "d",
@@ -27139,7 +28835,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 2 let · [~]",
     "u": true,
     "tw": false,
-    "mo": 5
+    "mo": 5,
+    "ag": "1-4"
   },
   {
     "s": "d",
@@ -27155,7 +28852,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · ½ let · Fraisen [~]",
     "u": true,
     "tw": false,
-    "mo": 9
+    "mo": 9,
+    "ag": "<1"
   },
   {
     "s": "d",
@@ -27171,7 +28869,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · ½ let · Fraisen [~]",
     "u": true,
     "tw": false,
-    "mo": 6
+    "mo": 6,
+    "ag": "<1"
   },
   {
     "s": "d",
@@ -27187,7 +28886,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · ½ let · [~]",
     "u": true,
     "tw": false,
-    "mo": 9
+    "mo": 9,
+    "ag": "<1"
   },
   {
     "s": "d",
@@ -27203,7 +28903,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 2 mes. let · Schwäche [~]",
     "u": true,
     "tw": false,
-    "mo": 10
+    "mo": 10,
+    "ag": "<1"
   },
   {
     "s": "d",
@@ -27219,7 +28920,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 43 let · Delirium tremens [~]",
     "u": true,
     "tw": false,
-    "mo": 10
+    "mo": 10,
+    "ag": "30-49"
   },
   {
     "s": "m",
@@ -27236,7 +28938,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ženin h. 29 · nevesta h. 20",
     "u": true,
     "tw": false,
-    "mo": 11
+    "mo": 11,
+    "ag": null
   },
   {
     "s": "m",
@@ -27252,7 +28955,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ženin h. 10",
     "u": true,
     "tw": false,
-    "mo": 11
+    "mo": 11,
+    "ag": null
   },
   {
     "s": "m",
@@ -27269,7 +28973,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ženin h. 12 · nevesta h. 23",
     "u": true,
     "tw": false,
-    "mo": 3
+    "mo": 3,
+    "ag": null
   },
   {
     "s": "m",
@@ -27285,7 +28990,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ženin h. 3",
     "u": true,
     "tw": false,
-    "mo": 2
+    "mo": 2,
+    "ag": null
   },
   {
     "s": "m",
@@ -27301,7 +29007,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ženin h. 36",
     "u": true,
     "tw": false,
-    "mo": 2
+    "mo": 2,
+    "ag": null
   },
   {
     "s": "m",
@@ -27317,7 +29024,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ženin h. 43",
     "u": true,
     "tw": false,
-    "mo": 2
+    "mo": 2,
+    "ag": null
   },
   {
     "s": "b",
@@ -27333,7 +29041,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: — (nezakonski) · mati: Katharina Libong · botri: Georg Husič, Anna Stubler",
     "u": false,
     "tw": false,
-    "mo": 9
+    "mo": 9,
+    "ag": null
   },
   {
     "s": "b",
@@ -27349,7 +29058,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Markus Urik · mati: Maria Tomašič · botri: **Markus Pedirz**, Barbara Pošek",
     "u": false,
     "tw": false,
-    "mo": 7
+    "mo": 7,
+    "ag": null
   },
   {
     "s": "b",
@@ -27365,7 +29075,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: — (nezakonski) · mati: Anna Leljak · botri: Mathias Švenig, Maria Mihalič",
     "u": false,
     "tw": false,
-    "mo": 9
+    "mo": 9,
+    "ag": null
   },
   {
     "s": "b",
@@ -27381,7 +29092,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Nikolaus [~] · mati: Katharina Milch · botri: Peter Šimic, Katharina Filak",
     "u": true,
     "tw": false,
-    "mo": 3
+    "mo": 3,
+    "ag": null
   },
   {
     "s": "b",
@@ -27397,7 +29109,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: **Johann Pedirz** · mati: Maria Jakoščič · botri: Johann Klobučar, Maria Šulbe",
     "u": false,
     "tw": false,
-    "mo": 7
+    "mo": 7,
+    "ag": null
   },
   {
     "s": "b",
@@ -27413,7 +29126,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Anton Jakoščič · mati: Katharina Jakoščič · botri: Anton [~], Margaretha Starašinič",
     "u": true,
     "tw": false,
-    "mo": 4
+    "mo": 4,
+    "ag": null
   },
   {
     "s": "b",
@@ -27429,7 +29143,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Markus Lirič · mati: Dorothea Ludwig · botri: Georg [~], Eva Pošek",
     "u": true,
     "tw": false,
-    "mo": 4
+    "mo": 4,
+    "ag": null
   },
   {
     "s": "b",
@@ -27445,7 +29160,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Mathias Šimic · mati: **Katharina Pedirz** · botri: **Johann Pedirz**, Katharina Dragoš",
     "u": false,
     "tw": false,
-    "mo": 12
+    "mo": 12,
+    "ag": null
   },
   {
     "s": "b",
@@ -27461,7 +29177,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Mathias Ludwig · mati: Katharina Pošek · botri: Markus Jakoščič, Maria Jakoščič",
     "u": false,
     "tw": false,
-    "mo": 5
+    "mo": 5,
+    "ag": null
   },
   {
     "s": "b",
@@ -27477,7 +29194,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: [~] Klobučar · mati: [~] · botri: — (mrtvorojen)",
     "u": true,
     "tw": false,
-    "mo": 10
+    "mo": 10,
+    "ag": null
   },
   {
     "s": "b",
@@ -27493,7 +29211,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Michael Jurajščič · mati: Maria [~] · botri: Mathias Milch, **Anna Pedirz**",
     "u": true,
     "tw": false,
-    "mo": 11
+    "mo": 11,
+    "ag": null
   },
   {
     "s": "b",
@@ -27509,7 +29228,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Markus Strauß · mati: Barbara [~] · botri: Mathias [~], Katharina **Padirz**",
     "u": true,
     "tw": false,
-    "mo": 4
+    "mo": 4,
+    "ag": null
   },
   {
     "s": "b",
@@ -27525,7 +29245,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Johann Krischan · mati: Anna Paul · botri: Georg Jakoščič, Maria Klobučar",
     "u": false,
     "tw": false,
-    "mo": 6
+    "mo": 6,
+    "ag": null
   },
   {
     "s": "b",
@@ -27541,7 +29262,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: — (nezakonski) · mati: Barbara Lerinc · botri: Georg Šimic, Barbara [~]",
     "u": true,
     "tw": false,
-    "mo": 4
+    "mo": 4,
+    "ag": null
   },
   {
     "s": "b",
@@ -27557,7 +29279,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Anton Šimic · mati: Anna Milch · botri: Anton Klobučar, Maria Strauß",
     "u": false,
     "tw": false,
-    "mo": 11
+    "mo": 11,
+    "ag": null
   },
   {
     "s": "b",
@@ -27573,7 +29296,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Mathias [~] · mati: Maria [~] · botri: Mathias [~], Eva [~]",
     "u": true,
     "tw": false,
-    "mo": 12
+    "mo": 12,
+    "ag": null
   },
   {
     "s": "b",
@@ -27589,7 +29313,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Johann Krischan · mati: Anna Filak · botri: **Markus Padirz**, Eva Milch",
     "u": false,
     "tw": false,
-    "mo": 4
+    "mo": 4,
+    "ag": null
   },
   {
     "s": "b",
@@ -27605,7 +29330,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Markus Mihalič · mati: Anna [~] · botri: Mathias Novak, Eva [~]",
     "u": true,
     "tw": false,
-    "mo": 5
+    "mo": 5,
+    "ag": null
   },
   {
     "s": "b",
@@ -27621,7 +29347,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Mathias Tonc · mati: Margaretha [~] · botri: Johann Tomašič, Eva Milch",
     "u": true,
     "tw": false,
-    "mo": 5
+    "mo": 5,
+    "ag": null
   },
   {
     "s": "b",
@@ -27637,7 +29364,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Anton Tonc · mati: Maria Filak · botri: **Markus Pedirz**, Maria Krischan",
     "u": false,
     "tw": false,
-    "mo": 1
+    "mo": 1,
+    "ag": null
   },
   {
     "s": "b",
@@ -27653,7 +29381,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Markus Krischan · mati: Anna [~] · botri: Mathias Klobučar, **Maria Pedirz**",
     "u": true,
     "tw": false,
-    "mo": 10
+    "mo": 10,
+    "ag": null
   },
   {
     "s": "b",
@@ -27669,7 +29398,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Martin Rogančič · mati: Katharina Leisig · botri: Jakob Klobučar, Eva [~]",
     "u": true,
     "tw": false,
-    "mo": 9
+    "mo": 9,
+    "ag": null
   },
   {
     "s": "b",
@@ -27685,7 +29415,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Michael Husič · mati: Katharina Krischan · botri: **Markus Pedirz**, Eva Milch",
     "u": false,
     "tw": false,
-    "mo": 1
+    "mo": 1,
+    "ag": null
   },
   {
     "s": "b",
@@ -27701,7 +29432,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Mathias Lustik · mati: Maria Gregorič · botri: Jakob Klobučar, Anna [~]",
     "u": true,
     "tw": false,
-    "mo": 1
+    "mo": 1,
+    "ag": null
   },
   {
     "s": "b",
@@ -27717,7 +29449,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Johann Paul · mati: Margaretha Jakoščič · botri: Mathias Pošek, Eva Milch",
     "u": false,
     "tw": false,
-    "mo": 3
+    "mo": 3,
+    "ag": null
   },
   {
     "s": "b",
@@ -27733,7 +29466,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Martin Plažič · mati: Katharina Šugelj · botri: Markus [~], Katharina [~]",
     "u": true,
     "tw": false,
-    "mo": 9
+    "mo": 9,
+    "ag": null
   },
   {
     "s": "b",
@@ -27749,7 +29483,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: — (nezakonski) · mati: Maria Šulbe · botri: Joseph **Pedirz**, Eva Jakoščič",
     "u": false,
     "tw": false,
-    "mo": 7
+    "mo": 7,
+    "ag": null
   },
   {
     "s": "b",
@@ -27765,7 +29500,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Nikolaus Milch · mati: Margaretha Prodarič · botri: Jakob Ruban, Eva **Pedirz**",
     "u": false,
     "tw": false,
-    "mo": 8
+    "mo": 8,
+    "ag": null
   },
   {
     "s": "b",
@@ -27781,7 +29517,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Johann Klobučar · mati: **Maria Pedirz** · botri: Mathias [~], Maria Pedirz",
     "u": true,
     "tw": false,
-    "mo": 9
+    "mo": 9,
+    "ag": null
   },
   {
     "s": "b",
@@ -27797,7 +29534,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Georg Pošek · mati: Maria Šunič · botri: Mathias Klobučar, Maria Milch",
     "u": false,
     "tw": false,
-    "mo": 5
+    "mo": 5,
+    "ag": null
   },
   {
     "s": "b",
@@ -27813,7 +29551,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Georg Šunič · mati: Katharina Pošek · botri: Anton Jakoščič, Katharina Jakoščič",
     "u": false,
     "tw": false,
-    "mo": 1
+    "mo": 1,
+    "ag": null
   },
   {
     "s": "b",
@@ -27829,7 +29568,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Georg [~] · mati: Anna Milch · botri: Joseph [~], Katharina Jakoščič",
     "u": true,
     "tw": false,
-    "mo": 9
+    "mo": 9,
+    "ag": null
   },
   {
     "s": "b",
@@ -27845,7 +29585,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Mathias Filak · mati: Anna Strauß · botri: Michael [~], Barbara [~]",
     "u": true,
     "tw": false,
-    "mo": 1
+    "mo": 1,
+    "ag": null
   },
   {
     "s": "b",
@@ -27861,7 +29602,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: — (nezakonski) · mati: Maria [~] · botri: Martin Simonič, Anna Novak",
     "u": true,
     "tw": false,
-    "mo": 2
+    "mo": 2,
+    "ag": null
   },
   {
     "s": "b",
@@ -27877,7 +29619,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Johann Jakoščič · mati: Anna Dragoš · botri: Michael Jakoščič, Anna Dragoš",
     "u": false,
     "tw": false,
-    "mo": 5
+    "mo": 5,
+    "ag": null
   },
   {
     "s": "b",
@@ -27893,7 +29636,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: [~] · mati: Maria [~] · botri: Georg [~], Gertrud [~]",
     "u": true,
     "tw": false,
-    "mo": 11
+    "mo": 11,
+    "ag": null
   },
   {
     "s": "b",
@@ -27909,7 +29653,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Johann Krischan · mati: Anna Krischan · botri: **Johann Pedirz**, Katharina Klobučar",
     "u": false,
     "tw": false,
-    "mo": 6
+    "mo": 6,
+    "ag": null
   },
   {
     "s": "d",
@@ -27925,7 +29670,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 74 let · Apoplexie [~]",
     "u": true,
     "tw": false,
-    "mo": 3
+    "mo": 3,
+    "ag": "70-89"
   },
   {
     "s": "d",
@@ -27941,7 +29687,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · ⅓ let · [~]",
     "u": true,
     "tw": false,
-    "mo": 7
+    "mo": 7,
+    "ag": "<1"
   },
   {
     "s": "d",
@@ -27955,7 +29702,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 18 let · Lungenentzündung [~]",
     "u": true,
     "tw": false,
-    "mo": 11
+    "mo": 11,
+    "ag": "15-29"
   },
   {
     "s": "d",
@@ -27969,7 +29717,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 3 let · Masern [~]",
     "u": true,
     "tw": false,
-    "mo": 6
+    "mo": 6,
+    "ag": "1-4"
   },
   {
     "s": "d",
@@ -27985,7 +29734,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 24 let · Fraisen [~]",
     "u": true,
     "tw": false,
-    "mo": 9
+    "mo": 9,
+    "ag": "15-29"
   },
   {
     "s": "d",
@@ -28001,7 +29751,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 4 let · Masern [~]",
     "u": true,
     "tw": false,
-    "mo": 5
+    "mo": 5,
+    "ag": "1-4"
   },
   {
     "s": "d",
@@ -28017,7 +29768,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 1 let · Fraisen [~]; v viru »Eva Pedvirz« [~]",
     "u": true,
     "tw": false,
-    "mo": 8
+    "mo": 8,
+    "ag": "1-4"
   },
   {
     "s": "d",
@@ -28033,7 +29785,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 2 dni let · [~]",
     "u": true,
     "tw": false,
-    "mo": 6
+    "mo": 6,
+    "ag": "<1"
   },
   {
     "s": "d",
@@ -28047,7 +29800,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 6 let · [~]",
     "u": true,
     "tw": false,
-    "mo": 6
+    "mo": 6,
+    "ag": "5-14"
   },
   {
     "s": "d",
@@ -28063,7 +29817,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 3 dni let · Schwäche [~]",
     "u": true,
     "tw": false,
-    "mo": 4
+    "mo": 4,
+    "ag": "<1"
   },
   {
     "s": "d",
@@ -28079,7 +29834,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 1½ let · [~]",
     "u": true,
     "tw": false,
-    "mo": 5
+    "mo": 5,
+    "ag": "1-4"
   },
   {
     "s": "d",
@@ -28095,7 +29851,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 1¼ let · [~]",
     "u": true,
     "tw": false,
-    "mo": 5
+    "mo": 5,
+    "ag": "1-4"
   },
   {
     "s": "d",
@@ -28111,7 +29868,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 3 dni let · [~]",
     "u": true,
     "tw": false,
-    "mo": 6
+    "mo": 6,
+    "ag": "<1"
   },
   {
     "s": "d",
@@ -28127,7 +29885,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 6 let · Zehrfieber [~]",
     "u": true,
     "tw": false,
-    "mo": 9
+    "mo": 9,
+    "ag": "5-14"
   },
   {
     "s": "d",
@@ -28143,7 +29902,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · ¾ let · Fraisen [~]",
     "u": true,
     "tw": false,
-    "mo": 3
+    "mo": 3,
+    "ag": "<1"
   },
   {
     "s": "d",
@@ -28159,7 +29919,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 2 let · Zehrfieber [~]",
     "u": true,
     "tw": false,
-    "mo": 5
+    "mo": 5,
+    "ag": "1-4"
   },
   {
     "s": "d",
@@ -28175,7 +29936,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 45 let · Auszehrung [~]",
     "u": true,
     "tw": false,
-    "mo": 8
+    "mo": 8,
+    "ag": "30-49"
   },
   {
     "s": "d",
@@ -28191,7 +29953,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "[~] · — let · todtgeboren",
     "u": true,
     "tw": false,
-    "mo": 10
+    "mo": 10,
+    "ag": "neznano"
   },
   {
     "s": "d",
@@ -28207,7 +29970,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 29 let · Kindbettfieber [~]",
     "u": true,
     "tw": false,
-    "mo": 10
+    "mo": 10,
+    "ag": "15-29"
   },
   {
     "s": "d",
@@ -28223,7 +29987,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 2 let · [~]",
     "u": true,
     "tw": false,
-    "mo": 5
+    "mo": 5,
+    "ag": "1-4"
   },
   {
     "s": "d",
@@ -28239,7 +30004,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 2 let · [~]",
     "u": true,
     "tw": false,
-    "mo": 6
+    "mo": 6,
+    "ag": "1-4"
   },
   {
     "s": "d",
@@ -28255,7 +30021,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 2 let · Auszehrung [~]",
     "u": true,
     "tw": false,
-    "mo": 7
+    "mo": 7,
+    "ag": "1-4"
   },
   {
     "s": "d",
@@ -28271,7 +30038,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 12 let · [~]",
     "u": true,
     "tw": false,
-    "mo": 7
+    "mo": 7,
+    "ag": "5-14"
   },
   {
     "s": "d",
@@ -28287,7 +30055,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 1 let · Nervenfieber [~]; v viru »Georg Pedvirz« [~]",
     "u": true,
     "tw": false,
-    "mo": 9
+    "mo": 9,
+    "ag": "1-4"
   },
   {
     "s": "d",
@@ -28303,7 +30072,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 4 let · Schwäche [~]",
     "u": true,
     "tw": false,
-    "mo": 8
+    "mo": 8,
+    "ag": "1-4"
   },
   {
     "s": "d",
@@ -28319,7 +30089,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 75 let · Altersschwäche [~]; v viru »Maria Pedvirz« [~]",
     "u": true,
     "tw": false,
-    "mo": 10
+    "mo": 10,
+    "ag": "70-89"
   },
   {
     "s": "d",
@@ -28335,7 +30106,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 9 let · Fraisen [~]",
     "u": true,
     "tw": false,
-    "mo": 9
+    "mo": 9,
+    "ag": "5-14"
   },
   {
     "s": "d",
@@ -28351,7 +30123,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · nekaj dni let · Schwäche [~]",
     "u": true,
     "tw": false,
-    "mo": 4
+    "mo": 4,
+    "ag": "<1"
   },
   {
     "s": "d",
@@ -28367,7 +30140,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · nekaj ur let · Schwäche [~]",
     "u": true,
     "tw": false,
-    "mo": 5
+    "mo": 5,
+    "ag": "<1"
   },
   {
     "s": "d",
@@ -28383,7 +30157,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 1½ let · Nervenfieber [~]",
     "u": true,
     "tw": false,
-    "mo": 9
+    "mo": 9,
+    "ag": "1-4"
   },
   {
     "s": "d",
@@ -28399,7 +30174,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "[~] · 52 let · Masern [~]",
     "u": true,
     "tw": false,
-    "mo": 5
+    "mo": 5,
+    "ag": "50-69"
   },
   {
     "s": "d",
@@ -28415,7 +30191,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · ⅔ let · [~]",
     "u": true,
     "tw": false,
-    "mo": 6
+    "mo": 6,
+    "ag": "<1"
   },
   {
     "s": "d",
@@ -28431,7 +30208,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 3 let · [~]; v viru »Georg Pedvirz« [~]",
     "u": true,
     "tw": false,
-    "mo": 7
+    "mo": 7,
+    "ag": "1-4"
   },
   {
     "s": "d",
@@ -28447,7 +30225,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 67 let · Apoplexie [~]",
     "u": true,
     "tw": false,
-    "mo": 12
+    "mo": 12,
+    "ag": "50-69"
   },
   {
     "s": "d",
@@ -28463,7 +30242,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 7 let · [~]",
     "u": true,
     "tw": false,
-    "mo": 5
+    "mo": 5,
+    "ag": "5-14"
   },
   {
     "s": "d",
@@ -28479,7 +30259,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 1 let · Nervenfieber [~]",
     "u": true,
     "tw": false,
-    "mo": 7
+    "mo": 7,
+    "ag": "1-4"
   },
   {
     "s": "d",
@@ -28495,7 +30276,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 3 dni let · Schwäche [~]",
     "u": true,
     "tw": false,
-    "mo": 1
+    "mo": 1,
+    "ag": "<1"
   },
   {
     "s": "d",
@@ -28511,7 +30293,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 46¾ let · Lungensucht [~]",
     "u": true,
     "tw": false,
-    "mo": 11
+    "mo": 11,
+    "ag": "30-49"
   },
   {
     "s": "d",
@@ -28527,7 +30310,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 1 dan let · Schwäche [~]",
     "u": true,
     "tw": false,
-    "mo": 12
+    "mo": 12,
+    "ag": "<1"
   },
   {
     "s": "d",
@@ -28543,7 +30327,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 1 let · [~]",
     "u": true,
     "tw": false,
-    "mo": 5
+    "mo": 5,
+    "ag": "1-4"
   },
   {
     "s": "d",
@@ -28559,7 +30344,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 1 let · Fraisen [~]",
     "u": true,
     "tw": false,
-    "mo": 9
+    "mo": 9,
+    "ag": "1-4"
   },
   {
     "s": "d",
@@ -28575,7 +30361,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 1½ let · [~]",
     "u": true,
     "tw": false,
-    "mo": 8
+    "mo": 8,
+    "ag": "1-4"
   },
   {
     "s": "d",
@@ -28591,7 +30378,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 40 let · Altersschwäche [~]",
     "u": true,
     "tw": false,
-    "mo": 10
+    "mo": 10,
+    "ag": "30-49"
   },
   {
     "s": "d",
@@ -28607,7 +30395,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 3 let · Fraisen [~]",
     "u": true,
     "tw": false,
-    "mo": 3
+    "mo": 3,
+    "ag": "1-4"
   },
   {
     "s": "d",
@@ -28623,7 +30412,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 2 let · Masern [~]; v viru »Mathias Pedvirz« [~]",
     "u": true,
     "tw": false,
-    "mo": 9
+    "mo": 9,
+    "ag": "1-4"
   },
   {
     "s": "d",
@@ -28639,7 +30429,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 8 let · Fraisen [~]",
     "u": true,
     "tw": false,
-    "mo": 9
+    "mo": 9,
+    "ag": "5-14"
   },
   {
     "s": "d",
@@ -28655,7 +30446,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 44 let · Lungenentzündung [~]",
     "u": true,
     "tw": false,
-    "mo": 1
+    "mo": 1,
+    "ag": "30-49"
   },
   {
     "s": "d",
@@ -28671,7 +30463,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · ½ let · Nervenfieber [~]",
     "u": true,
     "tw": false,
-    "mo": 7
+    "mo": 7,
+    "ag": "<1"
   },
   {
     "s": "d",
@@ -28687,7 +30480,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 31 let · Kindbettfieber [~]",
     "u": true,
     "tw": false,
-    "mo": 5
+    "mo": 5,
+    "ag": "30-49"
   },
   {
     "s": "d",
@@ -28703,7 +30497,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 65 let · [~]",
     "u": true,
     "tw": false,
-    "mo": 6
+    "mo": 6,
+    "ag": "50-69"
   },
   {
     "s": "d",
@@ -28719,7 +30514,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 30½ let · [~]",
     "u": true,
     "tw": false,
-    "mo": 10
+    "mo": 10,
+    "ag": "30-49"
   },
   {
     "s": "d",
@@ -28735,7 +30531,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 64 let · [~]",
     "u": true,
     "tw": false,
-    "mo": 4
+    "mo": 4,
+    "ag": "50-69"
   },
   {
     "s": "d",
@@ -28751,7 +30548,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 41 let · Altersschwäche [~]",
     "u": true,
     "tw": false,
-    "mo": 9
+    "mo": 9,
+    "ag": "30-49"
   },
   {
     "s": "m",
@@ -28768,7 +30566,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ženin h. 13 · nevesta h. 7",
     "u": true,
     "tw": false,
-    "mo": 2
+    "mo": 2,
+    "ag": null
   },
   {
     "s": "m",
@@ -28784,7 +30583,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ženin h. 19",
     "u": true,
     "tw": false,
-    "mo": 2
+    "mo": 2,
+    "ag": null
   },
   {
     "s": "m",
@@ -28800,7 +30600,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ženin h. 30",
     "u": true,
     "tw": false,
-    "mo": 2
+    "mo": 2,
+    "ag": null
   },
   {
     "s": "m",
@@ -28817,7 +30618,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ženin h. 63 · nevesta h. 49",
     "u": true,
     "tw": false,
-    "mo": 2
+    "mo": 2,
+    "ag": null
   },
   {
     "s": "m",
@@ -28834,7 +30636,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ženin h. 24 · nevesta h. 64",
     "u": true,
     "tw": false,
-    "mo": 2
+    "mo": 2,
+    "ag": null
   },
   {
     "s": "m",
@@ -28848,7 +30651,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "",
     "u": true,
     "tw": false,
-    "mo": 2
+    "mo": 2,
+    "ag": null
   },
   {
     "s": "m",
@@ -28864,7 +30668,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ženin h. 19",
     "u": true,
     "tw": false,
-    "mo": 2
+    "mo": 2,
+    "ag": null
   },
   {
     "s": "m",
@@ -28878,7 +30683,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "",
     "u": true,
     "tw": false,
-    "mo": 2
+    "mo": 2,
+    "ag": null
   },
   {
     "s": "m",
@@ -28894,7 +30700,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ženin h. 22",
     "u": true,
     "tw": false,
-    "mo": 6
+    "mo": 6,
+    "ag": null
   },
   {
     "s": "m",
@@ -28908,7 +30715,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "",
     "u": true,
     "tw": false,
-    "mo": 5
+    "mo": 5,
+    "ag": null
   },
   {
     "s": "m",
@@ -28924,7 +30732,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ženin h. 7",
     "u": true,
     "tw": false,
-    "mo": 11
+    "mo": 11,
+    "ag": null
   },
   {
     "s": "m",
@@ -28938,7 +30747,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "",
     "u": true,
     "tw": false,
-    "mo": 11
+    "mo": 11,
+    "ag": null
   },
   {
     "s": "m",
@@ -28955,7 +30765,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ženin h. 34 · nevesta h. 31",
     "u": true,
     "tw": false,
-    "mo": 11
+    "mo": 11,
+    "ag": null
   },
   {
     "s": "m",
@@ -28971,7 +30782,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ženin h. 29",
     "u": true,
     "tw": false,
-    "mo": 11
+    "mo": 11,
+    "ag": null
   },
   {
     "s": "m",
@@ -28987,7 +30799,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ženin h. 3",
     "u": true,
     "tw": false,
-    "mo": 11
+    "mo": 11,
+    "ag": null
   },
   {
     "s": "b",
@@ -29003,7 +30816,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Michael Jakoščič · mati: Katharina Jurajščič · botri: Johann Jakoščič, Anna Dragoš",
     "u": false,
     "tw": false,
-    "mo": 1
+    "mo": 1,
+    "ag": null
   },
   {
     "s": "b",
@@ -29019,7 +30833,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Anton Weiß · mati: Maria Filak · botri: Markus Pedirz, Eva [~]",
     "u": true,
     "tw": false,
-    "mo": 10
+    "mo": 10,
+    "ag": null
   },
   {
     "s": "b",
@@ -29035,7 +30850,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Johann Klebec · mati: Anna Pedirz · botri: Anton Jakoščič, Katharina [~]",
     "u": true,
     "tw": false,
-    "mo": 4
+    "mo": 4,
+    "ag": null
   },
   {
     "s": "b",
@@ -29051,7 +30867,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Georg Lustik · mati: Katharina Puja · botri: Joseph Kovač, Maria Novak",
     "u": false,
     "tw": false,
-    "mo": 3
+    "mo": 3,
+    "ag": null
   },
   {
     "s": "b",
@@ -29067,7 +30884,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Anton Šimic · mati: Maria Pošek · botri: Markus Husič, Maria Stubler",
     "u": false,
     "tw": false,
-    "mo": 7
+    "mo": 7,
+    "ag": null
   },
   {
     "s": "b",
@@ -29083,7 +30901,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Nikolaus Milch · mati: Katharina Tonc · botri: Johann Novak, Katharina Milch",
     "u": false,
     "tw": false,
-    "mo": 8
+    "mo": 8,
+    "ag": null
   },
   {
     "s": "b",
@@ -29099,7 +30918,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Johann Pošek · mati: Barbara Dragoš · botri: Markus [~], Margaretha Milch",
     "u": true,
     "tw": false,
-    "mo": 1
+    "mo": 1,
+    "ag": null
   },
   {
     "s": "b",
@@ -29115,7 +30935,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Georg Husič · mati: Anna Pedirz · botri: Markus Jakoščič, Anna Mihalič",
     "u": false,
     "tw": false,
-    "mo": 5
+    "mo": 5,
+    "ag": null
   },
   {
     "s": "b",
@@ -29131,7 +30952,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Markus Leisig · mati: Anna Maria Ludwig · botri: — (mrtvorojen)",
     "u": false,
     "tw": false,
-    "mo": 6
+    "mo": 6,
+    "ag": null
   },
   {
     "s": "b",
@@ -29147,7 +30969,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: **Johann Pedirz** · mati: Anna Pošek · botri: Mathias Stubler, Maria Šimic",
     "u": false,
     "tw": false,
-    "mo": 10
+    "mo": 10,
+    "ag": null
   },
   {
     "s": "b",
@@ -29163,7 +30986,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Martin Simonič · mati: Agnes [~] · botri: Georg [~], Maria [~]",
     "u": true,
     "tw": false,
-    "mo": 5
+    "mo": 5,
+    "ag": null
   },
   {
     "s": "b",
@@ -29179,7 +31003,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Georg Skala · mati: Helena [~] · botri: Anton Plat, [~]",
     "u": true,
     "tw": false,
-    "mo": 12
+    "mo": 12,
+    "ag": null
   },
   {
     "s": "b",
@@ -29195,7 +31020,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Mathias Filak · mati: Katharina [~] · botri: Nikolaus Tonc, Eva [~]",
     "u": true,
     "tw": false,
-    "mo": 12
+    "mo": 12,
+    "ag": null
   },
   {
     "s": "b",
@@ -29211,7 +31037,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Nikolaus Krischan · mati: Katharina Filak · botri: Nikolaus [~], Barbara Štrucelj",
     "u": true,
     "tw": false,
-    "mo": 6
+    "mo": 6,
+    "ag": null
   },
   {
     "s": "b",
@@ -29227,7 +31054,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Johann Šimic · mati: Maria Jakoščič · botri: Johann Krischan, Maria Stubler",
     "u": false,
     "tw": false,
-    "mo": 8
+    "mo": 8,
+    "ag": null
   },
   {
     "s": "b",
@@ -29243,7 +31071,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Mathias Lirič · mati: Katharina [~] · botri: Georg [~], Katharina Milch",
     "u": true,
     "tw": false,
-    "mo": 1
+    "mo": 1,
+    "ag": null
   },
   {
     "s": "b",
@@ -29259,7 +31088,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: [~] Milch · mati: [~] · botri: — (mrtvorojen)",
     "u": true,
     "tw": false,
-    "mo": 4
+    "mo": 4,
+    "ag": null
   },
   {
     "s": "b",
@@ -29275,7 +31105,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Johann Michalič · mati: Anna Rambich · botri: Georg Jakoščič, [~]",
     "u": true,
     "tw": false,
-    "mo": 3
+    "mo": 3,
+    "ag": null
   },
   {
     "s": "b",
@@ -29291,7 +31122,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Jakob Ruban · mati: Maria Leljak · botri: Jakob Klobučar, Anna [~]",
     "u": true,
     "tw": false,
-    "mo": 11
+    "mo": 11,
+    "ag": null
   },
   {
     "s": "b",
@@ -29307,7 +31139,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: **Georg Pedirz** · mati: Katharina Starašinič · botri: **Markus Pedirz**, **Maria Pedirz**",
     "u": false,
     "tw": false,
-    "mo": 3
+    "mo": 3,
+    "ag": null
   },
   {
     "s": "b",
@@ -29323,7 +31156,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Mathias Klobučar · mati: Margaretha Šulbe · botri: Markus Milch, Katharina [~]",
     "u": true,
     "tw": false,
-    "mo": 4
+    "mo": 4,
+    "ag": null
   },
   {
     "s": "b",
@@ -29339,7 +31173,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Markus Dragoš · mati: Katharina Dragoš · botri: Michael Jakoščič, Maria Jakoščič",
     "u": false,
     "tw": false,
-    "mo": 12
+    "mo": 12,
+    "ag": null
   },
   {
     "s": "b",
@@ -29355,7 +31190,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: **Georg Pedirz** · mati: Anna Brinc · botri: Nikolaus Strauß, Maria Strauß",
     "u": false,
     "tw": false,
-    "mo": 5
+    "mo": 5,
+    "ag": null
   },
   {
     "s": "b",
@@ -29371,7 +31207,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Joseph [~] · mati: Maria Krischan · botri: Jakob [~], Maria Anna [~]",
     "u": true,
     "tw": false,
-    "mo": 8
+    "mo": 8,
+    "ag": null
   },
   {
     "s": "b",
@@ -29387,7 +31224,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Michael Michalič · mati: Anna [~] · botri: Mathias Novak, Maria [~]",
     "u": true,
     "tw": false,
-    "mo": 11
+    "mo": 11,
+    "ag": null
   },
   {
     "s": "b",
@@ -29403,7 +31241,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: **Johann Pedirz** · mati: Maria Leisig · botri: Anton Klobučar, **Katharina Pedirz**",
     "u": false,
     "tw": false,
-    "mo": 10
+    "mo": 10,
+    "ag": null
   },
   {
     "s": "b",
@@ -29419,7 +31258,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Markus Strauß · mati: Barbara Rambich · botri: **Georg Pedirz**, Barbara Štrucelj",
     "u": false,
     "tw": false,
-    "mo": 12
+    "mo": 12,
+    "ag": null
   },
   {
     "s": "b",
@@ -29435,7 +31275,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: **Markus Pedirz** · mati: Anna Šunič · botri: Georg Pedirz, Katharina Husič",
     "u": false,
     "tw": false,
-    "mo": 4
+    "mo": 4,
+    "ag": null
   },
   {
     "s": "b",
@@ -29451,7 +31292,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Johann Tomašič · mati: Margaretha Gregorič · botri: Georg Jakoščič, Katharina [~]",
     "u": true,
     "tw": false,
-    "mo": 11
+    "mo": 11,
+    "ag": null
   },
   {
     "s": "b",
@@ -29467,7 +31309,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Martin Michalič · mati: Katharina Michalič · botri: Joseph Plat, Maria Michalič",
     "u": false,
     "tw": false,
-    "mo": 11
+    "mo": 11,
+    "ag": null
   },
   {
     "s": "b",
@@ -29483,7 +31326,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Anton Jakoščič · mati: Katharina Pedirz · botri: Anton [~], Margaretha [~]",
     "u": true,
     "tw": false,
-    "mo": 12
+    "mo": 12,
+    "ag": null
   },
   {
     "s": "b",
@@ -29499,7 +31343,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Georg Jakoščič · mati: Katharina Lubrinc · botri: Georg [~], Katharina [~]",
     "u": true,
     "tw": false,
-    "mo": 2
+    "mo": 2,
+    "ag": null
   },
   {
     "s": "b",
@@ -29515,7 +31360,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: **Georg Pedirz** · mati: Anna Loparz · botri: **Georg Pedirz**, Katharina Novak",
     "u": false,
     "tw": false,
-    "mo": 6
+    "mo": 6,
+    "ag": null
   },
   {
     "s": "b",
@@ -29531,7 +31377,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Anton Jakoščič · mati: Maria Šulbe · botri: Mathias Husič, Margaretha Starašinič",
     "u": false,
     "tw": false,
-    "mo": 7
+    "mo": 7,
+    "ag": null
   },
   {
     "s": "d",
@@ -29547,7 +31394,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 3 let · Nervenfieber [~]",
     "u": true,
     "tw": false,
-    "mo": 11
+    "mo": 11,
+    "ag": "1-4"
   },
   {
     "s": "d",
@@ -29563,7 +31411,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 12 let · Auszehrung [~]",
     "u": true,
     "tw": false,
-    "mo": 11
+    "mo": 11,
+    "ag": "5-14"
   },
   {
     "s": "d",
@@ -29579,7 +31428,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 41 let · Cholera; vpis v viru prečrtan [~]",
     "u": true,
     "tw": false,
-    "mo": 11
+    "mo": 11,
+    "ag": "30-49"
   },
   {
     "s": "d",
@@ -29595,7 +31445,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 3½ let · [~]",
     "u": true,
     "tw": false,
-    "mo": 7
+    "mo": 7,
+    "ag": "1-4"
   },
   {
     "s": "d",
@@ -29611,7 +31462,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 53 let · Lungenentzündung [~]",
     "u": true,
     "tw": false,
-    "mo": 11
+    "mo": 11,
+    "ag": "50-69"
   },
   {
     "s": "d",
@@ -29627,7 +31479,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 66 let · Entkräftung [~]",
     "u": true,
     "tw": false,
-    "mo": 12
+    "mo": 12,
+    "ag": "50-69"
   },
   {
     "s": "d",
@@ -29643,7 +31496,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 6 ted. let · Schwäche [~]",
     "u": true,
     "tw": false,
-    "mo": 7
+    "mo": 7,
+    "ag": "neznano"
   },
   {
     "s": "d",
@@ -29659,7 +31513,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · nekaj ur let · Schwäche [~]",
     "u": true,
     "tw": false,
-    "mo": 8
+    "mo": 8,
+    "ag": "<1"
   },
   {
     "s": "d",
@@ -29675,7 +31530,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 67 let · Leberentzündung [~]",
     "u": true,
     "tw": false,
-    "mo": 8
+    "mo": 8,
+    "ag": "50-69"
   },
   {
     "s": "d",
@@ -29691,7 +31547,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 23 let · Wassersucht [~]",
     "u": true,
     "tw": false,
-    "mo": 12
+    "mo": 12,
+    "ag": "15-29"
   },
   {
     "s": "d",
@@ -29707,7 +31564,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 8 let · Zehrfieber [~]",
     "u": true,
     "tw": false,
-    "mo": 10
+    "mo": 10,
+    "ag": "5-14"
   },
   {
     "s": "d",
@@ -29723,7 +31581,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 13 dni let · [~]",
     "u": true,
     "tw": false,
-    "mo": 7
+    "mo": 7,
+    "ag": "<1"
   },
   {
     "s": "d",
@@ -29739,7 +31598,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · [~] let · Schwäche [~]",
     "u": true,
     "tw": false,
-    "mo": 6
+    "mo": 6,
+    "ag": "neznano"
   },
   {
     "s": "d",
@@ -29755,7 +31615,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 24 let · [~]",
     "u": true,
     "tw": false,
-    "mo": 4
+    "mo": 4,
+    "ag": "15-29"
   },
   {
     "s": "d",
@@ -29771,7 +31632,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 6 let · Auszehrung [~]",
     "u": true,
     "tw": false,
-    "mo": 6
+    "mo": 6,
+    "ag": "5-14"
   },
   {
     "s": "d",
@@ -29787,7 +31649,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 1 let · Nervenfieber [~]",
     "u": true,
     "tw": false,
-    "mo": 10
+    "mo": 10,
+    "ag": "1-4"
   },
   {
     "s": "d",
@@ -29803,7 +31666,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · ⅓ let · Schwäche [~]",
     "u": true,
     "tw": false,
-    "mo": 11
+    "mo": 11,
+    "ag": "<1"
   },
   {
     "s": "d",
@@ -29819,7 +31683,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 29 let · Lungensucht [~]",
     "u": true,
     "tw": false,
-    "mo": null
+    "mo": null,
+    "ag": "15-29"
   },
   {
     "s": "d",
@@ -29835,7 +31700,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 29 let · Lungensucht [~]",
     "u": true,
     "tw": false,
-    "mo": 6
+    "mo": 6,
+    "ag": "15-29"
   },
   {
     "s": "d",
@@ -29851,7 +31717,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 1 let · Entzündung [~]",
     "u": true,
     "tw": false,
-    "mo": 6
+    "mo": 6,
+    "ag": "1-4"
   },
   {
     "s": "d",
@@ -29867,7 +31734,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 11 let · Zehrfieber [~]",
     "u": true,
     "tw": false,
-    "mo": 10
+    "mo": 10,
+    "ag": "5-14"
   },
   {
     "s": "d",
@@ -29883,7 +31751,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 58 let · Gallenfieber [~]",
     "u": true,
     "tw": false,
-    "mo": 12
+    "mo": 12,
+    "ag": "50-69"
   },
   {
     "s": "d",
@@ -29899,7 +31768,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · ½ let · Fraisen [~]",
     "u": true,
     "tw": false,
-    "mo": 2
+    "mo": 2,
+    "ag": "<1"
   },
   {
     "s": "d",
@@ -29915,7 +31785,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 38 let · Auszehrung [~]",
     "u": true,
     "tw": false,
-    "mo": 2
+    "mo": 2,
+    "ag": "30-49"
   },
   {
     "s": "d",
@@ -29931,7 +31802,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 23 let · Lungensucht [~]",
     "u": true,
     "tw": false,
-    "mo": 9
+    "mo": 9,
+    "ag": "15-29"
   },
   {
     "s": "d",
@@ -29947,7 +31819,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 47 let · Altersschwäche [~]",
     "u": true,
     "tw": false,
-    "mo": 3
+    "mo": 3,
+    "ag": "30-49"
   },
   {
     "s": "d",
@@ -29963,7 +31836,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 1½ let · Auszehrung [~]",
     "u": true,
     "tw": false,
-    "mo": 7
+    "mo": 7,
+    "ag": "1-4"
   },
   {
     "s": "d",
@@ -29979,7 +31853,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · ½ let · [~]",
     "u": true,
     "tw": false,
-    "mo": 3
+    "mo": 3,
+    "ag": "<1"
   },
   {
     "s": "d",
@@ -29995,7 +31870,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · ½ let · Fraisen [~]",
     "u": true,
     "tw": false,
-    "mo": 7
+    "mo": 7,
+    "ag": "<1"
   },
   {
     "s": "d",
@@ -30011,7 +31887,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 9 dni let · Schwäche [~]",
     "u": true,
     "tw": false,
-    "mo": 1
+    "mo": 1,
+    "ag": "<1"
   },
   {
     "s": "d",
@@ -30027,7 +31904,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 66 let · [~]",
     "u": true,
     "tw": false,
-    "mo": 10
+    "mo": 10,
+    "ag": "50-69"
   },
   {
     "s": "d",
@@ -30043,7 +31921,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 1½ let · Nervenfieber [~]",
     "u": true,
     "tw": false,
-    "mo": 10
+    "mo": 10,
+    "ag": "1-4"
   },
   {
     "s": "d",
@@ -30059,7 +31938,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "[~] · 1 let · [~]",
     "u": true,
     "tw": false,
-    "mo": 7
+    "mo": 7,
+    "ag": "1-4"
   },
   {
     "s": "d",
@@ -30075,7 +31955,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 29 let · Brustsucht [~]",
     "u": true,
     "tw": false,
-    "mo": 10
+    "mo": 10,
+    "ag": "15-29"
   },
   {
     "s": "d",
@@ -30091,7 +31972,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 34 let · Lungensucht [~]",
     "u": true,
     "tw": false,
-    "mo": 3
+    "mo": 3,
+    "ag": "30-49"
   },
   {
     "s": "m",
@@ -30107,7 +31989,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ženin h. 13",
     "u": true,
     "tw": false,
-    "mo": 5
+    "mo": 5,
+    "ag": null
   },
   {
     "s": "m",
@@ -30123,7 +32006,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ženin h. 8",
     "u": true,
     "tw": false,
-    "mo": 9
+    "mo": 9,
+    "ag": null
   },
   {
     "s": "m",
@@ -30139,7 +32023,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ženin h. 29",
     "u": true,
     "tw": false,
-    "mo": 9
+    "mo": 9,
+    "ag": null
   },
   {
     "s": "m",
@@ -30155,7 +32040,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ženin h. 3",
     "u": true,
     "tw": false,
-    "mo": 1
+    "mo": 1,
+    "ag": null
   },
   {
     "s": "m",
@@ -30171,7 +32057,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ženin h. 52",
     "u": true,
     "tw": false,
-    "mo": 11
+    "mo": 11,
+    "ag": null
   },
   {
     "s": "m",
@@ -30187,7 +32074,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ženin h. 36",
     "u": true,
     "tw": false,
-    "mo": 2
+    "mo": 2,
+    "ag": null
   },
   {
     "s": "m",
@@ -30203,7 +32091,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ženin h. 43",
     "u": true,
     "tw": false,
-    "mo": 2
+    "mo": 2,
+    "ag": null
   },
   {
     "s": "b",
@@ -30219,7 +32108,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Mathias [~] · mati: Maria Novak · botri: Mathias Plat, Anna Mamutič",
     "u": true,
     "tw": false,
-    "mo": 5
+    "mo": 5,
+    "ag": null
   },
   {
     "s": "b",
@@ -30235,7 +32125,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Markus Strauß · mati: Maria Filak · botri: Anton Šimic, Katharina [~]",
     "u": true,
     "tw": false,
-    "mo": 10
+    "mo": 10,
+    "ag": null
   },
   {
     "s": "b",
@@ -30251,7 +32142,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Johann [~] · mati: Maria Michalič · botri: Mathias Novak, Anna Michalič",
     "u": true,
     "tw": false,
-    "mo": 9
+    "mo": 9,
+    "ag": null
   },
   {
     "s": "b",
@@ -30267,7 +32159,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Johann Jakoščič · mati: Anna Dragoš · botri: Mathias Dragoš, Anna Dragoš",
     "u": false,
     "tw": false,
-    "mo": 10
+    "mo": 10,
+    "ag": null
   },
   {
     "s": "b",
@@ -30283,7 +32176,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Anton Klobučar · mati: Maria Jakoščič · botri: **Johann Pedirz**, Eva [~]",
     "u": true,
     "tw": false,
-    "mo": 2
+    "mo": 2,
+    "ag": null
   },
   {
     "s": "b",
@@ -30299,7 +32193,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: [~] · mati: Maria [~] · botri: Joseph [~], Eva [~]",
     "u": true,
     "tw": false,
-    "mo": 7
+    "mo": 7,
+    "ag": null
   },
   {
     "s": "b",
@@ -30315,7 +32210,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Georg Jakoščič · mati: Katharina Lubrinc · botri: Georg [~], Katharina [~]",
     "u": true,
     "tw": false,
-    "mo": 6
+    "mo": 6,
+    "ag": null
   },
   {
     "s": "b",
@@ -30331,7 +32227,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Johann Paul · mati: Margaretha Jakoščič · botri: Anton [~], Anna Milch",
     "u": true,
     "tw": false,
-    "mo": 3
+    "mo": 3,
+    "ag": null
   },
   {
     "s": "b",
@@ -30347,7 +32244,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Jakob Ruban · mati: Anna Štegina · botri: Mathias Pošek, Margaretha Milch",
     "u": false,
     "tw": false,
-    "mo": 4
+    "mo": 4,
+    "ag": null
   },
   {
     "s": "b",
@@ -30363,7 +32261,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Mathias [~] · mati: Maria [~] · botri: Markus Mihalič, Maria Gregorič",
     "u": true,
     "tw": false,
-    "mo": 6
+    "mo": 6,
+    "ag": null
   },
   {
     "s": "b",
@@ -30379,7 +32278,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Georg Pošek · mati: Maria Strucelj · botri: Mathias Milch, Maria Stubler",
     "u": false,
     "tw": false,
-    "mo": 3
+    "mo": 3,
+    "ag": null
   },
   {
     "s": "b",
@@ -30395,7 +32295,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Peter Wablen · mati: Anna Klobučar · botri: Mathias Jakoščič, Maria Šulbe",
     "u": false,
     "tw": false,
-    "mo": 8
+    "mo": 8,
+    "ag": null
   },
   {
     "s": "b",
@@ -30411,7 +32312,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Markus Husič · mati: Maria Stubler · botri: Johann Klobučar, Eva [~]",
     "u": true,
     "tw": false,
-    "mo": 2
+    "mo": 2,
+    "ag": null
   },
   {
     "s": "d",
@@ -30427,7 +32329,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 47 let · Altersschwäche [~]",
     "u": true,
     "tw": false,
-    "mo": 1
+    "mo": 1,
+    "ag": "30-49"
   },
   {
     "s": "d",
@@ -30443,7 +32346,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 38½ let · Auszehrung [~]",
     "u": true,
     "tw": false,
-    "mo": 8
+    "mo": 8,
+    "ag": "30-49"
   },
   {
     "s": "d",
@@ -30459,7 +32363,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · ½ let · Nervenfieber [~]",
     "u": true,
     "tw": false,
-    "mo": 8
+    "mo": 8,
+    "ag": "<1"
   },
   {
     "s": "d",
@@ -30475,7 +32380,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 70 let · Auszehrung [~]",
     "u": true,
     "tw": false,
-    "mo": 5
+    "mo": 5,
+    "ag": "70-89"
   },
   {
     "s": "d",
@@ -30491,7 +32397,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 3 mes. let · [~]",
     "u": true,
     "tw": false,
-    "mo": 7
+    "mo": 7,
+    "ag": "<1"
   },
   {
     "s": "d",
@@ -30507,7 +32414,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 39 let · Nervenfieber [~]",
     "u": true,
     "tw": false,
-    "mo": 3
+    "mo": 3,
+    "ag": "30-49"
   },
   {
     "s": "d",
@@ -30523,7 +32431,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 2 let · Nervenfieber [~]; v viru »Nikolaus Pedvirz« [~]",
     "u": true,
     "tw": false,
-    "mo": 1
+    "mo": 1,
+    "ag": "1-4"
   },
   {
     "s": "d",
@@ -30539,7 +32448,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · [~] let · Schwäche [~]; v viru »Mathias Pedvirz« [~]",
     "u": true,
     "tw": false,
-    "mo": 3
+    "mo": 3,
+    "ag": "neznano"
   },
   {
     "s": "d",
@@ -30555,7 +32465,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 12 let · Nervenfieber [~]",
     "u": true,
     "tw": false,
-    "mo": 9
+    "mo": 9,
+    "ag": "5-14"
   },
   {
     "s": "d",
@@ -30571,7 +32482,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 49 let · Leberentzündung [~]",
     "u": true,
     "tw": false,
-    "mo": 11
+    "mo": 11,
+    "ag": "30-49"
   },
   {
     "s": "d",
@@ -30587,7 +32499,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 1 let · Nervenfieber [~]",
     "u": true,
     "tw": false,
-    "mo": 7
+    "mo": 7,
+    "ag": "1-4"
   },
   {
     "s": "d",
@@ -30603,7 +32516,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 39 let · Magenfieber [~]",
     "u": true,
     "tw": false,
-    "mo": 2
+    "mo": 2,
+    "ag": "30-49"
   },
   {
     "s": "d",
@@ -30619,7 +32533,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 30 let · Gedärmbrand",
     "u": false,
     "tw": false,
-    "mo": 5
+    "mo": 5,
+    "ag": "30-49"
   },
   {
     "s": "d",
@@ -30635,7 +32550,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 1 let · Bauchfellentzündung [~]",
     "u": true,
     "tw": false,
-    "mo": 6
+    "mo": 6,
+    "ag": "1-4"
   },
   {
     "s": "d",
@@ -30651,7 +32567,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 55 let · [~]",
     "u": true,
     "tw": false,
-    "mo": 4
+    "mo": 4,
+    "ag": "50-69"
   },
   {
     "s": "d",
@@ -30667,7 +32584,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 4 let · Nervenfieber [~]",
     "u": true,
     "tw": false,
-    "mo": 7
+    "mo": 7,
+    "ag": "1-4"
   },
   {
     "s": "d",
@@ -30683,7 +32601,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 53 let · Magenfieber [~]",
     "u": true,
     "tw": false,
-    "mo": 9
+    "mo": 9,
+    "ag": "50-69"
   },
   {
     "s": "d",
@@ -30699,7 +32618,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 48 let · [~]",
     "u": true,
     "tw": false,
-    "mo": 11
+    "mo": 11,
+    "ag": "30-49"
   },
   {
     "s": "d",
@@ -30715,7 +32635,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 80 let · Altersschwäche [~]",
     "u": true,
     "tw": false,
-    "mo": 2
+    "mo": 2,
+    "ag": "70-89"
   },
   {
     "s": "d",
@@ -30731,7 +32652,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 4 ted. let · [~]",
     "u": true,
     "tw": false,
-    "mo": 1
+    "mo": 1,
+    "ag": "neznano"
   },
   {
     "s": "d",
@@ -30747,7 +32669,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 34 let · Typhus [~]",
     "u": true,
     "tw": false,
-    "mo": 12
+    "mo": 12,
+    "ag": "30-49"
   },
   {
     "s": "d",
@@ -30763,7 +32686,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · ½ let · Nervenfieber [~]",
     "u": true,
     "tw": false,
-    "mo": 6
+    "mo": 6,
+    "ag": "<1"
   },
   {
     "s": "d",
@@ -30779,7 +32703,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 5 let · Brustsucht [~]",
     "u": true,
     "tw": false,
-    "mo": 6
+    "mo": 6,
+    "ag": "5-14"
   },
   {
     "s": "d",
@@ -30795,7 +32720,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 1 let · Nervenfieber [~]",
     "u": true,
     "tw": false,
-    "mo": 9
+    "mo": 9,
+    "ag": "1-4"
   },
   {
     "s": "d",
@@ -30811,7 +32737,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 40 let · [~]",
     "u": true,
     "tw": false,
-    "mo": 9
+    "mo": 9,
+    "ag": "30-49"
   },
   {
     "s": "d",
@@ -30827,7 +32754,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 70 let · Auszehrung [~]",
     "u": true,
     "tw": false,
-    "mo": 5
+    "mo": 5,
+    "ag": "70-89"
   },
   {
     "s": "d",
@@ -30843,7 +32771,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 1 let · [~]",
     "u": true,
     "tw": false,
-    "mo": 7
+    "mo": 7,
+    "ag": "1-4"
   },
   {
     "s": "d",
@@ -30859,7 +32788,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 30 let · Apoplexie [~]",
     "u": true,
     "tw": false,
-    "mo": 4
+    "mo": 4,
+    "ag": "30-49"
   },
   {
     "s": "m",
@@ -30875,7 +32805,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ženin h. 10",
     "u": true,
     "tw": false,
-    "mo": 2
+    "mo": 2,
+    "ag": null
   },
   {
     "s": "m",
@@ -30891,7 +32822,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ženin h. 23",
     "u": true,
     "tw": false,
-    "mo": 2
+    "mo": 2,
+    "ag": null
   },
   {
     "s": "m",
@@ -30907,7 +32839,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ženin h. 41",
     "u": true,
     "tw": false,
-    "mo": 2
+    "mo": 2,
+    "ag": null
   },
   {
     "s": "m",
@@ -30924,7 +32857,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ženin h. 47 · nevesta h. 20",
     "u": true,
     "tw": false,
-    "mo": 2
+    "mo": 2,
+    "ag": null
   },
   {
     "s": "m",
@@ -30940,7 +32874,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ženin h. 10",
     "u": true,
     "tw": false,
-    "mo": 2
+    "mo": 2,
+    "ag": null
   },
   {
     "s": "m",
@@ -30956,7 +32891,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ženin h. 30",
     "u": true,
     "tw": false,
-    "mo": 2
+    "mo": 2,
+    "ag": null
   },
   {
     "s": "m",
@@ -30972,7 +32908,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ženin h. 36",
     "u": true,
     "tw": false,
-    "mo": 2
+    "mo": 2,
+    "ag": null
   },
   {
     "s": "m",
@@ -30988,7 +32925,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ženin h. 34",
     "u": true,
     "tw": false,
-    "mo": 2
+    "mo": 2,
+    "ag": null
   },
   {
     "s": "m",
@@ -31004,7 +32942,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ženin h. 17",
     "u": true,
     "tw": false,
-    "mo": 2
+    "mo": 2,
+    "ag": null
   },
   {
     "s": "m",
@@ -31020,7 +32959,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ženin h. 20",
     "u": true,
     "tw": false,
-    "mo": 2
+    "mo": 2,
+    "ag": null
   },
   {
     "s": "m",
@@ -31034,7 +32974,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "",
     "u": true,
     "tw": false,
-    "mo": 1
+    "mo": 1,
+    "ag": null
   },
   {
     "s": "b",
@@ -31050,7 +32991,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Georg Pošek · mati: Maria Strucelj · botri: Nikolaus Milch, Eva Milch",
     "u": false,
     "tw": false,
-    "mo": 8
+    "mo": 8,
+    "ag": null
   },
   {
     "s": "b",
@@ -31066,7 +33008,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Markus Krischan · mati: Anna Štegina · botri: Mathias Klobučar, **Maria Pedirz**",
     "u": false,
     "tw": false,
-    "mo": 1
+    "mo": 1,
+    "ag": null
   },
   {
     "s": "b",
@@ -31082,7 +33025,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Jakob Ruban · mati: Maria Leljak · botri: Jakob Klobučar, Anna [~]",
     "u": true,
     "tw": false,
-    "mo": 8
+    "mo": 8,
+    "ag": null
   },
   {
     "s": "b",
@@ -31098,7 +33042,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Johann Jakoščič · mati: Maria Krischan · botri: Georg Šunič, Eva Dragoš",
     "u": false,
     "tw": false,
-    "mo": 3
+    "mo": 3,
+    "ag": null
   },
   {
     "s": "b",
@@ -31114,7 +33059,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Johann Klobučar · mati: **Maria Pedirz** · botri: Markus Krischan, Barbara Štrucelj",
     "u": false,
     "tw": false,
-    "mo": 3
+    "mo": 3,
+    "ag": null
   },
   {
     "s": "b",
@@ -31130,7 +33076,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: **Markus Pedirz** · mati: Anna Krischan · botri: Nikolaus Milch, Katharina Klobučar",
     "u": false,
     "tw": false,
-    "mo": 3
+    "mo": 3,
+    "ag": null
   },
   {
     "s": "b",
@@ -31146,7 +33093,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Michael Jurajščič · mati: Maria Jaklič · botri: Mathias Milch, Anna Pošek",
     "u": false,
     "tw": false,
-    "mo": 9
+    "mo": 9,
+    "ag": null
   },
   {
     "s": "b",
@@ -31162,7 +33110,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Georg Šimic · mati: Katharina Pošek · botri: Anton Jakoščič, Katharina Jakoščič",
     "u": false,
     "tw": false,
-    "mo": 5
+    "mo": 5,
+    "ag": null
   },
   {
     "s": "b",
@@ -31178,7 +33127,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Johann Krischan · mati: Katharina Tonc · botri: Georg [~], Barbara [~]",
     "u": true,
     "tw": false,
-    "mo": 10
+    "mo": 10,
+    "ag": null
   },
   {
     "s": "b",
@@ -31194,7 +33144,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Markus Ruman · mati: Anna Bala · botri: Johann Paul, Katharina Šunič",
     "u": false,
     "tw": false,
-    "mo": 11
+    "mo": 11,
+    "ag": null
   },
   {
     "s": "b",
@@ -31210,7 +33161,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Hieronymus von Thianich · mati: Anna Strauß · botri: Jakob [~], Katharina [~]",
     "u": true,
     "tw": false,
-    "mo": 10
+    "mo": 10,
+    "ag": null
   },
   {
     "s": "b",
@@ -31226,7 +33178,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Nikolaus Milch · mati: Margaretha Lodarič · botri: **Markus Pedirz**, Anna [~]",
     "u": true,
     "tw": false,
-    "mo": 2
+    "mo": 2,
+    "ag": null
   },
   {
     "s": "b",
@@ -31242,7 +33195,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Jakob Klobučar · mati: [~] · botri: Joseph Kovač, Eva [~]",
     "u": true,
     "tw": false,
-    "mo": 6
+    "mo": 6,
+    "ag": null
   },
   {
     "s": "b",
@@ -31258,7 +33212,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Johann Strauß · mati: Anna Stubler · botri: Johann Husič, Maria Husič",
     "u": false,
     "tw": false,
-    "mo": 10
+    "mo": 10,
+    "ag": null
   },
   {
     "s": "b",
@@ -31274,7 +33229,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Anton Šimic · mati: Maria Pošek · botri: Mathias Stubler, Barbara Štrucelj",
     "u": false,
     "tw": false,
-    "mo": 2
+    "mo": 2,
+    "ag": null
   },
   {
     "s": "b",
@@ -31290,7 +33246,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Johann Leisig · mati: Maria Šimic · botri: Anton Weiß, Katharina Pedirz",
     "u": false,
     "tw": false,
-    "mo": 7
+    "mo": 7,
+    "ag": null
   },
   {
     "s": "b",
@@ -31306,7 +33263,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Markus Strauß · mati: Barbara Rambich · botri: Michael Husič, Katharina Pedirz",
     "u": false,
     "tw": false,
-    "mo": 1
+    "mo": 1,
+    "ag": null
   },
   {
     "s": "b",
@@ -31322,7 +33280,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Johann Pošek · mati: Barbara Dragoš · botri: Mathias Milch, Maria Weiß",
     "u": false,
     "tw": false,
-    "mo": 6
+    "mo": 6,
+    "ag": null
   },
   {
     "s": "d",
@@ -31338,7 +33297,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 20 let · Auszehrung [~]",
     "u": true,
     "tw": false,
-    "mo": 11
+    "mo": 11,
+    "ag": "15-29"
   },
   {
     "s": "d",
@@ -31354,7 +33314,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "[~] · — let · todtgeboren",
     "u": true,
     "tw": false,
-    "mo": 4
+    "mo": 4,
+    "ag": "neznano"
   },
   {
     "s": "d",
@@ -31370,7 +33331,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 68 let · [~]",
     "u": true,
     "tw": false,
-    "mo": 4
+    "mo": 4,
+    "ag": "50-69"
   },
   {
     "s": "d",
@@ -31386,7 +33348,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 20 let · Kindbettfieber [~]",
     "u": true,
     "tw": false,
-    "mo": 1
+    "mo": 1,
+    "ag": "15-29"
   },
   {
     "s": "d",
@@ -31402,7 +33365,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 60 let · Asthma [~]",
     "u": true,
     "tw": false,
-    "mo": 11
+    "mo": 11,
+    "ag": "50-69"
   },
   {
     "s": "d",
@@ -31418,7 +33382,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 2 dni let · Schwäche [~]",
     "u": true,
     "tw": false,
-    "mo": 4
+    "mo": 4,
+    "ag": "<1"
   },
   {
     "s": "d",
@@ -31434,7 +33399,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 3 let · Zehrfieber [~]",
     "u": true,
     "tw": false,
-    "mo": 4
+    "mo": 4,
+    "ag": "1-4"
   },
   {
     "s": "d",
@@ -31450,7 +33416,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 11 let · Auszehrung [~]",
     "u": true,
     "tw": false,
-    "mo": 11
+    "mo": 11,
+    "ag": "5-14"
   },
   {
     "s": "d",
@@ -31466,7 +33433,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 21 let · Kindbettfieber [~]",
     "u": true,
     "tw": false,
-    "mo": 4
+    "mo": 4,
+    "ag": "15-29"
   },
   {
     "s": "d",
@@ -31482,7 +33450,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 47½ let · Gallenfieber [~]; dodano v QA (v prvem prepisu izpuščeno)",
     "u": true,
     "tw": false,
-    "mo": 8
+    "mo": 8,
+    "ag": "30-49"
   },
   {
     "s": "d",
@@ -31498,7 +33467,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 11 let · Auszehrung [~]; v viru »Maria Pedvirz« [~]",
     "u": true,
     "tw": false,
-    "mo": 12
+    "mo": 12,
+    "ag": "5-14"
   },
   {
     "s": "d",
@@ -31514,7 +33484,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 1½ let · Lungenfieber [~]; dodano v QA (v prvem prepisu izpuščeno)",
     "u": true,
     "tw": false,
-    "mo": 8
+    "mo": 8,
+    "ag": "1-4"
   },
   {
     "s": "d",
@@ -31530,7 +33501,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 34 let · Auszehrung [~]; QA-izrez: ime berljivo »Anna« (popravljeno iz »Eva«)",
     "u": true,
     "tw": false,
-    "mo": 7
+    "mo": 7,
+    "ag": "30-49"
   },
   {
     "s": "d",
@@ -31546,7 +33518,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 41 let · Entkräftung [~]",
     "u": true,
     "tw": false,
-    "mo": 4
+    "mo": 4,
+    "ag": "30-49"
   },
   {
     "s": "d",
@@ -31562,7 +33535,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 63 let · Lungensucht [~]",
     "u": true,
     "tw": false,
-    "mo": 2
+    "mo": 2,
+    "ag": "50-69"
   },
   {
     "s": "d",
@@ -31578,7 +33552,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 66 let · Asthma [~]",
     "u": true,
     "tw": false,
-    "mo": 9
+    "mo": 9,
+    "ag": "50-69"
   },
   {
     "s": "d",
@@ -31594,7 +33569,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 6 let · Zehrfieber [~]",
     "u": true,
     "tw": false,
-    "mo": 1
+    "mo": 1,
+    "ag": "5-14"
   },
   {
     "s": "d",
@@ -31610,7 +33586,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 2 let · Nervenfieber [~]; v viru »Anton Pedvirz« [~]; datum popravljen v QA (7. 9. → 4. 9.)",
     "u": true,
     "tw": false,
-    "mo": 9
+    "mo": 9,
+    "ag": "1-4"
   },
   {
     "s": "d",
@@ -31626,7 +33603,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "[~] · — let · v viru »ungetauft« [~]",
     "u": true,
     "tw": false,
-    "mo": 7
+    "mo": 7,
+    "ag": "neznano"
   },
   {
     "s": "d",
@@ -31642,7 +33620,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · nekaj ted. let · Schwäche [~]",
     "u": true,
     "tw": false,
-    "mo": 11
+    "mo": 11,
+    "ag": "<1"
   },
   {
     "s": "d",
@@ -31658,7 +33637,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 67 let · Auszehrung [~]",
     "u": true,
     "tw": false,
-    "mo": 6
+    "mo": 6,
+    "ag": "50-69"
   },
   {
     "s": "b",
@@ -31674,7 +33654,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: — (nezakonski) · mati: [~] · botri: Joseph [~], Maria [~]",
     "u": true,
     "tw": false,
-    "mo": 3
+    "mo": 3,
+    "ag": null
   },
   {
     "s": "b",
@@ -31690,7 +33671,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Johann Jakoščič · mati: Anna Dragoš · botri: Johann Dragoš, Anna Dragoš",
     "u": false,
     "tw": false,
-    "mo": 5
+    "mo": 5,
+    "ag": null
   },
   {
     "s": "b",
@@ -31704,7 +33686,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Mathias Novak · mati: Katharina Šugelj · botri: Mathias Mamutič, Maria Gregorič",
     "u": false,
     "tw": false,
-    "mo": 8
+    "mo": 8,
+    "ag": null
   },
   {
     "s": "b",
@@ -31720,7 +33703,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Mathias Ludwig · mati: Katharina Pošek · botri: Johann Mihalič, Maria Jakoščič",
     "u": false,
     "tw": false,
-    "mo": 9
+    "mo": 9,
+    "ag": null
   },
   {
     "s": "b",
@@ -31736,7 +33720,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Johann Krischan · mati: Maria Šimic · botri: Markus Pedirz, Maria Šimic",
     "u": false,
     "tw": false,
-    "mo": 6
+    "mo": 6,
+    "ag": null
   },
   {
     "s": "b",
@@ -31752,7 +33737,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Mathias Jakoščič · mati: Maria Pedirz · botri: **Anton Pedirz**, Maria Pošek",
     "u": false,
     "tw": false,
-    "mo": 4
+    "mo": 4,
+    "ag": null
   },
   {
     "s": "b",
@@ -31768,7 +33754,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: **Markus Pedirz** · mati: Anna Šunič · botri: **Georg Pedirz**, Katharina Husič",
     "u": false,
     "tw": false,
-    "mo": 2
+    "mo": 2,
+    "ag": null
   },
   {
     "s": "b",
@@ -31784,7 +33771,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: — (nezakonski) · mati: Katharina Lubrinc · botri: Anton [~], Anna [~]",
     "u": true,
     "tw": false,
-    "mo": 3
+    "mo": 3,
+    "ag": null
   },
   {
     "s": "b",
@@ -31800,7 +33788,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Mathias Strauß · mati: Anna [~] · botri: [~], Margaretha [~]",
     "u": true,
     "tw": false,
-    "mo": 12
+    "mo": 12,
+    "ag": null
   },
   {
     "s": "b",
@@ -31816,7 +33805,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Johann Michalič · mati: Anna Rambich · botri: Georg Jakoščič, Katharina [~]",
     "u": true,
     "tw": false,
-    "mo": 9
+    "mo": 9,
+    "ag": null
   },
   {
     "s": "b",
@@ -31832,7 +33822,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Martin Simonič · mati: Agnes [~] · botri: Georg [~], Maria [~]",
     "u": true,
     "tw": false,
-    "mo": 6
+    "mo": 6,
+    "ag": null
   },
   {
     "s": "b",
@@ -31848,7 +33839,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Anton Weiß · mati: Maria Filak · botri: Mathias Starašinič, Maria Husič",
     "u": false,
     "tw": false,
-    "mo": 1
+    "mo": 1,
+    "ag": null
   },
   {
     "s": "b",
@@ -31864,7 +33856,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Anton Jakoščič · mati: Maria Krischan · botri: Johann Dragoš, Katharina Šimic",
     "u": false,
     "tw": false,
-    "mo": 11
+    "mo": 11,
+    "ag": null
   },
   {
     "s": "b",
@@ -31880,7 +33873,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Nikolaus Ludwig · mati: Katharina Šulbe · botri: Anton Jakoščič, Maria Jakoščič",
     "u": false,
     "tw": false,
-    "mo": 7
+    "mo": 7,
+    "ag": null
   },
   {
     "s": "b",
@@ -31896,7 +33890,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Georg Lustik · mati: Katharina Puja · botri: Joseph [~], Maria Novak",
     "u": true,
     "tw": false,
-    "mo": 7
+    "mo": 7,
+    "ag": null
   },
   {
     "s": "b",
@@ -31912,7 +33907,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Martin Strauß · mati: Maria Filak · botri: Martin [~], Eva [~]",
     "u": true,
     "tw": false,
-    "mo": 6
+    "mo": 6,
+    "ag": null
   },
   {
     "s": "b",
@@ -31928,7 +33924,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: — (nezakonski) · mati: Anna [~] · botri: Joseph [~], Margaretha [~]",
     "u": true,
     "tw": false,
-    "mo": 8
+    "mo": 8,
+    "ag": null
   },
   {
     "s": "b",
@@ -31944,7 +33941,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Nikolaus Krischan · mati: Katharina Filak · botri: Nikolaus [~], Barbara [~]",
     "u": true,
     "tw": false,
-    "mo": 11
+    "mo": 11,
+    "ag": null
   },
   {
     "s": "b",
@@ -31960,7 +33958,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Markus Urik · mati: Maria Tomašič · botri: Johann Pošek, Maria Šimic",
     "u": false,
     "tw": false,
-    "mo": 1
+    "mo": 1,
+    "ag": null
   },
   {
     "s": "b",
@@ -31976,7 +33975,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: **Georg Pedirz** · mati: Katharina Tomašič · botri: **Markus Pedirz**, **Maria Pedirz**",
     "u": false,
     "tw": false,
-    "mo": 2
+    "mo": 2,
+    "ag": null
   },
   {
     "s": "b",
@@ -31992,7 +33992,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Nikolaus Milch · mati: Maria Jaklič · botri: Johann Paul, Maria Šimic",
     "u": false,
     "tw": false,
-    "mo": 1
+    "mo": 1,
+    "ag": null
   },
   {
     "s": "b",
@@ -32008,7 +34009,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Joseph Janežič · mati: Maria Jakoščič · botri: Mathias Husič, Margaretha Starašinič",
     "u": false,
     "tw": false,
-    "mo": 8
+    "mo": 8,
+    "ag": null
   },
   {
     "s": "b",
@@ -32024,7 +34026,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Mathias Filak · mati: Anna Gregorič · botri: Johann Leisig, Katharina Leisig",
     "u": false,
     "tw": false,
-    "mo": 6
+    "mo": 6,
+    "ag": null
   },
   {
     "s": "d",
@@ -32040,7 +34043,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 40 let · Altersschwäche [~]",
     "u": true,
     "tw": false,
-    "mo": 10
+    "mo": 10,
+    "ag": "30-49"
   },
   {
     "s": "d",
@@ -32056,7 +34060,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 25 let · [~]",
     "u": true,
     "tw": false,
-    "mo": 12
+    "mo": 12,
+    "ag": "15-29"
   },
   {
     "s": "d",
@@ -32072,7 +34077,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 68 let · Entkräftung [~]",
     "u": true,
     "tw": false,
-    "mo": 3
+    "mo": 3,
+    "ag": "50-69"
   },
   {
     "s": "d",
@@ -32088,7 +34094,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · ½ let · Fraisen [~]",
     "u": true,
     "tw": false,
-    "mo": 9
+    "mo": 9,
+    "ag": "<1"
   },
   {
     "s": "d",
@@ -32104,7 +34111,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 1½ let · Nervenfieber [~]",
     "u": true,
     "tw": false,
-    "mo": 9
+    "mo": 9,
+    "ag": "1-4"
   },
   {
     "s": "d",
@@ -32120,7 +34128,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 43 let · Gallenfieber [~]",
     "u": true,
     "tw": false,
-    "mo": 10
+    "mo": 10,
+    "ag": "30-49"
   },
   {
     "s": "d",
@@ -32136,7 +34145,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 22 let · Auszehrung [~]",
     "u": true,
     "tw": false,
-    "mo": 12
+    "mo": 12,
+    "ag": "15-29"
   },
   {
     "s": "d",
@@ -32152,7 +34162,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · ¼ let · Schwäche [~]",
     "u": true,
     "tw": false,
-    "mo": 8
+    "mo": 8,
+    "ag": "<1"
   },
   {
     "s": "d",
@@ -32168,7 +34179,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 11 let · Ruhr [~]",
     "u": true,
     "tw": false,
-    "mo": 8
+    "mo": 8,
+    "ag": "5-14"
   },
   {
     "s": "d",
@@ -32184,7 +34196,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 39 let · Gallenfieber [~]",
     "u": true,
     "tw": false,
-    "mo": 9
+    "mo": 9,
+    "ag": "30-49"
   },
   {
     "s": "d",
@@ -32200,7 +34213,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · ½ let · [~]",
     "u": true,
     "tw": false,
-    "mo": 7
+    "mo": 7,
+    "ag": "<1"
   },
   {
     "s": "d",
@@ -32216,7 +34230,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · ¼ let · Zehrfieber [~]; vpis v viru prečrtan [~]",
     "u": true,
     "tw": false,
-    "mo": 4
+    "mo": 4,
+    "ag": "<1"
   },
   {
     "s": "d",
@@ -32232,7 +34247,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 48 let · [~]; v viru »Eva Pedvirz« [~]",
     "u": true,
     "tw": false,
-    "mo": 12
+    "mo": 12,
+    "ag": "30-49"
   },
   {
     "s": "d",
@@ -32248,7 +34264,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 10 let · Typhus [~]",
     "u": true,
     "tw": false,
-    "mo": 11
+    "mo": 11,
+    "ag": "5-14"
   },
   {
     "s": "d",
@@ -32264,7 +34281,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · ¼ let · Fraisen [~]",
     "u": true,
     "tw": false,
-    "mo": 6
+    "mo": 6,
+    "ag": "<1"
   },
   {
     "s": "d",
@@ -32280,7 +34298,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 1½ let · Bauchfellentzündung [~]",
     "u": true,
     "tw": false,
-    "mo": 8
+    "mo": 8,
+    "ag": "1-4"
   },
   {
     "s": "d",
@@ -32296,7 +34315,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 3½ let · Nervenfieber [~]",
     "u": true,
     "tw": false,
-    "mo": 1
+    "mo": 1,
+    "ag": "1-4"
   },
   {
     "s": "d",
@@ -32312,7 +34332,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 48 let · Magenfieber [~]; v viru »Mathias Pedvirz« [~]",
     "u": true,
     "tw": false,
-    "mo": 1
+    "mo": 1,
+    "ag": "30-49"
   },
   {
     "s": "d",
@@ -32328,7 +34349,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 1 let · Nervenfieber [~]",
     "u": true,
     "tw": false,
-    "mo": 10
+    "mo": 10,
+    "ag": "1-4"
   },
   {
     "s": "d",
@@ -32344,7 +34366,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 45 let · Lungensucht [~]",
     "u": true,
     "tw": false,
-    "mo": 4
+    "mo": 4,
+    "ag": "30-49"
   },
   {
     "s": "d",
@@ -32360,7 +34383,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 2 let · Zehrfieber [~]",
     "u": true,
     "tw": false,
-    "mo": 9
+    "mo": 9,
+    "ag": "1-4"
   },
   {
     "s": "d",
@@ -32376,7 +34400,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 3 let · Fraisen [~]",
     "u": true,
     "tw": false,
-    "mo": 12
+    "mo": 12,
+    "ag": "1-4"
   },
   {
     "s": "d",
@@ -32392,7 +34417,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 54 let · Gallenfieber [~]",
     "u": true,
     "tw": false,
-    "mo": 8
+    "mo": 8,
+    "ag": "50-69"
   },
   {
     "s": "d",
@@ -32408,7 +34434,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 38 let · Gallenfieber [~]",
     "u": true,
     "tw": false,
-    "mo": 9
+    "mo": 9,
+    "ag": "30-49"
   },
   {
     "s": "d",
@@ -32424,7 +34451,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 55 let · Wassersucht [~]",
     "u": true,
     "tw": false,
-    "mo": 9
+    "mo": 9,
+    "ag": "50-69"
   },
   {
     "s": "d",
@@ -32440,7 +34468,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 66 let · Gallenfieber [~]",
     "u": true,
     "tw": false,
-    "mo": 1
+    "mo": 1,
+    "ag": "50-69"
   },
   {
     "s": "d",
@@ -32456,7 +34485,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 52 let · Wassersucht [~]",
     "u": true,
     "tw": false,
-    "mo": 10
+    "mo": 10,
+    "ag": "50-69"
   },
   {
     "s": "d",
@@ -32472,7 +34502,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 74 let · Altersschwäche [~]",
     "u": true,
     "tw": false,
-    "mo": 8
+    "mo": 8,
+    "ag": "70-89"
   },
   {
     "s": "d",
@@ -32488,7 +34519,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 3 mes. let · Nervenfieber [~]",
     "u": true,
     "tw": false,
-    "mo": 1
+    "mo": 1,
+    "ag": "<1"
   },
   {
     "s": "d",
@@ -32504,7 +34536,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "[~] · 80 let · Altersschwäche [~]",
     "u": true,
     "tw": false,
-    "mo": 6
+    "mo": 6,
+    "ag": "70-89"
   },
   {
     "s": "d",
@@ -32520,7 +34553,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 1 let · Fraisen [~]",
     "u": true,
     "tw": false,
-    "mo": 6
+    "mo": 6,
+    "ag": "1-4"
   },
   {
     "s": "d",
@@ -32536,7 +34570,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 42 let · Gallenfieber [~]",
     "u": true,
     "tw": false,
-    "mo": 8
+    "mo": 8,
+    "ag": "30-49"
   },
   {
     "s": "d",
@@ -32552,7 +34587,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 13 let · Magenfieber [~]",
     "u": true,
     "tw": false,
-    "mo": 1
+    "mo": 1,
+    "ag": "5-14"
   },
   {
     "s": "d",
@@ -32568,7 +34604,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 17 let · [~]",
     "u": true,
     "tw": false,
-    "mo": 10
+    "mo": 10,
+    "ag": "15-29"
   },
   {
     "s": "d",
@@ -32584,7 +34621,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 40 let · Auszehrung [~]; v viru »Eva Pedvirz« [~]",
     "u": true,
     "tw": false,
-    "mo": 4
+    "mo": 4,
+    "ag": "30-49"
   },
   {
     "s": "d",
@@ -32600,7 +34638,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 58 let · [~]",
     "u": true,
     "tw": false,
-    "mo": 8
+    "mo": 8,
+    "ag": "50-69"
   },
   {
     "s": "d",
@@ -32616,7 +34655,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 46 let · Altersschwäche [~]",
     "u": true,
     "tw": false,
-    "mo": 2
+    "mo": 2,
+    "ag": "30-49"
   },
   {
     "s": "d",
@@ -32632,7 +34672,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 60 let · Lungenentzündung [~]",
     "u": true,
     "tw": false,
-    "mo": 6
+    "mo": 6,
+    "ag": "50-69"
   },
   {
     "s": "m",
@@ -32648,7 +34689,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ženin h. 6",
     "u": true,
     "tw": false,
-    "mo": 2
+    "mo": 2,
+    "ag": null
   },
   {
     "s": "m",
@@ -32665,7 +34707,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ženin h. 22 · nevesta h. 46",
     "u": true,
     "tw": false,
-    "mo": 2
+    "mo": 2,
+    "ag": null
   },
   {
     "s": "m",
@@ -32682,7 +34725,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ženin h. 29 · nevesta h. 38",
     "u": true,
     "tw": false,
-    "mo": 2
+    "mo": 2,
+    "ag": null
   },
   {
     "s": "m",
@@ -32698,7 +34742,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ženin h. 21",
     "u": true,
     "tw": false,
-    "mo": 2
+    "mo": 2,
+    "ag": null
   },
   {
     "s": "m",
@@ -32714,7 +34759,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ženin h. 28",
     "u": true,
     "tw": false,
-    "mo": 2
+    "mo": 2,
+    "ag": null
   },
   {
     "s": "m",
@@ -32728,7 +34774,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "",
     "u": true,
     "tw": false,
-    "mo": 1
+    "mo": 1,
+    "ag": null
   },
   {
     "s": "m",
@@ -32744,7 +34791,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ženin h. 34",
     "u": true,
     "tw": false,
-    "mo": 2
+    "mo": 2,
+    "ag": null
   },
   {
     "s": "b",
@@ -32760,7 +34808,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Anton Šimic · mati: Maria Pošek · botri: Mathias Novak, Maria [~]",
     "u": true,
     "tw": false,
-    "mo": 11
+    "mo": 11,
+    "ag": null
   },
   {
     "s": "b",
@@ -32776,7 +34825,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Markus Husič · mati: Maria Stubler · botri: Johann [~], Eva [~]",
     "u": true,
     "tw": false,
-    "mo": 5
+    "mo": 5,
+    "ag": null
   },
   {
     "s": "b",
@@ -32792,7 +34842,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: [~] · mati: Maria Klobučar [~] · botri: Joseph [~], Anna [~]",
     "u": true,
     "tw": false,
-    "mo": 4
+    "mo": 4,
+    "ag": null
   },
   {
     "s": "b",
@@ -32808,7 +34859,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Mathias [~] · mati: Maria Jakoščič · botri: Martin Michalič, Maria Gregorič",
     "u": true,
     "tw": false,
-    "mo": 9
+    "mo": 9,
+    "ag": null
   },
   {
     "s": "b",
@@ -32824,7 +34876,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Mathias Milch · mati: Maria [~] · botri: Johann Pošek, Maria Leisig",
     "u": true,
     "tw": false,
-    "mo": 4
+    "mo": 4,
+    "ag": null
   },
   {
     "s": "b",
@@ -32840,7 +34893,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Johann Klebec · mati: **Anna Pedirz** · botri: Mathias Šunič, Maria Jakoščič",
     "u": false,
     "tw": false,
-    "mo": 6
+    "mo": 6,
+    "ag": null
   },
   {
     "s": "b",
@@ -32856,7 +34910,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Markus Strauß · mati: Barbara Rambich · botri: Michael Husič, **Katharina Pedirz**",
     "u": false,
     "tw": false,
-    "mo": 2
+    "mo": 2,
+    "ag": null
   },
   {
     "s": "b",
@@ -32872,7 +34927,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Anton [~] · mati: Maria [~] · botri: Michael [~], Eva [~]",
     "u": true,
     "tw": false,
-    "mo": 1
+    "mo": 1,
+    "ag": null
   },
   {
     "s": "b",
@@ -32888,7 +34944,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Georg Šulbe · mati: Maria Šunič · botri: Anton [~], Anna [~]",
     "u": true,
     "tw": false,
-    "mo": 4
+    "mo": 4,
+    "ag": null
   },
   {
     "s": "b",
@@ -32904,7 +34961,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: **Johann Pedirz** · mati: Maria Leisig · botri: **Georg Pedirz**, Maria Klobučar",
     "u": false,
     "tw": false,
-    "mo": 5
+    "mo": 5,
+    "ag": null
   },
   {
     "s": "b",
@@ -32920,7 +34978,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Michael Michalič · mati: Anna [~] · botri: Mathias Novak, Maria [~]",
     "u": true,
     "tw": false,
-    "mo": 8
+    "mo": 8,
+    "ag": null
   },
   {
     "s": "b",
@@ -32936,7 +34995,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Nikolaus Ludwig · mati: Katharina Šulbe · botri: Markus Jakoščič, Anna Jakoščič",
     "u": false,
     "tw": false,
-    "mo": 8
+    "mo": 8,
+    "ag": null
   },
   {
     "s": "b",
@@ -32952,7 +35012,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Johann Krischan · mati: Katharina Šimic · botri: Anton Krischan, Maria Milch",
     "u": false,
     "tw": false,
-    "mo": 2
+    "mo": 2,
+    "ag": null
   },
   {
     "s": "b",
@@ -32968,7 +35029,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Markus Pošek · mati: Anna Leisig · botri: Georg [~], Maria Milch",
     "u": true,
     "tw": false,
-    "mo": 11
+    "mo": 11,
+    "ag": null
   },
   {
     "s": "b",
@@ -32984,7 +35046,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Georg Pošek · mati: Maria Strucelj · botri: Nikolaus Milch, Maria Milch",
     "u": false,
     "tw": false,
-    "mo": 3
+    "mo": 3,
+    "ag": null
   },
   {
     "s": "b",
@@ -33000,7 +35063,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: **Johann Pedirz** · mati: Anna Pošek · botri: Mathias Pošek, Maria Klobučar",
     "u": false,
     "tw": false,
-    "mo": 10
+    "mo": 10,
+    "ag": null
   },
   {
     "s": "b",
@@ -33016,7 +35080,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Joseph [~] · mati: Anna Strucelj · botri: Mathias Plat, Anna [~]",
     "u": true,
     "tw": false,
-    "mo": 3
+    "mo": 3,
+    "ag": null
   },
   {
     "s": "b",
@@ -33032,7 +35097,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Mathias Tomašič · mati: Maria Novak · botri: Mathias Plat, Anna Tomašič",
     "u": false,
     "tw": false,
-    "mo": 5
+    "mo": 5,
+    "ag": null
   },
   {
     "s": "b",
@@ -33048,7 +35114,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Georg Jakoščič · mati: Anna [~] · botri: Anton [~], Margaretha [~]",
     "u": true,
     "tw": false,
-    "mo": 8
+    "mo": 8,
+    "ag": null
   },
   {
     "s": "d",
@@ -33064,7 +35131,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 44 let · [~]",
     "u": true,
     "tw": false,
-    "mo": 12
+    "mo": 12,
+    "ag": "30-49"
   },
   {
     "s": "d",
@@ -33080,7 +35148,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "[~] · 1 dan let · Schwäche [~]",
     "u": true,
     "tw": false,
-    "mo": 5
+    "mo": 5,
+    "ag": "<1"
   },
   {
     "s": "d",
@@ -33096,7 +35165,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 63 let · Gallenfieber [~]",
     "u": true,
     "tw": false,
-    "mo": 5
+    "mo": 5,
+    "ag": "50-69"
   },
   {
     "s": "d",
@@ -33112,7 +35182,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · ½ let · Nervenfieber [~]",
     "u": true,
     "tw": false,
-    "mo": 5
+    "mo": 5,
+    "ag": "<1"
   },
   {
     "s": "d",
@@ -33128,7 +35199,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 1 let · Fraisen [~]",
     "u": true,
     "tw": false,
-    "mo": 4
+    "mo": 4,
+    "ag": "1-4"
   },
   {
     "s": "d",
@@ -33144,7 +35216,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 66 let · Auszehrung [~]",
     "u": true,
     "tw": false,
-    "mo": 11
+    "mo": 11,
+    "ag": "50-69"
   },
   {
     "s": "d",
@@ -33160,7 +35233,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 24 let · [~]",
     "u": true,
     "tw": false,
-    "mo": 2
+    "mo": 2,
+    "ag": "15-29"
   },
   {
     "s": "d",
@@ -33176,7 +35250,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 68 let · Asthma [~]",
     "u": true,
     "tw": false,
-    "mo": 6
+    "mo": 6,
+    "ag": "50-69"
   },
   {
     "s": "d",
@@ -33192,7 +35267,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · [~] let · [~]",
     "u": true,
     "tw": false,
-    "mo": 4
+    "mo": 4,
+    "ag": "neznano"
   },
   {
     "s": "d",
@@ -33208,7 +35284,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 31 let · Gallenfieber [~]; v viru »Eva Pedvirz« [~]",
     "u": true,
     "tw": false,
-    "mo": 5
+    "mo": 5,
+    "ag": "30-49"
   },
   {
     "s": "d",
@@ -33224,7 +35301,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · nekaj min. let · Schwäche [~]",
     "u": true,
     "tw": false,
-    "mo": 4
+    "mo": 4,
+    "ag": "<1"
   },
   {
     "s": "d",
@@ -33240,7 +35318,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 32 let · Gallenfieber [~]",
     "u": true,
     "tw": false,
-    "mo": 2
+    "mo": 2,
+    "ag": "30-49"
   },
   {
     "s": "d",
@@ -33256,7 +35335,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 68 let · [~]",
     "u": true,
     "tw": false,
-    "mo": 9
+    "mo": 9,
+    "ag": "50-69"
   },
   {
     "s": "d",
@@ -33272,7 +35352,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 29 let · Auszehrung [~]",
     "u": true,
     "tw": false,
-    "mo": 5
+    "mo": 5,
+    "ag": "15-29"
   },
   {
     "s": "d",
@@ -33288,7 +35369,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 31 let · Auszehrung [~]",
     "u": true,
     "tw": false,
-    "mo": 5
+    "mo": 5,
+    "ag": "30-49"
   },
   {
     "s": "d",
@@ -33304,7 +35386,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · [~] let · Schwäche [~]",
     "u": true,
     "tw": false,
-    "mo": 6
+    "mo": 6,
+    "ag": "neznano"
   },
   {
     "s": "d",
@@ -33320,7 +35403,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · [~] let · Nervenfieber [~]",
     "u": true,
     "tw": false,
-    "mo": 6
+    "mo": 6,
+    "ag": "neznano"
   },
   {
     "s": "d",
@@ -33336,7 +35420,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 2 mes. let · Schwäche [~]",
     "u": true,
     "tw": false,
-    "mo": 5
+    "mo": 5,
+    "ag": "<1"
   },
   {
     "s": "d",
@@ -33352,7 +35437,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · [~] let · Nervenfieber [~]; datum po viru med vpisi junija — kronologija v viru ni stroga",
     "u": true,
     "tw": false,
-    "mo": 5
+    "mo": 5,
+    "ag": "neznano"
   },
   {
     "s": "d",
@@ -33368,7 +35454,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 40 let · Gallenfieber [~]",
     "u": true,
     "tw": false,
-    "mo": 10
+    "mo": 10,
+    "ag": "30-49"
   },
   {
     "s": "d",
@@ -33384,7 +35471,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 72 let · Altersschwäche [~]",
     "u": true,
     "tw": false,
-    "mo": 12
+    "mo": 12,
+    "ag": "70-89"
   },
   {
     "s": "d",
@@ -33400,7 +35488,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 49 let · [~]",
     "u": true,
     "tw": false,
-    "mo": 5
+    "mo": 5,
+    "ag": "30-49"
   },
   {
     "s": "d",
@@ -33416,7 +35505,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 20 let · [~]",
     "u": true,
     "tw": false,
-    "mo": 6
+    "mo": 6,
+    "ag": "15-29"
   },
   {
     "s": "m",
@@ -33432,7 +35522,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ženin h. 18",
     "u": true,
     "tw": false,
-    "mo": 2
+    "mo": 2,
+    "ag": null
   },
   {
     "s": "m",
@@ -33448,7 +35539,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ženin h. 19",
     "u": true,
     "tw": false,
-    "mo": 2
+    "mo": 2,
+    "ag": null
   },
   {
     "s": "m",
@@ -33464,7 +35556,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ženin h. 19",
     "u": true,
     "tw": false,
-    "mo": 2
+    "mo": 2,
+    "ag": null
   },
   {
     "s": "m",
@@ -33481,7 +35574,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ženin h. 35 · nevesta h. 34",
     "u": true,
     "tw": false,
-    "mo": 2
+    "mo": 2,
+    "ag": null
   },
   {
     "s": "m",
@@ -33497,7 +35591,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ženin h. 9",
     "u": true,
     "tw": false,
-    "mo": 2
+    "mo": 2,
+    "ag": null
   },
   {
     "s": "m",
@@ -33514,7 +35609,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ženin h. 34 · nevesta h. 44",
     "u": true,
     "tw": false,
-    "mo": 2
+    "mo": 2,
+    "ag": null
   },
   {
     "s": "m",
@@ -33530,7 +35626,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ženin h. 8",
     "u": true,
     "tw": false,
-    "mo": 2
+    "mo": 2,
+    "ag": null
   },
   {
     "s": "m",
@@ -33546,7 +35643,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ženin h. 11",
     "u": true,
     "tw": false,
-    "mo": 2
+    "mo": 2,
+    "ag": null
   },
   {
     "s": "m",
@@ -33562,7 +35660,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ženin h. 11",
     "u": true,
     "tw": false,
-    "mo": 2
+    "mo": 2,
+    "ag": null
   },
   {
     "s": "b",
@@ -33578,7 +35677,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Johann Strauß · mati: Anna Wablen · botri: Markus [~], Barbara [~]",
     "u": true,
     "tw": false,
-    "mo": 5
+    "mo": 5,
+    "ag": null
   },
   {
     "s": "b",
@@ -33594,7 +35694,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Mathias Klebec · mati: Gertrud Golob · botri: Mathias Plat, Maria [~]",
     "u": true,
     "tw": false,
-    "mo": 5
+    "mo": 5,
+    "ag": null
   },
   {
     "s": "b",
@@ -33610,7 +35711,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Georg Šimic · mati: **Anna Pedirz** · botri: **Georg Pedirz**, Katharina [~]",
     "u": true,
     "tw": false,
-    "mo": 10
+    "mo": 10,
+    "ag": null
   },
   {
     "s": "b",
@@ -33626,7 +35728,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Georg Bala · mati: Katharina Gregorič · botri: Georg [~], [~]",
     "u": true,
     "tw": false,
-    "mo": 3
+    "mo": 3,
+    "ag": null
   },
   {
     "s": "b",
@@ -33642,7 +35745,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Georg Simić · mati: Theresia Klepec · botri: Mathias [~], **Anna Pedirz**",
     "u": true,
     "tw": false,
-    "mo": 10
+    "mo": 10,
+    "ag": null
   },
   {
     "s": "b",
@@ -33658,7 +35762,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Johann Lirič · mati: Maria Šunič · botri: **Markus Pedirz**, Katharina Šunič",
     "u": false,
     "tw": false,
-    "mo": 8
+    "mo": 8,
+    "ag": null
   },
   {
     "s": "b",
@@ -33674,7 +35779,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Michael Jurajščič · mati: Maria [~] · botri: **Markus Pedirz**, Maria Milch",
     "u": true,
     "tw": false,
-    "mo": 4
+    "mo": 4,
+    "ag": null
   },
   {
     "s": "b",
@@ -33690,7 +35796,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Michael Husič · mati: Maria Stubler · botri: Markus Pedirz, Eva Milch",
     "u": false,
     "tw": false,
-    "mo": 1
+    "mo": 1,
+    "ag": null
   },
   {
     "s": "b",
@@ -33706,7 +35813,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Markus Strauß · mati: Barbara Rambich · botri: **Georg Pedirz**, Maria Husič",
     "u": false,
     "tw": false,
-    "mo": 4
+    "mo": 4,
+    "ag": null
   },
   {
     "s": "b",
@@ -33722,7 +35830,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Johann Šimic · mati: Maria Jakoščič · botri: Mathias Stubler, Maria Krischan",
     "u": false,
     "tw": false,
-    "mo": 5
+    "mo": 5,
+    "ag": null
   },
   {
     "s": "b",
@@ -33738,7 +35847,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Johann Klobučar · mati: **Maria Pedirz** · botri: Markus Husič, Katharina Pedirz",
     "u": false,
     "tw": false,
-    "mo": 8
+    "mo": 8,
+    "ag": null
   },
   {
     "s": "b",
@@ -33754,7 +35864,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Michael Jakoščič · mati: Katharina Jurajščič · botri: Johann Dragoš, Katharina Klobučar",
     "u": false,
     "tw": false,
-    "mo": 12
+    "mo": 12,
+    "ag": null
   },
   {
     "s": "b",
@@ -33770,7 +35881,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Peter Weiß · mati: Maria Filak · botri: Markus Husič, Barbara [~]",
     "u": true,
     "tw": false,
-    "mo": 12
+    "mo": 12,
+    "ag": null
   },
   {
     "s": "d",
@@ -33786,7 +35898,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 2 let · Nervenfieber [~]",
     "u": true,
     "tw": false,
-    "mo": 3
+    "mo": 3,
+    "ag": "1-4"
   },
   {
     "s": "d",
@@ -33802,7 +35915,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 2 let · Fraisen [~]",
     "u": true,
     "tw": false,
-    "mo": 9
+    "mo": 9,
+    "ag": "1-4"
   },
   {
     "s": "d",
@@ -33818,7 +35932,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · ½ let · Fraisen [~]",
     "u": true,
     "tw": false,
-    "mo": 6
+    "mo": 6,
+    "ag": "<1"
   },
   {
     "s": "d",
@@ -33834,7 +35949,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 1 let · Fraisen [~]",
     "u": true,
     "tw": false,
-    "mo": 7
+    "mo": 7,
+    "ag": "1-4"
   },
   {
     "s": "d",
@@ -33850,7 +35966,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 68 let · Gallenfieber [~]",
     "u": true,
     "tw": false,
-    "mo": 1
+    "mo": 1,
+    "ag": "50-69"
   },
   {
     "s": "d",
@@ -33866,7 +35983,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 17 let · Wassersucht [~]",
     "u": true,
     "tw": false,
-    "mo": 11
+    "mo": 11,
+    "ag": "15-29"
   },
   {
     "s": "d",
@@ -33882,7 +36000,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · ¾ let · Fraisen [~]",
     "u": true,
     "tw": false,
-    "mo": 10
+    "mo": 10,
+    "ag": "<1"
   },
   {
     "s": "d",
@@ -33898,7 +36017,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 62 let · Asthma [~]",
     "u": true,
     "tw": false,
-    "mo": 8
+    "mo": 8,
+    "ag": "50-69"
   },
   {
     "s": "d",
@@ -33914,7 +36034,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 2½ let · Lungensucht [~]",
     "u": true,
     "tw": false,
-    "mo": 9
+    "mo": 9,
+    "ag": "1-4"
   },
   {
     "s": "d",
@@ -33930,7 +36051,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 41 let · Altersschwäche [~]",
     "u": true,
     "tw": false,
-    "mo": 12
+    "mo": 12,
+    "ag": "30-49"
   },
   {
     "s": "d",
@@ -33946,7 +36068,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 28 let · Wassersucht [~]",
     "u": true,
     "tw": false,
-    "mo": 9
+    "mo": 9,
+    "ag": "15-29"
   },
   {
     "s": "d",
@@ -33962,7 +36085,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · ½ let · Schwäche [~]",
     "u": true,
     "tw": false,
-    "mo": 8
+    "mo": 8,
+    "ag": "<1"
   },
   {
     "s": "d",
@@ -33978,7 +36102,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 2½ let · Nervenfieber [~]",
     "u": true,
     "tw": false,
-    "mo": 8
+    "mo": 8,
+    "ag": "1-4"
   },
   {
     "s": "d",
@@ -33994,7 +36119,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 8½ let · [~]",
     "u": true,
     "tw": false,
-    "mo": 8
+    "mo": 8,
+    "ag": "5-14"
   },
   {
     "s": "d",
@@ -34010,7 +36136,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 76 let · Gallenfieber [~]",
     "u": true,
     "tw": false,
-    "mo": 8
+    "mo": 8,
+    "ag": "70-89"
   },
   {
     "s": "d",
@@ -34026,7 +36153,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 46 let · Lungenentzündung [~]; v viru »Pedvirz« [~]",
     "u": true,
     "tw": false,
-    "mo": 3
+    "mo": 3,
+    "ag": "30-49"
   },
   {
     "s": "d",
@@ -34042,7 +36170,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 50 let · [~]",
     "u": true,
     "tw": false,
-    "mo": 8
+    "mo": 8,
+    "ag": "50-69"
   },
   {
     "s": "d",
@@ -34058,7 +36187,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 2 let · Nervenfieber [~]",
     "u": true,
     "tw": false,
-    "mo": 11
+    "mo": 11,
+    "ag": "1-4"
   },
   {
     "s": "d",
@@ -34074,7 +36204,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 3 let · Nervenfieber [~]; v viru »Pedvirz« [~]",
     "u": true,
     "tw": false,
-    "mo": 4
+    "mo": 4,
+    "ag": "1-4"
   },
   {
     "s": "d",
@@ -34090,7 +36221,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 40 let · Auszehrung [~]",
     "u": true,
     "tw": false,
-    "mo": 9
+    "mo": 9,
+    "ag": "30-49"
   },
   {
     "s": "d",
@@ -34106,7 +36238,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · ½ let · Nervenfieber [~]",
     "u": true,
     "tw": false,
-    "mo": 1
+    "mo": 1,
+    "ag": "<1"
   },
   {
     "s": "d",
@@ -34122,7 +36255,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 2 let · Ruhr [~]",
     "u": true,
     "tw": false,
-    "mo": 6
+    "mo": 6,
+    "ag": "1-4"
   },
   {
     "s": "d",
@@ -34138,7 +36272,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 37 let · Lungensucht [~]",
     "u": true,
     "tw": false,
-    "mo": 6
+    "mo": 6,
+    "ag": "30-49"
   },
   {
     "s": "d",
@@ -34154,7 +36289,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · ½ let · Nervenfieber [~]",
     "u": true,
     "tw": false,
-    "mo": 6
+    "mo": 6,
+    "ag": "<1"
   },
   {
     "s": "d",
@@ -34170,7 +36306,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 1 let · Fraisen [~]",
     "u": true,
     "tw": false,
-    "mo": 7
+    "mo": 7,
+    "ag": "1-4"
   },
   {
     "s": "d",
@@ -34186,7 +36323,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 43 let · Cholera; v viru vzrok berljiv »Cholera«",
     "u": false,
     "tw": false,
-    "mo": 8
+    "mo": 8,
+    "ag": "30-49"
   },
   {
     "s": "m",
@@ -34202,7 +36340,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ženin h. 29",
     "u": true,
     "tw": false,
-    "mo": 11
+    "mo": 11,
+    "ag": null
   },
   {
     "s": "m",
@@ -34218,7 +36357,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ženin h. 17",
     "u": true,
     "tw": false,
-    "mo": 2
+    "mo": 2,
+    "ag": null
   },
   {
     "s": "m",
@@ -34234,7 +36374,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ženin h. 18",
     "u": true,
     "tw": false,
-    "mo": 2
+    "mo": 2,
+    "ag": null
   },
   {
     "s": "m",
@@ -34250,7 +36391,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ženin h. 4",
     "u": true,
     "tw": false,
-    "mo": 2
+    "mo": 2,
+    "ag": null
   },
   {
     "s": "m",
@@ -34266,7 +36408,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ženin h. 6",
     "u": true,
     "tw": false,
-    "mo": 2
+    "mo": 2,
+    "ag": null
   },
   {
     "s": "m",
@@ -34282,7 +36425,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ženin h. 3",
     "u": true,
     "tw": false,
-    "mo": 2
+    "mo": 2,
+    "ag": null
   },
   {
     "s": "m",
@@ -34298,7 +36442,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ženin h. 26",
     "u": true,
     "tw": false,
-    "mo": 2
+    "mo": 2,
+    "ag": null
   },
   {
     "s": "m",
@@ -34314,7 +36459,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ženin h. 6",
     "u": true,
     "tw": false,
-    "mo": 2
+    "mo": 2,
+    "ag": null
   },
   {
     "s": "m",
@@ -34331,7 +36477,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ženin h. 2 · nevesta h. 18",
     "u": true,
     "tw": false,
-    "mo": 2
+    "mo": 2,
+    "ag": null
   },
   {
     "s": "m",
@@ -34347,7 +36494,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ženin h. 17",
     "u": true,
     "tw": false,
-    "mo": 2
+    "mo": 2,
+    "ag": null
   },
   {
     "s": "m",
@@ -34364,7 +36512,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ženin h. 10 · nevesta h. 23",
     "u": true,
     "tw": false,
-    "mo": 11
+    "mo": 11,
+    "ag": null
   },
   {
     "s": "m",
@@ -34381,7 +36530,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ženin h. 8 · nevesta h. 12",
     "u": true,
     "tw": false,
-    "mo": 11
+    "mo": 11,
+    "ag": null
   },
   {
     "s": "m",
@@ -34398,7 +36548,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ženin h. 43 · nevesta h. 1",
     "u": true,
     "tw": false,
-    "mo": 11
+    "mo": 11,
+    "ag": null
   },
   {
     "s": "m",
@@ -34414,7 +36565,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ženin h. 4",
     "u": true,
     "tw": false,
-    "mo": 11
+    "mo": 11,
+    "ag": null
   },
   {
     "s": "b",
@@ -34430,7 +36582,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Johann Jakoščič · mati: Eva Dragoš · botri: Mathias Dragoš, Anna Dragoš",
     "u": false,
     "tw": false,
-    "mo": 1
+    "mo": 1,
+    "ag": null
   },
   {
     "s": "b",
@@ -34446,7 +36599,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Markus Strauß · mati: Barbara Rambich · botri: Michael Husič, **Katharina Pedirz**",
     "u": false,
     "tw": false,
-    "mo": 11
+    "mo": 11,
+    "ag": null
   },
   {
     "s": "b",
@@ -34462,7 +36616,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Johann Milch · mati: Anna Šimic · botri: Michael Husič, **Anna Pedirz**",
     "u": false,
     "tw": false,
-    "mo": 7
+    "mo": 7,
+    "ag": null
   },
   {
     "s": "b",
@@ -34478,7 +36633,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: **Markus Pedirz** · mati: Margaretha Klebec · botri: Michael Husič, **Katharina Pedirz**",
     "u": false,
     "tw": false,
-    "mo": 4
+    "mo": 4,
+    "ag": null
   },
   {
     "s": "b",
@@ -34494,7 +36650,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Johann [~] · mati: Maria Šimic · botri: Johann Šimic, **Margaretha Pedirz**",
     "u": true,
     "tw": false,
-    "mo": 3
+    "mo": 3,
+    "ag": null
   },
   {
     "s": "b",
@@ -34510,7 +36667,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Johann Dragoš · mati: Anna Dragoš · botri: Peter Jakoščič, Katharina Jakoščič",
     "u": false,
     "tw": false,
-    "mo": 8
+    "mo": 8,
+    "ag": null
   },
   {
     "s": "b",
@@ -34526,7 +36684,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Mathias Pošek · mati: **Maria Pedirz** · botri: **Georg Pedirz**, Katharina [~]",
     "u": true,
     "tw": false,
-    "mo": 7
+    "mo": 7,
+    "ag": null
   },
   {
     "s": "b",
@@ -34542,7 +36701,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Michael Husič · mati: Maria Stubler · botri: Johann Milch, Maria [~]",
     "u": true,
     "tw": false,
-    "mo": 9
+    "mo": 9,
+    "ag": null
   },
   {
     "s": "b",
@@ -34558,7 +36718,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Markus [~] · mati: Anna [~] · botri: Nikolaus Milch, Katharina [~]",
     "u": true,
     "tw": false,
-    "mo": 2
+    "mo": 2,
+    "ag": null
   },
   {
     "s": "b",
@@ -34574,7 +36735,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Mathias Jakoščič · mati: **Maria Pedirz** · botri: **Peter Pedirz**, Maria [~]",
     "u": true,
     "tw": false,
-    "mo": 8
+    "mo": 8,
+    "ag": null
   },
   {
     "s": "b",
@@ -34590,7 +36752,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Markus Strauß · mati: Anna Šimic · botri: Mathias Klobučar, Katharina Šimic",
     "u": false,
     "tw": false,
-    "mo": 3
+    "mo": 3,
+    "ag": null
   },
   {
     "s": "b",
@@ -34606,7 +36769,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: **Georg Pedirz** · mati: Anna Brinc · botri: **Georg Pedirz**, Anna [~]",
     "u": true,
     "tw": false,
-    "mo": 7
+    "mo": 7,
+    "ag": null
   },
   {
     "s": "b",
@@ -34622,7 +36786,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Jakob Ruban · mati: Maria Tomašič · botri: Nikolaus Milch, **Eva Pedirz**",
     "u": false,
     "tw": false,
-    "mo": 10
+    "mo": 10,
+    "ag": null
   },
   {
     "s": "b",
@@ -34638,7 +36803,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Mathias Milch · mati: Katharina Šimic · botri: Michael Jurajščič, Barbara [~]",
     "u": true,
     "tw": false,
-    "mo": 12
+    "mo": 12,
+    "ag": null
   },
   {
     "s": "b",
@@ -34654,7 +36820,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Nikolaus Milch · mati: Margaretha Lodarič · botri: Jakob [~], Anna [~]",
     "u": true,
     "tw": false,
-    "mo": 8
+    "mo": 8,
+    "ag": null
   },
   {
     "s": "b",
@@ -34670,7 +36837,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Peter Klobučar · mati: Maria Jakoščič · botri: Mathias [~], **Maria Pedirz**",
     "u": true,
     "tw": false,
-    "mo": 11
+    "mo": 11,
+    "ag": null
   },
   {
     "s": "d",
@@ -34686,7 +36854,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 64 let · Asthma [~]",
     "u": true,
     "tw": false,
-    "mo": 10
+    "mo": 10,
+    "ag": "50-69"
   },
   {
     "s": "d",
@@ -34702,7 +36871,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 28 let · Auszehrung [~]",
     "u": true,
     "tw": false,
-    "mo": 12
+    "mo": 12,
+    "ag": "15-29"
   },
   {
     "s": "d",
@@ -34718,7 +36888,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 84 let · Altersschwäche [~]",
     "u": true,
     "tw": false,
-    "mo": 4
+    "mo": 4,
+    "ag": "70-89"
   },
   {
     "s": "d",
@@ -34734,7 +36905,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 4 let · [~]",
     "u": true,
     "tw": false,
-    "mo": 8
+    "mo": 8,
+    "ag": "1-4"
   },
   {
     "s": "d",
@@ -34750,7 +36922,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 47 let · Auszehrung [~]",
     "u": true,
     "tw": false,
-    "mo": 11
+    "mo": 11,
+    "ag": "30-49"
   },
   {
     "s": "d",
@@ -34766,7 +36939,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 17 let · Lungenentzündung [~]",
     "u": true,
     "tw": false,
-    "mo": 3
+    "mo": 3,
+    "ag": "15-29"
   },
   {
     "s": "d",
@@ -34782,7 +36956,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 40 let · [~]",
     "u": true,
     "tw": false,
-    "mo": 9
+    "mo": 9,
+    "ag": "30-49"
   },
   {
     "s": "d",
@@ -34798,7 +36973,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 3 let · Schwäche [~]",
     "u": true,
     "tw": false,
-    "mo": 9
+    "mo": 9,
+    "ag": "1-4"
   },
   {
     "s": "d",
@@ -34814,7 +36990,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 42 let · Auszehrung [~]",
     "u": true,
     "tw": false,
-    "mo": 3
+    "mo": 3,
+    "ag": "30-49"
   },
   {
     "s": "d",
@@ -34830,7 +37007,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 28 let · [~]; priimek v viru tujeroden [~], zapisan dobesedno",
     "u": true,
     "tw": false,
-    "mo": 6
+    "mo": 6,
+    "ag": "15-29"
   },
   {
     "s": "d",
@@ -34846,7 +37024,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 1 let · [~]",
     "u": true,
     "tw": false,
-    "mo": 9
+    "mo": 9,
+    "ag": "1-4"
   },
   {
     "s": "d",
@@ -34862,7 +37041,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 7 let · Wassersucht [~]",
     "u": true,
     "tw": false,
-    "mo": 11
+    "mo": 11,
+    "ag": "5-14"
   },
   {
     "s": "d",
@@ -34878,7 +37058,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 44 let · Magenfieber [~]",
     "u": true,
     "tw": false,
-    "mo": 5
+    "mo": 5,
+    "ag": "30-49"
   },
   {
     "s": "d",
@@ -34894,7 +37075,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 62 let · Asthma [~]",
     "u": true,
     "tw": false,
-    "mo": 2
+    "mo": 2,
+    "ag": "50-69"
   },
   {
     "s": "d",
@@ -34910,7 +37092,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 2 dni let · Schwäche [~]",
     "u": true,
     "tw": false,
-    "mo": 5
+    "mo": 5,
+    "ag": "<1"
   },
   {
     "s": "d",
@@ -34926,7 +37109,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 6 ted. let · Schwäche [~]; vpis v viru prečrtan [~]",
     "u": true,
     "tw": false,
-    "mo": 1
+    "mo": 1,
+    "ag": "neznano"
   },
   {
     "s": "d",
@@ -34942,7 +37126,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 1 let · Fraisen [~]",
     "u": true,
     "tw": false,
-    "mo": 7
+    "mo": 7,
+    "ag": "1-4"
   },
   {
     "s": "d",
@@ -34958,7 +37143,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 64 let · Entkräftung [~]",
     "u": true,
     "tw": false,
-    "mo": 7
+    "mo": 7,
+    "ag": "50-69"
   },
   {
     "s": "d",
@@ -34974,7 +37160,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 3 let · [~]",
     "u": true,
     "tw": false,
-    "mo": 3
+    "mo": 3,
+    "ag": "1-4"
   },
   {
     "s": "d",
@@ -34990,7 +37177,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 10 let · [~]",
     "u": true,
     "tw": false,
-    "mo": 5
+    "mo": 5,
+    "ag": "5-14"
   },
   {
     "s": "d",
@@ -35006,7 +37194,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 1 ted. let · Schwäche [~]",
     "u": true,
     "tw": false,
-    "mo": 11
+    "mo": 11,
+    "ag": "neznano"
   },
   {
     "s": "d",
@@ -35022,7 +37211,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 69 let · Entkräftung [~]",
     "u": true,
     "tw": false,
-    "mo": 3
+    "mo": 3,
+    "ag": "50-69"
   },
   {
     "s": "d",
@@ -35038,7 +37228,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 3½ let · Nervenfieber [~]",
     "u": true,
     "tw": false,
-    "mo": 4
+    "mo": 4,
+    "ag": "1-4"
   },
   {
     "s": "d",
@@ -35054,7 +37245,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 6 dni let · Schwäche [~]",
     "u": true,
     "tw": false,
-    "mo": 3
+    "mo": 3,
+    "ag": "<1"
   },
   {
     "s": "d",
@@ -35070,7 +37262,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 1 let · Fraisen [~]",
     "u": true,
     "tw": false,
-    "mo": 8
+    "mo": 8,
+    "ag": "1-4"
   },
   {
     "s": "d",
@@ -35086,7 +37279,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 10 let · Zehrfieber [~]",
     "u": true,
     "tw": false,
-    "mo": 11
+    "mo": 11,
+    "ag": "5-14"
   },
   {
     "s": "m",
@@ -35102,7 +37296,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ženin h. 18",
     "u": true,
     "tw": false,
-    "mo": 1
+    "mo": 1,
+    "ag": null
   },
   {
     "s": "m",
@@ -35119,7 +37314,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ženin h. 24 · nevesta h. 6",
     "u": true,
     "tw": false,
-    "mo": 1
+    "mo": 1,
+    "ag": null
   },
   {
     "s": "m",
@@ -35135,7 +37331,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ženin h. 42",
     "u": true,
     "tw": false,
-    "mo": 1
+    "mo": 1,
+    "ag": null
   },
   {
     "s": "m",
@@ -35151,7 +37348,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ženin h. 8",
     "u": true,
     "tw": false,
-    "mo": 1
+    "mo": 1,
+    "ag": null
   },
   {
     "s": "b",
@@ -35167,7 +37365,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Mathias Stubler · mati: **Anna Pedice** · botri: Georg Jakoščič, Eva [~]",
     "u": true,
     "tw": false,
-    "mo": 10
+    "mo": 10,
+    "ag": null
   },
   {
     "s": "b",
@@ -35183,7 +37382,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Johann Križe · mati: Katharina Simić · botri: Mathias Jakoščič, Maria Muc",
     "u": false,
     "tw": false,
-    "mo": 8
+    "mo": 8,
+    "ag": null
   },
   {
     "s": "b",
@@ -35199,7 +37399,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Johann Brinc · mati: Barbara Gabrijan · botri: Mathias [~], Maria [~]",
     "u": true,
     "tw": false,
-    "mo": 9
+    "mo": 9,
+    "ag": null
   },
   {
     "s": "b",
@@ -35215,7 +37416,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Johann Urik · mati: Maria Filak · botri: Mathias Strucel, Anna Križan",
     "u": false,
     "tw": false,
-    "mo": 5
+    "mo": 5,
+    "ag": null
   },
   {
     "s": "b",
@@ -35231,7 +37433,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Johann Štaus · mati: Anna Stubler · botri: Mathias Strucel, Maria [~]",
     "u": true,
     "tw": false,
-    "mo": 8
+    "mo": 8,
+    "ag": null
   },
   {
     "s": "b",
@@ -35247,7 +37450,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: **Johann Padirec** · mati: Maria Brinc · botri: **Georg Padirec**, Maria Klobučar",
     "u": false,
     "tw": false,
-    "mo": 10
+    "mo": 10,
+    "ag": null
   },
   {
     "s": "b",
@@ -35263,7 +37467,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Johann Filak · mati: Anna Dehlič · botri: Johann Štraus, Katharina Zilko",
     "u": false,
     "tw": false,
-    "mo": 12
+    "mo": 12,
+    "ag": null
   },
   {
     "s": "b",
@@ -35279,7 +37484,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Markus Husič · mati: Anna Stubler · botri: Johann Klobučar, Anna [~]",
     "u": true,
     "tw": false,
-    "mo": 1
+    "mo": 1,
+    "ag": null
   },
   {
     "s": "b",
@@ -35295,7 +37501,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Johann Jakoščič · mati: Maria Križan · botri: Georg Žunič, Anna Dragoš",
     "u": false,
     "tw": false,
-    "mo": 3
+    "mo": 3,
+    "ag": null
   },
   {
     "s": "b",
@@ -35311,7 +37518,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Georg Šimić · mati: Margaretha Klepec · botri: Mathias Peček, Ana Padirca",
     "u": false,
     "tw": false,
-    "mo": 8
+    "mo": 8,
+    "ag": null
   },
   {
     "s": "b",
@@ -35327,7 +37535,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: — · mati: Maria Starašinič · botri: Janko [~], Maria [~]",
     "u": true,
     "tw": false,
-    "mo": 11
+    "mo": 11,
+    "ag": null
   },
   {
     "s": "b",
@@ -35343,7 +37552,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Markus Pošek · mati: Anna Brinc · botri: Nikolaus Muc, Katharina Cajner",
     "u": false,
     "tw": false,
-    "mo": 4
+    "mo": 4,
+    "ag": null
   },
   {
     "s": "b",
@@ -35359,7 +37569,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Jakob Simić · mati: Maria Požek · botri: Johann Husič, Maria Stubler",
     "u": false,
     "tw": false,
-    "mo": 6
+    "mo": 6,
+    "ag": null
   },
   {
     "s": "d",
@@ -35373,7 +37584,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 44 let · Magenentzündung [~]",
     "u": true,
     "tw": false,
-    "mo": 12
+    "mo": 12,
+    "ag": "30-49"
   },
   {
     "s": "d",
@@ -35389,7 +37601,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 73 let · Lungenentzündung",
     "u": true,
     "tw": false,
-    "mo": 12
+    "mo": 12,
+    "ag": "70-89"
   },
   {
     "s": "d",
@@ -35405,7 +37618,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 1 let · Keuchhusten",
     "u": true,
     "tw": false,
-    "mo": 8
+    "mo": 8,
+    "ag": "1-4"
   },
   {
     "s": "d",
@@ -35421,7 +37635,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 1 let · Abzehrung",
     "u": false,
     "tw": false,
-    "mo": 9
+    "mo": 9,
+    "ag": "1-4"
   },
   {
     "s": "d",
@@ -35437,7 +37652,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 1 let · Auszehrung",
     "u": true,
     "tw": false,
-    "mo": 8
+    "mo": 8,
+    "ag": "1-4"
   },
   {
     "s": "d",
@@ -35453,7 +37669,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 66 let · [~]",
     "u": true,
     "tw": false,
-    "mo": 1
+    "mo": 1,
+    "ag": "50-69"
   },
   {
     "s": "d",
@@ -35469,7 +37686,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 46 let · Asthma; priimek v viru podoben »Pedič« [~] — zapisan kot negotovo branje, brez sklepa",
     "u": true,
     "tw": false,
-    "mo": 2
+    "mo": 2,
+    "ag": "30-49"
   },
   {
     "s": "d",
@@ -35485,7 +37703,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 66 let · Magenentzündung",
     "u": false,
     "tw": false,
-    "mo": 9
+    "mo": 9,
+    "ag": "50-69"
   },
   {
     "s": "d",
@@ -35501,7 +37720,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 3 mes. let · Keuchhusten",
     "u": false,
     "tw": false,
-    "mo": 8
+    "mo": 8,
+    "ag": "<1"
   },
   {
     "s": "d",
@@ -35517,7 +37737,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 60 let · Asthma",
     "u": false,
     "tw": false,
-    "mo": 2
+    "mo": 2,
+    "ag": "50-69"
   },
   {
     "s": "m",
@@ -35534,7 +37755,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ženin h. 7 · nevesta h. 3",
     "u": true,
     "tw": false,
-    "mo": 2
+    "mo": 2,
+    "ag": null
   },
   {
     "s": "m",
@@ -35550,7 +37772,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ženin h. 34",
     "u": false,
     "tw": false,
-    "mo": 2
+    "mo": 2,
+    "ag": null
   },
   {
     "s": "m",
@@ -35566,7 +37789,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ženin h. 44",
     "u": false,
     "tw": false,
-    "mo": 2
+    "mo": 2,
+    "ag": null
   },
   {
     "s": "m",
@@ -35582,7 +37806,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "nevesta h. 49",
     "u": false,
     "tw": false,
-    "mo": 5
+    "mo": 5,
+    "ag": null
   },
   {
     "s": "m",
@@ -35599,7 +37824,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ženin h. 32 · nevesta h. 53",
     "u": true,
     "tw": false,
-    "mo": 5
+    "mo": 5,
+    "ag": null
   },
   {
     "s": "b",
@@ -35615,7 +37841,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Johann Tomić · mati: Maria Jakoščič · botri: Georg [~], Marina [~]",
     "u": true,
     "tw": false,
-    "mo": 2
+    "mo": 2,
+    "ag": null
   },
   {
     "s": "b",
@@ -35631,7 +37858,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: **Markus Perdirec** · mati: Margaretha Klepec · botri: **Georg Perdirec**, Ana Husič",
     "u": false,
     "tw": false,
-    "mo": 8
+    "mo": 8,
+    "ag": null
   },
   {
     "s": "b",
@@ -35647,7 +37875,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Markus Krizan · mati: Anna Štegina · botri: Anton Urik, Stefan Klobučar",
     "u": false,
     "tw": false,
-    "mo": 2
+    "mo": 2,
+    "ag": null
   },
   {
     "s": "b",
@@ -35663,7 +37892,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Mathias Peček · mati: **Maria Padirec** · botri: **Georg Padirec**, Urša Novak",
     "u": false,
     "tw": false,
-    "mo": 1
+    "mo": 1,
+    "ag": null
   },
   {
     "s": "b",
@@ -35679,7 +37909,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Johann Pošek · mati: Barbara Dragos · botri: Michael Husič, Katharina Malešič",
     "u": false,
     "tw": false,
-    "mo": 8
+    "mo": 8,
+    "ag": null
   },
   {
     "s": "b",
@@ -35695,7 +37926,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: — · mati: Maria Simić · botri: Anna Filak",
     "u": false,
     "tw": true,
-    "mo": 2
+    "mo": 2,
+    "ag": null
   },
   {
     "s": "b",
@@ -35711,7 +37943,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: — · mati: Maria Simić · botri: Anna Filak",
     "u": false,
     "tw": true,
-    "mo": 2
+    "mo": 2,
+    "ag": null
   },
   {
     "s": "b",
@@ -35727,7 +37960,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Mathias Strucel · mati: Anna Krizan · botri: Anton Klobučar, Agnes Klobučar",
     "u": false,
     "tw": false,
-    "mo": 9
+    "mo": 9,
+    "ag": null
   },
   {
     "s": "b",
@@ -35743,7 +37977,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: **Georg Perdirec** · mati: Katharina Starasinić · botri: **Markus Perdirec**, **Anna Perdirec**",
     "u": false,
     "tw": false,
-    "mo": 5
+    "mo": 5,
+    "ag": null
   },
   {
     "s": "b",
@@ -35759,7 +37994,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Johann Brinc · mati: Maria Simić · botri: Mathias Stubler, **Anna Padirec**",
     "u": false,
     "tw": false,
-    "mo": 8
+    "mo": 8,
+    "ag": null
   },
   {
     "s": "b",
@@ -35775,7 +38011,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Mathias Stubler · mati: Maria Gabrijan · botri: Josip Strucel, Barbara Brinc",
     "u": false,
     "tw": false,
-    "mo": 5
+    "mo": 5,
+    "ag": null
   },
   {
     "s": "b",
@@ -35791,7 +38028,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Mathias Mihelič · mati: Katharina Simić · botri: Johann Peček, Maria Brinc",
     "u": false,
     "tw": false,
-    "mo": 11
+    "mo": 11,
+    "ag": null
   },
   {
     "s": "b",
@@ -35807,7 +38045,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Michael Jurjefčič · mati: Maria Jaklovčič · botri: **Markus Padirec**, Katharina Milik",
     "u": false,
     "tw": false,
-    "mo": 3
+    "mo": 3,
+    "ag": null
   },
   {
     "s": "b",
@@ -35823,7 +38062,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Georg Zilko · mati: Katharina Krizman · botri: **Markus Padirec**, Anna Filak",
     "u": false,
     "tw": false,
-    "mo": 3
+    "mo": 3,
+    "ag": null
   },
   {
     "s": "b",
@@ -35839,7 +38079,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Mathias Milik · mati: Helena Tome · botri: Nikola Jaklič, Anna Kurc",
     "u": false,
     "tw": false,
-    "mo": 4
+    "mo": 4,
+    "ag": null
   },
   {
     "s": "b",
@@ -35855,7 +38096,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Johann Krizan · mati: Anna Filak · botri: —",
     "u": false,
     "tw": false,
-    "mo": 7
+    "mo": 7,
+    "ag": null
   },
   {
     "s": "d",
@@ -35871,7 +38113,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 3½ let · Fraisen",
     "u": false,
     "tw": false,
-    "mo": 8
+    "mo": 8,
+    "ag": "1-4"
   },
   {
     "s": "d",
@@ -35887,7 +38130,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 60 let · Abzehrung",
     "u": false,
     "tw": false,
-    "mo": 6
+    "mo": 6,
+    "ag": "50-69"
   },
   {
     "s": "d",
@@ -35903,7 +38147,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 49 let · Zehrfieber; v viru branje priimka »Pezdirc« [~], vdova",
     "u": true,
     "tw": false,
-    "mo": 2
+    "mo": 2,
+    "ag": "30-49"
   },
   {
     "s": "d",
@@ -35919,7 +38164,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 2 dni let · Frühgeburt",
     "u": false,
     "tw": false,
-    "mo": 2
+    "mo": 2,
+    "ag": "<1"
   },
   {
     "s": "d",
@@ -35935,7 +38181,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · [~] let · [~]; ločena vrstica iste hiše in datuma — šteta posebej, brez sklepa",
     "u": true,
     "tw": false,
-    "mo": 2
+    "mo": 2,
+    "ag": "neznano"
   },
   {
     "s": "d",
@@ -35951,7 +38198,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "[~] · 0 let · Frühgeburt",
     "u": true,
     "tw": false,
-    "mo": 6
+    "mo": 6,
+    "ag": "<1"
   },
   {
     "s": "d",
@@ -35967,7 +38215,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 18 let · Kindbettfieber",
     "u": false,
     "tw": false,
-    "mo": 9
+    "mo": 9,
+    "ag": "15-29"
   },
   {
     "s": "d",
@@ -35983,7 +38232,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 8 let · Durchfall; v viru branje priimka »Pezdirc« [~]",
     "u": true,
     "tw": false,
-    "mo": 9
+    "mo": 9,
+    "ag": "5-14"
   },
   {
     "s": "d",
@@ -35999,7 +38249,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 7 mes. let · Fraisen",
     "u": false,
     "tw": false,
-    "mo": 4
+    "mo": 4,
+    "ag": "<1"
   },
   {
     "s": "d",
@@ -36015,7 +38266,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "[~] · 0 let · težek porod (v viru »schwere Entbindung«)",
     "u": true,
     "tw": false,
-    "mo": 7
+    "mo": 7,
+    "ag": "<1"
   },
   {
     "s": "m",
@@ -36032,7 +38284,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ženin h. 35 · nevesta h. 34",
     "u": false,
     "tw": false,
-    "mo": 2
+    "mo": 2,
+    "ag": null
   },
   {
     "s": "m",
@@ -36048,7 +38301,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ženin h. 37",
     "u": false,
     "tw": false,
-    "mo": 2
+    "mo": 2,
+    "ag": null
   },
   {
     "s": "m",
@@ -36065,7 +38319,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ženin h. 14 · nevesta h. 74",
     "u": false,
     "tw": false,
-    "mo": 5
+    "mo": 5,
+    "ag": null
   },
   {
     "s": "m",
@@ -36082,7 +38337,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ženin h. 27 · nevesta h. 26",
     "u": false,
     "tw": false,
-    "mo": 8
+    "mo": 8,
+    "ag": null
   },
   {
     "s": "b",
@@ -36098,7 +38354,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Johann Klobučar · mati: **Maria Perdirec** · botri: Mathias Strucel, Anna Hlebec",
     "u": false,
     "tw": false,
-    "mo": 4
+    "mo": 4,
+    "ag": null
   },
   {
     "s": "b",
@@ -36114,7 +38371,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Georg Simić · mati: Margaretha Klepec · botri: Mathias Peček, Katarina Šimić",
     "u": false,
     "tw": false,
-    "mo": 12
+    "mo": 12,
+    "ag": null
   },
   {
     "s": "b",
@@ -36130,7 +38388,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Josip Jakoščič · mati: Anna Dragos · botri: Mathias Dragos, Anna Dragos",
     "u": false,
     "tw": false,
-    "mo": 6
+    "mo": 6,
+    "ag": null
   },
   {
     "s": "b",
@@ -36146,7 +38405,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Anton Peček · mati: **Maria Perdirec** · botri: **Georg Perdirec**, Katarina Novak",
     "u": false,
     "tw": false,
-    "mo": 11
+    "mo": 11,
+    "ag": null
   },
   {
     "s": "b",
@@ -36162,7 +38422,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Markus Strauß · mati: Barbara Žarkovič · botri: **Georg Perdirec**, **Maria Perdirec**",
     "u": false,
     "tw": false,
-    "mo": 10
+    "mo": 10,
+    "ag": null
   },
   {
     "s": "b",
@@ -36178,7 +38439,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: — · mati: Katharina Strucel · botri: Mathias Žunič, Maria Brinc",
     "u": false,
     "tw": false,
-    "mo": 4
+    "mo": 4,
+    "ag": null
   },
   {
     "s": "b",
@@ -36194,7 +38456,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Johann Klobučar · mati: Maria Stabler · botri: Johann Klobučar, Anna Štraus",
     "u": false,
     "tw": false,
-    "mo": 9
+    "mo": 9,
+    "ag": null
   },
   {
     "s": "b",
@@ -36210,7 +38473,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Markus Peček · mati: Anna Brinc · botri: Georg Žunič, Maria Muc",
     "u": false,
     "tw": false,
-    "mo": 9
+    "mo": 9,
+    "ag": null
   },
   {
     "s": "b",
@@ -36226,7 +38490,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Johann Križe · mati: Katharina Simić · botri: Mathias Jakoščič, Maria Muc",
     "u": false,
     "tw": false,
-    "mo": 5
+    "mo": 5,
+    "ag": null
   },
   {
     "s": "b",
@@ -36242,7 +38507,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Mathias Malešič · mati: Barbara Brinc · botri: Georg Simić, Maria Klobučar",
     "u": false,
     "tw": false,
-    "mo": 7
+    "mo": 7,
+    "ag": null
   },
   {
     "s": "b",
@@ -36258,7 +38524,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Anton Simić · mati: Maria Peček · botri: Mathias Strucel, Maria Stubler",
     "u": false,
     "tw": false,
-    "mo": 4
+    "mo": 4,
+    "ag": null
   },
   {
     "s": "b",
@@ -36274,7 +38541,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Mathias Štraus · mati: Anna Pausic · botri: —",
     "u": false,
     "tw": false,
-    "mo": 5
+    "mo": 5,
+    "ag": null
   },
   {
     "s": "b",
@@ -36290,7 +38558,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Johann Filak · mati: Anna Dohlić · botri: Johann Štraus, Katharina Želko",
     "u": false,
     "tw": false,
-    "mo": 10
+    "mo": 10,
+    "ag": null
   },
   {
     "s": "b",
@@ -36306,7 +38575,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Andreas Totter · mati: Margaretha Strucel · botri: Wenzel Jäger, Paula Jäger",
     "u": false,
     "tw": false,
-    "mo": 12
+    "mo": 12,
+    "ag": null
   },
   {
     "s": "b",
@@ -36322,7 +38592,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Georg Žunič · mati: Katarina Peček · botri: Georg Brinc, Katarina Filak",
     "u": false,
     "tw": false,
-    "mo": 11
+    "mo": 11,
+    "ag": null
   },
   {
     "s": "b",
@@ -36338,7 +38609,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Georg Simić · mati: **Anna Perdirec** · botri: Mathias Novak, **Katharina Perdirec**",
     "u": false,
     "tw": false,
-    "mo": 3
+    "mo": 3,
+    "ag": null
   },
   {
     "s": "b",
@@ -36354,7 +38626,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Michael Husič · mati: Maria Stubler · botri: —",
     "u": false,
     "tw": false,
-    "mo": 3
+    "mo": 3,
+    "ag": null
   },
   {
     "s": "b",
@@ -36370,7 +38643,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Johann Krizan · mati: Maria Simić · botri: Josip Simić, **Margaretha Perdirec**",
     "u": false,
     "tw": false,
-    "mo": 10
+    "mo": 10,
+    "ag": null
   },
   {
     "s": "d",
@@ -36386,7 +38660,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 3 let · Magenentzündung [~]",
     "u": true,
     "tw": false,
-    "mo": 10
+    "mo": 10,
+    "ag": "1-4"
   },
   {
     "s": "d",
@@ -36402,7 +38677,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 1 let · Fraisen",
     "u": false,
     "tw": false,
-    "mo": 5
+    "mo": 5,
+    "ag": "1-4"
   },
   {
     "s": "d",
@@ -36418,7 +38694,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 69 let · Altersschwäche",
     "u": false,
     "tw": false,
-    "mo": 11
+    "mo": 11,
+    "ag": "50-69"
   },
   {
     "s": "d",
@@ -36434,7 +38711,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 30 let · Gallenfieber",
     "u": true,
     "tw": false,
-    "mo": 2
+    "mo": 2,
+    "ag": "30-49"
   },
   {
     "s": "d",
@@ -36450,7 +38728,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 58 let · Magenkrampf",
     "u": false,
     "tw": false,
-    "mo": 12
+    "mo": 12,
+    "ag": "50-69"
   },
   {
     "s": "d",
@@ -36466,7 +38745,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 28 let · Nervenfieber",
     "u": false,
     "tw": false,
-    "mo": 8
+    "mo": 8,
+    "ag": "15-29"
   },
   {
     "s": "d",
@@ -36482,7 +38762,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 2 let · Abzehrung",
     "u": false,
     "tw": false,
-    "mo": 4
+    "mo": 4,
+    "ag": "1-4"
   },
   {
     "s": "d",
@@ -36498,7 +38779,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 30 let · ob porodu (v viru »an der Entbindung«)",
     "u": false,
     "tw": false,
-    "mo": 5
+    "mo": 5,
+    "ag": "30-49"
   },
   {
     "s": "d",
@@ -36514,7 +38796,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 63 let · Gallenfieber",
     "u": true,
     "tw": false,
-    "mo": 4
+    "mo": 4,
+    "ag": "50-69"
   },
   {
     "s": "d",
@@ -36530,7 +38813,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · [~] let · Frühgeburt [~]",
     "u": true,
     "tw": false,
-    "mo": 5
+    "mo": 5,
+    "ag": "neznano"
   },
   {
     "s": "d",
@@ -36546,7 +38830,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 10 mes. let · Fraisen",
     "u": false,
     "tw": false,
-    "mo": 3
+    "mo": 3,
+    "ag": "<1"
   },
   {
     "s": "d",
@@ -36562,7 +38847,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · [~] let · padec z drevesa (v viru »vom Baum gefallen«)",
     "u": true,
     "tw": false,
-    "mo": 8
+    "mo": 8,
+    "ag": "neznano"
   },
   {
     "s": "d",
@@ -36578,7 +38864,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 58 let · [~]; v viru priimek zapisan »Pezdirc«",
     "u": true,
     "tw": false,
-    "mo": 10
+    "mo": 10,
+    "ag": "50-69"
   },
   {
     "s": "d",
@@ -36594,7 +38881,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 1 let · Fraisen",
     "u": false,
     "tw": false,
-    "mo": 1
+    "mo": 1,
+    "ag": "1-4"
   },
   {
     "s": "d",
@@ -36610,7 +38898,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 76 let · Altersschwäche",
     "u": false,
     "tw": false,
-    "mo": 8
+    "mo": 8,
+    "ag": "70-89"
   },
   {
     "s": "d",
@@ -36626,7 +38915,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "[~] · — let · Frühgeburt",
     "u": true,
     "tw": false,
-    "mo": 5
+    "mo": 5,
+    "ag": "neznano"
   },
   {
     "s": "d",
@@ -36642,7 +38932,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 5 let · Nervenfieber",
     "u": false,
     "tw": false,
-    "mo": 8
+    "mo": 8,
+    "ag": "5-14"
   },
   {
     "s": "d",
@@ -36658,7 +38949,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 23 let · Lungensucht; v viru priimek zapisan »Pezdirc«",
     "u": false,
     "tw": false,
-    "mo": 9
+    "mo": 9,
+    "ag": "15-29"
   },
   {
     "s": "d",
@@ -36674,7 +38966,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 18 let · Nervenfieber; v viru priimek zapisan »Pezdirc«",
     "u": false,
     "tw": false,
-    "mo": 12
+    "mo": 12,
+    "ag": "15-29"
   },
   {
     "s": "d",
@@ -36690,7 +38983,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "[~] · ½ ure let · Frühgeburt",
     "u": true,
     "tw": false,
-    "mo": 3
+    "mo": 3,
+    "ag": "<1"
   },
   {
     "s": "d",
@@ -36706,7 +39000,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 34 let · Typhus [~]",
     "u": true,
     "tw": false,
-    "mo": 8
+    "mo": 8,
+    "ag": "30-49"
   },
   {
     "s": "d",
@@ -36722,7 +39017,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 3 mes. let · Abmagerung",
     "u": false,
     "tw": false,
-    "mo": 8
+    "mo": 8,
+    "ag": "<1"
   },
   {
     "s": "d",
@@ -36738,7 +39034,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 47 let · Brustwassersucht [~]; v viru priimek zapisan »Pezdirc«",
     "u": true,
     "tw": false,
-    "mo": 7
+    "mo": 7,
+    "ag": "30-49"
   },
   {
     "s": "m",
@@ -36755,7 +39052,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ženin h. 21 · nevesta h. 64",
     "u": false,
     "tw": false,
-    "mo": 11
+    "mo": 11,
+    "ag": null
   },
   {
     "s": "m",
@@ -36771,7 +39069,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ženin h. 14",
     "u": false,
     "tw": false,
-    "mo": 11
+    "mo": 11,
+    "ag": null
   },
   {
     "s": "b",
@@ -36787,7 +39086,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: **Michael Perdirec** · mati: Anna Brinc · botri: Mathias Peček, Maria Jakoščič",
     "u": false,
     "tw": false,
-    "mo": 9
+    "mo": 9,
+    "ag": null
   },
   {
     "s": "b",
@@ -36803,7 +39103,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Markus Kure · mati: Anna Skala · botri: Georg Tasić, Margaretha Kralj",
     "u": false,
     "tw": false,
-    "mo": 3
+    "mo": 3,
+    "ag": null
   },
   {
     "s": "b",
@@ -36819,7 +39120,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Johann Štraus · mati: Anna Stubler · botri: Mathias Stancel, Maria Husič",
     "u": false,
     "tw": false,
-    "mo": 4
+    "mo": 4,
+    "ag": null
   },
   {
     "s": "b",
@@ -36835,7 +39137,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Georg Želko · mati: Katharina Krizan · botri: Johann Filak, **Margaretha Pedirec**",
     "u": false,
     "tw": false,
-    "mo": 10
+    "mo": 10,
+    "ag": null
   },
   {
     "s": "b",
@@ -36851,7 +39154,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Peter Urik · mati: Maria Filak · botri: Mathias Strucel, Anna Krizan",
     "u": false,
     "tw": false,
-    "mo": 8
+    "mo": 8,
+    "ag": null
   },
   {
     "s": "b",
@@ -36867,7 +39171,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Johann Klobučar · mati: Maria Jakoščič · botri: Johann Pezdirec, Agnes Strucel",
     "u": false,
     "tw": false,
-    "mo": 9
+    "mo": 9,
+    "ag": null
   },
   {
     "s": "b",
@@ -36883,7 +39188,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Johann Križe · mati: Katharina Jahlič · botri: Nikolaus Muc, Anna Kralj",
     "u": false,
     "tw": false,
-    "mo": 9
+    "mo": 9,
+    "ag": null
   },
   {
     "s": "b",
@@ -36899,7 +39205,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Johann Jakoščič · mati: Maria Krizan · botri: Johann Dragos, Katarina Žunič",
     "u": false,
     "tw": false,
-    "mo": 6
+    "mo": 6,
+    "ag": null
   },
   {
     "s": "b",
@@ -36915,7 +39222,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Johann Brinc · mati: Barbara Gabrijan · botri: Mathias Stubler, Maria Strucelj",
     "u": false,
     "tw": false,
-    "mo": 9
+    "mo": 9,
+    "ag": null
   },
   {
     "s": "b",
@@ -36931,7 +39239,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Michael Husič · mati: Maria Stubler · botri: Johann Milik, **Maria Pedirec**",
     "u": false,
     "tw": false,
-    "mo": 8
+    "mo": 8,
+    "ag": null
   },
   {
     "s": "b",
@@ -36947,7 +39256,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: **Josip Perdirec** · mati: Maria Brinc · botri: Peter Klobučar, **Urša Perdirec**",
     "u": false,
     "tw": false,
-    "mo": 11
+    "mo": 11,
+    "ag": null
   },
   {
     "s": "b",
@@ -36963,7 +39273,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Mathias Strauß · mati: Katharina Klobučar · botri: Jakob Simić, Anna Simić",
     "u": false,
     "tw": false,
-    "mo": 12
+    "mo": 12,
+    "ag": null
   },
   {
     "s": "b",
@@ -36979,7 +39290,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Johann Simić · mati: Anna Milch · botri: Markus Štraus, Maria Klobučar",
     "u": false,
     "tw": false,
-    "mo": 1
+    "mo": 1,
+    "ag": null
   },
   {
     "s": "d",
@@ -36995,7 +39307,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 59 let · Entkräftung",
     "u": false,
     "tw": false,
-    "mo": 5
+    "mo": 5,
+    "ag": "50-69"
   },
   {
     "s": "d",
@@ -37011,7 +39324,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 64 let · Lungenlähmung; v viru priimek zapisan »Pezdirc«, stan »Auszügler«",
     "u": false,
     "tw": false,
-    "mo": 5
+    "mo": 5,
+    "ag": "50-69"
   },
   {
     "s": "d",
@@ -37027,7 +39341,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 23 let · Kindbettfieber",
     "u": false,
     "tw": false,
-    "mo": 10
+    "mo": 10,
+    "ag": "15-29"
   },
   {
     "s": "d",
@@ -37043,7 +39358,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 6 dni let · Convulsionen",
     "u": false,
     "tw": false,
-    "mo": 12
+    "mo": 12,
+    "ag": "<1"
   },
   {
     "s": "d",
@@ -37059,7 +39375,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 37 let · Kindbettfieber",
     "u": false,
     "tw": false,
-    "mo": 12
+    "mo": 12,
+    "ag": "30-49"
   },
   {
     "s": "d",
@@ -37075,7 +39392,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 8 mes. let · Würmer",
     "u": false,
     "tw": false,
-    "mo": 5
+    "mo": 5,
+    "ag": "<1"
   },
   {
     "s": "d",
@@ -37091,7 +39409,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 40 let · Brustkrankheit [~]",
     "u": true,
     "tw": false,
-    "mo": 2
+    "mo": 2,
+    "ag": "30-49"
   },
   {
     "s": "d",
@@ -37107,7 +39426,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 27 let · Wassersucht",
     "u": false,
     "tw": false,
-    "mo": 1
+    "mo": 1,
+    "ag": "15-29"
   },
   {
     "s": "d",
@@ -37123,7 +39443,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 54 let · Abzehrung [~]; v viru priimek zapisan »Pezdirc«",
     "u": true,
     "tw": false,
-    "mo": 11
+    "mo": 11,
+    "ag": "50-69"
   },
   {
     "s": "m",
@@ -37140,7 +39461,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ženin h. 44 · nevesta h. 56",
     "u": false,
     "tw": false,
-    "mo": 2
+    "mo": 2,
+    "ag": null
   },
   {
     "s": "m",
@@ -37157,7 +39479,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ženin h. 64 · nevesta h. 53",
     "u": false,
     "tw": false,
-    "mo": 1
+    "mo": 1,
+    "ag": null
   },
   {
     "s": "b",
@@ -37173,7 +39496,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Markus Krizan · mati: Anna Štegina · botri: Mathias Klobučar, Maria Jakše",
     "u": false,
     "tw": false,
-    "mo": 1
+    "mo": 1,
+    "ag": null
   },
   {
     "s": "b",
@@ -37189,7 +39513,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Mathias Peček · mati: **Maria Pezdirec** · botri: **Georg Pezdirec**, Katarina Novak",
     "u": false,
     "tw": false,
-    "mo": 12
+    "mo": 12,
+    "ag": null
   },
   {
     "s": "b",
@@ -37205,7 +39530,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Mathias Verbiščar · mati: **Anna Pezdirec** · botri: **Peter Pezdirec**, Maria Požek",
     "u": false,
     "tw": false,
-    "mo": 3
+    "mo": 3,
+    "ag": null
   },
   {
     "s": "b",
@@ -37221,7 +39547,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Markus Peček · mati: Anna Brinc · botri: Anton Žilko, Maria Muc",
     "u": false,
     "tw": false,
-    "mo": 5
+    "mo": 5,
+    "ag": null
   },
   {
     "s": "b",
@@ -37237,7 +39564,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Johann Dragos · mati: Anna Dragos · botri: Anton Jakoščič, Katarina Jakoščič",
     "u": false,
     "tw": false,
-    "mo": 3
+    "mo": 3,
+    "ag": null
   },
   {
     "s": "b",
@@ -37253,7 +39581,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: **Georg Pezdirec** · mati: Katharina Starasinić · botri: **Markus Pezdirec**, **Maria Pezdirec**",
     "u": false,
     "tw": true,
-    "mo": 4
+    "mo": 4,
+    "ag": null
   },
   {
     "s": "b",
@@ -37269,7 +39598,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: **Georg Pezdirec** · mati: Katharina Starasinić · botri: **Markus Pezdirec**, **Maria Pezdirec**",
     "u": false,
     "tw": true,
-    "mo": 4
+    "mo": 4,
+    "ag": null
   },
   {
     "s": "b",
@@ -37285,7 +39615,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: **Markus Pezdirec** · mati: Margaretha Klepec · botri: **Georg Pezdirec**, Anna Husič",
     "u": false,
     "tw": false,
-    "mo": 5
+    "mo": 5,
+    "ag": null
   },
   {
     "s": "b",
@@ -37301,7 +39632,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Mathias Krucel · mati: Agnes Klobučar · botri: Peter Klobučar, Katarina Kralj",
     "u": false,
     "tw": false,
-    "mo": 2
+    "mo": 2,
+    "ag": null
   },
   {
     "s": "b",
@@ -37317,7 +39649,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Mathias Brinc · mati: Maria Milch · botri: Mathias Peček, Maria Stabler",
     "u": false,
     "tw": false,
-    "mo": 12
+    "mo": 12,
+    "ag": null
   },
   {
     "s": "b",
@@ -37333,7 +39666,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Ivan Filak · mati: Anna Dehlič · botri: Georg Želko, Anna Kraus",
     "u": false,
     "tw": false,
-    "mo": 10
+    "mo": 10,
+    "ag": null
   },
   {
     "s": "b",
@@ -37349,7 +39683,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Georg Simić · mati: Theresia Klepec · botri: Mathias Peček, **Anna Pezdirec**",
     "u": false,
     "tw": false,
-    "mo": 12
+    "mo": 12,
+    "ag": null
   },
   {
     "s": "d",
@@ -37365,7 +39700,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 3 let · Ruhr",
     "u": false,
     "tw": false,
-    "mo": 10
+    "mo": 10,
+    "ag": "1-4"
   },
   {
     "s": "d",
@@ -37381,7 +39717,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 57 let · Abzehrung",
     "u": false,
     "tw": false,
-    "mo": 7
+    "mo": 7,
+    "ag": "50-69"
   },
   {
     "s": "d",
@@ -37397,7 +39734,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 47 let · Wassersucht",
     "u": false,
     "tw": false,
-    "mo": 3
+    "mo": 3,
+    "ag": "30-49"
   },
   {
     "s": "d",
@@ -37413,7 +39751,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 12 let · Abzehrung",
     "u": false,
     "tw": false,
-    "mo": 8
+    "mo": 8,
+    "ag": "5-14"
   },
   {
     "s": "d",
@@ -37429,7 +39768,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 2 let · Fraisen",
     "u": false,
     "tw": false,
-    "mo": 12
+    "mo": 12,
+    "ag": "1-4"
   },
   {
     "s": "d",
@@ -37445,7 +39785,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 74½ let · Altersschwäche [~]; v viru priimek zapisan »Pezdirc«",
     "u": true,
     "tw": false,
-    "mo": 4
+    "mo": 4,
+    "ag": "70-89"
   },
   {
     "s": "d",
@@ -37461,7 +39802,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 2 dni let · Schwäche; v viru priimek zapisan »Pezdirc«",
     "u": false,
     "tw": false,
-    "mo": 4
+    "mo": 4,
+    "ag": "<1"
   },
   {
     "s": "d",
@@ -37477,7 +39819,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 5 dni let · Schwäche; v viru priimek zapisan »Pezdirc«",
     "u": false,
     "tw": false,
-    "mo": 4
+    "mo": 4,
+    "ag": "<1"
   },
   {
     "s": "d",
@@ -37493,7 +39836,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 15 let · Abzehrung",
     "u": true,
     "tw": false,
-    "mo": 7
+    "mo": 7,
+    "ag": "15-29"
   },
   {
     "s": "d",
@@ -37509,7 +39853,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 46 let · Lungenentzündung",
     "u": false,
     "tw": false,
-    "mo": 3
+    "mo": 3,
+    "ag": "30-49"
   },
   {
     "s": "m",
@@ -37525,7 +39870,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ženin h. 72",
     "u": false,
     "tw": false,
-    "mo": 1
+    "mo": 1,
+    "ag": null
   },
   {
     "s": "m",
@@ -37542,7 +39888,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ženin h. 60 · nevesta h. 7",
     "u": false,
     "tw": false,
-    "mo": 1
+    "mo": 1,
+    "ag": null
   },
   {
     "s": "m",
@@ -37559,7 +39906,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ženin h. 24 · nevesta h. 71",
     "u": false,
     "tw": false,
-    "mo": 2
+    "mo": 2,
+    "ag": null
   },
   {
     "s": "b",
@@ -37575,7 +39923,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Marko Kraus · mati: Katharina Dragos · botri: Mathias Krucel, Maria Dragos",
     "u": false,
     "tw": false,
-    "mo": 1
+    "mo": 1,
+    "ag": null
   },
   {
     "s": "b",
@@ -37591,7 +39940,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Johann Brinc · mati: Maria Simić · botri: **Marko Pezdirec**, Maria Stabler",
     "u": false,
     "tw": false,
-    "mo": 8
+    "mo": 8,
+    "ag": null
   },
   {
     "s": "b",
@@ -37607,7 +39957,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Mathias Strucel · mati: Agnes Klobučar · botri: Peter Klobučar, Katarina Štraus",
     "u": false,
     "tw": false,
-    "mo": 7
+    "mo": 7,
+    "ag": null
   },
   {
     "s": "b",
@@ -37623,7 +39974,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Michael Husič · mati: Anna Filak · botri: Mathias Dehlič, Maria Urik",
     "u": false,
     "tw": false,
-    "mo": 9
+    "mo": 9,
+    "ag": null
   },
   {
     "s": "b",
@@ -37639,7 +39991,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Miko Željko · mati: Anna Žunič · botri: Peter Jakoščič, Katarina Jakoščič",
     "u": false,
     "tw": false,
-    "mo": 2
+    "mo": 2,
+    "ag": null
   },
   {
     "s": "b",
@@ -37655,7 +40008,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Marko Kraus · mati: Barbara Žarkovič · botri: Michael Husič, **Katharina Pezdirec**",
     "u": false,
     "tw": false,
-    "mo": 11
+    "mo": 11,
+    "ag": null
   },
   {
     "s": "b",
@@ -37671,7 +40025,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Georg Simić · mati: **Anna Pezdirec** · botri: **Georg Pezdirec**, Katarina Novak",
     "u": false,
     "tw": false,
-    "mo": 2
+    "mo": 2,
+    "ag": null
   },
   {
     "s": "b",
@@ -37687,7 +40042,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Peter Brinc · mati: Anna Kraus · botri: Josip Krucel, Anna Peček",
     "u": false,
     "tw": false,
-    "mo": 3
+    "mo": 3,
+    "ag": null
   },
   {
     "s": "b",
@@ -37703,7 +40059,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Mathias Milch · mati: Katarina Simić · botri: Michael Jurjefčič, Barbara Peček",
     "u": false,
     "tw": false,
-    "mo": 12
+    "mo": 12,
+    "ag": null
   },
   {
     "s": "b",
@@ -37719,7 +40076,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Michael Jakoščič · mati: Katarina Jurajščič · botri: Ivan Dragos, Katarina Klobučar",
     "u": false,
     "tw": false,
-    "mo": 1
+    "mo": 1,
+    "ag": null
   },
   {
     "s": "b",
@@ -37735,7 +40093,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Johann Simić · mati: Maria Jakoščič · botri: Johann Krizan, Maria Huber",
     "u": false,
     "tw": false,
-    "mo": 1
+    "mo": 1,
+    "ag": null
   },
   {
     "s": "b",
@@ -37751,7 +40110,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Johann Peček · mati: Barbara Verbiščar · botri: Ivan Kralj, Katarina Milch",
     "u": false,
     "tw": false,
-    "mo": 1
+    "mo": 1,
+    "ag": null
   },
   {
     "s": "b",
@@ -37767,7 +40127,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Andreas Totter · mati: Margaretha Krucelj · botri: [~]",
     "u": true,
     "tw": false,
-    "mo": 7
+    "mo": 7,
+    "ag": null
   },
   {
     "s": "b",
@@ -37783,7 +40144,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Peter Simić · mati: Maria Peček · botri: Mathias Krucel, Maria Stabler",
     "u": false,
     "tw": false,
-    "mo": 1
+    "mo": 1,
+    "ag": null
   },
   {
     "s": "b",
@@ -37799,7 +40161,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Mathias Verbiščar · mati: **Anna Pezdirec** · botri: —",
     "u": false,
     "tw": false,
-    "mo": 10
+    "mo": 10,
+    "ag": null
   },
   {
     "s": "b",
@@ -37815,7 +40178,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Mathias Jakoščič · mati: **Maria Pezdirec** · botri: **Michael Pezdirec**, Maria Peček",
     "u": false,
     "tw": false,
-    "mo": 9
+    "mo": 9,
+    "ag": null
   },
   {
     "s": "d",
@@ -37831,7 +40195,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 10 let · Zahnfieber [~]; v viru opomba o nezakonskem otroku [~]",
     "u": true,
     "tw": false,
-    "mo": 4
+    "mo": 4,
+    "ag": "5-14"
   },
   {
     "s": "d",
@@ -37847,7 +40212,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 66 let · Abzehrung",
     "u": true,
     "tw": false,
-    "mo": 10
+    "mo": 10,
+    "ag": "50-69"
   },
   {
     "s": "d",
@@ -37863,7 +40229,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 2 let · Wassersucht",
     "u": false,
     "tw": false,
-    "mo": 3
+    "mo": 3,
+    "ag": "1-4"
   },
   {
     "s": "d",
@@ -37879,7 +40246,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 57 let · Lungenlähmung",
     "u": false,
     "tw": false,
-    "mo": 3
+    "mo": 3,
+    "ag": "50-69"
   },
   {
     "s": "d",
@@ -37895,7 +40263,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 28 let · Typhus",
     "u": false,
     "tw": false,
-    "mo": 9
+    "mo": 9,
+    "ag": "15-29"
   },
   {
     "s": "d",
@@ -37911,7 +40280,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 1½ let · Wassersucht [~]",
     "u": true,
     "tw": false,
-    "mo": 4
+    "mo": 4,
+    "ag": "1-4"
   },
   {
     "s": "d",
@@ -37927,7 +40297,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 72 let · Marasmus senilis",
     "u": true,
     "tw": false,
-    "mo": 1
+    "mo": 1,
+    "ag": "70-89"
   },
   {
     "s": "d",
@@ -37943,7 +40314,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 4 let · Durchfall",
     "u": false,
     "tw": false,
-    "mo": 9
+    "mo": 9,
+    "ag": "1-4"
   },
   {
     "s": "d",
@@ -37959,7 +40331,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "[~] · — let · v viru »nothgetauftes Kind« [~]",
     "u": true,
     "tw": false,
-    "mo": 10
+    "mo": 10,
+    "ag": "neznano"
   },
   {
     "s": "m",
@@ -37976,7 +40349,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ženin h. 30 · nevesta h. 28",
     "u": false,
     "tw": false,
-    "mo": 11
+    "mo": 11,
+    "ag": null
   },
   {
     "s": "b",
@@ -37992,7 +40366,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Johann Štraus · mati: Anna Stubler · botri: Mathias Kugelj, Maria Husič",
     "u": false,
     "tw": false,
-    "mo": 4
+    "mo": 4,
+    "ag": null
   },
   {
     "s": "b",
@@ -38008,7 +40383,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Markus Kraus · mati: Katarina Dragos · botri: Mathias Krucel, Maria Dragos",
     "u": false,
     "tw": false,
-    "mo": 10
+    "mo": 10,
+    "ag": null
   },
   {
     "s": "b",
@@ -38024,7 +40400,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: **Michael Pezdirec** · mati: Anna Brinc · botri: Mathias Peček, Maria Jakoščič",
     "u": false,
     "tw": false,
-    "mo": 10
+    "mo": 10,
+    "ag": null
   },
   {
     "s": "b",
@@ -38040,7 +40417,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Mathias Peček · mati: **Maria Perdirec** · botri: **Georg Perdirec**, Katarina Novak",
     "u": false,
     "tw": false,
-    "mo": 11
+    "mo": 11,
+    "ag": null
   },
   {
     "s": "b",
@@ -38056,7 +40434,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Peter Klobučar · mati: Maria Jakoščič · botri: **Johann Pezdirec**, Agnes Strucel",
     "u": false,
     "tw": false,
-    "mo": 6
+    "mo": 6,
+    "ag": null
   },
   {
     "s": "b",
@@ -38072,7 +40451,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Markus Peček · mati: Anna Brinc · botri: Nikolaus Muc, Anna Želko",
     "u": false,
     "tw": false,
-    "mo": 10
+    "mo": 10,
+    "ag": null
   },
   {
     "s": "b",
@@ -38088,7 +40468,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Georg Jaklevič · mati: Maria Totter · botri: Georg Klepec, Margaretha Klepec",
     "u": false,
     "tw": false,
-    "mo": 11
+    "mo": 11,
+    "ag": null
   },
   {
     "s": "b",
@@ -38104,7 +40485,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: — · mati: Maria Stipanič · botri: **Georg Pezdirec**, Maria Peček",
     "u": false,
     "tw": false,
-    "mo": 3
+    "mo": 3,
+    "ag": null
   },
   {
     "s": "b",
@@ -38120,7 +40502,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: — · mati: Anna Černič · botri: **Johann Pezdirec**, Anna Husič",
     "u": false,
     "tw": false,
-    "mo": 6
+    "mo": 6,
+    "ag": null
   },
   {
     "s": "b",
@@ -38136,7 +40519,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Michael Husič · mati: Maria Stubler · botri: Johann Milek, **Margaretha Pezdirec**",
     "u": false,
     "tw": false,
-    "mo": 11
+    "mo": 11,
+    "ag": null
   },
   {
     "s": "b",
@@ -38152,7 +40536,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Nikolaus Želko · mati: Anna Žunič · botri: Peter Jakoščič, Katarina Jakoščič",
     "u": false,
     "tw": false,
-    "mo": 6
+    "mo": 6,
+    "ag": null
   },
   {
     "s": "b",
@@ -38168,7 +40553,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Johann Križe · mati: Katharina Jahlič · botri: Nikolaus Muc, Maria Krucel",
     "u": false,
     "tw": false,
-    "mo": 7
+    "mo": 7,
+    "ag": null
   },
   {
     "s": "b",
@@ -38184,7 +40570,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Johann Filak · mati: Anna Dehlić · botri: Georg Želko, Maria Urh",
     "u": false,
     "tw": false,
-    "mo": 9
+    "mo": 9,
+    "ag": null
   },
   {
     "s": "b",
@@ -38200,7 +40587,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Peter Urik · mati: Maria Filak · botri: Mathias Strucel, Anna Krizan",
     "u": false,
     "tw": false,
-    "mo": 11
+    "mo": 11,
+    "ag": null
   },
   {
     "s": "d",
@@ -38216,7 +40604,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 43 let · [~]; v opombi vira pripis, ki se bere »erhängt« [~] — zapisan kot negotovo branje, brez sklepa",
     "u": true,
     "tw": false,
-    "mo": 2
+    "mo": 2,
+    "ag": "30-49"
   },
   {
     "s": "d",
@@ -38232,7 +40621,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 4 let · Fraisen",
     "u": false,
     "tw": false,
-    "mo": 6
+    "mo": 6,
+    "ag": "1-4"
   },
   {
     "s": "d",
@@ -38248,7 +40638,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 5 let · Asthma [~]",
     "u": true,
     "tw": false,
-    "mo": 5
+    "mo": 5,
+    "ag": "5-14"
   },
   {
     "s": "d",
@@ -38264,7 +40655,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 34 let · Gehirnentzündung",
     "u": false,
     "tw": false,
-    "mo": 1
+    "mo": 1,
+    "ag": "30-49"
   },
   {
     "s": "d",
@@ -38280,7 +40672,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 65 let · Asthma",
     "u": false,
     "tw": false,
-    "mo": 3
+    "mo": 3,
+    "ag": "50-69"
   },
   {
     "s": "d",
@@ -38296,7 +40689,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 33 let · Magenbrand [~]",
     "u": true,
     "tw": false,
-    "mo": 5
+    "mo": 5,
+    "ag": "30-49"
   },
   {
     "s": "d",
@@ -38312,7 +40706,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 3 let · Durchfall",
     "u": false,
     "tw": false,
-    "mo": 7
+    "mo": 7,
+    "ag": "1-4"
   },
   {
     "s": "m",
@@ -38328,7 +40723,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ženin h. 40",
     "u": false,
     "tw": false,
-    "mo": 2
+    "mo": 2,
+    "ag": null
   },
   {
     "s": "m",
@@ -38345,7 +40741,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ženin h. 68 · nevesta h. 67",
     "u": false,
     "tw": false,
-    "mo": 2
+    "mo": 2,
+    "ag": null
   },
   {
     "s": "m",
@@ -38361,7 +40758,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ženin h. 5",
     "u": false,
     "tw": false,
-    "mo": 2
+    "mo": 2,
+    "ag": null
   },
   {
     "s": "b",
@@ -38377,7 +40775,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Johann Peček · mati: Barbara Verbiščar · botri: Mathias Milek, Margaretha Kralj",
     "u": false,
     "tw": true,
-    "mo": 8
+    "mo": 8,
+    "ag": null
   },
   {
     "s": "b",
@@ -38393,7 +40792,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Johann Peček · mati: Barbara Verbiščar · botri: Mathias Milek, Margaretha Kralj",
     "u": false,
     "tw": true,
-    "mo": 8
+    "mo": 8,
+    "ag": null
   },
   {
     "s": "b",
@@ -38409,7 +40809,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Johann Stabler · mati: Maria Harasinić · botri: Mathias Milch, Maria Stabler",
     "u": false,
     "tw": false,
-    "mo": 10
+    "mo": 10,
+    "ag": null
   },
   {
     "s": "b",
@@ -38425,7 +40826,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Mathias Dehlić · mati: Maria Husič · botri: Anton Brodarič, Maria Stabler",
     "u": false,
     "tw": false,
-    "mo": 10
+    "mo": 10,
+    "ag": null
   },
   {
     "s": "b",
@@ -38441,7 +40843,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Markus Kure · mati: Anna Skala · botri: Georg Tasić, Margaretha Kralj",
     "u": false,
     "tw": false,
-    "mo": 11
+    "mo": 11,
+    "ag": null
   },
   {
     "s": "b",
@@ -38457,7 +40860,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Peter Brinc · mati: Anna Štraus · botri: Josip Strucel, Anna Peček",
     "u": false,
     "tw": false,
-    "mo": 12
+    "mo": 12,
+    "ag": null
   },
   {
     "s": "b",
@@ -38473,7 +40877,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Mathias Verbiščar · mati: **Anna Pezdirec** · botri: **Michael Pezdirec**, Maria Peček",
     "u": false,
     "tw": false,
-    "mo": 2
+    "mo": 2,
+    "ag": null
   },
   {
     "s": "b",
@@ -38489,7 +40894,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Joanes Krucelj · mati: Maria Harasinić · botri: Mathias Krucelj, Margaretha Totter",
     "u": false,
     "tw": false,
-    "mo": 7
+    "mo": 7,
+    "ag": null
   },
   {
     "s": "b",
@@ -38505,7 +40911,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Johann Urh · mati: Maria Peček · botri: Nikolaus Muc, Maria Peček",
     "u": false,
     "tw": false,
-    "mo": 2
+    "mo": 2,
+    "ag": null
   },
   {
     "s": "b",
@@ -38521,7 +40928,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Mathias Jakoščič · mati: **Maria Pezdirec** · botri: **Michael Pezdirec**, Maria Peček",
     "u": false,
     "tw": false,
-    "mo": 4
+    "mo": 4,
+    "ag": null
   },
   {
     "s": "b",
@@ -38537,7 +40945,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Ivan Križan · mati: Maria Simić · botri: —",
     "u": false,
     "tw": false,
-    "mo": 2
+    "mo": 2,
+    "ag": null
   },
   {
     "s": "b",
@@ -38553,7 +40962,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Georg Želko · mati: Katarina Krizan · botri: Ivan Filak, **Margaretha Pezdirec**",
     "u": false,
     "tw": false,
-    "mo": 11
+    "mo": 11,
+    "ag": null
   },
   {
     "s": "b",
@@ -38569,7 +40979,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: **Markus Pezdirec** · mati: Margaretha Klepec · botri: **Jure Pezdirec**, Maria Husič",
     "u": false,
     "tw": false,
-    "mo": 2
+    "mo": 2,
+    "ag": null
   },
   {
     "s": "b",
@@ -38585,7 +40996,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Markus Krizan · mati: Anna Štegina · botri: Peter Urik, Margaretha Klobučar",
     "u": false,
     "tw": false,
-    "mo": 2
+    "mo": 2,
+    "ag": null
   },
   {
     "s": "b",
@@ -38601,7 +41013,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Mathias Krucel · mati: Agnes Klobučar · botri: Martin Kraus, Maria Klobučar",
     "u": false,
     "tw": false,
-    "mo": 1
+    "mo": 1,
+    "ag": null
   },
   {
     "s": "b",
@@ -38617,7 +41030,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Joanes Dragos · mati: Anna Dragos · botri: Peter Jakoščič, Katarina Jakoščič",
     "u": false,
     "tw": false,
-    "mo": 1
+    "mo": 1,
+    "ag": null
   },
   {
     "s": "b",
@@ -38633,7 +41047,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Mathias Brinc · mati: Maria Milch · botri: Mathias Stabler, Maria Peček",
     "u": false,
     "tw": false,
-    "mo": 1
+    "mo": 1,
+    "ag": null
   },
   {
     "s": "d",
@@ -38649,7 +41064,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 1 mes. let · Schwäche",
     "u": false,
     "tw": false,
-    "mo": 9
+    "mo": 9,
+    "ag": "<1"
   },
   {
     "s": "d",
@@ -38665,7 +41081,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 63 let · Altersschwäche",
     "u": false,
     "tw": false,
-    "mo": 5
+    "mo": 5,
+    "ag": "50-69"
   },
   {
     "s": "d",
@@ -38681,7 +41098,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 64 let · Altersschwäche",
     "u": false,
     "tw": false,
-    "mo": 5
+    "mo": 5,
+    "ag": "50-69"
   },
   {
     "s": "d",
@@ -38697,7 +41115,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 1 let · Fraisen",
     "u": false,
     "tw": false,
-    "mo": 5
+    "mo": 5,
+    "ag": "1-4"
   },
   {
     "s": "d",
@@ -38713,7 +41132,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 17 [~] let · Abzehrung; v viru priimek zapisan »Pezdirc«",
     "u": true,
     "tw": false,
-    "mo": 12
+    "mo": 12,
+    "ag": "15-29"
   },
   {
     "s": "d",
@@ -38729,7 +41149,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 1½ mes. let · Schwäche",
     "u": false,
     "tw": false,
-    "mo": 9
+    "mo": 9,
+    "ag": "<1"
   },
   {
     "s": "d",
@@ -38745,7 +41166,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 6 mes. let · Fraisen",
     "u": false,
     "tw": false,
-    "mo": 5
+    "mo": 5,
+    "ag": "<1"
   },
   {
     "s": "d",
@@ -38761,7 +41183,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 1 let · Abzehrung",
     "u": false,
     "tw": false,
-    "mo": 6
+    "mo": 6,
+    "ag": "1-4"
   },
   {
     "s": "d",
@@ -38777,7 +41200,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 2 let · Wassersucht; kraj v viru »Griblje« z dodatkom [~]",
     "u": true,
     "tw": false,
-    "mo": 3
+    "mo": 3,
+    "ag": "1-4"
   },
   {
     "s": "d",
@@ -38793,7 +41217,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "[~] · — let · v viru »nothgetauftes Kind«",
     "u": true,
     "tw": false,
-    "mo": 2
+    "mo": 2,
+    "ag": "neznano"
   },
   {
     "s": "d",
@@ -38809,7 +41234,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 70 let · Altersschwäche",
     "u": false,
     "tw": false,
-    "mo": 4
+    "mo": 4,
+    "ag": "70-89"
   },
   {
     "s": "d",
@@ -38825,7 +41251,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 73 let · Altersschwäche",
     "u": false,
     "tw": false,
-    "mo": 3
+    "mo": 3,
+    "ag": "70-89"
   },
   {
     "s": "d",
@@ -38841,7 +41268,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "[~] · ½ ure let · Frühgeburt",
     "u": true,
     "tw": false,
-    "mo": 12
+    "mo": 12,
+    "ag": "<1"
   },
   {
     "s": "d",
@@ -38857,7 +41285,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 22 let · Abzehrung",
     "u": false,
     "tw": false,
-    "mo": 5
+    "mo": 5,
+    "ag": "15-29"
   },
   {
     "s": "d",
@@ -38873,7 +41302,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 57 let · Asthma",
     "u": true,
     "tw": false,
-    "mo": 3
+    "mo": 3,
+    "ag": "50-69"
   },
   {
     "s": "d",
@@ -38889,7 +41319,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 63 let · Asthma",
     "u": false,
     "tw": false,
-    "mo": 3
+    "mo": 3,
+    "ag": "50-69"
   },
   {
     "s": "d",
@@ -38905,7 +41336,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 56 let · Gehirnentzündung",
     "u": false,
     "tw": false,
-    "mo": 5
+    "mo": 5,
+    "ag": "50-69"
   },
   {
     "s": "d",
@@ -38921,7 +41353,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 6 mes. let · Schwäche [~]; v viru priimek zapisan »Pezdirc«",
     "u": true,
     "tw": false,
-    "mo": 4
+    "mo": 4,
+    "ag": "<1"
   },
   {
     "s": "m",
@@ -38937,7 +41370,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ženin h. 33",
     "u": false,
     "tw": false,
-    "mo": 4
+    "mo": 4,
+    "ag": null
   },
   {
     "s": "m",
@@ -38953,7 +41387,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "nevesta h. 19",
     "u": false,
     "tw": false,
-    "mo": 2
+    "mo": 2,
+    "ag": null
   },
   {
     "s": "m",
@@ -38970,7 +41405,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ženin h. 11 · nevesta h. 12",
     "u": false,
     "tw": false,
-    "mo": 2
+    "mo": 2,
+    "ag": null
   },
   {
     "s": "b",
@@ -38986,7 +41422,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Joanes Križe · mati: Katarina Jahlič · botri: Josef Strucel, Margaretha Muc",
     "u": false,
     "tw": false,
-    "mo": 11
+    "mo": 11,
+    "ag": null
   },
   {
     "s": "b",
@@ -39002,7 +41439,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Johann Brinc · mati: Maria Simić · botri: Mathias Stabler, **Anna Pezdirec**",
     "u": false,
     "tw": false,
-    "mo": 2
+    "mo": 2,
+    "ag": null
   },
   {
     "s": "b",
@@ -39018,7 +41456,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Markus Kraus · mati: Katarina Dragos · botri: Mathias Krucel, Maria Dragos",
     "u": false,
     "tw": false,
-    "mo": 9
+    "mo": 9,
+    "ag": null
   },
   {
     "s": "b",
@@ -39034,7 +41473,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Michael Husič · mati: Anna Filak · botri: Mathias Urik, Maria Dehlić",
     "u": false,
     "tw": false,
-    "mo": 1
+    "mo": 1,
+    "ag": null
   },
   {
     "s": "b",
@@ -39050,7 +41490,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Mathias Urik · mati: Maria Dehlić · botri: Michael Husič, Maria Stabler",
     "u": false,
     "tw": false,
-    "mo": 1
+    "mo": 1,
+    "ag": null
   },
   {
     "s": "b",
@@ -39066,7 +41507,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Georg Simić · mati: **Anna Pezdirec** · botri: **Georg Pezdirec**, Katarina Novak",
     "u": false,
     "tw": false,
-    "mo": 8
+    "mo": 8,
+    "ag": null
   },
   {
     "s": "b",
@@ -39082,7 +41524,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: **Joan Pezdirec** · mati: Anna Jakoščič · botri: Johann Klobučar, Anna Simić",
     "u": false,
     "tw": false,
-    "mo": 11
+    "mo": 11,
+    "ag": null
   },
   {
     "s": "b",
@@ -39098,7 +41541,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Anton Brodarič · mati: **Barbara Pezdirec** · botri: **Peter Pezdirec**, Mara Dehlić",
     "u": false,
     "tw": false,
-    "mo": 9
+    "mo": 9,
+    "ag": null
   },
   {
     "s": "b",
@@ -39114,7 +41558,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Mathias Verbiščar · mati: **Anna Pezdirec** · botri: **Michael Pezdirec**, Maria Peček",
     "u": false,
     "tw": false,
-    "mo": 12
+    "mo": 12,
+    "ag": null
   },
   {
     "s": "b",
@@ -39130,7 +41575,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Mathias Jakoščič · mati: Anna Želko · botri: Mathias Žunič, Anna Dragos",
     "u": false,
     "tw": false,
-    "mo": 11
+    "mo": 11,
+    "ag": null
   },
   {
     "s": "b",
@@ -39146,7 +41592,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Johann Krucelj · mati: Maria Harasinić · botri: Mathias Krucel, Margaretha Totter",
     "u": false,
     "tw": false,
-    "mo": 12
+    "mo": 12,
+    "ag": null
   },
   {
     "s": "b",
@@ -39162,7 +41609,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: **Joanes Pezdirec** · mati: Anna Perdic · botri: **Jure Pezdirec**, Maria Klobučar",
     "u": false,
     "tw": false,
-    "mo": 3
+    "mo": 3,
+    "ag": null
   },
   {
     "s": "b",
@@ -39178,7 +41626,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Mathias Krucel · mati: Agnes Klobučar · botri: Marko Kraus, Maria Klobučar",
     "u": false,
     "tw": false,
-    "mo": 10
+    "mo": 10,
+    "ag": null
   },
   {
     "s": "b",
@@ -39194,7 +41643,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Georg Simić · mati: Theresia Klepec · botri: Mathias Žunič, Maria Peček",
     "u": false,
     "tw": false,
-    "mo": 3
+    "mo": 3,
+    "ag": null
   },
   {
     "s": "b",
@@ -39210,7 +41660,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Andreas Totter · mati: Margaretha Krucelj · botri: Josip [~], [~]",
     "u": true,
     "tw": false,
-    "mo": 6
+    "mo": 6,
+    "ag": null
   },
   {
     "s": "b",
@@ -39226,7 +41677,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Johann Filak · mati: Anna Dehlić · botri: Georg Željko, Anna Štraus",
     "u": false,
     "tw": false,
-    "mo": 8
+    "mo": 8,
+    "ag": null
   },
   {
     "s": "b",
@@ -39242,7 +41694,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: **Michael Pezdirec** · mati: Anna Brinc · botri: Mathias Jakoščič, Maria Peček",
     "u": false,
     "tw": false,
-    "mo": 3
+    "mo": 3,
+    "ag": null
   },
   {
     "s": "b",
@@ -39258,7 +41711,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Mathias Peček · mati: **Maria Pezdirec** · botri: **Jure Pezdirec**, Katarina Novak",
     "u": false,
     "tw": false,
-    "mo": 9
+    "mo": 9,
+    "ag": null
   },
   {
     "s": "d",
@@ -39274,7 +41728,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 1 let · [~]; branje priimka »Pezdirc« negotovo [~]",
     "u": true,
     "tw": false,
-    "mo": 2
+    "mo": 2,
+    "ag": "1-4"
   },
   {
     "s": "d",
@@ -39290,7 +41745,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 43 let · Lungensucht [~]",
     "u": true,
     "tw": false,
-    "mo": 3
+    "mo": 3,
+    "ag": "30-49"
   },
   {
     "s": "d",
@@ -39306,7 +41762,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 2 mes. let · [~]",
     "u": true,
     "tw": false,
-    "mo": 3
+    "mo": 3,
+    "ag": "<1"
   },
   {
     "s": "d",
@@ -39322,7 +41779,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 27 let · Wassersucht",
     "u": false,
     "tw": false,
-    "mo": 2
+    "mo": 2,
+    "ag": "15-29"
   },
   {
     "s": "d",
@@ -39338,7 +41796,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 81 let · Marasmus senilis",
     "u": true,
     "tw": false,
-    "mo": 1
+    "mo": 1,
+    "ag": "70-89"
   },
   {
     "s": "d",
@@ -39354,7 +41813,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 6 dni let · Schwäche",
     "u": false,
     "tw": false,
-    "mo": 9
+    "mo": 9,
+    "ag": "<1"
   },
   {
     "s": "d",
@@ -39370,7 +41830,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 25 let · Lungensucht",
     "u": false,
     "tw": false,
-    "mo": 3
+    "mo": 3,
+    "ag": "15-29"
   },
   {
     "s": "d",
@@ -39386,7 +41847,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 56 let · Asthma",
     "u": false,
     "tw": false,
-    "mo": 2
+    "mo": 2,
+    "ag": "50-69"
   },
   {
     "s": "d",
@@ -39402,7 +41864,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 3 dni let · Schwäche",
     "u": false,
     "tw": false,
-    "mo": 4
+    "mo": 4,
+    "ag": "<1"
   },
   {
     "s": "d",
@@ -39418,7 +41881,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 2 let · Wassersucht",
     "u": false,
     "tw": false,
-    "mo": 11
+    "mo": 11,
+    "ag": "1-4"
   },
   {
     "s": "d",
@@ -39434,7 +41898,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 26 let · Abzehrung",
     "u": false,
     "tw": false,
-    "mo": 5
+    "mo": 5,
+    "ag": "15-29"
   },
   {
     "s": "d",
@@ -39450,7 +41915,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 66 let · Altersschwäche; v viru priimek zapisan »Pezdirc«",
     "u": false,
     "tw": false,
-    "mo": 12
+    "mo": 12,
+    "ag": "50-69"
   },
   {
     "s": "d",
@@ -39466,7 +41932,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 51 let · Abzehrung",
     "u": false,
     "tw": false,
-    "mo": 1
+    "mo": 1,
+    "ag": "50-69"
   },
   {
     "s": "d",
@@ -39482,7 +41949,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 46 let · Typhus",
     "u": false,
     "tw": false,
-    "mo": 4
+    "mo": 4,
+    "ag": "30-49"
   },
   {
     "s": "m",
@@ -39499,7 +41967,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ženin h. 8 · nevesta h. 67",
     "u": false,
     "tw": false,
-    "mo": 11
+    "mo": 11,
+    "ag": null
   },
   {
     "s": "m",
@@ -39516,7 +41985,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ženin h. 6 · nevesta h. 60",
     "u": false,
     "tw": false,
-    "mo": 2
+    "mo": 2,
+    "ag": null
   },
   {
     "s": "m",
@@ -39533,7 +42003,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ženin h. 1 · nevesta h. 60",
     "u": false,
     "tw": false,
-    "mo": 2
+    "mo": 2,
+    "ag": null
   },
   {
     "s": "m",
@@ -39550,7 +42021,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ženin h. 20 · nevesta h. 33",
     "u": false,
     "tw": false,
-    "mo": 2
+    "mo": 2,
+    "ag": null
   },
   {
     "s": "m",
@@ -39566,7 +42038,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ženin h. 37",
     "u": false,
     "tw": false,
-    "mo": 11
+    "mo": 11,
+    "ag": null
   },
   {
     "s": "m",
@@ -39582,7 +42055,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ženin h. 52",
     "u": false,
     "tw": false,
-    "mo": 7
+    "mo": 7,
+    "ag": null
   },
   {
     "s": "m",
@@ -39598,7 +42072,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ženin h. 70",
     "u": false,
     "tw": false,
-    "mo": 2
+    "mo": 2,
+    "ag": null
   },
   {
     "s": "m",
@@ -39614,7 +42089,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ženin h. 15",
     "u": false,
     "tw": false,
-    "mo": 5
+    "mo": 5,
+    "ag": null
   },
   {
     "s": "m",
@@ -39631,7 +42107,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ženin h. 28 · nevesta h. 27",
     "u": false,
     "tw": false,
-    "mo": 2
+    "mo": 2,
+    "ag": null
   },
   {
     "s": "b",
@@ -39647,7 +42124,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Markus Požek · mati: Anna Brinc · botri: — (brez krsta)",
     "u": false,
     "tw": false,
-    "mo": 11
+    "mo": 11,
+    "ag": null
   },
   {
     "s": "b",
@@ -39663,7 +42141,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Jure Pezdirec · mati: Katarina Starasinić · botri: Ivan Pezdirec, Margareta Pezdirec",
     "u": false,
     "tw": false,
-    "mo": 10
+    "mo": 10,
+    "ag": null
   },
   {
     "s": "b",
@@ -39679,7 +42158,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Georg Peček · mati: Ana Kuthar · botri: Nikolaus Milch, Katarina Novak",
     "u": false,
     "tw": false,
-    "mo": 8
+    "mo": 8,
+    "ag": null
   },
   {
     "s": "b",
@@ -39695,7 +42175,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Miha Husič · mati: Katarina Kambič · botri: Matija Dehlič, Maria Urh",
     "u": false,
     "tw": false,
-    "mo": 12
+    "mo": 12,
+    "ag": null
   },
   {
     "s": "b",
@@ -39711,7 +42192,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Nikolaus Muc · mati: Margareta Jaklić · botri: Johann Kralj, Mara Peček",
     "u": false,
     "tw": false,
-    "mo": 6
+    "mo": 6,
+    "ag": null
   },
   {
     "s": "b",
@@ -39727,7 +42209,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: **Marko Pezdirec** · mati: Margareta Klepec · botri: **Jure Pezdirec**, Maria Husič",
     "u": false,
     "tw": false,
-    "mo": 1
+    "mo": 1,
+    "ag": null
   },
   {
     "s": "b",
@@ -39743,7 +42226,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Nikola Želko · mati: Anna Jakoščič · botri: Janez Jakoščič, Katarina Jakoščič",
     "u": false,
     "tw": false,
-    "mo": 2
+    "mo": 2,
+    "ag": null
   },
   {
     "s": "b",
@@ -39759,7 +42243,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Peter Perdirec · mati: Katarina Dehlič · botri: Matija Milek, Margareta Klobučar",
     "u": false,
     "tw": false,
-    "mo": 10
+    "mo": 10,
+    "ag": null
   },
   {
     "s": "b",
@@ -39775,7 +42260,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Janez Pezdirec · mati: Anna Perdirec · botri: —",
     "u": false,
     "tw": false,
-    "mo": 11
+    "mo": 11,
+    "ag": null
   },
   {
     "s": "b",
@@ -39791,7 +42277,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Michael Jakoščič · mati: Katarina Jurajefčič · botri: Marko Klobučar, Anna Dragos",
     "u": false,
     "tw": false,
-    "mo": 4
+    "mo": 4,
+    "ag": null
   },
   {
     "s": "b",
@@ -39807,7 +42294,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Janez Hušić · mati: Barbara Prijanovič · botri: Janez Brinc, **Ana Pezdirec**",
     "u": false,
     "tw": false,
-    "mo": 7
+    "mo": 7,
+    "ag": null
   },
   {
     "s": "b",
@@ -39823,7 +42311,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Ivan Urik · mati: Maria Peček · botri: Miko Muc, Mara Jakoščič",
     "u": false,
     "tw": false,
-    "mo": 4
+    "mo": 4,
+    "ag": null
   },
   {
     "s": "b",
@@ -39839,7 +42328,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Markus Štraus · mati: Katarina Dragos · botri: Jure Dragos, Agnes Štrucelj",
     "u": false,
     "tw": false,
-    "mo": 11
+    "mo": 11,
+    "ag": null
   },
   {
     "s": "b",
@@ -39855,7 +42345,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Joan Dragos · mati: Anna Dragos · botri: Joan Jakoščič, Maria Jakoščič",
     "u": false,
     "tw": false,
-    "mo": 2
+    "mo": 2,
+    "ag": null
   },
   {
     "s": "b",
@@ -39871,7 +42362,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Peter Urh · mati: Maria Filak · botri: Mathias Strucel, Anna Krizan",
     "u": false,
     "tw": false,
-    "mo": 5
+    "mo": 5,
+    "ag": null
   },
   {
     "s": "d",
@@ -39887,7 +42379,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 64 let · Altersschwäche",
     "u": false,
     "tw": false,
-    "mo": 3
+    "mo": 3,
+    "ag": "50-69"
   },
   {
     "s": "d",
@@ -39903,7 +42396,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 14 let · Abzehrung",
     "u": false,
     "tw": false,
-    "mo": 7
+    "mo": 7,
+    "ag": "5-14"
   },
   {
     "s": "d",
@@ -39919,7 +42413,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 3½ let · Durchfall",
     "u": true,
     "tw": false,
-    "mo": 9
+    "mo": 9,
+    "ag": "1-4"
   },
   {
     "s": "d",
@@ -39935,7 +42430,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 2 let · Fraisen",
     "u": false,
     "tw": false,
-    "mo": 7
+    "mo": 7,
+    "ag": "1-4"
   },
   {
     "s": "d",
@@ -39951,7 +42447,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 47½ let · Abzehrung",
     "u": true,
     "tw": false,
-    "mo": 9
+    "mo": 9,
+    "ag": "30-49"
   },
   {
     "s": "d",
@@ -39967,7 +42464,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 1 let · Fraisen; v viru priimek zapisan »Pezdirc«",
     "u": false,
     "tw": false,
-    "mo": 5
+    "mo": 5,
+    "ag": "1-4"
   },
   {
     "s": "d",
@@ -39983,7 +42481,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 3 let · Fraisen",
     "u": false,
     "tw": false,
-    "mo": 9
+    "mo": 9,
+    "ag": "1-4"
   },
   {
     "s": "d",
@@ -39999,7 +42498,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "[~] · — let · Frühgeburt; priimek iz očetovega imena v viru (Janez Pezdirc) — dobesedno, brez sklepa",
     "u": true,
     "tw": false,
-    "mo": 11
+    "mo": 11,
+    "ag": "neznano"
   },
   {
     "s": "d",
@@ -40015,7 +42515,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 22 let · Abzehrung",
     "u": false,
     "tw": false,
-    "mo": 3
+    "mo": 3,
+    "ag": "15-29"
   },
   {
     "s": "d",
@@ -40031,7 +42532,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 3 mes. let · Fraisen",
     "u": false,
     "tw": false,
-    "mo": 6
+    "mo": 6,
+    "ag": "<1"
   },
   {
     "s": "d",
@@ -40047,7 +42549,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 6½ let · Masern",
     "u": false,
     "tw": false,
-    "mo": 6
+    "mo": 6,
+    "ag": "5-14"
   },
   {
     "s": "d",
@@ -40063,7 +42566,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 3 mes. let · Fraisen",
     "u": false,
     "tw": false,
-    "mo": 6
+    "mo": 6,
+    "ag": "<1"
   },
   {
     "s": "d",
@@ -40079,7 +42583,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "[~] · — let · v viru »todtgeborenes Kind«",
     "u": true,
     "tw": false,
-    "mo": null
+    "mo": null,
+    "ag": "neznano"
   },
   {
     "s": "m",
@@ -40095,7 +42600,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "nevesta h. 27",
     "u": false,
     "tw": false,
-    "mo": 11
+    "mo": 11,
+    "ag": null
   },
   {
     "s": "m",
@@ -40112,7 +42618,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ženin h. 50 · nevesta h. 70",
     "u": false,
     "tw": false,
-    "mo": 2
+    "mo": 2,
+    "ag": null
   },
   {
     "s": "m",
@@ -40129,7 +42636,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ženin h. 23 · nevesta h. 26",
     "u": false,
     "tw": false,
-    "mo": 2
+    "mo": 2,
+    "ag": null
   },
   {
     "s": "b",
@@ -40145,7 +42653,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Janez Perdirec · mati: Ana Jakoščič · botri: Janez Klobučar, Maria Šimić",
     "u": false,
     "tw": false,
-    "mo": 1
+    "mo": 1,
+    "ag": null
   },
   {
     "s": "b",
@@ -40161,7 +42670,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: — · mati: Maria Rom · botri: Anton Brodarič, Dora Pezdirec",
     "u": false,
     "tw": false,
-    "mo": 5
+    "mo": 5,
+    "ag": null
   },
   {
     "s": "b",
@@ -40177,7 +42687,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Mathias Pezdirec · mati: Dora Jakoščič · botri: Mathias Stubler, Anna Jakoščič",
     "u": false,
     "tw": false,
-    "mo": 12
+    "mo": 12,
+    "ag": null
   },
   {
     "s": "b",
@@ -40193,7 +42704,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Matija Jakoščič · mati: Maria Perdirec · botri: Jure Perdirec, Katarina Novak",
     "u": false,
     "tw": false,
-    "mo": 11
+    "mo": 11,
+    "ag": null
   },
   {
     "s": "b",
@@ -40209,7 +42721,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Janez Jakoščič · mati: Maria Jakoščič · botri: Miko Želko, Ana Dragos",
     "u": false,
     "tw": false,
-    "mo": 9
+    "mo": 9,
+    "ag": null
   },
   {
     "s": "b",
@@ -40225,7 +42738,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Mathias Jakoščič · mati: Maria Pezdirec · botri: Mih. Pezdirec, Mara Jakoščič",
     "u": false,
     "tw": false,
-    "mo": 1
+    "mo": 1,
+    "ag": null
   },
   {
     "s": "b",
@@ -40241,7 +42755,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Janez Filak · mati: Ana Dehlič · botri: Jure Želko, Ana Štraus",
     "u": false,
     "tw": false,
-    "mo": 7
+    "mo": 7,
+    "ag": null
   },
   {
     "s": "b",
@@ -40257,7 +42772,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Nicol Želko · mati: Anna Jakoščič · botri: Mih. Jakoščič, Mara Jakoščič",
     "u": false,
     "tw": false,
-    "mo": 4
+    "mo": 4,
+    "ag": null
   },
   {
     "s": "b",
@@ -40273,7 +42789,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Janez Pezdirec · mati: Ana Judič · botri: Matija Dragoš, Maria Pezdirec",
     "u": false,
     "tw": false,
-    "mo": 11
+    "mo": 11,
+    "ag": null
   },
   {
     "s": "b",
@@ -40289,7 +42806,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Janez Peček · mati: Bara Verbiščar · botri: Mathias Milek, Mara Kukar",
     "u": false,
     "tw": false,
-    "mo": 11
+    "mo": 11,
+    "ag": null
   },
   {
     "s": "b",
@@ -40305,7 +42823,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Marko Kure · mati: Ana Skala · botri: Jure Tašič, Margareta Kralj",
     "u": false,
     "tw": false,
-    "mo": 9
+    "mo": 9,
+    "ag": null
   },
   {
     "s": "b",
@@ -40321,7 +42840,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Andreas Totter · mati: Margareta Štrucelj · botri: Jožef Štrucelj, Mara Štrucelj",
     "u": false,
     "tw": false,
-    "mo": 10
+    "mo": 10,
+    "ag": null
   },
   {
     "s": "b",
@@ -40337,7 +42857,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Jure Želko · mati: Katarina Križan · botri: Jure Filak, Margareta Pezdirec",
     "u": false,
     "tw": false,
-    "mo": 11
+    "mo": 11,
+    "ag": null
   },
   {
     "s": "b",
@@ -40353,7 +42874,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Mich. Pezdirec · mati: Anna Brinc · botri: Mathe Jakoščič, Mara Jakoščič",
     "u": false,
     "tw": false,
-    "mo": 6
+    "mo": 6,
+    "ag": null
   },
   {
     "s": "b",
@@ -40369,7 +42891,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Georg Pezdirec · mati: Margareta Pezdirec · botri: Jožef Štrucelj, Margareta Kralj",
     "u": false,
     "tw": false,
-    "mo": 12
+    "mo": 12,
+    "ag": null
   },
   {
     "s": "b",
@@ -40385,7 +42908,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Janez Štrucelj · mati: Maria Harasinić · botri: Matija Štrucelj, Margarita Voltak",
     "u": false,
     "tw": false,
-    "mo": 8
+    "mo": 8,
+    "ag": null
   },
   {
     "s": "b",
@@ -40401,7 +42925,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Mathias Brinc · mati: Maria Milek · botri: Jožef Štrucelj, Maria Urh",
     "u": false,
     "tw": false,
-    "mo": 9
+    "mo": 9,
+    "ag": null
   },
   {
     "s": "d",
@@ -40417,7 +42942,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 57 let · Asthma",
     "u": false,
     "tw": false,
-    "mo": 6
+    "mo": 6,
+    "ag": "50-69"
   },
   {
     "s": "d",
@@ -40433,7 +42959,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 36 let · Asthma",
     "u": true,
     "tw": false,
-    "mo": 2
+    "mo": 2,
+    "ag": "30-49"
   },
   {
     "s": "d",
@@ -40449,7 +42976,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 64 let · Asthma",
     "u": false,
     "tw": false,
-    "mo": 4
+    "mo": 4,
+    "ag": "50-69"
   },
   {
     "s": "d",
@@ -40465,7 +42993,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 1 let · Schwäche [~]",
     "u": true,
     "tw": false,
-    "mo": 1
+    "mo": 1,
+    "ag": "1-4"
   },
   {
     "s": "d",
@@ -40481,7 +43010,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 57 let · Asthma",
     "u": false,
     "tw": false,
-    "mo": 1
+    "mo": 1,
+    "ag": "50-69"
   },
   {
     "s": "d",
@@ -40497,7 +43027,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 1½ let · Fraisen",
     "u": false,
     "tw": false,
-    "mo": 12
+    "mo": 12,
+    "ag": "1-4"
   },
   {
     "s": "d",
@@ -40513,7 +43044,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 68 let · Asthma",
     "u": false,
     "tw": false,
-    "mo": 1
+    "mo": 1,
+    "ag": "50-69"
   },
   {
     "s": "d",
@@ -40529,7 +43061,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 1 mes. let · Fraisen",
     "u": false,
     "tw": false,
-    "mo": 11
+    "mo": 11,
+    "ag": "<1"
   },
   {
     "s": "d",
@@ -40545,7 +43078,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 66 let · Asthma",
     "u": false,
     "tw": false,
-    "mo": 5
+    "mo": 5,
+    "ag": "50-69"
   },
   {
     "s": "d",
@@ -40561,7 +43095,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 27 let · Lungensucht [~]",
     "u": true,
     "tw": false,
-    "mo": 2
+    "mo": 2,
+    "ag": "15-29"
   },
   {
     "s": "d",
@@ -40577,7 +43112,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 1½ let · Fraisen",
     "u": false,
     "tw": false,
-    "mo": 6
+    "mo": 6,
+    "ag": "1-4"
   },
   {
     "s": "d",
@@ -40593,7 +43129,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 54½ let · Nerven- [~]",
     "u": true,
     "tw": false,
-    "mo": 9
+    "mo": 9,
+    "ag": "50-69"
   },
   {
     "s": "d",
@@ -40609,7 +43146,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 6 mes. let · Schwäche [~]",
     "u": true,
     "tw": false,
-    "mo": 8
+    "mo": 8,
+    "ag": "<1"
   },
   {
     "s": "d",
@@ -40625,7 +43163,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 2½ let · Ruhr",
     "u": false,
     "tw": false,
-    "mo": 11
+    "mo": 11,
+    "ag": "1-4"
   },
   {
     "s": "d",
@@ -40641,7 +43180,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 6 let · Fraisen",
     "u": false,
     "tw": false,
-    "mo": 1
+    "mo": 1,
+    "ag": "5-14"
   },
   {
     "s": "m",
@@ -40657,7 +43197,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ženin h. 22",
     "u": false,
     "tw": false,
-    "mo": 2
+    "mo": 2,
+    "ag": null
   },
   {
     "s": "m",
@@ -40673,7 +43214,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ženin h. 44",
     "u": false,
     "tw": false,
-    "mo": 7
+    "mo": 7,
+    "ag": null
   },
   {
     "s": "m",
@@ -40689,7 +43231,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ženin h. 50",
     "u": false,
     "tw": false,
-    "mo": 2
+    "mo": 2,
+    "ag": null
   },
   {
     "s": "b",
@@ -40705,7 +43248,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Marko Štraus · mati: Katharina Dragoš · botri: Mathias Štrucelj, Mare Dragoš",
     "u": false,
     "tw": false,
-    "mo": 9
+    "mo": 9,
+    "ag": null
   },
   {
     "s": "b",
@@ -40721,7 +43265,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Andreas Totter · mati: Margareta Štrucelj · botri: Josef Štrucelj, Maria Štrucelj",
     "u": false,
     "tw": false,
-    "mo": 11
+    "mo": 11,
+    "ag": null
   },
   {
     "s": "b",
@@ -40737,7 +43282,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Mathias Dehlič · mati: Maria Husić · botri: Mathe Stubler, Meta Brodarič",
     "u": false,
     "tw": false,
-    "mo": 5
+    "mo": 5,
+    "ag": null
   },
   {
     "s": "b",
@@ -40753,7 +43299,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Mathias Štrucelj · mati: Agnes Klobučar · botri: Peter Klobučar, Bara Kraus",
     "u": false,
     "tw": false,
-    "mo": 6
+    "mo": 6,
+    "ag": null
   },
   {
     "s": "b",
@@ -40769,7 +43316,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Joanes Pezdirec · mati: Anna Jakoščič · botri: Janez Klobučar, Maria Šimić",
     "u": false,
     "tw": false,
-    "mo": 6
+    "mo": 6,
+    "ag": null
   },
   {
     "s": "b",
@@ -40785,7 +43333,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Mathias Milik · mati: Margaretha Klobučar · botri: Jakob Kukar, Katharina Pezdirec",
     "u": false,
     "tw": false,
-    "mo": 8
+    "mo": 8,
+    "ag": null
   },
   {
     "s": "b",
@@ -40801,7 +43350,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Michael Husić · mati: Katharina Kambič · botri: Mathe Ulrih, Mare Dehlič",
     "u": false,
     "tw": false,
-    "mo": 9
+    "mo": 9,
+    "ag": null
   },
   {
     "s": "b",
@@ -40817,7 +43367,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Johann Brinc · mati: Anna Štraus · botri: Markus Pošek, Maria Štrucelj",
     "u": false,
     "tw": false,
-    "mo": 2
+    "mo": 2,
+    "ag": null
   },
   {
     "s": "b",
@@ -40833,7 +43384,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Peter Klobučar · mati: Mare Jakoščič · botri: Miko Šimić, Neža Štrucelj",
     "u": false,
     "tw": false,
-    "mo": 7
+    "mo": 7,
+    "ag": null
   },
   {
     "s": "b",
@@ -40849,7 +43401,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Mathe Žunić · mati: Katharina Dragoš · botri: Jure Šimić, Maria Jakoščič",
     "u": false,
     "tw": false,
-    "mo": 12
+    "mo": 12,
+    "ag": null
   },
   {
     "s": "b",
@@ -40865,7 +43418,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Anton Brodarič · mati: Bara Pezdirec · botri: Mathe Pehlič, Katarina Pezdirec",
     "u": false,
     "tw": false,
-    "mo": 10
+    "mo": 10,
+    "ag": null
   },
   {
     "s": "b",
@@ -40881,7 +43435,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Jure Šimić · mati: Theresia Klepec · botri: Jure Žunić, Maria Jakoščič",
     "u": false,
     "tw": false,
-    "mo": 12
+    "mo": 12,
+    "ag": null
   },
   {
     "s": "b",
@@ -40897,7 +43452,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Janez Milich · mati: Anna Papič · botri: Miha Husić, Mare Malešič",
     "u": false,
     "tw": false,
-    "mo": 12
+    "mo": 12,
+    "ag": null
   },
   {
     "s": "b",
@@ -40913,7 +43469,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Marko Klobučar · mati: Katharina Melih · botri: Peter Pezdirec, Neža Štrucelj",
     "u": false,
     "tw": false,
-    "mo": 12
+    "mo": 12,
+    "ag": null
   },
   {
     "s": "b",
@@ -40929,7 +43486,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Janez Križan · mati: Katharina Jaklić · botri: Peter Klebec, Marjeta Muc",
     "u": false,
     "tw": false,
-    "mo": 11
+    "mo": 11,
+    "ag": null
   },
   {
     "s": "b",
@@ -40945,7 +43503,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Janez Husić · mati: Bara Prijanović · botri: Janez Brinc, Ana Pezdirec",
     "u": false,
     "tw": false,
-    "mo": 6
+    "mo": 6,
+    "ag": null
   },
   {
     "s": "b",
@@ -40961,7 +43520,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Johann Dragos · mati: Anna Dragos · botri: Johann Jakoščič, Katarina Jakoščič",
     "u": false,
     "tw": false,
-    "mo": 3
+    "mo": 3,
+    "ag": null
   },
   {
     "s": "b",
@@ -40977,7 +43537,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Miko Muc · mati: Margareta Jaklić · botri: —",
     "u": false,
     "tw": false,
-    "mo": 10
+    "mo": 10,
+    "ag": null
   },
   {
     "s": "b",
@@ -40993,7 +43554,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Mathias Verbiščar · mati: Anna Pezdirec · botri: Mathe Pezdirec, Mara Jakoščič",
     "u": false,
     "tw": false,
-    "mo": 10
+    "mo": 10,
+    "ag": null
   },
   {
     "s": "b",
@@ -41009,7 +43571,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Mathias Jakoščič · mati: Anna Želko · botri: Mathe Žunič, Anna Dragos",
     "u": false,
     "tw": false,
-    "mo": 11
+    "mo": 11,
+    "ag": null
   },
   {
     "s": "d",
@@ -41025,7 +43588,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 68 let · Altersschwäche [~]",
     "u": true,
     "tw": false,
-    "mo": 5
+    "mo": 5,
+    "ag": "50-69"
   },
   {
     "s": "d",
@@ -41041,7 +43605,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 16½ let · Gehirnentzündung [~]",
     "u": true,
     "tw": false,
-    "mo": 8
+    "mo": 8,
+    "ag": "15-29"
   },
   {
     "s": "d",
@@ -41057,7 +43622,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 46 let · Lungenentzündung",
     "u": false,
     "tw": false,
-    "mo": 12
+    "mo": 12,
+    "ag": "30-49"
   },
   {
     "s": "d",
@@ -41073,7 +43639,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 57 let · Lungenentzündung",
     "u": true,
     "tw": false,
-    "mo": 12
+    "mo": 12,
+    "ag": "50-69"
   },
   {
     "s": "d",
@@ -41089,7 +43656,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 48 let · Asthma",
     "u": false,
     "tw": false,
-    "mo": 4
+    "mo": 4,
+    "ag": "30-49"
   },
   {
     "s": "d",
@@ -41105,7 +43673,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 5½ mes. let · Fraisen",
     "u": false,
     "tw": false,
-    "mo": 5
+    "mo": 5,
+    "ag": "<1"
   },
   {
     "s": "d",
@@ -41121,7 +43690,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 6 dni let · Schwäche [~]",
     "u": true,
     "tw": false,
-    "mo": 8
+    "mo": 8,
+    "ag": "<1"
   },
   {
     "s": "d",
@@ -41137,7 +43707,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 1 let · [~]",
     "u": true,
     "tw": false,
-    "mo": 12
+    "mo": 12,
+    "ag": "1-4"
   },
   {
     "s": "d",
@@ -41153,7 +43724,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 63 let · Altersschwäche",
     "u": false,
     "tw": false,
-    "mo": 10
+    "mo": 10,
+    "ag": "50-69"
   },
   {
     "s": "d",
@@ -41169,7 +43741,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 68 let · Altersschwäche [~]",
     "u": true,
     "tw": false,
-    "mo": 8
+    "mo": 8,
+    "ag": "50-69"
   },
   {
     "s": "d",
@@ -41185,7 +43758,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 3½ let · Durchfall",
     "u": false,
     "tw": false,
-    "mo": 8
+    "mo": 8,
+    "ag": "1-4"
   },
   {
     "s": "d",
@@ -41201,7 +43775,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 1½ let · Fraisen",
     "u": false,
     "tw": false,
-    "mo": 12
+    "mo": 12,
+    "ag": "1-4"
   },
   {
     "s": "d",
@@ -41217,7 +43792,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · — let · v viru »nothgetauftes Kind«",
     "u": false,
     "tw": false,
-    "mo": 10
+    "mo": 10,
+    "ag": "neznano"
   },
   {
     "s": "m",
@@ -41233,7 +43809,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ženin h. 48",
     "u": false,
     "tw": false,
-    "mo": 2
+    "mo": 2,
+    "ag": null
   },
   {
     "s": "m",
@@ -41249,7 +43826,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ženin h. 28",
     "u": false,
     "tw": false,
-    "mo": 2
+    "mo": 2,
+    "ag": null
   },
   {
     "s": "m",
@@ -41266,7 +43844,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ženin h. 38 · nevesta h. 35",
     "u": false,
     "tw": false,
-    "mo": 11
+    "mo": 11,
+    "ag": null
   },
   {
     "s": "m",
@@ -41283,7 +43862,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ženin h. 46 · nevesta h. 65",
     "u": false,
     "tw": false,
-    "mo": 2
+    "mo": 2,
+    "ag": null
   },
   {
     "s": "m",
@@ -41300,7 +43880,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ženin h. 65 · nevesta h. 46",
     "u": false,
     "tw": false,
-    "mo": 2
+    "mo": 2,
+    "ag": null
   },
   {
     "s": "m",
@@ -41317,7 +43898,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ženin h. 36 · nevesta h. 26",
     "u": false,
     "tw": false,
-    "mo": 2
+    "mo": 2,
+    "ag": null
   },
   {
     "s": "b",
@@ -41333,7 +43915,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Anton Kure · mati: Anna Križan · botri: Mathe Millik, Maria Stubler",
     "u": false,
     "tw": true,
-    "mo": 1
+    "mo": 1,
+    "ag": null
   },
   {
     "s": "b",
@@ -41349,7 +43932,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Anton Kure · mati: Anna Križan · botri: — (»do.«)",
     "u": false,
     "tw": true,
-    "mo": 1
+    "mo": 1,
+    "ag": null
   },
   {
     "s": "b",
@@ -41365,7 +43949,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Georg Pezdirec · mati: Margareta Pezdirec · botri: Mathias Urh, Mare Kralj",
     "u": false,
     "tw": false,
-    "mo": 3
+    "mo": 3,
+    "ag": null
   },
   {
     "s": "b",
@@ -41381,7 +43966,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Janez Klobučar · mati: Bara Pezdirec · botri: Anton Brodarič, Neža Štrucelj",
     "u": false,
     "tw": false,
-    "mo": 8
+    "mo": 8,
+    "ag": null
   },
   {
     "s": "b",
@@ -41397,7 +43983,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Janez Filak · mati: Anna Dehlič · botri: Jure Želko, Ana Štrans",
     "u": false,
     "tw": false,
-    "mo": 9
+    "mo": 9,
+    "ag": null
   },
   {
     "s": "b",
@@ -41413,7 +44000,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Janez Millik · mati: Mare Križan · botri: Mathe Stubler, Bara Brodarič",
     "u": false,
     "tw": false,
-    "mo": 11
+    "mo": 11,
+    "ag": null
   },
   {
     "s": "b",
@@ -41429,7 +44017,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Mirko Želko · mati: Anna Jakoščič · botri: Janez Jakoščič, Katharina Jakoščič",
     "u": false,
     "tw": false,
-    "mo": 3
+    "mo": 3,
+    "ag": null
   },
   {
     "s": "b",
@@ -41445,7 +44034,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Peter Pezdirec · mati: Katarina Dehlič · botri: Mathe Millik, Katarina Klobučar",
     "u": false,
     "tw": false,
-    "mo": 9
+    "mo": 9,
+    "ag": null
   },
   {
     "s": "b",
@@ -41461,7 +44051,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Jure Peček · mati: Anna Kukar · botri: Mathe Melih, Anna Križan",
     "u": false,
     "tw": false,
-    "mo": 5
+    "mo": 5,
+    "ag": null
   },
   {
     "s": "b",
@@ -41477,7 +44068,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Mathe Pezdirec · mati: Dora Jakoščič · botri: Anton Brodarič, Mare Stubler",
     "u": false,
     "tw": false,
-    "mo": 10
+    "mo": 10,
+    "ag": null
   },
   {
     "s": "b",
@@ -41493,7 +44085,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Joanes Pezdirec · mati: Maria Novak · botri: Marko Klobučar, Mara Križan",
     "u": false,
     "tw": false,
-    "mo": 2
+    "mo": 2,
+    "ag": null
   },
   {
     "s": "b",
@@ -41509,7 +44102,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Ivan Urh · mati: Mare Peček · botri: Miklo Muc, Mare Jakoščič",
     "u": false,
     "tw": false,
-    "mo": 5
+    "mo": 5,
+    "ag": null
   },
   {
     "s": "b",
@@ -41525,7 +44119,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Martin Millik · mati: Marjeta Klobučar · botri: —",
     "u": false,
     "tw": false,
-    "mo": 12
+    "mo": 12,
+    "ag": null
   },
   {
     "s": "b",
@@ -41541,7 +44136,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Janez Štrucelj · mati: Maria Starašinić · botri: Andreas Totter, Agnes Štrucelj",
     "u": false,
     "tw": false,
-    "mo": 3
+    "mo": 3,
+    "ag": null
   },
   {
     "s": "b",
@@ -41557,7 +44153,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Jure Šimić · mati: Anna Križan · botri: Andreas Totter, Anna Dragoš",
     "u": false,
     "tw": false,
-    "mo": 12
+    "mo": 12,
+    "ag": null
   },
   {
     "s": "b",
@@ -41573,7 +44170,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Peter Urh · mati: Maria Filak · botri: Mathe Štrucelj, Mare Križan",
     "u": false,
     "tw": false,
-    "mo": 5
+    "mo": 5,
+    "ag": null
   },
   {
     "s": "b",
@@ -41589,7 +44187,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Marko Pezdirec · mati: Marjeta Klepec · botri: Jure Pezdirec, Ana Husič",
     "u": false,
     "tw": false,
-    "mo": 2
+    "mo": 2,
+    "ag": null
   },
   {
     "s": "d",
@@ -41605,7 +44204,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 22 let · Gehirnentzündung [~]",
     "u": true,
     "tw": false,
-    "mo": 1
+    "mo": 1,
+    "ag": "15-29"
   },
   {
     "s": "d",
@@ -41621,7 +44221,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 27 let · [~]",
     "u": true,
     "tw": false,
-    "mo": 5
+    "mo": 5,
+    "ag": "15-29"
   },
   {
     "s": "d",
@@ -41637,7 +44238,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 1 let · Fraisen",
     "u": false,
     "tw": false,
-    "mo": 10
+    "mo": 10,
+    "ag": "1-4"
   },
   {
     "s": "d",
@@ -41653,7 +44255,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 62 let · Asthma",
     "u": false,
     "tw": false,
-    "mo": 3
+    "mo": 3,
+    "ag": "50-69"
   },
   {
     "s": "d",
@@ -41669,7 +44272,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 3½ let · Fraisen",
     "u": false,
     "tw": false,
-    "mo": 7
+    "mo": 7,
+    "ag": "1-4"
   },
   {
     "s": "d",
@@ -41685,7 +44289,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 5 mes. let · Fraisen",
     "u": false,
     "tw": false,
-    "mo": 10
+    "mo": 10,
+    "ag": "<1"
   },
   {
     "s": "d",
@@ -41701,7 +44306,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 2 let · Zahnfieber [~]",
     "u": true,
     "tw": false,
-    "mo": 10
+    "mo": 10,
+    "ag": "1-4"
   },
   {
     "s": "d",
@@ -41717,7 +44323,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 24 let · [~]",
     "u": true,
     "tw": false,
-    "mo": 8
+    "mo": 8,
+    "ag": "15-29"
   },
   {
     "s": "d",
@@ -41733,7 +44340,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · — let · v viru »nothgetauftes Kind«",
     "u": false,
     "tw": false,
-    "mo": 12
+    "mo": 12,
+    "ag": "neznano"
   },
   {
     "s": "d",
@@ -41747,7 +44355,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 60 let · Asthma",
     "u": true,
     "tw": false,
-    "mo": 2
+    "mo": 2,
+    "ag": "50-69"
   },
   {
     "s": "d",
@@ -41763,7 +44372,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 18 let · Lungensucht [~]",
     "u": true,
     "tw": false,
-    "mo": 9
+    "mo": 9,
+    "ag": "15-29"
   },
   {
     "s": "d",
@@ -41779,7 +44389,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 44½ let · Auszehrung [~]",
     "u": true,
     "tw": false,
-    "mo": 6
+    "mo": 6,
+    "ag": "30-49"
   },
   {
     "s": "d",
@@ -41795,7 +44406,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 57 let · Asthma",
     "u": false,
     "tw": false,
-    "mo": 6
+    "mo": 6,
+    "ag": "50-69"
   },
   {
     "s": "d",
@@ -41811,7 +44423,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 1 let · Keuchhusten [~]",
     "u": true,
     "tw": false,
-    "mo": 9
+    "mo": 9,
+    "ag": "1-4"
   },
   {
     "s": "m",
@@ -41828,7 +44441,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ženin h. 22 · nevesta h. 63",
     "u": false,
     "tw": false,
-    "mo": 2
+    "mo": 2,
+    "ag": null
   },
   {
     "s": "m",
@@ -41845,7 +44459,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ženin h. 39 · nevesta h. 8",
     "u": false,
     "tw": false,
-    "mo": 2
+    "mo": 2,
+    "ag": null
   },
   {
     "s": "b",
@@ -41861,7 +44476,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Anton Kure · mati: Anna Križan · botri: Mathe Millik, Mare Stubler",
     "u": false,
     "tw": false,
-    "mo": 8
+    "mo": 8,
+    "ag": null
   },
   {
     "s": "b",
@@ -41877,7 +44493,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Anton Brodarič · mati: Bara Pezdirec · botri: Mathias Pehlič, Katharina Pezdirec",
     "u": false,
     "tw": false,
-    "mo": 6
+    "mo": 6,
+    "ag": null
   },
   {
     "s": "b",
@@ -41893,7 +44510,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Nikolaus Muc · mati: Margareta Jaklić · botri: Ive Kralj, Mare Peček",
     "u": false,
     "tw": false,
-    "mo": 2
+    "mo": 2,
+    "ag": null
   },
   {
     "s": "b",
@@ -41909,7 +44527,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Jure Peček · mati: Anna Kukar · botri: Mathe Millik, Anna Križan",
     "u": false,
     "tw": false,
-    "mo": 8
+    "mo": 8,
+    "ag": null
   },
   {
     "s": "b",
@@ -41925,7 +44544,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Johan Pezdirec · mati: Anna Jakoščič · botri: Miko Šimić, Barbara Klobučar",
     "u": false,
     "tw": false,
-    "mo": 1
+    "mo": 1,
+    "ag": null
   },
   {
     "s": "b",
@@ -41941,7 +44561,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Peter Millik · mati: Anna Križan · botri: Janez Peček, Ana Jurajefčič",
     "u": false,
     "tw": false,
-    "mo": 12
+    "mo": 12,
+    "ag": null
   },
   {
     "s": "b",
@@ -41957,7 +44578,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Marko Štraus · mati: Katerina Dragoš · botri: —",
     "u": false,
     "tw": false,
-    "mo": 7
+    "mo": 7,
+    "ag": null
   },
   {
     "s": "b",
@@ -41973,7 +44595,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Mitko Šimić · mati: Katarina Jakoščič · botri: Peter Klobučar, Ana Pezdirec",
     "u": false,
     "tw": false,
-    "mo": 7
+    "mo": 7,
+    "ag": null
   },
   {
     "s": "b",
@@ -41989,7 +44612,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Mathe Štrucelj · mati: Agnes Klobučar · botri: Marko Štraus, Mare Klobučar",
     "u": false,
     "tw": false,
-    "mo": 8
+    "mo": 8,
+    "ag": null
   },
   {
     "s": "b",
@@ -42005,7 +44629,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Mihael Husić · mati: Katharina Kambič · botri: Mathe Pehlič, Mare Urh",
     "u": false,
     "tw": false,
-    "mo": 9
+    "mo": 9,
+    "ag": null
   },
   {
     "s": "b",
@@ -42021,7 +44646,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Joanes Pezdirec · mati: Anna Perdirec · botri: Jure Pezdirec, Anna Dragoš",
     "u": false,
     "tw": false,
-    "mo": 9
+    "mo": 9,
+    "ag": null
   },
   {
     "s": "b",
@@ -42037,7 +44663,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Michael Pezdirec · mati: Anna Brinc · botri: Mathe Jakoščič, Mara Jakoščič",
     "u": false,
     "tw": false,
-    "mo": 4
+    "mo": 4,
+    "ag": null
   },
   {
     "s": "b",
@@ -42053,7 +44680,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Janez Križan · mati: Anna Stubler · botri: Jure Pezdirec, Mare Urh",
     "u": false,
     "tw": false,
-    "mo": 8
+    "mo": 8,
+    "ag": null
   },
   {
     "s": "b",
@@ -42069,7 +44697,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Janez Totter · mati: Maria Brinc · botri: Andreas Totter, Anna Pezdirec",
     "u": false,
     "tw": false,
-    "mo": 12
+    "mo": 12,
+    "ag": null
   },
   {
     "s": "b",
@@ -42085,7 +44714,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Peter Brinc · mati: Anna Štrans · botri: Marko Peček, Maria Štrucelj",
     "u": false,
     "tw": false,
-    "mo": 3
+    "mo": 3,
+    "ag": null
   },
   {
     "s": "b",
@@ -42101,7 +44731,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Mathias Jakoščič · mati: Mare Pezdirec · botri: Jure Pezdirec, Katharina Novak",
     "u": false,
     "tw": false,
-    "mo": 3
+    "mo": 3,
+    "ag": null
   },
   {
     "s": "d",
@@ -42117,7 +44748,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 76 let · Altersschwäche",
     "u": false,
     "tw": false,
-    "mo": 11
+    "mo": 11,
+    "ag": "70-89"
   },
   {
     "s": "d",
@@ -42133,7 +44765,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 64 let · Altersschwäche",
     "u": false,
     "tw": false,
-    "mo": 6
+    "mo": 6,
+    "ag": "50-69"
   },
   {
     "s": "d",
@@ -42149,7 +44782,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 1¾ let · Auszehrung",
     "u": false,
     "tw": false,
-    "mo": 10
+    "mo": 10,
+    "ag": "1-4"
   },
   {
     "s": "d",
@@ -42165,7 +44799,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 55 let · Lungenentzündung [~]",
     "u": true,
     "tw": false,
-    "mo": 4
+    "mo": 4,
+    "ag": "50-69"
   },
   {
     "s": "d",
@@ -42181,7 +44816,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 1 let · Fraisen",
     "u": false,
     "tw": false,
-    "mo": 10
+    "mo": 10,
+    "ag": "1-4"
   },
   {
     "s": "d",
@@ -42197,7 +44833,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 2 let · Zahnfieber [~]",
     "u": true,
     "tw": false,
-    "mo": 12
+    "mo": 12,
+    "ag": "1-4"
   },
   {
     "s": "d",
@@ -42213,7 +44850,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 18 let · Lungensucht",
     "u": false,
     "tw": false,
-    "mo": 5
+    "mo": 5,
+    "ag": "15-29"
   },
   {
     "s": "d",
@@ -42229,7 +44867,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 2½ let · Wasserkopf [~]",
     "u": true,
     "tw": false,
-    "mo": 4
+    "mo": 4,
+    "ag": "1-4"
   },
   {
     "s": "d",
@@ -42245,7 +44884,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 58 let · Altersschwäche",
     "u": false,
     "tw": false,
-    "mo": 9
+    "mo": 9,
+    "ag": "50-69"
   },
   {
     "s": "d",
@@ -42261,7 +44901,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · ½ mes. let · Fraisen",
     "u": false,
     "tw": false,
-    "mo": 9
+    "mo": 9,
+    "ag": "<1"
   },
   {
     "s": "d",
@@ -42277,7 +44918,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "[~] · — let · v viru »todtgeborenes Kind«",
     "u": true,
     "tw": false,
-    "mo": null
+    "mo": null,
+    "ag": "neznano"
   },
   {
     "s": "m",
@@ -42294,7 +44936,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ženin h. 7 · nevesta h. 74",
     "u": false,
     "tw": false,
-    "mo": 2
+    "mo": 2,
+    "ag": null
   },
   {
     "s": "m",
@@ -42311,7 +44954,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ženin h. 29 · nevesta h. 66",
     "u": false,
     "tw": false,
-    "mo": 2
+    "mo": 2,
+    "ag": null
   },
   {
     "s": "b",
@@ -42327,7 +44971,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Joanes Dragoš · mati: Anna Dragoš · botri: Peter Jakoščič, Katarina Jakoščič",
     "u": false,
     "tw": false,
-    "mo": 5
+    "mo": 5,
+    "ag": null
   },
   {
     "s": "b",
@@ -42343,7 +44988,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Mathias Kambič · mati: Katarina Brinc · botri: Mathias Stubler, Bara Brodarič",
     "u": false,
     "tw": false,
-    "mo": 2
+    "mo": 2,
+    "ag": null
   },
   {
     "s": "b",
@@ -42359,7 +45005,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Johann Milih · mati: Mare Križan · botri: Marko Peček, Mare Stubler",
     "u": false,
     "tw": false,
-    "mo": 11
+    "mo": 11,
+    "ag": null
   },
   {
     "s": "b",
@@ -42375,7 +45022,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Joanes Klobučar · mati: Bara Pezdirec · botri: Anton Brodarič, Agnes Štrucelj",
     "u": false,
     "tw": false,
-    "mo": 9
+    "mo": 9,
+    "ag": null
   },
   {
     "s": "b",
@@ -42391,7 +45039,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Johann Štrucelj · mati: Maria Starašinić · botri: Mathias Žugelj, Marjeta Tutar",
     "u": false,
     "tw": false,
-    "mo": 3
+    "mo": 3,
+    "ag": null
   },
   {
     "s": "b",
@@ -42407,7 +45056,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Mathias Milih · mati: Margareta Klobučar · botri: —",
     "u": false,
     "tw": false,
-    "mo": 10
+    "mo": 10,
+    "ag": null
   },
   {
     "s": "b",
@@ -42423,7 +45073,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Marko Klobučar · mati: Katharina Milik · botri: Peter Perdirec, Neža Štrucelj",
     "u": false,
     "tw": false,
-    "mo": 4
+    "mo": 4,
+    "ag": null
   },
   {
     "s": "b",
@@ -42439,7 +45090,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Peter Pezdirec · mati: Katarina Pehlič · botri: Mathe Milih, Katarina Klobučar",
     "u": false,
     "tw": false,
-    "mo": 9
+    "mo": 9,
+    "ag": null
   },
   {
     "s": "b",
@@ -42455,7 +45107,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Marcus Štraus · mati: Katharina Dragoš · botri: Mathias Štrucelj, Maria Dragoš",
     "u": false,
     "tw": false,
-    "mo": 10
+    "mo": 10,
+    "ag": null
   },
   {
     "s": "b",
@@ -42471,7 +45124,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Mathias Brinc · mati: Maria Millik · botri: Marko Klobučar, Maria Urh",
     "u": false,
     "tw": false,
-    "mo": 2
+    "mo": 2,
+    "ag": null
   },
   {
     "s": "b",
@@ -42487,7 +45141,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Marius Kure · mati: Anna Skala · botri: Jure Tašič, Marjeta Kralj",
     "u": false,
     "tw": false,
-    "mo": 12
+    "mo": 12,
+    "ag": null
   },
   {
     "s": "b",
@@ -42503,7 +45158,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Mathias Jakoščič · mati: Anna Želko · botri: Jure Žunič, Anna Dragoš",
     "u": false,
     "tw": false,
-    "mo": 11
+    "mo": 11,
+    "ag": null
   },
   {
     "s": "b",
@@ -42519,7 +45175,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Georg Želko · mati: Catharina Križan · botri: Janez Filak, Margareth Pezdirec",
     "u": false,
     "tw": false,
-    "mo": 2
+    "mo": 2,
+    "ag": null
   },
   {
     "s": "b",
@@ -42535,7 +45192,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Nicolaus Želko · mati: Anna Jakoščič · botri: Peter Jakoščič, Catharina Jakoščič",
     "u": false,
     "tw": false,
-    "mo": 7
+    "mo": 7,
+    "ag": null
   },
   {
     "s": "b",
@@ -42551,7 +45209,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Georg Peček · mati: Anna Kukar · botri: Mate Millik, Mare Križan",
     "u": false,
     "tw": false,
-    "mo": 9
+    "mo": 9,
+    "ag": null
   },
   {
     "s": "b",
@@ -42567,7 +45226,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Johann Husić · mati: Bara Prijanović · botri: Janez Brinc, Anna Perdirec",
     "u": false,
     "tw": false,
-    "mo": 5
+    "mo": 5,
+    "ag": null
   },
   {
     "s": "d",
@@ -42583,7 +45243,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 72 let · Altersschwäche",
     "u": false,
     "tw": false,
-    "mo": 6
+    "mo": 6,
+    "ag": "70-89"
   },
   {
     "s": "d",
@@ -42599,7 +45260,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · — let · v viru »nothgetauftes Kind«",
     "u": false,
     "tw": false,
-    "mo": 10
+    "mo": 10,
+    "ag": "neznano"
   },
   {
     "s": "d",
@@ -42615,7 +45277,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 14 let · Lungensucht [~]",
     "u": true,
     "tw": false,
-    "mo": 3
+    "mo": 3,
+    "ag": "5-14"
   },
   {
     "s": "d",
@@ -42631,7 +45294,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 65 let · Auszehrung [~]",
     "u": true,
     "tw": false,
-    "mo": 5
+    "mo": 5,
+    "ag": "50-69"
   },
   {
     "s": "d",
@@ -42647,7 +45311,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 54 let · Typhus [~]",
     "u": true,
     "tw": false,
-    "mo": 10
+    "mo": 10,
+    "ag": "50-69"
   },
   {
     "s": "d",
@@ -42663,7 +45328,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 74 let · Lungenlähmung [~]",
     "u": true,
     "tw": false,
-    "mo": 4
+    "mo": 4,
+    "ag": "70-89"
   },
   {
     "s": "d",
@@ -42679,7 +45345,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 49 let · Wassersucht [~]",
     "u": true,
     "tw": false,
-    "mo": 2
+    "mo": 2,
+    "ag": "30-49"
   },
   {
     "s": "d",
@@ -42695,7 +45362,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 85 let · Altersschwäche",
     "u": false,
     "tw": false,
-    "mo": 12
+    "mo": 12,
+    "ag": "70-89"
   },
   {
     "s": "d",
@@ -42711,7 +45379,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 60 let · Asthma",
     "u": false,
     "tw": false,
-    "mo": 3
+    "mo": 3,
+    "ag": "50-69"
   },
   {
     "s": "d",
@@ -42727,7 +45396,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 5½ let · Gehirnentzündung [~]",
     "u": true,
     "tw": false,
-    "mo": 9
+    "mo": 9,
+    "ag": "5-14"
   },
   {
     "s": "m",
@@ -42743,7 +45413,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ženin h. 8",
     "u": false,
     "tw": false,
-    "mo": 2
+    "mo": 2,
+    "ag": null
   },
   {
     "s": "m",
@@ -42760,7 +45431,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ženin h. 13 · nevesta h. 31",
     "u": false,
     "tw": false,
-    "mo": 10
+    "mo": 10,
+    "ag": null
   },
   {
     "s": "m",
@@ -42776,7 +45448,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "nevesta h. 17",
     "u": false,
     "tw": false,
-    "mo": 11
+    "mo": 11,
+    "ag": null
   },
   {
     "s": "m",
@@ -42793,7 +45466,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ženin h. 3 · nevesta h. 35",
     "u": false,
     "tw": false,
-    "mo": 2
+    "mo": 2,
+    "ag": null
   },
   {
     "s": "b",
@@ -42809,7 +45483,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Peter Križan · mati: Dora Križan · botri: Jure Šimić, Maria Štrucelj",
     "u": false,
     "tw": false,
-    "mo": 3
+    "mo": 3,
+    "ag": null
   },
   {
     "s": "b",
@@ -42825,7 +45500,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Johann Pezdirec · mati: Maria Novak · botri: Marko Klobučar, Maria Križan",
     "u": false,
     "tw": false,
-    "mo": 7
+    "mo": 7,
+    "ag": null
   },
   {
     "s": "b",
@@ -42841,7 +45517,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Janez Totter · mati: Maria Brinc · botri: Mathias Stubler, Anna Pezdirec",
     "u": false,
     "tw": false,
-    "mo": 11
+    "mo": 11,
+    "ag": null
   },
   {
     "s": "b",
@@ -42857,7 +45534,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Johann Urh · mati: Maria Peček · botri: Miklo Muc, Maria Jakoščič",
     "u": false,
     "tw": false,
-    "mo": 10
+    "mo": 10,
+    "ag": null
   },
   {
     "s": "b",
@@ -42873,7 +45551,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Mathias Dehlič · mati: Maria Husić · botri: Anton Brodarič, Maria Stubler",
     "u": false,
     "tw": false,
-    "mo": 7
+    "mo": 7,
+    "ag": null
   },
   {
     "s": "b",
@@ -42889,7 +45568,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Mathias Pezdirec · mati: Dora Jakoščič · botri: Mathias Stubler, Bara Brodarič",
     "u": false,
     "tw": false,
-    "mo": 2
+    "mo": 2,
+    "ag": null
   },
   {
     "s": "b",
@@ -42905,7 +45585,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Johan Jakoščič · mati: Maria Jakoščič · botri: Johan Dragoš, Anna Želko",
     "u": false,
     "tw": false,
-    "mo": 4
+    "mo": 4,
+    "ag": null
   },
   {
     "s": "b",
@@ -42921,7 +45602,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Georg Šimić · mati: Anna Križan · botri: Andreas Totter, Anna Dragoš",
     "u": false,
     "tw": false,
-    "mo": 5
+    "mo": 5,
+    "ag": null
   },
   {
     "s": "b",
@@ -42937,7 +45619,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Nicolaus Šimić · mati: Katharina Jakoščič · botri: Peter Klobučar, Barbara Brodarič",
     "u": false,
     "tw": false,
-    "mo": 11
+    "mo": 11,
+    "ag": null
   },
   {
     "s": "b",
@@ -42953,7 +45636,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Mathias Verbiščar · mati: Anna Pezdirec · botri: Michael Pezdirec, Maria Jakoščič",
     "u": false,
     "tw": false,
-    "mo": 7
+    "mo": 7,
+    "ag": null
   },
   {
     "s": "b",
@@ -42969,7 +45653,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Johann Križan · mati: Katharina Milik · botri: Peter Brinc, Katharina Pezdirec",
     "u": false,
     "tw": false,
-    "mo": 12
+    "mo": 12,
+    "ag": null
   },
   {
     "s": "b",
@@ -42985,7 +45670,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Mathias Štrucelj · mati: Agnes Klobučar · botri: Marko Štraus, Maria Klobučar",
     "u": false,
     "tw": false,
-    "mo": 3
+    "mo": 3,
+    "ag": null
   },
   {
     "s": "b",
@@ -43001,7 +45687,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Peter Millik · mati: Anna Križan · botri: Matthias Brinc, Barbara Peček",
     "u": false,
     "tw": false,
-    "mo": 12
+    "mo": 12,
+    "ag": null
   },
   {
     "s": "b",
@@ -43017,7 +45704,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Peter Brinc · mati: Anna Štrans · botri: Marcus Peček, Maria Štrucelj",
     "u": false,
     "tw": false,
-    "mo": 5
+    "mo": 5,
+    "ag": null
   },
   {
     "s": "b",
@@ -43033,7 +45721,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Johann Pezdirec · mati: Anna Jakoščič · botri: Mitko Tomec, Mare Klobučar",
     "u": false,
     "tw": false,
-    "mo": 9
+    "mo": 9,
+    "ag": null
   },
   {
     "s": "b",
@@ -43049,7 +45738,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Mathias Žunič · mati: Catharina Dragoš · botri: Georg Šimič, Anna Jakoščič",
     "u": false,
     "tw": false,
-    "mo": 1
+    "mo": 1,
+    "ag": null
   },
   {
     "s": "b",
@@ -43065,7 +45755,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Johann Brinc · mati: Katharina Adlešič · botri: Miho Pezdirec, Katharina Kambič",
     "u": false,
     "tw": false,
-    "mo": 11
+    "mo": 11,
+    "ag": null
   },
   {
     "s": "d",
@@ -43081,7 +45772,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 3½ let · Ruhr",
     "u": false,
     "tw": false,
-    "mo": 8
+    "mo": 8,
+    "ag": "1-4"
   },
   {
     "s": "d",
@@ -43095,7 +45787,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 64 let · Asthma",
     "u": true,
     "tw": false,
-    "mo": 4
+    "mo": 4,
+    "ag": "50-69"
   },
   {
     "s": "d",
@@ -43111,7 +45804,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 1½ let · Fraisen",
     "u": false,
     "tw": false,
-    "mo": 9
+    "mo": 9,
+    "ag": "1-4"
   },
   {
     "s": "d",
@@ -43127,7 +45821,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 3 let · Fraisen",
     "u": false,
     "tw": false,
-    "mo": 2
+    "mo": 2,
+    "ag": "1-4"
   },
   {
     "s": "d",
@@ -43143,7 +45838,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 83 let · Altersschwäche",
     "u": false,
     "tw": false,
-    "mo": 8
+    "mo": 8,
+    "ag": "70-89"
   },
   {
     "s": "d",
@@ -43159,7 +45855,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 1 let · Fraisen",
     "u": false,
     "tw": false,
-    "mo": 4
+    "mo": 4,
+    "ag": "1-4"
   },
   {
     "s": "d",
@@ -43175,7 +45872,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 10 mes. let · Ruhr",
     "u": false,
     "tw": false,
-    "mo": 7
+    "mo": 7,
+    "ag": "<1"
   },
   {
     "s": "d",
@@ -43191,7 +45889,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 66 let · typhöse Lungenentzündung [~]",
     "u": true,
     "tw": false,
-    "mo": 2
+    "mo": 2,
+    "ag": "50-69"
   },
   {
     "s": "d",
@@ -43207,7 +45906,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 1½ let · Masern",
     "u": false,
     "tw": false,
-    "mo": 5
+    "mo": 5,
+    "ag": "1-4"
   },
   {
     "s": "d",
@@ -43223,7 +45923,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 8 mes. let · Fraisen",
     "u": false,
     "tw": false,
-    "mo": 7
+    "mo": 7,
+    "ag": "<1"
   },
   {
     "s": "d",
@@ -43239,7 +45940,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · [~] let · Lungenlähmung",
     "u": true,
     "tw": false,
-    "mo": 3
+    "mo": 3,
+    "ag": "neznano"
   },
   {
     "s": "d",
@@ -43255,7 +45957,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 1 let · Fraisen",
     "u": false,
     "tw": false,
-    "mo": 7
+    "mo": 7,
+    "ag": "1-4"
   },
   {
     "s": "d",
@@ -43271,7 +45974,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 2 dni let · Schwäche",
     "u": false,
     "tw": false,
-    "mo": 3
+    "mo": 3,
+    "ag": "<1"
   },
   {
     "s": "d",
@@ -43287,7 +45991,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 2 mes. let · Fraisen",
     "u": false,
     "tw": false,
-    "mo": 3
+    "mo": 3,
+    "ag": "<1"
   },
   {
     "s": "d",
@@ -43303,7 +46008,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "[~] · — let · v viru »nothgetauftes Kind«",
     "u": true,
     "tw": false,
-    "mo": 9
+    "mo": 9,
+    "ag": "neznano"
   },
   {
     "s": "d",
@@ -43319,7 +46025,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 36 let · [~]",
     "u": true,
     "tw": false,
-    "mo": 9
+    "mo": 9,
+    "ag": "30-49"
   },
   {
     "s": "m",
@@ -43335,7 +46042,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ženin h. 57",
     "u": false,
     "tw": false,
-    "mo": 11
+    "mo": 11,
+    "ag": null
   },
   {
     "s": "m",
@@ -43352,7 +46060,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ženin h. 66 · nevesta h. 22",
     "u": false,
     "tw": false,
-    "mo": 1
+    "mo": 1,
+    "ag": null
   },
   {
     "s": "b",
@@ -43368,7 +46077,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Marcus Pezdirec · mati: Margareta Klepec · botri: Michael Husić, Katharina Pezdirec",
     "u": false,
     "tw": false,
-    "mo": 5
+    "mo": 5,
+    "ag": null
   },
   {
     "s": "b",
@@ -43384,7 +46094,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Joanes Husić · mati: Barbara Prijanović · botri: Joannes Brinc, Maria Pezdirec",
     "u": false,
     "tw": false,
-    "mo": 8
+    "mo": 8,
+    "ag": null
   },
   {
     "s": "b",
@@ -43400,7 +46111,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Mathias Filak · mati: Anna Nemanič · botri: Georg Želko, Dora Križan",
     "u": false,
     "tw": false,
-    "mo": 3
+    "mo": 3,
+    "ag": null
   },
   {
     "s": "b",
@@ -43416,7 +46128,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Mathias Jakoščič · mati: Maria Filak · botri: Michael Pezdirec, Maria Jakoščič",
     "u": false,
     "tw": false,
-    "mo": 4
+    "mo": 4,
+    "ag": null
   },
   {
     "s": "b",
@@ -43432,7 +46145,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Antonius Brodarič · mati: Barbara Pezdirec · botri: Peter Pezdirec, Maria Pehlič",
     "u": false,
     "tw": false,
-    "mo": 6
+    "mo": 6,
+    "ag": null
   },
   {
     "s": "b",
@@ -43448,7 +46162,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Nicolaus Muc · mati: Margareta Jaklić · botri: Georg Kralj, Maria Peček",
     "u": false,
     "tw": false,
-    "mo": 1
+    "mo": 1,
+    "ag": null
   },
   {
     "s": "b",
@@ -43464,7 +46179,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Johann Štrucelj · mati: Maria Starašinić · botri: Mathias Štrucelj, Maria Totter",
     "u": false,
     "tw": false,
-    "mo": 1
+    "mo": 1,
+    "ag": null
   },
   {
     "s": "b",
@@ -43480,7 +46196,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Johann Filak · mati: Anna Pehlič · botri: Georg Križan, Katharina Želko",
     "u": false,
     "tw": false,
-    "mo": 4
+    "mo": 4,
+    "ag": null
   },
   {
     "s": "b",
@@ -43496,7 +46213,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Mathias Jakoščič · mati: Anna Želko · botri: Mathias Žunič, Anna Dragoš",
     "u": false,
     "tw": false,
-    "mo": 12
+    "mo": 12,
+    "ag": null
   },
   {
     "s": "b",
@@ -43512,7 +46230,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Johann Milek · mati: Maria Križan · botri: Anton Brodarič, Anna Križan",
     "u": false,
     "tw": false,
-    "mo": 9
+    "mo": 9,
+    "ag": null
   },
   {
     "s": "b",
@@ -43528,7 +46247,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Anton Kure · mati: Barbara Križan · botri: Mathias Milek, Maria Stubler",
     "u": false,
     "tw": false,
-    "mo": 12
+    "mo": 12,
+    "ag": null
   },
   {
     "s": "b",
@@ -43544,7 +46264,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Peter Pezdirec · mati: Katharina Pehlič · botri: Mathias Milik, Katharina Klobučar",
     "u": false,
     "tw": false,
-    "mo": 7
+    "mo": 7,
+    "ag": null
   },
   {
     "s": "b",
@@ -43560,7 +46281,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Mathias Žunič · mati: Katharina Dragoš · botri: Georg Šimić, Katharina Jakoščič",
     "u": false,
     "tw": false,
-    "mo": 12
+    "mo": 12,
+    "ag": null
   },
   {
     "s": "b",
@@ -43576,7 +46298,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Michael Lozar · mati: Barbara Starašinić · botri: Anton Brodarič, Barbara Klobučar",
     "u": false,
     "tw": false,
-    "mo": 10
+    "mo": 10,
+    "ag": null
   },
   {
     "s": "b",
@@ -43592,7 +46315,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Johann Pezdirec · mati: Anna Perdirec · botri: Georg Pezdirec, Anna Dragoš",
     "u": false,
     "tw": false,
-    "mo": 10
+    "mo": 10,
+    "ag": null
   },
   {
     "s": "b",
@@ -43608,7 +46332,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Michael Husić · mati: Katharina Kambič · botri: Mathias Urh, Maria Pehlič",
     "u": false,
     "tw": false,
-    "mo": 4
+    "mo": 4,
+    "ag": null
   },
   {
     "s": "b",
@@ -43624,7 +46349,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Nicolaus Želko · mati: Anna Žunić · botri: Johann Jakoščič, Katharina Jakoščič",
     "u": false,
     "tw": false,
-    "mo": 7
+    "mo": 7,
+    "ag": null
   },
   {
     "s": "b",
@@ -43640,7 +46366,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Mathias Jakoščič · mati: Maria Pezdirec · botri: Jure Pezdirec, Katharina Novak",
     "u": false,
     "tw": false,
-    "mo": 1
+    "mo": 1,
+    "ag": null
   },
   {
     "s": "b",
@@ -43656,7 +46383,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Andreas Totter · mati: Margareta Štrucelj · botri: Johann Štrucelj, Anna Šimić",
     "u": false,
     "tw": false,
-    "mo": 2
+    "mo": 2,
+    "ag": null
   },
   {
     "s": "b",
@@ -43672,7 +46400,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Johann Jakoščič · mati: Anna Brodarič · botri: Markus Klobučar, Anna Dragoš",
     "u": false,
     "tw": false,
-    "mo": 9
+    "mo": 9,
+    "ag": null
   },
   {
     "s": "b",
@@ -43688,7 +46417,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Mathias Kambič · mati: Katharina Brinc · botri: Mathias Stubler, Margareta Brodarič",
     "u": false,
     "tw": false,
-    "mo": 8
+    "mo": 8,
+    "ag": null
   },
   {
     "s": "d",
@@ -43704,7 +46434,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 19 let · Auszehrung",
     "u": false,
     "tw": false,
-    "mo": 1
+    "mo": 1,
+    "ag": "15-29"
   },
   {
     "s": "d",
@@ -43720,7 +46451,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 2 let · Cholera",
     "u": false,
     "tw": false,
-    "mo": 9
+    "mo": 9,
+    "ag": "1-4"
   },
   {
     "s": "d",
@@ -43736,7 +46468,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 1¼ let · [~]",
     "u": true,
     "tw": false,
-    "mo": 7
+    "mo": 7,
+    "ag": "1-4"
   },
   {
     "s": "d",
@@ -43752,7 +46485,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 1 let · Würmer [~]",
     "u": true,
     "tw": false,
-    "mo": 8
+    "mo": 8,
+    "ag": "1-4"
   },
   {
     "s": "d",
@@ -43768,7 +46502,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 3 mes. let · Husten [~]",
     "u": true,
     "tw": false,
-    "mo": 11
+    "mo": 11,
+    "ag": "<1"
   },
   {
     "s": "d",
@@ -43784,7 +46519,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 94 let · Altersschwäche",
     "u": false,
     "tw": false,
-    "mo": 12
+    "mo": 12,
+    "ag": "90+"
   },
   {
     "s": "d",
@@ -43800,7 +46536,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 14 let · Fraisen",
     "u": false,
     "tw": false,
-    "mo": 1
+    "mo": 1,
+    "ag": "5-14"
   },
   {
     "s": "d",
@@ -43816,7 +46553,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 87 let · Cholera",
     "u": false,
     "tw": false,
-    "mo": 9
+    "mo": 9,
+    "ag": "70-89"
   },
   {
     "s": "d",
@@ -43832,7 +46570,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 4 dni let · Schwäche",
     "u": false,
     "tw": false,
-    "mo": 6
+    "mo": 6,
+    "ag": "<1"
   },
   {
     "s": "d",
@@ -43848,7 +46587,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 5½ let · Cholera",
     "u": false,
     "tw": false,
-    "mo": 9
+    "mo": 9,
+    "ag": "5-14"
   },
   {
     "s": "d",
@@ -43864,7 +46604,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 29 let · Cholera",
     "u": false,
     "tw": false,
-    "mo": 10
+    "mo": 10,
+    "ag": "15-29"
   },
   {
     "s": "d",
@@ -43880,7 +46621,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 51 let · Cholera",
     "u": false,
     "tw": false,
-    "mo": 9
+    "mo": 9,
+    "ag": "50-69"
   },
   {
     "s": "d",
@@ -43896,7 +46638,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 63 let · Cholera; stolpca kraja in imena v viru zamenjana",
     "u": false,
     "tw": false,
-    "mo": 11
+    "mo": 11,
+    "ag": "50-69"
   },
   {
     "s": "d",
@@ -43912,7 +46655,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 24 let · Schlagfluss [~]",
     "u": true,
     "tw": false,
-    "mo": 8
+    "mo": 8,
+    "ag": "15-29"
   },
   {
     "s": "d",
@@ -43928,7 +46672,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 39 let · Cholera",
     "u": false,
     "tw": false,
-    "mo": 9
+    "mo": 9,
+    "ag": "30-49"
   },
   {
     "s": "d",
@@ -43944,7 +46689,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 62 let · Cholera",
     "u": false,
     "tw": false,
-    "mo": 10
+    "mo": 10,
+    "ag": "50-69"
   },
   {
     "s": "d",
@@ -43960,7 +46706,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 2¼ let · Gallen- [~]",
     "u": true,
     "tw": false,
-    "mo": 1
+    "mo": 1,
+    "ag": "1-4"
   },
   {
     "s": "d",
@@ -43976,7 +46723,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 10 dni let · Schwäche",
     "u": false,
     "tw": false,
-    "mo": 4
+    "mo": 4,
+    "ag": "<1"
   },
   {
     "s": "d",
@@ -43992,7 +46740,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "[~] · — let · v viru »todtgeborenes«",
     "u": true,
     "tw": false,
-    "mo": 1
+    "mo": 1,
+    "ag": "neznano"
   },
   {
     "s": "d",
@@ -44008,7 +46757,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 60 let · Cholera",
     "u": false,
     "tw": false,
-    "mo": 10
+    "mo": 10,
+    "ag": "50-69"
   },
   {
     "s": "d",
@@ -44024,7 +46774,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 1 let · Cholera",
     "u": false,
     "tw": false,
-    "mo": 10
+    "mo": 10,
+    "ag": "1-4"
   },
   {
     "s": "d",
@@ -44040,7 +46791,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 64 let · Asthma",
     "u": false,
     "tw": false,
-    "mo": 12
+    "mo": 12,
+    "ag": "50-69"
   },
   {
     "s": "d",
@@ -44056,7 +46808,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 5 mes. let · Fraisen",
     "u": false,
     "tw": false,
-    "mo": 8
+    "mo": 8,
+    "ag": "<1"
   },
   {
     "s": "d",
@@ -44072,7 +46825,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 13 let · Cholera",
     "u": false,
     "tw": false,
-    "mo": 9
+    "mo": 9,
+    "ag": "5-14"
   },
   {
     "s": "d",
@@ -44088,7 +46842,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 28 let · in Folge der Entbindung",
     "u": false,
     "tw": false,
-    "mo": 4
+    "mo": 4,
+    "ag": "15-29"
   },
   {
     "s": "d",
@@ -44104,7 +46859,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 52 let · Cholera",
     "u": false,
     "tw": false,
-    "mo": 9
+    "mo": 9,
+    "ag": "50-69"
   },
   {
     "s": "d",
@@ -44120,7 +46876,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 33 let · an der Entbindung [~]",
     "u": true,
     "tw": false,
-    "mo": 9
+    "mo": 9,
+    "ag": "30-49"
   },
   {
     "s": "d",
@@ -44136,7 +46893,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 50 let · Cholera",
     "u": false,
     "tw": false,
-    "mo": 9
+    "mo": 9,
+    "ag": "50-69"
   },
   {
     "s": "d",
@@ -44152,7 +46910,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 76 let · Wassersucht",
     "u": false,
     "tw": false,
-    "mo": 7
+    "mo": 7,
+    "ag": "70-89"
   },
   {
     "s": "d",
@@ -44168,7 +46927,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 32 let · in Folge der Entbindung",
     "u": false,
     "tw": false,
-    "mo": 1
+    "mo": 1,
+    "ag": "30-49"
   },
   {
     "s": "d",
@@ -44184,7 +46944,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 94 let · Auszehrung",
     "u": false,
     "tw": false,
-    "mo": 9
+    "mo": 9,
+    "ag": "90+"
   },
   {
     "s": "d",
@@ -44200,7 +46961,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 52 let · Auszehrung",
     "u": false,
     "tw": false,
-    "mo": 12
+    "mo": 12,
+    "ag": "50-69"
   },
   {
     "s": "d",
@@ -44216,7 +46978,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 46 let · Wassersucht",
     "u": false,
     "tw": false,
-    "mo": 3
+    "mo": 3,
+    "ag": "30-49"
   },
   {
     "s": "d",
@@ -44232,7 +46995,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 1 let · Fraisen",
     "u": false,
     "tw": false,
-    "mo": 7
+    "mo": 7,
+    "ag": "1-4"
   },
   {
     "s": "d",
@@ -44248,7 +47012,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 1 let · Fraisen",
     "u": false,
     "tw": false,
-    "mo": 7
+    "mo": 7,
+    "ag": "1-4"
   },
   {
     "s": "d",
@@ -44264,7 +47029,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 54 let · Zahnfieber [~]",
     "u": true,
     "tw": false,
-    "mo": 1
+    "mo": 1,
+    "ag": "50-69"
   },
   {
     "s": "d",
@@ -44280,7 +47046,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 72 let · Altersschwäche",
     "u": false,
     "tw": false,
-    "mo": 8
+    "mo": 8,
+    "ag": "70-89"
   },
   {
     "s": "d",
@@ -44296,7 +47063,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 28 let · Cholera",
     "u": false,
     "tw": false,
-    "mo": 9
+    "mo": 9,
+    "ag": "15-29"
   },
   {
     "s": "d",
@@ -44312,7 +47080,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 2½ let · Auszehrung; kraj v viru »Grible/Krasinec« [~]",
     "u": true,
     "tw": false,
-    "mo": 9
+    "mo": 9,
+    "ag": "1-4"
   },
   {
     "s": "d",
@@ -44328,7 +47097,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 47 let · Auszehrung",
     "u": false,
     "tw": false,
-    "mo": 9
+    "mo": 9,
+    "ag": "30-49"
   },
   {
     "s": "m",
@@ -44344,7 +47114,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "nevesta h. 73",
     "u": false,
     "tw": false,
-    "mo": 2
+    "mo": 2,
+    "ag": null
   },
   {
     "s": "m",
@@ -44360,7 +47131,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ženin h. 2",
     "u": false,
     "tw": false,
-    "mo": 2
+    "mo": 2,
+    "ag": null
   },
   {
     "s": "m",
@@ -44377,7 +47149,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ženin h. 62 · nevesta h. 63",
     "u": false,
     "tw": false,
-    "mo": 1
+    "mo": 1,
+    "ag": null
   },
   {
     "s": "m",
@@ -44393,7 +47166,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ženin h. 28",
     "u": false,
     "tw": false,
-    "mo": 2
+    "mo": 2,
+    "ag": null
   },
   {
     "s": "m",
@@ -44410,7 +47184,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ženin h. 13 · nevesta h. 62",
     "u": false,
     "tw": false,
-    "mo": null
+    "mo": null,
+    "ag": null
   },
   {
     "s": "b",
@@ -44426,7 +47201,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Johann Križan · mati: Katharina Milek · botri: Peter Pezdirec, Anna Brinc",
     "u": false,
     "tw": false,
-    "mo": 11
+    "mo": 11,
+    "ag": null
   },
   {
     "s": "b",
@@ -44442,7 +47218,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Mathias Jakoščič · mati: Maria Križan · botri: Michael Pezdirec, Anna Jakoščič",
     "u": false,
     "tw": false,
-    "mo": 10
+    "mo": 10,
+    "ag": null
   },
   {
     "s": "b",
@@ -44458,7 +47235,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Mathias Strucelj · mati: Agnes Klobučar · botri: Markus Strucelj, Maria Klobučar",
     "u": false,
     "tw": false,
-    "mo": 3
+    "mo": 3,
+    "ag": null
   },
   {
     "s": "b",
@@ -44474,7 +47252,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Johann Dragoš · mati: Anna Dragoš · botri: Johann Jakoščič, Anna Jakoščič",
     "u": false,
     "tw": false,
-    "mo": 1
+    "mo": 1,
+    "ag": null
   },
   {
     "s": "b",
@@ -44490,7 +47269,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Georg Šimić · mati: Theresia Klepec · botri: Mathias Žunič, Anna Jakoščič",
     "u": false,
     "tw": false,
-    "mo": 3
+    "mo": 3,
+    "ag": null
   },
   {
     "s": "b",
@@ -44506,7 +47286,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Mathias Pezdirec · mati: Dora Jakoščič · botri: Anton Brodarič, Maria Milek",
     "u": false,
     "tw": false,
-    "mo": 8
+    "mo": 8,
+    "ag": null
   },
   {
     "s": "b",
@@ -44522,7 +47303,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Mathias Brinc · mati: Maria Muvrin · botri: Peter Milek, Anna Hustar",
     "u": false,
     "tw": false,
-    "mo": 2
+    "mo": 2,
+    "ag": null
   },
   {
     "s": "b",
@@ -44538,7 +47320,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Johann Klobučar · mati: Barbara Pezdirec · botri: Mathias Strucelj, Barbara Brodarič",
     "u": false,
     "tw": false,
-    "mo": 3
+    "mo": 3,
+    "ag": null
   },
   {
     "s": "b",
@@ -44554,7 +47337,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Johann Jakoščič · mati: Maria Jakoščič · botri: Nicolaus Želko, Anna Dragoš",
     "u": false,
     "tw": false,
-    "mo": 9
+    "mo": 9,
+    "ag": null
   },
   {
     "s": "b",
@@ -44570,7 +47354,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Miha Šimić · mati: Katharina Jakoščič · botri: Anton Brodarič, Maria Klobučar",
     "u": false,
     "tw": false,
-    "mo": 3
+    "mo": 3,
+    "ag": null
   },
   {
     "s": "b",
@@ -44586,7 +47371,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Peter Križan · mati: Dorothea Križan · botri: Georg Šimec, Katharina Smuk",
     "u": false,
     "tw": false,
-    "mo": 11
+    "mo": 11,
+    "ag": null
   },
   {
     "s": "b",
@@ -44602,7 +47388,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Johann Perdirec · mati: Anna Jakoščič · botri: Mathias Pehlič, Barbara Klobučar",
     "u": false,
     "tw": false,
-    "mo": 11
+    "mo": 11,
+    "ag": null
   },
   {
     "s": "b",
@@ -44618,7 +47405,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Johann Milek · mati: Maria Pezdirec · botri: Johann Milek, Barbara Brodarič",
     "u": false,
     "tw": false,
-    "mo": 12
+    "mo": 12,
+    "ag": null
   },
   {
     "s": "b",
@@ -44634,7 +47422,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Mathias Milek · mati: Katharina Starašinič · botri: Peter Pezdirec, Anna Hustar",
     "u": false,
     "tw": false,
-    "mo": 12
+    "mo": 12,
+    "ag": null
   },
   {
     "s": "b",
@@ -44650,7 +47439,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Georg Želko · mati: Katharina Križan · botri: Johann Filak, Margaretha Pezdirec",
     "u": false,
     "tw": false,
-    "mo": 9
+    "mo": 9,
+    "ag": null
   },
   {
     "s": "b",
@@ -44666,7 +47456,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Anton Brodarič · mati: Barbara Perdirec · botri: Mathias Pehlič, Katharina Perdirec",
     "u": false,
     "tw": false,
-    "mo": 9
+    "mo": 9,
+    "ag": null
   },
   {
     "s": "b",
@@ -44682,7 +47473,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Marcus Klobučar · mati: Katharina Milek · botri: Mathias Štrucelj, Anna Milek",
     "u": false,
     "tw": false,
-    "mo": 2
+    "mo": 2,
+    "ag": null
   },
   {
     "s": "b",
@@ -44698,7 +47490,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Johann Pezdirec · mati: Maria Novak · botri: Marcus Klobučar, Maria Križan",
     "u": false,
     "tw": false,
-    "mo": 11
+    "mo": 11,
+    "ag": null
   },
   {
     "s": "d",
@@ -44714,7 +47507,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 52 let · Blut- [~]",
     "u": true,
     "tw": false,
-    "mo": 10
+    "mo": 10,
+    "ag": "50-69"
   },
   {
     "s": "d",
@@ -44730,7 +47524,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 1 let · Fraisen",
     "u": false,
     "tw": false,
-    "mo": 11
+    "mo": 11,
+    "ag": "1-4"
   },
   {
     "s": "d",
@@ -44746,7 +47541,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 19 let · Nervenfieber [~]",
     "u": true,
     "tw": false,
-    "mo": 8
+    "mo": 8,
+    "ag": "15-29"
   },
   {
     "s": "d",
@@ -44762,7 +47558,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 73 let · Altersschwäche",
     "u": false,
     "tw": false,
-    "mo": 9
+    "mo": 9,
+    "ag": "70-89"
   },
   {
     "s": "d",
@@ -44778,7 +47575,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 2 let · Fraisen",
     "u": false,
     "tw": false,
-    "mo": 8
+    "mo": 8,
+    "ag": "1-4"
   },
   {
     "s": "d",
@@ -44794,7 +47592,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 1 let · Ruhr",
     "u": false,
     "tw": false,
-    "mo": 9
+    "mo": 9,
+    "ag": "1-4"
   },
   {
     "s": "d",
@@ -44810,7 +47609,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 4 let · Fraisen",
     "u": false,
     "tw": false,
-    "mo": 2
+    "mo": 2,
+    "ag": "1-4"
   },
   {
     "s": "d",
@@ -44826,7 +47626,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 46 let · Asthma",
     "u": false,
     "tw": false,
-    "mo": 11
+    "mo": 11,
+    "ag": "30-49"
   },
   {
     "s": "d",
@@ -44842,7 +47643,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 25 let · Typhus",
     "u": false,
     "tw": false,
-    "mo": 8
+    "mo": 8,
+    "ag": "15-29"
   },
   {
     "s": "d",
@@ -44858,7 +47660,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 8½ let · Fieber",
     "u": false,
     "tw": false,
-    "mo": 5
+    "mo": 5,
+    "ag": "5-14"
   },
   {
     "s": "d",
@@ -44874,7 +47677,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 56 let · Lungenentzündung",
     "u": false,
     "tw": false,
-    "mo": 6
+    "mo": 6,
+    "ag": "50-69"
   },
   {
     "s": "d",
@@ -44890,7 +47694,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 60 let · Wassersucht",
     "u": false,
     "tw": false,
-    "mo": 8
+    "mo": 8,
+    "ag": "50-69"
   },
   {
     "s": "d",
@@ -44906,7 +47711,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · — let · v viru »todtgeborenes Kind«",
     "u": false,
     "tw": false,
-    "mo": 5
+    "mo": 5,
+    "ag": "neznano"
   },
   {
     "s": "d",
@@ -44922,7 +47728,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 17 let · Blattern; priimek iz očetovega imena v viru (Marcus Pezdirc) — dobesedno, brez sklepa",
     "u": false,
     "tw": false,
-    "mo": 5
+    "mo": 5,
+    "ag": "15-29"
   },
   {
     "s": "d",
@@ -44938,7 +47745,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 71 let · Altersschwäche",
     "u": false,
     "tw": false,
-    "mo": 11
+    "mo": 11,
+    "ag": "70-89"
   },
   {
     "s": "d",
@@ -44954,7 +47762,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 62 let · Lungenentzündung",
     "u": false,
     "tw": false,
-    "mo": 3
+    "mo": 3,
+    "ag": "50-69"
   },
   {
     "s": "d",
@@ -44970,7 +47779,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 82 let · Altersschwäche",
     "u": false,
     "tw": false,
-    "mo": 8
+    "mo": 8,
+    "ag": "70-89"
   },
   {
     "s": "d",
@@ -44986,7 +47796,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 1 let · Blattern",
     "u": false,
     "tw": false,
-    "mo": 6
+    "mo": 6,
+    "ag": "1-4"
   },
   {
     "s": "d",
@@ -45002,7 +47813,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 62 let · Asthma",
     "u": false,
     "tw": false,
-    "mo": 4
+    "mo": 4,
+    "ag": "50-69"
   },
   {
     "s": "d",
@@ -45018,7 +47830,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 16 dni let · Fraisen",
     "u": false,
     "tw": false,
-    "mo": 1
+    "mo": 1,
+    "ag": "<1"
   },
   {
     "s": "d",
@@ -45034,7 +47847,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 7 let · Fraisen",
     "u": false,
     "tw": false,
-    "mo": 4
+    "mo": 4,
+    "ag": "5-14"
   },
   {
     "s": "b",
@@ -45050,7 +47864,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Michael Husič · mati: Katharina Kambič · botri: Mathias Urh, Anna Pezdirec",
     "u": false,
     "tw": false,
-    "mo": 2
+    "mo": 2,
+    "ag": null
   },
   {
     "s": "b",
@@ -45066,7 +47881,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Mathias Kambič · mati: Katharina Brinc · botri: Johann Milek, Barbara Popovac",
     "u": false,
     "tw": false,
-    "mo": 2
+    "mo": 2,
+    "ag": null
   },
   {
     "s": "b",
@@ -45082,7 +47898,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: — (oče ni vpisan) · mati: Anna Štraus · botri: Mathias Ulrih, Agnes Štrucelj",
     "u": false,
     "tw": false,
-    "mo": 1
+    "mo": 1,
+    "ag": null
   },
   {
     "s": "b",
@@ -45098,7 +47915,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Marcus Strand · mati: Katharina Dragoš · botri: Georg Straus, Agnes Strucelj",
     "u": false,
     "tw": false,
-    "mo": 6
+    "mo": 6,
+    "ag": null
   },
   {
     "s": "b",
@@ -45114,7 +47932,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Joannes Klobučar · mati: Barbara Pezdirec · botri: Anton Brodarič, Agnes Strucelj",
     "u": false,
     "tw": false,
-    "mo": 10
+    "mo": 10,
+    "ag": null
   },
   {
     "s": "b",
@@ -45130,7 +47949,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Mathias Verbičar · mati: Anna Pezdirec · botri: Markus Požek, Maria Jakoščič",
     "u": false,
     "tw": false,
-    "mo": 5
+    "mo": 5,
+    "ag": null
   },
   {
     "s": "b",
@@ -45146,7 +47966,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Georg Šimec · mati: Anna Križan · botri: Jakob Totter, Anna Dragoš",
     "u": false,
     "tw": false,
-    "mo": 7
+    "mo": 7,
+    "ag": null
   },
   {
     "s": "b",
@@ -45162,7 +47983,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Mathias Dehlič · mati: Maria Husič · botri: Johann Pezdirec, Barbara Brodarič",
     "u": false,
     "tw": false,
-    "mo": 3
+    "mo": 3,
+    "ag": null
   },
   {
     "s": "b",
@@ -45178,7 +48000,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Johann Štrucelj · mati: Maria Starašinič · botri: Andrej Totter, Neža Štrucelj",
     "u": false,
     "tw": false,
-    "mo": 1
+    "mo": 1,
+    "ag": null
   },
   {
     "s": "b",
@@ -45194,7 +48017,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Georg Požek · mati: Margaretha Kukar · botri: Mathias Milek, Anna Požek",
     "u": false,
     "tw": false,
-    "mo": 1
+    "mo": 1,
+    "ag": null
   },
   {
     "s": "b",
@@ -45210,7 +48034,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Nicolaus Željko · mati: Anna Jakoščič · botri: Johann Jakoščič, Maria Jakoščič",
     "u": false,
     "tw": false,
-    "mo": 11
+    "mo": 11,
+    "ag": null
   },
   {
     "s": "b",
@@ -45226,7 +48051,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Mathias Žunić · mati: Katarina Dragoš · botri: Jure Šimec, Anna Jakoščič",
     "u": false,
     "tw": false,
-    "mo": 12
+    "mo": 12,
+    "ag": null
   },
   {
     "s": "b",
@@ -45242,7 +48068,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Johann Urh · mati: Maria Požek · botri: Michael Lozar, Anna Požek",
     "u": false,
     "tw": false,
-    "mo": 10
+    "mo": 10,
+    "ag": null
   },
   {
     "s": "b",
@@ -45258,7 +48085,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Peter Milek · mati: Anna Križan · botri: Johann Adlešič, Anna Požek",
     "u": false,
     "tw": false,
-    "mo": 4
+    "mo": 4,
+    "ag": null
   },
   {
     "s": "b",
@@ -45274,7 +48102,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Michael Lozar · mati: Barbara Starašinič · botri: Johann Klobučar, Barbara Brodarič",
     "u": false,
     "tw": false,
-    "mo": 7
+    "mo": 7,
+    "ag": null
   },
   {
     "s": "b",
@@ -45290,7 +48119,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Johann Filak · mati: Anna Dehlič · botri: Georg Željko, Maria Straus",
     "u": false,
     "tw": false,
-    "mo": 2
+    "mo": 2,
+    "ag": null
   },
   {
     "s": "b",
@@ -45306,7 +48136,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: — (oče ni vpisan) · mati: Theresia Perkovac · botri: Nicolaus Križan, Rosa Križan",
     "u": false,
     "tw": false,
-    "mo": 1
+    "mo": 1,
+    "ag": null
   },
   {
     "s": "d",
@@ -45322,7 +48153,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 4½ let · [~]",
     "u": true,
     "tw": false,
-    "mo": 5
+    "mo": 5,
+    "ag": "1-4"
   },
   {
     "s": "d",
@@ -45338,7 +48170,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 5 dni let · Schwäche",
     "u": false,
     "tw": false,
-    "mo": 6
+    "mo": 6,
+    "ag": "<1"
   },
   {
     "s": "d",
@@ -45354,7 +48187,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 34 let · [~]",
     "u": true,
     "tw": false,
-    "mo": 10
+    "mo": 10,
+    "ag": "30-49"
   },
   {
     "s": "d",
@@ -45370,7 +48204,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 24 let · Blattern",
     "u": false,
     "tw": false,
-    "mo": 3
+    "mo": 3,
+    "ag": "15-29"
   },
   {
     "s": "d",
@@ -45386,7 +48221,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 24½ let · Auszehrung",
     "u": false,
     "tw": false,
-    "mo": 3
+    "mo": 3,
+    "ag": "15-29"
   },
   {
     "s": "d",
@@ -45402,7 +48238,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 65 let · Asthma; oblika »Pezdirc« kot dekliški priimek v viru",
     "u": false,
     "tw": false,
-    "mo": 12
+    "mo": 12,
+    "ag": "50-69"
   },
   {
     "s": "d",
@@ -45418,7 +48255,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 27 let · Fraisen",
     "u": false,
     "tw": false,
-    "mo": 10
+    "mo": 10,
+    "ag": "15-29"
   },
   {
     "s": "d",
@@ -45434,7 +48272,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 40 let · Asthma",
     "u": false,
     "tw": false,
-    "mo": 3
+    "mo": 3,
+    "ag": "30-49"
   },
   {
     "s": "d",
@@ -45450,7 +48289,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 2 mes. let · [~]",
     "u": true,
     "tw": false,
-    "mo": 3
+    "mo": 3,
+    "ag": "<1"
   },
   {
     "s": "d",
@@ -45466,7 +48306,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 68 let · Schlagfluss",
     "u": false,
     "tw": false,
-    "mo": 3
+    "mo": 3,
+    "ag": "50-69"
   },
   {
     "s": "b",
@@ -45482,7 +48323,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Nikolaus Županić · mati: Katharina, roj. Pezdirec · botri: Johann Županič, Maria Starašinić",
     "u": false,
     "tw": false,
-    "mo": 12
+    "mo": 12,
+    "ag": null
   },
   {
     "s": "b",
@@ -45498,7 +48340,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Johann Milek · mati: Maria Pezdirec · botri: Anton Brodarič, Maria Milek",
     "u": false,
     "tw": false,
-    "mo": 8
+    "mo": 8,
+    "ag": null
   },
   {
     "s": "b",
@@ -45514,7 +48357,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Peter Perdirec · mati: Katarina Dehlič · botri: Mathias Milek, Barbara Brodarič",
     "u": false,
     "tw": false,
-    "mo": 5
+    "mo": 5,
+    "ag": null
   },
   {
     "s": "b",
@@ -45530,7 +48374,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Nicolaus Šimic · mati: Katarina Jakoščič · botri: Anton Brodarič, Maria Klobučar",
     "u": false,
     "tw": false,
-    "mo": 4
+    "mo": 4,
+    "ag": null
   },
   {
     "s": "b",
@@ -45546,7 +48391,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Joannes Pezdirec · mati: Anna Terdič · botri: Georg Pezdirec, Anna Dragoš",
     "u": false,
     "tw": false,
-    "mo": 9
+    "mo": 9,
+    "ag": null
   },
   {
     "s": "b",
@@ -45562,7 +48408,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Anton Kure · mati: Barbara Križan · botri: Mathias Milek, Barbara Brodarič",
     "u": false,
     "tw": false,
-    "mo": 9
+    "mo": 9,
+    "ag": null
   },
   {
     "s": "b",
@@ -45578,7 +48425,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Mathias Brinc · mati: Maria Mavrin · botri: Johann Požek, Anna Hustar",
     "u": false,
     "tw": false,
-    "mo": 9
+    "mo": 9,
+    "ag": null
   },
   {
     "s": "b",
@@ -45594,7 +48442,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Joannes Jakoščič · mati: Anna Brodarič · botri: Marcus Klobučar, Anna Dragoš",
     "u": false,
     "tw": false,
-    "mo": 10
+    "mo": 10,
+    "ag": null
   },
   {
     "s": "b",
@@ -45610,7 +48459,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Mathias Filak · mati: Anna Nemanić · botri: Georg Željko, Dorothea Križan",
     "u": false,
     "tw": false,
-    "mo": 5
+    "mo": 5,
+    "ag": null
   },
   {
     "s": "b",
@@ -45626,7 +48476,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Nikolaus Šimec · mati: Maria, roj. Pezdirec · botri: Markus Straus, Anna Pezdirec",
     "u": false,
     "tw": false,
-    "mo": 11
+    "mo": 11,
+    "ag": null
   },
   {
     "s": "b",
@@ -45642,7 +48493,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Mathias Strucelj · mati: Agnes Klobučar · botri: Marcus Straus, Maria Klobučar",
     "u": false,
     "tw": false,
-    "mo": 11
+    "mo": 11,
+    "ag": null
   },
   {
     "s": "b",
@@ -45658,7 +48510,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Joannes Padirec · mati: Anna Jakoščič · botri: Mathias Dehlič, Barbara Klobučar",
     "u": false,
     "tw": false,
-    "mo": 3
+    "mo": 3,
+    "ag": null
   },
   {
     "s": "b",
@@ -45674,7 +48527,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: — (oče ni vpisan) · mati: Agnes Marin · botri: —",
     "u": false,
     "tw": false,
-    "mo": 8
+    "mo": 8,
+    "ag": null
   },
   {
     "s": "b",
@@ -45690,7 +48544,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Mathias Jakoščič · mati: Maria Pezdirec · botri: Georg Perdirec, Catharina Novak",
     "u": false,
     "tw": false,
-    "mo": 1
+    "mo": 1,
+    "ag": null
   },
   {
     "s": "b",
@@ -45706,7 +48561,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Joannes Totter · mati: Catharina Križan · botri: Anton Kure, Maria Totter",
     "u": false,
     "tw": false,
-    "mo": 7
+    "mo": 7,
+    "ag": null
   },
   {
     "s": "b",
@@ -45722,7 +48578,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Nicolaus Muc · mati: Margaretha Jaklič · botri: Johann Kralj, Maria Skrije",
     "u": false,
     "tw": false,
-    "mo": 7
+    "mo": 7,
+    "ag": null
   },
   {
     "s": "d",
@@ -45738,7 +48595,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 2 let · Masern",
     "u": false,
     "tw": false,
-    "mo": 4
+    "mo": 4,
+    "ag": "1-4"
   },
   {
     "s": "d",
@@ -45754,7 +48612,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 50 let · Asthma",
     "u": false,
     "tw": false,
-    "mo": 12
+    "mo": 12,
+    "ag": "50-69"
   },
   {
     "s": "d",
@@ -45770,7 +48629,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 5 let · [~]",
     "u": true,
     "tw": false,
-    "mo": 4
+    "mo": 4,
+    "ag": "5-14"
   },
   {
     "s": "d",
@@ -45786,7 +48646,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 9 let · Durchfall",
     "u": false,
     "tw": false,
-    "mo": 5
+    "mo": 5,
+    "ag": "5-14"
   },
   {
     "s": "d",
@@ -45802,7 +48663,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 65 let · Schwäche",
     "u": false,
     "tw": false,
-    "mo": 2
+    "mo": 2,
+    "ag": "50-69"
   },
   {
     "s": "d",
@@ -45818,7 +48680,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 3 let · Auszehrung",
     "u": false,
     "tw": false,
-    "mo": 12
+    "mo": 12,
+    "ag": "1-4"
   },
   {
     "s": "d",
@@ -45834,7 +48697,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 6½ let · Wassersucht; priimek iz očetovega imena v viru (Mathias Pezdirc) — dobesedno, brez sklepa",
     "u": false,
     "tw": false,
-    "mo": 5
+    "mo": 5,
+    "ag": "5-14"
   },
   {
     "s": "d",
@@ -45850,7 +48714,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 36 let · Lungenentzündung",
     "u": false,
     "tw": false,
-    "mo": 5
+    "mo": 5,
+    "ag": "30-49"
   },
   {
     "s": "d",
@@ -45866,7 +48731,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 2 let · Wassersucht",
     "u": false,
     "tw": false,
-    "mo": 9
+    "mo": 9,
+    "ag": "1-4"
   },
   {
     "s": "d",
@@ -45882,7 +48748,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 56 let · Asthma",
     "u": false,
     "tw": false,
-    "mo": 2
+    "mo": 2,
+    "ag": "50-69"
   },
   {
     "s": "d",
@@ -45898,7 +48765,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 6 let · Keuchhusten [~]",
     "u": true,
     "tw": false,
-    "mo": 6
+    "mo": 6,
+    "ag": "5-14"
   },
   {
     "s": "d",
@@ -45914,7 +48782,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 2 mes. let · Fraisen; priimek iz očetovega imena v viru (Peter Pezdirc) — dobesedno, brez sklepa",
     "u": false,
     "tw": false,
-    "mo": 6
+    "mo": 6,
+    "ag": "<1"
   },
   {
     "s": "d",
@@ -45930,7 +48799,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 2½ mes. let · Schwäche",
     "u": false,
     "tw": false,
-    "mo": 11
+    "mo": 11,
+    "ag": "<1"
   },
   {
     "s": "d",
@@ -45946,7 +48816,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 72 let · Asthma",
     "u": false,
     "tw": false,
-    "mo": 10
+    "mo": 10,
+    "ag": "70-89"
   },
   {
     "s": "d",
@@ -45962,7 +48833,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · — let · in Folge schwerer Geburt",
     "u": false,
     "tw": false,
-    "mo": 8
+    "mo": 8,
+    "ag": "neznano"
   },
   {
     "s": "d",
@@ -45978,7 +48850,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 27 let · Kindbettfieber [~]",
     "u": true,
     "tw": false,
-    "mo": 10
+    "mo": 10,
+    "ag": "15-29"
   },
   {
     "s": "d",
@@ -45994,7 +48867,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 72 let · Asthma",
     "u": false,
     "tw": false,
-    "mo": 5
+    "mo": 5,
+    "ag": "70-89"
   },
   {
     "s": "d",
@@ -46010,7 +48884,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 2½ let · Keuchhusten [~]",
     "u": true,
     "tw": false,
-    "mo": 5
+    "mo": 5,
+    "ag": "1-4"
   },
   {
     "s": "d",
@@ -46026,7 +48901,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 1 let · Fraisen",
     "u": false,
     "tw": false,
-    "mo": 6
+    "mo": 6,
+    "ag": "1-4"
   },
   {
     "s": "d",
@@ -46042,7 +48918,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 62 let · Lungenlähmung",
     "u": false,
     "tw": false,
-    "mo": 3
+    "mo": 3,
+    "ag": "50-69"
   },
   {
     "s": "b",
@@ -46058,7 +48935,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Mathias Križan · mati: Anna Požek · botri: Mathias Urh, Maria Željko",
     "u": false,
     "tw": false,
-    "mo": 10
+    "mo": 10,
+    "ag": null
   },
   {
     "s": "b",
@@ -46074,7 +48952,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Andreas Totter · mati: Margaretha Strucelj · botri: Georg Šimec, Maria Strucelj",
     "u": false,
     "tw": false,
-    "mo": 8
+    "mo": 8,
+    "ag": null
   },
   {
     "s": "b",
@@ -46090,7 +48969,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Anton Brodarič · mati: Barbara Pezdirec · botri: Peter Pezdirec, Anna Hušič",
     "u": false,
     "tw": false,
-    "mo": 11
+    "mo": 11,
+    "ag": null
   },
   {
     "s": "b",
@@ -46106,7 +48986,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Mathias Dehlič · mati: Maria Husič · botri: Anton Brodarič, Anna Pezdirec",
     "u": false,
     "tw": false,
-    "mo": 12
+    "mo": 12,
+    "ag": null
   },
   {
     "s": "b",
@@ -46122,7 +49003,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Peter Pezdirec · mati: Catharina Dehlič · botri: Anton Brodarič, Catharina Milek",
     "u": false,
     "tw": false,
-    "mo": 10
+    "mo": 10,
+    "ag": null
   },
   {
     "s": "b",
@@ -46138,7 +49020,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Daniel Stua (vpis očeta v viru prečrtan, otrok naknadno pozakonjen) · mati: Anna Tomec · botri: Mathias Urh, Barbara Brodarič",
     "u": false,
     "tw": false,
-    "mo": 3
+    "mo": 3,
+    "ag": null
   },
   {
     "s": "b",
@@ -46154,7 +49037,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Johann Jakoščič · mati: Maria, roj. Jakoščič · botri: Nicolaus Željko, Anna Dragoš",
     "u": false,
     "tw": false,
-    "mo": 10
+    "mo": 10,
+    "ag": null
   },
   {
     "s": "b",
@@ -46170,7 +49054,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Markus Klobučar · mati: Katharina, roj. Milek · botri: Johann Jakoščič, Agnes Strucelj",
     "u": false,
     "tw": false,
-    "mo": 7
+    "mo": 7,
+    "ag": null
   },
   {
     "s": "b",
@@ -46186,7 +49071,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Mathias Jakoščič · mati: Anna, roj. Željko · botri: Georg Željko, Katharina Žunič",
     "u": false,
     "tw": false,
-    "mo": 2
+    "mo": 2,
+    "ag": null
   },
   {
     "s": "b",
@@ -46202,7 +49088,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Michael Lozar · mati: Barbara Starašinič · botri: Anton Brodarič, Barbara Klobučar",
     "u": false,
     "tw": false,
-    "mo": 11
+    "mo": 11,
+    "ag": null
   },
   {
     "s": "b",
@@ -46218,7 +49105,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Mathias Jakoščič · mati: Maria, roj. Križan · botri: Mathias Kambič, Anna Pezdirec",
     "u": false,
     "tw": false,
-    "mo": null
+    "mo": null,
+    "ag": null
   },
   {
     "s": "b",
@@ -46234,7 +49122,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Mathias Milek · mati: Katharina, roj. Starašinić · botri: Peter Pezdirec, Anna Hustar",
     "u": false,
     "tw": false,
-    "mo": 3
+    "mo": 3,
+    "ag": null
   },
   {
     "s": "b",
@@ -46250,7 +49139,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Peter Križan · mati: Dorothea, roj. Križan · botri: Georg Šimec, Maria Strucelj",
     "u": false,
     "tw": false,
-    "mo": 12
+    "mo": 12,
+    "ag": null
   },
   {
     "s": "b",
@@ -46266,7 +49156,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Mathias Kambič · mati: Catharina Brinc · botri: Anton Brodarič, Maria Milek",
     "u": false,
     "tw": false,
-    "mo": 4
+    "mo": 4,
+    "ag": null
   },
   {
     "s": "b",
@@ -46282,7 +49173,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Mathias Pezdirec · mati: Dorothea, roj. Jakoščič · botri: Johann Milek, Anna Pezdirec",
     "u": false,
     "tw": false,
-    "mo": 1
+    "mo": 1,
+    "ag": null
   },
   {
     "s": "b",
@@ -46298,7 +49190,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Johann Pezdirec · mati: Anna, roj. Jakoščič · botri: Mathias Dehlič, Barbara Klobučar",
     "u": false,
     "tw": false,
-    "mo": null
+    "mo": null,
+    "ag": null
   },
   {
     "s": "b",
@@ -46314,7 +49207,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Michael Pezdirec · mati: Anna Brinc · botri: Mathias Jakoščič, Catharina Kambič",
     "u": false,
     "tw": true,
-    "mo": null
+    "mo": null,
+    "ag": null
   },
   {
     "s": "b",
@@ -46330,7 +49224,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Michael Pezdirec · mati: Anna Brinc · botri: Mathias Jakoščič, Catharina Kambič",
     "u": false,
     "tw": true,
-    "mo": null
+    "mo": null,
+    "ag": null
   },
   {
     "s": "b",
@@ -46346,7 +49241,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Peter Klebec · mati: Maria Jakoščič · botri: Mathias Žunič, Barbara Klobučar",
     "u": false,
     "tw": false,
-    "mo": 10
+    "mo": 10,
+    "ag": null
   },
   {
     "s": "b",
@@ -46362,7 +49258,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Johann Filak · mati: Anna, roj. Dehlič · botri: Georg Željko, Maria Straus",
     "u": false,
     "tw": false,
-    "mo": 12
+    "mo": 12,
+    "ag": null
   },
   {
     "s": "b",
@@ -46378,7 +49275,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Georg Požek · mati: Margaretha, roj. Kuhar · botri: Mathias Milek, Barbara Kure",
     "u": false,
     "tw": false,
-    "mo": 5
+    "mo": 5,
+    "ag": null
   },
   {
     "s": "d",
@@ -46394,7 +49292,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 3 let · Keuchhusten [~]",
     "u": true,
     "tw": false,
-    "mo": 10
+    "mo": 10,
+    "ag": "1-4"
   },
   {
     "s": "d",
@@ -46410,7 +49309,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 71 let · Altersschwäche",
     "u": false,
     "tw": false,
-    "mo": 11
+    "mo": 11,
+    "ag": "70-89"
   },
   {
     "s": "d",
@@ -46426,7 +49326,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 1 let · Wassersucht",
     "u": false,
     "tw": false,
-    "mo": 10
+    "mo": 10,
+    "ag": "1-4"
   },
   {
     "s": "d",
@@ -46442,7 +49343,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 3 let · Keuchhusten [~]",
     "u": true,
     "tw": false,
-    "mo": 10
+    "mo": 10,
+    "ag": "1-4"
   },
   {
     "s": "d",
@@ -46458,7 +49360,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 9½ mes. let · Durchfall",
     "u": false,
     "tw": false,
-    "mo": 8
+    "mo": 8,
+    "ag": "<1"
   },
   {
     "s": "d",
@@ -46474,7 +49377,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 73 let · Altersschwäche",
     "u": false,
     "tw": false,
-    "mo": 6
+    "mo": 6,
+    "ag": "70-89"
   },
   {
     "s": "d",
@@ -46490,7 +49394,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 53 let · Asthma",
     "u": false,
     "tw": false,
-    "mo": 4
+    "mo": 4,
+    "ag": "50-69"
   },
   {
     "s": "d",
@@ -46506,7 +49411,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 2 let · Keuchhusten [~]",
     "u": true,
     "tw": false,
-    "mo": 10
+    "mo": 10,
+    "ag": "1-4"
   },
   {
     "s": "d",
@@ -46522,7 +49428,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 85 let · Auszehrung",
     "u": false,
     "tw": false,
-    "mo": 5
+    "mo": 5,
+    "ag": "70-89"
   },
   {
     "s": "b",
@@ -46538,7 +49445,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Johann Vlašič · mati: Maria, roj. Brula · botri: Marcus Straus, Catharina Klobučar",
     "u": false,
     "tw": false,
-    "mo": 5
+    "mo": 5,
+    "ag": null
   },
   {
     "s": "b",
@@ -46554,7 +49462,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Johann Klobučar · mati: Barbara, roj. Pezdirec · botri: Anton Brodarič, Agnes Strucelj",
     "u": false,
     "tw": false,
-    "mo": 8
+    "mo": 8,
+    "ag": null
   },
   {
     "s": "b",
@@ -46570,7 +49479,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Johann Pezdirec · mati: Anna, roj. Terdič · botri: Anton Brodarič, Anna Dragoš",
     "u": false,
     "tw": false,
-    "mo": 8
+    "mo": 8,
+    "ag": null
   },
   {
     "s": "b",
@@ -46586,7 +49496,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Mathias Jakoščič · mati: Maria Pezdirec · botri: Georg Pezdirec, Katharina Novak",
     "u": false,
     "tw": false,
-    "mo": 12
+    "mo": 12,
+    "ag": null
   },
   {
     "s": "b",
@@ -46602,7 +49513,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: — (oče ni vpisan) · mati: Maria Jakoščič · botri: Mathias Urh, Katharina Pezdirec",
     "u": false,
     "tw": false,
-    "mo": 10
+    "mo": 10,
+    "ag": null
   },
   {
     "s": "b",
@@ -46618,7 +49530,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Georg Šimec · mati: Anna, roj. Križan · botri: Jakob Totar, Anna Dragoš",
     "u": false,
     "tw": false,
-    "mo": 10
+    "mo": 10,
+    "ag": null
   },
   {
     "s": "b",
@@ -46634,7 +49547,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Mathias Strucelj · mati: Agnes, roj. Klobučar · botri: —",
     "u": false,
     "tw": false,
-    "mo": 4
+    "mo": 4,
+    "ag": null
   },
   {
     "s": "b",
@@ -46650,7 +49564,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Peter Milek · mati: Anna Križan · botri: Johann Požek, Barbara Adlešič",
     "u": false,
     "tw": false,
-    "mo": 4
+    "mo": 4,
+    "ag": null
   },
   {
     "s": "b",
@@ -46666,7 +49581,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Mathias Žunič · mati: Katharina, roj. Jakoščič · botri: Mathias Jakoščič, Anna Šimec",
     "u": false,
     "tw": false,
-    "mo": 4
+    "mo": 4,
+    "ag": null
   },
   {
     "s": "b",
@@ -46682,7 +49598,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Nicolaus Željko · mati: Anna, roj. Jakoščič · botri: Johann Jakoščič, Agnes Jakoščič",
     "u": false,
     "tw": false,
-    "mo": 4
+    "mo": 4,
+    "ag": null
   },
   {
     "s": "b",
@@ -46698,7 +49615,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Johann Duttar · mati: Katharina, roj. Križan · botri: Anton Kure, Margaretha Duttar",
     "u": false,
     "tw": false,
-    "mo": 9
+    "mo": 9,
+    "ag": null
   },
   {
     "s": "b",
@@ -46714,7 +49632,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Nicolaus Perdič · mati: Katharina, roj. Adlešič · botri: Johann Pezdirec, Katharina Kambič",
     "u": false,
     "tw": false,
-    "mo": null
+    "mo": null,
+    "ag": null
   },
   {
     "s": "b",
@@ -46730,7 +49649,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Nicolaus Županić · mati: Catharina, roj. Pezdirec · botri: Nicolaus Starašinić, Margaretha Županić",
     "u": false,
     "tw": false,
-    "mo": 4
+    "mo": 4,
+    "ag": null
   },
   {
     "s": "b",
@@ -46746,7 +49666,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Johann Križ · mati: Maria Sodec · botri: Peter Klebec, Catharina Jakoščič",
     "u": false,
     "tw": false,
-    "mo": 4
+    "mo": 4,
+    "ag": null
   },
   {
     "s": "b",
@@ -46762,7 +49683,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Johann Jakoščič · mati: Maria Urh · botri: Ive Dragoš, Catharina Klobučar",
     "u": false,
     "tw": false,
-    "mo": 8
+    "mo": 8,
+    "ag": null
   },
   {
     "s": "b",
@@ -46778,7 +49700,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Nicolaus Šimec · mati: Maria Pezdirec · botri: Marko Straus, Ana Kukar",
     "u": false,
     "tw": false,
-    "mo": 7
+    "mo": 7,
+    "ag": null
   },
   {
     "s": "d",
@@ -46794,7 +49717,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 41 let · Asthma",
     "u": false,
     "tw": false,
-    "mo": 11
+    "mo": 11,
+    "ag": "30-49"
   },
   {
     "s": "d",
@@ -46810,7 +49734,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 2 let · Masern",
     "u": false,
     "tw": false,
-    "mo": 5
+    "mo": 5,
+    "ag": "1-4"
   },
   {
     "s": "d",
@@ -46826,7 +49751,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 35 let · Auszehrung",
     "u": false,
     "tw": false,
-    "mo": 3
+    "mo": 3,
+    "ag": "30-49"
   },
   {
     "s": "d",
@@ -46842,7 +49768,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 10 mes. let · Masern",
     "u": false,
     "tw": false,
-    "mo": 8
+    "mo": 8,
+    "ag": "<1"
   },
   {
     "s": "d",
@@ -46858,7 +49785,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 17 [~] let · Gehirnentzündung [~]",
     "u": true,
     "tw": false,
-    "mo": 11
+    "mo": 11,
+    "ag": "15-29"
   },
   {
     "s": "d",
@@ -46874,7 +49802,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 55 let · Cholitis [~]; vpis v viru prečrtan",
     "u": true,
     "tw": false,
-    "mo": 8
+    "mo": 8,
+    "ag": "50-69"
   },
   {
     "s": "d",
@@ -46890,7 +49819,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 2 [~] let · Schwäche [~]",
     "u": true,
     "tw": false,
-    "mo": 4
+    "mo": 4,
+    "ag": "1-4"
   },
   {
     "s": "d",
@@ -46906,7 +49836,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 6 let · Keuchhusten [~]",
     "u": true,
     "tw": false,
-    "mo": 1
+    "mo": 1,
+    "ag": "5-14"
   },
   {
     "s": "d",
@@ -46922,7 +49853,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 9 [~] let · Auszehrung",
     "u": true,
     "tw": false,
-    "mo": 5
+    "mo": 5,
+    "ag": "5-14"
   },
   {
     "s": "d",
@@ -46938,7 +49870,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 5 let · Fraisen",
     "u": true,
     "tw": false,
-    "mo": 10
+    "mo": 10,
+    "ag": "5-14"
   },
   {
     "s": "d",
@@ -46954,7 +49887,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 47 let · Asthma",
     "u": false,
     "tw": false,
-    "mo": 2
+    "mo": 2,
+    "ag": "30-49"
   },
   {
     "s": "d",
@@ -46970,7 +49904,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 57 let · Asthma",
     "u": true,
     "tw": false,
-    "mo": 4
+    "mo": 4,
+    "ag": "50-69"
   },
   {
     "s": "d",
@@ -46986,7 +49921,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 41 let · Wassersucht",
     "u": false,
     "tw": false,
-    "mo": 11
+    "mo": 11,
+    "ag": "30-49"
   },
   {
     "s": "d",
@@ -47002,7 +49938,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "[~] · — let · Schwäche; oče Mathias [priimek ~]",
     "u": true,
     "tw": false,
-    "mo": 4
+    "mo": 4,
+    "ag": "neznano"
   },
   {
     "s": "d",
@@ -47018,7 +49955,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 10 mes. let · Ruhr [~]",
     "u": true,
     "tw": false,
-    "mo": 6
+    "mo": 6,
+    "ag": "<1"
   },
   {
     "s": "d",
@@ -47034,7 +49972,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 3 let · Auszehrung",
     "u": false,
     "tw": false,
-    "mo": 6
+    "mo": 6,
+    "ag": "1-4"
   },
   {
     "s": "d",
@@ -47050,7 +49989,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 36 let · Lungenentzündung",
     "u": true,
     "tw": false,
-    "mo": 5
+    "mo": 5,
+    "ag": "30-49"
   },
   {
     "s": "d",
@@ -47066,7 +50006,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 41 let · Schlagfluss",
     "u": false,
     "tw": false,
-    "mo": 1
+    "mo": 1,
+    "ag": "30-49"
   },
   {
     "s": "d",
@@ -47082,7 +50023,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 37 let · Lungenentzündung",
     "u": false,
     "tw": false,
-    "mo": 5
+    "mo": 5,
+    "ag": "30-49"
   },
   {
     "s": "d",
@@ -47098,7 +50040,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 37 let · In Folge der Entbindung",
     "u": true,
     "tw": false,
-    "mo": 5
+    "mo": 5,
+    "ag": "30-49"
   },
   {
     "s": "d",
@@ -47114,7 +50057,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 39 [~] let · [~]",
     "u": true,
     "tw": false,
-    "mo": 4
+    "mo": 4,
+    "ag": "30-49"
   },
   {
     "s": "d",
@@ -47130,7 +50074,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 44 let · Typhus",
     "u": false,
     "tw": false,
-    "mo": 11
+    "mo": 11,
+    "ag": "30-49"
   },
   {
     "s": "d",
@@ -47146,7 +50091,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 1½ let · Auszehrung",
     "u": true,
     "tw": false,
-    "mo": 4
+    "mo": 4,
+    "ag": "1-4"
   },
   {
     "s": "b",
@@ -47162,7 +50108,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Mathias Brinc · mati: Maria, roj. Mavrin · botri: Johann Milek, Maria Požek",
     "u": false,
     "tw": false,
-    "mo": 6
+    "mo": 6,
+    "ag": null
   },
   {
     "s": "b",
@@ -47178,7 +50125,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Anton Kure · mati: Barbara, roj. Križan · botri: Mathias Milek, Barbara Brodarič",
     "u": false,
     "tw": false,
-    "mo": 9
+    "mo": 9,
+    "ag": null
   },
   {
     "s": "b",
@@ -47194,7 +50142,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Johann Kralj · mati: Anna Jakoščič · botri: Georg Starašinić, Maria Jakoščič",
     "u": false,
     "tw": false,
-    "mo": 5
+    "mo": 5,
+    "ag": null
   },
   {
     "s": "b",
@@ -47210,7 +50159,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Mathias Jakoščič · mati: Anna, roj. Željko · botri: Mathias Žunič, Katharina Željko",
     "u": false,
     "tw": false,
-    "mo": 4
+    "mo": 4,
+    "ag": null
   },
   {
     "s": "b",
@@ -47226,7 +50176,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Johann Milek · mati: Maria Pezdirec · botri: Johann Milek, Barbara Brodarič",
     "u": false,
     "tw": false,
-    "mo": 4
+    "mo": 4,
+    "ag": null
   },
   {
     "s": "b",
@@ -47242,7 +50193,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Johann Husič · mati: Barbara Prijanović · botri: Miko Šimec, Anna Husič",
     "u": false,
     "tw": false,
-    "mo": 6
+    "mo": 6,
+    "ag": null
   },
   {
     "s": "b",
@@ -47258,7 +50210,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Georg Pijek · mati: Margaretha Kuhar · botri: Mathias Milek, Barbara Kure",
     "u": false,
     "tw": false,
-    "mo": 12
+    "mo": 12,
+    "ag": null
   },
   {
     "s": "b",
@@ -47274,7 +50227,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Nikolaus Željko · mati: Maria, roj. Križan · botri: Johann Jakoščič, Maria Jakoščič",
     "u": false,
     "tw": false,
-    "mo": 7
+    "mo": 7,
+    "ag": null
   },
   {
     "s": "b",
@@ -47290,7 +50244,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Mathias Milek · mati: Katharina, roj. Starašinič · botri: Peter Pezdirec, Anna Kuhar",
     "u": false,
     "tw": false,
-    "mo": 10
+    "mo": 10,
+    "ag": null
   },
   {
     "s": "b",
@@ -47306,7 +50261,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: — (oče ni vpisan) · mati: Anna Filak · botri: Mathias Urh, Maria Pezdirec",
     "u": false,
     "tw": false,
-    "mo": 4
+    "mo": 4,
+    "ag": null
   },
   {
     "s": "b",
@@ -47322,7 +50278,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Johann Urh · mati: Maria Požek · botri: Michael Lozar, Katharina Leitković",
     "u": false,
     "tw": false,
-    "mo": 2
+    "mo": 2,
+    "ag": null
   },
   {
     "s": "b",
@@ -47338,7 +50295,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Miko Županič · mati: Katharina Perdirec · botri: Johann Županič, Maria Starašinič",
     "u": false,
     "tw": false,
-    "mo": 11
+    "mo": 11,
+    "ag": null
   },
   {
     "s": "b",
@@ -47354,7 +50312,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Peter Klobučar · mati: Katharina, roj. Brula · botri: Markus Straus, Maria Lasič",
     "u": false,
     "tw": false,
-    "mo": 9
+    "mo": 9,
+    "ag": null
   },
   {
     "s": "b",
@@ -47370,7 +50329,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Mathias Filak · mati: Anna Nemanić · botri: Mathias Križan, Dorothea Križan",
     "u": false,
     "tw": false,
-    "mo": 2
+    "mo": 2,
+    "ag": null
   },
   {
     "s": "b",
@@ -47386,7 +50346,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Johann Pezdirec · mati: Anna, roj. Jakoščič · botri: Mathias Dehlič, Barbara Klobučar",
     "u": false,
     "tw": false,
-    "mo": 12
+    "mo": 12,
+    "ag": null
   },
   {
     "s": "b",
@@ -47402,7 +50363,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Marco Straus · mati: Katharina Dragoš · botri: Jure Dragoš, Agnes Strucelj",
     "u": false,
     "tw": false,
-    "mo": 8
+    "mo": 8,
+    "ag": null
   },
   {
     "s": "b",
@@ -47418,7 +50380,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Mathias Žunič · mati: Katharina Dragoš · botri: Mathias Jakoščič, Anna Šimec",
     "u": false,
     "tw": false,
-    "mo": 11
+    "mo": 11,
+    "ag": null
   },
   {
     "s": "b",
@@ -47434,7 +50397,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Georg Šimec · mati: Anna Milek · botri: Mathias Žunič, Maria Jakoščič",
     "u": false,
     "tw": false,
-    "mo": 4
+    "mo": 4,
+    "ag": null
   },
   {
     "s": "b",
@@ -47450,7 +50414,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Mathias Strucelj · mati: Agnes, roj. Klobučar · botri: Markus Straus, Maria Klobučar",
     "u": false,
     "tw": false,
-    "mo": 7
+    "mo": 7,
+    "ag": null
   },
   {
     "s": "b",
@@ -47466,7 +50431,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Markus Klobučar · mati: Katharina, roj. Strucelj · botri: Mathias Strucelj, Maria Jakoščič",
     "u": false,
     "tw": false,
-    "mo": 8
+    "mo": 8,
+    "ag": null
   },
   {
     "s": "b",
@@ -47482,7 +50448,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Mathias Urh · mati: Maria Brodarič · botri: Georg Pezdirec, Ana Filak",
     "u": false,
     "tw": false,
-    "mo": 1
+    "mo": 1,
+    "ag": null
   },
   {
     "s": "b",
@@ -47498,7 +50465,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Mihael Lozar · mati: Barbara Starašinič · botri: Anton Brodarič, Barbara Klobučar",
     "u": false,
     "tw": false,
-    "mo": 10
+    "mo": 10,
+    "ag": null
   },
   {
     "s": "d",
@@ -47514,7 +50482,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 33 let · In Folge der Entbindung",
     "u": true,
     "tw": false,
-    "mo": 3
+    "mo": 3,
+    "ag": "30-49"
   },
   {
     "s": "d",
@@ -47530,7 +50499,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · ½ let · Fraisen",
     "u": true,
     "tw": false,
-    "mo": 12
+    "mo": 12,
+    "ag": "<1"
   },
   {
     "s": "d",
@@ -47546,7 +50516,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 60 let · Gelbsucht",
     "u": false,
     "tw": false,
-    "mo": 12
+    "mo": 12,
+    "ag": "50-69"
   },
   {
     "s": "d",
@@ -47562,7 +50533,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 82 let · Asthma",
     "u": false,
     "tw": false,
-    "mo": 1
+    "mo": 1,
+    "ag": "70-89"
   },
   {
     "s": "d",
@@ -47578,7 +50550,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 2½ let · Fraisen",
     "u": true,
     "tw": false,
-    "mo": 1
+    "mo": 1,
+    "ag": "1-4"
   },
   {
     "s": "d",
@@ -47594,7 +50567,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 37 let · Halsentzündung",
     "u": false,
     "tw": false,
-    "mo": 5
+    "mo": 5,
+    "ag": "30-49"
   },
   {
     "s": "d",
@@ -47610,7 +50584,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 9 [~] let · Halsentzündung",
     "u": true,
     "tw": false,
-    "mo": 5
+    "mo": 5,
+    "ag": "5-14"
   },
   {
     "s": "d",
@@ -47626,7 +50601,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 74 let · Altersschwäche",
     "u": false,
     "tw": false,
-    "mo": 6
+    "mo": 6,
+    "ag": "70-89"
   },
   {
     "s": "d",
@@ -47642,7 +50618,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "[~] · — let · brez vpisanega vzroka",
     "u": true,
     "tw": false,
-    "mo": 10
+    "mo": 10,
+    "ag": "neznano"
   },
   {
     "s": "d",
@@ -47658,7 +50635,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · ½ let · Fraisen",
     "u": false,
     "tw": false,
-    "mo": 3
+    "mo": 3,
+    "ag": "<1"
   },
   {
     "s": "b",
@@ -47674,7 +50652,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: — (oče ni vpisan) · mati: Maria Strucelj · botri: Jakob Totter, Dorothea Križan",
     "u": false,
     "tw": false,
-    "mo": 12
+    "mo": 12,
+    "ag": null
   },
   {
     "s": "b",
@@ -47690,7 +50669,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Mathias Jakoščič · mati: Maria, roj. Križan · botri: Mathias Kambič, Anna Pezdirec",
     "u": false,
     "tw": false,
-    "mo": 3
+    "mo": 3,
+    "ag": null
   },
   {
     "s": "b",
@@ -47706,7 +50686,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Johann Požek · mati: Maria, roj. Brinc · botri: Johann Kuhar, Barbara Brodarič",
     "u": false,
     "tw": false,
-    "mo": 6
+    "mo": 6,
+    "ag": null
   },
   {
     "s": "b",
@@ -47722,7 +50703,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Nicolaus Kure · mati: Catharina Hušič · botri: Markus Škala, Margaretha Kralj",
     "u": false,
     "tw": false,
-    "mo": 9
+    "mo": 9,
+    "ag": null
   },
   {
     "s": "b",
@@ -47738,7 +50720,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Johann Križe · mati: Maria Sodec · botri: Georg Šimec, Katharina Milek",
     "u": false,
     "tw": false,
-    "mo": 5
+    "mo": 5,
+    "ag": null
   },
   {
     "s": "b",
@@ -47754,7 +50737,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Georg Šimec · mati: Anna Milek · botri: Mathias Žunič, Maria Jakoščič",
     "u": false,
     "tw": false,
-    "mo": 10
+    "mo": 10,
+    "ag": null
   },
   {
     "s": "b",
@@ -47770,7 +50754,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Georg Željko · mati: Katharina Križan · botri: Mathias Križan, Maria Željko",
     "u": false,
     "tw": false,
-    "mo": 3
+    "mo": 3,
+    "ag": null
   },
   {
     "s": "b",
@@ -47786,7 +50771,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Mathias Kambič · mati: Katharina, roj. Brinc · botri: Joannes Milek, Barbara Brodarič",
     "u": false,
     "tw": false,
-    "mo": 5
+    "mo": 5,
+    "ag": null
   },
   {
     "s": "b",
@@ -47802,7 +50788,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Jakob Kuhar · mati: Anna, roj. Križan · botri: Johann Požek, Katharina Milek",
     "u": false,
     "tw": false,
-    "mo": 7
+    "mo": 7,
+    "ag": null
   },
   {
     "s": "b",
@@ -47818,7 +50805,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Michael Husič · mati: Katharina, roj. Kambič · botri: Mathias Urh, Katharina Jakoščič",
     "u": false,
     "tw": false,
-    "mo": 5
+    "mo": 5,
+    "ag": null
   },
   {
     "s": "b",
@@ -47834,7 +50822,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Mathias Porin · mati: Barbara, roj. Jakoščič · botri: Georg Kralj, Maria Stubler",
     "u": false,
     "tw": false,
-    "mo": 6
+    "mo": 6,
+    "ag": null
   },
   {
     "s": "b",
@@ -47850,7 +50839,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Miko Šimec · mati: Katharina Jakoščič · botri: Anton Brodarič, Katharina Klobučar",
     "u": false,
     "tw": false,
-    "mo": 2
+    "mo": 2,
+    "ag": null
   },
   {
     "s": "b",
@@ -47866,7 +50856,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Mathias Dehlič · mati: Maria, roj. Husič · botri: Johann Pezdirec, Barbara Pezdirec",
     "u": false,
     "tw": false,
-    "mo": 10
+    "mo": 10,
+    "ag": null
   },
   {
     "s": "b",
@@ -47882,7 +50873,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Johann Lasič · mati: Maria, roj. Brula · botri: Markus Straus, Katharina Klobučar",
     "u": false,
     "tw": false,
-    "mo": 9
+    "mo": 9,
+    "ag": null
   },
   {
     "s": "b",
@@ -47898,7 +50890,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Peter Milek · mati: Anna Križan · botri: Ivan Adlešič, Barbara Požek",
     "u": false,
     "tw": false,
-    "mo": 10
+    "mo": 10,
+    "ag": null
   },
   {
     "s": "b",
@@ -47914,7 +50907,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Joannes Pezdirec · mati: Anna, roj. Terdič · botri: Anton Brodarič, Anna Dragoš",
     "u": false,
     "tw": false,
-    "mo": 3
+    "mo": 3,
+    "ag": null
   },
   {
     "s": "b",
@@ -47930,7 +50924,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Johann Adlešič · mati: Barbara, roj. Milek · botri: Mathias Milek, Katharina Klobučar",
     "u": false,
     "tw": false,
-    "mo": 3
+    "mo": 3,
+    "ag": null
   },
   {
     "s": "b",
@@ -47946,7 +50941,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Andreas Totter · mati: Margaretha, roj. Strucelj · botri: Georg Šimec, Maria Strucelj",
     "u": false,
     "tw": false,
-    "mo": 5
+    "mo": 5,
+    "ag": null
   },
   {
     "s": "b",
@@ -47962,7 +50958,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Mathias Križan · mati: Anna, roj. Požek · botri: Georg Željko, Maria Urh",
     "u": false,
     "tw": false,
-    "mo": 3
+    "mo": 3,
+    "ag": null
   },
   {
     "s": "b",
@@ -47978,7 +50975,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Georg Požek · mati: Katharina, roj. Križan · botri: Anton Kure, Maria Tutar",
     "u": false,
     "tw": false,
-    "mo": 11
+    "mo": 11,
+    "ag": null
   },
   {
     "s": "b",
@@ -47994,7 +50992,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Peter Hlebec · mati: Maria Jakoščič · botri: Georg Klobučar, Katharina Žunič",
     "u": false,
     "tw": false,
-    "mo": 2
+    "mo": 2,
+    "ag": null
   },
   {
     "s": "b",
@@ -48010,7 +51009,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Johann Jakoščič · mati: Maria, roj. Jakoščič · botri: Jure Dragoš, Maria Željko",
     "u": false,
     "tw": false,
-    "mo": 2
+    "mo": 2,
+    "ag": null
   },
   {
     "s": "b",
@@ -48026,7 +51026,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Georg Pezdirec · mati: Dorothea Križan · botri: Miko Križan, Maria Pezdirec",
     "u": false,
     "tw": false,
-    "mo": 7
+    "mo": 7,
+    "ag": null
   },
   {
     "s": "d",
@@ -48042,7 +51043,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 72 let · Gehirnschlag [~]",
     "u": true,
     "tw": false,
-    "mo": 1
+    "mo": 1,
+    "ag": "70-89"
   },
   {
     "s": "d",
@@ -48058,7 +51060,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 2 mes. let · Fraisen",
     "u": false,
     "tw": false,
-    "mo": 9
+    "mo": 9,
+    "ag": "<1"
   },
   {
     "s": "d",
@@ -48074,7 +51077,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 3 dni let · Schwäche",
     "u": false,
     "tw": false,
-    "mo": 9
+    "mo": 9,
+    "ag": "<1"
   },
   {
     "s": "d",
@@ -48090,7 +51094,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 70 let · [~]",
     "u": true,
     "tw": false,
-    "mo": 2
+    "mo": 2,
+    "ag": "70-89"
   },
   {
     "s": "d",
@@ -48106,7 +51111,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 1½ let · Fraisen",
     "u": false,
     "tw": false,
-    "mo": 10
+    "mo": 10,
+    "ag": "1-4"
   },
   {
     "s": "d",
@@ -48122,7 +51128,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 11 mes. let · Fraisen",
     "u": false,
     "tw": false,
-    "mo": 8
+    "mo": 8,
+    "ag": "<1"
   },
   {
     "s": "d",
@@ -48138,7 +51145,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 63 let · Asthma",
     "u": false,
     "tw": false,
-    "mo": 3
+    "mo": 3,
+    "ag": "50-69"
   },
   {
     "s": "d",
@@ -48154,7 +51162,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 1 let · Fraisen",
     "u": true,
     "tw": false,
-    "mo": 8
+    "mo": 8,
+    "ag": "1-4"
   },
   {
     "s": "d",
@@ -48170,7 +51179,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 50 let · Asthma",
     "u": true,
     "tw": false,
-    "mo": 1
+    "mo": 1,
+    "ag": "50-69"
   },
   {
     "s": "d",
@@ -48186,7 +51196,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 2½ let · Fraisen",
     "u": true,
     "tw": false,
-    "mo": 4
+    "mo": 4,
+    "ag": "1-4"
   },
   {
     "s": "d",
@@ -48202,7 +51213,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 7 mes. let · Fraisen",
     "u": true,
     "tw": false,
-    "mo": 9
+    "mo": 9,
+    "ag": "<1"
   },
   {
     "s": "d",
@@ -48218,7 +51230,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 2 let · Fraisen",
     "u": false,
     "tw": false,
-    "mo": 1
+    "mo": 1,
+    "ag": "1-4"
   },
   {
     "s": "d",
@@ -48234,7 +51247,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 70 let · Altersschwäche",
     "u": false,
     "tw": false,
-    "mo": 10
+    "mo": 10,
+    "ag": "70-89"
   },
   {
     "s": "b",
@@ -48250,7 +51264,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Nikolaus Šimec · mati: Maria, roj. Pezdirec · botri: Markus Straus, Anna Kuhar",
     "u": false,
     "tw": false,
-    "mo": 1
+    "mo": 1,
+    "ag": null
   },
   {
     "s": "b",
@@ -48266,7 +51281,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Michael Pezdirec · mati: Anna Brinc · botri: Mathias Jakoščič, Anna Kambič",
     "u": false,
     "tw": false,
-    "mo": 10
+    "mo": 10,
+    "ag": null
   },
   {
     "s": "b",
@@ -48282,7 +51298,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Peter Pezdirec · mati: Katharina, roj. Dehlič · botri: Anton Brodarič, Katharina Milek",
     "u": false,
     "tw": false,
-    "mo": 8
+    "mo": 8,
+    "ag": null
   },
   {
     "s": "b",
@@ -48298,7 +51315,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Georg Šimec · mati: Anna Križan · botri: Jakob Totter, Anna Dragoš",
     "u": false,
     "tw": false,
-    "mo": 6
+    "mo": 6,
+    "ag": null
   },
   {
     "s": "b",
@@ -48314,7 +51332,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Mathias Urh · mati: Maria Brodarič · botri: Mathias Križan, Anna Pezdirec",
     "u": false,
     "tw": false,
-    "mo": 9
+    "mo": 9,
+    "ag": null
   },
   {
     "s": "b",
@@ -48330,7 +51349,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Johann Milek · mati: Maria Perdirec · botri: Johann Stubler, Barbara Brodarič",
     "u": false,
     "tw": false,
-    "mo": 11
+    "mo": 11,
+    "ag": null
   },
   {
     "s": "b",
@@ -48346,7 +51366,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: — (oče ni vpisan) · mati: Anna Hušič · botri: Mathias Dehlič, Anna Šimec",
     "u": false,
     "tw": false,
-    "mo": 4
+    "mo": 4,
+    "ag": null
   },
   {
     "s": "b",
@@ -48362,7 +51383,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Peter Pezdirec · mati: Maria, roj. Županič · botri: Georg Brodarič, Maria Brinc",
     "u": false,
     "tw": false,
-    "mo": 10
+    "mo": 10,
+    "ag": null
   },
   {
     "s": "b",
@@ -48378,7 +51400,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Anton Kure · mati: Barbara, roj. Križan · botri: —",
     "u": false,
     "tw": false,
-    "mo": 8
+    "mo": 8,
+    "ag": null
   },
   {
     "s": "b",
@@ -48394,7 +51417,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Nikolaus Križan · mati: Katharina Pezdirec · botri: Jure Pezdirec, Barbara Brodarič",
     "u": false,
     "tw": false,
-    "mo": 9
+    "mo": 9,
+    "ag": null
   },
   {
     "s": "b",
@@ -48410,7 +51434,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Anton Brodarič · mati: Barbara, roj. Pezdirec · botri: Mathias Dehlič, Katharina Šimec",
     "u": false,
     "tw": false,
-    "mo": 7
+    "mo": 7,
+    "ag": null
   },
   {
     "s": "b",
@@ -48426,7 +51451,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Georg Pezdirec · mati: Dorothea, roj. Križan · botri: Mathias Urh, Katharina Križan",
     "u": false,
     "tw": false,
-    "mo": 11
+    "mo": 11,
+    "ag": null
   },
   {
     "s": "b",
@@ -48442,7 +51468,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Johann Kralj · mati: Anna Jakoščič · botri: Georg Starašinič, Maria Jakoščič",
     "u": false,
     "tw": false,
-    "mo": 8
+    "mo": 8,
+    "ag": null
   },
   {
     "s": "b",
@@ -48458,7 +51485,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Mathias Brinc · mati: Barbara Jakoščič · botri: Johann Kralj, Maria Milek",
     "u": false,
     "tw": false,
-    "mo": 10
+    "mo": 10,
+    "ag": null
   },
   {
     "s": "b",
@@ -48474,7 +51502,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Peter Križan · mati: Dorothea, roj. Križan · botri: Georg Šimec, Katharina Strucelj",
     "u": false,
     "tw": false,
-    "mo": 6
+    "mo": 6,
+    "ag": null
   },
   {
     "s": "b",
@@ -48490,7 +51519,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Mathias Jakoščič · mati: Anna, roj. Željko · botri: Georg Željko, Katharina Žunič",
     "u": false,
     "tw": false,
-    "mo": 11
+    "mo": 11,
+    "ag": null
   },
   {
     "s": "b",
@@ -48506,7 +51536,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Johann Jakoščič · mati: Maria Urh · botri: Marko Klobučar, Anna Dragoš",
     "u": false,
     "tw": false,
-    "mo": 8
+    "mo": 8,
+    "ag": null
   },
   {
     "s": "d",
@@ -48522,7 +51553,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 71 let · Altersschwäche",
     "u": false,
     "tw": false,
-    "mo": 12
+    "mo": 12,
+    "ag": "70-89"
   },
   {
     "s": "d",
@@ -48538,7 +51570,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 61 let · Asthma",
     "u": false,
     "tw": false,
-    "mo": 12
+    "mo": 12,
+    "ag": "50-69"
   },
   {
     "s": "d",
@@ -48554,7 +51587,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 35 let · Blattern",
     "u": false,
     "tw": false,
-    "mo": 5
+    "mo": 5,
+    "ag": "30-49"
   },
   {
     "s": "d",
@@ -48570,7 +51604,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 1 dan let · Schwäche",
     "u": true,
     "tw": false,
-    "mo": 4
+    "mo": 4,
+    "ag": "<1"
   },
   {
     "s": "d",
@@ -48586,7 +51621,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 31 let · [~]",
     "u": true,
     "tw": false,
-    "mo": 4
+    "mo": 4,
+    "ag": "30-49"
   },
   {
     "s": "d",
@@ -48602,7 +51638,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 64 let · Asthma",
     "u": true,
     "tw": false,
-    "mo": 11
+    "mo": 11,
+    "ag": "50-69"
   },
   {
     "s": "d",
@@ -48618,7 +51655,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 1 let · Auszehrung",
     "u": false,
     "tw": false,
-    "mo": 11
+    "mo": 11,
+    "ag": "1-4"
   },
   {
     "s": "d",
@@ -48634,7 +51672,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 27 let · Lungenentzündung",
     "u": false,
     "tw": false,
-    "mo": 12
+    "mo": 12,
+    "ag": "15-29"
   },
   {
     "s": "d",
@@ -48650,7 +51689,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 63 let · Wassersucht",
     "u": true,
     "tw": false,
-    "mo": 1
+    "mo": 1,
+    "ag": "50-69"
   },
   {
     "s": "d",
@@ -48666,7 +51706,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 71 let · Altersschwäche",
     "u": true,
     "tw": false,
-    "mo": 11
+    "mo": 11,
+    "ag": "70-89"
   },
   {
     "s": "d",
@@ -48682,7 +51723,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 19 let · Auszehrung",
     "u": false,
     "tw": false,
-    "mo": 11
+    "mo": 11,
+    "ag": "15-29"
   },
   {
     "s": "d",
@@ -48698,7 +51740,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 59 let · Lungenentzündung [~]",
     "u": true,
     "tw": false,
-    "mo": 1
+    "mo": 1,
+    "ag": "50-69"
   },
   {
     "s": "d",
@@ -48714,7 +51757,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 8 mes. let · Ruhr",
     "u": false,
     "tw": false,
-    "mo": 8
+    "mo": 8,
+    "ag": "<1"
   },
   {
     "s": "d",
@@ -48730,7 +51774,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 1 let · Masern",
     "u": false,
     "tw": false,
-    "mo": 9
+    "mo": 9,
+    "ag": "1-4"
   },
   {
     "s": "d",
@@ -48746,7 +51791,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 31 let · Würmer [~]",
     "u": true,
     "tw": false,
-    "mo": 12
+    "mo": 12,
+    "ag": "30-49"
   },
   {
     "s": "d",
@@ -48762,7 +51808,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 58 let · Asthma",
     "u": false,
     "tw": false,
-    "mo": 2
+    "mo": 2,
+    "ag": "50-69"
   },
   {
     "s": "d",
@@ -48778,7 +51825,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 77 let · Wassersucht",
     "u": true,
     "tw": false,
-    "mo": 8
+    "mo": 8,
+    "ag": "70-89"
   },
   {
     "s": "d",
@@ -48794,7 +51842,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 33 let · Blattern",
     "u": false,
     "tw": false,
-    "mo": 5
+    "mo": 5,
+    "ag": "30-49"
   },
   {
     "s": "d",
@@ -48810,7 +51859,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 50 let · Asthma",
     "u": true,
     "tw": false,
-    "mo": 7
+    "mo": 7,
+    "ag": "50-69"
   },
   {
     "s": "b",
@@ -48826,7 +51876,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Johann Lasič · mati: Maria Brula · botri: Peter Klobučar, Katharina Straus",
     "u": false,
     "tw": false,
-    "mo": 12
+    "mo": 12,
+    "ag": null
   },
   {
     "s": "b",
@@ -48842,7 +51893,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Peter Brinc · mati: Maria Starašinič, vdova Strucelj · botri: Jakob Totter, Dora Križan",
     "u": false,
     "tw": false,
-    "mo": 10
+    "mo": 10,
+    "ag": null
   },
   {
     "s": "b",
@@ -48858,7 +51910,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Joannes Požek · mati: Maria, roj. Brinc · botri: Anton Brodarič, Katharina Kuhar",
     "u": false,
     "tw": false,
-    "mo": 6
+    "mo": 6,
+    "ag": null
   },
   {
     "s": "b",
@@ -48874,7 +51927,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Mathias Milek · mati: Catharina Starašinič · botri: Peter Perdirec, Barbara Adlešič",
     "u": false,
     "tw": false,
-    "mo": 8
+    "mo": 8,
+    "ag": null
   },
   {
     "s": "b",
@@ -48890,7 +51944,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Nikolaus Željko · mati: Maria Križan · botri: Jure Željko, Katharina Željko",
     "u": false,
     "tw": false,
-    "mo": 3
+    "mo": 3,
+    "ag": null
   },
   {
     "s": "b",
@@ -48906,7 +51961,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Mathias Križan · mati: Anna, roj. Požek · botri: Georg Željko, Maria Urh",
     "u": false,
     "tw": false,
-    "mo": 12
+    "mo": 12,
+    "ag": null
   },
   {
     "s": "b",
@@ -48922,7 +51978,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Peter Klobučar · mati: Catharina Brula · botri: Johann Vlašič, Catharina Straus",
     "u": false,
     "tw": false,
-    "mo": 12
+    "mo": 12,
+    "ag": null
   },
   {
     "s": "b",
@@ -48938,7 +51995,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Johann Požek · mati: Anna, roj. Dragoš · botri: Mathias Straus, Anna Pezdirec",
     "u": false,
     "tw": false,
-    "mo": 11
+    "mo": 11,
+    "ag": null
   },
   {
     "s": "b",
@@ -48954,7 +52012,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Johann Krasovec · mati: Maria Butala · botri: Mathias Žunič, Anna Kralj",
     "u": false,
     "tw": false,
-    "mo": 1
+    "mo": 1,
+    "ag": null
   },
   {
     "s": "b",
@@ -48970,7 +52029,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Mathias Filak · mati: Anna, roj. Nemanič · botri: Ivan Jakoščič, Maria Jakoščič",
     "u": false,
     "tw": false,
-    "mo": 11
+    "mo": 11,
+    "ag": null
   },
   {
     "s": "b",
@@ -48986,7 +52046,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Johann Perdirec · mati: Anna Jakoščič · botri: Mathias Dehlič, Barbara Klobučar",
     "u": false,
     "tw": false,
-    "mo": 10
+    "mo": 10,
+    "ag": null
   },
   {
     "s": "b",
@@ -49002,7 +52063,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Marko Klobučar · mati: Katarina Milek · botri: Janez Jakoščič, Agnes Strucelj",
     "u": false,
     "tw": false,
-    "mo": 4
+    "mo": 4,
+    "ag": null
   },
   {
     "s": "b",
@@ -49018,7 +52080,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Mathias Jakoščič · mati: Maria, roj. Pezdirec · botri: Mathias Dehlič, Dorothea Križan",
     "u": false,
     "tw": false,
-    "mo": 12
+    "mo": 12,
+    "ag": null
   },
   {
     "s": "b",
@@ -49034,7 +52097,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Michael Lozar · mati: Barbara, roj. Starašinič · botri: Anton Brodarič, Barbara Klobučar",
     "u": false,
     "tw": false,
-    "mo": 3
+    "mo": 3,
+    "ag": null
   },
   {
     "s": "b",
@@ -49050,7 +52114,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Mathias Hušič · mati: Agnes, roj. Jakoščič · botri: Johann Jakoščič, Maria Jakoščič",
     "u": false,
     "tw": false,
-    "mo": 8
+    "mo": 8,
+    "ag": null
   },
   {
     "s": "b",
@@ -49066,7 +52131,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Mathias Jakoščič · mati: Maria, roj. Pezdirec · botri: Anton Kure, Maria Krasovec",
     "u": false,
     "tw": false,
-    "mo": 11
+    "mo": 11,
+    "ag": null
   },
   {
     "s": "b",
@@ -49082,7 +52148,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Anton Kure · mati: Barbara Križan · botri: Markus Milek, Barbara Brodarič",
     "u": false,
     "tw": false,
-    "mo": 10
+    "mo": 10,
+    "ag": null
   },
   {
     "s": "b",
@@ -49098,7 +52165,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Mathias Kambič · mati: Ana Perdirec · botri: Michael Perdirec, Barbara Brodarič",
     "u": false,
     "tw": false,
-    "mo": 11
+    "mo": 11,
+    "ag": null
   },
   {
     "s": "b",
@@ -49114,7 +52182,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Mathias Žunič · mati: Katharina, roj. Dragoš · botri: Georg Šimec, Anna Jakoščič",
     "u": false,
     "tw": false,
-    "mo": 2
+    "mo": 2,
+    "ag": null
   },
   {
     "s": "b",
@@ -49130,7 +52199,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Nikolaus Županič · mati: Katharina, roj. Pezdirec · botri: Johann Županič, Maria Starašinič",
     "u": false,
     "tw": false,
-    "mo": 2
+    "mo": 2,
+    "ag": null
   },
   {
     "s": "b",
@@ -49146,7 +52216,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Johann Kuhar · mati: Catharina Klobučar · botri: Johann Požek, Maria Šimec",
     "u": false,
     "tw": false,
-    "mo": 1
+    "mo": 1,
+    "ag": null
   },
   {
     "s": "b",
@@ -49162,7 +52233,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Mathias Strucelj · mati: Agnes, roj. Klobučar · botri: Markus Straus, Maria Klobučar",
     "u": false,
     "tw": false,
-    "mo": 11
+    "mo": 11,
+    "ag": null
   },
   {
     "s": "b",
@@ -49178,7 +52250,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Ivan Urh · mati: Maria Požek · botri: Michael Lozar, Maria Jakoščič",
     "u": false,
     "tw": true,
-    "mo": 12
+    "mo": 12,
+    "ag": null
   },
   {
     "s": "b",
@@ -49194,7 +52267,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Ivan Urh · mati: Maria Požek · botri: Michael Lozar, Maria Jakoščič",
     "u": false,
     "tw": true,
-    "mo": 12
+    "mo": 12,
+    "ag": null
   },
   {
     "s": "b",
@@ -49210,7 +52284,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: — (oče ni vpisan) · mati: Anna Straus · botri: Miha Hušič, Anna Milek",
     "u": false,
     "tw": false,
-    "mo": 1
+    "mo": 1,
+    "ag": null
   },
   {
     "s": "d",
@@ -49226,7 +52301,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 2 mes. let · Fraisen",
     "u": true,
     "tw": false,
-    "mo": 6
+    "mo": 6,
+    "ag": "<1"
   },
   {
     "s": "d",
@@ -49242,7 +52318,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 20 let · Tuberculose",
     "u": false,
     "tw": false,
-    "mo": 8
+    "mo": 8,
+    "ag": "15-29"
   },
   {
     "s": "d",
@@ -49258,7 +52335,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 5 mes. let · Fraisen",
     "u": false,
     "tw": false,
-    "mo": 1
+    "mo": 1,
+    "ag": "<1"
   },
   {
     "s": "d",
@@ -49274,7 +52352,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 21 dni let · Fraisen",
     "u": false,
     "tw": false,
-    "mo": 12
+    "mo": 12,
+    "ag": "<1"
   },
   {
     "s": "d",
@@ -49290,7 +52369,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 2 mes. let · Schwäche",
     "u": false,
     "tw": false,
-    "mo": 4
+    "mo": 4,
+    "ag": "<1"
   },
   {
     "s": "d",
@@ -49306,7 +52386,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 45 let · Tuberculose",
     "u": true,
     "tw": false,
-    "mo": 7
+    "mo": 7,
+    "ag": "30-49"
   },
   {
     "s": "d",
@@ -49322,7 +52403,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 7 let · Ruhr",
     "u": true,
     "tw": false,
-    "mo": 9
+    "mo": 9,
+    "ag": "5-14"
   },
   {
     "s": "d",
@@ -49338,7 +52420,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 7 let · Auszehrung",
     "u": false,
     "tw": false,
-    "mo": 8
+    "mo": 8,
+    "ag": "5-14"
   },
   {
     "s": "d",
@@ -49354,7 +52437,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 32 let · Lungenentzündung",
     "u": false,
     "tw": false,
-    "mo": 3
+    "mo": 3,
+    "ag": "30-49"
   },
   {
     "s": "d",
@@ -49370,7 +52454,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 9 mes. let · Schwäche",
     "u": false,
     "tw": false,
-    "mo": 3
+    "mo": 3,
+    "ag": "<1"
   },
   {
     "s": "d",
@@ -49386,7 +52471,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 83 let · Marasmus",
     "u": false,
     "tw": false,
-    "mo": 12
+    "mo": 12,
+    "ag": "70-89"
   },
   {
     "s": "d",
@@ -49402,7 +52488,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 1½ let · Wassersucht",
     "u": false,
     "tw": false,
-    "mo": 8
+    "mo": 8,
+    "ag": "1-4"
   },
   {
     "s": "d",
@@ -49418,7 +52505,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 40 let · Auszehrung",
     "u": false,
     "tw": false,
-    "mo": 3
+    "mo": 3,
+    "ag": "30-49"
   },
   {
     "s": "d",
@@ -49434,7 +52522,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 10 mes. let · Fraisen",
     "u": false,
     "tw": false,
-    "mo": 6
+    "mo": 6,
+    "ag": "<1"
   },
   {
     "s": "d",
@@ -49450,7 +52539,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 74 let · Wassersucht",
     "u": true,
     "tw": false,
-    "mo": 7
+    "mo": 7,
+    "ag": "70-89"
   },
   {
     "s": "d",
@@ -49466,7 +52556,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 44 let · Gehirnentzündung [~]",
     "u": true,
     "tw": false,
-    "mo": 4
+    "mo": 4,
+    "ag": "30-49"
   },
   {
     "s": "b",
@@ -49482,7 +52573,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Miko Županič · mati: Catharina Perdirec · botri: Janez Županič, Katharina Cajner",
     "u": false,
     "tw": false,
-    "mo": 4
+    "mo": 4,
+    "ag": null
   },
   {
     "s": "b",
@@ -49498,7 +52590,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Johann Kuhar · mati: Catharina Klobučar · botri: Ivan Požek, Maria Perdirec",
     "u": false,
     "tw": false,
-    "mo": 10
+    "mo": 10,
+    "ag": null
   },
   {
     "s": "b",
@@ -49514,7 +52607,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Nikolaus Šimec · mati: Maria Perdirec · botri: Marko Straus, Katarina Kuhar",
     "u": false,
     "tw": false,
-    "mo": 6
+    "mo": 6,
+    "ag": null
   },
   {
     "s": "b",
@@ -49530,7 +52624,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Mathias Brinc · mati: Barbara, roj. Jakoščič · botri: Mathias Milek, Maria Milek",
     "u": false,
     "tw": false,
-    "mo": 7
+    "mo": 7,
+    "ag": null
   },
   {
     "s": "b",
@@ -49546,7 +52641,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Mathias Brinc · mati: Maria, roj. Mavrin · botri: Johann Milek, Maria Milek",
     "u": false,
     "tw": false,
-    "mo": 11
+    "mo": 11,
+    "ag": null
   },
   {
     "s": "b",
@@ -49562,7 +52658,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Mathias Žunič · mati: Katharina, roj. Dragoš · botri: Peter Hlebec, Anna Jakoščič",
     "u": false,
     "tw": false,
-    "mo": 12
+    "mo": 12,
+    "ag": null
   },
   {
     "s": "b",
@@ -49578,7 +52675,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Johann Jakoščič · mati: Maria Urh · botri: Marko Klobučar, Anna Dragoš",
     "u": false,
     "tw": false,
-    "mo": 3
+    "mo": 3,
+    "ag": null
   },
   {
     "s": "b",
@@ -49594,7 +52692,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Nikolaus Šimec · mati: Katharina, roj. Jakoščič · botri: Peter Klobučar, Barbara Brodarič",
     "u": false,
     "tw": false,
-    "mo": 3
+    "mo": 3,
+    "ag": null
   },
   {
     "s": "b",
@@ -49610,7 +52709,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Peter Perdirec · mati: Maria Županič · botri: Jure Brodarič, Maria Krucelj",
     "u": false,
     "tw": false,
-    "mo": 3
+    "mo": 3,
+    "ag": null
   },
   {
     "s": "b",
@@ -49626,7 +52726,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Martin Papič · mati: Maria Totar · botri: Jakob Totar, Katharina Požek",
     "u": false,
     "tw": false,
-    "mo": 7
+    "mo": 7,
+    "ag": null
   },
   {
     "s": "b",
@@ -49642,7 +52743,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Georg Požek · mati: Margaretha, roj. Pilkovič · botri: Anton Kure, Margaretha Kuhar",
     "u": false,
     "tw": false,
-    "mo": 1
+    "mo": 1,
+    "ag": null
   },
   {
     "s": "b",
@@ -49658,7 +52760,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Nikolaus Križan · mati: Katharina, roj. Pezdirec · botri: Marko Pezdirec, Barbara Brodarič",
     "u": false,
     "tw": false,
-    "mo": 12
+    "mo": 12,
+    "ag": null
   },
   {
     "s": "b",
@@ -49674,7 +52777,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Peter Perdirec · mati: Katharina Dehlič · botri: Mathias Milek, Barbara Brodarič",
     "u": false,
     "tw": false,
-    "mo": 1
+    "mo": 1,
+    "ag": null
   },
   {
     "s": "b",
@@ -49690,7 +52794,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Andreas Totter · mati: Margaretha Strucelj · botri: Georg Šimec, Maria Strucelj",
     "u": false,
     "tw": false,
-    "mo": 2
+    "mo": 2,
+    "ag": null
   },
   {
     "s": "b",
@@ -49706,7 +52811,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Peter Milek · mati: Anna Križan · botri: Ivan Adlešič, Maria Križan",
     "u": false,
     "tw": false,
-    "mo": 12
+    "mo": 12,
+    "ag": null
   },
   {
     "s": "b",
@@ -49722,7 +52828,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Miko Željko · mati: Catharina Kure · botri: Jure Željko, Katharina Željko",
     "u": false,
     "tw": false,
-    "mo": 9
+    "mo": 9,
+    "ag": null
   },
   {
     "s": "b",
@@ -49738,7 +52845,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Georg Požek · mati: Katharina, roj. Križan · botri: Georg Šimec, Barbara Kure",
     "u": false,
     "tw": false,
-    "mo": 5
+    "mo": 5,
+    "ag": null
   },
   {
     "s": "b",
@@ -49754,7 +52862,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: — (oče ni vpisan) · mati: Barbara Šimec · botri: Johann [~], Maria Pezdirec",
     "u": true,
     "tw": false,
-    "mo": 10
+    "mo": 10,
+    "ag": null
   },
   {
     "s": "b",
@@ -49770,7 +52879,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Johann Križe · mati: Maria Šodec · botri: Anton Kure, Anna Hlebec",
     "u": false,
     "tw": false,
-    "mo": 7
+    "mo": 7,
+    "ag": null
   },
   {
     "s": "d",
@@ -49786,7 +52896,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 13 let · Angina [~]",
     "u": true,
     "tw": false,
-    "mo": 2
+    "mo": 2,
+    "ag": "5-14"
   },
   {
     "s": "d",
@@ -49802,7 +52913,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 12 dni let · Schwäche",
     "u": false,
     "tw": false,
-    "mo": 1
+    "mo": 1,
+    "ag": "<1"
   },
   {
     "s": "d",
@@ -49818,7 +52930,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 69 let · Lungenentzündung",
     "u": false,
     "tw": false,
-    "mo": 12
+    "mo": 12,
+    "ag": "50-69"
   },
   {
     "s": "d",
@@ -49834,7 +52947,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 2 dni let · Schwäche",
     "u": false,
     "tw": false,
-    "mo": 1
+    "mo": 1,
+    "ag": "<1"
   },
   {
     "s": "d",
@@ -49850,7 +52964,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 70 let · Asthma",
     "u": false,
     "tw": false,
-    "mo": 1
+    "mo": 1,
+    "ag": "70-89"
   },
   {
     "s": "d",
@@ -49866,7 +52981,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 79 let · Asthma",
     "u": false,
     "tw": false,
-    "mo": 7
+    "mo": 7,
+    "ag": "70-89"
   },
   {
     "s": "d",
@@ -49882,7 +52998,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 2 let · Halsentzündung",
     "u": true,
     "tw": false,
-    "mo": 8
+    "mo": 8,
+    "ag": "1-4"
   },
   {
     "s": "d",
@@ -49898,7 +53015,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 3 [~] let · Diphtheritis",
     "u": true,
     "tw": false,
-    "mo": 11
+    "mo": 11,
+    "ag": "1-4"
   },
   {
     "s": "d",
@@ -49914,7 +53032,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 12 dni let · Schwäche",
     "u": false,
     "tw": false,
-    "mo": 6
+    "mo": 6,
+    "ag": "<1"
   },
   {
     "s": "d",
@@ -49930,7 +53049,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 1 mes. let · Fraisen",
     "u": false,
     "tw": false,
-    "mo": 10
+    "mo": 10,
+    "ag": "<1"
   },
   {
     "s": "d",
@@ -49946,7 +53066,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 3 let · Diphtheritis",
     "u": false,
     "tw": false,
-    "mo": 12
+    "mo": 12,
+    "ag": "1-4"
   },
   {
     "s": "b",
@@ -49962,7 +53083,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Michael Hušič · mati: Katharina, roj. Kambič · botri: Johann Perdirec, Maria Urh",
     "u": false,
     "tw": false,
-    "mo": 1
+    "mo": 1,
+    "ag": null
   },
   {
     "s": "b",
@@ -49978,7 +53100,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: — (oče ni vpisan) · mati: Maria Brinc · botri: Johann Požek, Anna Dragoš",
     "u": false,
     "tw": false,
-    "mo": 8
+    "mo": 8,
+    "ag": null
   },
   {
     "s": "b",
@@ -49994,7 +53117,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: — (oče ni vpisan) · mati: Anna Šimec · botri: Mathias Urh, Maria Strucelj",
     "u": false,
     "tw": false,
-    "mo": 7
+    "mo": 7,
+    "ag": null
   },
   {
     "s": "b",
@@ -50010,7 +53134,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Mathias Jakoščič · mati: Maria, roj. Pezdirec · botri: Mathias Dehlič, Dorothea Križan",
     "u": false,
     "tw": false,
-    "mo": 8
+    "mo": 8,
+    "ag": null
   },
   {
     "s": "b",
@@ -50026,7 +53151,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Johann Milek · mati: Maria, roj. Pezdirec · botri: Johann Milek, Anna Šimec",
     "u": false,
     "tw": false,
-    "mo": 8
+    "mo": 8,
+    "ag": null
   },
   {
     "s": "b",
@@ -50042,7 +53168,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Mathias Križan · mati: Anna, roj. Milavec · botri: Mathias Križan, Barbara Straus",
     "u": false,
     "tw": false,
-    "mo": 7
+    "mo": 7,
+    "ag": null
   },
   {
     "s": "b",
@@ -50058,7 +53185,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Johann Jakoščič · mati: Maria, roj. Urh · botri: Marko Klobučar, Margaretha Dragoš",
     "u": false,
     "tw": false,
-    "mo": 12
+    "mo": 12,
+    "ag": null
   },
   {
     "s": "b",
@@ -50074,7 +53202,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Johann Urh · mati: Maria, roj. Požek · botri: Mathias Križan, Maria Jakobčič",
     "u": false,
     "tw": false,
-    "mo": 7
+    "mo": 7,
+    "ag": null
   },
   {
     "s": "b",
@@ -50090,7 +53219,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Mathias Urh · mati: Maria Brodarič · botri: Mathias Križan, Anna Pezdirec",
     "u": false,
     "tw": false,
-    "mo": 9
+    "mo": 9,
+    "ag": null
   },
   {
     "s": "b",
@@ -50106,7 +53236,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Peter Pezdirec · mati: Maria, roj. Županič · botri: Georg Brodarič, Maria Strucelj",
     "u": false,
     "tw": false,
-    "mo": 9
+    "mo": 9,
+    "ag": null
   },
   {
     "s": "b",
@@ -50122,7 +53253,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Georg Radanovič · mati: Katharina, roj. Milkovič · botri: Johann Jakoščič, Katharina Željko",
     "u": false,
     "tw": false,
-    "mo": 3
+    "mo": 3,
+    "ag": null
   },
   {
     "s": "b",
@@ -50138,7 +53270,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Johann Jaklić · mati: Maria Brinc · botri: Marko Klobučar, Barbara Adlešič",
     "u": false,
     "tw": false,
-    "mo": 11
+    "mo": 11,
+    "ag": null
   },
   {
     "s": "b",
@@ -50154,7 +53287,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Johann Požek · mati: Anna, roj. Dragoš · botri: Johann Pezdirec, Katharina Straus",
     "u": false,
     "tw": false,
-    "mo": 3
+    "mo": 3,
+    "ag": null
   },
   {
     "s": "b",
@@ -50170,7 +53304,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Peter Hlebec · mati: Anna Jakoščič · botri: Mathias Žunič, Barbara Klobučar",
     "u": false,
     "tw": false,
-    "mo": 5
+    "mo": 5,
+    "ag": null
   },
   {
     "s": "b",
@@ -50186,7 +53321,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Georg Sušteršič [~] · mati: Anna, roj. Jakoščič · botri: Georg Segina, Maria Jaklevič",
     "u": true,
     "tw": false,
-    "mo": 9
+    "mo": 9,
+    "ag": null
   },
   {
     "s": "b",
@@ -50202,7 +53338,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Michael Lozar · mati: Barbara, roj. Starašinič · botri: —",
     "u": false,
     "tw": false,
-    "mo": 10
+    "mo": 10,
+    "ag": null
   },
   {
     "s": "b",
@@ -50218,7 +53355,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Peter Pezdirec · mati: Katharina, roj. Dehlič · botri: Anton Brodarič, Margaretha Požek",
     "u": false,
     "tw": false,
-    "mo": 9
+    "mo": 9,
+    "ag": null
   },
   {
     "s": "b",
@@ -50234,7 +53372,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Johann Lasič · mati: Maria, roj. Brula · botri: Peter Klobučar, Katharina Straus",
     "u": false,
     "tw": false,
-    "mo": 12
+    "mo": 12,
+    "ag": null
   },
   {
     "s": "b",
@@ -50250,7 +53389,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Anton Brodarič · mati: Barbara, roj. Pezdirec · botri: Mathias Dehlič, Anna Šimec",
     "u": false,
     "tw": false,
-    "mo": null
+    "mo": null,
+    "ag": null
   },
   {
     "s": "b",
@@ -50266,7 +53406,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Peter Brinc · mati: Maria, roj. Starašinič · botri: Peter Križan, Margaretha Totar",
     "u": false,
     "tw": false,
-    "mo": 3
+    "mo": 3,
+    "ag": null
   },
   {
     "s": "b",
@@ -50282,7 +53423,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Anton Kure · mati: Barbara, roj. Križan · botri: Mathias Milek, Margaretha Brodarič",
     "u": false,
     "tw": false,
-    "mo": 12
+    "mo": 12,
+    "ag": null
   },
   {
     "s": "d",
@@ -50298,7 +53440,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 4 mes. let · Würmer",
     "u": false,
     "tw": false,
-    "mo": 4
+    "mo": 4,
+    "ag": "<1"
   },
   {
     "s": "d",
@@ -50314,7 +53457,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 1 mes. let · Würmer",
     "u": true,
     "tw": false,
-    "mo": 5
+    "mo": 5,
+    "ag": "<1"
   },
   {
     "s": "d",
@@ -50330,7 +53474,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 58 let · Lungenentzündung",
     "u": false,
     "tw": false,
-    "mo": 2
+    "mo": 2,
+    "ag": "50-69"
   },
   {
     "s": "d",
@@ -50346,7 +53491,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 8 mes. let · Würmer",
     "u": false,
     "tw": false,
-    "mo": 8
+    "mo": 8,
+    "ag": "<1"
   },
   {
     "s": "d",
@@ -50362,7 +53508,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 1 let · Fraisen",
     "u": false,
     "tw": false,
-    "mo": 3
+    "mo": 3,
+    "ag": "1-4"
   },
   {
     "s": "d",
@@ -50378,7 +53525,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 1 dan let · Schwäche",
     "u": false,
     "tw": false,
-    "mo": 12
+    "mo": 12,
+    "ag": "<1"
   },
   {
     "s": "d",
@@ -50394,7 +53542,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 23 let · Verunglückt [~]",
     "u": true,
     "tw": false,
-    "mo": 8
+    "mo": 8,
+    "ag": "15-29"
   },
   {
     "s": "d",
@@ -50410,7 +53559,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 73 let · Asthma",
     "u": false,
     "tw": false,
-    "mo": 1
+    "mo": 1,
+    "ag": "70-89"
   },
   {
     "s": "d",
@@ -50426,7 +53576,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 33 let · Lungenentzündung",
     "u": false,
     "tw": false,
-    "mo": 5
+    "mo": 5,
+    "ag": "30-49"
   },
   {
     "s": "d",
@@ -50442,7 +53593,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 2 let · Wassersucht",
     "u": false,
     "tw": false,
-    "mo": 8
+    "mo": 8,
+    "ag": "1-4"
   },
   {
     "s": "d",
@@ -50458,7 +53610,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 2 let · Keuchhusten",
     "u": false,
     "tw": false,
-    "mo": 1
+    "mo": 1,
+    "ag": "1-4"
   },
   {
     "s": "d",
@@ -50474,7 +53627,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 1 let · Diphtheritis",
     "u": false,
     "tw": false,
-    "mo": 3
+    "mo": 3,
+    "ag": "1-4"
   },
   {
     "s": "d",
@@ -50490,7 +53644,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 2 let · Ruhr",
     "u": false,
     "tw": false,
-    "mo": 9
+    "mo": 9,
+    "ag": "1-4"
   },
   {
     "s": "d",
@@ -50506,7 +53661,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 1½ [~] let · Fraisen",
     "u": true,
     "tw": false,
-    "mo": 9
+    "mo": 9,
+    "ag": "1-4"
   },
   {
     "s": "d",
@@ -50522,7 +53678,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "[~] · — let · brez vpisanega vzroka",
     "u": true,
     "tw": false,
-    "mo": 10
+    "mo": 10,
+    "ag": "neznano"
   },
   {
     "s": "d",
@@ -50538,7 +53695,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 5 let · Angina",
     "u": false,
     "tw": false,
-    "mo": 12
+    "mo": 12,
+    "ag": "5-14"
   },
   {
     "s": "d",
@@ -50554,7 +53712,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 1½ let · Fraisen",
     "u": false,
     "tw": false,
-    "mo": 7
+    "mo": 7,
+    "ag": "1-4"
   },
   {
     "s": "d",
@@ -50570,7 +53729,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 1 dan let · Schwäche",
     "u": false,
     "tw": false,
-    "mo": 3
+    "mo": 3,
+    "ag": "<1"
   },
   {
     "s": "d",
@@ -50586,7 +53746,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 2 mes. let · Fraisen",
     "u": false,
     "tw": false,
-    "mo": 10
+    "mo": 10,
+    "ag": "<1"
   },
   {
     "s": "d",
@@ -50602,7 +53763,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 8 dni let · Schwäche",
     "u": true,
     "tw": false,
-    "mo": 11
+    "mo": 11,
+    "ag": "<1"
   },
   {
     "s": "b",
@@ -50618,7 +53780,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Johann Požek · mati: Maria, roj. Brinc · botri: Anton Brodarič, Katharina Kuhar",
     "u": false,
     "tw": false,
-    "mo": 1
+    "mo": 1,
+    "ag": null
   },
   {
     "s": "b",
@@ -50634,7 +53797,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Janez Kralj · mati: Anna, roj. Jaklevič · botri: Ivan Pezdirec, Maria Jaklevič",
     "u": false,
     "tw": false,
-    "mo": 8
+    "mo": 8,
+    "ag": null
   },
   {
     "s": "b",
@@ -50650,7 +53814,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: — (oče ni vpisan) · mati: Anna Šimec · botri: Mathias Dehlič, Margaretha Šimec",
     "u": false,
     "tw": false,
-    "mo": 5
+    "mo": 5,
+    "ag": null
   },
   {
     "s": "b",
@@ -50666,7 +53831,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Nikolaus Križan · mati: Katharina, roj. Pezdirec · botri: Markus Pezdirec, Barbara Brodarič",
     "u": false,
     "tw": false,
-    "mo": 3
+    "mo": 3,
+    "ag": null
   },
   {
     "s": "b",
@@ -50682,7 +53848,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Janez Poček · mati: Anna, roj. Dragoš · botri: Marko Straus, Anna Pezdirec",
     "u": false,
     "tw": false,
-    "mo": 8
+    "mo": 8,
+    "ag": null
   },
   {
     "s": "b",
@@ -50698,7 +53865,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Peter Klobučar · mati: Maria, roj. Filak · botri: Johann Vlašič, Katharina Straus",
     "u": false,
     "tw": false,
-    "mo": 4
+    "mo": 4,
+    "ag": null
   },
   {
     "s": "b",
@@ -50714,7 +53882,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Nikolaus Županič · mati: Katharina, roj. Pezdirec · botri: Anton Cajnar, Maria Starašinič",
     "u": false,
     "tw": false,
-    "mo": 11
+    "mo": 11,
+    "ag": null
   },
   {
     "s": "b",
@@ -50730,7 +53899,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Janez Jaklevič · mati: Maria, roj. Jaklevič · botri: Ivan Dragoš, Katharina Kure",
     "u": false,
     "tw": false,
-    "mo": 8
+    "mo": 8,
+    "ag": null
   },
   {
     "s": "b",
@@ -50746,7 +53916,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Mathias Hušič · mati: Agnes, roj. Jakobčič · botri: Janez Jakoščič, Anna Pezdirec",
     "u": false,
     "tw": false,
-    "mo": 3
+    "mo": 3,
+    "ag": null
   },
   {
     "s": "b",
@@ -50762,7 +53933,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Georg Pezdirec · mati: Dorothea, roj. Križan · botri: Mathias Urh, Barbara Lozar",
     "u": false,
     "tw": false,
-    "mo": 5
+    "mo": 5,
+    "ag": null
   },
   {
     "s": "b",
@@ -50778,7 +53950,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Mathias Brinec · mati: Barbara, roj. Jakobčič · botri: Johann Požek, Maria Stubler",
     "u": false,
     "tw": false,
-    "mo": 8
+    "mo": 8,
+    "ag": null
   },
   {
     "s": "b",
@@ -50794,7 +53967,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Miko Šimič · mati: Maria Pezdirec · botri: Marko Straus, Katharina Kuhar",
     "u": false,
     "tw": false,
-    "mo": 9
+    "mo": 9,
+    "ag": null
   },
   {
     "s": "b",
@@ -50810,7 +53984,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Johann Pezdirec · mati: Anna, roj. Terdič · botri: Anton Brodarič, Barbara Požek",
     "u": false,
     "tw": false,
-    "mo": 6
+    "mo": 6,
+    "ag": null
   },
   {
     "s": "b",
@@ -50826,7 +54001,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Mathias Križan · mati: Anna, roj. Požek · botri: Mathias Urh, Maria Željko",
     "u": false,
     "tw": false,
-    "mo": 6
+    "mo": 6,
+    "ag": null
   },
   {
     "s": "b",
@@ -50842,7 +54018,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Peter Hlebec · mati: Anna, roj. Jakoščič · botri: Mathias Žunič, Barbara Klobučar",
     "u": false,
     "tw": false,
-    "mo": 10
+    "mo": 10,
+    "ag": null
   },
   {
     "s": "b",
@@ -50858,7 +54035,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Nikolaus Požek · mati: Barbara, roj. Filak · botri: Peter Pezdirec, Ana Pezdirec",
     "u": false,
     "tw": false,
-    "mo": 2
+    "mo": 2,
+    "ag": null
   },
   {
     "s": "b",
@@ -50874,7 +54052,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Mathias Filak · mati: Anna, roj. Nemanič · botri: Peter Križan, Dorothea Križan",
     "u": false,
     "tw": false,
-    "mo": 7
+    "mo": 7,
+    "ag": null
   },
   {
     "s": "b",
@@ -50890,7 +54069,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Martin Papič · mati: Maria, roj. Totar · botri: Jakob Totar, Katharina Požek",
     "u": false,
     "tw": true,
-    "mo": 1
+    "mo": 1,
+    "ag": null
   },
   {
     "s": "b",
@@ -50906,7 +54086,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Martin Papič · mati: Maria, roj. Totar · botri: Jakob Totar, Katharina Požek",
     "u": false,
     "tw": true,
-    "mo": 1
+    "mo": 1,
+    "ag": null
   },
   {
     "s": "b",
@@ -50922,7 +54103,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Georg Požek · mati: Margaretha, roj. Milkovič · botri: Peter Milek, Katharina Milek",
     "u": false,
     "tw": false,
-    "mo": 4
+    "mo": 4,
+    "ag": null
   },
   {
     "s": "b",
@@ -50938,7 +54120,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Markus Križan · mati: Maria Straus · botri: Janez Brinec, Maria Urh",
     "u": false,
     "tw": false,
-    "mo": 8
+    "mo": 8,
+    "ag": null
   },
   {
     "s": "b",
@@ -50954,7 +54137,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Peter Brinc · mati: Marija, roj. Starašinič · botri: Peter Križan, Marjeta Totar",
     "u": false,
     "tw": false,
-    "mo": 12
+    "mo": 12,
+    "ag": null
   },
   {
     "s": "b",
@@ -50970,7 +54154,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Miko Željko · mati: Katharina, roj. Kure · botri: Georg Željko, Katharina Željko",
     "u": false,
     "tw": false,
-    "mo": 5
+    "mo": 5,
+    "ag": null
   },
   {
     "s": "b",
@@ -50986,7 +54171,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "oče: Georg Požek · mati: Katharina, roj. Križan · botri: Georg Šimec, Barbara Kure",
     "u": false,
     "tw": false,
-    "mo": 10
+    "mo": 10,
+    "ag": null
   },
   {
     "s": "d",
@@ -51002,7 +54188,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 3 dni let · Schwäche",
     "u": true,
     "tw": false,
-    "mo": 2
+    "mo": 2,
+    "ag": "<1"
   },
   {
     "s": "d",
@@ -51018,7 +54205,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 4 mes. let · Würmer",
     "u": false,
     "tw": false,
-    "mo": 8
+    "mo": 8,
+    "ag": "<1"
   },
   {
     "s": "d",
@@ -51034,7 +54222,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 58 let · Lähmung",
     "u": false,
     "tw": false,
-    "mo": 6
+    "mo": 6,
+    "ag": "50-69"
   },
   {
     "s": "d",
@@ -51050,7 +54239,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 6 let · Božjast [~]",
     "u": true,
     "tw": false,
-    "mo": 12
+    "mo": 12,
+    "ag": "5-14"
   },
   {
     "s": "d",
@@ -51066,7 +54256,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 69 let · Magenleiden",
     "u": false,
     "tw": false,
-    "mo": 10
+    "mo": 10,
+    "ag": "50-69"
   },
   {
     "s": "d",
@@ -51082,7 +54273,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 12 mes. let · Fraisen",
     "u": false,
     "tw": false,
-    "mo": 3
+    "mo": 3,
+    "ag": "<1"
   },
   {
     "s": "d",
@@ -51098,7 +54290,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 60 let · Asthma",
     "u": false,
     "tw": false,
-    "mo": 2
+    "mo": 2,
+    "ag": "50-69"
   },
   {
     "s": "d",
@@ -51114,7 +54307,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 25 let · Lungenfieber [~]",
     "u": true,
     "tw": false,
-    "mo": 2
+    "mo": 2,
+    "ag": "15-29"
   },
   {
     "s": "d",
@@ -51130,7 +54324,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 29 let · Auszehrung",
     "u": false,
     "tw": false,
-    "mo": 7
+    "mo": 7,
+    "ag": "15-29"
   },
   {
     "s": "d",
@@ -51146,7 +54341,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 3 mes. let · Gliske [~]",
     "u": true,
     "tw": false,
-    "mo": 11
+    "mo": 11,
+    "ag": "<1"
   },
   {
     "s": "d",
@@ -51162,7 +54358,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 31 let · Sušica; v viru »omožena Milek«",
     "u": false,
     "tw": false,
-    "mo": 12
+    "mo": 12,
+    "ag": "30-49"
   },
   {
     "s": "d",
@@ -51178,7 +54375,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 13 [~] let · Fraisen",
     "u": true,
     "tw": false,
-    "mo": 2
+    "mo": 2,
+    "ag": "5-14"
   },
   {
     "s": "d",
@@ -51194,7 +54392,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 10 mes. let · Diphtheritis",
     "u": false,
     "tw": false,
-    "mo": 1
+    "mo": 1,
+    "ag": "<1"
   },
   {
     "s": "d",
@@ -51210,7 +54409,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "ž · 57 let · Asthma",
     "u": true,
     "tw": false,
-    "mo": 4
+    "mo": 4,
+    "ag": "50-69"
   },
   {
     "s": "d",
@@ -51226,7 +54426,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 1 let · Auszehrung",
     "u": false,
     "tw": false,
-    "mo": 6
+    "mo": 6,
+    "ag": "1-4"
   },
   {
     "s": "d",
@@ -51242,6 +54443,7 @@ export const FULL_RECORDS: FullRecord[] = [
     "detail": "m · 64 let · Wassersucht",
     "u": false,
     "tw": false,
-    "mo": 8
+    "mo": 8,
+    "ag": "50-69"
   }
 ];
