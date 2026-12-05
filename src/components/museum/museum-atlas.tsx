@@ -5162,7 +5162,7 @@ function FullTranscripts1797() {
           onClick={() => {
             const esc = (v: string) => `"${v.replace(/"/g, '""')}"`;
             const rows = [
-              ["serija", "leto", "datum", "knjiga", "slika", "hise", "negotovo", "zapis", "podrobnosti"].join(","),
+              ["serija", "leto", "datum", "knjiga", "slika", "hise", "negotovo", "mesec", "starostna_skupina", "spol", "dvojni_krst", "zapis", "podrobnosti"].join(","),
               ...orderedRecords.map((r) =>
                 [
                   r.s === "b" ? "krst" : r.s === "m" ? "poroka" : "smrt",
@@ -5172,6 +5172,10 @@ function FullTranscripts1797() {
                   r.img,
                   r.hs.join("+"),
                   r.u ? "da" : "ne",
+                  r.mo === null ? "" : String(r.mo),
+                  r.ag ?? "",
+                  r.sx ?? "",
+                  r.tw ? "da" : "ne",
                   r.title,
                   r.detail,
                 ]

@@ -236,7 +236,7 @@ export function parishFullChecks(
     "P1051: FULL PARISH TRANSCRIPTS OF GRIBLJE 1797–1885 in the museum — baptisms 1586 · marriages 242 (1828–1873) · deaths 1374 · 82 house numbers, 71 in all three series · house mentions only, no genealogical conclusions",
     errors.length === 0,
     errors.length === 0
-      ? "P1051–P1088: 1586/242/1374 ✓ · 82 hiš / 71 v vseh treh ✓ · kazali 812/254 + 1500/271 ✓ · brskalnik: 3202 vpisov, filtri serija/leto/desetletje/mesec/starost/spol/hiša/knjiga/[~]/brez hiše (45)/dvojni krsti (20) + oznaki [~]/dvojni krst + počisti vse + razčlenitev + sortiranje + CSV negotovo + kliki knjiga/najstarejši/zanimivosti/desetletje/sezonskost/demografija→brskalnik ✓ · demografija 1374 ✓ · sezonskost feb 138 / nov 176 / avg 155 ✓ · [~] mrliči 948 ✓ · letni potek 89 let ✓ · zanimivosti: Krisan 100 ✓ · imena: Maria 247 ✓ · poroke: oboje 96/242 ✓ · verifikator p1065: 24/24 ✓ · hiše 1825×matrike: 62 ✓ · README p267 posodobljen ✓ · eslint brez opozoril ✓"
+      ? "P1051–P1089: 1586/242/1374 ✓ · 82 hiš / 71 v vseh treh ✓ · kazali 812/254 + 1500/271 ✓ · brskalnik: 3202 vpisov, filtri serija/leto/desetletje/mesec/starost/spol/hiša/knjiga/[~]/brez hiše (45)/dvojni krsti (20) + oznaki [~]/dvojni krst + počisti vse + razčlenitev + sortiranje + CSV (negotovo/mesec/starost/spol/dvojni krst) + kliki knjiga/najstarejši/zanimivosti/desetletje/sezonskost/demografija→brskalnik ✓ · demografija 1374 ✓ · sezonskost feb 138 / nov 176 / avg 155 ✓ · [~] mrliči 948 ✓ · letni potek 89 let ✓ · zanimivosti: Krisan 100 ✓ · imena: Maria 247 ✓ · poroke: oboje 96/242 ✓ · verifikator p1065: 24/24 ✓ · hiše 1825×matrike: 62 ✓ · README p267 posodobljen ✓ · eslint brez opozoril ✓"
       : errors.join("; "),
   );
 }
