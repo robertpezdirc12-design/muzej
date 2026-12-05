@@ -1958,3 +1958,16 @@ Nov tiskan obrazec »Sterb-Buch«: datum smrti/pokopa, kraj, hišna št., ime in
 | b103 | 4. 3. 1873 | Maria [priimek ~] | 37 | ž | 46 | Wassersucht |
 
 **Opažanja dela 34 (04106):** 7 gribljskih vpisov; slika b101 brez gribljskih vpisov (konec leta 1872, »Finis«). Oblika »Pezdirc«: Anna (8. 1. 1873, h. 52, 54 let). Neštet sorodni vpis: Michael Pezdirc (17. 12. 1872, Krasinec, h. 28, 77 let) — le tu, brez sklepa.
+
+## Knjiga 04106, del 35: slike b104–b106 (februar–julij 1873)
+
+| Slika | Datum smrti | Pokojni/-a | Hiša | Spol | Starost | Vzrok / opomba |
+|---|---|---|---|---|---|---|
+| b105 | 23. 4. 1873 | Marcus [priimek ~] | 13 | m | 10 dni | Schwäche |
+| b105 | 26. 4. 1873 | Maria [priimek ~] | 13 | ž | 28 | in Folge der Entbindung |
+| b105 | 4. 7. 1873 | Georg [priimek ~] | 51 | m | 1 | Fraisen |
+| b106 | 18. 6. 1873 | Anton [priimek ~] | 49 | m | 4 dni | Schwäche |
+| b106 | 4. 7. 1873 | Georg [priimek ~] | 51 | m | 1 | Fraisen |
+| b106 | 13. 7. 1873 | Johan Križan | 3 | m | 1¼ | [~] |
+
+**Opažanja dela 35 (04106):** 6 gribljskih vpisov; na sliki b104 vložen list (1865) prekriva vrstice, gribljskih vpisov ni vidnih. Vpisa Georga (4. 7. 1873, h. 51) na b105 in b106 sta po podatkih enaka — možna podvojitev, obe vrstici šteti (za QA). Neštet sorodni vpis: Mathias Pezdirc (10. 7. 1873, Krasinec, h. 2, 1½ leta).

@@ -3213,3 +3213,9 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 - V `p271` dodan del 34 knjige 04106: slike b101–b103 (december 1872 – marec 1873), 7 gribljskih vpisov; skupaj zdaj 1153 vpisov. Slika b101 brez gribljskih vpisov.
 - Oblika »Pezdirc«: Anna (jan. 1873, h. 52); neštet Michael Pezdirc (Krasinec, dec. 1872).
 - Naslednji korak: 04106 b104 naprej.
+
+### §550 (P996): Mrliški prepis 04106 b104–b106
+
+- V `p271` dodan del 35 knjige 04106: slike b104–b106 (februar–julij 1873), 6 gribljskih vpisov; skupaj zdaj 1159 vpisov.
+- QA: možna podvojitev Georga h. 51 (b105/b106); neštet Mathias Pezdirc (Krasinec, jul. 1873).
+- Naslednji korak: 04106 b107 naprej.
