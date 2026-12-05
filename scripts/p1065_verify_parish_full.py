@@ -1,0 +1,118 @@
+#!/usr/bin/env python3
+"""P1065: neodvisna verifikacija spletne objave matrik 1797–1885.
+
+Ponovno izračuna ključne številke neposredno iz registrov CSV
+(research/issue17/p269, p267, p272) in jih primerja z generiranima
+TS-moduloma (src/data/atlas/parish-full-1797.ts, parish-full-records.ts),
+ne da bi uvozila generator p1051. Izhodna koda 0 = vse zeleno.
+
+Uporaba: python3 scripts/p1065_verify_parish_full.py
+"""
+import csv
+import collections
+import json
+import pathlib
+import re
+import sys
+
+ROOT = pathlib.Path(__file__).resolve().parent.parent
+BASE = ROOT / 'research' / 'issue17'
+TS1 = ROOT / 'src' / 'data' / 'atlas' / 'parish-full-1797.ts'
+TS2 = ROOT / 'src' / 'data' / 'atlas' / 'parish-full-records.ts'
+
+errors = []
+
+
+def check(label, actual, expected):
+    if actual != expected:
+        errors.append(f'{label}: {actual!r} != {expected!r}')
+    print(f'{"OK " if actual == expected else "FAIL"} {label}: {actual!r}')
+
+
+def load_ts(path, name, _pattern=None):
+    txt = path.read_text(encoding='utf-8')
+    i = txt.find(name)
+    if i < 0:
+        errors.append(f'{name}: ni najden v {path.name}')
+        return None
+    eq = txt.find('=', i)
+    start = min(j for j in (txt.find('{', eq), txt.find('[', eq)) if j >= 0)
+    try:
+        obj, _ = json.JSONDecoder().raw_decode(txt[start:])
+        return obj
+    except Exception as e:  # noqa: BLE001
+        errors.append(f'{name}: JSON napaka {e}')
+        return None
+
+
+def year_of(datum):
+    m = re.search(r'(17|18)\d\d', datum or '')
+    return int(m.group(0)) if m else None
+
+
+kr = list(csv.DictReader(open(BASE / 'p269-griblje-krsti-register.csv', encoding='utf-8')))
+mr = list(csv.DictReader(open(BASE / 'p272-griblje-mrlici-register.csv', encoding='utf-8')))
+po = list(csv.DictReader(open(BASE / 'p267-griblje-register.csv', encoding='utf-8')))
+
+totals = load_ts(TS1, r'export const FULL_TOTALS')
+if totals:
+    check('krsti', totals['baptisms'], len(kr))
+    check('poroke', totals['marriages'], len(po))
+    check('mrliči', totals['deaths'], len(mr))
+    houses = set()
+    for r in kr + mr:
+        if r['hisa'].isdigit():
+            houses.add(r['hisa'])
+    for r in po:
+        for k in ('zenin_hisa_griblje', 'nevesta_hisa_griblje'):
+            if (r[k] or '').isdigit():
+                houses.add(r[k])
+    check('hiše', totals['houses'], len(houses))
+
+books = load_ts(TS1, r'export const FULL_BOOKS: FullBookCount[]')
+if books:
+    exp = {}
+    for rows in (kr, mr):
+        for sig, n in collections.Counter(r['knjiga'] for r in rows).items():
+            exp[sig] = n
+    check('knjige', {b['signature']: b['entries'] for b in books}, exp)
+
+records = load_ts(TS2, r'export const FULL_RECORDS: FullRecord[]')
+if records:
+    check('zapisi skupaj', len(records), len(kr) + len(po) + len(mr))
+    by = collections.Counter(r['s'] for r in records)
+    check('zapisi b/m/d', (by['b'], by['m'], by['d']), (len(kr), len(po), len(mr)))
+    check('zapisi leto min/max', (min(r['y'] for r in records), max(r['y'] for r in records)), (1797, 1885))
+    h24 = sum(1 for r in records if '24' in r['hs'])
+    check('zapisi h24', h24, 103)
+    kr_f = [r for r in records if r['title'] == 'Maria Krisan' and r['y'] == 1808]
+    check('Maria Krisan', len(kr_f), 1)
+
+years = load_ts(TS1, r'export const FULL_YEARS: FullYear[]')
+if years:
+    check('leta', (len(years), years[0]['y'], years[-1]['y']), (89, 1797, 1885))
+    check('leta vsote', (sum(y['baptism'] for y in years), sum(y['marriage'] for y in years), sum(y['death'] for y in years)),
+          (len(kr), len(po), len(mr)))
+
+unc = load_ts(TS1, r'export const FULL_UNCERTAINTY: Record')
+if unc:
+    check('[~] mrliči', unc['death']['withUncertain'],
+          sum(1 for r in mr if any('[~]' in (r[k] or '') for k in ('datum', 'pokojni', 'hisa', 'spol', 'starost', 'vzrok_opomba'))))
+    check('[~] krsti', unc['baptism']['withUncertain'],
+          sum(1 for r in kr if any('[~]' in (r[k] or '') for k in ('datum', 'otrok', 'hisa', 'oce', 'mati', 'botri'))))
+
+names = load_ts(TS1, r'export const FULL_NAMES: FullNames')
+if names:
+    check('imena top', (names['names'][0]['name'], names['names'][0]['count']), ('Maria', 247))
+
+ms = load_ts(TS1, r'export const FULL_MARRIAGE_STATS: FullMarriageStats')
+if ms:
+    check('poroke oboje', ms['bothVillage'], sum(1 for r in po if r['znotraj_gribelj'] == 'da'))
+
+print()
+if errors:
+    print('NAPAKE:')
+    for e in errors:
+        print(' -', e)
+    sys.exit(1)
+print('P1065: vse kontrole zelene.')

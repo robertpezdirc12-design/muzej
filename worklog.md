@@ -8778,3 +8778,9 @@ Branje s22 (534595 B, 2123×1500, md5 **e66f3d8aa2ede04a793bc99f745641a1**) — 
 - **Podatki:** `FULL_MARRIAGE_STATS` — oboje iz Gribelj 96/242, ženin z gribljevsko hišo 214, nevesta 116, brez obeh 8 (z razčlenitvijo po desetletjih).
 - **UI:** pododsek »Poroke 1828–1873: izvor zakoncev« v odseku polnih prepisov.
 - **QA:** kontrola `qa-p1051` razširjena — **263/263 zeleno**; tsc + eslint 0 napak.
+
+
+## P1065 — NEODVISNI VERIFIKATOR SPLETNE OBJAVE MATRIK — 2026-12-05
+
+- **Orodje:** `scripts/p1065_verify_parish_full.py` — 16 neodvisnih kontrol registri CSV ↔ TS-podatki spletne objave (vse zelene); generator p1051 determinističen (ponovni zagon brez razlik).
+- **QA:** kontrola `qa-p1051` ostaja **263/263 zeleno**.
