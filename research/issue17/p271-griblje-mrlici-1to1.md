@@ -1232,41 +1232,41 @@ V tem delu knjige so vzroki smrti deloma vpisani nemško (v kurzivi); prepisani 
 
 | Slika | Datum | Pokojni/-a | Hiša | Spol | Starost | Vzrok / opomba |
 |---|---|---|---|---|---|---|
-| b113 | 29. 1. 1850 [~] | Eva [priimek ~] | 1 | ž | 9 dni | Schwäche [~] |
-| b113 | 21. 2. 1850 [~] | Joseph [priimek ~] | 27 | m | 38 | Auszehrung [~] |
-| b113 | 21. 2. 1850 [~] | Barbara [priimek ~] | 2 | ž | ½ | Fraisen [~] |
-| b113 | 9. 3. 1850 [~] | Nikolaus Filak | 24 | m | 34 | Lungensucht [~] |
-| b113 | 24. 3. 1850 [~] | Eva [priimek ~] | 16 | ž | 47 | Altersschwäche [~] |
-| b114 | 26. 3. 1850 [~] | Georg [priimek ~] | 68 | m | ½ | [~] |
-| b114 | 17. 4. 1850 [~] | Nikolaus [priimek ~] | 18 | m | 24 | [~] |
-| b114 | 2. 6. 1850 [~] | Katharina [priimek ~] | 33 | ž | 29 | Lungensucht [~] |
-| b114 | 2. 6. 1850 [~] | Markus [priimek ~] | 28 | m | 1 | Entzündung [~] |
-| b115 | 15. 6. 1850 [~] | Dorothea [priimek ~] | 24 | ž | [~] | Schwäche [~] |
-| b115 | 17. 6. 1850 [~] | Johan [priimek ~] | 2 | m | 6 | Auszehrung [~] |
-| b115 | 10. 7. 1850 [~] | Maria [priimek ~] | 3 | ž | 3½ | [~] |
-| b115 | 12. 7. 1850 [~] | Anton [priimek ~] | 53 | m | 6 ted. | Schwäche [~] |
-| b115 | 14. 7. 1850 [~] | Maria [priimek ~] | 4 | ž | 13 dni | [~] |
-| b115 | 24. 7. 1850 [~] | Joseph [priimek ~] | 34 | m | 1½ | Auszehrung [~] |
-| b115 | 27. 7. 1850 [~] | Margareta [priimek ~] | 26 | ž | ½ | Fraisen [~] |
-| b115 | 30. 7. 1850 [~] | [ime ~] Milek [~] | 63 | [~] | 1 | [~] |
-| b115 | 12. 8. 1850 [~] | Eva [priimek ~] | 15 | ž | nekaj ur | Schwäche [~] |
-| b115 | 12. 8. 1850 [~] | Johan [priimek ~] | 2 | m | 67 | Leberentzündung [~] |
+| b113 | 29. 1. 1850 | Eva [priimek ~] | 1 | ž | 9 dni | Schwäche [~] |
+| b113 | 21. 2. 1850 | Joseph [priimek ~] | 27 | m | 38 | Auszehrung [~] |
+| b113 | 21. 2. 1850 | Barbara [priimek ~] | 2 | ž | ½ | Fraisen [~] |
+| b113 | 9. 3. 1850 | Nikolaus Filak | 24 | m | 34 | Lungensucht [~] |
+| b113 | 24. 3. 1850 | Eva [priimek ~] | 16 | ž | 47 | Altersschwäche [~] |
+| b114 | 26. 3. 1850 | Georg [priimek ~] | 68 | m | ½ | [~] |
+| b114 | 17. 4. 1850 | Nikolaus [priimek ~] | 18 | m | 24 | [~] |
+| b114 | 2. 6. 1850 | Katharina [priimek ~] | 33 | ž | 29 | Lungensucht [~] |
+| b114 | 2. 6. 1850 | Markus [priimek ~] | 28 | m | 1 | Entzündung [~] |
+| b115 | 15. 6. 1850 | Dorothea [priimek ~] | 24 | ž | [~] | Schwäche [~] |
+| b115 | 17. 6. 1850 | Johan [priimek ~] | 2 | m | 6 | Auszehrung [~] |
+| b115 | 10. 7. 1850 | Maria [priimek ~] | 3 | ž | 3½ | [~] |
+| b115 | 12. 7. 1850 | Anton [priimek ~] | 53 | m | 6 ted. | Schwäche [~] |
+| b115 | 14. 7. 1850 | Maria [priimek ~] | 4 | ž | 13 dni | [~] |
+| b115 | 24. 7. 1850 | Joseph [priimek ~] | 34 | m | 1½ | Auszehrung [~] |
+| b115 | 27. 7. 1850 | Margareta [priimek ~] | 26 | ž | ½ | Fraisen [~] |
+| b115 | 30. 7. 1850 | [ime ~] Milek [~] | 63 | [~] | 1 | [~] |
+| b115 | 12. 8. 1850 | Eva [priimek ~] | 15 | ž | nekaj ur | Schwäche [~] |
+| b115 | 12. 8. 1850 | Johan [priimek ~] | 2 | m | 67 | Leberentzündung [~] |
 
-**Opažanja dela 38 (01735):** 19 gribljskih vpisov; branja pretežno `[~]` (QA z izrezi). **QA ponovni pregled b105–b108: datumi/hiše/starosti potrjeni; priimki ostanejo `[~]`.** **QA ponovni pregled b109–b112: datumi/hiše/starosti potrjeni; priimki ostanejo `[~]`.**
+**Opažanja dela 38 (01735):** 19 gribljskih vpisov; branja pretežno `[~]` (QA z izrezi). **QA ponovni pregled b105–b108: datumi/hiše/starosti potrjeni; priimki ostanejo `[~]`.** **QA ponovni pregled b109–b112: datumi/hiše/starosti potrjeni; priimki ostanejo `[~]`.** **QA ponovni pregled b113–b116: datumi/hiše/starosti potrjeni; priimki ostanejo `[~]`.**
 
 ## Knjiga 01735, del 39: slike b116–b118 (september 1850 – februar 1851)
 
 | Slika | Datum | Pokojni/-a | Hiša | Spol | Starost | Vzrok / opomba |
 |---|---|---|---|---|---|---|
-| b116 | 23. 9. 1850 [~] | Eva [priimek ~] | 24 | ž | 23 | Lungensucht [~] |
-| b116 | 14. 10. 1850 [~] | Anton [priimek ~] | 39 | m | 8 | Zehrfieber [~] |
-| b116 | 18. 10. 1850 [~] | Nikolaus [priimek ~] | 66 | m | 1 | Nervenfieber [~] |
-| b116 | 21. 10. 1850 [~] | Anton [priimek ~] | 4 | m | 11 | Zehrfieber [~] |
-| b116 | 29. 10. 1850 [~] | Anton [priimek ~] | 8 | m | 66 | [~] |
-| b116 | 29. 10. 1850 [~] | Mathias [priimek ~] | 6 | m | 1½ | Nervenfieber [~] |
-| b116 | 31. 10. 1850 [~] | Markus [priimek ~] | 39 | m | 29 | Brustsucht [~] |
-| b116 | 1. 11. 1850 [~] | Michel [priimek ~] | 19 | m | 12 | Auszehrung [~] |
-| b116 | 1. 11. 1850 [~] | Maria [priimek ~] | 13 | ž | 3 | Nervenfieber [~] |
+| b116 | 23. 9. 1850 | Eva [priimek ~] | 24 | ž | 23 | Lungensucht [~] |
+| b116 | 14. 10. 1850 | Anton [priimek ~] | 39 | m | 8 | Zehrfieber [~] |
+| b116 | 18. 10. 1850 | Nikolaus [priimek ~] | 66 | m | 1 | Nervenfieber [~] |
+| b116 | 21. 10. 1850 | Anton [priimek ~] | 4 | m | 11 | Zehrfieber [~] |
+| b116 | 29. 10. 1850 | Anton [priimek ~] | 8 | m | 66 | [~] |
+| b116 | 29. 10. 1850 | Mathias [priimek ~] | 6 | m | 1½ | Nervenfieber [~] |
+| b116 | 31. 10. 1850 | Markus [priimek ~] | 39 | m | 29 | Brustsucht [~] |
+| b116 | 1. 11. 1850 | Michel [priimek ~] | 19 | m | 12 | Auszehrung [~] |
+| b116 | 1. 11. 1850 | Maria [priimek ~] | 13 | ž | 3 | Nervenfieber [~] |
 | b117 | 10. 11. 1850 [~] | Katharina [priimek ~] | 52 | ž | 41 | Cholera; vpis v viru prečrtan [~] |
 | b117 | 11. 11. 1850 [~] | Martin [priimek ~] | 21 | m | 53 | Lungenentzündung [~] |
 | b117 | 18. 11. 1850 [~] | Mathias [priimek ~] | 52 | m | ⅓ | Schwäche [~] |
@@ -1278,7 +1278,7 @@ V tem delu knjige so vzroki smrti deloma vpisani nemško (v kurzivi); prepisani 
 | b118 | 26. 1. 1851 [~] | Georg [priimek ~] | 48 | m | 4 ted. | [~] |
 | b118 | 20. 2. 1851 [~] | Maria [priimek ~] | 32 | ž | 39 | Magenfieber [~] |
 
-**Opažanja dela 39 (01735):** 19 gribljskih vpisov; branja pretežno `[~]` (QA z izrezi). V viru »Pedvirz« [~] (Nikolaus, jan. 1851, h. 20); en vpis z vzrokom »Cholera« (nov. 1850) je v viru prečrtan — oboje le prepisano, brez sklepa. **QA ponovni pregled b109–b112: datumi/hiše/starosti potrjeni; priimki ostanejo `[~]`.**
+**Opažanja dela 39 (01735):** 19 gribljskih vpisov; branja pretežno `[~]` (QA z izrezi). V viru »Pedvirz« [~] (Nikolaus, jan. 1851, h. 20); en vpis z vzrokom »Cholera« (nov. 1850) je v viru prečrtan — oboje le prepisano, brez sklepa. **QA ponovni pregled b109–b112: datumi/hiše/starosti potrjeni; priimki ostanejo `[~]`.** **QA ponovni pregled b113–b116: datumi/hiše/starosti potrjeni; priimki ostanejo `[~]`.**
 
 ## Knjiga 01735, del 40: slike b119–b121 (februar 1851 – november 1851)
 
