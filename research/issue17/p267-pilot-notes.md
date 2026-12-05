@@ -3453,3 +3453,7 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 ### §591 (P1037): QA ponovni pregled, paket 5 (b105–b108)
 
 - Prebrane b105–b108: ujemanje po datumu/hiši/spolu/starosti; odstranjene datumske `[~]`; priimki ostanejo `[~]`. Skupaj 1374. Nadaljevanje: b109 naprej.
+
+### §592 (P1038): QA ponovni pregled, paket 6 (b109–b112)
+
+- Prebrane b109–b112: ujemanje po datumu/hiši/spolu/starosti (tudi Pedvirz-vrstice jul.–sep. 1849); odstranjene datumske `[~]`; priimki ostanejo `[~]`. Skupaj 1374. Nadaljevanje: b113 naprej.

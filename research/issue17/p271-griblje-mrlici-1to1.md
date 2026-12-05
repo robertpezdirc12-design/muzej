@@ -93,8 +93,8 @@ Opomba: v tem delu knjige zadnji stolpec ne navaja vzroka smrti, temveč duhovni
 | b108 | 9. 3. 1801 | Maria Kraal | 10 | ž | 56 |  |
 | b108 | 10. 3. 1801 | Anna Simez | 11 | ž | 36 |  |
 | b109 | 14. 6. 1801 | Maria Feliak [~] | 9 | ž | 1 | Joan Kokall, coop. |
-| b109 | 23. 6. 1801 [~] | Georg Febiak [~] | 9 | m | 1 | »eodem die« |
-| b109 | 23. 6. 1801 [~] | Joan Jakofschich [~] | 8 | m | ½ | »eodem die« |
+| b109 | 23. 6. 1801 | Georg Febiak [~] | 9 | m | 1 | »eodem die« |
+| b109 | 23. 6. 1801 | Joan Jakofschich [~] | 8 | m | ½ | »eodem die« |
 | b109 | 24. 6. 1801 | Mathe Brinz | 18 | m | 3 |  |
 | b109 | 27. 6. 1801 | Anna Vukamich [~] | 40 | ž | 5 |  |
 | b109 | 2. 7. 1801 | Joanes Shimez | 39 | m | 4 |  |
@@ -106,7 +106,7 @@ Opomba: v tem delu knjige zadnji stolpec ne navaja vzroka smrti, temveč duhovni
 
 | Slika | Datum | Pokojni/-a | Hiša | Spol | Starost | Vzrok / opomba |
 |---|---|---|---|---|---|---|
-| b110 | 15. 7. 1801 [~] | Georg Brulla [~] | 28 | m | 7 | Mich. Ostronich [~] |
+| b110 | 15. 7. 1801 | Georg Brulla [~] | 28 | m | 7 | Mich. Ostronich [~] |
 | b110 | 19. 7. 1801 | Anna Jakofschich [~] | 36 | ž | 3 | »eodem die« |
 | b110 | 19. 7. 1801 | Catharina Brulia [~] | 37 | ž | 1½ | »eodem die« |
 | b110 | 23. 7. 1801 | Mathe Maletsich [~] | 19 | m | 3½ | »ut supra« |
@@ -120,14 +120,14 @@ Opomba: v tem delu knjige zadnji stolpec ne navaja vzroka smrti, temveč duhovni
 | b110 | 27. 8. 1801 | Cath. Deklarich [~] | 28 | ž | 2½ |  |
 | b110 | 11. 9. 1801 | Joanes Kirishan [~] | 23 | m | 7 |  |
 | b111 | 8. 2. 1802 | Chatarina Pezdirc | 35 | ž | 60 |  |
-| b111 | 12. 11. 1802 [~] | Ana Brintz | 14 | ž | 60 [~] |  |
+| b111 | 12. 11. 1802 | Ana Brintz | 14 | ž | 60 [~] |  |
 | b111 | 12. 12. 1802 | Georgius Lukanitsch | 40 | m | 60 | Michael Ostronitsch |
 | b111 | 24. 12. 1802 | Ana Pozderz [~] |  | ž | 1½ |  |
 | b111 | 20. 1. 1803 | Georgig Krishan | 44 | m | 55 |  |
 | b112 | 5. 3. 1803 | Mathias Lukinirk [~] | 40 | m | 2 |  |
 | b112 | 15. 3. 1803 | Ana Pezdirc | 40 | ž | 60 | M. Starika, parochus |
 | b112 | 30. 8. 1803 | Dorothea Fillak | 9 | ž | 2 |  |
-| b112 | 27. 10./11. 1803 [~] | Mathias Strebz [~] | 2 | m | 5½ | Mich. Ostronich [~] |
+| b112 | 27. 10./11. 1803 | Mathias Strebz [~] | 2 | m | 5½ | Mich. Ostronich [~] |
 | b112 | 12. 12. 1803 | Mathias Brintz | 14 | m | 25 |  |
 
 **Opažanja dela 5 (01734):** 23 gribljskih vpisov; tri omembe oblike Pezdirc (Ana, 23. 8. 1801, h. 27, 11 let; Chatarina, 8. 2. 1802, h. 35, 60 let; Ana, 15. 3. 1803, h. 40, 60 let) — samo prepis, brez sklepov o istovetnosti. Pri b111 je mesečna oznaka pri Ani Brintz (12.) težko berljiva, pri b112 pri Mathiasu Strebzu mesec ni enoličen.
@@ -1193,10 +1193,10 @@ V tem delu knjige so vzroki smrti deloma vpisani nemško (v kurzivi); prepisani 
 | b108 | 2. 7. 1849 | Johan [priimek ~] | 36 | m | 2 | Auszehrung [~] |
 | b108 | 2. 7. 1849 | Nikolaus [priimek ~] | 5 | m | 12 | [~] |
 | b108 | 6. 7. 1849 | Johanna [priimek ~] | 17 | ž | ½ | Nervenfieber [~] |
-| b109 | 25. 7. 1849 [~] | Georg Pedvirz [~] | 41 | m | 3 | [~]; v viru »Georg Pedvirz« [~] |
-| b109 | 26. 7. 1849 [~] | Maria [priimek ~] | 21 | ž | 1 | Nervenfieber [~] |
-| b109 | 3. 8. 1849 [~] | Johan [priimek ~] | 23 | m | 1½ | [~] |
-| b109 | 12. 8. 1849 [~] | Eva Pedvirz [~] | 56 | ž | 1 | Fraisen [~]; v viru »Eva Pedvirz« [~] |
+| b109 | 25. 7. 1849 | Georg Pedvirz [~] | 41 | m | 3 | [~]; v viru »Georg Pedvirz« [~] |
+| b109 | 26. 7. 1849 | Maria [priimek ~] | 21 | ž | 1 | Nervenfieber [~] |
+| b109 | 3. 8. 1849 | Johan [priimek ~] | 23 | m | 1½ | [~] |
+| b109 | 12. 8. 1849 | Eva Pedvirz [~] | 56 | ž | 1 | Fraisen [~]; v viru »Eva Pedvirz« [~] |
 
 **Opažanja dela 36 (01735):** 21 gribljskih vpisov; branja pretežno `[~]` (QA z izrezi). V viru »Pedvirz« [~]: Georg (jul. 1849, h. 41) in Eva (avg. 1849, h. 56) — dobesedno, brez sklepa; preveriti v QA. Pri več otroških vpisih maja–junija 1849 je vzrok v viru zapisan z »dto« za Masern — prepisano pri posameznih vpisih, brez sklepa o epidemiji. **QA ponovni pregled b101–b104: datumi/hiše/starosti potrjeni; priimki ostanejo `[~]`.** **QA ponovni pregled b105–b108: datumi/hiše/starosti potrjeni; priimki ostanejo `[~]`.**
 
@@ -1204,27 +1204,27 @@ V tem delu knjige so vzroki smrti deloma vpisani nemško (v kurzivi); prepisani 
 
 | Slika | Datum | Pokojni/-a | Hiša | Spol | Starost | Vzrok / opomba |
 |---|---|---|---|---|---|---|
-| b110 | 16. 8. 1849 [~] | Margareta [priimek ~] | 28 | ž | 45 | Auszehrung [~] |
-| b110 | 20. 8. 1849 [~] | Johan [priimek ~] | 11 | m | 4 | Schwäche [~] |
-| b110 | 2. 9. 1849 [~] | Georg Pedvirz [~] | 50 | m | 1 | Nervenfieber [~]; v viru »Georg Pedvirz« [~] |
-| b110 | 4. 9. 1849 [~] | Mathias Pedvirz [~] | 42 | m | 2 | Masern [~]; v viru »Mathias Pedvirz« [~] |
-| b110 | 5. 9. 1849 [~] | Mathias [priimek ~] | 14 | m | 8 | Fraisen [~] |
-| b110 | 8. 9. 1849 [~] | Mathias [priimek ~] | 5 | m | 41 | Altersschwäche [~] |
-| b110 | 10. 9. 1849 [~] | Eva [priimek ~] | 34 | ž | 24 | Fraisen [~] |
-| b110 | 14. 9. 1849 [~] | Johan [priimek ~] | 24 | m | 6 | Zehrfieber [~] |
-| b110 | 22. 9. 1849 [~] | Maria [priimek ~] | 25 | ž | 9 | Fraisen [~] |
-| b110 | 24. 9. 1849 [~] | Markus [priimek ~] | 11 | m | 1½ | Nervenfieber [~] |
-| b111 | 29. 9. 1849 [~] | Michel [priimek ~] | 9 | m | 1 | Fraisen [~] |
-| b111 | 8. 10. 1849 [~] | Maria [priimek ~] | 28 | ž | 30½ | [~] |
-| b111 | 18. 10. 1849 [~] | N. Klobuzhar (brez imena) | 47 | [~] | — | todtgeboren |
-| b111 | 18. 10. 1849 [~] | [ime ~] | 34 | ž | 29 | Kindbettfieber [~] |
-| b111 | 22. 10. 1849 [~] | Maria Pedvirz [~] | 33 | ž | 75 | Altersschwäche [~]; v viru »Maria Pedvirz« [~] |
-| b112 | 31. 10. 1849 [~] | Margareta [priimek ~] | 38 | ž | 40 | Altersschwäche [~] |
-| b112 | 10. 11. 1849 [~] | Maria [priimek ~] | 43 [~] | ž | 18 | Lungenentzündung [~] |
-| b112 | 28. 11. 1849 [~] | Mathias [priimek ~] | 24 | m | 46¾ | Lungensucht [~] |
-| b112 | 26. 12. 1849 [~] | Markus [priimek ~] | 12 | m | 67 | Apoplexie [~] |
-| b112 | 28. 12. 1849 [~] | Agnes [priimek ~] | 39 | ž | 1 dan | Schwäche [~] |
-| b112 | 1850 [~] | Katharina [priimek ~] | 53 | ž | 29 | Lungensucht [~] |
+| b110 | 16. 8. 1849 | Margareta [priimek ~] | 28 | ž | 45 | Auszehrung [~] |
+| b110 | 20. 8. 1849 | Johan [priimek ~] | 11 | m | 4 | Schwäche [~] |
+| b110 | 2. 9. 1849 | Georg Pedvirz [~] | 50 | m | 1 | Nervenfieber [~]; v viru »Georg Pedvirz« [~] |
+| b110 | 4. 9. 1849 | Mathias Pedvirz [~] | 42 | m | 2 | Masern [~]; v viru »Mathias Pedvirz« [~] |
+| b110 | 5. 9. 1849 | Mathias [priimek ~] | 14 | m | 8 | Fraisen [~] |
+| b110 | 8. 9. 1849 | Mathias [priimek ~] | 5 | m | 41 | Altersschwäche [~] |
+| b110 | 10. 9. 1849 | Eva [priimek ~] | 34 | ž | 24 | Fraisen [~] |
+| b110 | 14. 9. 1849 | Johan [priimek ~] | 24 | m | 6 | Zehrfieber [~] |
+| b110 | 22. 9. 1849 | Maria [priimek ~] | 25 | ž | 9 | Fraisen [~] |
+| b110 | 24. 9. 1849 | Markus [priimek ~] | 11 | m | 1½ | Nervenfieber [~] |
+| b111 | 29. 9. 1849 | Michel [priimek ~] | 9 | m | 1 | Fraisen [~] |
+| b111 | 8. 10. 1849 | Maria [priimek ~] | 28 | ž | 30½ | [~] |
+| b111 | 18. 10. 1849 | N. Klobuzhar (brez imena) | 47 | [~] | — | todtgeboren |
+| b111 | 18. 10. 1849 | [ime ~] | 34 | ž | 29 | Kindbettfieber [~] |
+| b111 | 22. 10. 1849 | Maria Pedvirz [~] | 33 | ž | 75 | Altersschwäche [~]; v viru »Maria Pedvirz« [~] |
+| b112 | 31. 10. 1849 | Margareta [priimek ~] | 38 | ž | 40 | Altersschwäche [~] |
+| b112 | 10. 11. 1849 | Maria [priimek ~] | 43 [~] | ž | 18 | Lungenentzündung [~] |
+| b112 | 28. 11. 1849 | Mathias [priimek ~] | 24 | m | 46¾ | Lungensucht [~] |
+| b112 | 26. 12. 1849 | Markus [priimek ~] | 12 | m | 67 | Apoplexie [~] |
+| b112 | 28. 12. 1849 | Agnes [priimek ~] | 39 | ž | 1 dan | Schwäche [~] |
+| b112 | 1850 | Katharina [priimek ~] | 53 | ž | 29 | Lungensucht [~] |
 
 **Opažanja dela 37 (01735):** 21 gribljskih vpisov; branja pretežno `[~]` (QA z izrezi). V viru »Pedvirz« [~] trikrat (Georg h. 50, Mathias h. 42, Maria h. 33; 1849) — dobesedno, brez sklepa; preveriti v QA. **QA ponovni pregled b105–b108: datumi/hiše/starosti potrjeni; priimki ostanejo `[~]`.**
 
@@ -1252,7 +1252,7 @@ V tem delu knjige so vzroki smrti deloma vpisani nemško (v kurzivi); prepisani 
 | b115 | 12. 8. 1850 [~] | Eva [priimek ~] | 15 | ž | nekaj ur | Schwäche [~] |
 | b115 | 12. 8. 1850 [~] | Johan [priimek ~] | 2 | m | 67 | Leberentzündung [~] |
 
-**Opažanja dela 38 (01735):** 19 gribljskih vpisov; branja pretežno `[~]` (QA z izrezi). **QA ponovni pregled b105–b108: datumi/hiše/starosti potrjeni; priimki ostanejo `[~]`.**
+**Opažanja dela 38 (01735):** 19 gribljskih vpisov; branja pretežno `[~]` (QA z izrezi). **QA ponovni pregled b105–b108: datumi/hiše/starosti potrjeni; priimki ostanejo `[~]`.** **QA ponovni pregled b109–b112: datumi/hiše/starosti potrjeni; priimki ostanejo `[~]`.**
 
 ## Knjiga 01735, del 39: slike b116–b118 (september 1850 – februar 1851)
 
@@ -1278,7 +1278,7 @@ V tem delu knjige so vzroki smrti deloma vpisani nemško (v kurzivi); prepisani 
 | b118 | 26. 1. 1851 [~] | Georg [priimek ~] | 48 | m | 4 ted. | [~] |
 | b118 | 20. 2. 1851 [~] | Maria [priimek ~] | 32 | ž | 39 | Magenfieber [~] |
 
-**Opažanja dela 39 (01735):** 19 gribljskih vpisov; branja pretežno `[~]` (QA z izrezi). V viru »Pedvirz« [~] (Nikolaus, jan. 1851, h. 20); en vpis z vzrokom »Cholera« (nov. 1850) je v viru prečrtan — oboje le prepisano, brez sklepa.
+**Opažanja dela 39 (01735):** 19 gribljskih vpisov; branja pretežno `[~]` (QA z izrezi). V viru »Pedvirz« [~] (Nikolaus, jan. 1851, h. 20); en vpis z vzrokom »Cholera« (nov. 1850) je v viru prečrtan — oboje le prepisano, brez sklepa. **QA ponovni pregled b109–b112: datumi/hiše/starosti potrjeni; priimki ostanejo `[~]`.**
 
 ## Knjiga 01735, del 40: slike b119–b121 (februar 1851 – november 1851)
 
@@ -1308,7 +1308,7 @@ V tem delu knjige so vzroki smrti deloma vpisani nemško (v kurzivi); prepisani 
 | b121 | 19. 11. 1851 [~] | Anton [priimek ~] | 7 | m | 49 | Leberentzündung [~] |
 | b121 | 24. 11. 1851 [~] | Eva [priimek ~] | 19 | ž | 48 | [~] |
 
-**Opažanja dela 40 (01735):** 23 gribljskih vpisov; branja pretežno `[~]` (QA z izrezi). V viru »Pedvirz« [~] (Mathias, mar. 1851, h. 4) — dobesedno, brez sklepa.
+**Opažanja dela 40 (01735):** 23 gribljskih vpisov; branja pretežno `[~]` (QA z izrezi). V viru »Pedvirz« [~] (Mathias, mar. 1851, h. 4) — dobesedno, brez sklepa. **QA ponovni pregled b109–b112: datumi/hiše/starosti potrjeni; priimki ostanejo `[~]`.**
 
 ## Knjiga 01735, del 41: slike b122–b124 (december 1851 – december 1852)
 
