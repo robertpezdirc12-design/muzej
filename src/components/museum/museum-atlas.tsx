@@ -4414,7 +4414,7 @@ function FullTranscripts1797() {
       }, 350);
       return () => window.clearTimeout(id);
     }
-  }, []); // eslint-disable-line react-hooks/exhaustive-deps
+  }, []);
   const records = useMemo(() => {
     const needle = rq.trim().toLowerCase();
     return FULL_RECORDS.filter(

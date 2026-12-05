@@ -3670,3 +3670,8 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 - Oddelek »Spletni muzej« v `p267-griblje-README.md` prenaimenovan v P1051–P1076 in dopolnjen z vsebinami faz P1062–P1076 (zanimivosti, krstna imena, izvor zakoncev, stolpec matrik v tabeli 1825 in klik hiša→Matrike, filtri knjiga/`[~]`/brez hiše, počisti vse, razčlenitev zadetkov, CSV-stolpec »negotovo«, kliki knjiga in `[~]` → brskalnik) ter navedbo neodvisnega verifikatorja p1065 (19 kontrol).
 - Naslov odseka o spletni objavi v povzetku `p272` posodobljen na P1051–P1076.
 - QA 263/263 zeleno; verifikator p1065 19/19; tsc 0 napak.
+
+### §632 (P1078): ESLint brez opozoril
+
+- Odstranjena neuporabljena vrstica `eslint-disable-line react-hooks/exhaustive-deps` pri pomiku na brskalnik (P1067) — edino preostalo opozorilo v datotekah spletne objave matrik. `eslint` za `museum-atlas.tsx` in `qa-parish-full.ts` zdaj javi 0 problemov (prej 0 napak, 1 opozorilo).
+- QA 263/263 zeleno; tsc 0 napak.
