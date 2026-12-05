@@ -4482,16 +4482,47 @@ function FullTranscripts1797() {
         )}
       </p>
       <div className="mt-4 grid grid-cols-2 gap-3 sm:grid-cols-4">
-        {[
-          [t("Krsti", "Baptisms"), FULL_TOTALS.baptisms],
-          [t("Poroke", "Marriages"), FULL_TOTALS.marriages],
-          [t("Mrliči", "Deaths"), FULL_TOTALS.deaths],
-          [t("Hišnih številk", "House numbers"), FULL_TOTALS.houses],
-        ].map(([label, n]) => (
-          <div key={label} className="rounded-lg border bg-background/60 p-3 text-center">
+        {(
+          [
+            [t("Krsti", "Baptisms"), FULL_TOTALS.baptisms, "b"],
+            [t("Poroke", "Marriages"), FULL_TOTALS.marriages, "m"],
+            [t("Mrliči", "Deaths"), FULL_TOTALS.deaths, "d"],
+            [t("Hišnih številk", "House numbers"), FULL_TOTALS.houses, "houses"],
+          ] as const
+        ).map(([label, n, action]) => (
+          <button
+            key={label}
+            onClick={() => {
+              if (action === "houses") {
+                document.getElementById("full-houses-table")?.scrollIntoView({ behavior: "smooth", block: "start" });
+                return;
+              }
+              setSeries(action);
+              setRq("");
+              setHouseFilter(null);
+              setYearFilter(null);
+              setDecadeFilter(null);
+              setMonthFilter("all");
+              setAgeFilter("all");
+              setSexFilter("all");
+              setBookFilter("all");
+              setUncertainOnly(false);
+              setNoHouseOnly(false);
+              setTwinOnly(false);
+              setBothVillageOnly(false);
+              setRecLimit(100);
+              document.getElementById("full-records-browser")?.scrollIntoView({ behavior: "smooth", block: "start" });
+            }}
+            className="rounded-lg border bg-background/60 p-3 text-center hover:bg-accent"
+            title={
+              action === "houses"
+                ? t("Prikaži tabelo hiš", "Show the houses table")
+                : t("Prikaži vpise te serije v brskalniku", "Show this series in the browser")
+            }
+          >
             <div className="text-2xl font-semibold tabular-nums">{n}</div>
             <div className="text-xs text-muted-foreground">{label}</div>
-          </div>
+          </button>
         ))}
       </div>
       <div className="mt-3 flex flex-wrap gap-2 text-xs text-muted-foreground">
@@ -4809,7 +4840,7 @@ function FullTranscripts1797() {
         </div>
       </div>
 
-      <div className="mt-5 flex flex-wrap items-center gap-2">
+      <div id="full-houses-table" className="mt-5 flex flex-wrap items-center gap-2 scroll-mt-24">
         <h4 className="font-medium">{t("Hiše skozi tri serije", "Houses across the three series")}</h4>
         <input
           value={q}

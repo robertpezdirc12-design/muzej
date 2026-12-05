@@ -8998,3 +8998,8 @@ Branje s22 (534595 B, 2123×1500, md5 **e66f3d8aa2ede04a793bc99f745641a1**) — 
 
 - **UI:** vrstica zadetkov v brskalniku navede obdobje zadetkov in delež vseh 3202 vpisov (poleg razčlenitve po serijah).
 - **QA:** **263/263 zeleno**; tsc 0, eslint 0 problemov.
+
+## P1107 — POVZETNE KARTICE KLIKLJIVE — 2026-12-05
+
+- **UI:** kartice Krsti/Poroke/Mrliči odprejo brskalnik z izbrano serijo (drugi filtri počiščeni), kartica Hišnih številk vodi do tabele hiš.
+- **QA:** **263/263 zeleno**; tsc 0, eslint 0 problemov.

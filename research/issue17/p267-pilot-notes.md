@@ -3823,3 +3823,8 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 
 - Vrstica z zadetki v brskalniku zdaj poleg števila in razčlenitve po serijah navede tudi obdobje trenutnih zadetkov (najzgodnejše–najpoznejše leto) in njihov delež vseh 3202 vpisov (npr. celoten korpus 1797–1885, 100,0 %). Ob filtru je tako takoj jasno, na katero obdobje in kolikšen del korpusa se izbor nanaša.
 - QA 263/263 zeleno; tsc 0, eslint 0 problemov.
+
+### §661 (P1107): Povzetne kartice klikljive
+
+- Števne kartice na vrhu odseka (Krsti 1586, Poroke 242, Mrliči 1374) zdaj odprejo brskalnik z izbrano serijo in počiščenimi drugimi filtri; kartica »Hišnih številk 82« se pomakne do tabele hiš (`#full-houses-table`). Vstop v brskalnik je tako mogoč neposredno iz povzetka, ne le iz agregatov pod njim.
+- QA 263/263 zeleno; tsc 0, eslint 0 problemov.
