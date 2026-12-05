@@ -3461,3 +3461,7 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 ### §593 (P1039): QA ponovni pregled, paket 7 (b113–b116)
 
 - Prebrane b113–b116: ujemanje po datumu/hiši/spolu/starosti; odstranjene datumske `[~]`; priimki ostanejo `[~]`. Skupaj 1374. Nadaljevanje: b117 naprej.
+
+### §594 (P1040): QA ponovni pregled, paket 8 (b117–b120)
+
+- Prebrane b117–b120: ujemanje po datumu/hiši/spolu/starosti; potrjen tudi prečrtani Cholera-vpis (nov. 1850, h. 52). Odstranjene datumske `[~]`; priimki ostanejo `[~]`. Skupaj 1374. Nadaljevanje: b121 naprej.
