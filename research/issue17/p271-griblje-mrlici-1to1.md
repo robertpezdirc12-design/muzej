@@ -1944,3 +1944,17 @@ Nov tiskan obrazec »Sterb-Buch«: datum smrti/pokopa, kraj, hišna št., ime in
 | b099 | 10. 9. 1872 | Maria [priimek ~] | 7 | ž | 1½ | Fraisen |
 
 **Opažanja dela 33 (04106):** 7 gribljskih vpisov; slika b100 brez gribljskih vpisov. Oblika »Pezdirc«: Mathias (11. 8. 1872, h. 42, 83 let). Neštet sorodni vpis: Amalia Pezdirc (3. 8. 1872, kraj Kaplišče [~], h. 24, 7 mesecev) — le tu, brez sklepa.
+
+## Knjiga 04106, del 34: slike b101–b103 (december 1872 – marec 1873)
+
+| Slika | Datum smrti | Pokojni/-a | Hiša | Spol | Starost | Vzrok / opomba |
+|---|---|---|---|---|---|---|
+| b102 | 8. 1. 1873 | Anna Pezdirc | 52 | ž | 54 | Zahnfieber [~] |
+| b102 | 10. 1. 1873 | Michael [priimek ~] | 73 | m | 19 | Auszehrung |
+| b102 | 17. 1. 1873 | Anna [priimek ~] | 37 | ž | 14 | Fraisen |
+| b102 | 22. 1. 1873 | Barbara Strucelj | 44 | ž | 2¼ | Gallen- [~] |
+| b102 | 24. 1. 1873 | N. [priimek ~] (mrtvorojeni otrok) | 65 | [~] | — | v viru »todtgeborenes« |
+| b102 | 30. 1. 1873 | Margaretha [priimek ~] | 65 | ž | 32 | in Folge der Entbindung |
+| b103 | 4. 3. 1873 | Maria [priimek ~] | 37 | ž | 46 | Wassersucht |
+
+**Opažanja dela 34 (04106):** 7 gribljskih vpisov; slika b101 brez gribljskih vpisov (konec leta 1872, »Finis«). Oblika »Pezdirc«: Anna (8. 1. 1873, h. 52, 54 let). Neštet sorodni vpis: Michael Pezdirc (17. 12. 1872, Krasinec, h. 28, 77 let) — le tu, brez sklepa.
