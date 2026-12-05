@@ -8802,3 +8802,9 @@ Branje s22 (534595 B, 2123×1500, md5 **e66f3d8aa2ede04a793bc99f745641a1**) — 
 - **UI:** brskalnik vpisov zdaj filtrira tudi po knjigi (7 signatur + poročni register brez signature); kombinirano z ostalimi filtri in CSV-izvozom.
 - **QA:** kontrola `qa-p1051` razširjena (število vpisov po knjigah = agregati; 242 brez knjige) — **263/263 zeleno**; tsc 0, eslint 0 napak.
 - **Gradivo:** v `p272` (povzetek) dodan zaključni oddelek o spletni objavi P1051–P1068.
+
+## P1069 — FILTER »SAMO NEGOTOVA BRANJA [~]« — 2026-12-05
+
+- **Generator:** zapisi dobijo zastavico `u` iz izvornih polj (krsti 245, poroke 140, mrliči 948; skupaj 1333) — enako kot `FULL_UNCERTAINTY`, brez besedilnega ugibanja.
+- **UI:** potrditveno polje v brskalniku vpisov; deluje z vsemi filtri in CSV-izvozom.
+- **QA:** kontrola `qa-p1051` razširjena (u po serijah = withUncertain) — **263/263 zeleno**; verifikator p1065 16/16; tsc 0, eslint 0 napak.
