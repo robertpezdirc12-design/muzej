@@ -4411,6 +4411,7 @@ function FullTranscripts1797() {
   const [decadeFilter, setDecadeFilter] = useState<number | null>(null);
   const [monthFilter, setMonthFilter] = useState<string>("all");
   const [ageFilter, setAgeFilter] = useState<string>("all");
+  const [sexFilter, setSexFilter] = useState<string>("all");
   useEffect(() => {
     // P1067: ob prihodu iz tabele hiš se pomakni na brskalnik vpisov
     if (houseFilter !== null) {
@@ -4432,11 +4433,12 @@ function FullTranscripts1797() {
         (decadeFilter === null || Math.floor(r.y / 10) * 10 === decadeFilter) &&
         (monthFilter === "all" || (monthFilter === "unknown" ? r.mo === null : r.mo === Number(monthFilter))) &&
         (ageFilter === "all" || r.ag === ageFilter) &&
+        (sexFilter === "all" || (sexFilter === "unknown" ? r.s === "d" && r.sx === null : r.sx === sexFilter)) &&
         (yearFilter === null || r.y === yearFilter) &&
         (houseFilter === null || r.hs.includes(houseFilter)) &&
         (needle === "" || `${r.title} ${r.detail} ${r.date} ${r.book} h. ${r.house}`.toLowerCase().includes(needle)),
     );
-  }, [series, rq, houseFilter, yearFilter, bookFilter, uncertainOnly, noHouseOnly, twinOnly, decadeFilter, monthFilter, ageFilter]);
+  }, [series, rq, houseFilter, yearFilter, bookFilter, uncertainOnly, noHouseOnly, twinOnly, decadeFilter, monthFilter, ageFilter, sexFilter]);
   const [recLimit, setRecLimit] = useState(100);
   const orderedRecords = sortDir === "asc" ? records : [...records].reverse();
   const shownRecords = orderedRecords.slice(0, recLimit);
@@ -5131,6 +5133,17 @@ function FullTranscripts1797() {
               </option>
             ))}
           </select>
+          <select
+            value={sexFilter}
+            onChange={(e) => { setSexFilter(e.target.value); setRecLimit(100); }}
+            className="rounded-md border bg-background px-3 py-1.5 text-sm"
+            aria-label={t("Filter po spolu ob smrti", "Filter by sex at death")}
+          >
+            <option value="all">{t("oba spola ob smrti", "both sexes at death")}</option>
+            <option value="f">{t("ženske (683)", "female (683)")}</option>
+            <option value="m">{t("moški (663)", "male (663)")}</option>
+            <option value="unknown">{t("spol neznan (28)", "sex unknown (28)")}</option>
+          </select>
           <input
             value={rq}
             onChange={(e) => { setRq(e.target.value); setRecLimit(100); }}
@@ -5177,7 +5190,7 @@ function FullTranscripts1797() {
         >
           {t("Izvozi vse zadetke (CSV)", "Export all matches (CSV)")}
         </button>
-        {(series !== "all" || rq.trim() !== "" || houseFilter !== null || yearFilter !== null || decadeFilter !== null || monthFilter !== "all" || ageFilter !== "all" || bookFilter !== "all" || uncertainOnly || noHouseOnly || twinOnly) && (
+        {(series !== "all" || rq.trim() !== "" || houseFilter !== null || yearFilter !== null || decadeFilter !== null || monthFilter !== "all" || ageFilter !== "all" || sexFilter !== "all" || bookFilter !== "all" || uncertainOnly || noHouseOnly || twinOnly) && (
           <>
             {" · "}
             <button
@@ -5189,6 +5202,7 @@ function FullTranscripts1797() {
                 setDecadeFilter(null);
                 setMonthFilter("all");
                 setAgeFilter("all");
+                setSexFilter("all");
                 setBookFilter("all");
                 setUncertainOnly(false);
                 setNoHouseOnly(false);

@@ -3724,3 +3724,9 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 - Generator mrliškemu zapisu doda `ag` — starostna skupina iz zapisa starosti z istimi pravili kot demografski pregled (P1054): meseci/dnevi/tedni ⇒ `<1`, ulomki leta, sicer leta; nejasno = »neznano«. Porazdelitev se ujema s `FULL_DEATH_DEMO` (523 otrok do 4 let, 52 neznanih).
 - UI: spustni seznam starostnih skupin v brskalniku ter klikljivi stolpci starostnih skupin v demografskem pregledu (odprejo mrliče te skupine). Ista omejitev kot pri demografiji: opis prepisov, ne rekonstrukcija prebivalstva.
 - QA qa-p1051 in verifikator p1065 (zdaj 23 kontrol) preverjata porazdelitev `ag`; 263/263 in 23/23 zeleno; tsc 0, eslint 0 problemov; generator determinističen.
+
+### §642 (P1088): Filter po spolu ob smrti
+
+- Generator mrliškemu zapisu doda `sx` iz zapisa spola (`m`/`ž`, sicer neznano) — 663 moških, 683 žensk, 28 neznanih, enako kot demografski pregled.
+- UI: spustni seznam spola v brskalniku (ženske/moški/neznan), vključen v »počisti vse filtre«; možnost »neznan« velja samo za mrliče. Ista omejitev: opis prepisov, ne rekonstrukcija prebivalstva.
+- QA qa-p1051 in verifikator p1065 (zdaj 24 kontrol) preverjata porazdelitev `sx` — 263/263 in 24/24 zeleno; tsc 0, eslint 0 problemov; generator determinističen.

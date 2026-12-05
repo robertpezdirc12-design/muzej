@@ -4,7 +4,7 @@
 
 export interface FullRecord {
   s: "b" | "m" | "d"; y: number; date: string; book: string; img: string;
-  house: string; hs: string[]; title: string; detail: string; u: boolean; tw: boolean; mo: number | null; ag: string | null;
+  house: string; hs: string[]; title: string; detail: string; u: boolean; tw: boolean; mo: number | null; ag: string | null; sx: "m" | "f" | null;
 }
 
 export const FULL_RECORDS: FullRecord[] = [
@@ -23,7 +23,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 11,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -40,7 +41,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 5,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -57,7 +59,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 10,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -74,7 +77,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 12,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -91,7 +95,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 2,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -108,7 +113,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 7,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -123,7 +129,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 11,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -138,7 +145,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 5,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -155,7 +163,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 3,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -172,7 +181,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 2,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -189,7 +199,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 1,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -206,7 +217,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 3,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -223,7 +235,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 12,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -240,7 +253,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 8,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -257,7 +271,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 8,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -274,7 +289,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 5,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -291,7 +307,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 7,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -308,7 +325,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 8,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -325,7 +343,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 10,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -342,7 +361,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 10,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -359,7 +379,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 1,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "d",
@@ -374,7 +395,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 11,
-    "ag": "30-49"
+    "ag": "30-49",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -391,7 +413,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 12,
-    "ag": "5-14"
+    "ag": "5-14",
+    "sx": "f"
   },
   {
     "s": "b",
@@ -408,7 +431,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 6,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -425,7 +449,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 2,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -442,7 +467,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 1,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -459,7 +485,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 7,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -476,7 +503,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 7,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -491,7 +519,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 11,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -508,7 +537,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 3,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -525,7 +555,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 9,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -542,7 +573,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 4,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -559,7 +591,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 12,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -576,7 +609,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 9,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -593,7 +627,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 8,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -610,7 +645,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 7,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -627,7 +663,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 11,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -644,7 +681,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 3,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -661,7 +699,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 12,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -678,7 +717,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 11,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "d",
@@ -695,7 +735,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 7,
-    "ag": "1-4"
+    "ag": "1-4",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -712,7 +753,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 5,
-    "ag": "5-14"
+    "ag": "5-14",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -729,7 +771,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 5,
-    "ag": "5-14"
+    "ag": "5-14",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -746,7 +789,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 7,
-    "ag": "1-4"
+    "ag": "1-4",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -763,7 +807,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 6,
-    "ag": "1-4"
+    "ag": "1-4",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -778,7 +823,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 7,
-    "ag": "1-4"
+    "ag": "1-4",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -795,7 +841,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 11,
-    "ag": "5-14"
+    "ag": "5-14",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -810,7 +857,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 4,
-    "ag": "70-89"
+    "ag": "70-89",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -827,7 +875,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 9,
-    "ag": "1-4"
+    "ag": "1-4",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -844,7 +893,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 3,
-    "ag": "50-69"
+    "ag": "50-69",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -859,7 +909,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 4,
-    "ag": "30-49"
+    "ag": "30-49",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -876,7 +927,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 8,
-    "ag": "5-14"
+    "ag": "5-14",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -893,7 +945,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 11,
-    "ag": "15-29"
+    "ag": "15-29",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -910,7 +963,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 4,
-    "ag": "1-4"
+    "ag": "1-4",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -927,7 +981,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 5,
-    "ag": "5-14"
+    "ag": "5-14",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -942,7 +997,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 4,
-    "ag": "1-4"
+    "ag": "1-4",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -959,7 +1015,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 6,
-    "ag": "5-14"
+    "ag": "5-14",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -976,7 +1033,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 5,
-    "ag": "5-14"
+    "ag": "5-14",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -993,7 +1051,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 10,
-    "ag": "50-69"
+    "ag": "50-69",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -1008,7 +1067,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 4,
-    "ag": "30-49"
+    "ag": "30-49",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -1025,7 +1085,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 3,
-    "ag": "5-14"
+    "ag": "5-14",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -1042,7 +1103,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 7,
-    "ag": "1-4"
+    "ag": "1-4",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -1057,7 +1119,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 3,
-    "ag": "5-14"
+    "ag": "5-14",
+    "sx": "m"
   },
   {
     "s": "b",
@@ -1074,7 +1137,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 3,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -1091,7 +1155,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 6,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -1108,7 +1173,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 1,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -1125,7 +1191,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 6,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -1142,7 +1209,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 5,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -1159,7 +1227,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 7,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -1176,7 +1245,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 8,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -1193,7 +1263,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 3,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -1210,7 +1281,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 5,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -1227,7 +1299,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 5,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -1244,7 +1317,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 2,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -1261,7 +1335,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 2,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -1278,7 +1353,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 8,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -1295,7 +1371,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 11,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -1312,7 +1389,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 1,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -1329,7 +1407,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 8,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -1346,7 +1425,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 12,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "d",
@@ -1361,7 +1441,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 8,
-    "ag": "1-4"
+    "ag": "1-4",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -1378,7 +1459,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 8,
-    "ag": "<1"
+    "ag": "<1",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -1395,7 +1477,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 12,
-    "ag": "5-14"
+    "ag": "5-14",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -1412,7 +1495,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 12,
-    "ag": "5-14"
+    "ag": "5-14",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -1429,7 +1513,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 2,
-    "ag": "30-49"
+    "ag": "30-49",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -1446,7 +1531,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 7,
-    "ag": "1-4"
+    "ag": "1-4",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -1463,7 +1549,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 3,
-    "ag": "<1"
+    "ag": "<1",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -1480,7 +1567,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 3,
-    "ag": "50-69"
+    "ag": "50-69",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -1497,7 +1585,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 9,
-    "ag": "15-29"
+    "ag": "15-29",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -1514,7 +1603,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 12,
-    "ag": "70-89"
+    "ag": "70-89",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -1529,7 +1619,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 9,
-    "ag": "50-69"
+    "ag": "50-69",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -1546,7 +1637,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 8,
-    "ag": "1-4"
+    "ag": "1-4",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -1563,7 +1655,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 10,
-    "ag": "5-14"
+    "ag": "5-14",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -1580,7 +1673,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 12,
-    "ag": "30-49"
+    "ag": "30-49",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -1597,7 +1691,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 4,
-    "ag": "50-69"
+    "ag": "50-69",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -1614,7 +1709,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 7,
-    "ag": "1-4"
+    "ag": "1-4",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -1631,7 +1727,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 7,
-    "ag": "1-4"
+    "ag": "1-4",
+    "sx": "m"
   },
   {
     "s": "b",
@@ -1648,7 +1745,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 3,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -1665,7 +1763,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 6,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -1682,7 +1781,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 9,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -1699,7 +1799,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": true,
     "mo": 2,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -1716,7 +1817,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": true,
     "mo": 2,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -1733,7 +1835,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 1,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -1750,7 +1853,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 9,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -1767,7 +1871,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 2,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -1784,7 +1889,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 2,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -1801,7 +1907,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 11,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -1818,7 +1925,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 5,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -1835,7 +1943,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 9,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -1852,7 +1961,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 8,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -1869,7 +1979,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 10,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "d",
@@ -1886,7 +1997,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 1,
-    "ag": "50-69"
+    "ag": "50-69",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -1903,7 +2015,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 2,
-    "ag": "30-49"
+    "ag": "30-49",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -1920,7 +2033,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 3,
-    "ag": "50-69"
+    "ag": "50-69",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -1937,7 +2051,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 10,
-    "ag": "70-89"
+    "ag": "70-89",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -1954,7 +2069,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 5,
-    "ag": "<1"
+    "ag": "<1",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -1971,7 +2087,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 8,
-    "ag": "<1"
+    "ag": "<1",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -1988,7 +2105,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 6,
-    "ag": "1-4"
+    "ag": "1-4",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -2005,7 +2123,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 11,
-    "ag": "70-89"
+    "ag": "70-89",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -2022,7 +2141,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 8,
-    "ag": "50-69"
+    "ag": "50-69",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -2039,7 +2159,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 3,
-    "ag": "5-14"
+    "ag": "5-14",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -2056,7 +2177,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 3,
-    "ag": "50-69"
+    "ag": "50-69",
+    "sx": "m"
   },
   {
     "s": "b",
@@ -2073,7 +2195,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 11,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -2090,7 +2213,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 8,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -2107,7 +2231,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 8,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -2124,7 +2249,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 4,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -2141,7 +2267,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 8,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -2158,7 +2285,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 7,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -2175,7 +2303,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 9,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -2192,7 +2321,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 5,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -2209,7 +2339,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 2,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -2226,7 +2357,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 3,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -2243,7 +2375,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 6,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -2260,7 +2393,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 2,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -2277,7 +2411,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 5,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -2294,7 +2429,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 7,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -2311,7 +2447,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 11,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -2328,7 +2465,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 3,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -2345,7 +2483,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 5,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -2362,7 +2501,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 1,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "d",
@@ -2379,7 +2519,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 8,
-    "ag": "70-89"
+    "ag": "70-89",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -2396,7 +2537,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 3,
-    "ag": "30-49"
+    "ag": "30-49",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -2413,7 +2555,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 9,
-    "ag": "5-14"
+    "ag": "5-14",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -2430,7 +2573,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 8,
-    "ag": "5-14"
+    "ag": "5-14",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -2447,7 +2591,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 6,
-    "ag": "1-4"
+    "ag": "1-4",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -2464,7 +2609,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 7,
-    "ag": "5-14"
+    "ag": "5-14",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -2481,7 +2627,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 7,
-    "ag": "1-4"
+    "ag": "1-4",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -2498,7 +2645,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 7,
-    "ag": "1-4"
+    "ag": "1-4",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -2515,7 +2663,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 7,
-    "ag": "1-4"
+    "ag": "1-4",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -2530,7 +2679,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 2,
-    "ag": "30-49"
+    "ag": "30-49",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -2547,7 +2697,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 1,
-    "ag": "50-69"
+    "ag": "50-69",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -2564,7 +2715,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 6,
-    "ag": "1-4"
+    "ag": "1-4",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -2581,7 +2733,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 6,
-    "ag": "<1"
+    "ag": "<1",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -2598,7 +2751,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 7,
-    "ag": "1-4"
+    "ag": "1-4",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -2615,7 +2769,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 7,
-    "ag": "<1"
+    "ag": "<1",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -2632,7 +2787,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 7,
-    "ag": "1-4"
+    "ag": "1-4",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -2649,7 +2805,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 8,
-    "ag": "5-14"
+    "ag": "5-14",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -2666,7 +2823,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 6,
-    "ag": "1-4"
+    "ag": "1-4",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -2683,7 +2841,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 7,
-    "ag": "5-14"
+    "ag": "5-14",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -2700,7 +2859,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 6,
-    "ag": "5-14"
+    "ag": "5-14",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -2717,7 +2877,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 8,
-    "ag": "1-4"
+    "ag": "1-4",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -2734,7 +2895,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 2,
-    "ag": "15-29"
+    "ag": "15-29",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -2751,7 +2913,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 8,
-    "ag": "1-4"
+    "ag": "1-4",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -2768,7 +2931,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 2,
-    "ag": "30-49"
+    "ag": "30-49",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -2785,7 +2949,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 3,
-    "ag": "50-69"
+    "ag": "50-69",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -2802,7 +2967,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 7,
-    "ag": "1-4"
+    "ag": "1-4",
+    "sx": "f"
   },
   {
     "s": "b",
@@ -2819,7 +2985,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 10,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -2836,7 +3003,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 11,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -2853,7 +3021,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 6,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -2870,7 +3039,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 9,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -2887,7 +3057,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 9,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -2904,7 +3075,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 10,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -2921,7 +3093,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 11,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -2938,7 +3111,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 5,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -2955,7 +3129,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 9,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -2972,7 +3147,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 8,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -2989,7 +3165,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 11,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "d",
@@ -3006,7 +3183,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 11,
-    "ag": "50-69"
+    "ag": "50-69",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -3023,7 +3201,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 12,
-    "ag": "50-69"
+    "ag": "50-69",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -3038,7 +3217,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 12,
-    "ag": "1-4"
+    "ag": "1-4",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -3055,7 +3235,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 2,
-    "ag": "50-69"
+    "ag": "50-69",
+    "sx": "f"
   },
   {
     "s": "b",
@@ -3072,7 +3253,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": true,
     "mo": 1,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -3089,7 +3271,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": true,
     "mo": 1,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -3106,7 +3289,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 1,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -3123,7 +3307,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 11,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -3140,7 +3325,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 1,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -3157,7 +3343,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 10,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -3174,7 +3361,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 10,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -3191,7 +3379,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 11,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -3208,7 +3397,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 2,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -3225,7 +3415,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 2,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -3242,7 +3433,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 2,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -3259,7 +3451,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 1,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -3276,7 +3469,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 10,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -3293,7 +3487,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 11,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -3310,7 +3505,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 12,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -3325,7 +3521,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 8,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -3342,7 +3539,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 12,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -3359,7 +3557,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 8,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -3376,7 +3575,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 12,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -3393,7 +3593,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 12,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "d",
@@ -3410,7 +3611,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 12,
-    "ag": "15-29"
+    "ag": "15-29",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -3427,7 +3629,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 3,
-    "ag": "50-69"
+    "ag": "50-69",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -3444,7 +3647,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 1,
-    "ag": "50-69"
+    "ag": "50-69",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -3461,7 +3665,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": null,
-    "ag": "5-14"
+    "ag": "5-14",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -3478,7 +3683,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 8,
-    "ag": "1-4"
+    "ag": "1-4",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -3495,7 +3701,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 3,
-    "ag": "1-4"
+    "ag": "1-4",
+    "sx": "m"
   },
   {
     "s": "b",
@@ -3512,7 +3719,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 11,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -3529,7 +3737,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 12,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -3546,7 +3755,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 1,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -3563,7 +3773,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 10,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -3580,7 +3791,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 10,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -3597,7 +3809,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 12,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -3614,7 +3827,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 4,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -3631,7 +3845,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 1,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -3648,7 +3863,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 11,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -3665,7 +3881,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 6,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -3680,7 +3897,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 9,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -3697,7 +3915,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 12,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -3714,7 +3933,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 11,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -3731,7 +3951,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": true,
     "mo": 5,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -3748,7 +3969,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": true,
     "mo": 5,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -3765,7 +3987,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 8,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -3782,7 +4005,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 5,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -3799,7 +4023,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 3,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -3816,7 +4041,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 10,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -3833,7 +4059,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 4,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -3850,7 +4077,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 11,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "d",
@@ -3867,7 +4095,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 3,
-    "ag": "50-69"
+    "ag": "50-69",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -3884,7 +4113,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 6,
-    "ag": "<1"
+    "ag": "<1",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -3901,7 +4131,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 1,
-    "ag": "1-4"
+    "ag": "1-4",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -3918,7 +4149,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 4,
-    "ag": "50-69"
+    "ag": "50-69",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -3935,7 +4167,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 6,
-    "ag": "<1"
+    "ag": "<1",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -3952,7 +4185,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 2,
-    "ag": "1-4"
+    "ag": "1-4",
+    "sx": "f"
   },
   {
     "s": "b",
@@ -3969,7 +4203,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 3,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -3986,7 +4221,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 5,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -4003,7 +4239,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 11,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -4020,7 +4257,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 2,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -4037,7 +4275,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 11,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -4054,7 +4293,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 8,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -4071,7 +4311,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 1,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -4088,7 +4329,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 11,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -4105,7 +4347,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 4,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -4122,7 +4365,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 12,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -4139,7 +4383,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 12,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -4156,7 +4401,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 11,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -4173,7 +4419,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 11,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -4190,7 +4437,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 7,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -4207,7 +4455,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 11,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -4224,7 +4473,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 11,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -4241,7 +4491,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 12,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -4258,7 +4509,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 4,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -4275,7 +4527,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 9,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -4292,7 +4545,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 12,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -4309,7 +4563,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 2,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "d",
@@ -4326,7 +4581,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 12,
-    "ag": "15-29"
+    "ag": "15-29",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -4343,7 +4599,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 12,
-    "ag": "5-14"
+    "ag": "5-14",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -4360,7 +4617,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 9,
-    "ag": "50-69"
+    "ag": "50-69",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -4375,7 +4633,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 1,
-    "ag": "50-69"
+    "ag": "50-69",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -4392,7 +4651,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 10,
-    "ag": "5-14"
+    "ag": "5-14",
+    "sx": "f"
   },
   {
     "s": "b",
@@ -4409,7 +4669,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 11,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -4426,7 +4687,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 9,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -4443,7 +4705,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 11,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -4460,7 +4723,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 12,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -4477,7 +4741,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 11,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -4494,7 +4759,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 11,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -4511,7 +4777,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 7,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -4528,7 +4795,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 7,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -4545,7 +4813,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 1,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -4562,7 +4831,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 7,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -4579,7 +4849,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 5,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -4596,7 +4867,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 4,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "d",
@@ -4613,7 +4885,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 1,
-    "ag": "15-29"
+    "ag": "15-29",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -4630,7 +4903,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 5,
-    "ag": "<1"
+    "ag": "<1",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -4647,7 +4921,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 8,
-    "ag": "1-4"
+    "ag": "1-4",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -4664,7 +4939,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 7,
-    "ag": "30-49"
+    "ag": "30-49",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -4681,7 +4957,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 1,
-    "ag": "5-14"
+    "ag": "5-14",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -4698,7 +4975,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 4,
-    "ag": "1-4"
+    "ag": "1-4",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -4715,7 +4993,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 7,
-    "ag": "1-4"
+    "ag": "1-4",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -4732,7 +5011,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 5,
-    "ag": "<1"
+    "ag": "<1",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -4749,7 +5029,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 7,
-    "ag": "1-4"
+    "ag": "1-4",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -4766,7 +5047,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 7,
-    "ag": "1-4"
+    "ag": "1-4",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -4783,7 +5065,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 9,
-    "ag": "5-14"
+    "ag": "5-14",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -4800,7 +5083,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 12,
-    "ag": "30-49"
+    "ag": "30-49",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -4817,7 +5101,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 9,
-    "ag": "1-4"
+    "ag": "1-4",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -4834,7 +5119,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 5,
-    "ag": "90+"
+    "ag": "90+",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -4851,7 +5137,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 8,
-    "ag": "1-4"
+    "ag": "1-4",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -4868,7 +5155,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 5,
-    "ag": "1-4"
+    "ag": "1-4",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -4885,7 +5173,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 3,
-    "ag": "1-4"
+    "ag": "1-4",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -4902,7 +5191,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 8,
-    "ag": "50-69"
+    "ag": "50-69",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -4919,7 +5209,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 9,
-    "ag": "30-49"
+    "ag": "30-49",
+    "sx": "f"
   },
   {
     "s": "b",
@@ -4936,7 +5227,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 12,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -4953,7 +5245,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 12,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -4970,7 +5263,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 10,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -4987,7 +5281,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 4,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -5004,7 +5299,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 5,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -5021,7 +5317,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 2,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -5038,7 +5335,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 5,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -5055,7 +5353,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 10,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -5072,7 +5371,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 10,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -5089,7 +5389,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 4,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -5106,7 +5407,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 11,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -5123,7 +5425,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 3,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -5140,7 +5443,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 2,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "d",
@@ -5157,7 +5461,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 5,
-    "ag": "5-14"
+    "ag": "5-14",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -5174,7 +5479,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 5,
-    "ag": "1-4"
+    "ag": "1-4",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -5191,7 +5497,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 4,
-    "ag": "5-14"
+    "ag": "5-14",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -5208,7 +5515,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 5,
-    "ag": "1-4"
+    "ag": "1-4",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -5225,7 +5533,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 3,
-    "ag": "30-49"
+    "ag": "30-49",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -5242,7 +5551,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 8,
-    "ag": "5-14"
+    "ag": "5-14",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -5259,7 +5569,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 4,
-    "ag": "1-4"
+    "ag": "1-4",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -5276,7 +5587,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 10,
-    "ag": "90+"
+    "ag": "90+",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -5293,7 +5605,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 8,
-    "ag": "50-69"
+    "ag": "50-69",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -5308,7 +5621,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 3,
-    "ag": "5-14"
+    "ag": "5-14",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -5323,7 +5637,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 3,
-    "ag": "5-14"
+    "ag": "5-14",
+    "sx": "m"
   },
   {
     "s": "b",
@@ -5340,7 +5655,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 4,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -5357,7 +5673,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 7,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -5374,7 +5691,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 10,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -5391,7 +5709,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 7,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -5408,7 +5727,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 9,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -5425,7 +5745,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 10,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -5442,7 +5763,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 10,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -5459,7 +5781,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 2,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -5476,7 +5799,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 10,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -5493,7 +5817,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 8,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -5510,7 +5835,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 11,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -5527,7 +5853,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 5,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -5544,7 +5871,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 3,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -5561,7 +5889,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 5,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -5578,7 +5907,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 11,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -5595,7 +5925,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 4,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -5612,7 +5943,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 11,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -5629,7 +5961,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 5,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -5646,7 +5979,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 2,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "d",
@@ -5663,7 +5997,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 5,
-    "ag": "50-69"
+    "ag": "50-69",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -5680,7 +6015,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 4,
-    "ag": "1-4"
+    "ag": "1-4",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -5697,7 +6033,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 9,
-    "ag": "<1"
+    "ag": "<1",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -5714,7 +6051,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 9,
-    "ag": "<1"
+    "ag": "<1",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -5731,7 +6069,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 6,
-    "ag": "<1"
+    "ag": "<1",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -5748,7 +6087,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 3,
-    "ag": "50-69"
+    "ag": "50-69",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -5765,7 +6105,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 9,
-    "ag": "70-89"
+    "ag": "70-89",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -5782,7 +6123,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 5,
-    "ag": "<1"
+    "ag": "<1",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -5799,7 +6141,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 5,
-    "ag": "1-4"
+    "ag": "1-4",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -5816,7 +6159,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 7,
-    "ag": "90+"
+    "ag": "90+",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -5833,7 +6177,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 6,
-    "ag": "<1"
+    "ag": "<1",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -5850,7 +6195,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 6,
-    "ag": "30-49"
+    "ag": "30-49",
+    "sx": "f"
   },
   {
     "s": "b",
@@ -5867,7 +6213,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 4,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -5884,7 +6231,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 9,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -5901,7 +6249,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 10,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -5918,7 +6267,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 9,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -5935,7 +6285,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 1,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -5952,7 +6303,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 5,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -5969,7 +6321,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 1,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -5986,7 +6339,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 12,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -6003,7 +6357,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 2,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -6020,7 +6375,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 1,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -6037,7 +6393,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 4,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -6054,7 +6411,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 2,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -6071,7 +6429,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 7,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -6088,7 +6447,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 1,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -6105,7 +6465,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 11,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -6122,7 +6483,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 2,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "d",
@@ -6139,7 +6501,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 4,
-    "ag": "50-69"
+    "ag": "50-69",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -6156,7 +6519,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 8,
-    "ag": "neznano"
+    "ag": "neznano",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -6173,7 +6537,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 11,
-    "ag": "70-89"
+    "ag": "70-89",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -6190,7 +6555,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 9,
-    "ag": "<1"
+    "ag": "<1",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -6207,7 +6573,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 8,
-    "ag": "1-4"
+    "ag": "1-4",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -6224,7 +6591,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 1,
-    "ag": "<1"
+    "ag": "<1",
+    "sx": null
   },
   {
     "s": "d",
@@ -6241,7 +6609,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 4,
-    "ag": "30-49"
+    "ag": "30-49",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -6258,7 +6627,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 9,
-    "ag": "1-4"
+    "ag": "1-4",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -6275,7 +6645,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 5,
-    "ag": "30-49"
+    "ag": "30-49",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -6292,7 +6663,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 7,
-    "ag": "70-89"
+    "ag": "70-89",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -6309,7 +6681,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 4,
-    "ag": "5-14"
+    "ag": "5-14",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -6326,7 +6699,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 5,
-    "ag": "70-89"
+    "ag": "70-89",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -6343,7 +6717,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 11,
-    "ag": "50-69"
+    "ag": "50-69",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -6360,7 +6735,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 6,
-    "ag": "<1"
+    "ag": "<1",
+    "sx": "f"
   },
   {
     "s": "b",
@@ -6377,7 +6753,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 10,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -6394,7 +6771,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 8,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -6411,7 +6789,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 6,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -6428,7 +6807,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 6,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -6445,7 +6825,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 12,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -6460,7 +6841,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 6,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -6477,7 +6859,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 2,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -6494,7 +6877,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 6,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -6511,7 +6895,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 9,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -6528,7 +6913,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 2,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -6545,7 +6931,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 12,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -6562,7 +6949,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 6,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -6579,7 +6967,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 11,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -6596,7 +6985,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 11,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -6613,7 +7003,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 12,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -6630,7 +7021,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 7,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -6647,7 +7039,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 7,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -6664,7 +7057,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 9,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -6681,7 +7075,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 11,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -6698,7 +7093,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 11,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -6715,7 +7111,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 12,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -6732,7 +7129,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 12,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -6749,7 +7147,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 10,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -6766,7 +7165,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 10,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -6783,7 +7183,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 11,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -6800,7 +7201,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 5,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -6817,7 +7219,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 2,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -6834,7 +7237,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 9,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "d",
@@ -6849,7 +7253,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 4,
-    "ag": "<1"
+    "ag": "<1",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -6866,7 +7271,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 5,
-    "ag": "15-29"
+    "ag": "15-29",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -6883,7 +7289,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 3,
-    "ag": "<1"
+    "ag": "<1",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -6900,7 +7307,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 8,
-    "ag": "1-4"
+    "ag": "1-4",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -6917,7 +7325,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 6,
-    "ag": "1-4"
+    "ag": "1-4",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -6934,7 +7343,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 10,
-    "ag": "30-49"
+    "ag": "30-49",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -6951,7 +7361,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 10,
-    "ag": "30-49"
+    "ag": "30-49",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -6968,7 +7379,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 3,
-    "ag": "30-49"
+    "ag": "30-49",
+    "sx": "f"
   },
   {
     "s": "b",
@@ -6985,7 +7397,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 12,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -7002,7 +7415,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 9,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -7019,7 +7433,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 4,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -7036,7 +7451,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 9,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -7053,7 +7469,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 9,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -7070,7 +7487,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 3,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -7087,7 +7505,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 9,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -7104,7 +7523,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 9,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -7121,7 +7541,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 1,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -7138,7 +7559,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 3,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -7155,7 +7577,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 11,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -7172,7 +7595,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 11,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -7189,7 +7613,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 10,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -7206,7 +7631,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 4,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -7223,7 +7649,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 12,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -7240,7 +7667,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 3,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -7257,7 +7685,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 5,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -7274,7 +7703,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 3,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -7291,7 +7721,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 8,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -7308,7 +7739,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 7,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -7325,7 +7757,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 2,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "d",
@@ -7342,7 +7775,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 3,
-    "ag": "5-14"
+    "ag": "5-14",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -7359,7 +7793,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 5,
-    "ag": "1-4"
+    "ag": "1-4",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -7376,7 +7811,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 6,
-    "ag": "30-49"
+    "ag": "30-49",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -7393,7 +7829,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 3,
-    "ag": "15-29"
+    "ag": "15-29",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -7410,7 +7847,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 5,
-    "ag": "<1"
+    "ag": "<1",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -7427,7 +7865,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 3,
-    "ag": "1-4"
+    "ag": "1-4",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -7444,7 +7883,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 4,
-    "ag": "1-4"
+    "ag": "1-4",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -7461,7 +7901,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 4,
-    "ag": "1-4"
+    "ag": "1-4",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -7478,7 +7919,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 3,
-    "ag": "1-4"
+    "ag": "1-4",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -7495,7 +7937,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 5,
-    "ag": "<1"
+    "ag": "<1",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -7512,7 +7955,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 5,
-    "ag": "<1"
+    "ag": "<1",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -7529,7 +7973,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 4,
-    "ag": "1-4"
+    "ag": "1-4",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -7546,7 +7991,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 7,
-    "ag": "1-4"
+    "ag": "1-4",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -7563,7 +8009,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 12,
-    "ag": "70-89"
+    "ag": "70-89",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -7580,7 +8027,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 5,
-    "ag": "5-14"
+    "ag": "5-14",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -7597,7 +8045,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 3,
-    "ag": "<1"
+    "ag": "<1",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -7614,7 +8063,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 9,
-    "ag": "50-69"
+    "ag": "50-69",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -7631,7 +8081,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 2,
-    "ag": "1-4"
+    "ag": "1-4",
+    "sx": "m"
   },
   {
     "s": "b",
@@ -7648,7 +8099,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 11,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -7665,7 +8117,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 10,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -7682,7 +8135,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 6,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -7699,7 +8153,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 11,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -7716,7 +8171,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 6,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -7733,7 +8189,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 6,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -7750,7 +8207,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 4,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -7767,7 +8225,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 10,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -7784,7 +8243,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 5,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -7801,7 +8261,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 2,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -7818,7 +8279,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 1,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -7835,7 +8297,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 2,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -7852,7 +8315,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 11,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -7869,7 +8333,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 12,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -7886,7 +8351,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 7,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -7903,7 +8369,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 5,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -7920,7 +8387,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 6,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -7935,7 +8403,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 6,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "d",
@@ -7950,7 +8419,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 6,
-    "ag": "1-4"
+    "ag": "1-4",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -7967,7 +8437,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 4,
-    "ag": "50-69"
+    "ag": "50-69",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -7984,7 +8455,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 10,
-    "ag": "15-29"
+    "ag": "15-29",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -8001,7 +8473,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 1,
-    "ag": "50-69"
+    "ag": "50-69",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -8018,7 +8491,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 11,
-    "ag": "5-14"
+    "ag": "5-14",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -8033,7 +8507,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 6,
-    "ag": "70-89"
+    "ag": "70-89",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -8050,7 +8525,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 12,
-    "ag": "1-4"
+    "ag": "1-4",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -8067,7 +8543,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 12,
-    "ag": "<1"
+    "ag": "<1",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -8084,7 +8561,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 4,
-    "ag": "70-89"
+    "ag": "70-89",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -8101,7 +8579,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 10,
-    "ag": "1-4"
+    "ag": "1-4",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -8118,7 +8597,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 6,
-    "ag": "1-4"
+    "ag": "1-4",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -8135,7 +8615,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 7,
-    "ag": "<1"
+    "ag": "<1",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -8152,7 +8633,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 2,
-    "ag": "1-4"
+    "ag": "1-4",
+    "sx": "f"
   },
   {
     "s": "b",
@@ -8167,7 +8649,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 11,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -8184,7 +8667,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 4,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -8201,7 +8685,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 5,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -8218,7 +8703,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 4,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -8235,7 +8721,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 1,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -8252,7 +8739,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 2,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -8269,7 +8757,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 11,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -8286,7 +8775,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 3,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -8303,7 +8793,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 7,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -8320,7 +8811,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 3,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -8337,7 +8829,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 3,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -8354,7 +8847,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 3,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -8371,7 +8865,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 11,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -8388,7 +8883,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 5,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -8405,7 +8901,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 2,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -8422,7 +8919,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 11,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -8439,7 +8937,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 9,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -8456,7 +8955,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 1,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -8473,7 +8973,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 5,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "d",
@@ -8490,7 +8991,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 8,
-    "ag": "<1"
+    "ag": "<1",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -8505,7 +9007,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 4,
-    "ag": "70-89"
+    "ag": "70-89",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -8522,7 +9025,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 2,
-    "ag": "50-69"
+    "ag": "50-69",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -8539,7 +9043,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 7,
-    "ag": "<1"
+    "ag": "<1",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -8556,7 +9061,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 5,
-    "ag": "30-49"
+    "ag": "30-49",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -8573,7 +9079,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 6,
-    "ag": "70-89"
+    "ag": "70-89",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -8588,7 +9095,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 3,
-    "ag": "30-49"
+    "ag": "30-49",
+    "sx": "f"
   },
   {
     "s": "b",
@@ -8605,7 +9113,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 8,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -8622,7 +9131,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 2,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -8639,7 +9149,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 4,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -8656,7 +9167,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 5,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -8673,7 +9185,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 10,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -8690,7 +9203,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 10,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -8707,7 +9221,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 9,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -8724,7 +9239,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 2,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -8741,7 +9257,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 10,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -8758,7 +9275,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 2,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -8775,7 +9293,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 1,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -8792,7 +9311,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 10,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "d",
@@ -8809,7 +9329,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 6,
-    "ag": "50-69"
+    "ag": "50-69",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -8826,7 +9347,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 5,
-    "ag": "30-49"
+    "ag": "30-49",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -8843,7 +9365,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 8,
-    "ag": "30-49"
+    "ag": "30-49",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -8860,7 +9383,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 1,
-    "ag": "1-4"
+    "ag": "1-4",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -8877,7 +9401,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 10,
-    "ag": "15-29"
+    "ag": "15-29",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -8894,7 +9419,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 10,
-    "ag": "50-69"
+    "ag": "50-69",
+    "sx": "m"
   },
   {
     "s": "b",
@@ -8911,7 +9437,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 12,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -8928,7 +9455,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 1,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -8945,7 +9473,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 2,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -8962,7 +9491,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 10,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -8979,7 +9509,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 10,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -8996,7 +9527,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 12,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -9013,7 +9545,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 9,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -9030,7 +9563,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 4,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "d",
@@ -9047,7 +9581,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 2,
-    "ag": "70-89"
+    "ag": "70-89",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -9064,7 +9599,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 9,
-    "ag": "70-89"
+    "ag": "70-89",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -9081,7 +9617,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 1,
-    "ag": "1-4"
+    "ag": "1-4",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -9098,7 +9635,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 6,
-    "ag": "50-69"
+    "ag": "50-69",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -9115,7 +9653,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 2,
-    "ag": "30-49"
+    "ag": "30-49",
+    "sx": "m"
   },
   {
     "s": "b",
@@ -9132,7 +9671,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 6,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -9149,7 +9689,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 8,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -9166,7 +9707,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 7,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -9183,7 +9725,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 5,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -9200,7 +9743,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 6,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -9217,7 +9761,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 8,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -9234,7 +9779,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 10,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -9251,7 +9797,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 11,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -9268,7 +9815,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 9,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -9285,7 +9833,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 12,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -9302,7 +9851,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 7,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "d",
@@ -9319,7 +9869,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 10,
-    "ag": "30-49"
+    "ag": "30-49",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -9336,7 +9887,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 3,
-    "ag": "1-4"
+    "ag": "1-4",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -9353,7 +9905,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 9,
-    "ag": "50-69"
+    "ag": "50-69",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -9370,7 +9923,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 11,
-    "ag": "70-89"
+    "ag": "70-89",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -9387,7 +9941,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 8,
-    "ag": "30-49"
+    "ag": "30-49",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -9404,7 +9959,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 8,
-    "ag": "1-4"
+    "ag": "1-4",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -9421,7 +9977,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 1,
-    "ag": "50-69"
+    "ag": "50-69",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -9438,7 +9995,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 10,
-    "ag": "1-4"
+    "ag": "1-4",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -9455,7 +10013,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 3,
-    "ag": "5-14"
+    "ag": "5-14",
+    "sx": "m"
   },
   {
     "s": "b",
@@ -9472,7 +10031,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 9,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -9489,7 +10049,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 11,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -9506,7 +10067,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 3,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -9523,7 +10085,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 1,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -9540,7 +10103,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 8,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -9557,7 +10121,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 3,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -9574,7 +10139,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 9,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -9591,7 +10157,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 6,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -9608,7 +10175,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 6,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -9625,7 +10193,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 8,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "d",
@@ -9642,7 +10211,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 5,
-    "ag": "50-69"
+    "ag": "50-69",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -9659,7 +10229,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 8,
-    "ag": "50-69"
+    "ag": "50-69",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -9676,7 +10247,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 6,
-    "ag": "15-29"
+    "ag": "15-29",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -9693,7 +10265,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 12,
-    "ag": "70-89"
+    "ag": "70-89",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -9710,7 +10283,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 9,
-    "ag": "30-49"
+    "ag": "30-49",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -9727,7 +10301,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 9,
-    "ag": "50-69"
+    "ag": "50-69",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -9744,7 +10319,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 10,
-    "ag": "50-69"
+    "ag": "50-69",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -9761,7 +10337,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 9,
-    "ag": "<1"
+    "ag": "<1",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -9778,7 +10355,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 11,
-    "ag": "50-69"
+    "ag": "50-69",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -9795,7 +10373,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 6,
-    "ag": "15-29"
+    "ag": "15-29",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -9812,7 +10391,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 7,
-    "ag": "15-29"
+    "ag": "15-29",
+    "sx": "f"
   },
   {
     "s": "b",
@@ -9829,7 +10409,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 2,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -9846,7 +10427,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 7,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -9863,7 +10445,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 6,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -9880,7 +10463,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 12,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -9897,7 +10481,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 6,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -9914,7 +10499,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 9,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -9931,7 +10517,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 12,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -9948,7 +10535,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 10,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -9965,7 +10553,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 9,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -9982,7 +10571,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 12,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -9999,7 +10589,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 2,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -10016,7 +10607,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 5,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -10033,7 +10625,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 7,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -10050,7 +10643,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 9,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -10067,7 +10661,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 11,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -10084,7 +10679,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 9,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -10101,7 +10697,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 10,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -10118,7 +10715,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 5,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -10135,7 +10733,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 9,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -10152,7 +10751,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 2,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "d",
@@ -10169,7 +10769,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 4,
-    "ag": "50-69"
+    "ag": "50-69",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -10186,7 +10787,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 11,
-    "ag": "5-14"
+    "ag": "5-14",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -10203,7 +10805,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 6,
-    "ag": "1-4"
+    "ag": "1-4",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -10220,7 +10823,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 1,
-    "ag": "50-69"
+    "ag": "50-69",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -10237,7 +10841,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 4,
-    "ag": "50-69"
+    "ag": "50-69",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -10254,7 +10859,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 9,
-    "ag": "5-14"
+    "ag": "5-14",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -10271,7 +10877,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 1,
-    "ag": "50-69"
+    "ag": "50-69",
+    "sx": "f"
   },
   {
     "s": "b",
@@ -10288,7 +10895,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 10,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -10305,7 +10913,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 5,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -10322,7 +10931,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 2,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -10339,7 +10949,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 10,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -10356,7 +10967,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 5,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -10373,7 +10985,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 5,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -10390,7 +11003,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 4,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -10407,7 +11021,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 12,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -10424,7 +11039,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 11,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -10441,7 +11057,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 6,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -10458,7 +11075,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 7,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -10475,7 +11093,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 8,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -10492,7 +11111,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 5,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -10509,7 +11129,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 5,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -10526,7 +11147,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 9,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "d",
@@ -10543,7 +11165,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 7,
-    "ag": "30-49"
+    "ag": "30-49",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -10560,7 +11183,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 12,
-    "ag": "5-14"
+    "ag": "5-14",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -10577,7 +11201,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 2,
-    "ag": "70-89"
+    "ag": "70-89",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -10594,7 +11219,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 5,
-    "ag": "5-14"
+    "ag": "5-14",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -10611,7 +11237,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 2,
-    "ag": "30-49"
+    "ag": "30-49",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -10628,7 +11255,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 3,
-    "ag": "50-69"
+    "ag": "50-69",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -10645,7 +11273,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 12,
-    "ag": "neznano"
+    "ag": "neznano",
+    "sx": null
   },
   {
     "s": "d",
@@ -10662,7 +11291,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 1,
-    "ag": "<1"
+    "ag": "<1",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -10679,7 +11309,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 2,
-    "ag": "70-89"
+    "ag": "70-89",
+    "sx": "m"
   },
   {
     "s": "b",
@@ -10696,7 +11327,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 12,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -10713,7 +11345,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 2,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -10730,7 +11363,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 3,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -10747,7 +11381,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 11,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -10764,7 +11399,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 2,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -10781,7 +11417,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 9,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -10798,7 +11435,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 11,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -10815,7 +11453,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 3,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -10832,7 +11471,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 10,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -10849,7 +11489,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 1,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -10866,7 +11507,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 2,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -10883,7 +11525,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 2,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -10900,7 +11543,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 1,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -10917,7 +11561,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 10,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -10934,7 +11579,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 7,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -10951,7 +11597,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 2,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "d",
@@ -10968,7 +11615,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 6,
-    "ag": "<1"
+    "ag": "<1",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -10985,7 +11633,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 7,
-    "ag": "1-4"
+    "ag": "1-4",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -11002,7 +11651,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 9,
-    "ag": "5-14"
+    "ag": "5-14",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -11019,7 +11669,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 12,
-    "ag": "<1"
+    "ag": "<1",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -11036,7 +11687,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 12,
-    "ag": "15-29"
+    "ag": "15-29",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -11053,7 +11705,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 9,
-    "ag": "50-69"
+    "ag": "50-69",
+    "sx": "m"
   },
   {
     "s": "b",
@@ -11070,7 +11723,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 9,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -11087,7 +11741,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 5,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -11104,7 +11759,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 3,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -11121,7 +11777,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 11,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -11138,7 +11795,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 3,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -11155,7 +11813,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 4,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -11172,7 +11831,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 5,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -11189,7 +11849,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 3,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -11206,7 +11867,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 8,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -11223,7 +11885,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 5,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -11240,7 +11903,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 7,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -11257,7 +11921,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 10,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "d",
@@ -11274,7 +11939,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 8,
-    "ag": "<1"
+    "ag": "<1",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -11291,7 +11957,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 10,
-    "ag": "1-4"
+    "ag": "1-4",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -11308,7 +11975,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 3,
-    "ag": "<1"
+    "ag": "<1",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -11325,7 +11993,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 4,
-    "ag": "50-69"
+    "ag": "50-69",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -11342,7 +12011,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 7,
-    "ag": "1-4"
+    "ag": "1-4",
+    "sx": "f"
   },
   {
     "s": "b",
@@ -11359,7 +12029,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 10,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -11376,7 +12047,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 4,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -11393,7 +12065,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 5,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -11410,7 +12083,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 9,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -11427,7 +12101,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 11,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -11444,7 +12119,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 7,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -11461,7 +12137,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 11,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -11478,7 +12155,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 9,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -11495,7 +12173,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 5,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -11512,7 +12191,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 12,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -11529,7 +12209,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 7,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -11546,7 +12227,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 5,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -11563,7 +12245,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 12,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -11580,7 +12263,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 8,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -11597,7 +12281,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 4,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "d",
@@ -11614,7 +12299,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 3,
-    "ag": "5-14"
+    "ag": "5-14",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -11631,7 +12317,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 2,
-    "ag": "15-29"
+    "ag": "15-29",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -11648,7 +12335,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 8,
-    "ag": "5-14"
+    "ag": "5-14",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -11665,7 +12353,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 8,
-    "ag": "1-4"
+    "ag": "1-4",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -11682,7 +12371,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 7,
-    "ag": "<1"
+    "ag": "<1",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -11699,7 +12389,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 1,
-    "ag": "70-89"
+    "ag": "70-89",
+    "sx": "f"
   },
   {
     "s": "b",
@@ -11716,7 +12407,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 12,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -11733,7 +12425,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 1,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -11750,7 +12443,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 8,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -11767,7 +12461,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 8,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -11784,7 +12479,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 11,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -11801,7 +12497,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 3,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -11818,7 +12515,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 6,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -11835,7 +12533,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 10,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -11852,7 +12551,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 10,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -11869,7 +12569,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 9,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -11886,7 +12587,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 10,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -11903,7 +12605,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 12,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -11920,7 +12623,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 9,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -11937,7 +12641,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 2,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "d",
@@ -11954,7 +12659,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 3,
-    "ag": "<1"
+    "ag": "<1",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -11971,7 +12677,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 4,
-    "ag": "5-14"
+    "ag": "5-14",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -11988,7 +12695,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 9,
-    "ag": "1-4"
+    "ag": "1-4",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -12005,7 +12713,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 9,
-    "ag": "1-4"
+    "ag": "1-4",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -12022,7 +12731,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 4,
-    "ag": "<1"
+    "ag": "<1",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -12039,7 +12749,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 4,
-    "ag": "50-69"
+    "ag": "50-69",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -12056,7 +12767,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 3,
-    "ag": "<1"
+    "ag": "<1",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -12073,7 +12785,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 3,
-    "ag": "70-89"
+    "ag": "70-89",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -12090,7 +12803,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 1,
-    "ag": "70-89"
+    "ag": "70-89",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -12107,7 +12821,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 7,
-    "ag": "70-89"
+    "ag": "70-89",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -12124,7 +12839,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 11,
-    "ag": "50-69"
+    "ag": "50-69",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -12141,7 +12857,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 11,
-    "ag": "70-89"
+    "ag": "70-89",
+    "sx": "m"
   },
   {
     "s": "b",
@@ -12158,7 +12875,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 11,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -12175,7 +12893,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 2,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -12192,7 +12911,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 10,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -12209,7 +12929,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 4,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -12226,7 +12947,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 10,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -12243,7 +12965,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 5,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -12260,7 +12983,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 5,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -12277,7 +13001,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 11,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -12294,7 +13019,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 2,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -12311,7 +13037,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 5,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -12328,7 +13055,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 12,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -12345,7 +13073,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 9,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -12362,7 +13091,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 9,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -12379,7 +13109,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 7,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "d",
@@ -12396,7 +13127,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 4,
-    "ag": "<1"
+    "ag": "<1",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -12413,7 +13145,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 2,
-    "ag": "neznano"
+    "ag": "neznano",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -12430,7 +13163,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 11,
-    "ag": "5-14"
+    "ag": "5-14",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -12447,7 +13181,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 12,
-    "ag": "30-49"
+    "ag": "30-49",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -12464,7 +13199,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 2,
-    "ag": "50-69"
+    "ag": "50-69",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -12481,7 +13217,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 9,
-    "ag": "1-4"
+    "ag": "1-4",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -12498,7 +13235,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 7,
-    "ag": "<1"
+    "ag": "<1",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -12515,7 +13253,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 1,
-    "ag": "30-49"
+    "ag": "30-49",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -12532,7 +13271,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 9,
-    "ag": "30-49"
+    "ag": "30-49",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -12549,7 +13289,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 8,
-    "ag": "50-69"
+    "ag": "50-69",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -12566,7 +13307,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 9,
-    "ag": "1-4"
+    "ag": "1-4",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -12583,7 +13325,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 1,
-    "ag": "<1"
+    "ag": "<1",
+    "sx": "f"
   },
   {
     "s": "b",
@@ -12600,7 +13343,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 7,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -12617,7 +13361,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 12,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -12634,7 +13379,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 10,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -12651,7 +13397,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 9,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -12668,7 +13415,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 11,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -12685,7 +13433,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 10,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -12702,7 +13451,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 4,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -12719,7 +13469,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 12,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -12736,7 +13487,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 9,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -12753,7 +13505,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 12,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -12770,7 +13523,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 1,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -12787,7 +13541,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 2,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -12804,7 +13559,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 10,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -12821,7 +13577,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 1,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -12838,7 +13595,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 9,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "d",
@@ -12855,7 +13613,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 5,
-    "ag": "5-14"
+    "ag": "5-14",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -12872,7 +13631,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 1,
-    "ag": "30-49"
+    "ag": "30-49",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -12889,7 +13649,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 12,
-    "ag": "30-49"
+    "ag": "30-49",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -12906,7 +13667,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 10,
-    "ag": "50-69"
+    "ag": "50-69",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -12923,7 +13685,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 11,
-    "ag": "15-29"
+    "ag": "15-29",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -12940,7 +13703,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 3,
-    "ag": "5-14"
+    "ag": "5-14",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -12957,7 +13721,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 3,
-    "ag": "15-29"
+    "ag": "15-29",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -12974,7 +13739,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 12,
-    "ag": "1-4"
+    "ag": "1-4",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -12991,7 +13757,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 12,
-    "ag": "<1"
+    "ag": "<1",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -13008,7 +13775,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 4,
-    "ag": "30-49"
+    "ag": "30-49",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -13025,7 +13793,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 12,
-    "ag": "<1"
+    "ag": "<1",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -13042,7 +13811,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 4,
-    "ag": "<1"
+    "ag": "<1",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -13059,7 +13829,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 7,
-    "ag": "15-29"
+    "ag": "15-29",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -13076,7 +13847,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 11,
-    "ag": "1-4"
+    "ag": "1-4",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -13093,7 +13865,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 5,
-    "ag": "1-4"
+    "ag": "1-4",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -13110,7 +13883,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 7,
-    "ag": "50-69"
+    "ag": "50-69",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -13127,7 +13901,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 4,
-    "ag": "30-49"
+    "ag": "30-49",
+    "sx": "f"
   },
   {
     "s": "b",
@@ -13144,7 +13919,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 1,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -13161,7 +13937,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 7,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -13178,7 +13955,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 7,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -13195,7 +13973,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 5,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -13212,7 +13991,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 3,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -13229,7 +14009,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 8,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -13246,7 +14027,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 10,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -13263,7 +14045,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 2,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -13280,7 +14063,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 9,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -13297,7 +14081,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 10,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -13314,7 +14099,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 11,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -13331,7 +14117,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 12,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -13348,7 +14135,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 8,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -13365,7 +14153,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 9,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -13382,7 +14171,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 5,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -13399,7 +14189,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 10,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "d",
@@ -13416,7 +14207,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 12,
-    "ag": "70-89"
+    "ag": "70-89",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -13433,7 +14225,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 9,
-    "ag": "5-14"
+    "ag": "5-14",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -13450,7 +14243,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 7,
-    "ag": "1-4"
+    "ag": "1-4",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -13467,7 +14261,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 6,
-    "ag": "30-49"
+    "ag": "30-49",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -13484,7 +14279,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 6,
-    "ag": "15-29"
+    "ag": "15-29",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -13501,7 +14297,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 9,
-    "ag": "30-49"
+    "ag": "30-49",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -13518,7 +14315,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 9,
-    "ag": "30-49"
+    "ag": "30-49",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -13535,7 +14333,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 6,
-    "ag": "<1"
+    "ag": "<1",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -13552,7 +14351,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 10,
-    "ag": "<1"
+    "ag": "<1",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -13569,7 +14369,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 7,
-    "ag": "<1"
+    "ag": "<1",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -13586,7 +14387,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 5,
-    "ag": "neznano"
+    "ag": "neznano",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -13603,7 +14405,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 6,
-    "ag": "30-49"
+    "ag": "30-49",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -13620,7 +14423,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 4,
-    "ag": "1-4"
+    "ag": "1-4",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -13637,7 +14441,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 11,
-    "ag": "1-4"
+    "ag": "1-4",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -13654,7 +14459,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 5,
-    "ag": "15-29"
+    "ag": "15-29",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -13671,7 +14477,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 2,
-    "ag": "30-49"
+    "ag": "30-49",
+    "sx": "m"
   },
   {
     "s": "b",
@@ -13688,7 +14495,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 10,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -13705,7 +14513,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 5,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -13722,7 +14531,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 12,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -13739,7 +14549,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 9,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -13756,7 +14567,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 11,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -13773,7 +14585,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 3,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -13790,7 +14603,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 5,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -13807,7 +14621,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 4,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -13824,7 +14639,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 11,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -13841,7 +14657,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 12,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -13858,7 +14675,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 12,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -13875,7 +14693,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 4,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -13892,7 +14711,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 3,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -13909,7 +14729,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 10,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -13926,7 +14747,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 2,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "d",
@@ -13943,7 +14765,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 10,
-    "ag": "1-4"
+    "ag": "1-4",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -13960,7 +14783,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 3,
-    "ag": "30-49"
+    "ag": "30-49",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -13977,7 +14801,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 1,
-    "ag": "<1"
+    "ag": "<1",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -13994,7 +14819,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 5,
-    "ag": "<1"
+    "ag": "<1",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -14011,7 +14837,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 5,
-    "ag": "<1"
+    "ag": "<1",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -14028,7 +14855,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 12,
-    "ag": "<1"
+    "ag": "<1",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -14045,7 +14873,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 11,
-    "ag": "15-29"
+    "ag": "15-29",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -14062,7 +14891,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 5,
-    "ag": "15-29"
+    "ag": "15-29",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -14079,7 +14909,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 12,
-    "ag": "50-69"
+    "ag": "50-69",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -14096,7 +14927,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 5,
-    "ag": "30-49"
+    "ag": "30-49",
+    "sx": "f"
   },
   {
     "s": "b",
@@ -14113,7 +14945,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 8,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -14130,7 +14963,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 9,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -14147,7 +14981,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 3,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -14164,7 +14999,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 3,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -14181,7 +15017,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 1,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -14198,7 +15035,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 5,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -14215,7 +15053,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 10,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -14232,7 +15071,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 10,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -14249,7 +15089,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 1,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -14266,7 +15107,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 12,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -14283,7 +15125,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 4,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -14300,7 +15143,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 4,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -14317,7 +15161,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 7,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -14334,7 +15179,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 4,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -14351,7 +15197,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 1,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -14368,7 +15215,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 12,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -14385,7 +15233,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 4,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "d",
@@ -14402,7 +15251,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 7,
-    "ag": "15-29"
+    "ag": "15-29",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -14419,7 +15269,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 10,
-    "ag": "70-89"
+    "ag": "70-89",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -14436,7 +15287,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 8,
-    "ag": "<1"
+    "ag": "<1",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -14453,7 +15305,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 2,
-    "ag": "50-69"
+    "ag": "50-69",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -14470,7 +15323,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 1,
-    "ag": "15-29"
+    "ag": "15-29",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -14487,7 +15341,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 2,
-    "ag": "<1"
+    "ag": "<1",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -14504,7 +15359,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 1,
-    "ag": "50-69"
+    "ag": "50-69",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -14521,7 +15377,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 9,
-    "ag": "<1"
+    "ag": "<1",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -14538,7 +15395,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 4,
-    "ag": "<1"
+    "ag": "<1",
+    "sx": "m"
   },
   {
     "s": "m",
@@ -14556,7 +15414,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 5,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -14573,7 +15432,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 10,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -14590,7 +15450,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 9,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -14607,7 +15468,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 2,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -14624,7 +15486,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 11,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -14641,7 +15504,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 6,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -14658,7 +15522,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 10,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -14675,7 +15540,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 4,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -14692,7 +15558,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 10,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -14709,7 +15576,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 9,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -14726,7 +15594,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 1,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -14743,7 +15612,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 1,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -14760,7 +15630,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 4,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -14777,7 +15648,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 10,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "d",
@@ -14794,7 +15666,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 10,
-    "ag": "<1"
+    "ag": "<1",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -14811,7 +15684,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 11,
-    "ag": "1-4"
+    "ag": "1-4",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -14828,7 +15702,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 8,
-    "ag": "1-4"
+    "ag": "1-4",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -14845,7 +15720,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 9,
-    "ag": "<1"
+    "ag": "<1",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -14862,7 +15738,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 5,
-    "ag": "1-4"
+    "ag": "1-4",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -14879,7 +15756,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 9,
-    "ag": "1-4"
+    "ag": "1-4",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -14896,7 +15774,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 7,
-    "ag": "1-4"
+    "ag": "1-4",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -14913,7 +15792,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 1,
-    "ag": "70-89"
+    "ag": "70-89",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -14930,7 +15810,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 5,
-    "ag": "50-69"
+    "ag": "50-69",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -14947,7 +15828,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 12,
-    "ag": "1-4"
+    "ag": "1-4",
+    "sx": "f"
   },
   {
     "s": "m",
@@ -14965,7 +15847,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 3,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "m",
@@ -14983,7 +15866,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 2,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "m",
@@ -15001,7 +15885,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 2,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -15018,7 +15903,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 9,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -15035,7 +15921,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 3,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -15052,7 +15939,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 4,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -15069,7 +15957,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 6,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -15086,7 +15975,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 9,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -15103,7 +15993,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 1,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -15120,7 +16011,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 3,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -15137,7 +16029,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 6,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -15154,7 +16047,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 3,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -15171,7 +16065,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 1,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -15188,7 +16083,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 6,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -15205,7 +16101,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 12,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -15222,7 +16119,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 8,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -15239,7 +16137,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 2,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -15256,7 +16155,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 5,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -15273,7 +16173,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 9,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -15290,7 +16191,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": null,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -15307,7 +16209,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 11,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -15324,7 +16227,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 9,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "d",
@@ -15341,7 +16245,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 4,
-    "ag": "15-29"
+    "ag": "15-29",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -15358,7 +16263,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 6,
-    "ag": "1-4"
+    "ag": "1-4",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -15375,7 +16281,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 12,
-    "ag": "15-29"
+    "ag": "15-29",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -15392,7 +16299,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 5,
-    "ag": "30-49"
+    "ag": "30-49",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -15409,7 +16317,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 5,
-    "ag": "15-29"
+    "ag": "15-29",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -15426,7 +16335,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 6,
-    "ag": "1-4"
+    "ag": "1-4",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -15443,7 +16353,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 5,
-    "ag": "30-49"
+    "ag": "30-49",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -15460,7 +16371,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 3,
-    "ag": "30-49"
+    "ag": "30-49",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -15477,7 +16389,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 6,
-    "ag": "30-49"
+    "ag": "30-49",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -15494,7 +16407,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 8,
-    "ag": "1-4"
+    "ag": "1-4",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -15511,7 +16425,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 7,
-    "ag": "1-4"
+    "ag": "1-4",
+    "sx": "f"
   },
   {
     "s": "m",
@@ -15529,7 +16444,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 2,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -15546,7 +16462,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 6,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -15563,7 +16480,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 4,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -15580,7 +16498,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 11,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -15597,7 +16516,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 3,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -15614,7 +16534,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 10,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -15631,7 +16552,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 4,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -15648,7 +16570,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 10,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -15665,7 +16588,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 2,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -15682,7 +16606,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 11,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -15699,7 +16624,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 4,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -15716,7 +16642,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 8,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -15733,7 +16660,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 1,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -15750,7 +16678,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 1,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -15767,7 +16696,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 1,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "d",
@@ -15784,7 +16714,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 4,
-    "ag": "90+"
+    "ag": "90+",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -15801,7 +16732,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 2,
-    "ag": "30-49"
+    "ag": "30-49",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -15818,7 +16750,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 11,
-    "ag": "5-14"
+    "ag": "5-14",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -15835,7 +16768,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 8,
-    "ag": "70-89"
+    "ag": "70-89",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -15852,7 +16786,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 8,
-    "ag": "<1"
+    "ag": "<1",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -15869,7 +16804,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 2,
-    "ag": "50-69"
+    "ag": "50-69",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -15886,7 +16822,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 3,
-    "ag": "5-14"
+    "ag": "5-14",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -15903,7 +16840,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 10,
-    "ag": "5-14"
+    "ag": "5-14",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -15920,7 +16858,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 11,
-    "ag": "50-69"
+    "ag": "50-69",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -15937,7 +16876,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 5,
-    "ag": "<1"
+    "ag": "<1",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -15954,7 +16894,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 7,
-    "ag": "1-4"
+    "ag": "1-4",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -15971,7 +16912,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 8,
-    "ag": "30-49"
+    "ag": "30-49",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -15988,7 +16930,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 8,
-    "ag": "30-49"
+    "ag": "30-49",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -16005,7 +16948,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 8,
-    "ag": "50-69"
+    "ag": "50-69",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -16022,7 +16966,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 9,
-    "ag": "50-69"
+    "ag": "50-69",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -16039,7 +16984,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 5,
-    "ag": "1-4"
+    "ag": "1-4",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -16056,7 +17002,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 8,
-    "ag": "5-14"
+    "ag": "5-14",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -16073,7 +17020,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 11,
-    "ag": "50-69"
+    "ag": "50-69",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -16090,7 +17038,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 12,
-    "ag": "50-69"
+    "ag": "50-69",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -16107,7 +17056,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 6,
-    "ag": "1-4"
+    "ag": "1-4",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -16124,7 +17074,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 3,
-    "ag": "15-29"
+    "ag": "15-29",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -16141,7 +17092,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 3,
-    "ag": "1-4"
+    "ag": "1-4",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -16158,7 +17110,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 8,
-    "ag": "15-29"
+    "ag": "15-29",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -16175,7 +17128,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 12,
-    "ag": "50-69"
+    "ag": "50-69",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -16192,7 +17146,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 4,
-    "ag": "1-4"
+    "ag": "1-4",
+    "sx": "m"
   },
   {
     "s": "m",
@@ -16210,7 +17165,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 2,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "m",
@@ -16227,7 +17183,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 2,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "m",
@@ -16245,7 +17202,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 8,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "m",
@@ -16263,7 +17221,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 8,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "m",
@@ -16281,7 +17240,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 1,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "m",
@@ -16298,7 +17258,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 2,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "m",
@@ -16316,7 +17277,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 2,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "m",
@@ -16333,7 +17295,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 2,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "m",
@@ -16351,7 +17314,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 2,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "m",
@@ -16368,7 +17332,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 2,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -16385,7 +17350,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 12,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -16402,7 +17368,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 12,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -16419,7 +17386,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 2,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -16436,7 +17404,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 8,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -16453,7 +17422,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 10,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -16470,7 +17440,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 11,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -16487,7 +17458,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 9,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -16504,7 +17476,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 1,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -16521,7 +17494,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 10,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -16538,7 +17512,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 10,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -16555,7 +17530,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 4,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -16572,7 +17548,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 1,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -16589,7 +17566,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 4,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -16606,7 +17584,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 10,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "d",
@@ -16623,7 +17602,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 1,
-    "ag": "neznano"
+    "ag": "neznano",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -16640,7 +17620,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 3,
-    "ag": "50-69"
+    "ag": "50-69",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -16657,7 +17638,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 2,
-    "ag": "50-69"
+    "ag": "50-69",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -16674,7 +17656,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 11,
-    "ag": "15-29"
+    "ag": "15-29",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -16691,7 +17674,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 12,
-    "ag": "70-89"
+    "ag": "70-89",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -16708,7 +17692,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 5,
-    "ag": "50-69"
+    "ag": "50-69",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -16725,7 +17710,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 10,
-    "ag": "70-89"
+    "ag": "70-89",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -16742,7 +17728,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 9,
-    "ag": "1-4"
+    "ag": "1-4",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -16759,7 +17746,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 9,
-    "ag": "30-49"
+    "ag": "30-49",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -16776,7 +17764,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 11,
-    "ag": "5-14"
+    "ag": "5-14",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -16793,7 +17782,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 8,
-    "ag": "1-4"
+    "ag": "1-4",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -16810,7 +17800,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 2,
-    "ag": "15-29"
+    "ag": "15-29",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -16827,7 +17818,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 12,
-    "ag": "50-69"
+    "ag": "50-69",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -16844,7 +17836,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 10,
-    "ag": "<1"
+    "ag": "<1",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -16861,7 +17854,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 2,
-    "ag": "15-29"
+    "ag": "15-29",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -16878,7 +17872,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 10,
-    "ag": "70-89"
+    "ag": "70-89",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -16895,7 +17890,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 10,
-    "ag": "1-4"
+    "ag": "1-4",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -16912,7 +17908,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 1,
-    "ag": "70-89"
+    "ag": "70-89",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -16929,7 +17926,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 6,
-    "ag": "30-49"
+    "ag": "30-49",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -16946,7 +17944,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 4,
-    "ag": "50-69"
+    "ag": "50-69",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -16963,7 +17962,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 10,
-    "ag": "1-4"
+    "ag": "1-4",
+    "sx": "f"
   },
   {
     "s": "m",
@@ -16981,7 +17981,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 2,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "m",
@@ -16999,7 +18000,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 6,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "m",
@@ -17017,7 +18019,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 2,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "m",
@@ -17035,7 +18038,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 2,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -17052,7 +18056,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 6,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -17069,7 +18074,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 2,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -17086,7 +18092,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 11,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -17103,7 +18110,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 11,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -17120,7 +18128,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 5,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -17137,7 +18146,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 8,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -17154,7 +18164,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 7,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -17171,7 +18182,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 11,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "d",
@@ -17188,7 +18200,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 3,
-    "ag": "50-69"
+    "ag": "50-69",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -17205,7 +18218,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 9,
-    "ag": "<1"
+    "ag": "<1",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -17222,7 +18236,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 4,
-    "ag": "50-69"
+    "ag": "50-69",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -17239,7 +18254,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 1,
-    "ag": "70-89"
+    "ag": "70-89",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -17256,7 +18272,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 1,
-    "ag": "15-29"
+    "ag": "15-29",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -17273,7 +18290,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 7,
-    "ag": "50-69"
+    "ag": "50-69",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -17290,7 +18308,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 12,
-    "ag": "50-69"
+    "ag": "50-69",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -17307,7 +18326,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 10,
-    "ag": "50-69"
+    "ag": "50-69",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -17324,7 +18344,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 1,
-    "ag": "70-89"
+    "ag": "70-89",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -17341,7 +18362,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 8,
-    "ag": "15-29"
+    "ag": "15-29",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -17358,7 +18380,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 10,
-    "ag": "50-69"
+    "ag": "50-69",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -17375,7 +18398,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 12,
-    "ag": "<1"
+    "ag": "<1",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -17392,7 +18416,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 2,
-    "ag": "50-69"
+    "ag": "50-69",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -17409,7 +18434,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 12,
-    "ag": "<1"
+    "ag": "<1",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -17426,7 +18452,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 2,
-    "ag": "30-49"
+    "ag": "30-49",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -17443,7 +18470,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 4,
-    "ag": "50-69"
+    "ag": "50-69",
+    "sx": "f"
   },
   {
     "s": "m",
@@ -17460,7 +18488,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 10,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "m",
@@ -17477,7 +18506,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 2,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "m",
@@ -17494,7 +18524,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 11,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "m",
@@ -17512,7 +18543,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 2,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "m",
@@ -17530,7 +18562,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 2,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -17547,7 +18580,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 11,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -17564,7 +18598,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 11,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -17581,7 +18616,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 10,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -17598,7 +18634,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 2,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -17615,7 +18652,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 7,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -17632,7 +18670,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 9,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -17649,7 +18688,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 5,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -17666,7 +18706,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 10,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -17683,7 +18724,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 8,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -17700,7 +18742,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 11,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -17717,7 +18760,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 4,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -17734,7 +18778,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 1,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -17751,7 +18796,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 10,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -17768,7 +18814,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 10,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -17785,7 +18832,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 5,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -17802,7 +18850,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 6,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -17819,7 +18868,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 12,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -17836,7 +18886,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 3,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -17853,7 +18904,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 6,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -17870,7 +18922,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 9,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -17887,7 +18940,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 3,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -17904,7 +18958,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 3,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -17921,7 +18976,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 12,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "d",
@@ -17938,7 +18994,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 3,
-    "ag": "15-29"
+    "ag": "15-29",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -17955,7 +19012,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 6,
-    "ag": "<1"
+    "ag": "<1",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -17972,7 +19030,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 7,
-    "ag": "5-14"
+    "ag": "5-14",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -17989,7 +19048,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 8,
-    "ag": "<1"
+    "ag": "<1",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -18006,7 +19066,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 6,
-    "ag": "15-29"
+    "ag": "15-29",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -18023,7 +19084,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 8,
-    "ag": "1-4"
+    "ag": "1-4",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -18040,7 +19102,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 1,
-    "ag": "50-69"
+    "ag": "50-69",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -18057,7 +19120,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 3,
-    "ag": "50-69"
+    "ag": "50-69",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -18074,7 +19138,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 5,
-    "ag": "15-29"
+    "ag": "15-29",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -18091,7 +19156,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 9,
-    "ag": "50-69"
+    "ag": "50-69",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -18108,7 +19174,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 10,
-    "ag": "70-89"
+    "ag": "70-89",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -18125,7 +19192,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 4,
-    "ag": "neznano"
+    "ag": "neznano",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -18142,7 +19210,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 1,
-    "ag": "50-69"
+    "ag": "50-69",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -18159,7 +19228,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 5,
-    "ag": "<1"
+    "ag": "<1",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -18176,7 +19246,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 7,
-    "ag": "1-4"
+    "ag": "1-4",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -18193,7 +19264,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 8,
-    "ag": "50-69"
+    "ag": "50-69",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -18210,7 +19282,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 9,
-    "ag": "30-49"
+    "ag": "30-49",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -18227,7 +19300,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 10,
-    "ag": "70-89"
+    "ag": "70-89",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -18244,7 +19318,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 12,
-    "ag": "30-49"
+    "ag": "30-49",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -18261,7 +19336,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 6,
-    "ag": "<1"
+    "ag": "<1",
+    "sx": "f"
   },
   {
     "s": "m",
@@ -18279,7 +19355,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 2,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -18296,7 +19373,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 2,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -18313,7 +19391,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 10,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -18330,7 +19409,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 1,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -18347,7 +19427,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 3,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -18364,7 +19445,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 7,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -18381,7 +19463,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 6,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -18398,7 +19481,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 6,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -18415,7 +19499,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 3,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -18432,7 +19517,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 10,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -18449,7 +19535,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 4,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -18466,7 +19553,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 12,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -18483,7 +19571,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 12,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -18500,7 +19589,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 9,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -18517,7 +19607,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 6,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -18534,7 +19625,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 7,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -18551,7 +19643,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 1,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -18568,7 +19661,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 9,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -18585,7 +19679,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 7,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -18602,7 +19697,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 1,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "d",
@@ -18619,7 +19715,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 10,
-    "ag": "50-69"
+    "ag": "50-69",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -18636,7 +19733,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 6,
-    "ag": "50-69"
+    "ag": "50-69",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -18653,7 +19751,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 2,
-    "ag": "50-69"
+    "ag": "50-69",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -18670,7 +19769,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 11,
-    "ag": "15-29"
+    "ag": "15-29",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -18687,7 +19787,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 1,
-    "ag": "<1"
+    "ag": "<1",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -18704,7 +19805,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 8,
-    "ag": "1-4"
+    "ag": "1-4",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -18721,7 +19823,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 7,
-    "ag": "<1"
+    "ag": "<1",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -18738,7 +19841,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 1,
-    "ag": "15-29"
+    "ag": "15-29",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -18755,7 +19859,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 10,
-    "ag": "50-69"
+    "ag": "50-69",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -18772,7 +19877,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 7,
-    "ag": "1-4"
+    "ag": "1-4",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -18789,7 +19895,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 4,
-    "ag": "1-4"
+    "ag": "1-4",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -18806,7 +19913,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 6,
-    "ag": "15-29"
+    "ag": "15-29",
+    "sx": "m"
   },
   {
     "s": "b",
@@ -18823,7 +19931,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 8,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -18840,7 +19949,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 6,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -18857,7 +19967,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 8,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -18874,7 +19985,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 1,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -18891,7 +20003,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 11,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -18908,7 +20021,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 3,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -18925,7 +20039,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 1,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -18942,7 +20057,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 9,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -18959,7 +20075,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 9,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -18976,7 +20093,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 5,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -18993,7 +20111,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 8,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -19010,7 +20129,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 1,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -19027,7 +20147,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 7,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -19044,7 +20165,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 12,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -19061,7 +20183,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 5,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "d",
@@ -19078,7 +20201,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 8,
-    "ag": "15-29"
+    "ag": "15-29",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -19095,7 +20219,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 8,
-    "ag": "<1"
+    "ag": "<1",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -19112,7 +20237,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 10,
-    "ag": "1-4"
+    "ag": "1-4",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -19129,7 +20255,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 8,
-    "ag": "1-4"
+    "ag": "1-4",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -19146,7 +20273,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 8,
-    "ag": "15-29"
+    "ag": "15-29",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -19163,7 +20291,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 1,
-    "ag": "15-29"
+    "ag": "15-29",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -19180,7 +20309,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 3,
-    "ag": "<1"
+    "ag": "<1",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -19197,7 +20327,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 8,
-    "ag": "15-29"
+    "ag": "15-29",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -19214,7 +20345,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 2,
-    "ag": "70-89"
+    "ag": "70-89",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -19229,7 +20361,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 8,
-    "ag": "30-49"
+    "ag": "30-49",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -19246,7 +20379,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 8,
-    "ag": "70-89"
+    "ag": "70-89",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -19263,7 +20397,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 7,
-    "ag": "30-49"
+    "ag": "30-49",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -19280,7 +20415,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 7,
-    "ag": "50-69"
+    "ag": "50-69",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -19297,7 +20433,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 7,
-    "ag": "30-49"
+    "ag": "30-49",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -19314,7 +20451,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 7,
-    "ag": "15-29"
+    "ag": "15-29",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -19331,7 +20469,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 8,
-    "ag": "5-14"
+    "ag": "5-14",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -19348,7 +20487,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 12,
-    "ag": "<1"
+    "ag": "<1",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -19365,7 +20505,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 12,
-    "ag": "<1"
+    "ag": "<1",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -19382,7 +20523,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 12,
-    "ag": "<1"
+    "ag": "<1",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -19399,7 +20541,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 8,
-    "ag": "15-29"
+    "ag": "15-29",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -19416,7 +20559,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 8,
-    "ag": "30-49"
+    "ag": "30-49",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -19433,7 +20577,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 8,
-    "ag": "50-69"
+    "ag": "50-69",
+    "sx": "f"
   },
   {
     "s": "m",
@@ -19451,7 +20596,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 2,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "m",
@@ -19468,7 +20614,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 2,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "m",
@@ -19486,7 +20633,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 2,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "m",
@@ -19504,7 +20652,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 4,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "m",
@@ -19522,7 +20671,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 5,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "m",
@@ -19540,7 +20690,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 11,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "m",
@@ -19558,7 +20709,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 11,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -19575,7 +20727,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 11,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -19592,7 +20745,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 7,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -19609,7 +20763,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 4,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -19626,7 +20781,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 9,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -19643,7 +20799,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 10,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -19660,7 +20817,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 4,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -19677,7 +20835,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 9,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -19694,7 +20853,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 10,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -19711,7 +20871,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 9,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -19728,7 +20889,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 9,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -19745,7 +20907,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 3,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -19762,7 +20925,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 1,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -19779,7 +20943,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 10,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -19796,7 +20961,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 4,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -19813,7 +20979,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 2,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "d",
@@ -19830,7 +20997,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 7,
-    "ag": "15-29"
+    "ag": "15-29",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -19847,7 +21015,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 8,
-    "ag": "15-29"
+    "ag": "15-29",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -19864,7 +21033,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 12,
-    "ag": "50-69"
+    "ag": "50-69",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -19881,7 +21051,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 2,
-    "ag": "50-69"
+    "ag": "50-69",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -19898,7 +21069,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 9,
-    "ag": "1-4"
+    "ag": "1-4",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -19915,7 +21087,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 3,
-    "ag": "<1"
+    "ag": "<1",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -19932,7 +21105,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 12,
-    "ag": "30-49"
+    "ag": "30-49",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -19949,7 +21123,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 9,
-    "ag": "<1"
+    "ag": "<1",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -19966,7 +21141,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 4,
-    "ag": "70-89"
+    "ag": "70-89",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -19983,7 +21159,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 7,
-    "ag": "50-69"
+    "ag": "50-69",
+    "sx": "f"
   },
   {
     "s": "m",
@@ -20000,7 +21177,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 2,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "m",
@@ -20018,7 +21196,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 2,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "m",
@@ -20035,7 +21214,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 9,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "m",
@@ -20052,7 +21232,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 2,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "m",
@@ -20070,7 +21251,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 5,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -20087,7 +21269,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 12,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -20104,7 +21287,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 12,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -20121,7 +21305,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 4,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -20138,7 +21323,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 2,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -20155,7 +21341,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 12,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -20172,7 +21359,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 1,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -20189,7 +21377,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 12,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -20206,7 +21395,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 1,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -20223,7 +21413,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 1,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -20240,7 +21431,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 3,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -20257,7 +21449,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 1,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -20274,7 +21467,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 3,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -20291,7 +21485,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 11,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -20308,7 +21503,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 2,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -20325,7 +21521,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 10,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -20342,7 +21539,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 6,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -20359,7 +21557,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 10,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -20376,7 +21575,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 10,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -20393,7 +21593,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 3,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -20410,7 +21611,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 9,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "d",
@@ -20427,7 +21629,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 5,
-    "ag": "50-69"
+    "ag": "50-69",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -20444,7 +21647,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 9,
-    "ag": "15-29"
+    "ag": "15-29",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -20461,7 +21665,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 6,
-    "ag": "1-4"
+    "ag": "1-4",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -20478,7 +21683,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 9,
-    "ag": "1-4"
+    "ag": "1-4",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -20495,7 +21701,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 12,
-    "ag": "neznano"
+    "ag": "neznano",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -20512,7 +21719,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 3,
-    "ag": "50-69"
+    "ag": "50-69",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -20529,7 +21737,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 1,
-    "ag": "15-29"
+    "ag": "15-29",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -20546,7 +21755,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 10,
-    "ag": "5-14"
+    "ag": "5-14",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -20563,7 +21773,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 11,
-    "ag": "50-69"
+    "ag": "50-69",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -20580,7 +21791,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 6,
-    "ag": "neznano"
+    "ag": "neznano",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -20597,7 +21809,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 4,
-    "ag": "70-89"
+    "ag": "70-89",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -20614,7 +21827,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 7,
-    "ag": "50-69"
+    "ag": "50-69",
+    "sx": "m"
   },
   {
     "s": "m",
@@ -20632,7 +21846,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 2,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "m",
@@ -20649,7 +21864,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 11,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -20666,7 +21882,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 2,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -20683,7 +21900,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 9,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -20700,7 +21918,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 9,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -20717,7 +21936,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 4,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -20734,7 +21954,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 11,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -20751,7 +21972,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 4,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -20768,7 +21990,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 10,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -20785,7 +22008,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 4,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -20802,7 +22026,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 1,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -20819,7 +22044,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 1,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -20836,7 +22062,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 12,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -20853,7 +22080,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 9,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -20870,7 +22098,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 11,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -20887,7 +22116,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 10,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -20904,7 +22134,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 6,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -20921,7 +22152,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 10,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -20938,7 +22170,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 12,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -20955,7 +22188,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 7,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -20972,7 +22206,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 10,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -20989,7 +22224,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 9,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -21006,7 +22242,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 4,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "d",
@@ -21023,7 +22260,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 9,
-    "ag": "15-29"
+    "ag": "15-29",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -21040,7 +22278,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 2,
-    "ag": "<1"
+    "ag": "<1",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -21057,7 +22296,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 1,
-    "ag": "5-14"
+    "ag": "5-14",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -21074,7 +22314,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 2,
-    "ag": "neznano"
+    "ag": "neznano",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -21091,7 +22332,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 7,
-    "ag": "30-49"
+    "ag": "30-49",
+    "sx": "m"
   },
   {
     "s": "m",
@@ -21108,7 +22350,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 1,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "m",
@@ -21126,7 +22369,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 1,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "m",
@@ -21144,7 +22388,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 1,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "m",
@@ -21162,7 +22407,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 1,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "m",
@@ -21180,7 +22426,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 1,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "m",
@@ -21197,7 +22444,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 2,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "m",
@@ -21215,7 +22463,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 2,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -21232,7 +22481,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 10,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -21249,7 +22499,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 5,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -21266,7 +22517,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 6,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -21283,7 +22535,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 11,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -21300,7 +22553,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 3,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -21317,7 +22571,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 11,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -21334,7 +22589,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 7,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -21351,7 +22607,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 11,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -21368,7 +22625,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 7,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -21385,7 +22643,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 11,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -21402,7 +22661,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 1,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -21419,7 +22679,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 6,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -21436,7 +22697,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 8,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -21453,7 +22715,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 2,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -21470,7 +22733,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 8,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -21487,7 +22751,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 12,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -21504,7 +22769,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 11,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -21521,7 +22787,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 8,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -21538,7 +22805,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 8,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "d",
@@ -21555,7 +22823,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 10,
-    "ag": "50-69"
+    "ag": "50-69",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -21572,7 +22841,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 7,
-    "ag": "15-29"
+    "ag": "15-29",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -21589,7 +22859,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 9,
-    "ag": "1-4"
+    "ag": "1-4",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -21606,7 +22877,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 4,
-    "ag": "50-69"
+    "ag": "50-69",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -21623,7 +22895,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 7,
-    "ag": "70-89"
+    "ag": "70-89",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -21640,7 +22913,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 9,
-    "ag": "5-14"
+    "ag": "5-14",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -21657,7 +22931,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 4,
-    "ag": "50-69"
+    "ag": "50-69",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -21674,7 +22949,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 8,
-    "ag": "5-14"
+    "ag": "5-14",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -21691,7 +22967,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 5,
-    "ag": "<1"
+    "ag": "<1",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -21708,7 +22985,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 1,
-    "ag": "5-14"
+    "ag": "5-14",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -21725,7 +23003,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 3,
-    "ag": "50-69"
+    "ag": "50-69",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -21742,7 +23021,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 9,
-    "ag": "<1"
+    "ag": "<1",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -21759,7 +23039,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 7,
-    "ag": "30-49"
+    "ag": "30-49",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -21776,7 +23057,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 7,
-    "ag": "<1"
+    "ag": "<1",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -21793,7 +23075,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 8,
-    "ag": "1-4"
+    "ag": "1-4",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -21810,7 +23093,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 2,
-    "ag": "70-89"
+    "ag": "70-89",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -21827,7 +23111,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 10,
-    "ag": "1-4"
+    "ag": "1-4",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -21844,7 +23129,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 7,
-    "ag": "5-14"
+    "ag": "5-14",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -21861,7 +23147,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 9,
-    "ag": "1-4"
+    "ag": "1-4",
+    "sx": "f"
   },
   {
     "s": "m",
@@ -21878,7 +23165,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 2,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "m",
@@ -21895,7 +23183,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 8,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "m",
@@ -21913,7 +23202,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 8,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "m",
@@ -21930,7 +23220,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 7,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -21947,7 +23238,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 12,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -21964,7 +23256,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 11,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -21981,7 +23274,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 3,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -21998,7 +23292,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 8,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -22015,7 +23310,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 11,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -22032,7 +23328,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 1,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -22049,7 +23346,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 2,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -22066,7 +23364,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 12,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -22083,7 +23382,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 5,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -22100,7 +23400,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 12,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -22117,7 +23418,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 3,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -22134,7 +23436,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 2,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -22151,7 +23454,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 4,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -22168,7 +23472,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 1,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -22185,7 +23490,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 4,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -22202,7 +23508,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 5,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -22219,7 +23526,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 6,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -22236,7 +23544,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 11,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -22253,7 +23562,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 11,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -22270,7 +23580,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 8,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -22287,7 +23598,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 4,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -22304,7 +23616,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 10,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "d",
@@ -22321,7 +23634,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 8,
-    "ag": "50-69"
+    "ag": "50-69",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -22338,7 +23652,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 8,
-    "ag": "1-4"
+    "ag": "1-4",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -22355,7 +23670,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 7,
-    "ag": "<1"
+    "ag": "<1",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -22372,7 +23688,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 10,
-    "ag": "1-4"
+    "ag": "1-4",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -22389,7 +23706,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 8,
-    "ag": "1-4"
+    "ag": "1-4",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -22406,7 +23724,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 1,
-    "ag": "5-14"
+    "ag": "5-14",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -22423,7 +23742,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 8,
-    "ag": "1-4"
+    "ag": "1-4",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -22440,7 +23760,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 9,
-    "ag": "1-4"
+    "ag": "1-4",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -22457,7 +23778,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 3,
-    "ag": "15-29"
+    "ag": "15-29",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -22474,7 +23796,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 8,
-    "ag": "1-4"
+    "ag": "1-4",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -22491,7 +23814,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 3,
-    "ag": "15-29"
+    "ag": "15-29",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -22508,7 +23832,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 9,
-    "ag": "50-69"
+    "ag": "50-69",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -22525,7 +23850,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 7,
-    "ag": "50-69"
+    "ag": "50-69",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -22542,7 +23868,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 10,
-    "ag": "1-4"
+    "ag": "1-4",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -22559,7 +23886,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 2,
-    "ag": "30-49"
+    "ag": "30-49",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -22576,7 +23904,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 5,
-    "ag": "15-29"
+    "ag": "15-29",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -22593,7 +23922,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 4,
-    "ag": "1-4"
+    "ag": "1-4",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -22610,7 +23940,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 5,
-    "ag": "50-69"
+    "ag": "50-69",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -22627,7 +23958,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 11,
-    "ag": "15-29"
+    "ag": "15-29",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -22644,7 +23976,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 8,
-    "ag": "1-4"
+    "ag": "1-4",
+    "sx": "f"
   },
   {
     "s": "m",
@@ -22662,7 +23995,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 1,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "m",
@@ -22679,7 +24013,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 5,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "m",
@@ -22697,7 +24032,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 6,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "m",
@@ -22714,7 +24050,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 2,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "m",
@@ -22732,7 +24069,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 6,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "m",
@@ -22749,7 +24087,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 1,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -22766,7 +24105,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 7,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -22783,7 +24123,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 9,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -22800,7 +24141,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 11,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -22817,7 +24159,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 10,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -22834,7 +24177,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 1,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -22851,7 +24195,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 11,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -22868,7 +24213,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 2,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -22885,7 +24231,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 10,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -22902,7 +24249,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 3,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -22919,7 +24267,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 4,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -22936,7 +24285,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 5,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -22953,7 +24303,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 8,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -22970,7 +24321,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 3,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -22987,7 +24339,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 3,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -23004,7 +24357,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 6,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -23021,7 +24375,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 12,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -23038,7 +24393,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 7,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -23055,7 +24411,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 4,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "d",
@@ -23072,7 +24429,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 11,
-    "ag": "30-49"
+    "ag": "30-49",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -23089,7 +24447,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 7,
-    "ag": "1-4"
+    "ag": "1-4",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -23106,7 +24465,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 10,
-    "ag": "50-69"
+    "ag": "50-69",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -23123,7 +24483,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 2,
-    "ag": "30-49"
+    "ag": "30-49",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -23140,7 +24501,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 8,
-    "ag": "1-4"
+    "ag": "1-4",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -23157,7 +24519,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 10,
-    "ag": "5-14"
+    "ag": "5-14",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -23174,7 +24537,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 10,
-    "ag": "30-49"
+    "ag": "30-49",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -23191,7 +24555,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 5,
-    "ag": "15-29"
+    "ag": "15-29",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -23208,7 +24573,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 6,
-    "ag": "30-49"
+    "ag": "30-49",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -23225,7 +24591,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 6,
-    "ag": "neznano"
+    "ag": "neznano",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -23242,7 +24609,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 8,
-    "ag": "5-14"
+    "ag": "5-14",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -23259,7 +24627,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 10,
-    "ag": "15-29"
+    "ag": "15-29",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -23276,7 +24645,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 11,
-    "ag": "50-69"
+    "ag": "50-69",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -23293,7 +24663,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 10,
-    "ag": "1-4"
+    "ag": "1-4",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -23310,7 +24681,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 4,
-    "ag": "50-69"
+    "ag": "50-69",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -23327,7 +24699,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 7,
-    "ag": "<1"
+    "ag": "<1",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -23344,7 +24717,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 11,
-    "ag": "30-49"
+    "ag": "30-49",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -23361,7 +24735,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 7,
-    "ag": "1-4"
+    "ag": "1-4",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -23378,7 +24753,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 12,
-    "ag": "30-49"
+    "ag": "30-49",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -23395,7 +24771,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 5,
-    "ag": "15-29"
+    "ag": "15-29",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -23412,7 +24789,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 8,
-    "ag": "<1"
+    "ag": "<1",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -23429,7 +24807,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 9,
-    "ag": "1-4"
+    "ag": "1-4",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -23446,7 +24825,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 1,
-    "ag": "50-69"
+    "ag": "50-69",
+    "sx": "m"
   },
   {
     "s": "m",
@@ -23463,7 +24843,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 5,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "m",
@@ -23480,7 +24861,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 2,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "m",
@@ -23497,7 +24879,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 8,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "m",
@@ -23514,7 +24897,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 8,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -23531,7 +24915,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 5,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -23548,7 +24933,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 8,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -23565,7 +24951,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 11,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -23582,7 +24969,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 8,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -23599,7 +24987,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 5,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -23616,7 +25005,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 2,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -23633,7 +25023,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 10,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -23650,7 +25041,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 4,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -23667,7 +25059,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 9,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -23684,7 +25077,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 4,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -23701,7 +25095,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 4,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -23718,7 +25113,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 10,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -23735,7 +25131,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 9,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -23752,7 +25149,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 11,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -23769,7 +25167,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 3,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "d",
@@ -23786,7 +25185,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 8,
-    "ag": "<1"
+    "ag": "<1",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -23803,7 +25203,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 7,
-    "ag": "1-4"
+    "ag": "1-4",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -23820,7 +25221,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 4,
-    "ag": "5-14"
+    "ag": "5-14",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -23837,7 +25239,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 3,
-    "ag": "30-49"
+    "ag": "30-49",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -23854,7 +25257,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 8,
-    "ag": "5-14"
+    "ag": "5-14",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -23871,7 +25275,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 8,
-    "ag": "50-69"
+    "ag": "50-69",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -23888,7 +25293,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 6,
-    "ag": "15-29"
+    "ag": "15-29",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -23905,7 +25311,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 3,
-    "ag": "15-29"
+    "ag": "15-29",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -23922,7 +25329,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 5,
-    "ag": "15-29"
+    "ag": "15-29",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -23939,7 +25347,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 9,
-    "ag": "70-89"
+    "ag": "70-89",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -23956,7 +25365,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 8,
-    "ag": "15-29"
+    "ag": "15-29",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -23973,7 +25383,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 2,
-    "ag": "15-29"
+    "ag": "15-29",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -23990,7 +25401,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 7,
-    "ag": "1-4"
+    "ag": "1-4",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -24007,7 +25419,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 10,
-    "ag": "neznano"
+    "ag": "neznano",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -24024,7 +25437,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 10,
-    "ag": "15-29"
+    "ag": "15-29",
+    "sx": "f"
   },
   {
     "s": "m",
@@ -24041,7 +25455,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 5,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "m",
@@ -24058,7 +25473,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 10,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "m",
@@ -24076,7 +25492,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 11,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "m",
@@ -24094,7 +25511,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 2,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "m",
@@ -24112,7 +25530,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 2,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "m",
@@ -24129,7 +25548,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 2,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "m",
@@ -24146,7 +25566,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 2,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "m",
@@ -24163,7 +25584,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 2,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -24180,7 +25602,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 6,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -24197,7 +25620,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 11,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -24214,7 +25638,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 11,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -24231,7 +25656,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 1,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -24248,7 +25674,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 3,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -24265,7 +25692,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 9,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -24282,7 +25710,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 5,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -24299,7 +25728,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 7,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -24316,7 +25746,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 9,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -24333,7 +25764,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 7,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -24350,7 +25782,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 2,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -24367,7 +25800,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 3,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -24384,7 +25818,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 5,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -24401,7 +25836,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 9,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -24418,7 +25854,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 1,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -24435,7 +25872,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 8,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -24452,7 +25890,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 1,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -24469,7 +25908,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 3,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -24486,7 +25926,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 9,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -24503,7 +25944,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 8,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -24520,7 +25962,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 8,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -24537,7 +25980,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 5,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "d",
@@ -24554,7 +25998,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 4,
-    "ag": "15-29"
+    "ag": "15-29",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -24571,7 +26016,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 2,
-    "ag": "30-49"
+    "ag": "30-49",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -24588,7 +26034,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 8,
-    "ag": "50-69"
+    "ag": "50-69",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -24605,7 +26052,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 5,
-    "ag": "50-69"
+    "ag": "50-69",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -24622,7 +26070,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 7,
-    "ag": "<1"
+    "ag": "<1",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -24639,7 +26088,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 5,
-    "ag": "1-4"
+    "ag": "1-4",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -24656,7 +26106,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 7,
-    "ag": "15-29"
+    "ag": "15-29",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -24673,7 +26124,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 6,
-    "ag": "neznano"
+    "ag": "neznano",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -24690,7 +26142,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 8,
-    "ag": "neznano"
+    "ag": "neznano",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -24707,7 +26160,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 10,
-    "ag": "1-4"
+    "ag": "1-4",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -24724,7 +26178,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 3,
-    "ag": "70-89"
+    "ag": "70-89",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -24741,7 +26196,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 12,
-    "ag": "1-4"
+    "ag": "1-4",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -24758,7 +26214,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 8,
-    "ag": "neznano"
+    "ag": "neznano",
+    "sx": "m"
   },
   {
     "s": "m",
@@ -24775,7 +26232,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 2,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "m",
@@ -24792,7 +26250,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 2,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "m",
@@ -24809,7 +26268,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 2,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "m",
@@ -24826,7 +26286,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 2,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "m",
@@ -24843,7 +26304,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 2,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "m",
@@ -24860,7 +26322,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 2,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "m",
@@ -24878,7 +26341,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 2,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "m",
@@ -24895,7 +26359,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 11,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "m",
@@ -24912,7 +26377,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 2,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "m",
@@ -24929,7 +26395,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 1,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -24946,7 +26413,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 1,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -24963,7 +26431,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 1,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -24980,7 +26449,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 1,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -24997,7 +26467,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 8,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -25014,7 +26485,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 12,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -25031,7 +26503,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 11,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -25048,7 +26521,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 6,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -25065,7 +26539,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 12,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -25082,7 +26557,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 4,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -25099,7 +26575,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 2,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -25116,7 +26593,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 7,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -25133,7 +26611,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 10,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -25150,7 +26629,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 3,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -25167,7 +26647,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 4,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -25184,7 +26665,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 1,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -25201,7 +26683,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 1,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -25218,7 +26701,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 10,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -25233,7 +26717,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 8,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -25250,7 +26735,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 1,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -25267,7 +26753,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 8,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -25284,7 +26771,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 3,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -25301,7 +26789,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 3,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -25318,7 +26807,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 5,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "d",
@@ -25335,7 +26825,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 2,
-    "ag": "1-4"
+    "ag": "1-4",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -25352,7 +26843,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 5,
-    "ag": "<1"
+    "ag": "<1",
+    "sx": null
   },
   {
     "s": "d",
@@ -25369,7 +26861,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 10,
-    "ag": "50-69"
+    "ag": "50-69",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -25386,7 +26879,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 12,
-    "ag": "<1"
+    "ag": "<1",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -25403,7 +26897,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 7,
-    "ag": "<1"
+    "ag": "<1",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -25420,7 +26915,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 7,
-    "ag": "1-4"
+    "ag": "1-4",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -25437,7 +26933,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 2,
-    "ag": "50-69"
+    "ag": "50-69",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -25454,7 +26951,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 12,
-    "ag": "<1"
+    "ag": "<1",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -25471,7 +26969,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 4,
-    "ag": "neznano"
+    "ag": "neznano",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -25488,7 +26987,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 2,
-    "ag": "50-69"
+    "ag": "50-69",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -25505,7 +27005,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 11,
-    "ag": "50-69"
+    "ag": "50-69",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -25522,7 +27023,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 6,
-    "ag": "<1"
+    "ag": "<1",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -25539,7 +27041,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 8,
-    "ag": "1-4"
+    "ag": "1-4",
+    "sx": "f"
   },
   {
     "s": "m",
@@ -25556,7 +27059,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 6,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "m",
@@ -25573,7 +27077,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 6,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "m",
@@ -25591,7 +27096,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 7,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "m",
@@ -25608,7 +27114,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 2,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "m",
@@ -25625,7 +27132,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 2,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "m",
@@ -25642,7 +27150,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 6,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "m",
@@ -25659,7 +27168,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 6,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "m",
@@ -25676,7 +27186,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 6,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "m",
@@ -25693,7 +27204,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 6,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -25710,7 +27222,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 9,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -25727,7 +27240,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 7,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -25744,7 +27258,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 9,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -25761,7 +27276,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 11,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -25778,7 +27294,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 11,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -25795,7 +27312,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 9,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -25812,7 +27330,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 10,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -25829,7 +27348,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 3,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -25846,7 +27366,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 7,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -25863,7 +27384,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 6,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -25880,7 +27402,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 11,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -25897,7 +27420,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 1,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -25914,7 +27438,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 1,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -25931,7 +27456,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 12,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -25948,7 +27474,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 12,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -25965,7 +27492,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 2,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -25982,7 +27510,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 3,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -25999,7 +27528,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 5,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -26016,7 +27546,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 8,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -26033,7 +27564,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 10,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -26050,7 +27582,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 1,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -26067,7 +27600,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 10,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -26084,7 +27618,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 11,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -26101,7 +27636,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 12,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -26118,7 +27654,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 12,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "d",
@@ -26135,7 +27672,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 5,
-    "ag": "<1"
+    "ag": "<1",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -26152,7 +27690,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 7,
-    "ag": "1-4"
+    "ag": "1-4",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -26169,7 +27708,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 5,
-    "ag": "15-29"
+    "ag": "15-29",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -26186,7 +27726,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 4,
-    "ag": "1-4"
+    "ag": "1-4",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -26203,7 +27744,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 5,
-    "ag": "50-69"
+    "ag": "50-69",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -26220,7 +27762,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 7,
-    "ag": "5-14"
+    "ag": "5-14",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -26237,7 +27780,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 8,
-    "ag": "30-49"
+    "ag": "30-49",
+    "sx": null
   },
   {
     "s": "d",
@@ -26254,7 +27798,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 8,
-    "ag": "50-69"
+    "ag": "50-69",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -26271,7 +27816,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 8,
-    "ag": "15-29"
+    "ag": "15-29",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -26288,7 +27834,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 3,
-    "ag": "1-4"
+    "ag": "1-4",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -26305,7 +27852,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 10,
-    "ag": "<1"
+    "ag": "<1",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -26322,7 +27870,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 5,
-    "ag": "neznano"
+    "ag": "neznano",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -26339,7 +27888,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 4,
-    "ag": "1-4"
+    "ag": "1-4",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -26356,7 +27906,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 12,
-    "ag": "50-69"
+    "ag": "50-69",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -26373,7 +27924,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 12,
-    "ag": "50-69"
+    "ag": "50-69",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -26390,7 +27942,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 5,
-    "ag": "<1"
+    "ag": "<1",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -26407,7 +27960,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 1,
-    "ag": "30-49"
+    "ag": "30-49",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -26424,7 +27978,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 7,
-    "ag": "30-49"
+    "ag": "30-49",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -26441,7 +27996,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 10,
-    "ag": "30-49"
+    "ag": "30-49",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -26458,7 +28014,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 6,
-    "ag": "<1"
+    "ag": "<1",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -26475,7 +28032,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 7,
-    "ag": "1-4"
+    "ag": "1-4",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -26492,7 +28050,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 1,
-    "ag": "15-29"
+    "ag": "15-29",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -26509,7 +28068,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 11,
-    "ag": "neznano"
+    "ag": "neznano",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -26526,7 +28086,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 7,
-    "ag": "<1"
+    "ag": "<1",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -26543,7 +28104,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 10,
-    "ag": "1-4"
+    "ag": "1-4",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -26560,7 +28122,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 4,
-    "ag": "15-29"
+    "ag": "15-29",
+    "sx": "f"
   },
   {
     "s": "m",
@@ -26577,7 +28140,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 6,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "m",
@@ -26595,7 +28159,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 3,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "m",
@@ -26612,7 +28177,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 8,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "m",
@@ -26629,7 +28195,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 2,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "m",
@@ -26646,7 +28213,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 11,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "m",
@@ -26663,7 +28231,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 2,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "m",
@@ -26678,7 +28247,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 1,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "m",
@@ -26695,7 +28265,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 3,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "m",
@@ -26712,7 +28283,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 5,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "m",
@@ -26730,7 +28302,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 5,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "m",
@@ -26747,7 +28320,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 8,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -26764,7 +28338,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 2,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -26781,7 +28356,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 10,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -26798,7 +28374,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 3,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -26815,7 +28392,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 10,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -26832,7 +28410,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 3,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -26849,7 +28428,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 11,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -26866,7 +28446,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 12,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -26883,7 +28464,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 2,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -26900,7 +28482,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 5,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -26915,7 +28498,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 8,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -26932,7 +28516,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 7,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -26949,7 +28534,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 10,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -26966,7 +28552,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 3,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -26983,7 +28570,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 5,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -27000,7 +28588,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 10,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -27017,7 +28606,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 4,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -27034,7 +28624,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 6,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -27051,7 +28642,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 1,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -27068,7 +28660,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 12,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -27085,7 +28678,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 11,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -27102,7 +28696,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 8,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -27119,7 +28714,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 12,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -27136,7 +28732,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 10,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -27153,7 +28750,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 6,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -27170,7 +28768,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 2,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -27187,7 +28786,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 7,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -27204,7 +28804,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 12,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "d",
@@ -27221,7 +28822,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 1,
-    "ag": "5-14"
+    "ag": "5-14",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -27238,7 +28840,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 9,
-    "ag": "5-14"
+    "ag": "5-14",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -27255,7 +28858,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 4,
-    "ag": "50-69"
+    "ag": "50-69",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -27272,7 +28876,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 11,
-    "ag": "50-69"
+    "ag": "50-69",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -27289,7 +28894,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 2,
-    "ag": "5-14"
+    "ag": "5-14",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -27306,7 +28912,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 3,
-    "ag": "<1"
+    "ag": "<1",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -27323,7 +28930,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 4,
-    "ag": "30-49"
+    "ag": "30-49",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -27340,7 +28948,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 10,
-    "ag": "30-49"
+    "ag": "30-49",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -27357,7 +28966,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 11,
-    "ag": "30-49"
+    "ag": "30-49",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -27374,7 +28984,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 9,
-    "ag": "1-4"
+    "ag": "1-4",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -27391,7 +29002,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": null,
-    "ag": "1-4"
+    "ag": "1-4",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -27408,7 +29020,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": null,
-    "ag": "1-4"
+    "ag": "1-4",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -27425,7 +29038,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": null,
-    "ag": "70-89"
+    "ag": "70-89",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -27442,7 +29056,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 1,
-    "ag": "1-4"
+    "ag": "1-4",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -27459,7 +29074,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 5,
-    "ag": "30-49"
+    "ag": "30-49",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -27476,7 +29092,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 6,
-    "ag": "1-4"
+    "ag": "1-4",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -27493,7 +29110,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 4,
-    "ag": "<1"
+    "ag": "<1",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -27510,7 +29128,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 12,
-    "ag": "5-14"
+    "ag": "5-14",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -27527,7 +29146,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 8,
-    "ag": "5-14"
+    "ag": "5-14",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -27544,7 +29164,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 7,
-    "ag": "1-4"
+    "ag": "1-4",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -27561,7 +29182,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 2,
-    "ag": "15-29"
+    "ag": "15-29",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -27578,7 +29200,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 8,
-    "ag": "5-14"
+    "ag": "5-14",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -27595,7 +29218,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 5,
-    "ag": "30-49"
+    "ag": "30-49",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -27612,7 +29236,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 5,
-    "ag": "70-89"
+    "ag": "70-89",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -27629,7 +29254,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 9,
-    "ag": "30-49"
+    "ag": "30-49",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -27646,7 +29272,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 3,
-    "ag": "<1"
+    "ag": "<1",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -27663,7 +29290,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 1,
-    "ag": "50-69"
+    "ag": "50-69",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -27680,7 +29308,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 4,
-    "ag": "50-69"
+    "ag": "50-69",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -27697,7 +29326,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 3,
-    "ag": "50-69"
+    "ag": "50-69",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -27714,7 +29344,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 9,
-    "ag": "15-29"
+    "ag": "15-29",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -27731,7 +29362,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 6,
-    "ag": "50-69"
+    "ag": "50-69",
+    "sx": null
   },
   {
     "s": "m",
@@ -27748,7 +29380,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 2,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "m",
@@ -27765,7 +29398,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 2,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "m",
@@ -27782,7 +29416,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 2,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "m",
@@ -27799,7 +29434,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 2,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "m",
@@ -27817,7 +29453,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 5,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "m",
@@ -27834,7 +29471,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 2,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "m",
@@ -27851,7 +29489,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 2,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "m",
@@ -27868,7 +29507,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 2,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "m",
@@ -27885,7 +29525,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 2,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "m",
@@ -27902,7 +29543,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 2,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "m",
@@ -27920,7 +29562,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 10,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "m",
@@ -27935,7 +29578,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 2,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -27952,7 +29596,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 10,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -27969,7 +29614,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 11,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -27986,7 +29632,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 1,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -28003,7 +29650,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 1,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -28020,7 +29668,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 9,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -28037,7 +29686,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 11,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -28054,7 +29704,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 2,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -28071,7 +29722,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 10,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -28088,7 +29740,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 2,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -28105,7 +29758,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 11,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -28122,7 +29776,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 5,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -28139,7 +29794,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 1,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -28156,7 +29812,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 11,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -28173,7 +29830,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 6,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -28190,7 +29848,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 11,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -28207,7 +29866,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 1,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -28224,7 +29884,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 5,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -28241,7 +29902,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 1,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -28258,7 +29920,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 1,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -28275,7 +29938,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 4,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -28292,7 +29956,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 5,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -28309,7 +29974,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 9,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -28326,7 +29992,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 6,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -28343,7 +30010,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 2,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -28360,7 +30028,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 3,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -28377,7 +30046,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 4,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -28394,7 +30064,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 4,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -28411,7 +30082,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 5,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -28428,7 +30100,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 6,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -28445,7 +30118,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 9,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "d",
@@ -28462,7 +30136,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 12,
-    "ag": "5-14"
+    "ag": "5-14",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -28479,7 +30154,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 5,
-    "ag": "30-49"
+    "ag": "30-49",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -28496,7 +30172,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 5,
-    "ag": "neznano"
+    "ag": "neznano",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -28513,7 +30190,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 5,
-    "ag": "<1"
+    "ag": "<1",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -28530,7 +30208,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 6,
-    "ag": "<1"
+    "ag": "<1",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -28547,7 +30226,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 2,
-    "ag": "30-49"
+    "ag": "30-49",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -28564,7 +30244,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 9,
-    "ag": "5-14"
+    "ag": "5-14",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -28581,7 +30262,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 5,
-    "ag": "50-69"
+    "ag": "50-69",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -28598,7 +30280,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 2,
-    "ag": "50-69"
+    "ag": "50-69",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -28615,7 +30298,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 2,
-    "ag": "neznano"
+    "ag": "neznano",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -28632,7 +30316,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 1,
-    "ag": "<1"
+    "ag": "<1",
+    "sx": null
   },
   {
     "s": "d",
@@ -28649,7 +30334,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 5,
-    "ag": "1-4"
+    "ag": "1-4",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -28666,7 +30352,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 8,
-    "ag": "15-29"
+    "ag": "15-29",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -28683,7 +30370,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 1,
-    "ag": "50-69"
+    "ag": "50-69",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -28700,7 +30388,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 11,
-    "ag": "50-69"
+    "ag": "50-69",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -28717,7 +30406,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 8,
-    "ag": "1-4"
+    "ag": "1-4",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -28734,7 +30424,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 1,
-    "ag": "30-49"
+    "ag": "30-49",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -28751,7 +30442,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 5,
-    "ag": "1-4"
+    "ag": "1-4",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -28768,7 +30460,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 6,
-    "ag": "30-49"
+    "ag": "30-49",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -28785,7 +30478,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 8,
-    "ag": "1-4"
+    "ag": "1-4",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -28802,7 +30496,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 9,
-    "ag": "30-49"
+    "ag": "30-49",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -28819,7 +30514,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 12,
-    "ag": "30-49"
+    "ag": "30-49",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -28836,7 +30532,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 5,
-    "ag": "1-4"
+    "ag": "1-4",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -28853,7 +30550,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 9,
-    "ag": "<1"
+    "ag": "<1",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -28870,7 +30568,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 6,
-    "ag": "<1"
+    "ag": "<1",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -28887,7 +30586,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 9,
-    "ag": "<1"
+    "ag": "<1",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -28904,7 +30604,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 10,
-    "ag": "<1"
+    "ag": "<1",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -28921,7 +30622,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 10,
-    "ag": "30-49"
+    "ag": "30-49",
+    "sx": "m"
   },
   {
     "s": "m",
@@ -28939,7 +30641,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 11,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "m",
@@ -28956,7 +30659,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 11,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "m",
@@ -28974,7 +30678,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 3,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "m",
@@ -28991,7 +30696,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 2,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "m",
@@ -29008,7 +30714,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 2,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "m",
@@ -29025,7 +30732,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 2,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -29042,7 +30750,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 9,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -29059,7 +30768,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 7,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -29076,7 +30786,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 9,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -29093,7 +30804,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 3,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -29110,7 +30822,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 7,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -29127,7 +30840,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 4,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -29144,7 +30858,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 4,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -29161,7 +30876,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 12,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -29178,7 +30894,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 5,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -29195,7 +30912,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 10,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -29212,7 +30930,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 11,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -29229,7 +30948,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 4,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -29246,7 +30966,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 6,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -29263,7 +30984,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 4,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -29280,7 +31002,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 11,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -29297,7 +31020,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 12,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -29314,7 +31038,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 4,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -29331,7 +31056,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 5,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -29348,7 +31074,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 5,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -29365,7 +31092,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 1,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -29382,7 +31110,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 10,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -29399,7 +31128,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 9,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -29416,7 +31146,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 1,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -29433,7 +31164,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 1,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -29450,7 +31182,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 3,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -29467,7 +31200,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 9,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -29484,7 +31218,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 7,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -29501,7 +31236,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 8,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -29518,7 +31254,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 9,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -29535,7 +31272,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 5,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -29552,7 +31290,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 1,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -29569,7 +31308,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 9,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -29586,7 +31326,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 1,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -29603,7 +31344,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 2,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -29620,7 +31362,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 5,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -29637,7 +31380,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 11,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -29654,7 +31398,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 6,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "d",
@@ -29671,7 +31416,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 3,
-    "ag": "70-89"
+    "ag": "70-89",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -29688,7 +31434,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 7,
-    "ag": "<1"
+    "ag": "<1",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -29703,7 +31450,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 11,
-    "ag": "15-29"
+    "ag": "15-29",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -29718,7 +31466,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 6,
-    "ag": "1-4"
+    "ag": "1-4",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -29735,7 +31484,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 9,
-    "ag": "15-29"
+    "ag": "15-29",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -29752,7 +31502,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 5,
-    "ag": "1-4"
+    "ag": "1-4",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -29769,7 +31520,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 8,
-    "ag": "1-4"
+    "ag": "1-4",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -29786,7 +31538,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 6,
-    "ag": "<1"
+    "ag": "<1",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -29801,7 +31554,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 6,
-    "ag": "5-14"
+    "ag": "5-14",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -29818,7 +31572,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 4,
-    "ag": "<1"
+    "ag": "<1",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -29835,7 +31590,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 5,
-    "ag": "1-4"
+    "ag": "1-4",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -29852,7 +31608,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 5,
-    "ag": "1-4"
+    "ag": "1-4",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -29869,7 +31626,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 6,
-    "ag": "<1"
+    "ag": "<1",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -29886,7 +31644,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 9,
-    "ag": "5-14"
+    "ag": "5-14",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -29903,7 +31662,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 3,
-    "ag": "<1"
+    "ag": "<1",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -29920,7 +31680,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 5,
-    "ag": "1-4"
+    "ag": "1-4",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -29937,7 +31698,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 8,
-    "ag": "30-49"
+    "ag": "30-49",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -29954,7 +31716,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 10,
-    "ag": "neznano"
+    "ag": "neznano",
+    "sx": null
   },
   {
     "s": "d",
@@ -29971,7 +31734,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 10,
-    "ag": "15-29"
+    "ag": "15-29",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -29988,7 +31752,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 5,
-    "ag": "1-4"
+    "ag": "1-4",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -30005,7 +31770,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 6,
-    "ag": "1-4"
+    "ag": "1-4",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -30022,7 +31788,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 7,
-    "ag": "1-4"
+    "ag": "1-4",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -30039,7 +31806,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 7,
-    "ag": "5-14"
+    "ag": "5-14",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -30056,7 +31824,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 9,
-    "ag": "1-4"
+    "ag": "1-4",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -30073,7 +31842,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 8,
-    "ag": "1-4"
+    "ag": "1-4",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -30090,7 +31860,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 10,
-    "ag": "70-89"
+    "ag": "70-89",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -30107,7 +31878,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 9,
-    "ag": "5-14"
+    "ag": "5-14",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -30124,7 +31896,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 4,
-    "ag": "<1"
+    "ag": "<1",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -30141,7 +31914,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 5,
-    "ag": "<1"
+    "ag": "<1",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -30158,7 +31932,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 9,
-    "ag": "1-4"
+    "ag": "1-4",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -30175,7 +31950,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 5,
-    "ag": "50-69"
+    "ag": "50-69",
+    "sx": null
   },
   {
     "s": "d",
@@ -30192,7 +31968,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 6,
-    "ag": "<1"
+    "ag": "<1",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -30209,7 +31986,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 7,
-    "ag": "1-4"
+    "ag": "1-4",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -30226,7 +32004,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 12,
-    "ag": "50-69"
+    "ag": "50-69",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -30243,7 +32022,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 5,
-    "ag": "5-14"
+    "ag": "5-14",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -30260,7 +32040,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 7,
-    "ag": "1-4"
+    "ag": "1-4",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -30277,7 +32058,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 1,
-    "ag": "<1"
+    "ag": "<1",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -30294,7 +32076,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 11,
-    "ag": "30-49"
+    "ag": "30-49",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -30311,7 +32094,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 12,
-    "ag": "<1"
+    "ag": "<1",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -30328,7 +32112,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 5,
-    "ag": "1-4"
+    "ag": "1-4",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -30345,7 +32130,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 9,
-    "ag": "1-4"
+    "ag": "1-4",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -30362,7 +32148,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 8,
-    "ag": "1-4"
+    "ag": "1-4",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -30379,7 +32166,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 10,
-    "ag": "30-49"
+    "ag": "30-49",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -30396,7 +32184,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 3,
-    "ag": "1-4"
+    "ag": "1-4",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -30413,7 +32202,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 9,
-    "ag": "1-4"
+    "ag": "1-4",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -30430,7 +32220,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 9,
-    "ag": "5-14"
+    "ag": "5-14",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -30447,7 +32238,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 1,
-    "ag": "30-49"
+    "ag": "30-49",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -30464,7 +32256,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 7,
-    "ag": "<1"
+    "ag": "<1",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -30481,7 +32274,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 5,
-    "ag": "30-49"
+    "ag": "30-49",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -30498,7 +32292,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 6,
-    "ag": "50-69"
+    "ag": "50-69",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -30515,7 +32310,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 10,
-    "ag": "30-49"
+    "ag": "30-49",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -30532,7 +32328,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 4,
-    "ag": "50-69"
+    "ag": "50-69",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -30549,7 +32346,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 9,
-    "ag": "30-49"
+    "ag": "30-49",
+    "sx": "m"
   },
   {
     "s": "m",
@@ -30567,7 +32365,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 2,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "m",
@@ -30584,7 +32383,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 2,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "m",
@@ -30601,7 +32401,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 2,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "m",
@@ -30619,7 +32420,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 2,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "m",
@@ -30637,7 +32439,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 2,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "m",
@@ -30652,7 +32455,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 2,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "m",
@@ -30669,7 +32473,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 2,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "m",
@@ -30684,7 +32489,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 2,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "m",
@@ -30701,7 +32507,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 6,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "m",
@@ -30716,7 +32523,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 5,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "m",
@@ -30733,7 +32541,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 11,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "m",
@@ -30748,7 +32557,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 11,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "m",
@@ -30766,7 +32576,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 11,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "m",
@@ -30783,7 +32594,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 11,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "m",
@@ -30800,7 +32612,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 11,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -30817,7 +32630,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 1,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -30834,7 +32648,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 10,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -30851,7 +32666,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 4,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -30868,7 +32684,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 3,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -30885,7 +32702,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 7,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -30902,7 +32720,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 8,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -30919,7 +32738,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 1,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -30936,7 +32756,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 5,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -30953,7 +32774,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 6,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -30970,7 +32792,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 10,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -30987,7 +32810,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 5,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -31004,7 +32828,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 12,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -31021,7 +32846,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 12,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -31038,7 +32864,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 6,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -31055,7 +32882,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 8,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -31072,7 +32900,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 1,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -31089,7 +32918,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 4,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -31106,7 +32936,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 3,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -31123,7 +32954,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 11,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -31140,7 +32972,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 3,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -31157,7 +32990,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 4,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -31174,7 +33008,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 12,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -31191,7 +33026,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 5,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -31208,7 +33044,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 8,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -31225,7 +33062,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 11,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -31242,7 +33080,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 10,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -31259,7 +33098,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 12,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -31276,7 +33116,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 4,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -31293,7 +33134,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 11,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -31310,7 +33152,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 11,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -31327,7 +33170,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 12,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -31344,7 +33188,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 2,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -31361,7 +33206,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 6,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -31378,7 +33224,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 7,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "d",
@@ -31395,7 +33242,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 11,
-    "ag": "1-4"
+    "ag": "1-4",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -31412,7 +33260,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 11,
-    "ag": "5-14"
+    "ag": "5-14",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -31429,7 +33278,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 11,
-    "ag": "30-49"
+    "ag": "30-49",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -31446,7 +33296,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 7,
-    "ag": "1-4"
+    "ag": "1-4",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -31463,7 +33314,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 11,
-    "ag": "50-69"
+    "ag": "50-69",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -31480,7 +33332,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 12,
-    "ag": "50-69"
+    "ag": "50-69",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -31497,7 +33350,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 7,
-    "ag": "neznano"
+    "ag": "neznano",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -31514,7 +33368,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 8,
-    "ag": "<1"
+    "ag": "<1",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -31531,7 +33386,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 8,
-    "ag": "50-69"
+    "ag": "50-69",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -31548,7 +33404,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 12,
-    "ag": "15-29"
+    "ag": "15-29",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -31565,7 +33422,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 10,
-    "ag": "5-14"
+    "ag": "5-14",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -31582,7 +33440,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 7,
-    "ag": "<1"
+    "ag": "<1",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -31599,7 +33458,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 6,
-    "ag": "neznano"
+    "ag": "neznano",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -31616,7 +33476,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 4,
-    "ag": "15-29"
+    "ag": "15-29",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -31633,7 +33494,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 6,
-    "ag": "5-14"
+    "ag": "5-14",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -31650,7 +33512,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 10,
-    "ag": "1-4"
+    "ag": "1-4",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -31667,7 +33530,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 11,
-    "ag": "<1"
+    "ag": "<1",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -31684,7 +33548,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": null,
-    "ag": "15-29"
+    "ag": "15-29",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -31701,7 +33566,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 6,
-    "ag": "15-29"
+    "ag": "15-29",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -31718,7 +33584,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 6,
-    "ag": "1-4"
+    "ag": "1-4",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -31735,7 +33602,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 10,
-    "ag": "5-14"
+    "ag": "5-14",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -31752,7 +33620,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 12,
-    "ag": "50-69"
+    "ag": "50-69",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -31769,7 +33638,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 2,
-    "ag": "<1"
+    "ag": "<1",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -31786,7 +33656,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 2,
-    "ag": "30-49"
+    "ag": "30-49",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -31803,7 +33674,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 9,
-    "ag": "15-29"
+    "ag": "15-29",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -31820,7 +33692,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 3,
-    "ag": "30-49"
+    "ag": "30-49",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -31837,7 +33710,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 7,
-    "ag": "1-4"
+    "ag": "1-4",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -31854,7 +33728,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 3,
-    "ag": "<1"
+    "ag": "<1",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -31871,7 +33746,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 7,
-    "ag": "<1"
+    "ag": "<1",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -31888,7 +33764,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 1,
-    "ag": "<1"
+    "ag": "<1",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -31905,7 +33782,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 10,
-    "ag": "50-69"
+    "ag": "50-69",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -31922,7 +33800,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 10,
-    "ag": "1-4"
+    "ag": "1-4",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -31939,7 +33818,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 7,
-    "ag": "1-4"
+    "ag": "1-4",
+    "sx": null
   },
   {
     "s": "d",
@@ -31956,7 +33836,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 10,
-    "ag": "15-29"
+    "ag": "15-29",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -31973,7 +33854,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 3,
-    "ag": "30-49"
+    "ag": "30-49",
+    "sx": "m"
   },
   {
     "s": "m",
@@ -31990,7 +33872,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 5,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "m",
@@ -32007,7 +33890,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 9,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "m",
@@ -32024,7 +33908,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 9,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "m",
@@ -32041,7 +33926,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 1,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "m",
@@ -32058,7 +33944,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 11,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "m",
@@ -32075,7 +33962,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 2,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "m",
@@ -32092,7 +33980,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 2,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -32109,7 +33998,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 5,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -32126,7 +34016,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 10,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -32143,7 +34034,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 9,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -32160,7 +34052,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 10,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -32177,7 +34070,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 2,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -32194,7 +34088,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 7,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -32211,7 +34106,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 6,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -32228,7 +34124,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 3,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -32245,7 +34142,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 4,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -32262,7 +34160,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 6,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -32279,7 +34178,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 3,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -32296,7 +34196,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 8,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -32313,7 +34214,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 2,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "d",
@@ -32330,7 +34232,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 1,
-    "ag": "30-49"
+    "ag": "30-49",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -32347,7 +34250,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 8,
-    "ag": "30-49"
+    "ag": "30-49",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -32364,7 +34268,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 8,
-    "ag": "<1"
+    "ag": "<1",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -32381,7 +34286,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 5,
-    "ag": "70-89"
+    "ag": "70-89",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -32398,7 +34304,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 7,
-    "ag": "<1"
+    "ag": "<1",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -32415,7 +34322,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 3,
-    "ag": "30-49"
+    "ag": "30-49",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -32432,7 +34340,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 1,
-    "ag": "1-4"
+    "ag": "1-4",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -32449,7 +34358,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 3,
-    "ag": "neznano"
+    "ag": "neznano",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -32466,7 +34376,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 9,
-    "ag": "5-14"
+    "ag": "5-14",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -32483,7 +34394,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 11,
-    "ag": "30-49"
+    "ag": "30-49",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -32500,7 +34412,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 7,
-    "ag": "1-4"
+    "ag": "1-4",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -32517,7 +34430,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 2,
-    "ag": "30-49"
+    "ag": "30-49",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -32534,7 +34448,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 5,
-    "ag": "30-49"
+    "ag": "30-49",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -32551,7 +34466,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 6,
-    "ag": "1-4"
+    "ag": "1-4",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -32568,7 +34484,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 4,
-    "ag": "50-69"
+    "ag": "50-69",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -32585,7 +34502,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 7,
-    "ag": "1-4"
+    "ag": "1-4",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -32602,7 +34520,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 9,
-    "ag": "50-69"
+    "ag": "50-69",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -32619,7 +34538,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 11,
-    "ag": "30-49"
+    "ag": "30-49",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -32636,7 +34556,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 2,
-    "ag": "70-89"
+    "ag": "70-89",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -32653,7 +34574,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 1,
-    "ag": "neznano"
+    "ag": "neznano",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -32670,7 +34592,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 12,
-    "ag": "30-49"
+    "ag": "30-49",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -32687,7 +34610,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 6,
-    "ag": "<1"
+    "ag": "<1",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -32704,7 +34628,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 6,
-    "ag": "5-14"
+    "ag": "5-14",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -32721,7 +34646,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 9,
-    "ag": "1-4"
+    "ag": "1-4",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -32738,7 +34664,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 9,
-    "ag": "30-49"
+    "ag": "30-49",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -32755,7 +34682,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 5,
-    "ag": "70-89"
+    "ag": "70-89",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -32772,7 +34700,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 7,
-    "ag": "1-4"
+    "ag": "1-4",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -32789,7 +34718,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 4,
-    "ag": "30-49"
+    "ag": "30-49",
+    "sx": "m"
   },
   {
     "s": "m",
@@ -32806,7 +34736,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 2,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "m",
@@ -32823,7 +34754,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 2,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "m",
@@ -32840,7 +34772,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 2,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "m",
@@ -32858,7 +34791,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 2,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "m",
@@ -32875,7 +34809,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 2,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "m",
@@ -32892,7 +34827,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 2,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "m",
@@ -32909,7 +34845,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 2,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "m",
@@ -32926,7 +34863,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 2,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "m",
@@ -32943,7 +34881,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 2,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "m",
@@ -32960,7 +34899,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 2,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "m",
@@ -32975,7 +34915,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 1,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -32992,7 +34933,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 8,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -33009,7 +34951,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 1,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -33026,7 +34969,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 8,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -33043,7 +34987,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 3,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -33060,7 +35005,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 3,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -33077,7 +35023,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 3,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -33094,7 +35041,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 9,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -33111,7 +35059,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 5,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -33128,7 +35077,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 10,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -33145,7 +35095,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 11,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -33162,7 +35113,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 10,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -33179,7 +35131,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 2,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -33196,7 +35149,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 6,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -33213,7 +35167,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 10,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -33230,7 +35185,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 2,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -33247,7 +35203,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 7,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -33264,7 +35221,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 1,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -33281,7 +35239,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 6,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "d",
@@ -33298,7 +35257,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 11,
-    "ag": "15-29"
+    "ag": "15-29",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -33315,7 +35275,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 4,
-    "ag": "neznano"
+    "ag": "neznano",
+    "sx": null
   },
   {
     "s": "d",
@@ -33332,7 +35293,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 4,
-    "ag": "50-69"
+    "ag": "50-69",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -33349,7 +35311,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 1,
-    "ag": "15-29"
+    "ag": "15-29",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -33366,7 +35329,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 11,
-    "ag": "50-69"
+    "ag": "50-69",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -33383,7 +35347,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 4,
-    "ag": "<1"
+    "ag": "<1",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -33400,7 +35365,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 4,
-    "ag": "1-4"
+    "ag": "1-4",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -33417,7 +35383,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 11,
-    "ag": "5-14"
+    "ag": "5-14",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -33434,7 +35401,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 4,
-    "ag": "15-29"
+    "ag": "15-29",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -33451,7 +35419,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 8,
-    "ag": "30-49"
+    "ag": "30-49",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -33468,7 +35437,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 12,
-    "ag": "5-14"
+    "ag": "5-14",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -33485,7 +35455,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 8,
-    "ag": "1-4"
+    "ag": "1-4",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -33502,7 +35473,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 7,
-    "ag": "30-49"
+    "ag": "30-49",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -33519,7 +35491,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 4,
-    "ag": "30-49"
+    "ag": "30-49",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -33536,7 +35509,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 2,
-    "ag": "50-69"
+    "ag": "50-69",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -33553,7 +35527,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 9,
-    "ag": "50-69"
+    "ag": "50-69",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -33570,7 +35545,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 1,
-    "ag": "5-14"
+    "ag": "5-14",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -33587,7 +35563,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 9,
-    "ag": "1-4"
+    "ag": "1-4",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -33604,7 +35581,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 7,
-    "ag": "neznano"
+    "ag": "neznano",
+    "sx": null
   },
   {
     "s": "d",
@@ -33621,7 +35599,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 11,
-    "ag": "<1"
+    "ag": "<1",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -33638,7 +35617,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 6,
-    "ag": "50-69"
+    "ag": "50-69",
+    "sx": "f"
   },
   {
     "s": "b",
@@ -33655,7 +35635,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 3,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -33672,7 +35653,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 5,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -33687,7 +35669,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 8,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -33704,7 +35687,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 9,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -33721,7 +35705,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 6,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -33738,7 +35723,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 4,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -33755,7 +35741,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 2,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -33772,7 +35759,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 3,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -33789,7 +35777,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 12,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -33806,7 +35795,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 9,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -33823,7 +35813,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 6,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -33840,7 +35831,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 1,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -33857,7 +35849,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 11,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -33874,7 +35867,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 7,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -33891,7 +35885,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 7,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -33908,7 +35903,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 6,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -33925,7 +35921,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 8,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -33942,7 +35939,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 11,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -33959,7 +35957,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 1,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -33976,7 +35975,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 2,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -33993,7 +35993,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 1,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -34010,7 +36011,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 8,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -34027,7 +36029,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 6,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "d",
@@ -34044,7 +36047,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 10,
-    "ag": "30-49"
+    "ag": "30-49",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -34061,7 +36065,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 12,
-    "ag": "15-29"
+    "ag": "15-29",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -34078,7 +36083,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 3,
-    "ag": "50-69"
+    "ag": "50-69",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -34095,7 +36101,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 9,
-    "ag": "<1"
+    "ag": "<1",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -34112,7 +36119,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 9,
-    "ag": "1-4"
+    "ag": "1-4",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -34129,7 +36137,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 10,
-    "ag": "30-49"
+    "ag": "30-49",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -34146,7 +36155,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 12,
-    "ag": "15-29"
+    "ag": "15-29",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -34163,7 +36173,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 8,
-    "ag": "<1"
+    "ag": "<1",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -34180,7 +36191,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 8,
-    "ag": "5-14"
+    "ag": "5-14",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -34197,7 +36209,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 9,
-    "ag": "30-49"
+    "ag": "30-49",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -34214,7 +36227,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 7,
-    "ag": "<1"
+    "ag": "<1",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -34231,7 +36245,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 4,
-    "ag": "<1"
+    "ag": "<1",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -34248,7 +36263,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 12,
-    "ag": "30-49"
+    "ag": "30-49",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -34265,7 +36281,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 11,
-    "ag": "5-14"
+    "ag": "5-14",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -34282,7 +36299,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 6,
-    "ag": "<1"
+    "ag": "<1",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -34299,7 +36317,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 8,
-    "ag": "1-4"
+    "ag": "1-4",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -34316,7 +36335,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 1,
-    "ag": "1-4"
+    "ag": "1-4",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -34333,7 +36353,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 1,
-    "ag": "30-49"
+    "ag": "30-49",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -34350,7 +36371,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 10,
-    "ag": "1-4"
+    "ag": "1-4",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -34367,7 +36389,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 4,
-    "ag": "30-49"
+    "ag": "30-49",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -34384,7 +36407,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 9,
-    "ag": "1-4"
+    "ag": "1-4",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -34401,7 +36425,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 12,
-    "ag": "1-4"
+    "ag": "1-4",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -34418,7 +36443,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 8,
-    "ag": "50-69"
+    "ag": "50-69",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -34435,7 +36461,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 9,
-    "ag": "30-49"
+    "ag": "30-49",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -34452,7 +36479,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 9,
-    "ag": "50-69"
+    "ag": "50-69",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -34469,7 +36497,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 1,
-    "ag": "50-69"
+    "ag": "50-69",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -34486,7 +36515,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 10,
-    "ag": "50-69"
+    "ag": "50-69",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -34503,7 +36533,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 8,
-    "ag": "70-89"
+    "ag": "70-89",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -34520,7 +36551,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 1,
-    "ag": "<1"
+    "ag": "<1",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -34537,7 +36569,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 6,
-    "ag": "70-89"
+    "ag": "70-89",
+    "sx": null
   },
   {
     "s": "d",
@@ -34554,7 +36587,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 6,
-    "ag": "1-4"
+    "ag": "1-4",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -34571,7 +36605,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 8,
-    "ag": "30-49"
+    "ag": "30-49",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -34588,7 +36623,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 1,
-    "ag": "5-14"
+    "ag": "5-14",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -34605,7 +36641,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 10,
-    "ag": "15-29"
+    "ag": "15-29",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -34622,7 +36659,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 4,
-    "ag": "30-49"
+    "ag": "30-49",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -34639,7 +36677,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 8,
-    "ag": "50-69"
+    "ag": "50-69",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -34656,7 +36695,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 2,
-    "ag": "30-49"
+    "ag": "30-49",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -34673,7 +36713,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 6,
-    "ag": "50-69"
+    "ag": "50-69",
+    "sx": "m"
   },
   {
     "s": "m",
@@ -34690,7 +36731,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 2,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "m",
@@ -34708,7 +36750,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 2,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "m",
@@ -34726,7 +36769,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 2,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "m",
@@ -34743,7 +36787,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 2,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "m",
@@ -34760,7 +36805,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 2,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "m",
@@ -34775,7 +36821,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 1,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "m",
@@ -34792,7 +36839,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 2,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -34809,7 +36857,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 11,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -34826,7 +36875,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 5,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -34843,7 +36893,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 4,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -34860,7 +36911,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 9,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -34877,7 +36929,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 4,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -34894,7 +36947,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 6,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -34911,7 +36965,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 2,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -34928,7 +36983,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 1,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -34945,7 +37001,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 4,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -34962,7 +37019,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 5,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -34979,7 +37037,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 8,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -34996,7 +37055,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 8,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -35013,7 +37073,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 2,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -35030,7 +37091,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 11,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -35047,7 +37109,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 3,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -35064,7 +37127,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 10,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -35081,7 +37145,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 3,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -35098,7 +37163,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 5,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -35115,7 +37181,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 8,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "d",
@@ -35132,7 +37199,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 12,
-    "ag": "30-49"
+    "ag": "30-49",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -35149,7 +37217,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 5,
-    "ag": "<1"
+    "ag": "<1",
+    "sx": null
   },
   {
     "s": "d",
@@ -35166,7 +37235,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 5,
-    "ag": "50-69"
+    "ag": "50-69",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -35183,7 +37253,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 5,
-    "ag": "<1"
+    "ag": "<1",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -35200,7 +37271,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 4,
-    "ag": "1-4"
+    "ag": "1-4",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -35217,7 +37289,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 11,
-    "ag": "50-69"
+    "ag": "50-69",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -35234,7 +37307,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 2,
-    "ag": "15-29"
+    "ag": "15-29",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -35251,7 +37325,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 6,
-    "ag": "50-69"
+    "ag": "50-69",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -35268,7 +37343,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 4,
-    "ag": "neznano"
+    "ag": "neznano",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -35285,7 +37361,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 5,
-    "ag": "30-49"
+    "ag": "30-49",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -35302,7 +37379,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 4,
-    "ag": "<1"
+    "ag": "<1",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -35319,7 +37397,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 2,
-    "ag": "30-49"
+    "ag": "30-49",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -35336,7 +37415,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 9,
-    "ag": "50-69"
+    "ag": "50-69",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -35353,7 +37433,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 5,
-    "ag": "15-29"
+    "ag": "15-29",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -35370,7 +37451,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 5,
-    "ag": "30-49"
+    "ag": "30-49",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -35387,7 +37469,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 6,
-    "ag": "neznano"
+    "ag": "neznano",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -35404,7 +37487,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 6,
-    "ag": "neznano"
+    "ag": "neznano",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -35421,7 +37505,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 5,
-    "ag": "<1"
+    "ag": "<1",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -35438,7 +37523,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 5,
-    "ag": "neznano"
+    "ag": "neznano",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -35455,7 +37541,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 10,
-    "ag": "30-49"
+    "ag": "30-49",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -35472,7 +37559,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 12,
-    "ag": "70-89"
+    "ag": "70-89",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -35489,7 +37577,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 5,
-    "ag": "30-49"
+    "ag": "30-49",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -35506,7 +37595,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 6,
-    "ag": "15-29"
+    "ag": "15-29",
+    "sx": "f"
   },
   {
     "s": "m",
@@ -35523,7 +37613,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 2,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "m",
@@ -35540,7 +37631,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 2,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "m",
@@ -35557,7 +37649,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 2,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "m",
@@ -35575,7 +37668,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 2,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "m",
@@ -35592,7 +37686,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 2,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "m",
@@ -35610,7 +37705,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 2,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "m",
@@ -35627,7 +37723,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 2,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "m",
@@ -35644,7 +37741,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 2,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "m",
@@ -35661,7 +37759,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 2,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -35678,7 +37777,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 5,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -35695,7 +37795,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 5,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -35712,7 +37813,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 10,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -35729,7 +37831,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 3,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -35746,7 +37849,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 10,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -35763,7 +37867,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 8,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -35780,7 +37885,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 4,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -35797,7 +37903,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 1,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -35814,7 +37921,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 4,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -35831,7 +37939,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 5,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -35848,7 +37957,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 8,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -35865,7 +37975,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 12,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -35882,7 +37993,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 12,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "d",
@@ -35899,7 +38011,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 3,
-    "ag": "1-4"
+    "ag": "1-4",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -35916,7 +38029,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 9,
-    "ag": "1-4"
+    "ag": "1-4",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -35933,7 +38047,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 6,
-    "ag": "<1"
+    "ag": "<1",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -35950,7 +38065,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 7,
-    "ag": "1-4"
+    "ag": "1-4",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -35967,7 +38083,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 1,
-    "ag": "50-69"
+    "ag": "50-69",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -35984,7 +38101,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 11,
-    "ag": "15-29"
+    "ag": "15-29",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -36001,7 +38119,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 10,
-    "ag": "<1"
+    "ag": "<1",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -36018,7 +38137,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 8,
-    "ag": "50-69"
+    "ag": "50-69",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -36035,7 +38155,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 9,
-    "ag": "1-4"
+    "ag": "1-4",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -36052,7 +38173,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 12,
-    "ag": "30-49"
+    "ag": "30-49",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -36069,7 +38191,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 9,
-    "ag": "15-29"
+    "ag": "15-29",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -36086,7 +38209,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 8,
-    "ag": "<1"
+    "ag": "<1",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -36103,7 +38227,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 8,
-    "ag": "1-4"
+    "ag": "1-4",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -36120,7 +38245,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 8,
-    "ag": "5-14"
+    "ag": "5-14",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -36137,7 +38263,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 8,
-    "ag": "70-89"
+    "ag": "70-89",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -36154,7 +38281,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 3,
-    "ag": "30-49"
+    "ag": "30-49",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -36171,7 +38299,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 8,
-    "ag": "50-69"
+    "ag": "50-69",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -36188,7 +38317,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 11,
-    "ag": "1-4"
+    "ag": "1-4",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -36205,7 +38335,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 4,
-    "ag": "1-4"
+    "ag": "1-4",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -36222,7 +38353,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 9,
-    "ag": "30-49"
+    "ag": "30-49",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -36239,7 +38371,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 1,
-    "ag": "<1"
+    "ag": "<1",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -36256,7 +38389,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 6,
-    "ag": "1-4"
+    "ag": "1-4",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -36273,7 +38407,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 6,
-    "ag": "30-49"
+    "ag": "30-49",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -36290,7 +38425,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 6,
-    "ag": "<1"
+    "ag": "<1",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -36307,7 +38443,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 7,
-    "ag": "1-4"
+    "ag": "1-4",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -36324,7 +38461,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 8,
-    "ag": "30-49"
+    "ag": "30-49",
+    "sx": "m"
   },
   {
     "s": "m",
@@ -36341,7 +38479,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 11,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "m",
@@ -36358,7 +38497,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 2,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "m",
@@ -36375,7 +38515,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 2,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "m",
@@ -36392,7 +38533,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 2,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "m",
@@ -36409,7 +38551,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 2,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "m",
@@ -36426,7 +38569,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 2,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "m",
@@ -36443,7 +38587,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 2,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "m",
@@ -36460,7 +38605,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 2,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "m",
@@ -36478,7 +38624,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 2,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "m",
@@ -36495,7 +38642,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 2,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "m",
@@ -36513,7 +38661,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 11,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "m",
@@ -36531,7 +38680,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 11,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "m",
@@ -36549,7 +38699,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 11,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "m",
@@ -36566,7 +38717,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 11,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -36583,7 +38735,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 1,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -36600,7 +38753,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 11,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -36617,7 +38771,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 7,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -36634,7 +38789,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 4,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -36651,7 +38807,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 3,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -36668,7 +38825,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 8,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -36685,7 +38843,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 7,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -36702,7 +38861,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 9,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -36719,7 +38879,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 2,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -36736,7 +38897,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 8,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -36753,7 +38915,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 3,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -36770,7 +38933,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 7,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -36787,7 +38951,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 10,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -36804,7 +38969,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 12,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -36821,7 +38987,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 8,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -36838,7 +39005,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 11,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "d",
@@ -36855,7 +39023,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 10,
-    "ag": "50-69"
+    "ag": "50-69",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -36872,7 +39041,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 12,
-    "ag": "15-29"
+    "ag": "15-29",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -36889,7 +39059,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 4,
-    "ag": "70-89"
+    "ag": "70-89",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -36906,7 +39077,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 8,
-    "ag": "1-4"
+    "ag": "1-4",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -36923,7 +39095,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 11,
-    "ag": "30-49"
+    "ag": "30-49",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -36940,7 +39113,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 3,
-    "ag": "15-29"
+    "ag": "15-29",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -36957,7 +39131,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 9,
-    "ag": "30-49"
+    "ag": "30-49",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -36974,7 +39149,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 9,
-    "ag": "1-4"
+    "ag": "1-4",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -36991,7 +39167,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 3,
-    "ag": "30-49"
+    "ag": "30-49",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -37008,7 +39185,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 6,
-    "ag": "15-29"
+    "ag": "15-29",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -37025,7 +39203,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 9,
-    "ag": "1-4"
+    "ag": "1-4",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -37042,7 +39221,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 11,
-    "ag": "5-14"
+    "ag": "5-14",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -37059,7 +39239,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 5,
-    "ag": "30-49"
+    "ag": "30-49",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -37076,7 +39257,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 2,
-    "ag": "50-69"
+    "ag": "50-69",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -37093,7 +39275,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 5,
-    "ag": "<1"
+    "ag": "<1",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -37110,7 +39293,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 1,
-    "ag": "neznano"
+    "ag": "neznano",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -37127,7 +39311,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 7,
-    "ag": "1-4"
+    "ag": "1-4",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -37144,7 +39329,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 7,
-    "ag": "50-69"
+    "ag": "50-69",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -37161,7 +39347,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 3,
-    "ag": "1-4"
+    "ag": "1-4",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -37178,7 +39365,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 5,
-    "ag": "5-14"
+    "ag": "5-14",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -37195,7 +39383,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 11,
-    "ag": "neznano"
+    "ag": "neznano",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -37212,7 +39401,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 3,
-    "ag": "50-69"
+    "ag": "50-69",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -37229,7 +39419,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 4,
-    "ag": "1-4"
+    "ag": "1-4",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -37246,7 +39437,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 3,
-    "ag": "<1"
+    "ag": "<1",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -37263,7 +39455,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 8,
-    "ag": "1-4"
+    "ag": "1-4",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -37280,7 +39473,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 11,
-    "ag": "5-14"
+    "ag": "5-14",
+    "sx": "f"
   },
   {
     "s": "m",
@@ -37297,7 +39491,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 1,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "m",
@@ -37315,7 +39510,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 1,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "m",
@@ -37332,7 +39528,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 1,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "m",
@@ -37349,7 +39546,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 1,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -37366,7 +39564,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 10,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -37383,7 +39582,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 8,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -37400,7 +39600,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 9,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -37417,7 +39618,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 5,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -37434,7 +39636,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 8,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -37451,7 +39654,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 10,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -37468,7 +39672,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 12,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -37485,7 +39690,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 1,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -37502,7 +39708,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 3,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -37519,7 +39726,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 8,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -37536,7 +39744,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 11,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -37553,7 +39762,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 4,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -37570,7 +39780,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 6,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "d",
@@ -37585,7 +39796,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 12,
-    "ag": "30-49"
+    "ag": "30-49",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -37602,7 +39814,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 12,
-    "ag": "70-89"
+    "ag": "70-89",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -37619,7 +39832,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 8,
-    "ag": "1-4"
+    "ag": "1-4",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -37636,7 +39850,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 9,
-    "ag": "1-4"
+    "ag": "1-4",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -37653,7 +39868,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 8,
-    "ag": "1-4"
+    "ag": "1-4",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -37670,7 +39886,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 1,
-    "ag": "50-69"
+    "ag": "50-69",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -37687,7 +39904,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 2,
-    "ag": "30-49"
+    "ag": "30-49",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -37704,7 +39922,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 9,
-    "ag": "50-69"
+    "ag": "50-69",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -37721,7 +39940,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 8,
-    "ag": "<1"
+    "ag": "<1",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -37738,7 +39958,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 2,
-    "ag": "50-69"
+    "ag": "50-69",
+    "sx": "m"
   },
   {
     "s": "m",
@@ -37756,7 +39977,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 2,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "m",
@@ -37773,7 +39995,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 2,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "m",
@@ -37790,7 +40013,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 2,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "m",
@@ -37807,7 +40031,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 5,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "m",
@@ -37825,7 +40050,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 5,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -37842,7 +40068,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 2,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -37859,7 +40086,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 8,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -37876,7 +40104,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 2,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -37893,7 +40122,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 1,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -37910,7 +40140,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 8,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -37927,7 +40158,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": true,
     "mo": 2,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -37944,7 +40176,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": true,
     "mo": 2,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -37961,7 +40194,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 9,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -37978,7 +40212,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 5,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -37995,7 +40230,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 8,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -38012,7 +40248,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 5,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -38029,7 +40266,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 11,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -38046,7 +40284,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 3,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -38063,7 +40302,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 3,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -38080,7 +40320,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 4,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -38097,7 +40338,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 7,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "d",
@@ -38114,7 +40356,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 8,
-    "ag": "1-4"
+    "ag": "1-4",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -38131,7 +40374,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 6,
-    "ag": "50-69"
+    "ag": "50-69",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -38148,7 +40392,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 2,
-    "ag": "30-49"
+    "ag": "30-49",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -38165,7 +40410,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 2,
-    "ag": "<1"
+    "ag": "<1",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -38182,7 +40428,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 2,
-    "ag": "neznano"
+    "ag": "neznano",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -38199,7 +40446,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 6,
-    "ag": "<1"
+    "ag": "<1",
+    "sx": null
   },
   {
     "s": "d",
@@ -38216,7 +40464,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 9,
-    "ag": "15-29"
+    "ag": "15-29",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -38233,7 +40482,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 9,
-    "ag": "5-14"
+    "ag": "5-14",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -38250,7 +40500,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 4,
-    "ag": "<1"
+    "ag": "<1",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -38267,7 +40518,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 7,
-    "ag": "<1"
+    "ag": "<1",
+    "sx": null
   },
   {
     "s": "m",
@@ -38285,7 +40537,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 2,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "m",
@@ -38302,7 +40555,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 2,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "m",
@@ -38320,7 +40574,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 5,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "m",
@@ -38338,7 +40593,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 8,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -38355,7 +40611,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 4,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -38372,7 +40629,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 12,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -38389,7 +40647,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 6,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -38406,7 +40665,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 11,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -38423,7 +40683,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 10,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -38440,7 +40701,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 4,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -38457,7 +40719,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 9,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -38474,7 +40737,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 9,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -38491,7 +40755,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 5,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -38508,7 +40773,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 7,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -38525,7 +40791,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 4,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -38542,7 +40809,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 5,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -38559,7 +40827,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 10,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -38576,7 +40845,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 12,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -38593,7 +40863,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 11,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -38610,7 +40881,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 3,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -38627,7 +40899,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 3,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -38644,7 +40917,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 10,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "d",
@@ -38661,7 +40935,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 10,
-    "ag": "1-4"
+    "ag": "1-4",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -38678,7 +40953,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 5,
-    "ag": "1-4"
+    "ag": "1-4",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -38695,7 +40971,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 11,
-    "ag": "50-69"
+    "ag": "50-69",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -38712,7 +40989,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 2,
-    "ag": "30-49"
+    "ag": "30-49",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -38729,7 +41007,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 12,
-    "ag": "50-69"
+    "ag": "50-69",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -38746,7 +41025,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 8,
-    "ag": "15-29"
+    "ag": "15-29",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -38763,7 +41043,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 4,
-    "ag": "1-4"
+    "ag": "1-4",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -38780,7 +41061,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 5,
-    "ag": "30-49"
+    "ag": "30-49",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -38797,7 +41079,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 4,
-    "ag": "50-69"
+    "ag": "50-69",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -38814,7 +41097,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 5,
-    "ag": "neznano"
+    "ag": "neznano",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -38831,7 +41115,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 3,
-    "ag": "<1"
+    "ag": "<1",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -38848,7 +41133,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 8,
-    "ag": "neznano"
+    "ag": "neznano",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -38865,7 +41151,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 10,
-    "ag": "50-69"
+    "ag": "50-69",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -38882,7 +41169,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 1,
-    "ag": "1-4"
+    "ag": "1-4",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -38899,7 +41187,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 8,
-    "ag": "70-89"
+    "ag": "70-89",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -38916,7 +41205,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 5,
-    "ag": "neznano"
+    "ag": "neznano",
+    "sx": null
   },
   {
     "s": "d",
@@ -38933,7 +41223,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 8,
-    "ag": "5-14"
+    "ag": "5-14",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -38950,7 +41241,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 9,
-    "ag": "15-29"
+    "ag": "15-29",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -38967,7 +41259,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 12,
-    "ag": "15-29"
+    "ag": "15-29",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -38984,7 +41277,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 3,
-    "ag": "<1"
+    "ag": "<1",
+    "sx": null
   },
   {
     "s": "d",
@@ -39001,7 +41295,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 8,
-    "ag": "30-49"
+    "ag": "30-49",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -39018,7 +41313,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 8,
-    "ag": "<1"
+    "ag": "<1",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -39035,7 +41331,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 7,
-    "ag": "30-49"
+    "ag": "30-49",
+    "sx": "m"
   },
   {
     "s": "m",
@@ -39053,7 +41350,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 11,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "m",
@@ -39070,7 +41368,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 11,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -39087,7 +41386,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 9,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -39104,7 +41404,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 3,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -39121,7 +41422,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 4,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -39138,7 +41440,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 10,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -39155,7 +41458,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 8,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -39172,7 +41476,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 9,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -39189,7 +41494,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 9,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -39206,7 +41512,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 6,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -39223,7 +41530,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 9,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -39240,7 +41548,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 8,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -39257,7 +41566,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 11,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -39274,7 +41584,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 12,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -39291,7 +41602,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 1,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "d",
@@ -39308,7 +41620,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 5,
-    "ag": "50-69"
+    "ag": "50-69",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -39325,7 +41638,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 5,
-    "ag": "50-69"
+    "ag": "50-69",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -39342,7 +41656,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 10,
-    "ag": "15-29"
+    "ag": "15-29",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -39359,7 +41674,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 12,
-    "ag": "<1"
+    "ag": "<1",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -39376,7 +41692,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 12,
-    "ag": "30-49"
+    "ag": "30-49",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -39393,7 +41710,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 5,
-    "ag": "<1"
+    "ag": "<1",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -39410,7 +41728,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 2,
-    "ag": "30-49"
+    "ag": "30-49",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -39427,7 +41746,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 1,
-    "ag": "15-29"
+    "ag": "15-29",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -39444,7 +41764,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 11,
-    "ag": "50-69"
+    "ag": "50-69",
+    "sx": "m"
   },
   {
     "s": "m",
@@ -39462,7 +41783,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 2,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "m",
@@ -39480,7 +41802,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 1,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -39497,7 +41820,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 1,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -39514,7 +41838,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 12,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -39531,7 +41856,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 3,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -39548,7 +41874,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 5,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -39565,7 +41892,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 3,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -39582,7 +41910,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": true,
     "mo": 4,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -39599,7 +41928,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": true,
     "mo": 4,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -39616,7 +41946,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 5,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -39633,7 +41964,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 2,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -39650,7 +41982,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 12,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -39667,7 +42000,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 10,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -39684,7 +42018,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 12,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "d",
@@ -39701,7 +42036,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 10,
-    "ag": "1-4"
+    "ag": "1-4",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -39718,7 +42054,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 7,
-    "ag": "50-69"
+    "ag": "50-69",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -39735,7 +42072,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 3,
-    "ag": "30-49"
+    "ag": "30-49",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -39752,7 +42090,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 8,
-    "ag": "5-14"
+    "ag": "5-14",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -39769,7 +42108,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 12,
-    "ag": "1-4"
+    "ag": "1-4",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -39786,7 +42126,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 4,
-    "ag": "70-89"
+    "ag": "70-89",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -39803,7 +42144,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 4,
-    "ag": "<1"
+    "ag": "<1",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -39820,7 +42162,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 4,
-    "ag": "<1"
+    "ag": "<1",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -39837,7 +42180,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 7,
-    "ag": "15-29"
+    "ag": "15-29",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -39854,7 +42198,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 3,
-    "ag": "30-49"
+    "ag": "30-49",
+    "sx": "m"
   },
   {
     "s": "m",
@@ -39871,7 +42216,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 1,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "m",
@@ -39889,7 +42235,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 1,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "m",
@@ -39907,7 +42254,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 2,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -39924,7 +42272,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 1,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -39941,7 +42290,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 8,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -39958,7 +42308,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 7,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -39975,7 +42326,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 9,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -39992,7 +42344,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 2,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -40009,7 +42362,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 11,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -40026,7 +42380,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 2,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -40043,7 +42398,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 3,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -40060,7 +42416,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 12,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -40077,7 +42434,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 1,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -40094,7 +42452,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 1,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -40111,7 +42470,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 1,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -40128,7 +42488,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 7,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -40145,7 +42506,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 1,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -40162,7 +42524,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 10,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -40179,7 +42542,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 9,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "d",
@@ -40196,7 +42560,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 4,
-    "ag": "5-14"
+    "ag": "5-14",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -40213,7 +42578,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 10,
-    "ag": "50-69"
+    "ag": "50-69",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -40230,7 +42596,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 3,
-    "ag": "1-4"
+    "ag": "1-4",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -40247,7 +42614,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 3,
-    "ag": "50-69"
+    "ag": "50-69",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -40264,7 +42632,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 9,
-    "ag": "15-29"
+    "ag": "15-29",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -40281,7 +42650,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 4,
-    "ag": "1-4"
+    "ag": "1-4",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -40298,7 +42668,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 1,
-    "ag": "70-89"
+    "ag": "70-89",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -40315,7 +42686,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 9,
-    "ag": "1-4"
+    "ag": "1-4",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -40332,7 +42704,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 10,
-    "ag": "neznano"
+    "ag": "neznano",
+    "sx": null
   },
   {
     "s": "m",
@@ -40350,7 +42723,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 11,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -40367,7 +42741,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 4,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -40384,7 +42759,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 10,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -40401,7 +42777,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 10,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -40418,7 +42795,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 11,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -40435,7 +42813,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 6,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -40452,7 +42831,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 10,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -40469,7 +42849,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 11,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -40486,7 +42867,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 3,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -40503,7 +42885,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 6,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -40520,7 +42903,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 11,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -40537,7 +42921,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 6,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -40554,7 +42939,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 7,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -40571,7 +42957,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 9,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -40588,7 +42975,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 11,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "d",
@@ -40605,7 +42993,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 2,
-    "ag": "30-49"
+    "ag": "30-49",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -40622,7 +43011,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 6,
-    "ag": "1-4"
+    "ag": "1-4",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -40639,7 +43029,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 5,
-    "ag": "5-14"
+    "ag": "5-14",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -40656,7 +43047,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 1,
-    "ag": "30-49"
+    "ag": "30-49",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -40673,7 +43065,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 3,
-    "ag": "50-69"
+    "ag": "50-69",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -40690,7 +43083,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 5,
-    "ag": "30-49"
+    "ag": "30-49",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -40707,7 +43101,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 7,
-    "ag": "1-4"
+    "ag": "1-4",
+    "sx": "m"
   },
   {
     "s": "m",
@@ -40724,7 +43119,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 2,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "m",
@@ -40742,7 +43138,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 2,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "m",
@@ -40759,7 +43156,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 2,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -40776,7 +43174,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": true,
     "mo": 8,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -40793,7 +43192,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": true,
     "mo": 8,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -40810,7 +43210,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 10,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -40827,7 +43228,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 10,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -40844,7 +43246,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 11,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -40861,7 +43264,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 12,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -40878,7 +43282,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 2,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -40895,7 +43300,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 7,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -40912,7 +43318,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 2,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -40929,7 +43336,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 4,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -40946,7 +43354,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 2,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -40963,7 +43372,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 11,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -40980,7 +43390,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 2,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -40997,7 +43408,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 2,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -41014,7 +43426,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 1,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -41031,7 +43444,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 1,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -41048,7 +43462,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 1,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "d",
@@ -41065,7 +43480,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 9,
-    "ag": "<1"
+    "ag": "<1",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -41082,7 +43498,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 5,
-    "ag": "50-69"
+    "ag": "50-69",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -41099,7 +43516,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 5,
-    "ag": "50-69"
+    "ag": "50-69",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -41116,7 +43534,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 5,
-    "ag": "1-4"
+    "ag": "1-4",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -41133,7 +43552,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 12,
-    "ag": "15-29"
+    "ag": "15-29",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -41150,7 +43570,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 9,
-    "ag": "<1"
+    "ag": "<1",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -41167,7 +43588,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 5,
-    "ag": "<1"
+    "ag": "<1",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -41184,7 +43606,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 6,
-    "ag": "1-4"
+    "ag": "1-4",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -41201,7 +43624,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 3,
-    "ag": "1-4"
+    "ag": "1-4",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -41218,7 +43642,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 2,
-    "ag": "neznano"
+    "ag": "neznano",
+    "sx": null
   },
   {
     "s": "d",
@@ -41235,7 +43660,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 4,
-    "ag": "70-89"
+    "ag": "70-89",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -41252,7 +43678,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 3,
-    "ag": "70-89"
+    "ag": "70-89",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -41269,7 +43696,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 12,
-    "ag": "<1"
+    "ag": "<1",
+    "sx": null
   },
   {
     "s": "d",
@@ -41286,7 +43714,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 5,
-    "ag": "15-29"
+    "ag": "15-29",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -41303,7 +43732,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 3,
-    "ag": "50-69"
+    "ag": "50-69",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -41320,7 +43750,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 3,
-    "ag": "50-69"
+    "ag": "50-69",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -41337,7 +43768,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 5,
-    "ag": "50-69"
+    "ag": "50-69",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -41354,7 +43786,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 4,
-    "ag": "<1"
+    "ag": "<1",
+    "sx": "m"
   },
   {
     "s": "m",
@@ -41371,7 +43804,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 4,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "m",
@@ -41388,7 +43822,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 2,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "m",
@@ -41406,7 +43841,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 2,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -41423,7 +43859,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 11,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -41440,7 +43877,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 2,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -41457,7 +43895,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 9,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -41474,7 +43913,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 1,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -41491,7 +43931,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 1,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -41508,7 +43949,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 8,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -41525,7 +43967,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 11,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -41542,7 +43985,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 9,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -41559,7 +44003,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 12,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -41576,7 +44021,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 11,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -41593,7 +44039,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 12,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -41610,7 +44057,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 3,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -41627,7 +44075,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 10,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -41644,7 +44093,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 3,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -41661,7 +44111,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 6,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -41678,7 +44129,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 8,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -41695,7 +44147,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 3,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -41712,7 +44165,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 9,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "d",
@@ -41729,7 +44183,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 2,
-    "ag": "1-4"
+    "ag": "1-4",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -41746,7 +44201,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 3,
-    "ag": "30-49"
+    "ag": "30-49",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -41763,7 +44219,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 3,
-    "ag": "<1"
+    "ag": "<1",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -41780,7 +44237,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 2,
-    "ag": "15-29"
+    "ag": "15-29",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -41797,7 +44255,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 1,
-    "ag": "70-89"
+    "ag": "70-89",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -41814,7 +44273,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 9,
-    "ag": "<1"
+    "ag": "<1",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -41831,7 +44291,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 3,
-    "ag": "15-29"
+    "ag": "15-29",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -41848,7 +44309,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 2,
-    "ag": "50-69"
+    "ag": "50-69",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -41865,7 +44327,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 4,
-    "ag": "<1"
+    "ag": "<1",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -41882,7 +44345,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 11,
-    "ag": "1-4"
+    "ag": "1-4",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -41899,7 +44363,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 5,
-    "ag": "15-29"
+    "ag": "15-29",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -41916,7 +44381,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 12,
-    "ag": "50-69"
+    "ag": "50-69",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -41933,7 +44399,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 1,
-    "ag": "50-69"
+    "ag": "50-69",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -41950,7 +44417,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 4,
-    "ag": "30-49"
+    "ag": "30-49",
+    "sx": "m"
   },
   {
     "s": "m",
@@ -41968,7 +44436,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 11,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "m",
@@ -41986,7 +44455,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 2,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "m",
@@ -42004,7 +44474,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 2,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "m",
@@ -42022,7 +44493,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 2,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "m",
@@ -42039,7 +44511,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 11,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "m",
@@ -42056,7 +44529,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 7,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "m",
@@ -42073,7 +44547,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 2,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "m",
@@ -42090,7 +44565,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 5,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "m",
@@ -42108,7 +44584,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 2,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -42125,7 +44602,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 11,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -42142,7 +44620,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 10,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -42159,7 +44638,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 8,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -42176,7 +44656,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 12,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -42193,7 +44674,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 6,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -42210,7 +44692,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 1,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -42227,7 +44710,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 2,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -42244,7 +44728,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 10,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -42261,7 +44746,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 11,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -42278,7 +44764,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 4,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -42295,7 +44782,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 7,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -42312,7 +44800,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 4,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -42329,7 +44818,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 11,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -42346,7 +44836,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 2,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -42363,7 +44854,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 5,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "d",
@@ -42380,7 +44872,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 3,
-    "ag": "50-69"
+    "ag": "50-69",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -42397,7 +44890,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 7,
-    "ag": "5-14"
+    "ag": "5-14",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -42414,7 +44908,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 9,
-    "ag": "1-4"
+    "ag": "1-4",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -42431,7 +44926,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 7,
-    "ag": "1-4"
+    "ag": "1-4",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -42448,7 +44944,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 9,
-    "ag": "30-49"
+    "ag": "30-49",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -42465,7 +44962,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 5,
-    "ag": "1-4"
+    "ag": "1-4",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -42482,7 +44980,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 9,
-    "ag": "1-4"
+    "ag": "1-4",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -42499,7 +44998,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 11,
-    "ag": "neznano"
+    "ag": "neznano",
+    "sx": null
   },
   {
     "s": "d",
@@ -42516,7 +45016,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 3,
-    "ag": "15-29"
+    "ag": "15-29",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -42533,7 +45034,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 6,
-    "ag": "<1"
+    "ag": "<1",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -42550,7 +45052,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 6,
-    "ag": "5-14"
+    "ag": "5-14",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -42567,7 +45070,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 6,
-    "ag": "<1"
+    "ag": "<1",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -42584,7 +45088,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": null,
-    "ag": "neznano"
+    "ag": "neznano",
+    "sx": null
   },
   {
     "s": "m",
@@ -42601,7 +45106,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 11,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "m",
@@ -42619,7 +45125,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 2,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "m",
@@ -42637,7 +45144,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 2,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -42654,7 +45162,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 1,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -42671,7 +45180,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 5,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -42688,7 +45198,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 12,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -42705,7 +45216,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 11,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -42722,7 +45234,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 9,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -42739,7 +45252,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 1,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -42756,7 +45270,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 7,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -42773,7 +45288,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 4,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -42790,7 +45306,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 11,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -42807,7 +45324,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 11,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -42824,7 +45342,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 9,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -42841,7 +45360,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 10,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -42858,7 +45378,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 11,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -42875,7 +45396,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 6,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -42892,7 +45414,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 12,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -42909,7 +45432,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 8,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -42926,7 +45450,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 9,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "d",
@@ -42943,7 +45468,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 6,
-    "ag": "50-69"
+    "ag": "50-69",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -42960,7 +45486,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 2,
-    "ag": "30-49"
+    "ag": "30-49",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -42977,7 +45504,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 4,
-    "ag": "50-69"
+    "ag": "50-69",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -42994,7 +45522,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 1,
-    "ag": "1-4"
+    "ag": "1-4",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -43011,7 +45540,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 1,
-    "ag": "50-69"
+    "ag": "50-69",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -43028,7 +45558,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 12,
-    "ag": "1-4"
+    "ag": "1-4",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -43045,7 +45576,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 1,
-    "ag": "50-69"
+    "ag": "50-69",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -43062,7 +45594,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 11,
-    "ag": "<1"
+    "ag": "<1",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -43079,7 +45612,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 5,
-    "ag": "50-69"
+    "ag": "50-69",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -43096,7 +45630,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 2,
-    "ag": "15-29"
+    "ag": "15-29",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -43113,7 +45648,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 6,
-    "ag": "1-4"
+    "ag": "1-4",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -43130,7 +45666,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 9,
-    "ag": "50-69"
+    "ag": "50-69",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -43147,7 +45684,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 8,
-    "ag": "<1"
+    "ag": "<1",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -43164,7 +45702,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 11,
-    "ag": "1-4"
+    "ag": "1-4",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -43181,7 +45720,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 1,
-    "ag": "5-14"
+    "ag": "5-14",
+    "sx": "m"
   },
   {
     "s": "m",
@@ -43198,7 +45738,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 2,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "m",
@@ -43215,7 +45756,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 7,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "m",
@@ -43232,7 +45774,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 2,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -43249,7 +45792,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 9,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -43266,7 +45810,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 11,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -43283,7 +45828,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 5,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -43300,7 +45846,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 6,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -43317,7 +45864,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 6,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -43334,7 +45882,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 8,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -43351,7 +45900,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 9,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -43368,7 +45918,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 2,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -43385,7 +45936,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 7,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -43402,7 +45954,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 12,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -43419,7 +45972,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 10,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -43436,7 +45990,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 12,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -43453,7 +46008,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 12,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -43470,7 +46026,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 12,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -43487,7 +46044,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 11,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -43504,7 +46062,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 6,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -43521,7 +46080,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 3,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -43538,7 +46098,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 10,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -43555,7 +46116,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 10,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -43572,7 +46134,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 11,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "d",
@@ -43589,7 +46152,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 5,
-    "ag": "50-69"
+    "ag": "50-69",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -43606,7 +46170,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 8,
-    "ag": "15-29"
+    "ag": "15-29",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -43623,7 +46188,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 12,
-    "ag": "30-49"
+    "ag": "30-49",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -43640,7 +46206,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 12,
-    "ag": "50-69"
+    "ag": "50-69",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -43657,7 +46224,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 4,
-    "ag": "30-49"
+    "ag": "30-49",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -43674,7 +46242,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 5,
-    "ag": "<1"
+    "ag": "<1",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -43691,7 +46260,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 8,
-    "ag": "<1"
+    "ag": "<1",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -43708,7 +46278,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 12,
-    "ag": "1-4"
+    "ag": "1-4",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -43725,7 +46296,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 10,
-    "ag": "50-69"
+    "ag": "50-69",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -43742,7 +46314,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 8,
-    "ag": "50-69"
+    "ag": "50-69",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -43759,7 +46332,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 8,
-    "ag": "1-4"
+    "ag": "1-4",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -43776,7 +46350,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 12,
-    "ag": "1-4"
+    "ag": "1-4",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -43793,7 +46368,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 10,
-    "ag": "neznano"
+    "ag": "neznano",
+    "sx": "m"
   },
   {
     "s": "m",
@@ -43810,7 +46386,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 2,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "m",
@@ -43827,7 +46404,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 2,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "m",
@@ -43845,7 +46423,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 11,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "m",
@@ -43863,7 +46442,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 2,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "m",
@@ -43881,7 +46461,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 2,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "m",
@@ -43899,7 +46480,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 2,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -43916,7 +46498,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": true,
     "mo": 1,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -43933,7 +46516,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": true,
     "mo": 1,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -43950,7 +46534,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 3,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -43967,7 +46552,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 8,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -43984,7 +46570,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 9,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -44001,7 +46588,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 11,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -44018,7 +46606,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 3,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -44035,7 +46624,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 9,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -44052,7 +46642,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 5,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -44069,7 +46660,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 10,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -44086,7 +46678,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 2,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -44103,7 +46696,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 5,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -44120,7 +46714,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 12,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -44137,7 +46732,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 3,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -44154,7 +46750,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 12,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -44171,7 +46768,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 5,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -44188,7 +46786,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 2,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "d",
@@ -44205,7 +46804,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 1,
-    "ag": "15-29"
+    "ag": "15-29",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -44222,7 +46822,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 5,
-    "ag": "15-29"
+    "ag": "15-29",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -44239,7 +46840,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 10,
-    "ag": "1-4"
+    "ag": "1-4",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -44256,7 +46858,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 3,
-    "ag": "50-69"
+    "ag": "50-69",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -44273,7 +46876,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 7,
-    "ag": "1-4"
+    "ag": "1-4",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -44290,7 +46894,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 10,
-    "ag": "<1"
+    "ag": "<1",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -44307,7 +46912,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 10,
-    "ag": "1-4"
+    "ag": "1-4",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -44324,7 +46930,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 8,
-    "ag": "15-29"
+    "ag": "15-29",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -44341,7 +46948,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 12,
-    "ag": "neznano"
+    "ag": "neznano",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -44356,7 +46964,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 2,
-    "ag": "50-69"
+    "ag": "50-69",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -44373,7 +46982,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 9,
-    "ag": "15-29"
+    "ag": "15-29",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -44390,7 +47000,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 6,
-    "ag": "30-49"
+    "ag": "30-49",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -44407,7 +47018,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 6,
-    "ag": "50-69"
+    "ag": "50-69",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -44424,7 +47036,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 9,
-    "ag": "1-4"
+    "ag": "1-4",
+    "sx": "f"
   },
   {
     "s": "m",
@@ -44442,7 +47055,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 2,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "m",
@@ -44460,7 +47074,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 2,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -44477,7 +47092,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 8,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -44494,7 +47110,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 6,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -44511,7 +47128,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 2,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -44528,7 +47146,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 8,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -44545,7 +47164,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 1,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -44562,7 +47182,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 12,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -44579,7 +47200,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 7,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -44596,7 +47218,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 7,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -44613,7 +47236,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 8,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -44630,7 +47254,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 9,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -44647,7 +47272,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 9,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -44664,7 +47290,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 4,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -44681,7 +47308,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 8,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -44698,7 +47326,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 12,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -44715,7 +47344,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 3,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -44732,7 +47362,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 3,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "d",
@@ -44749,7 +47380,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 11,
-    "ag": "70-89"
+    "ag": "70-89",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -44766,7 +47398,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 6,
-    "ag": "50-69"
+    "ag": "50-69",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -44783,7 +47416,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 10,
-    "ag": "1-4"
+    "ag": "1-4",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -44800,7 +47434,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 4,
-    "ag": "50-69"
+    "ag": "50-69",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -44817,7 +47452,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 10,
-    "ag": "1-4"
+    "ag": "1-4",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -44834,7 +47470,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 12,
-    "ag": "1-4"
+    "ag": "1-4",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -44851,7 +47488,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 5,
-    "ag": "15-29"
+    "ag": "15-29",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -44868,7 +47506,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 4,
-    "ag": "1-4"
+    "ag": "1-4",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -44885,7 +47524,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 9,
-    "ag": "50-69"
+    "ag": "50-69",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -44902,7 +47542,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 9,
-    "ag": "<1"
+    "ag": "<1",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -44919,7 +47560,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": null,
-    "ag": "neznano"
+    "ag": "neznano",
+    "sx": null
   },
   {
     "s": "m",
@@ -44937,7 +47579,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 2,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "m",
@@ -44955,7 +47598,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 2,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -44972,7 +47616,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 5,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -44989,7 +47634,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 2,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -45006,7 +47652,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 11,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -45023,7 +47670,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 9,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -45040,7 +47688,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 3,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -45057,7 +47706,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 10,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -45074,7 +47724,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 4,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -45091,7 +47742,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 9,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -45108,7 +47760,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 10,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -45125,7 +47778,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 2,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -45142,7 +47796,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 12,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -45159,7 +47814,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 11,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -45176,7 +47832,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 2,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -45193,7 +47850,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 7,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -45210,7 +47868,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 9,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -45227,7 +47886,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 5,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "d",
@@ -45244,7 +47904,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 6,
-    "ag": "70-89"
+    "ag": "70-89",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -45261,7 +47922,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 10,
-    "ag": "neznano"
+    "ag": "neznano",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -45278,7 +47940,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 3,
-    "ag": "5-14"
+    "ag": "5-14",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -45295,7 +47958,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 5,
-    "ag": "50-69"
+    "ag": "50-69",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -45312,7 +47976,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 10,
-    "ag": "50-69"
+    "ag": "50-69",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -45329,7 +47994,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 4,
-    "ag": "70-89"
+    "ag": "70-89",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -45346,7 +48012,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 2,
-    "ag": "30-49"
+    "ag": "30-49",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -45363,7 +48030,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 12,
-    "ag": "70-89"
+    "ag": "70-89",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -45380,7 +48048,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 3,
-    "ag": "50-69"
+    "ag": "50-69",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -45397,7 +48066,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 9,
-    "ag": "5-14"
+    "ag": "5-14",
+    "sx": "m"
   },
   {
     "s": "m",
@@ -45414,7 +48084,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 2,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "m",
@@ -45432,7 +48103,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 10,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "m",
@@ -45449,7 +48121,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 11,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "m",
@@ -45467,7 +48140,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 2,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -45484,7 +48158,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 3,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -45501,7 +48176,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 7,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -45518,7 +48194,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 11,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -45535,7 +48212,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 10,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -45552,7 +48230,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 7,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -45569,7 +48248,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 2,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -45586,7 +48266,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 4,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -45603,7 +48284,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 5,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -45620,7 +48302,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 11,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -45637,7 +48320,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 7,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -45654,7 +48338,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 12,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -45671,7 +48356,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 3,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -45688,7 +48374,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 12,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -45705,7 +48392,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 5,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -45722,7 +48410,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 9,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -45739,7 +48428,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 1,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -45756,7 +48446,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 11,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "d",
@@ -45773,7 +48464,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 8,
-    "ag": "1-4"
+    "ag": "1-4",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -45788,7 +48480,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 4,
-    "ag": "50-69"
+    "ag": "50-69",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -45805,7 +48498,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 9,
-    "ag": "1-4"
+    "ag": "1-4",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -45822,7 +48516,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 2,
-    "ag": "1-4"
+    "ag": "1-4",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -45839,7 +48534,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 8,
-    "ag": "70-89"
+    "ag": "70-89",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -45856,7 +48552,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 4,
-    "ag": "1-4"
+    "ag": "1-4",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -45873,7 +48570,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 7,
-    "ag": "<1"
+    "ag": "<1",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -45890,7 +48588,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 2,
-    "ag": "50-69"
+    "ag": "50-69",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -45907,7 +48606,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 5,
-    "ag": "1-4"
+    "ag": "1-4",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -45924,7 +48624,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 7,
-    "ag": "<1"
+    "ag": "<1",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -45941,7 +48642,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 3,
-    "ag": "neznano"
+    "ag": "neznano",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -45958,7 +48660,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 7,
-    "ag": "1-4"
+    "ag": "1-4",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -45975,7 +48678,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 3,
-    "ag": "<1"
+    "ag": "<1",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -45992,7 +48696,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 3,
-    "ag": "<1"
+    "ag": "<1",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -46009,7 +48714,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 9,
-    "ag": "neznano"
+    "ag": "neznano",
+    "sx": null
   },
   {
     "s": "d",
@@ -46026,7 +48732,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 9,
-    "ag": "30-49"
+    "ag": "30-49",
+    "sx": "f"
   },
   {
     "s": "m",
@@ -46043,7 +48750,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 11,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "m",
@@ -46061,7 +48769,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 1,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -46078,7 +48787,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 5,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -46095,7 +48805,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 8,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -46112,7 +48823,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 3,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -46129,7 +48841,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 4,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -46146,7 +48859,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 6,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -46163,7 +48877,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 1,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -46180,7 +48895,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 1,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -46197,7 +48913,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 4,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -46214,7 +48931,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 12,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -46231,7 +48949,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 9,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -46248,7 +48967,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 12,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -46265,7 +48985,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 7,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -46282,7 +49003,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 12,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -46299,7 +49021,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 10,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -46316,7 +49039,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 10,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -46333,7 +49057,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 4,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -46350,7 +49075,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 7,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -46367,7 +49093,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 1,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -46384,7 +49111,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 2,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -46401,7 +49129,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 9,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -46418,7 +49147,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 8,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "d",
@@ -46435,7 +49165,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 1,
-    "ag": "15-29"
+    "ag": "15-29",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -46452,7 +49183,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 9,
-    "ag": "1-4"
+    "ag": "1-4",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -46469,7 +49201,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 7,
-    "ag": "1-4"
+    "ag": "1-4",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -46486,7 +49219,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 8,
-    "ag": "1-4"
+    "ag": "1-4",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -46503,7 +49237,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 11,
-    "ag": "<1"
+    "ag": "<1",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -46520,7 +49255,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 12,
-    "ag": "90+"
+    "ag": "90+",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -46537,7 +49273,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 1,
-    "ag": "5-14"
+    "ag": "5-14",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -46554,7 +49291,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 9,
-    "ag": "70-89"
+    "ag": "70-89",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -46571,7 +49309,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 6,
-    "ag": "<1"
+    "ag": "<1",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -46588,7 +49327,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 9,
-    "ag": "5-14"
+    "ag": "5-14",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -46605,7 +49345,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 10,
-    "ag": "15-29"
+    "ag": "15-29",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -46622,7 +49363,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 9,
-    "ag": "50-69"
+    "ag": "50-69",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -46639,7 +49381,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 11,
-    "ag": "50-69"
+    "ag": "50-69",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -46656,7 +49399,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 8,
-    "ag": "15-29"
+    "ag": "15-29",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -46673,7 +49417,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 9,
-    "ag": "30-49"
+    "ag": "30-49",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -46690,7 +49435,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 10,
-    "ag": "50-69"
+    "ag": "50-69",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -46707,7 +49453,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 1,
-    "ag": "1-4"
+    "ag": "1-4",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -46724,7 +49471,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 4,
-    "ag": "<1"
+    "ag": "<1",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -46741,7 +49489,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 1,
-    "ag": "neznano"
+    "ag": "neznano",
+    "sx": null
   },
   {
     "s": "d",
@@ -46758,7 +49507,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 10,
-    "ag": "50-69"
+    "ag": "50-69",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -46775,7 +49525,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 10,
-    "ag": "1-4"
+    "ag": "1-4",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -46792,7 +49543,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 12,
-    "ag": "50-69"
+    "ag": "50-69",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -46809,7 +49561,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 8,
-    "ag": "<1"
+    "ag": "<1",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -46826,7 +49579,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 9,
-    "ag": "5-14"
+    "ag": "5-14",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -46843,7 +49597,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 4,
-    "ag": "15-29"
+    "ag": "15-29",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -46860,7 +49615,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 9,
-    "ag": "50-69"
+    "ag": "50-69",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -46877,7 +49633,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 9,
-    "ag": "30-49"
+    "ag": "30-49",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -46894,7 +49651,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 9,
-    "ag": "50-69"
+    "ag": "50-69",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -46911,7 +49669,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 7,
-    "ag": "70-89"
+    "ag": "70-89",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -46928,7 +49687,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 1,
-    "ag": "30-49"
+    "ag": "30-49",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -46945,7 +49705,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 9,
-    "ag": "90+"
+    "ag": "90+",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -46962,7 +49723,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 12,
-    "ag": "50-69"
+    "ag": "50-69",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -46979,7 +49741,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 3,
-    "ag": "30-49"
+    "ag": "30-49",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -46996,7 +49759,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 7,
-    "ag": "1-4"
+    "ag": "1-4",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -47013,7 +49777,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 7,
-    "ag": "1-4"
+    "ag": "1-4",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -47030,7 +49795,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 1,
-    "ag": "50-69"
+    "ag": "50-69",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -47047,7 +49813,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 8,
-    "ag": "70-89"
+    "ag": "70-89",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -47064,7 +49831,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 9,
-    "ag": "15-29"
+    "ag": "15-29",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -47081,7 +49849,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 9,
-    "ag": "1-4"
+    "ag": "1-4",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -47098,7 +49867,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 9,
-    "ag": "30-49"
+    "ag": "30-49",
+    "sx": "f"
   },
   {
     "s": "m",
@@ -47115,7 +49885,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 2,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "m",
@@ -47132,7 +49903,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 2,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "m",
@@ -47150,7 +49922,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 1,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "m",
@@ -47167,7 +49940,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 2,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "m",
@@ -47185,7 +49959,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": null,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -47202,7 +49977,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 11,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -47219,7 +49995,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 10,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -47236,7 +50013,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 3,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -47253,7 +50031,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 1,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -47270,7 +50049,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 3,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -47287,7 +50067,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 8,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -47304,7 +50085,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 2,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -47321,7 +50103,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 3,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -47338,7 +50121,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 9,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -47355,7 +50139,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 3,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -47372,7 +50157,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 11,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -47389,7 +50175,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 11,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -47406,7 +50193,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 12,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -47423,7 +50211,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 12,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -47440,7 +50229,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 9,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -47457,7 +50247,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 9,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -47474,7 +50265,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 2,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -47491,7 +50283,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 11,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "d",
@@ -47508,7 +50301,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 10,
-    "ag": "50-69"
+    "ag": "50-69",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -47525,7 +50319,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 11,
-    "ag": "1-4"
+    "ag": "1-4",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -47542,7 +50337,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 8,
-    "ag": "15-29"
+    "ag": "15-29",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -47559,7 +50355,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 9,
-    "ag": "70-89"
+    "ag": "70-89",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -47576,7 +50373,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 8,
-    "ag": "1-4"
+    "ag": "1-4",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -47593,7 +50391,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 9,
-    "ag": "1-4"
+    "ag": "1-4",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -47610,7 +50409,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 2,
-    "ag": "1-4"
+    "ag": "1-4",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -47627,7 +50427,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 11,
-    "ag": "30-49"
+    "ag": "30-49",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -47644,7 +50445,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 8,
-    "ag": "15-29"
+    "ag": "15-29",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -47661,7 +50463,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 5,
-    "ag": "5-14"
+    "ag": "5-14",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -47678,7 +50481,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 6,
-    "ag": "50-69"
+    "ag": "50-69",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -47695,7 +50499,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 8,
-    "ag": "50-69"
+    "ag": "50-69",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -47712,7 +50517,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 5,
-    "ag": "neznano"
+    "ag": "neznano",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -47729,7 +50535,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 5,
-    "ag": "15-29"
+    "ag": "15-29",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -47746,7 +50553,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 11,
-    "ag": "70-89"
+    "ag": "70-89",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -47763,7 +50571,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 3,
-    "ag": "50-69"
+    "ag": "50-69",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -47780,7 +50589,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 8,
-    "ag": "70-89"
+    "ag": "70-89",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -47797,7 +50607,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 6,
-    "ag": "1-4"
+    "ag": "1-4",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -47814,7 +50625,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 4,
-    "ag": "50-69"
+    "ag": "50-69",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -47831,7 +50643,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 1,
-    "ag": "<1"
+    "ag": "<1",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -47848,7 +50661,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 4,
-    "ag": "5-14"
+    "ag": "5-14",
+    "sx": "m"
   },
   {
     "s": "b",
@@ -47865,7 +50679,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 2,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -47882,7 +50697,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 2,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -47899,7 +50715,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 1,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -47916,7 +50733,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 6,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -47933,7 +50751,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 10,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -47950,7 +50769,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 5,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -47967,7 +50787,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 7,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -47984,7 +50805,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 3,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -48001,7 +50823,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 1,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -48018,7 +50841,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 1,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -48035,7 +50859,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 11,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -48052,7 +50877,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 12,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -48069,7 +50895,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 10,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -48086,7 +50913,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 4,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -48103,7 +50931,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 7,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -48120,7 +50949,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 2,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -48137,7 +50967,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 1,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "d",
@@ -48154,7 +50985,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 5,
-    "ag": "1-4"
+    "ag": "1-4",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -48171,7 +51003,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 6,
-    "ag": "<1"
+    "ag": "<1",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -48188,7 +51021,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 10,
-    "ag": "30-49"
+    "ag": "30-49",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -48205,7 +51039,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 3,
-    "ag": "15-29"
+    "ag": "15-29",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -48222,7 +51057,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 3,
-    "ag": "15-29"
+    "ag": "15-29",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -48239,7 +51075,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 12,
-    "ag": "50-69"
+    "ag": "50-69",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -48256,7 +51093,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 10,
-    "ag": "15-29"
+    "ag": "15-29",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -48273,7 +51111,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 3,
-    "ag": "30-49"
+    "ag": "30-49",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -48290,7 +51129,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 3,
-    "ag": "<1"
+    "ag": "<1",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -48307,7 +51147,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 3,
-    "ag": "50-69"
+    "ag": "50-69",
+    "sx": "f"
   },
   {
     "s": "b",
@@ -48324,7 +51165,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 12,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -48341,7 +51183,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 8,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -48358,7 +51201,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 5,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -48375,7 +51219,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 4,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -48392,7 +51237,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 9,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -48409,7 +51255,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 9,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -48426,7 +51273,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 9,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -48443,7 +51291,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 10,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -48460,7 +51309,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 5,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -48477,7 +51327,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 11,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -48494,7 +51345,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 11,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -48511,7 +51363,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 3,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -48528,7 +51381,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 8,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -48545,7 +51399,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 1,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -48562,7 +51417,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 7,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -48579,7 +51435,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 7,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "d",
@@ -48596,7 +51453,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 4,
-    "ag": "1-4"
+    "ag": "1-4",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -48613,7 +51471,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 12,
-    "ag": "50-69"
+    "ag": "50-69",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -48630,7 +51489,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 4,
-    "ag": "5-14"
+    "ag": "5-14",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -48647,7 +51507,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 5,
-    "ag": "5-14"
+    "ag": "5-14",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -48664,7 +51525,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 2,
-    "ag": "50-69"
+    "ag": "50-69",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -48681,7 +51543,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 12,
-    "ag": "1-4"
+    "ag": "1-4",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -48698,7 +51561,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 5,
-    "ag": "5-14"
+    "ag": "5-14",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -48715,7 +51579,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 5,
-    "ag": "30-49"
+    "ag": "30-49",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -48732,7 +51597,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 9,
-    "ag": "1-4"
+    "ag": "1-4",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -48749,7 +51615,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 2,
-    "ag": "50-69"
+    "ag": "50-69",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -48766,7 +51633,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 6,
-    "ag": "5-14"
+    "ag": "5-14",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -48783,7 +51651,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 6,
-    "ag": "<1"
+    "ag": "<1",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -48800,7 +51669,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 11,
-    "ag": "<1"
+    "ag": "<1",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -48817,7 +51687,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 10,
-    "ag": "70-89"
+    "ag": "70-89",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -48834,7 +51705,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 8,
-    "ag": "neznano"
+    "ag": "neznano",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -48851,7 +51723,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 10,
-    "ag": "15-29"
+    "ag": "15-29",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -48868,7 +51741,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 5,
-    "ag": "70-89"
+    "ag": "70-89",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -48885,7 +51759,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 5,
-    "ag": "1-4"
+    "ag": "1-4",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -48902,7 +51777,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 6,
-    "ag": "1-4"
+    "ag": "1-4",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -48919,7 +51795,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 3,
-    "ag": "50-69"
+    "ag": "50-69",
+    "sx": "f"
   },
   {
     "s": "b",
@@ -48936,7 +51813,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 10,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -48953,7 +51831,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 8,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -48970,7 +51849,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 11,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -48987,7 +51867,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 12,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -49004,7 +51885,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 10,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -49021,7 +51903,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 3,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -49038,7 +51921,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 10,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -49055,7 +51939,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 7,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -49072,7 +51957,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 2,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -49089,7 +51975,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 11,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -49106,7 +51993,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": null,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -49123,7 +52011,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 3,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -49140,7 +52029,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 12,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -49157,7 +52047,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 4,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -49174,7 +52065,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 1,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -49191,7 +52083,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": null,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -49208,7 +52101,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": true,
     "mo": null,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -49225,7 +52119,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": true,
     "mo": null,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -49242,7 +52137,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 10,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -49259,7 +52155,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 12,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -49276,7 +52173,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 5,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "d",
@@ -49293,7 +52191,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 10,
-    "ag": "1-4"
+    "ag": "1-4",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -49310,7 +52209,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 11,
-    "ag": "70-89"
+    "ag": "70-89",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -49327,7 +52227,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 10,
-    "ag": "1-4"
+    "ag": "1-4",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -49344,7 +52245,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 10,
-    "ag": "1-4"
+    "ag": "1-4",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -49361,7 +52263,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 8,
-    "ag": "<1"
+    "ag": "<1",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -49378,7 +52281,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 6,
-    "ag": "70-89"
+    "ag": "70-89",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -49395,7 +52299,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 4,
-    "ag": "50-69"
+    "ag": "50-69",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -49412,7 +52317,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 10,
-    "ag": "1-4"
+    "ag": "1-4",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -49429,7 +52335,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 5,
-    "ag": "70-89"
+    "ag": "70-89",
+    "sx": "f"
   },
   {
     "s": "b",
@@ -49446,7 +52353,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 5,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -49463,7 +52371,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 8,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -49480,7 +52389,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 8,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -49497,7 +52407,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 12,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -49514,7 +52425,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 10,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -49531,7 +52443,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 10,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -49548,7 +52461,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 4,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -49565,7 +52479,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 4,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -49582,7 +52497,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 4,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -49599,7 +52515,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 4,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -49616,7 +52533,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 9,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -49633,7 +52551,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": null,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -49650,7 +52569,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 4,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -49667,7 +52587,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 4,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -49684,7 +52605,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 8,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -49701,7 +52623,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 7,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "d",
@@ -49718,7 +52641,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 11,
-    "ag": "30-49"
+    "ag": "30-49",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -49735,7 +52659,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 5,
-    "ag": "1-4"
+    "ag": "1-4",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -49752,7 +52677,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 3,
-    "ag": "30-49"
+    "ag": "30-49",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -49769,7 +52695,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 8,
-    "ag": "<1"
+    "ag": "<1",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -49786,7 +52713,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 11,
-    "ag": "15-29"
+    "ag": "15-29",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -49803,7 +52731,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 8,
-    "ag": "50-69"
+    "ag": "50-69",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -49820,7 +52749,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 4,
-    "ag": "1-4"
+    "ag": "1-4",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -49837,7 +52767,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 1,
-    "ag": "5-14"
+    "ag": "5-14",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -49854,7 +52785,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 5,
-    "ag": "5-14"
+    "ag": "5-14",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -49871,7 +52803,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 10,
-    "ag": "5-14"
+    "ag": "5-14",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -49888,7 +52821,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 2,
-    "ag": "30-49"
+    "ag": "30-49",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -49905,7 +52839,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 4,
-    "ag": "50-69"
+    "ag": "50-69",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -49922,7 +52857,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 11,
-    "ag": "30-49"
+    "ag": "30-49",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -49939,7 +52875,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 4,
-    "ag": "neznano"
+    "ag": "neznano",
+    "sx": null
   },
   {
     "s": "d",
@@ -49956,7 +52893,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 6,
-    "ag": "<1"
+    "ag": "<1",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -49973,7 +52911,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 6,
-    "ag": "1-4"
+    "ag": "1-4",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -49990,7 +52929,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 5,
-    "ag": "30-49"
+    "ag": "30-49",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -50007,7 +52947,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 1,
-    "ag": "30-49"
+    "ag": "30-49",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -50024,7 +52965,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 5,
-    "ag": "30-49"
+    "ag": "30-49",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -50041,7 +52983,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 5,
-    "ag": "30-49"
+    "ag": "30-49",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -50058,7 +53001,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 4,
-    "ag": "30-49"
+    "ag": "30-49",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -50075,7 +53019,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 11,
-    "ag": "30-49"
+    "ag": "30-49",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -50092,7 +53037,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 4,
-    "ag": "1-4"
+    "ag": "1-4",
+    "sx": "f"
   },
   {
     "s": "b",
@@ -50109,7 +53055,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 6,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -50126,7 +53073,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 9,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -50143,7 +53091,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 5,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -50160,7 +53109,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 4,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -50177,7 +53127,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 4,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -50194,7 +53145,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 6,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -50211,7 +53163,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 12,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -50228,7 +53181,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 7,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -50245,7 +53199,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 10,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -50262,7 +53217,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 4,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -50279,7 +53235,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 2,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -50296,7 +53253,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 11,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -50313,7 +53271,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 9,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -50330,7 +53289,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 2,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -50347,7 +53307,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 12,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -50364,7 +53325,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 8,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -50381,7 +53343,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 11,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -50398,7 +53361,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 4,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -50415,7 +53379,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 7,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -50432,7 +53397,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 8,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -50449,7 +53415,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 1,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -50466,7 +53433,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 10,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "d",
@@ -50483,7 +53451,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 3,
-    "ag": "30-49"
+    "ag": "30-49",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -50500,7 +53469,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 12,
-    "ag": "<1"
+    "ag": "<1",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -50517,7 +53487,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 12,
-    "ag": "50-69"
+    "ag": "50-69",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -50534,7 +53505,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 1,
-    "ag": "70-89"
+    "ag": "70-89",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -50551,7 +53523,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 1,
-    "ag": "1-4"
+    "ag": "1-4",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -50568,7 +53541,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 5,
-    "ag": "30-49"
+    "ag": "30-49",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -50585,7 +53559,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 5,
-    "ag": "5-14"
+    "ag": "5-14",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -50602,7 +53577,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 6,
-    "ag": "70-89"
+    "ag": "70-89",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -50619,7 +53595,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 10,
-    "ag": "neznano"
+    "ag": "neznano",
+    "sx": null
   },
   {
     "s": "d",
@@ -50636,7 +53613,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 3,
-    "ag": "<1"
+    "ag": "<1",
+    "sx": "m"
   },
   {
     "s": "b",
@@ -50653,7 +53631,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 12,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -50670,7 +53649,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 3,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -50687,7 +53667,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 6,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -50704,7 +53685,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 9,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -50721,7 +53703,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 5,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -50738,7 +53721,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 10,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -50755,7 +53739,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 3,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -50772,7 +53757,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 5,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -50789,7 +53775,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 7,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -50806,7 +53793,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 5,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -50823,7 +53811,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 6,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -50840,7 +53829,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 2,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -50857,7 +53847,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 10,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -50874,7 +53865,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 9,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -50891,7 +53883,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 10,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -50908,7 +53901,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 3,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -50925,7 +53919,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 3,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -50942,7 +53937,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 5,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -50959,7 +53955,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 3,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -50976,7 +53973,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 11,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -50993,7 +53991,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 2,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -51010,7 +54009,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 2,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -51027,7 +54027,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 7,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "d",
@@ -51044,7 +54045,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 1,
-    "ag": "70-89"
+    "ag": "70-89",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -51061,7 +54063,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 9,
-    "ag": "<1"
+    "ag": "<1",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -51078,7 +54081,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 9,
-    "ag": "<1"
+    "ag": "<1",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -51095,7 +54099,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 2,
-    "ag": "70-89"
+    "ag": "70-89",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -51112,7 +54117,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 10,
-    "ag": "1-4"
+    "ag": "1-4",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -51129,7 +54135,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 8,
-    "ag": "<1"
+    "ag": "<1",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -51146,7 +54153,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 3,
-    "ag": "50-69"
+    "ag": "50-69",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -51163,7 +54171,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 8,
-    "ag": "1-4"
+    "ag": "1-4",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -51180,7 +54189,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 1,
-    "ag": "50-69"
+    "ag": "50-69",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -51197,7 +54207,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 4,
-    "ag": "1-4"
+    "ag": "1-4",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -51214,7 +54225,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 9,
-    "ag": "<1"
+    "ag": "<1",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -51231,7 +54243,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 1,
-    "ag": "1-4"
+    "ag": "1-4",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -51248,7 +54261,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 10,
-    "ag": "70-89"
+    "ag": "70-89",
+    "sx": "m"
   },
   {
     "s": "b",
@@ -51265,7 +54279,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 1,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -51282,7 +54297,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 10,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -51299,7 +54315,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 8,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -51316,7 +54333,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 6,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -51333,7 +54351,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 9,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -51350,7 +54369,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 11,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -51367,7 +54387,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 4,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -51384,7 +54405,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 10,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -51401,7 +54423,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 8,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -51418,7 +54441,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 9,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -51435,7 +54459,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 7,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -51452,7 +54477,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 11,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -51469,7 +54495,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 8,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -51486,7 +54513,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 10,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -51503,7 +54531,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 6,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -51520,7 +54549,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 11,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -51537,7 +54567,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 8,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "d",
@@ -51554,7 +54585,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 12,
-    "ag": "70-89"
+    "ag": "70-89",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -51571,7 +54603,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 12,
-    "ag": "50-69"
+    "ag": "50-69",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -51588,7 +54621,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 5,
-    "ag": "30-49"
+    "ag": "30-49",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -51605,7 +54639,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 4,
-    "ag": "<1"
+    "ag": "<1",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -51622,7 +54657,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 4,
-    "ag": "30-49"
+    "ag": "30-49",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -51639,7 +54675,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 11,
-    "ag": "50-69"
+    "ag": "50-69",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -51656,7 +54693,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 11,
-    "ag": "1-4"
+    "ag": "1-4",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -51673,7 +54711,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 12,
-    "ag": "15-29"
+    "ag": "15-29",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -51690,7 +54729,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 1,
-    "ag": "50-69"
+    "ag": "50-69",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -51707,7 +54747,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 11,
-    "ag": "70-89"
+    "ag": "70-89",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -51724,7 +54765,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 11,
-    "ag": "15-29"
+    "ag": "15-29",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -51741,7 +54783,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 1,
-    "ag": "50-69"
+    "ag": "50-69",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -51758,7 +54801,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 8,
-    "ag": "<1"
+    "ag": "<1",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -51775,7 +54819,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 9,
-    "ag": "1-4"
+    "ag": "1-4",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -51792,7 +54837,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 12,
-    "ag": "30-49"
+    "ag": "30-49",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -51809,7 +54855,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 2,
-    "ag": "50-69"
+    "ag": "50-69",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -51826,7 +54873,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 8,
-    "ag": "70-89"
+    "ag": "70-89",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -51843,7 +54891,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 5,
-    "ag": "30-49"
+    "ag": "30-49",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -51860,7 +54909,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 7,
-    "ag": "50-69"
+    "ag": "50-69",
+    "sx": "f"
   },
   {
     "s": "b",
@@ -51877,7 +54927,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 12,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -51894,7 +54945,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 10,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -51911,7 +54963,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 6,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -51928,7 +54981,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 8,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -51945,7 +54999,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 3,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -51962,7 +55017,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 12,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -51979,7 +55035,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 12,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -51996,7 +55053,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 11,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -52013,7 +55071,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 1,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -52030,7 +55089,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 11,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -52047,7 +55107,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 10,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -52064,7 +55125,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 4,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -52081,7 +55143,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 12,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -52098,7 +55161,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 3,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -52115,7 +55179,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 8,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -52132,7 +55197,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 11,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -52149,7 +55215,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 10,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -52166,7 +55233,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 11,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -52183,7 +55251,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 2,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -52200,7 +55269,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 2,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -52217,7 +55287,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 1,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -52234,7 +55305,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 11,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -52251,7 +55323,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": true,
     "mo": 12,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -52268,7 +55341,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": true,
     "mo": 12,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -52285,7 +55359,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 1,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "d",
@@ -52302,7 +55377,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 6,
-    "ag": "<1"
+    "ag": "<1",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -52319,7 +55395,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 8,
-    "ag": "15-29"
+    "ag": "15-29",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -52336,7 +55413,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 1,
-    "ag": "<1"
+    "ag": "<1",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -52353,7 +55431,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 12,
-    "ag": "<1"
+    "ag": "<1",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -52370,7 +55449,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 4,
-    "ag": "<1"
+    "ag": "<1",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -52387,7 +55467,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 7,
-    "ag": "30-49"
+    "ag": "30-49",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -52404,7 +55485,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 9,
-    "ag": "5-14"
+    "ag": "5-14",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -52421,7 +55503,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 8,
-    "ag": "5-14"
+    "ag": "5-14",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -52438,7 +55521,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 3,
-    "ag": "30-49"
+    "ag": "30-49",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -52455,7 +55539,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 3,
-    "ag": "<1"
+    "ag": "<1",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -52472,7 +55557,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 12,
-    "ag": "70-89"
+    "ag": "70-89",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -52489,7 +55575,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 8,
-    "ag": "1-4"
+    "ag": "1-4",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -52506,7 +55593,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 3,
-    "ag": "30-49"
+    "ag": "30-49",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -52523,7 +55611,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 6,
-    "ag": "<1"
+    "ag": "<1",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -52540,7 +55629,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 7,
-    "ag": "70-89"
+    "ag": "70-89",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -52557,7 +55647,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 4,
-    "ag": "30-49"
+    "ag": "30-49",
+    "sx": "m"
   },
   {
     "s": "b",
@@ -52574,7 +55665,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 4,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -52591,7 +55683,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 10,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -52608,7 +55701,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 6,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -52625,7 +55719,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 7,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -52642,7 +55737,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 11,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -52659,7 +55755,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 12,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -52676,7 +55773,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 3,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -52693,7 +55791,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 3,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -52710,7 +55809,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 3,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -52727,7 +55827,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 7,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -52744,7 +55845,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 1,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -52761,7 +55863,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 12,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -52778,7 +55881,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 1,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -52795,7 +55899,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 2,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -52812,7 +55917,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 12,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -52829,7 +55935,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 9,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -52846,7 +55953,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 5,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -52863,7 +55971,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 10,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -52880,7 +55989,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 7,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "d",
@@ -52897,7 +56007,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 2,
-    "ag": "5-14"
+    "ag": "5-14",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -52914,7 +56025,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 1,
-    "ag": "<1"
+    "ag": "<1",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -52931,7 +56043,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 12,
-    "ag": "50-69"
+    "ag": "50-69",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -52948,7 +56061,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 1,
-    "ag": "<1"
+    "ag": "<1",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -52965,7 +56079,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 1,
-    "ag": "70-89"
+    "ag": "70-89",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -52982,7 +56097,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 7,
-    "ag": "70-89"
+    "ag": "70-89",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -52999,7 +56115,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 8,
-    "ag": "1-4"
+    "ag": "1-4",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -53016,7 +56133,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 11,
-    "ag": "1-4"
+    "ag": "1-4",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -53033,7 +56151,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 6,
-    "ag": "<1"
+    "ag": "<1",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -53050,7 +56169,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 10,
-    "ag": "<1"
+    "ag": "<1",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -53067,7 +56187,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 12,
-    "ag": "1-4"
+    "ag": "1-4",
+    "sx": "f"
   },
   {
     "s": "b",
@@ -53084,7 +56205,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 1,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -53101,7 +56223,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 8,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -53118,7 +56241,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 7,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -53135,7 +56259,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 8,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -53152,7 +56277,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 8,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -53169,7 +56295,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 7,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -53186,7 +56313,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 12,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -53203,7 +56331,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 7,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -53220,7 +56349,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 9,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -53237,7 +56367,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 9,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -53254,7 +56385,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 3,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -53271,7 +56403,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 11,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -53288,7 +56421,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 3,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -53305,7 +56439,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 5,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -53322,7 +56457,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 9,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -53339,7 +56475,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 10,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -53356,7 +56493,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 9,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -53373,7 +56511,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 12,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -53390,7 +56529,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": null,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -53407,7 +56547,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 3,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -53424,7 +56565,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 12,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "d",
@@ -53441,7 +56583,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 4,
-    "ag": "<1"
+    "ag": "<1",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -53458,7 +56601,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 5,
-    "ag": "<1"
+    "ag": "<1",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -53475,7 +56619,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 2,
-    "ag": "50-69"
+    "ag": "50-69",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -53492,7 +56637,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 8,
-    "ag": "<1"
+    "ag": "<1",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -53509,7 +56655,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 3,
-    "ag": "1-4"
+    "ag": "1-4",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -53526,7 +56673,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 12,
-    "ag": "<1"
+    "ag": "<1",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -53543,7 +56691,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 8,
-    "ag": "15-29"
+    "ag": "15-29",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -53560,7 +56709,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 1,
-    "ag": "70-89"
+    "ag": "70-89",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -53577,7 +56727,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 5,
-    "ag": "30-49"
+    "ag": "30-49",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -53594,7 +56745,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 8,
-    "ag": "1-4"
+    "ag": "1-4",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -53611,7 +56763,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 1,
-    "ag": "1-4"
+    "ag": "1-4",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -53628,7 +56781,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 3,
-    "ag": "1-4"
+    "ag": "1-4",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -53645,7 +56799,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 9,
-    "ag": "1-4"
+    "ag": "1-4",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -53662,7 +56817,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 9,
-    "ag": "1-4"
+    "ag": "1-4",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -53679,7 +56835,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 10,
-    "ag": "neznano"
+    "ag": "neznano",
+    "sx": null
   },
   {
     "s": "d",
@@ -53696,7 +56853,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 12,
-    "ag": "5-14"
+    "ag": "5-14",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -53713,7 +56871,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 7,
-    "ag": "1-4"
+    "ag": "1-4",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -53730,7 +56889,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 3,
-    "ag": "<1"
+    "ag": "<1",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -53747,7 +56907,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 10,
-    "ag": "<1"
+    "ag": "<1",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -53764,7 +56925,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 11,
-    "ag": "<1"
+    "ag": "<1",
+    "sx": "m"
   },
   {
     "s": "b",
@@ -53781,7 +56943,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 1,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -53798,7 +56961,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 8,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -53815,7 +56979,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 5,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -53832,7 +56997,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 3,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -53849,7 +57015,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 8,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -53866,7 +57033,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 4,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -53883,7 +57051,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 11,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -53900,7 +57069,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 8,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -53917,7 +57087,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 3,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -53934,7 +57105,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 5,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -53951,7 +57123,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 8,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -53968,7 +57141,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 9,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -53985,7 +57159,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 6,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -54002,7 +57177,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 6,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -54019,7 +57195,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 10,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -54036,7 +57213,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 2,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -54053,7 +57231,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 7,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -54070,7 +57249,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": true,
     "mo": 1,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -54087,7 +57267,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": true,
     "mo": 1,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -54104,7 +57285,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 4,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -54121,7 +57303,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 8,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -54138,7 +57321,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 12,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -54155,7 +57339,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 5,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "b",
@@ -54172,7 +57357,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 10,
-    "ag": null
+    "ag": null,
+    "sx": null
   },
   {
     "s": "d",
@@ -54189,7 +57375,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 2,
-    "ag": "<1"
+    "ag": "<1",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -54206,7 +57393,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 8,
-    "ag": "<1"
+    "ag": "<1",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -54223,7 +57411,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 6,
-    "ag": "50-69"
+    "ag": "50-69",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -54240,7 +57429,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 12,
-    "ag": "5-14"
+    "ag": "5-14",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -54257,7 +57447,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 10,
-    "ag": "50-69"
+    "ag": "50-69",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -54274,7 +57465,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 3,
-    "ag": "<1"
+    "ag": "<1",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -54291,7 +57483,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 2,
-    "ag": "50-69"
+    "ag": "50-69",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -54308,7 +57501,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 2,
-    "ag": "15-29"
+    "ag": "15-29",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -54325,7 +57519,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 7,
-    "ag": "15-29"
+    "ag": "15-29",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -54342,7 +57537,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 11,
-    "ag": "<1"
+    "ag": "<1",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -54359,7 +57555,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 12,
-    "ag": "30-49"
+    "ag": "30-49",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -54376,7 +57573,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 2,
-    "ag": "5-14"
+    "ag": "5-14",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -54393,7 +57591,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 1,
-    "ag": "<1"
+    "ag": "<1",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -54410,7 +57609,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": true,
     "tw": false,
     "mo": 4,
-    "ag": "50-69"
+    "ag": "50-69",
+    "sx": "f"
   },
   {
     "s": "d",
@@ -54427,7 +57627,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 6,
-    "ag": "1-4"
+    "ag": "1-4",
+    "sx": "m"
   },
   {
     "s": "d",
@@ -54444,6 +57645,7 @@ export const FULL_RECORDS: FullRecord[] = [
     "u": false,
     "tw": false,
     "mo": 8,
-    "ag": "50-69"
+    "ag": "50-69",
+    "sx": "m"
   }
 ];
