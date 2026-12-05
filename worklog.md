@@ -8923,3 +8923,8 @@ Branje s22 (534595 B, 2123×1500, md5 **e66f3d8aa2ede04a793bc99f745641a1**) — 
 - **Generator:** poroke dobijo zastavico `bo` (96/242); verifikator p1065 razširjen na **26 kontrol**.
 - **UI:** potrditveno polje v brskalniku + klikljivi kartici izvora zakoncev (oboje 96 / brez obeh 8).
 - **QA:** kontrola `qa-p1051` razširjena (`bo` = `bothWithHouse`) — **263/263 zeleno**; tsc 0, eslint 0 problemov.
+
+## P1092 — DESETLETNI ŽETONI POROK KLIKLJIVI — 2026-12-05
+
+- **UI:** žetoni desetletij pri izvoru zakoncev odprejo poroke desetletja z obema iz Gribelj v brskalniku.
+- **QA:** kontrola `qa-p1051` razširjena (oboje×desetletje iz zapisov = statistika porok) — **263/263 zeleno**; tsc 0, eslint 0 problemov.

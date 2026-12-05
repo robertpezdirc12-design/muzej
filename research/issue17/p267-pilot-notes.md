@@ -3746,3 +3746,8 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 - Generator porokam doda zastavico `bo`: oba zakonca imata vpisano gribljevsko hišno številko — 96 od 242, enako kot `FULL_MARRIAGE_STATS.bothWithHouse` in oznaka registra »znotraj Gribelj«.
 - UI: potrditveno polje v brskalniku ter klikljivi kartici »Oboje iz Gribelj« (96) in »Brez gribljevske hiše obeh« (8) v pregledu izvora zakoncev; sredinski kartici (samo ženin/nevesta) ostaneta števca, ker ju iz zapisov brskalnika ni mogoče ločiti brez ugibanja.
 - QA qa-p1051 in verifikator p1065 (zdaj 26 kontrol) preverjata število `bo` — 263/263 in 26/26 zeleno; tsc 0, eslint 0 problemov; generator determinističen.
+
+### §646 (P1092): Desetletni žetoni porok klikljivi
+
+- Žetoni »1830.: 29/42 oboje« v pregledu izvora zakoncev so gumbi: odprejo poroke izbranega desetletja, pri katerih imata oba zakonca gribljevsko hišo (filter desetletja + zastavica `bo` iz P1091).
+- QA qa-p1051 razširjen: poroke z obema iz Gribelj po desetletjih iz zapisov se morajo ujemati s `FULL_MARRIAGE_STATS.decades` (oboje in skupaj) — 263/263 zeleno; tsc 0, eslint 0 problemov.
