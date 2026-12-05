@@ -3177,3 +3177,9 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 - V `p271` dodan del 28 knjige 04106: slike b083–b085 (april–november 1870), 9 gribljskih vpisov; skupaj zdaj 1119 vpisov.
 - Oblika »Pezdirc«: dve Mariji (jun./okt. 1870).
 - Naslednji korak: 04106 b086 naprej.
+
+### §544 (P990): Mrliški prepis 04106 b086–b088
+
+- V `p271` dodan del 29 knjige 04106: slike b086–b088 (november 1870 – maj 1871), 6 gribljskih vpisov; skupaj zdaj 1125 vpisov.
+- Nešteta Anton Pezdirc (Kaplišče, 1870) in Georg Pezdirc (Krasinec, 1871).
+- Naslednji korak: 04106 b089 naprej.

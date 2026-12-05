@@ -1882,3 +1882,16 @@ Nov tiskan obrazec »Sterb-Buch«: datum smrti/pokopa, kraj, hišna št., ime in
 | b085 | 14. 11. 1870 | Peter [priimek ~] | 51 | m | 76 | Altersschwäche |
 
 **Opažanja dela 28 (04106):** 9 gribljskih vpisov. Oblika »Pezdirc«: Maria (18. 6. 1870, h. 40, 64 let) in Maria (3. 10. 1870, h. 20, 1 leto) — dobesedno, brez sklepa.
+
+## Knjiga 04106, del 29: slike b086–b088 (november 1870 – maj 1871)
+
+| Slika | Datum smrti | Pokojni/-a | Hiša | Spol | Starost | Vzrok / opomba |
+|---|---|---|---|---|---|---|
+| b086 | 3. 12. 1870 | Janez Klobučar | 46 | m | 2 | Zahnfieber [~] |
+| b087 | 4. 2. 1871 | Catharina [priimek ~] | 29 | ž | 49 | Wassersucht [~] |
+| b087 | 6. 3. 1871 | Maria [priimek ~] | 33 | ž | 60 | Asthma |
+| b087 | 25. 3. 1871 | Maria [priimek ~] | 13 | ž | 14 | Lungensucht [~] |
+| b088 | 3. 4. 1871 | Georg [priimek ~] | 23 | m | 74 | Lungenlähmung [~] |
+| b088 | 25. 5. 1871 | Nicolaus [priimek ~] | 68 | m | 65 | Auszehrung [~] |
+
+**Opažanja dela 29 (04106):** 6 gribljskih vpisov. Nešteta sorodna vpisa: Anton Pezdirc (18. 11. 1870, Kaplišče, h. 3, 1½ leta) in Georg Pezdirc (25. 5. 1871, Krasinec, h. 3, 20 let) — le tu, brez sklepa.
