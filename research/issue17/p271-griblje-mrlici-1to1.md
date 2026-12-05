@@ -1380,32 +1380,32 @@ V tem delu knjige so vzroki smrti deloma vpisani nemško (v kurzivi); prepisani 
 | b128 | 20. 9. 1853 | Anton [priimek ~] | 17 | m | 38 | Gallenfieber [~] |
 | b128 | 1. 10. 1853 | Ursula [priimek ~] | 19 | ž | 40 | Altersschwäche [~] |
 | b128 | 12. 10. 1853 | Anton [priimek ~] | 34 | m | 43 | Gallenfieber [~] |
-| b129 | 19. 10. 1853 [~] | Katharina [priimek ~] | 18 | ž | 1 | Nervenfieber [~] |
-| b129 | 21. 10. 1853 [~] | Martin [priimek ~] | 70 | m | 52 | Wassersucht [~] |
-| b129 | 26. 10. 1853 [~] | Maria [priimek ~] | 4 | ž | 17 | [~] |
-| b129 | 17. 11. 1853 [~] | Anton [priimek ~] | 21 | m | 10 | Typhus [~] |
-| b129 | 1. 12. 1853 [~] | Eva [priimek ~] | 24 | ž | 25 | [~] |
-| b129 | 2. 12. 1853 [~] | Anton [priimek ~] | 49 | m | 3 | Fraisen [~] |
-| b130 | 12. 12. 1853 [~] | Markus [priimek ~] | 24 | m | 22 | Auszehrung [~] |
-| b130 | 16. 12. 1853 [~] | Eva Pedvirz [~] | 28 | ž | 48 | [~]; v viru »Eva Pedvirz« [~] |
+| b129 | 19. 10. 1853 | Katharina [priimek ~] | 18 | ž | 1 | Nervenfieber [~] |
+| b129 | 21. 10. 1853 | Martin [priimek ~] | 70 | m | 52 | Wassersucht [~] |
+| b129 | 26. 10. 1853 | Maria [priimek ~] | 4 | ž | 17 | [~] |
+| b129 | 17. 11. 1853 | Anton [priimek ~] | 21 | m | 10 | Typhus [~] |
+| b129 | 1. 12. 1853 | Eva [priimek ~] | 24 | ž | 25 | [~] |
+| b129 | 2. 12. 1853 | Anton [priimek ~] | 49 | m | 3 | Fraisen [~] |
+| b130 | 12. 12. 1853 | Markus [priimek ~] | 24 | m | 22 | Auszehrung [~] |
+| b130 | 16. 12. 1853 | Eva Pedvirz [~] | 28 | ž | 48 | [~]; v viru »Eva Pedvirz« [~] |
 
-**Opažanja dela 43 (01735):** 14 gribljskih vpisov; branja pretežno `[~]` (QA z izrezi). V viru »Pedvirz« [~] (Eva, dec. 1853, h. 28) — dobesedno, brez sklepa. **QA ponovni pregled b125–b128: datumi/hiše/starosti potrjeni; Eva Pedvirz (9. 8. 1853, h. 4) tudi ob ponovnem pregledu nima zanesljivega kraja Griblje in ostane nešteta; priimki ostanejo `[~]`.**
+**Opažanja dela 43 (01735):** 14 gribljskih vpisov; branja pretežno `[~]` (QA z izrezi). V viru »Pedvirz« [~] (Eva, dec. 1853, h. 28) — dobesedno, brez sklepa. **QA ponovni pregled b125–b128: datumi/hiše/starosti potrjeni; Eva Pedvirz (9. 8. 1853, h. 4) tudi ob ponovnem pregledu nima zanesljivega kraja Griblje in ostane nešteta; priimki ostanejo `[~]`.** **QA ponovni pregled b129–b132: datumi/hiše/starosti potrjeni (tudi Eva Pedvirz dec. 1853 in maj 1854); priimki ostanejo `[~]`.**
 
 ## Knjiga 01735, del 44: slike b131–b133 (januar 1854 – julij 1854)
 
 | Slika | Datum | Pokojni/-a | Hiša | Spol | Starost | Vzrok / opomba |
 |---|---|---|---|---|---|---|
-| b131 | 14. 2. 1854 [~] | Gertrud [priimek ~] | 12 | ž | 24 | [~] |
-| b131 | 21. 2. 1854 [~] | Jakob [priimek ~] | 24 | m | 32 | Gallenfieber [~] |
-| b131 | 2. 4. 1854 [~] | Maria [priimek ~] | 43 | ž | [~] | [~] |
-| b131 | 13. 4. 1854 [~] | Nikolaus [priimek ~] | 18 | m | 1 | Fraisen [~] |
-| b132 | 20. 4. 1854 [~] | Maria [priimek ~] | 2 | ž | nekaj min. | Schwäche [~] |
-| b132 | 2. 5. 1854 [~] | Eva Pedvirz [~] | 50 | ž | 31 | Gallenfieber [~]; v viru »Eva Pedvirz« [~] |
-| b132 | 7. 5. 1854 [~] | Anton [priimek ~] | 7 | m | 49 | [~] |
-| b132 | 10. 5. 1854 [~] | N. [priimek ~] (otrok brez imena) | 19 | [~] | 1 dan | Schwäche [~] |
-| b132 | 11. 5. 1854 [~] | Georg [priimek ~] | 67 | m | 63 | Gallenfieber [~] |
-| b132 | 12. 5. 1854 [~] | Eva [priimek ~] | 12 | ž | ½ | Nervenfieber [~] |
-| b132 | 22. 5. 1854 [~] | Maria [priimek ~] | 28 | ž | 29 | Auszehrung [~] |
+| b131 | 14. 2. 1854 | Gertrud [priimek ~] | 12 | ž | 24 | [~] |
+| b131 | 21. 2. 1854 | Jakob [priimek ~] | 24 | m | 32 | Gallenfieber [~] |
+| b131 | 2. 4. 1854 | Maria [priimek ~] | 43 | ž | [~] | [~] |
+| b131 | 13. 4. 1854 | Nikolaus [priimek ~] | 18 | m | 1 | Fraisen [~] |
+| b132 | 20. 4. 1854 | Maria [priimek ~] | 2 | ž | nekaj min. | Schwäche [~] |
+| b132 | 2. 5. 1854 | Eva Pedvirz [~] | 50 | ž | 31 | Gallenfieber [~]; v viru »Eva Pedvirz« [~] |
+| b132 | 7. 5. 1854 | Anton [priimek ~] | 7 | m | 49 | [~] |
+| b132 | 10. 5. 1854 | N. [priimek ~] (otrok brez imena) | 19 | [~] | 1 dan | Schwäche [~] |
+| b132 | 11. 5. 1854 | Georg [priimek ~] | 67 | m | 63 | Gallenfieber [~] |
+| b132 | 12. 5. 1854 | Eva [priimek ~] | 12 | ž | ½ | Nervenfieber [~] |
+| b132 | 22. 5. 1854 | Maria [priimek ~] | 28 | ž | 29 | Auszehrung [~] |
 | b133 | 23. 5. 1854 [~] | Johann [priimek ~] | 23 | m | 31 | Auszehrung [~] |
 | b133 | 28. 5. 1854 [~] | Markus [priimek ~] | 28 | m | 2 mes. | Schwäche [~] |
 | b133 | 16. 6. 1854 [~] | Georg [priimek ~] | 63 | m | 68 | Asthma [~] |
@@ -1414,7 +1414,7 @@ V tem delu knjige so vzroki smrti deloma vpisani nemško (v kurzivi); prepisani 
 | b133 | 24. 6. 1854 [~] | Eva [priimek ~] | 24 | ž | [~] | Schwäche [~] |
 | b133 | 26. 6. 1854 [~] | Maria [priimek ~] | 9 | ž | [~] | Nervenfieber [~] |
 
-**Opažanja dela 44 (01735):** 18 gribljskih vpisov; branja pretežno `[~]` (QA z izrezi). V viru »Pedvirz« [~] (Eva, maj 1854, h. 50) — dobesedno, brez sklepa.
+**Opažanja dela 44 (01735):** 18 gribljskih vpisov; branja pretežno `[~]` (QA z izrezi). V viru »Pedvirz« [~] (Eva, maj 1854, h. 50) — dobesedno, brez sklepa. **QA ponovni pregled b129–b132: datumi/hiše/starosti potrjeni (tudi Eva Pedvirz dec. 1853 in maj 1854); priimki ostanejo `[~]`.**
 
 ## Knjiga 01735, del 45: slike b134–b136 (avgust 1854 – april 1855)
 
