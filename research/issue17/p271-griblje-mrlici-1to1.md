@@ -1895,3 +1895,15 @@ Nov tiskan obrazec »Sterb-Buch«: datum smrti/pokopa, kraj, hišna št., ime in
 | b088 | 25. 5. 1871 | Nicolaus [priimek ~] | 68 | m | 65 | Auszehrung [~] |
 
 **Opažanja dela 29 (04106):** 6 gribljskih vpisov. Nešteta sorodna vpisa: Anton Pezdirc (18. 11. 1870, Kaplišče, h. 3, 1½ leta) in Georg Pezdirc (25. 5. 1871, Krasinec, h. 3, 20 let) — le tu, brez sklepa.
+
+## Knjiga 04106, del 30: slike b089–b091 (maj–december 1871)
+
+| Slika | Datum smrti | Pokojni/-a | Hiša | Spol | Starost | Vzrok / opomba |
+|---|---|---|---|---|---|---|
+| b089 | 1. 6. 1871 | Markus [priimek ~] | 72 | m | 72 | Altersschwäche |
+| b090 | 9. 9. 1871 | Georg [priimek ~] | 28 | m | 5½ | Gehirnentzündung [~] |
+| b091 | 18. 10. 1871 | N. [priimek ~] (v sili krščen otrok) | 65 | m | — | v viru »nothgetauftes Kind« |
+| b091 | 28. 10. 1871 | Anna [priimek ~] | 2 | ž | 54 | Typhus [~] |
+| b091 | 5. 12. 1871 | Dorothea [priimek ~] | 8 | ž | 85 | Altersschwäche |
+
+**Opažanja dela 30 (04106):** 5 gribljskih vpisov. Nešteti sorodni vpisi (vsi Krasinec): Maria Pezdirc (25. 6. 1871, h. 3, 1 leto), mrtvorojeni Peter Pezdirc (4. 8. 1871, h. 28) in Anna Pezdirc (5. 8. 1871, h. 28, 41½ leta) — le tu, brez sklepa.

@@ -3183,3 +3183,9 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 - V `p271` dodan del 29 knjige 04106: slike b086–b088 (november 1870 – maj 1871), 6 gribljskih vpisov; skupaj zdaj 1125 vpisov.
 - Nešteta Anton Pezdirc (Kaplišče, 1870) in Georg Pezdirc (Krasinec, 1871).
 - Naslednji korak: 04106 b089 naprej.
+
+### §545 (P991): Mrliški prepis 04106 b089–b091
+
+- V `p271` dodan del 30 knjige 04106: slike b089–b091 (maj–december 1871), 5 gribljskih vpisov; skupaj zdaj 1130 vpisov.
+- Nešteti trije Pezdirc-vpisi iz Krasinca (jun./avg. 1871).
+- Naslednji korak: 04106 b092 naprej.
