@@ -4689,10 +4689,46 @@ function FullTranscripts1797() {
             <tbody>
               {FULL_DEATH_DEMO.decades.map((d) => (
                 <tr key={d.decade} className="border-t">
-                  <td className="py-0.5 tabular-nums">{d.decade}.</td>
-                  <td className="py-0.5 text-right tabular-nums">{d.male}</td>
-                  <td className="py-0.5 text-right tabular-nums">{d.female}</td>
-                  <td className="py-0.5 text-right tabular-nums">{d.unknown || "—"}</td>
+                  <td className="py-0.5 tabular-nums">
+                    <button
+                      onClick={() => {
+                        setSeries("d");
+                        setDecadeFilter(d.decade);
+                        setYearFilter(null);
+                        setSexFilter("all");
+                        setRecLimit(100);
+                        document.getElementById("full-records-browser")?.scrollIntoView({ behavior: "smooth", block: "start" });
+                      }}
+                      className="rounded px-0.5 hover:bg-accent hover:text-primary"
+                      title={t("Prikaži mrliče desetletja v brskalniku", "Show this decade's deaths in the browser")}
+                    >
+                      {d.decade}.
+                    </button>
+                  </td>
+                  {(
+                    [
+                      ["m", d.male],
+                      ["f", d.female],
+                      ["unknown", d.unknown],
+                    ] as const
+                  ).map(([sx, n]) => (
+                    <td key={sx} className="py-0.5 text-right tabular-nums">
+                      <button
+                        onClick={() => {
+                          setSeries("d");
+                          setDecadeFilter(d.decade);
+                          setYearFilter(null);
+                          setSexFilter(sx);
+                          setRecLimit(100);
+                          document.getElementById("full-records-browser")?.scrollIntoView({ behavior: "smooth", block: "start" });
+                        }}
+                        className="rounded px-0.5 hover:bg-accent hover:text-primary"
+                        title={t("Prikaži te zapise v brskalniku", "Show these records in the browser")}
+                      >
+                        {sx === "unknown" ? n || "—" : n}
+                      </button>
+                    </td>
+                  ))}
                 </tr>
               ))}
             </tbody>

@@ -8912,3 +8912,8 @@ Branje s22 (534595 B, 2123×1500, md5 **e66f3d8aa2ede04a793bc99f745641a1**) — 
 
 - **UI:** CSV-izvoz brskalnika vsebuje stolpce `mesec`, `starostna_skupina`, `spol`, `dvojni_krst` poleg `negotovo`.
 - **QA:** **263/263 zeleno**; tsc 0, eslint 0 problemov.
+
+## P1090 — SPOL PO DESETLETJIH KLIKLJIV — 2026-12-05
+
+- **UI:** celice demografske tabele (desetletje × spol) odprejo ustrezne mrliče v brskalniku.
+- **QA:** kontrola `qa-p1051` razširjena (spol×desetletje iz zapisov = demografija) — **263/263 zeleno**; tsc 0, eslint 0 problemov.
