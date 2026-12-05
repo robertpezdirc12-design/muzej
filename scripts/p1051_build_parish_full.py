@@ -285,20 +285,23 @@ for r in kr:
         f"mati: {r['mati']}" if r['mati'] else '',
         f"botri: {r['botri']}" if r['botri'] else '') if x)
     records.append({'s': 'b', 'y': year_of(r['datum']), 'date': r['datum'], 'book': r['knjiga'],
-                    'img': r['slika'], 'house': r['hisa'], 'title': r['otrok'], 'detail': detail})
+                    'img': r['slika'], 'house': r['hisa'], 'hs': [r['hisa']] if r['hisa'].isdigit() else [],
+                    'title': r['otrok'], 'detail': detail})
 for r in po:
     houses = ' · '.join(x for x in (
         f"ženin h. {r['zenin_hisa_griblje']}" if (r['zenin_hisa_griblje'] or '').isdigit() else '',
         f"nevesta h. {r['nevesta_hisa_griblje']}" if (r['nevesta_hisa_griblje'] or '').isdigit() else '') if x)
+    mhs = [r[k] for k in ('zenin_hisa_griblje', 'nevesta_hisa_griblje') if (r[k] or '').isdigit()]
     records.append({'s': 'm', 'y': int(r['leto']) if r['leto'].isdigit() else None, 'date': r['datum'],
-                    'book': '', 'img': '', 'house': '',
+                    'book': '', 'img': '', 'house': '', 'hs': sorted(set(mhs)),
                     'title': f"{r['zenin']} — {r['nevesta']}", 'detail': houses})
 for r in mr:
     detail = ' · '.join(x for x in (
         r['spol'], f"{r['starost']} let".replace(' let let', ' let') if r['starost'] else '',
         r['vzrok_opomba']) if x)
     records.append({'s': 'd', 'y': year_of(r['datum']), 'date': r['datum'], 'book': r['knjiga'],
-                    'img': r['slika'], 'house': r['hisa'], 'title': r['pokojni'], 'detail': detail})
+                    'img': r['slika'], 'house': r['hisa'], 'hs': [r['hisa']] if r['hisa'].isdigit() else [],
+                    'title': r['pokojni'], 'detail': detail})
 records = [r for r in records if r['y']]
 records.sort(key=lambda r: (r['y'], r['s'], r['date'], r['title']))
 
@@ -309,7 +312,7 @@ rlines = [
     '',
     'export interface FullRecord {',
     '  s: "b" | "m" | "d"; y: number; date: string; book: string; img: string;',
-    '  house: string; title: string; detail: string;',
+    '  house: string; hs: string[]; title: string; detail: string;',
     '}',
     '',
     f'export const FULL_RECORDS: FullRecord[] = {ts(records)};',

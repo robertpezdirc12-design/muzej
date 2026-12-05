@@ -8717,3 +8717,10 @@ Branje s22 (534595 B, 2123×1500, md5 **e66f3d8aa2ede04a793bc99f745641a1**) — 
 - **Podatki:** `FULL_MONTHLY` — vpisi po mesecih (poroke: februar 138/242; krsti: vrh november 176; mrliči: vrh avgust 155; neznan mesec le 7/1/7).
 - **UI:** grafikon sezonskosti v odseku polnih prepisov; zapisi v brskalniku povezujejo na knjigo na Matricula Online.
 - **QA:** kontrola `qa-p1051` razširjena — **263/263 zeleno**; tsc + eslint 0 napak.
+
+
+## P1056 — POVEZAVA HIŠA → VPISI V SPLETNEM MUZEJU — 2026-12-05
+
+- **Podatki:** zapisi v brskalniku imajo polje `hs` (hišne številke zapisa); 3157/3202 zapisov s hišo; h24 = 103 zapisi, h11 = 61 zapisov / 62 omemb.
+- **UI:** gumb »vpisi« v tabeli hiš filtrira brskalnik na izbrano hišo (z vidnim, počistljivim filtrom in pomikom).
+- **QA:** kontrola `qa-p1051` razširjena — **263/263 zeleno**; tsc + eslint 0 napak.
