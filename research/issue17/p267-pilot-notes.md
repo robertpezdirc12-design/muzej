@@ -3428,3 +3428,7 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 - Izdelani 2× izrezi (stolpec z imeni / sporni vrstici) za 01734 b137/b149/b160, 01735 b123 in vzorec »Pedvirz« (b074–b136) ter pregled 04106 b105/b106.
 - Razrešeno: (1) kronologija 1815–1821 v 01734 = dve zaporedji v viru (str. 139→1817, str. 151→1815), 0 ponovljenih gribljskih vpisov; (2) Eva h. 40 (1852) je ena sama vrstica s krajem Krasinec — ni šteta; namesto nje dodana Mathias (18. 8. 1852, h. 12) in Georg (19. 8. 1852, h. 4), popravka Anna (23. 7.) in Anton Pedvirz (4. 9.); (3) Georg 4. 7. 1873 je podvojitev v viru z »Vide pag sequent.«; (4) oblika za »Pe-« v kurzivi ostaja dvoumna — 21 vrstic »Pedvirz« (1842–1855) ostane dobesedno z `[~]`, brez normalizacije.
 - Skupaj ostaja **1374** vpisov. Odprto za morebitni poznejši QA: celoten ponovni prepis vseh `[~]` branj 1845–1856 (ta pregled je zajel sporne točke in vzorec, ne vseh vrstic).
+
+### §586 (P1032): QA dopolnitev — Matthias Pedvirz (b088)
+
+- Ponovni pregled b088: kraj pri Matthiasu Pedvirzu (29. 8. 1845, h. 52) se razlikuje od jasnih oblik Griblje na isti strani; ostane neštet. Skupaj nespremenjeno **1374**.
