@@ -8978,3 +8978,8 @@ Branje s22 (534595 B, 2123×1500, md5 **e66f3d8aa2ede04a793bc99f745641a1**) — 
 
 - **UI:** kazalo krstnih imen ima gumb za prikaz vseh 75 oblik (privzeto prvih 24).
 - **QA:** **263/263 zeleno**; tsc 0, eslint 0 problemov.
+
+## P1103 — POVZETEK PRIKAZANIH HIŠ — 2026-12-05
+
+- **UI:** pod tabelo hiš skozi tri serije sta število prikazanih hiš in vsote prikazanega izbora po serijah/skupaj (posodobitev ob iskanju in sortiranju).
+- **QA:** **263/263 zeleno**; tsc 0, eslint 0 problemov.

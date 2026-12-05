@@ -4848,6 +4848,12 @@ function FullTranscripts1797() {
           <p className="p-3 text-sm text-muted-foreground">{t("Ni zadetkov.", "No matches.")}</p>
         )}
       </div>
+      <p className="mt-1 text-xs text-muted-foreground" aria-live="polite">
+        {t(
+          `Prikazanih ${houses.length} od ${FULL_HOUSES.length} hiš · vsote prikazanih — krsti ${houses.reduce((a, h) => a + h.baptisms, 0)}, poroke ${houses.reduce((a, h) => a + h.marriages, 0)}, mrliči ${houses.reduce((a, h) => a + h.deaths, 0)}, skupaj ${houses.reduce((a, h) => a + h.total, 0)} omemb.`,
+          `Showing ${houses.length} of ${FULL_HOUSES.length} houses · sums of those shown — baptisms ${houses.reduce((a, h) => a + h.baptisms, 0)}, marriages ${houses.reduce((a, h) => a + h.marriages, 0)}, deaths ${houses.reduce((a, h) => a + h.deaths, 0)}, total ${houses.reduce((a, h) => a + h.total, 0)} mentions.`,
+        )}
+      </p>
 
       <div className="mt-5 flex flex-wrap items-center gap-2">
         <h4 className="font-medium">{t("Kazalo priimkov (kot so zapisani)", "Surname index (as written)")}</h4>

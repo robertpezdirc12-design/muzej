@@ -3803,3 +3803,8 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 
 - Kazalo krstnih imen je doslej prikazalo prvih 24 od 75 oblik. Zdaj ima gumb »Prikaži vsa imena (75 oblik)« / »Prikaži prvih 24 imen«; kliki na ime v brskalnik delujejo v obeh prikazih. Enak vzorec kot kazalo priimkov (P1101).
 - QA 263/263 zeleno; tsc 0, eslint 0 problemov.
+
+### §657 (P1103): Povzetek prikazanih hiš
+
+- Pod tabelo »Hiše skozi tri serije« je zdaj vrstica `Prikazanih X od 82 hiš` z vsotami prikazanega izbora po serijah in skupaj (ob iskanju/sortiranju se posodobi; `aria-live` za bralnike zaslona). Brez iskanja vsote znašajo vse omembe z hišno številko (skupaj 3157 + poročne omembe druge hiše zakonca).
+- QA 263/263 zeleno; tsc 0, eslint 0 problemov.
