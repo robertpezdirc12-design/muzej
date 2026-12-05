@@ -8928,3 +8928,8 @@ Branje s22 (534595 B, 2123×1500, md5 **e66f3d8aa2ede04a793bc99f745641a1**) — 
 
 - **UI:** žetoni desetletij pri izvoru zakoncev odprejo poroke desetletja z obema iz Gribelj v brskalniku.
 - **QA:** kontrola `qa-p1051` razširjena (oboje×desetletje iz zapisov = statistika porok) — **263/263 zeleno**; tsc 0, eslint 0 problemov.
+
+## P1093 — STOLPEC »OBA_IZ_GRIBELJ« V CSV-IZVOZU — 2026-12-05
+
+- **UI:** CSV-izvoz brskalnika vsebuje stolpec `oba_iz_gribelj` (da/ne) iz zastavice `bo`.
+- **QA:** **263/263 zeleno**; tsc 0, eslint 0 problemov.

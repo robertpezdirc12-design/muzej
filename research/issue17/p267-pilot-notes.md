@@ -3751,3 +3751,8 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 
 - Žetoni »1830.: 29/42 oboje« v pregledu izvora zakoncev so gumbi: odprejo poroke izbranega desetletja, pri katerih imata oba zakonca gribljevsko hišo (filter desetletja + zastavica `bo` iz P1091).
 - QA qa-p1051 razširjen: poroke z obema iz Gribelj po desetletjih iz zapisov se morajo ujemati s `FULL_MARRIAGE_STATS.decades` (oboje in skupaj) — 263/263 zeleno; tsc 0, eslint 0 problemov.
+
+### §647 (P1093): Stolpec »oba_iz_gribelj« v CSV-izvozu
+
+- CSV-izvoz brskalnika ima zdaj tudi stolpec `oba_iz_gribelj` (`da`/`ne`) iz zastavice `bo` (P1091), tako da so v izvozu zastopani vsi kriteriji brskalnika: negotovo, mesec, starostna skupina, spol, dvojni krst in oba iz Gribelj.
+- QA 263/263 zeleno; tsc 0, eslint 0 problemov.
