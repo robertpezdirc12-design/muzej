@@ -3702,3 +3702,8 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 
 - Vsak zapis v brskalniku zdaj vidno nosi oznaki, ki izvirata iz zastavic zapisa: oranžno `[~]`, kadar vsebuje negotovo branje (P1069), in modro »dvojni krst«, kadar je eden od dveh krstov isti dan istemu paru (P1082). Negotovost in posebnost zapisa sta tako vidni tudi brez vklopa filtrov.
 - QA 263/263 zeleno; tsc 0, eslint 0 problemov.
+
+### §638 (P1084): Filter po desetletju v brskalniku
+
+- Oznake desetletij v grafu »Vpisi po desetletjih« so gumbi: nastavijo filter desetletja v brskalniku (počistijo filter posameznega leta) in se pomaknejo na brskalnik; aktivno desetletje je v glavi brskalnika vidno kot žeton z možnostjo počiščenja, upošteva ga tudi »počisti vse filtre«.
+- QA qa-p1051 razširjen: zapisi, združeni po desetletjih iz let zapisa, se morajo po serijah ujemati s `FULL_DECADES` za vseh 10 desetletij — 263/263 zeleno; tsc 0, eslint 0 problemov.
