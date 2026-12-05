@@ -4409,6 +4409,7 @@ function FullTranscripts1797() {
   const [sortDir, setSortDir] = useState<"asc" | "desc">("asc");
   const [twinOnly, setTwinOnly] = useState(false);
   const [decadeFilter, setDecadeFilter] = useState<number | null>(null);
+  const [monthFilter, setMonthFilter] = useState<string>("all");
   useEffect(() => {
     // P1067: ob prihodu iz tabele hiš se pomakni na brskalnik vpisov
     if (houseFilter !== null) {
@@ -4428,11 +4429,12 @@ function FullTranscripts1797() {
         (!noHouseOnly || r.hs.length === 0) &&
         (!twinOnly || r.tw) &&
         (decadeFilter === null || Math.floor(r.y / 10) * 10 === decadeFilter) &&
+        (monthFilter === "all" || (monthFilter === "unknown" ? r.mo === null : r.mo === Number(monthFilter))) &&
         (yearFilter === null || r.y === yearFilter) &&
         (houseFilter === null || r.hs.includes(houseFilter)) &&
         (needle === "" || `${r.title} ${r.detail} ${r.date} ${r.book} h. ${r.house}`.toLowerCase().includes(needle)),
     );
-  }, [series, rq, houseFilter, yearFilter, bookFilter, uncertainOnly, noHouseOnly, twinOnly, decadeFilter]);
+  }, [series, rq, houseFilter, yearFilter, bookFilter, uncertainOnly, noHouseOnly, twinOnly, decadeFilter, monthFilter]);
   const [recLimit, setRecLimit] = useState(100);
   const orderedRecords = sortDir === "asc" ? records : [...records].reverse();
   const shownRecords = orderedRecords.slice(0, recLimit);
@@ -5078,6 +5080,20 @@ function FullTranscripts1797() {
             />
             {t("samo dvojni krsti isti dan (20)", "same-day double baptisms only (20)")}
           </label>
+          <select
+            value={monthFilter}
+            onChange={(e) => { setMonthFilter(e.target.value); setRecLimit(100); }}
+            className="rounded-md border bg-background px-3 py-1.5 text-sm"
+            aria-label={t("Filter po mesecu", "Filter by month")}
+          >
+            <option value="all">{t("vsi meseci", "all months")}</option>
+            {["januar", "februar", "marec", "april", "maj", "junij", "julij", "avgust", "september", "oktober", "november", "december"].map((m, idx) => (
+              <option key={m} value={String(idx + 1)}>
+                {m}
+              </option>
+            ))}
+            <option value="unknown">{t("mesec neznan", "month unknown")}</option>
+          </select>
           <input
             value={rq}
             onChange={(e) => { setRq(e.target.value); setRecLimit(100); }}
@@ -5124,7 +5140,7 @@ function FullTranscripts1797() {
         >
           {t("Izvozi vse zadetke (CSV)", "Export all matches (CSV)")}
         </button>
-        {(series !== "all" || rq.trim() !== "" || houseFilter !== null || yearFilter !== null || decadeFilter !== null || bookFilter !== "all" || uncertainOnly || noHouseOnly || twinOnly) && (
+        {(series !== "all" || rq.trim() !== "" || houseFilter !== null || yearFilter !== null || decadeFilter !== null || monthFilter !== "all" || bookFilter !== "all" || uncertainOnly || noHouseOnly || twinOnly) && (
           <>
             {" · "}
             <button
@@ -5134,6 +5150,7 @@ function FullTranscripts1797() {
                 setHouseFilter(null);
                 setYearFilter(null);
                 setDecadeFilter(null);
+                setMonthFilter("all");
                 setBookFilter("all");
                 setUncertainOnly(false);
                 setNoHouseOnly(false);
