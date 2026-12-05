@@ -2068,3 +2068,16 @@ Nov tiskan obrazec »Sterb-Buch«: datum smrti/pokopa, kraj, hišna št., ime in
 | b127 | 28. 11. 1874 | Mathias Millek | 29 | m | 71 | Altersschwäche |
 
 **Opažanja dela 42 (04106):** 11 gribljskih vpisov.
+
+## Knjiga 04106, del 43: slike b128–b130 (januar–junij 1875)
+
+| Slika | Datum smrti | Pokojni/-a | Hiša | Spol | Starost | Vzrok / opomba |
+|---|---|---|---|---|---|---|
+| b128 | 6. 3. 1875 | Georg Pezdirc | 59 | m | 40 | Asthma |
+| b128 | 8. 3. 1875 | Mathias [priimek ~] | 45 | m | 2 mes. | [~] |
+| b128 | 9. 3. 1875 | Catharina Kambič | 29 | ž | 68 | Schlagfluss |
+| b129 | 21. 3. 1875 | Maria [priimek ~] | 31 | ž | 24½ | Auszehrung |
+| b129 | 21. 3. 1875 | Anna Kralj | 17 | ž | 24 | Blattern |
+| b130 | 13. 5. 1875 | Maria Milek | 22 | ž | 4½ | [~] |
+
+**Opažanja dela 43 (04106):** 6 gribljskih vpisov. Oblika »Pezdirc«: Georg (6. 3. 1875, h. 59, 40 let). Neštet sorodni vpis: Catharina Pezdirc (22. 2. 1875, Otok, h. 1, 13 let) — le tu, brez sklepa.
