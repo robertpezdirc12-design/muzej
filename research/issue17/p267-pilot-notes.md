@@ -3307,3 +3307,9 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 - V `p271` dodan del 50 knjige 04106: slike b149–b151 (januar–marec 1878), 4 gribljski vpisi; skupaj zdaj 1250 vpisov. Slika b151 brez gribljskih vpisov.
 - Oblika »Pezdirc«: Mathias (jan. 1878, h. 70).
 - Naslednji korak: 04106 b152 naprej.
+
+### §566 (P1012): Mrliški prepis 04106 b152–b154
+
+- V `p271` dodan del 51 knjige 04106: slike b152–b154 (marec–maj 1878), 10 gribljskih vpisov; skupaj zdaj 1260 vpisov.
+- Oblika »Pezdirc«: Johann (maj 1878, h. 70); neštet Nicolaus Pezdirc (Krasinec, jun. 1878).
+- Naslednji korak: 04106 b155 naprej.

@@ -2167,3 +2167,20 @@ Nov tiskan obrazec »Sterb-Buch«: datum smrti/pokopa, kraj, hišna št., ime in
 | b150 | 11. 3. 1878 | Johann Klobučar | 48 | m | 35 | Auszehrung |
 
 **Opažanja dela 50 (04106):** 4 gribljski vpisi; slika b151 brez gribljskih vpisov. Oblika »Pezdirc«: Mathias (19. 1. 1878, h. 70, 6 let).
+
+## Knjiga 04106, del 51: slike b152–b154 (marec–maj 1878)
+
+| Slika | Datum smrti | Pokojni/-a | Hiša | Spol | Starost | Vzrok / opomba |
+|---|---|---|---|---|---|---|
+| b152 | 7. 4. 1878 | Maria Krizan [~] | 66 | ž | 39 [~] | [~] |
+| b152 | 9. 4. 1878 | Maria Simec [~] | 53 | ž | 1½ | Auszehrung |
+| b153 | 18. 4. 1878 | Nikolaus [priimek ~] | 9 | m | 2 [~] | Schwäche [~] |
+| b153 | 21. 4. 1878 | Anna Krizan [~] | 3 | ž | 57 | Asthma |
+| b153 | 25. 4. 1878 | [brez imena; v sili krščen otrok] | 44 | [~] | — | Schwäche; oče Mathias [priimek ~] |
+| b153 | 1. 5. 1878 | Johann Filak | 16 | m | 2 | Masern |
+| b153 | 2. 5. 1878 | Johann Pezdirc | 70 | m | 9 [~] | Auszehrung |
+| b153 | 3. 5. 1878 | Johann Kralj [~] | 17 | m | 36 | Lungenentzündung |
+| b154 | 5. 5. 1878 | Maria Simec | 28 | ž | 37 | Lungenentzündung |
+| b154 | 6. 5. 1878 | Anna Zeljko [~] | 1 | ž | 37 | In Folge der Entbindung |
+
+**Opažanja dela 51 (04106):** 10 gribljskih vpisov. Oblika »Pezdirc«: Johann (2. 5. 1878, h. 70, 9 let [~]). Nešteti sorodni vpis: Nicolaus Pezdirc (14. 6. 1878, Krasinec, h. 2, 9 let) — le tu, brez sklepa. Na b152 je tudi vpis z opombo o pokopu v Gribljah, a kraj bivanja ni Griblje — ni štet.
