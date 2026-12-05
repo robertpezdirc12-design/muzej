@@ -51,5 +51,6 @@ Poleg porok sta zdaj prepisani tudi celotni gribljski seriji krstov in mrličev:
 | `p272-griblje-mrlici-register.csv` | Strojno berljiv register mrličev (generator `p272_build_mrlici_csv.py`) |
 | `p273-griblje-mrlici-hise-casovnica.md` / `p273-griblje-mrlici-kazalo.md` | Mrliči po hišah kronološko in kazalo priimkov pokojnih (generator `p273_build_mrlici_derived.py`) |
 | `p274-griblje-mrlici-negotova-branja.md` | Pregled negotovih branj [~] pri mrličih po knjigah in poljih (generator `p274_build_mrlici_negotova.py`) |
+| `p275-griblje-hise-vse-serije.md` | Združena tabela hiš čez krste, poroke in mrliče (generator `p275_build_skupno_hise.py`) |
 
 Zaključni QA obeh serij je dokumentiran v `p267-pilot-notes.md` (krsti §437, mrliči §585–§599); po njem sta števili 1586 in 1374 potrjeni.

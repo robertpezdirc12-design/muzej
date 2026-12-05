@@ -3503,3 +3503,7 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 
 - Nova datoteka `p274-griblje-mrlici-negotova-branja.md` (generator `p274_build_mrlici_negotova.py`): 948/1374 vrstic ima vsaj en `[~]` — po knjigah 01734: 203/342, 01735: 591/602, 04106: 154/430; po poljih: vzrok 798, ime/priimek 229, starost 73, spol 26, hiša 13, datum le 5 (vse vsebinsko utemeljene, navedene v dokumentu; ostanejo).
 - Avtomatska kontrola obeh registrov (krsti + mrliči): **0 točnih dvojnikov**, **0 vrstic brez letnice**; števili 1586/1374 nespremenjeni.
+
+### §603 (P1049): Združena tabela hiš čez vse tri serije
+
+- Nova datoteka `p275-griblje-hise-vse-serije.md` (generator `p275_build_skupno_hise.py`): 82 hišnih številk v vsaj eni seriji, 71 v vseh treh; največ omemb skupaj: h. 24 (103), h. 28 (85), h. 20 (76), h. 1 (75), h. 6 (74). Izrecno brez rodoslovnih sklepov — šteje le omembe v registrih.
