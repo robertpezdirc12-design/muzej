@@ -3449,3 +3449,7 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 ### §590 (P1036): QA ponovni pregled, paket 4 (b101–b104)
 
 - Prebrane b101–b104: ujemanje po datumu/hiši/spolu/starosti, odstranjene datumske `[~]`; priimki ostanejo `[~]`. Skupaj 1374. Nadaljevanje: b105 naprej.
+
+### §591 (P1037): QA ponovni pregled, paket 5 (b105–b108)
+
+- Prebrane b105–b108: ujemanje po datumu/hiši/spolu/starosti; odstranjene datumske `[~]`; priimki ostanejo `[~]`. Skupaj 1374. Nadaljevanje: b109 naprej.

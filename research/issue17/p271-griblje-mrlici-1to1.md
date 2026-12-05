@@ -1158,17 +1158,17 @@ V tem delu knjige so vzroki smrti deloma vpisani nemško (v kurzivi); prepisani 
 | b104 | 1. 12. 1848 | Maria [priimek ~] | 11 | ž | 7 | Zehrfieber [~] |
 | b104 | 31. 12. 1848 | Maria [priimek ~] | 43 | ž | 31 | Lungensucht [~] |
 | b104 | 6. 1. 1849 | Maria [priimek ~] | 24 | ž | 44 | Lungenentzündung [~] |
-| b105 | 28. 1. 1849 [~] | Gregor [priimek ~] | 51 | m | 3 dni | Schwäche [~] |
-| b105 | 1. 3. 1849 [~] | Joseph [priimek ~] | 20 | m | 74 | Apoplexie [~] |
-| b105 | 4. 3. 1849 [~] | Agnes [priimek ~] | 70 | ž | 3 | Fraisen [~] |
-| b105 | 15. 3. 1849 [~] | Mathias [priimek ~] | 26 | m | ¾ | Fraisen [~] |
-| b105 | 8. 4. 1849 [~] | Johan [priimek ~] | 9 | m | 64 | [~] |
-| b106 | 14. 4. 1849 [~] | Georg [priimek ~] | 24 | m | 3 dni | Schwäche [~] |
-| b106 | 24. 4. 1849 [~] | Markus [priimek ~] | 43 | m | nekaj dni | Schwäche [~] |
-| b106 | 7. 5. 1849 [~] | Eva [priimek ~] | 63 | ž | 31 | Kindbettfieber [~] |
-| b106 | 11. 5. 1849 [~] | Maria [priimek ~] | 35 | ž | 4 | Masern [~] |
-| b106 | 14. 5. 1849 [~] | Nikolaus [priimek ~] | 35 | m | 1½ | [~] |
-| b106 | 14. 5. 1849 [~] | Stefan [priimek ~] | 2 | m | 1¼ | [~] |
+| b105 | 28. 1. 1849 | Gregor [priimek ~] | 51 | m | 3 dni | Schwäche [~] |
+| b105 | 1. 3. 1849 | Joseph [priimek ~] | 20 | m | 74 | Apoplexie [~] |
+| b105 | 4. 3. 1849 | Agnes [priimek ~] | 70 | ž | 3 | Fraisen [~] |
+| b105 | 15. 3. 1849 | Mathias [priimek ~] | 26 | m | ¾ | Fraisen [~] |
+| b105 | 8. 4. 1849 | Johan [priimek ~] | 9 | m | 64 | [~] |
+| b106 | 14. 4. 1849 | Georg [priimek ~] | 24 | m | 3 dni | Schwäche [~] |
+| b106 | 24. 4. 1849 | Markus [priimek ~] | 43 | m | nekaj dni | Schwäche [~] |
+| b106 | 7. 5. 1849 | Eva [priimek ~] | 63 | ž | 31 | Kindbettfieber [~] |
+| b106 | 11. 5. 1849 | Maria [priimek ~] | 35 | ž | 4 | Masern [~] |
+| b106 | 14. 5. 1849 | Nikolaus [priimek ~] | 35 | m | 1½ | [~] |
+| b106 | 14. 5. 1849 | Stefan [priimek ~] | 2 | m | 1¼ | [~] |
 
 **Opažanja dela 35 (01735):** 18 gribljskih vpisov; branja pretežno `[~]` (QA z izrezi). **QA ponovni pregled b101–b104: datumi/hiše/starosti potrjeni; priimki ostanejo `[~]`.**
 
@@ -1176,29 +1176,29 @@ V tem delu knjige so vzroki smrti deloma vpisani nemško (v kurzivi); prepisani 
 
 | Slika | Datum | Pokojni/-a | Hiša | Spol | Starost | Vzrok / opomba |
 |---|---|---|---|---|---|---|
-| b107 | 15. 5. 1849 [~] | Anton [priimek ~] | 20 | m | 2 | Zehrfieber [~] |
-| b107 | 18. 5. 1849 [~] | Johan [priimek ~] | 1 | m | 2 | [~] |
-| b107 | 24. 5. 1849 [~] | Johan [priimek ~] | 24 | m | nekaj ur | Schwäche [~] |
-| b107 | 25. 5. 1849 [~] | [ime ~] | 3 | [~] | 52 | Masern [~] |
-| b107 | 28. 5. 1849 [~] | Georg [priimek ~] | 39 | m | 1 | [~] |
-| b107 | 26. 5. 1849 [~] | Eva [priimek ~] | 11 | ž | 7 | [~] |
-| b107 | 2. 6. 1849 [~] | Katharina [priimek ~] | 9 | ž | 2 | [~] |
-| b107 | 7. 6. 1849 [~] | Maria [priimek ~] | 6 | ž | 65 | [~] |
-| b107 | 10. 6. 1849 [~] | Mathias [priimek ~] | 32 [~] | m | 3 | Masern [~] |
-| b107 | 13. 6. 1849 [~] | Georg [priimek ~] | 34 [~] | m | 6 | [~] |
-| b108 | 13. 6. 1849 [~] | Anna [priimek ~] | 39 | ž | 2 dni | [~] |
-| b108 | 14. 6. 1849 [~] | Jakob [priimek ~] | 34 | m | 3 dni | [~] |
-| b108 | 25. 6. 1849 [~] | Maria [priimek ~] | 53 | ž | ⅔ | [~] |
-| b108 | 1. 7. 1849 [~] | Eva [priimek ~] | 28 | ž | ⅓ | [~] |
-| b108 | 2. 7. 1849 [~] | Johan [priimek ~] | 36 | m | 2 | Auszehrung [~] |
-| b108 | 2. 7. 1849 [~] | Nikolaus [priimek ~] | 5 | m | 12 | [~] |
-| b108 | 6. 7. 1849 [~] | Johanna [priimek ~] | 17 | ž | ½ | Nervenfieber [~] |
+| b107 | 15. 5. 1849 | Anton [priimek ~] | 20 | m | 2 | Zehrfieber [~] |
+| b107 | 18. 5. 1849 | Johan [priimek ~] | 1 | m | 2 | [~] |
+| b107 | 24. 5. 1849 | Johan [priimek ~] | 24 | m | nekaj ur | Schwäche [~] |
+| b107 | 25. 5. 1849 | [ime ~] | 3 | [~] | 52 | Masern [~] |
+| b107 | 28. 5. 1849 | Georg [priimek ~] | 39 | m | 1 | [~] |
+| b107 | 26. 5. 1849 | Eva [priimek ~] | 11 | ž | 7 | [~] |
+| b107 | 2. 6. 1849 | Katharina [priimek ~] | 9 | ž | 2 | [~] |
+| b107 | 7. 6. 1849 | Maria [priimek ~] | 6 | ž | 65 | [~] |
+| b107 | 10. 6. 1849 | Mathias [priimek ~] | 32 [~] | m | 3 | Masern [~] |
+| b107 | 13. 6. 1849 | Georg [priimek ~] | 34 [~] | m | 6 | [~] |
+| b108 | 13. 6. 1849 | Anna [priimek ~] | 39 | ž | 2 dni | [~] |
+| b108 | 14. 6. 1849 | Jakob [priimek ~] | 34 | m | 3 dni | [~] |
+| b108 | 25. 6. 1849 | Maria [priimek ~] | 53 | ž | ⅔ | [~] |
+| b108 | 1. 7. 1849 | Eva [priimek ~] | 28 | ž | ⅓ | [~] |
+| b108 | 2. 7. 1849 | Johan [priimek ~] | 36 | m | 2 | Auszehrung [~] |
+| b108 | 2. 7. 1849 | Nikolaus [priimek ~] | 5 | m | 12 | [~] |
+| b108 | 6. 7. 1849 | Johanna [priimek ~] | 17 | ž | ½ | Nervenfieber [~] |
 | b109 | 25. 7. 1849 [~] | Georg Pedvirz [~] | 41 | m | 3 | [~]; v viru »Georg Pedvirz« [~] |
 | b109 | 26. 7. 1849 [~] | Maria [priimek ~] | 21 | ž | 1 | Nervenfieber [~] |
 | b109 | 3. 8. 1849 [~] | Johan [priimek ~] | 23 | m | 1½ | [~] |
 | b109 | 12. 8. 1849 [~] | Eva Pedvirz [~] | 56 | ž | 1 | Fraisen [~]; v viru »Eva Pedvirz« [~] |
 
-**Opažanja dela 36 (01735):** 21 gribljskih vpisov; branja pretežno `[~]` (QA z izrezi). V viru »Pedvirz« [~]: Georg (jul. 1849, h. 41) in Eva (avg. 1849, h. 56) — dobesedno, brez sklepa; preveriti v QA. Pri več otroških vpisih maja–junija 1849 je vzrok v viru zapisan z »dto« za Masern — prepisano pri posameznih vpisih, brez sklepa o epidemiji. **QA ponovni pregled b101–b104: datumi/hiše/starosti potrjeni; priimki ostanejo `[~]`.**
+**Opažanja dela 36 (01735):** 21 gribljskih vpisov; branja pretežno `[~]` (QA z izrezi). V viru »Pedvirz« [~]: Georg (jul. 1849, h. 41) in Eva (avg. 1849, h. 56) — dobesedno, brez sklepa; preveriti v QA. Pri več otroških vpisih maja–junija 1849 je vzrok v viru zapisan z »dto« za Masern — prepisano pri posameznih vpisih, brez sklepa o epidemiji. **QA ponovni pregled b101–b104: datumi/hiše/starosti potrjeni; priimki ostanejo `[~]`.** **QA ponovni pregled b105–b108: datumi/hiše/starosti potrjeni; priimki ostanejo `[~]`.**
 
 ## Knjiga 01735, del 37: slike b110–b112 (avgust 1849 – januar 1850)
 
@@ -1226,7 +1226,7 @@ V tem delu knjige so vzroki smrti deloma vpisani nemško (v kurzivi); prepisani 
 | b112 | 28. 12. 1849 [~] | Agnes [priimek ~] | 39 | ž | 1 dan | Schwäche [~] |
 | b112 | 1850 [~] | Katharina [priimek ~] | 53 | ž | 29 | Lungensucht [~] |
 
-**Opažanja dela 37 (01735):** 21 gribljskih vpisov; branja pretežno `[~]` (QA z izrezi). V viru »Pedvirz« [~] trikrat (Georg h. 50, Mathias h. 42, Maria h. 33; 1849) — dobesedno, brez sklepa; preveriti v QA.
+**Opažanja dela 37 (01735):** 21 gribljskih vpisov; branja pretežno `[~]` (QA z izrezi). V viru »Pedvirz« [~] trikrat (Georg h. 50, Mathias h. 42, Maria h. 33; 1849) — dobesedno, brez sklepa; preveriti v QA. **QA ponovni pregled b105–b108: datumi/hiše/starosti potrjeni; priimki ostanejo `[~]`.**
 
 ## Knjiga 01735, del 38: slike b113–b115 (januar 1850 – avgust 1850)
 
@@ -1252,7 +1252,7 @@ V tem delu knjige so vzroki smrti deloma vpisani nemško (v kurzivi); prepisani 
 | b115 | 12. 8. 1850 [~] | Eva [priimek ~] | 15 | ž | nekaj ur | Schwäche [~] |
 | b115 | 12. 8. 1850 [~] | Johan [priimek ~] | 2 | m | 67 | Leberentzündung [~] |
 
-**Opažanja dela 38 (01735):** 19 gribljskih vpisov; branja pretežno `[~]` (QA z izrezi).
+**Opažanja dela 38 (01735):** 19 gribljskih vpisov; branja pretežno `[~]` (QA z izrezi). **QA ponovni pregled b105–b108: datumi/hiše/starosti potrjeni; priimki ostanejo `[~]`.**
 
 ## Knjiga 01735, del 39: slike b116–b118 (september 1850 – februar 1851)
 
