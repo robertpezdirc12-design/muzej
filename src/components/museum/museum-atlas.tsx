@@ -41,7 +41,7 @@ import { ATLAS_HOUSES } from "@/data/atlas/houses";
 import { ATLAS_OWNERS, SHEET_GEOREFS } from "@/data/atlas/model";
 import { ATLAS_SOURCES, NEGATIVE_RESULTS, HERITAGE_UNITS } from "@/data/atlas/sources";
 import { PARISH, PARISH_BOOKS, HOUSE_VITALS, type HouseVital } from "@/data/atlas/parish";
-import { FULL_BOOKS, FULL_DEATH_DEMO, FULL_DECADES, FULL_HOUSES, FULL_SURNAMES_DEATH, FULL_SURNAMES_FATHER, FULL_TOTALS } from "@/data/atlas/parish-full-1797";
+import { FULL_BOOKS, FULL_DEATH_DEMO, FULL_DECADES, FULL_HOUSES, FULL_MONTHLY, FULL_SURNAMES_DEATH, FULL_SURNAMES_FATHER, FULL_TOTALS } from "@/data/atlas/parish-full-1797";
 import { FULL_RECORDS } from "@/data/atlas/parish-full-records";
 import {
   BAPTISM_LINE_YEARS,
@@ -4343,7 +4343,7 @@ function ParishForensics() {
 
 /** P1051: polni prepisi 1797–1885 — agregati (samo omembe hiš; brez rodoslovnih sklepov). */
 function FullTranscripts1797() {
-  const { t } = useLang();
+  const { lang, t } = useLang();
   const [q, setQ] = useState("");
   const [sq, setSq] = useState("");
   const houses = useMemo(
@@ -4432,6 +4432,41 @@ function FullTranscripts1797() {
         <span><span className="mr-1 inline-block h-2 w-2 rounded bg-emerald-600/70" />{t("krsti", "baptisms")}</span>
         <span><span className="mr-1 inline-block h-2 w-2 rounded bg-amber-600/70" />{t("poroke", "marriages")}</span>
         <span><span className="mr-1 inline-block h-2 w-2 rounded bg-rose-700/60" />{t("mrliči", "deaths")}</span>
+      </div>
+
+      <h4 className="mt-5 font-medium">{t("Vpisi po mesecih (sezonskost)", "Entries by month (seasonality)")}</h4>
+      <p className="mt-1 text-xs text-muted-foreground">
+        {t(
+          `Mesec je bran iz zapisa datuma; ${FULL_MONTHLY.baptism.unknown + FULL_MONTHLY.marriage.unknown + FULL_MONTHLY.death.unknown} vpisov z dvoumnim ali manjkajočim mesecem ni razvrščenih. Poroke se kopičijo februarja (pustni čas), krsti jeseni, mrliči pa poleti — kot zapisano opažanje iz vira.`,
+          `The month is read from the date as written; ${FULL_MONTHLY.baptism.unknown + FULL_MONTHLY.marriage.unknown + FULL_MONTHLY.death.unknown} entries with an ambiguous or missing month are unclassified. Marriages cluster in February (carnival season), baptisms in autumn and deaths in summer — an observation from the source as written.`,
+        )}
+      </p>
+      <div className="mt-2 space-y-1 text-xs">
+        {(
+          [
+            ["jan", "Jan"], ["feb", "Feb"], ["mar", "Mar"], ["apr", "Apr"],
+            ["maj", "May"], ["jun", "Jun"], ["jul", "Jul"], ["avg", "Aug"],
+            ["sep", "Sep"], ["okt", "Oct"], ["nov", "Nov"], ["dec", "Dec"],
+          ] as const
+        ).map(([si, en], i) => (
+          <div key={si} className="grid grid-cols-[2.5rem_1fr] items-center gap-2">
+            <span className="text-muted-foreground">{lang === "si" ? si : en}</span>
+            <div className="space-y-0.5">
+              {(
+                [
+                  [FULL_MONTHLY.baptism.months[i], "bg-emerald-600/70"],
+                  [FULL_MONTHLY.marriage.months[i], "bg-amber-600/70"],
+                  [FULL_MONTHLY.death.months[i], "bg-rose-700/60"],
+                ] as const
+              ).map(([n, cls], k) => (
+                <div key={k} className="flex items-center gap-2">
+                  <div className={`h-2 rounded ${cls}`} style={{ width: `${Math.max(1, (n / 176) * 100)}%` }} />
+                  <span className="tabular-nums text-muted-foreground">{n}</span>
+                </div>
+              ))}
+            </div>
+          </div>
+        ))}
       </div>
 
       <h4 className="mt-5 font-medium">{t("Mrliči: starost in spol", "Deaths: age and sex")}</h4>
@@ -4619,8 +4654,17 @@ function FullTranscripts1797() {
               {r.detail && <div className="mt-0.5 text-xs text-muted-foreground [overflow-wrap:anywhere]">{r.detail}</div>}
               {(r.book || r.img) && (
                 <div className="mt-0.5 text-[11px] text-muted-foreground">
-                  {t("knjiga", "book")} {r.book}
-                  {r.img ? ` · ${t("slika", "image")} ${r.img}` : ""} · Matricula Online
+                  {(() => {
+                    const url = PARISH_BOOKS.find((b) => b.signature === r.book)?.url;
+                    const label = `${t("knjiga", "book")} ${r.book}${r.img ? ` · ${t("slika", "image")} ${r.img}` : ""} · Matricula Online`;
+                    return url ? (
+                      <a href={url} target="_blank" rel="noopener noreferrer" className="text-primary hover:underline">
+                        {label}
+                      </a>
+                    ) : (
+                      label
+                    );
+                  })()}
                 </div>
               )}
             </li>

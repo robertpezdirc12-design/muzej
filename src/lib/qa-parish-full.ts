@@ -1,4 +1,4 @@
-import { FULL_BOOKS, FULL_DEATH_DEMO, FULL_DECADES, FULL_HOUSES, FULL_SURNAMES_DEATH, FULL_SURNAMES_FATHER, FULL_TOTALS } from "@/data/atlas/parish-full-1797";
+import { FULL_BOOKS, FULL_DEATH_DEMO, FULL_DECADES, FULL_HOUSES, FULL_MONTHLY, FULL_SURNAMES_DEATH, FULL_SURNAMES_FATHER, FULL_TOTALS } from "@/data/atlas/parish-full-1797";
 import { FULL_RECORDS } from "@/data/atlas/parish-full-records";
 
 /**
@@ -107,13 +107,25 @@ export function parishFullChecks(
     errors.push(`spol skupaj ≠ 663/683/28 (${sexSum.m}/${sexSum.f}/${sexSum.u})`);
   if (FULL_DEATH_DEMO.ageUnknown !== 52) errors.push(`ageUnknown ≠ 52 (${FULL_DEATH_DEMO.ageUnknown})`);
 
+  // P1055: sezonskost po mesecih (dvoumni/manjkajoči meseci = unknown)
+  const mSum = (k: "baptism" | "marriage" | "death") => FULL_MONTHLY[k].months.reduce((a, n) => a + n, 0);
+  if (mSum("baptism") + FULL_MONTHLY.baptism.unknown !== 1586)
+    errors.push(`meseci krsti ≠ 1586 (${mSum("baptism")}+${FULL_MONTHLY.baptism.unknown})`);
+  if (mSum("marriage") + FULL_MONTHLY.marriage.unknown !== 242)
+    errors.push(`meseci porok ≠ 242 (${mSum("marriage")}+${FULL_MONTHLY.marriage.unknown})`);
+  if (mSum("death") + FULL_MONTHLY.death.unknown !== 1374)
+    errors.push(`meseci mrličev ≠ 1374 (${mSum("death")}+${FULL_MONTHLY.death.unknown})`);
+  if (FULL_MONTHLY.marriage.months[1] !== 138) errors.push(`poroke feb ≠ 138 (${FULL_MONTHLY.marriage.months[1]})`);
+  if (FULL_MONTHLY.baptism.months[10] !== 176) errors.push(`krsti nov ≠ 176 (${FULL_MONTHLY.baptism.months[10]})`);
+  if (FULL_MONTHLY.death.months[7] !== 155) errors.push(`mrliči avg ≠ 155 (${FULL_MONTHLY.death.months[7]})`);
+
   push(
     "qa-p1051-parish-full-1797-1885",
     "P1051: POLNI PREPISI MATRIK GRIBLJE 1797–1885 v muzeju — krsti 1586 (01729/01730/01731/04104) · poroke 242 (1828–1873) · mrliči 1374 (01734/01735/04106) · 82 hišnih številk, 71 v vseh treh serijah · samo omembe hiš, brez rodoslovnih sklepov",
     "P1051: FULL PARISH TRANSCRIPTS OF GRIBLJE 1797–1885 in the museum — baptisms 1586 · marriages 242 (1828–1873) · deaths 1374 · 82 house numbers, 71 in all three series · house mentions only, no genealogical conclusions",
     errors.length === 0,
     errors.length === 0
-      ? "P1051–P1054: 1586/242/1374 ✓ · 82 hiš / 71 v vseh treh ✓ · kazali 812/254 + 1500/271 ✓ · brskalnik: 3202 vpisov ✓ · demografija mrličev: starost vsota 1374 (<1: 219, 1–4: 304, 90+: 6, neznano: 52), spol 663/683/28 ✓"
+      ? "P1051–P1055: 1586/242/1374 ✓ · 82 hiš / 71 v vseh treh ✓ · kazali 812/254 + 1500/271 ✓ · brskalnik: 3202 vpisov s povezavami na Matricula ✓ · demografija mrličev 1374 ✓ · sezonskost: poroke feb 138, krsti nov 176, mrliči avg 155 (neznan mesec 7/1/7) ✓"
       : errors.join("; "),
   );
 }

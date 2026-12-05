@@ -8710,3 +8710,10 @@ Branje s22 (534595 B, 2123×1500, md5 **e66f3d8aa2ede04a793bc99f745641a1**) — 
 - **Podatki:** `FULL_DEATH_DEMO` iz registra mrličev — starostne skupine (<1: 219, 1–4: 304, 50–69: 246, 90+: 6, neznano: 52) in spol po desetletjih (663 m / 683 ž / 28 neznano); vsoti preverjeno 1374.
 - **UI:** pododsek »Mrliči: starost in spol« v odseku polnih prepisov, z izrecno omejitvijo: opis prepisov, ne demografska rekonstrukcija.
 - **QA:** kontrola `qa-p1051` razširjena — **263/263 zeleno**; tsc + eslint 0 napak.
+
+
+## P1055 — SEZONSKOST VPISOV + POVEZAVE NA VIR V SPLETNEM MUZEJU — 2026-12-05
+
+- **Podatki:** `FULL_MONTHLY` — vpisi po mesecih (poroke: februar 138/242; krsti: vrh november 176; mrliči: vrh avgust 155; neznan mesec le 7/1/7).
+- **UI:** grafikon sezonskosti v odseku polnih prepisov; zapisi v brskalniku povezujejo na knjigo na Matricula Online.
+- **QA:** kontrola `qa-p1051` razširjena — **263/263 zeleno**; tsc + eslint 0 napak.
