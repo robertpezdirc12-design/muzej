@@ -2249,3 +2249,15 @@ Nov tiskan obrazec »Sterb-Buch«: datum smrti/pokopa, kraj, hišna št., ime in
 | b169 | 15. 9. 1880 | Ana Pezdirc | 42 | ž | 2 mes. | Fraisen |
 
 **Opažanja dela 56 (04106):** 5 gribljskih vpisov; slika b167 brez gribljskih vpisov. Oblika »Pezdirc«: Ana (15. 9. 1880, h. 42, 2 meseca). Nešteta sorodna vpisa: Peter Pezdirc (14. 8. 1880, Kaplišče, h. 4, 74 let) in Katharina Pezdirc (14. 8. 1880, Krasinec, h. 28, 2 leti) — le tu, brez sklepa.
+
+## Knjiga 04106, del 57: slike b170–b172 (oktober 1880–februar 1881)
+
+| Slika | Datum smrti | Pokojni/-a | Hiša | Spol | Starost | Vzrok / opomba |
+|---|---|---|---|---|---|---|
+| b170 | 9. 10. 1880 | Jakob Kukar | 27 | m | 70 | Altersschwäche |
+| b170 | 20. 10. 1880 | Ana Simec | 18 | ž | 1½ | Fraisen |
+| b171 | 5. 1. 1881 | Margaretha Kralj | 17 | ž | 59 | Lungenentzündung [~] |
+| b172 | 23. 1. 1881 | Anna Princ [~] | 41 | ž | 63 | Wassersucht |
+| b172 | 7. 2. 1881 | Maria Simec | 36 | ž | 58 | Asthma |
+
+**Opažanja dela 57 (04106):** 5 gribljskih vpisov; brez oblike Pezdirc/Pezdirc.
