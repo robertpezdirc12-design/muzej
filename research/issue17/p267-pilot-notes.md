@@ -3219,3 +3219,9 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 - V `p271` dodan del 35 knjige 04106: slike b104–b106 (februar–julij 1873), 6 gribljskih vpisov; skupaj zdaj 1159 vpisov.
 - QA: možna podvojitev Georga h. 51 (b105/b106); neštet Mathias Pezdirc (Krasinec, jul. 1873).
 - Naslednji korak: 04106 b107 naprej.
+
+### §551 (P997): Mrliški prepis 04106 b107–b109
+
+- V `p271` dodan del 36 knjige 04106: slike b107–b109 (julij–september 1873), 9 gribljskih vpisov; skupaj zdaj 1168 vpisov.
+- Oblika »Pezdirc«: Georg in Katharina (1873); neštet Nicolaus Pezdirc (Krasinec). Dve smrti z vzrokom »Cholera« (h. 28).
+- Naslednji korak: 04106 b110 naprej.

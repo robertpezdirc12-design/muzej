@@ -1971,3 +1971,19 @@ Nov tiskan obrazec »Sterb-Buch«: datum smrti/pokopa, kraj, hišna št., ime in
 | b106 | 13. 7. 1873 | Johan Križan | 3 | m | 1¼ | [~] |
 
 **Opažanja dela 35 (04106):** 6 gribljskih vpisov; na sliki b104 vložen list (1865) prekriva vrstice, gribljskih vpisov ni vidnih. Vpisa Georga (4. 7. 1873, h. 51) na b105 in b106 sta po podatkih enaka — možna podvojitev, obe vrstici šteti (za QA). Neštet sorodni vpis: Mathias Pezdirc (10. 7. 1873, Krasinec, h. 2, 1½ leta).
+
+## Knjiga 04106, del 36: slike b107–b109 (julij–september 1873)
+
+| Slika | Datum smrti | Pokojni/-a | Hiša | Spol | Starost | Vzrok / opomba |
+|---|---|---|---|---|---|---|
+| b107 | 29. 7. 1873 | Georg Pezdirc | 11 | m | 76 | Wassersucht |
+| b107 | 2. 8. 1873 | Maria [priimek ~] | 7 | ž | 24 | Schlagfluss [~] |
+| b107 | 8. 8. 1873 | Kath. [priimek ~] | 10 | ž | 72 | Altersschwäche |
+| b107 | 14. 8. 1873 | Katharina Pezdirc | 40 | ž | 1 | Würmer [~] |
+| b108 | 24. 8. 1873 | Maria [priimek ~] | 37 | ž | 5 mes. | Fraisen |
+| b109 | 8. 9. 1873 | Kath. [priimek ~] | 43 | ž | 2½ | Auszehrung; kraj v viru »Grible/Krasinec« [~] |
+| b109 | 8. 9. 1873 | Maria Križan | 63 | ž | 47 | Auszehrung |
+| b109 | 8. 9. 1873 | Anna Požek | 28 | ž | 28 | Cholera |
+| b109 | 11. 9. 1873 | Maria Požek | 28 | ž | 2 | Cholera |
+
+**Opažanja dela 36 (04106):** 9 gribljskih vpisov. Oblika »Pezdirc«: Georg (29. 7. 1873, h. 11, 76 let) in Katharina (14. 8. 1873, h. 40, 1 leto). Neštet sorodni vpis: Nicolaus Pezdirc (6. 9. 1873, Krasinec, h. 16, 2½ leti). V septembru 1873 se v okolici večkrat pojavi vzrok »Cholera« — le kot opažanje zapisa, brez sklepa.
