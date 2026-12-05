@@ -3531,3 +3531,9 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 - Generator p1051 zdaj izvaža tudi `src/data/atlas/parish-full-records.ts`: vseh 3202 vpisov (krsti 1586, poroke 242, mrliči 1374) z datumom, knjigo/sliko (kjer register navaja), hišo in dobesednimi vsebinami.
 - UI: »Brskalnik vpisov« v odseku polnih prepisov — filter po seriji (krsti/poroke/mrliči) + iskanje po imenu/hiši/besedilu; prikazanih prvih 100 zadetkov, vsak z navedbo vira (knjiga, slika, Matricula Online).
 - QA qa-p1051 razširjen: 3202 vpisov po serijah 1586/242/1374, obseg 1797–1885, točkovni kontroli (Maria Krisan, 100 let, h. 21, 1808; Pedvirz zapisi) — 263/263 zeleno; tsc + eslint 0 napak.
+
+### §608 (P1054): Demografski pregled mrličev v spletnem muzeju
+
+- Generator p1051 izvaža `FULL_DEATH_DEMO`: starostne skupine mrličev (<1: 219, 1–4: 304, 5–14: 125, 15–29: 137, 30–49: 192, 50–69: 246, 70–89: 93, 90+: 6, neznano: 52; vsota 1374) in spol po desetletjih (skupaj m 663, ž 683, neznano 28). Pravila razvrščanja dokumentirana v generatorju (meseci/dni => <1; ulomek => cel del let; neberljivo => neznano) — opis prepisov, ne rekonstrukcija prebivalstva.
+- UI: pododsek »Mrliči: starost in spol« (stolpci starostnih skupin + tabela spola po desetletjih).
+- QA qa-p1051 razširjen z demografskimi kontrolami — 263/263 zeleno; tsc + eslint 0 napak.

@@ -4121,3 +4121,113 @@ export const FULL_SURNAMES_FATHER: FullSurname[] = [
     "to": 1857
   }
 ];
+
+export interface FullDeathDemo {
+  ageGroups: { group: string; count: number }[];
+  decades: { decade: number; male: number; female: number; unknown: number }[];
+  ageUnknown: number;
+}
+
+export const FULL_DEATH_DEMO: FullDeathDemo = {
+  "ageGroups": [
+    {
+      "group": "<1",
+      "count": 219
+    },
+    {
+      "group": "1-4",
+      "count": 304
+    },
+    {
+      "group": "5-14",
+      "count": 125
+    },
+    {
+      "group": "15-29",
+      "count": 137
+    },
+    {
+      "group": "30-49",
+      "count": 192
+    },
+    {
+      "group": "50-69",
+      "count": 246
+    },
+    {
+      "group": "70-89",
+      "count": 93
+    },
+    {
+      "group": "90+",
+      "count": 6
+    },
+    {
+      "group": "neznano",
+      "count": 52
+    }
+  ],
+  "decades": [
+    {
+      "decade": 1790,
+      "male": 23,
+      "female": 19,
+      "unknown": 0
+    },
+    {
+      "decade": 1800,
+      "male": 55,
+      "female": 58,
+      "unknown": 1
+    },
+    {
+      "decade": 1810,
+      "male": 46,
+      "female": 46,
+      "unknown": 1
+    },
+    {
+      "decade": 1820,
+      "male": 55,
+      "female": 48,
+      "unknown": 0
+    },
+    {
+      "decade": 1830,
+      "male": 75,
+      "female": 79,
+      "unknown": 0
+    },
+    {
+      "decade": 1840,
+      "male": 114,
+      "female": 121,
+      "unknown": 6
+    },
+    {
+      "decade": 1850,
+      "male": 115,
+      "female": 116,
+      "unknown": 9
+    },
+    {
+      "decade": 1860,
+      "male": 61,
+      "female": 56,
+      "unknown": 5
+    },
+    {
+      "decade": 1870,
+      "male": 79,
+      "female": 86,
+      "unknown": 5
+    },
+    {
+      "decade": 1880,
+      "male": 40,
+      "female": 54,
+      "unknown": 1
+    }
+  ],
+  "ageUnknown": 52
+};
