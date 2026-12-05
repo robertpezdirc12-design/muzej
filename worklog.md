@@ -8963,3 +8963,8 @@ Branje s22 (534595 B, 2123×1500, md5 **e66f3d8aa2ede04a793bc99f745641a1**) — 
 
 - **Verifikacija:** `p1065_verify_parish_full.py` ima 11 novih kontrol iz CSV (obe kazali priimkov v celoti, krstna imena, negotovosti po poljih, celotne poročne statistike, letni potek po letih, zanimivosti) — **42/42 zeleno**. Neodvisno potrjeni vsi objavljeni agregati in zapisi.
 - **QA:** **263/263 zeleno**; omembe posodobljene na p1065 42/42; tsc 0 napak.
+
+## P1100 — VERIFIKATOR P1065 V CI — 2026-12-05
+
+- **CI:** `build-check.yml` ima opravilo `parish-verifier` (42 kontrol p1065 iz CSV ob vsakem PR-ju).
+- **QA:** **263/263 zeleno**; tsc 0 napak.
