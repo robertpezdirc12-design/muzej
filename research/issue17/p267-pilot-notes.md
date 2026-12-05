@@ -3441,3 +3441,7 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 ### §588 (P1034): QA ponovni pregled, paket 2 (b093–b096)
 
 - Prebrane b093–b096 in primerjane z `p271`: vsi gribljski vpisi ujemajo po datumu, hiši, spolu in starosti; odstranjene datumske `[~]` v tem obsegu. Priimki ostanejo `[~]` (kurziva neenoznačna), brez ugibanja. Skupaj še vedno 1374. Nadaljevanje: b097 naprej.
+
+### §589 (P1035): QA ponovni pregled, paket 3 (b097–b100)
+
+- Prebrane b097–b100: vsi gribljski vpisi se ujemajo po datumu/hiši/spolu/starosti; odstranjene datumske `[~]` v obsegu. Priimki ostanejo `[~]`. Skupaj 1374. Nadaljevanje: b101 naprej.

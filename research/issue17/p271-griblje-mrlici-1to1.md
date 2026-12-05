@@ -1083,24 +1083,24 @@ V tem delu knjige so vzroki smrti deloma vpisani nemško (v kurzivi); prepisani 
 | b096 | 1847 | Anna [priimek ~] | 64 | ž | 2½ | Zehrfieber [~] |
 | b096 | 1847 | Joseph [priimek ~] | 51 | m | 4½ | Fraisen [~] |
 | b096 | 12. 2. 1847 | Maria [priimek ~] | 12 | ž | 6 | [~] |
-| b097 | 25. 2. 1847 [~] | Anna [priimek ~] | 21 | ž | 24 | Kindbettfieber [~] |
-| b097 | 5. 3. 1847 [~] | Maria [priimek ~] | 3 | ž | 1 dan | Schwäche [~] |
-| b097 | 7. 3. 1847 [~] | Dorothea [priimek ~] | 63 | ž | 61 | Auszehrung [~] |
+| b097 | 25. 2. 1847 | Anna [priimek ~] | 21 | ž | 24 | Kindbettfieber [~] |
+| b097 | 5. 3. 1847 | Maria [priimek ~] | 3 | ž | 1 dan | Schwäche [~] |
+| b097 | 7. 3. 1847 | Dorothea [priimek ~] | 63 | ž | 61 | Auszehrung [~] |
 
-**Opažanja dela 32 (01735):** 11 gribljskih vpisov; branja skoraj v celoti `[~]` zaradi kurzivnega rokopisa — prednostna skupina za ponovni pregled z izrezi v zaključnem QA knjige 01735. **QA ponovni pregled b095–b096: datumi/hiše/starosti potrjeni; priimki ostanejo `[~]`.**
+**Opažanja dela 32 (01735):** 11 gribljskih vpisov; branja skoraj v celoti `[~]` zaradi kurzivnega rokopisa — prednostna skupina za ponovni pregled z izrezi v zaključnem QA knjige 01735. **QA ponovni pregled b095–b096: datumi/hiše/starosti potrjeni; priimki ostanejo `[~]`.** **QA ponovni pregled b097–b100: datumi/hiše/starosti potrjeni; priimki ostanejo `[~]`.**
 
 ## Knjiga 01735, del 33: slike b098–b100 (marec 1847 – november 1847)
 
 | Slika | Datum | Pokojni/-a | Hiša | Spol | Starost | Vzrok / opomba |
 |---|---|---|---|---|---|---|
-| b098 | 15. 3. 1847 [~] | Maria [priimek ~] | 36 | ž | 24 ur | Schwäche [~] |
-| b098 | 6. 4. 1847 [~] | Peter [priimek ~] | 35 | m | 65 | Auszehrung [~] |
-| b098 | 11. 4. 1847 [~] | Martin [priimek ~] | 61 | m | 62 | [~] |
-| b098 | 16. 4. 1847 [~] | Johann [priimek ~] | 6 | m | 43 | Lungenentzündung [~] |
-| b098 | 22. 4. 1847 [~] | Anna [priimek ~] | 24 | ž | ¾ | Fraisen [~] |
-| b098 | 3. 5. 1847 [~] | Katharina [priimek ~] | 29 | ž | 78 | Altersschwäche [~] |
-| b098 | 3. 5. 1847 [~] | Andreas [priimek ~] | 45 | m | 39 | Lungenentzündung [~] |
-| b099 | 20. 5. 1847 [~] | Dorothea [priimek ~] | 51 | ž | 49 | Auszehrung [~] |
+| b098 | 15. 3. 1847 | Maria [priimek ~] | 36 | ž | 24 ur | Schwäche [~] |
+| b098 | 6. 4. 1847 | Peter [priimek ~] | 35 | m | 65 | Auszehrung [~] |
+| b098 | 11. 4. 1847 | Martin [priimek ~] | 61 | m | 62 | [~] |
+| b098 | 16. 4. 1847 | Johann [priimek ~] | 6 | m | 43 | Lungenentzündung [~] |
+| b098 | 22. 4. 1847 | Anna [priimek ~] | 24 | ž | ¾ | Fraisen [~] |
+| b098 | 3. 5. 1847 | Katharina [priimek ~] | 29 | ž | 78 | Altersschwäche [~] |
+| b098 | 3. 5. 1847 | Andreas [priimek ~] | 45 | m | 39 | Lungenentzündung [~] |
+| b099 | 20. 5. 1847 | Dorothea [priimek ~] | 51 | ž | 49 | Auszehrung [~] |
 | b099 | 9. 6. 1847 | [ime ~] | 47 | [~] | 58 | Auszehrung [~] |
 | b099 | 21. 6. 1847 | Maria Jakofzhizh [~] | 8 | ž | 1 | Nervenfieber [~] |
 | b099 | 24. 7. 1847 | Matthias [priimek ~] | 12 | m | 1 | Ruhr [~] |
@@ -1109,13 +1109,13 @@ V tem delu knjige so vzroki smrti deloma vpisani nemško (v kurzivi); prepisani 
 | b100 | 8. 9. 1847 | Maria [priimek ~] | 36 | ž | 19 | Kindbettfieber [~] |
 | b100 | 10. 9. 1847 | Maria [priimek ~] | 18 | ž | 12 | Zehrfieber [~] |
 | b100 | 18. 9. 1847 | Mihael [priimek ~] | 58 | m | 1 | Nervenfieber [~] |
-| b100 | 1847 [~] | Mathias [priimek ~] | 32 | m | 70 | Auszehrung [~] |
+| b100 | 1847 | Mathias [priimek ~] | 32 | m | 70 | Auszehrung [~] |
 | b100 | 30. 9. 1847 | Anna [priimek ~] | 61 | ž | 41 | [~] |
 | b100 | 17. 10. 1847 | Anna [priimek ~] | 42 | ž | 37 | Lungensucht [~] |
 | b100 | 12. 11. 1847 | Georg [priimek ~] | 18 | m | 52 | Lungenentzündung [~] |
 | b100 | 18. 11. 1847 | Nikolaus [priimek ~] | 23 | m | 42 | Zehrfieber [~] |
 
-**Opažanja dela 33 (01735):** 21 gribljskih vpisov; branja pretežno `[~]` (kurzivni rokopis 1847, QA z izrezi).
+**Opažanja dela 33 (01735):** 21 gribljskih vpisov; branja pretežno `[~]` (kurzivni rokopis 1847, QA z izrezi). **QA ponovni pregled b097–b100: datumi/hiše/starosti potrjeni; priimki ostanejo `[~]`.**
 
 ## Knjiga 01735, del 34: slike b101–b103 (december 1847 – september 1848)
 
@@ -1145,7 +1145,7 @@ V tem delu knjige so vzroki smrti deloma vpisani nemško (v kurzivi); prepisani 
 | b103 | 5. 9. 1848 [~] | Maria [priimek ~] | 56 | ž | ½ | Fraisen [~] |
 | b103 | 6. 9. 1848 [~] | Agnes [priimek ~] | 24 | ž | ½ | [~] |
 
-**Opažanja dela 34 (01735):** 23 gribljskih vpisov; branja pretežno `[~]` (QA z izrezi). V viru dvakrat »Pedvirz« [~] (Markus in Georg, maj 1848, oba h. 49) — dobesedno, brez sklepa; preveriti v QA.
+**Opažanja dela 34 (01735):** 23 gribljskih vpisov; branja pretežno `[~]` (QA z izrezi). V viru dvakrat »Pedvirz« [~] (Markus in Georg, maj 1848, oba h. 49) — dobesedno, brez sklepa; preveriti v QA. **QA ponovni pregled b097–b100: datumi/hiše/starosti potrjeni; priimki ostanejo `[~]`.**
 
 ## Knjiga 01735, del 35: slike b104–b106 (september 1848 – maj 1849)
 
