@@ -15,6 +15,7 @@ import csv, collections, json, pathlib
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 BASE = ROOT / 'research' / 'issue17'
 OUT = ROOT / 'src' / 'data' / 'atlas' / 'parish-full-1797.ts'
+OUT_RECORDS = ROOT / 'src' / 'data' / 'atlas' / 'parish-full-records.ts'
 
 kr = list(csv.DictReader(open(BASE / 'p269-griblje-krsti-register.csv', encoding='utf-8')))
 mr = list(csv.DictReader(open(BASE / 'p272-griblje-mrlici-register.csv', encoding='utf-8')))
@@ -176,6 +177,48 @@ lines = [
     f'export const FULL_SURNAMES_FATHER: FullSurname[] = {ts(surnames_father)};',
     '',
 ]
+# --- posamezni vpisi (P1053: brskalnik vpisov) ---
+records = []
+for r in kr:
+    detail = ' · '.join(x for x in (
+        f"oče: {r['oce']}" if r['oce'] else '',
+        f"mati: {r['mati']}" if r['mati'] else '',
+        f"botri: {r['botri']}" if r['botri'] else '') if x)
+    records.append({'s': 'b', 'y': year_of(r['datum']), 'date': r['datum'], 'book': r['knjiga'],
+                    'img': r['slika'], 'house': r['hisa'], 'title': r['otrok'], 'detail': detail})
+for r in po:
+    houses = ' · '.join(x for x in (
+        f"ženin h. {r['zenin_hisa_griblje']}" if (r['zenin_hisa_griblje'] or '').isdigit() else '',
+        f"nevesta h. {r['nevesta_hisa_griblje']}" if (r['nevesta_hisa_griblje'] or '').isdigit() else '') if x)
+    records.append({'s': 'm', 'y': int(r['leto']) if r['leto'].isdigit() else None, 'date': r['datum'],
+                    'book': '', 'img': '', 'house': '',
+                    'title': f"{r['zenin']} — {r['nevesta']}", 'detail': houses})
+for r in mr:
+    detail = ' · '.join(x for x in (
+        r['spol'], f"{r['starost']} let".replace(' let let', ' let') if r['starost'] else '',
+        r['vzrok_opomba']) if x)
+    records.append({'s': 'd', 'y': year_of(r['datum']), 'date': r['datum'], 'book': r['knjiga'],
+                    'img': r['slika'], 'house': r['hisa'], 'title': r['pokojni'], 'detail': detail})
+records = [r for r in records if r['y']]
+records.sort(key=lambda r: (r['y'], r['s'], r['date'], r['title']))
+
+rlines = [
+    '// P1053 — POSAMEZNI VPISI polnih prepisov matrik Gribelj (brskalnik vpisov).',
+    '// GENERIRANO: scripts/p1051_build_parish_full.py iz registrov p269/p267/p272.',
+    '// NE UREJAJ ROČNO. Zapisi so dobesedni (negotova branja [~]); brez rodoslovnih sklepov.',
+    '',
+    'export interface FullRecord {',
+    '  s: "b" | "m" | "d"; y: number; date: string; book: string; img: string;',
+    '  house: string; title: string; detail: string;',
+    '}',
+    '',
+    f'export const FULL_RECORDS: FullRecord[] = {ts(records)};',
+    '',
+]
+OUT_RECORDS.write_text('\n'.join(rlines), encoding='utf-8')
+print('records:', len(records),
+      {k: sum(1 for r in records if r['s'] == k) for k in 'bmd'})
+
 OUT.write_text('\n'.join(lines), encoding='utf-8')
 print('books:', books)
 print('totals:', totals)
