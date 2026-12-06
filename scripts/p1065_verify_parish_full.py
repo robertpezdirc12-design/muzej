@@ -256,6 +256,13 @@ if records:
     exp_bo = sum(1 for r in po if (r['zenin_hisa_griblje'] or '').strip() and (r['nevesta_hisa_griblje'] or '').strip())
     check('zapisi oba iz Gribelj (bo)', sum(1 for r in records if r.get('bo')), exp_bo)
     check('zapisi bo samo poroke', sum(1 for r in records if r['s'] != 'm' and r.get('bo')), 0)
+    # P1158: zastavici ženina/neveste z gribljevsko hišo (gh/bh) neposredno iz CSV
+    check('zapisi ženin z gribljevsko hišo (gh)', sum(1 for r in records if r.get('gh')),
+          sum(1 for r in po if (r['zenin_hisa_griblje'] or '').strip()))
+    check('zapisi nevesta z gribljevsko hišo (bh)', sum(1 for r in records if r.get('bh')),
+          sum(1 for r in po if (r['nevesta_hisa_griblje'] or '').strip()))
+    check('zapisi gh/bh samo poroke', sum(1 for r in records if r['s'] != 'm' and (r.get('gh') or r.get('bh'))), 0)
+    check('zapisi gh&bh = bo', sum(1 for r in records if r.get('gh') and r.get('bh')), exp_bo)
 
 years = load_ts(TS1, r'export const FULL_YEARS: FullYear[]')
 if years:
