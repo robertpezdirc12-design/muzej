@@ -3980,3 +3980,8 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 
 - Oddelek »Spletni muzej« v `p267-griblje-README.md` (integracija P1051–P1136) in oddelek o spletni objavi v povzetku `p272` zdaj omenjata deleže vseh vpisov na povzetnih karticah serij in hiše v vseh treh serijah na kartici hiš (P1136); hkrati je v obeh gradivih popravljeno število pododsekov v kazalu (enajst, z Letnim potekom).
 - QA 263/263 zeleno; tsc 0 napak.
+
+### §692 (P1138): Deleži polj negotovih branj
+
+- V pregledu negotovih branj `[~]` zdaj vsako polje poleg števila pokaže delež vseh vpisov serije (npr. mrliči: vzrok/opomba 798 = 58,1 %, pokojni 229 = 16,7 %; krsti: botri 193 = 12,2 %; poroke: ženin 117 = 48,3 %). Uvod pojasni, da ima vpis lahko več negotovih polj hkrati.
+- QA 263/263 zeleno; tsc 0, eslint 0 problemov.

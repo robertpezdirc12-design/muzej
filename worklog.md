@@ -9153,3 +9153,8 @@ Branje s22 (534595 B, 2123×1500, md5 **e66f3d8aa2ede04a793bc99f745641a1**) — 
 
 - **Gradivo:** `p267-griblje-README.md` (Spletni muzej) in `p272` povzetek opisujeta integracijo P1051–P1136 (deleži povzetnih kartic); popravljeno tudi število pododsekov v kazalu (enajst).
 - **QA:** **263/263 zeleno**; tsc 0 napak.
+
+## P1138 — DELEŽI POLJ NEGOTOVIH BRANJ — 2026-12-06
+
+- **UI:** vsako polje v pregledu `[~]` pokaže delež vseh vpisov serije; uvod pojasni več negotovih polj na vpis.
+- **QA:** **263/263 zeleno**; tsc 0, eslint 0 problemov.
