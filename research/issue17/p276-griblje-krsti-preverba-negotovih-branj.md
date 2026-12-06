@@ -206,7 +206,7 @@ ker so nekateri vpisi razdeljeni na očetovo in materino polje). Izid: **0 POTRJ
 45 OSTANE [~], 17 V VIRU MANJKA**.
 
 - **V VIRU MANJKA (17):** pri nezakonskih krstih stolpec Vater v viru ni izpolnjen —
-  b008, b009, b012, b013, b014, b020 (prečrtan vnos), b024, b030, b039 (×2), b042, b046,
+  b008, b009, b012, b013, b014, b030, b039 (×2), b042, b046,
   b070, b073 (×2, dvojčici), b082, b112, b114, b148. V prepisu p268 zapisan »—« je torej pravilen.
 - **OSTANE [~] (45):** knjiga je 1848–1854 pisana v Kurrentu; priimki staršev tudi na povečanih
   izrezih niso zanesljivo berljivi po črkah (npr. b003 »Sch…«/»G…«). Od 1857 (b070 naprej) je
