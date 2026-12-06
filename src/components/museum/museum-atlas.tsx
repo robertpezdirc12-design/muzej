@@ -4582,7 +4582,7 @@ function FullTranscripts1797() {
         </button>
       </div>
 
-      <nav aria-label={t("Pododseki matrik", "Parish register subsections")} className="mt-4 flex flex-wrap gap-1.5 text-xs">
+      <nav id="full-subsections-nav" aria-label={t("Pododseki matrik", "Parish register subsections")} className="mt-4 flex flex-wrap gap-1.5 text-xs scroll-mt-24">
         {(
           [
             [t("Desetletja", "Decades"), "full-decades"],
@@ -5788,6 +5788,14 @@ function FullTranscripts1797() {
           ))}
           {shownRecords.length === 0 && <li className="px-3 py-2 text-muted-foreground">{t("Ni zadetkov.", "No matches.")}</li>}
         </ul>
+      </div>
+      <div className="mt-4 text-center">
+        <button
+          onClick={() => document.getElementById("full-subsections-nav")?.scrollIntoView({ behavior: "smooth", block: "start" })}
+          className="rounded-full border border-primary/40 px-4 py-1.5 text-sm font-medium text-primary hover:bg-accent"
+        >
+          ↑ {t("Nazaj na kazalo pododsekov", "Back to the subsection index")}
+        </button>
       </div>
       {records.length > recLimit && (
         <div className="mt-2 flex flex-wrap justify-center gap-2 text-center">
