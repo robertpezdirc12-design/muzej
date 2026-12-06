@@ -4880,6 +4880,7 @@ function FullTranscripts1797() {
                 <th className="py-0.5 text-right">{t("moški", "male")}</th>
                 <th className="py-0.5 text-right">{t("ženske", "female")}</th>
                 <th className="py-0.5 text-right">{t("neznano", "unknown")}</th>
+                <th className="py-0.5 text-right">{t("Skupaj", "Total")}</th>
               </tr>
             </thead>
             <tbody>
@@ -4925,6 +4926,22 @@ function FullTranscripts1797() {
                       </button>
                     </td>
                   ))}
+                  <td className="py-0.5 text-right font-medium tabular-nums">
+                    <button
+                      onClick={() => {
+                        setSeries("d");
+                        setDecadeFilter(d.decade);
+                        setYearFilter(null);
+                        setSexFilter("all");
+                        setRecLimit(100);
+                        document.getElementById("full-records-browser")?.scrollIntoView({ behavior: "smooth", block: "start" });
+                      }}
+                      className="rounded px-0.5 hover:bg-accent hover:text-primary"
+                      title={t("Prikaži mrliče desetletja v brskalniku", "Show this decade's deaths in the browser")}
+                    >
+                      {d.male + d.female + d.unknown}
+                    </button>
+                  </td>
                 </tr>
               ))}
             </tbody>
@@ -4955,6 +4972,22 @@ function FullTranscripts1797() {
                     </button>
                   </td>
                 ))}
+                <td className="py-0.5 text-right tabular-nums">
+                  <button
+                    onClick={() => {
+                      setSeries("d");
+                      setDecadeFilter(null);
+                      setYearFilter(null);
+                      setSexFilter("all");
+                      setRecLimit(100);
+                      document.getElementById("full-records-browser")?.scrollIntoView({ behavior: "smooth", block: "start" });
+                    }}
+                    className="rounded px-0.5 hover:bg-accent hover:text-primary"
+                    title={t("Prikaži vse mrliče v brskalniku", "Show all deaths in the browser")}
+                  >
+                    {FULL_DEATH_DEMO.decades.reduce((a, d) => a + d.male + d.female + d.unknown, 0)}
+                  </button>
+                </td>
               </tr>
             </tfoot>
           </table>
