@@ -28,7 +28,7 @@ jobs:
         run: bun run build
 
   parish-verifier:
-    # P1100: neodvisna verifikacija matrik 1797–1885 (42 kontrol iz CSV)
+    # P1100: neodvisna verifikacija matrik 1797–1885 (46 kontrol iz CSV)
     runs-on: ubuntu-latest
     timeout-minutes: 5
     steps:

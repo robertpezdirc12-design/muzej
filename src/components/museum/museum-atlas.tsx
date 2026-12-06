@@ -4427,6 +4427,8 @@ function FullTranscripts1797() {
   const [ageFilter, setAgeFilter] = useState<string>("all");
   const [sexFilter, setSexFilter] = useState<string>("all");
   const [bothVillageOnly, setBothVillageOnly] = useState(false);
+  const [groomOnly, setGroomOnly] = useState(false);
+  const [brideOnly, setBrideOnly] = useState(false);
   useEffect(() => {
     // P1067: ob prihodu iz tabele hiš se pomakni na brskalnik vpisov
     if (houseFilter !== null) {
@@ -4450,11 +4452,13 @@ function FullTranscripts1797() {
         (ageFilter === "all" || r.ag === ageFilter) &&
         (sexFilter === "all" || (sexFilter === "unknown" ? r.s === "d" && r.sx === null : r.sx === sexFilter)) &&
         (!bothVillageOnly || r.bo) &&
+        (!groomOnly || r.gh) &&
+        (!brideOnly || r.bh) &&
         (yearFilter === null || r.y === yearFilter) &&
         (houseFilter === null || r.hs.includes(houseFilter)) &&
         (needle === "" || `${r.title} ${r.detail} ${r.date} ${r.book} h. ${r.house}`.toLowerCase().includes(needle)),
     );
-  }, [series, rq, houseFilter, yearFilter, bookFilter, uncertainOnly, noHouseOnly, twinOnly, decadeFilter, monthFilter, ageFilter, sexFilter, bothVillageOnly]);
+  }, [series, rq, houseFilter, yearFilter, bookFilter, uncertainOnly, noHouseOnly, twinOnly, decadeFilter, monthFilter, ageFilter, sexFilter, bothVillageOnly, groomOnly, brideOnly]);
   const [recLimit, setRecLimit] = useState(100);
   const orderedRecords = sortDir === "asc" ? records : [...records].reverse();
   const shownRecords = orderedRecords.slice(0, recLimit);
@@ -4785,8 +4789,8 @@ function FullTranscripts1797() {
       <div className="mt-2 grid grid-cols-2 gap-3 sm:grid-cols-4">
         {[
           [t("Oboje iz Gribelj", "Both from Griblje"), FULL_MARRIAGE_STATS.bothVillage, "both"],
-          [t("Ženin z gribljevsko hišo", "Groom with Griblje house"), FULL_MARRIAGE_STATS.groomWithHouse, null],
-          [t("Nevesta z gribljevsko hišo", "Bride with Griblje house"), FULL_MARRIAGE_STATS.brideWithHouse, null],
+          [t("Ženin z gribljevsko hišo", "Groom with Griblje house"), FULL_MARRIAGE_STATS.groomWithHouse, "groom"],
+          [t("Nevesta z gribljevsko hišo", "Bride with Griblje house"), FULL_MARRIAGE_STATS.brideWithHouse, "bride"],
           [t("Brez gribljevske hiše obeh", "Neither with Griblje house"), FULL_MARRIAGE_STATS.neitherWithHouse, "neither"],
         ].map(([label, n, act]) => {
           const inner = (
@@ -4805,6 +4809,8 @@ function FullTranscripts1797() {
                 setSeries("m");
                 setBothVillageOnly(act === "both");
                 setNoHouseOnly(act === "neither");
+                setGroomOnly(act === "groom");
+                setBrideOnly(act === "bride");
                 setRecLimit(100);
                 document.getElementById("full-records-browser")?.scrollIntoView({ behavior: "smooth", block: "start" });
               }}
@@ -5513,6 +5519,24 @@ function FullTranscripts1797() {
             {t("dvojni krsti", "double baptisms")} ×
           </button>
         )}
+        {groomOnly && (
+          <button
+            onClick={() => { setGroomOnly(false); setRecLimit(100); }}
+            className="rounded-full border border-primary bg-primary px-3 py-1 text-xs font-medium text-primary-foreground"
+            aria-label={t("Počisti filter ženina z gribljevsko hišo", "Clear groom-with-Griblje-house filter")}
+          >
+            {t("ženin z gribljevsko hišo", "groom with Griblje house")} ×
+          </button>
+        )}
+        {brideOnly && (
+          <button
+            onClick={() => { setBrideOnly(false); setRecLimit(100); }}
+            className="rounded-full border border-primary bg-primary px-3 py-1 text-xs font-medium text-primary-foreground"
+            aria-label={t("Počisti filter neveste z gribljevsko hišo", "Clear bride-with-Griblje-house filter")}
+          >
+            {t("nevesta z gribljevsko hišo", "bride with Griblje house")} ×
+          </button>
+        )}
         {bothVillageOnly && (
           <button
             onClick={() => { setBothVillageOnly(false); setRecLimit(100); }}
@@ -5597,6 +5621,22 @@ function FullTranscripts1797() {
             />
             {t("samo oba zakonca z gribljevsko hišo (96)", "both spouses with a Griblje house only (96)")}
           </label>
+          <label className="flex cursor-pointer items-center gap-1.5 rounded-md border bg-background px-3 py-1.5 text-sm">
+            <input
+              type="checkbox"
+              checked={groomOnly}
+              onChange={(e) => { setGroomOnly(e.target.checked); setRecLimit(100); }}
+            />
+            {t(`samo ženin z gribljevsko hišo (${FULL_MARRIAGE_STATS.groomWithHouse})`, `groom with a Griblje house only (${FULL_MARRIAGE_STATS.groomWithHouse})`)}
+          </label>
+          <label className="flex cursor-pointer items-center gap-1.5 rounded-md border bg-background px-3 py-1.5 text-sm">
+            <input
+              type="checkbox"
+              checked={brideOnly}
+              onChange={(e) => { setBrideOnly(e.target.checked); setRecLimit(100); }}
+            />
+            {t(`samo nevesta z gribljevsko hišo (${FULL_MARRIAGE_STATS.brideWithHouse})`, `bride with a Griblje house only (${FULL_MARRIAGE_STATS.brideWithHouse})`)}
+          </label>
           <select
             value={monthFilter}
             onChange={(e) => { setMonthFilter(e.target.value); setRecLimit(100); }}
@@ -5656,7 +5696,7 @@ function FullTranscripts1797() {
           onClick={() => {
             const esc = (v: string) => `"${v.replace(/"/g, '""')}"`;
             const rows = [
-              ["serija", "leto", "datum", "knjiga", "slika", "hise", "negotovo", "mesec", "starostna_skupina", "spol", "dvojni_krst", "oba_iz_gribelj", "zapis", "podrobnosti"].join(","),
+              ["serija", "leto", "datum", "knjiga", "slika", "hise", "negotovo", "mesec", "starostna_skupina", "spol", "dvojni_krst", "oba_iz_gribelj", "zenin_griblje_hisa", "nevesta_griblje_hisa", "zapis", "podrobnosti"].join(","),
               ...orderedRecords.map((r) =>
                 [
                   r.s === "b" ? "krst" : r.s === "m" ? "poroka" : "smrt",
@@ -5671,6 +5711,8 @@ function FullTranscripts1797() {
                   r.sx ?? "",
                   r.tw ? "da" : "ne",
                   r.bo ? "da" : "ne",
+                  r.gh ? "da" : "ne",
+                  r.bh ? "da" : "ne",
                   r.title,
                   r.detail,
                 ]
@@ -5691,6 +5733,8 @@ function FullTranscripts1797() {
             if (noHouseOnly) parts.push("brez-hise");
             if (twinOnly) parts.push("dvojni-krsti");
             if (bothVillageOnly) parts.push("oba-iz-gribelj");
+            if (groomOnly) parts.push("zenin-griblje");
+            if (brideOnly) parts.push("nevesta-griblje");
             if (rq.trim() !== "")
               parts.push(rq.trim().toLowerCase().replace(/[^a-z0-9čšžćđ]+/gi, "-").replace(/^-+|-+$/g, "").slice(0, 30) || "iskanje");
             const url = URL.createObjectURL(new Blob(["\uFEFF" + rows.join("\n")], { type: "text/csv;charset=utf-8" }));
@@ -5704,7 +5748,7 @@ function FullTranscripts1797() {
         >
           {t("Izvozi vse zadetke (CSV)", "Export all matches (CSV)")}
         </button>
-        {(series !== "all" || rq.trim() !== "" || houseFilter !== null || yearFilter !== null || decadeFilter !== null || monthFilter !== "all" || ageFilter !== "all" || sexFilter !== "all" || bookFilter !== "all" || uncertainOnly || noHouseOnly || twinOnly || bothVillageOnly) && (
+        {(series !== "all" || rq.trim() !== "" || houseFilter !== null || yearFilter !== null || decadeFilter !== null || monthFilter !== "all" || ageFilter !== "all" || sexFilter !== "all" || bookFilter !== "all" || uncertainOnly || noHouseOnly || twinOnly || bothVillageOnly || groomOnly || brideOnly) && (
           <>
             {" · "}
             <button
@@ -5722,6 +5766,8 @@ function FullTranscripts1797() {
                 setNoHouseOnly(false);
                 setTwinOnly(false);
                 setBothVillageOnly(false);
+                setGroomOnly(false);
+                setBrideOnly(false);
                 setRecLimit(100);
               }}
               className="font-medium text-primary hover:underline"
@@ -5784,6 +5830,24 @@ function FullTranscripts1797() {
                     title={t("Vsebuje negotovo branje — prikaži vse take zapise", "Contains an uncertain reading — show all such records")}
                   >
                     [~]
+                  </button>
+                )}
+                {r.gh && (
+                  <button
+                    onClick={() => { setSeries("m"); setGroomOnly(true); setRecLimit(100); }}
+                    className="rounded bg-amber-600/15 px-1.5 py-0.5 text-[10px] font-semibold text-amber-700 hover:bg-amber-600/25"
+                    title={t("Ženin ima vpisano gribljevsko hišno številko — prikaži vse take poroke", "The groom has a recorded Griblje house number — show all such marriages")}
+                  >
+                    {t("ženin – gribljevska hiša", "groom – Griblje house")}
+                  </button>
+                )}
+                {r.bh && (
+                  <button
+                    onClick={() => { setSeries("m"); setBrideOnly(true); setRecLimit(100); }}
+                    className="rounded bg-orange-600/15 px-1.5 py-0.5 text-[10px] font-semibold text-orange-700 hover:bg-orange-600/25"
+                    title={t("Nevesta ima vpisano gribljevsko hišno številko — prikaži vse take poroke", "The bride has a recorded Griblje house number — show all such marriages")}
+                  >
+                    {t("nevesta – gribljevska hiša", "bride – Griblje house")}
                   </button>
                 )}
                 {r.bo && (
