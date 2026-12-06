@@ -5796,6 +5796,32 @@ function FullTranscripts1797() {
                     {t("oba iz Gribelj", "both from Griblje")}
                   </button>
                 )}
+                {r.s === "d" && r.ag && (
+                  <button
+                    onClick={() => {
+                      setSeries("d");
+                      setAgeFilter(r.ag as string);
+                      setRecLimit(100);
+                    }}
+                    className="rounded bg-rose-700/10 px-1.5 py-0.5 text-[10px] font-semibold text-rose-700 hover:bg-rose-700/20"
+                    title={t("Prikaži vse mrliče te starostne skupine", "Show all deaths in this age group")}
+                  >
+                    {t("starost", "age")} {r.ag === "neznano" ? t("neznana", "unknown") : r.ag}
+                  </button>
+                )}
+                {r.s === "d" && (
+                  <button
+                    onClick={() => {
+                      setSeries("d");
+                      setSexFilter(r.sx ?? "unknown");
+                      setRecLimit(100);
+                    }}
+                    className="rounded bg-teal-600/15 px-1.5 py-0.5 text-[10px] font-semibold text-teal-700 hover:bg-teal-600/25"
+                    title={t("Prikaži vse mrliče tega spola", "Show all deaths of this sex")}
+                  >
+                    {r.sx === "f" ? t("ženska", "female") : r.sx === "m" ? t("moški", "male") : t("spol neznan", "sex unknown")}
+                  </button>
+                )}
                 {r.tw && (
                   <button
                     onClick={() => {
