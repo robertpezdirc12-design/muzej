@@ -57,7 +57,7 @@ Zaključni QA obeh serij je dokumentiran v `p267-pilot-notes.md` (krsti §437, m
 
 ---
 
-## Spletni muzej (integracija P1051–P1154)
+## Spletni muzej (integracija P1051–P1156)
 
 Vsi zgornji prepisi so zdaj objavljeni tudi v spletnem muzeju (zavihek **Matrike** → odsek »Polni prepis matrik Gribelj 1797–1885«, dopolnjeno v zavihku **Hiše**). Dolgi odsek ima pod uvodom navigacijsko kazalo enajstih pododsekov (tudi Letni potek) z gladkim pomikom do sidrnih naslovov, na koncu brskalnika pa gumba »Na vrh brskalnika« in »Nazaj na kazalo pododsekov«:
 

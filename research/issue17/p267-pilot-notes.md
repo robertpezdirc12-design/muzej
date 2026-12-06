@@ -4075,3 +4075,8 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 
 - Spustni filter po mesecu v brskalniku zdaj prikaže imena mesecev v jeziku vmesnika (slovensko ali angleško); doslej so bila imena trdo kodirana po slovensko tudi v angleškem vmesniku. Vrednosti filtra in žeton meseca (kratice so bile že dvojezične) so nespremenjeni.
 - QA 263/263 zeleno; tsc 0, eslint 0 problemov.
+
+### §711 (P1157): Dokumentacija posodobljena na stanje P1156
+
+- Oddelek »Spletni muzej« v `p267-griblje-README.md` (integracija P1051–P1156) in oddelek o spletni objavi v povzetku `p272` sta posodobljena na najnovejšo fazo; P1156 je vmesniška poprava (imena mesecev v filtru po jeziku), ki v opis vsebine ne posega.
+- QA 263/263 zeleno; tsc 0 napak.
