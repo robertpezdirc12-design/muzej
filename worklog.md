@@ -9208,3 +9208,8 @@ Branje s22 (534595 B, 2123×1500, md5 **e66f3d8aa2ede04a793bc99f745641a1**) — 
 
 - **UI:** konec seznama zapisov ima poleg gumba za kazalo pododsekov še gumb »Na vrh brskalnika«.
 - **QA:** **263/263 zeleno**; tsc 0, eslint 0 problemov.
+
+## P1149 — DOKUMENTACIJA POSODOBLJENA NA P1148 — 2026-12-06
+
+- **Gradivo:** `p267-griblje-README.md` (Spletni muzej) in `p272` povzetek opisujeta integracijo P1051–P1148 (gumb na vrh brskalnika).
+- **QA:** **263/263 zeleno**; tsc 0 napak.
