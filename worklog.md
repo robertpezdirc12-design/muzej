@@ -9043,3 +9043,8 @@ Branje s22 (534595 B, 2123×1500, md5 **e66f3d8aa2ede04a793bc99f745641a1**) — 
 
 - **UI:** letni grafikon 1797–1885 prikazuje tudi poroke (tretji stolpec, ista lestvica; register zajema 1828–1873) z legendo in vsemi tremi števili v naslovih stolpcev.
 - **QA:** **263/263 zeleno**; tsc 0, eslint 0 problemov.
+
+## P1116 — QA: LETNI POTEK IZ ZAPISOV — 2026-12-05
+
+- **QA:** `qa-p1051` primerja zapise po letih in serijah z `FULL_YEARS` za vsako od 89 let (in leta zapisov ⊆ seznam let).
+- **QA:** **263/263 zeleno**; tsc 0, eslint 0 problemov.

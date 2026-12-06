@@ -3868,3 +3868,8 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 
 - Letni grafikon 1797–1885 ima zdaj tretji stolpec za poroke (oranžno, ista lestvica kot krsti in mrliči, da so velikosti primerljive). Besedilo in legenda izrecno navajata, da poročni register zajema le 1828–1873, zato zunaj tega obdobja poročnega stolpca ni — odsotnost ni podatek o porokah pred 1828 ali po 1873. Naslovi stolpcev zdaj vsebujejo vsa tri števila leta.
 - QA 263/263 zeleno; tsc 0, eslint 0 problemov.
+
+### §670 (P1116): QA — letni potek iz zapisov
+
+- Kontrola `qa-p1051` zdaj za vsako od 89 let primerja število zapisov brskalnika po serijah z objavljenim letnim potekom `FULL_YEARS` in preveri, da noben zapis nima leta zunaj seznama let. S tem je grafikon iz P1115 (zdaj s porokami) v celoti povezan z zapisi tudi v QA, ne le v neodvisnem verifikatorju.
+- QA 263/263 zeleno; tsc 0, eslint 0 problemov.
