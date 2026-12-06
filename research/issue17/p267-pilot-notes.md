@@ -3905,3 +3905,8 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 
 - Ob vsakem mesecu je zdaj pod kratico tudi vsota vseh treh serij meseca, klik na mesec pa odpre vse serije tega meseca v brskalniku (stolpci še naprej odprejo posamezno serijo). Dodano je pojasnilo v uvodnem besedilu odseka.
 - QA 263/263 zeleno; tsc 0, eslint 0 problemov.
+
+### §677 (P1123): Vsote desetletij
+
+- V prikazu vpisov po desetletjih je zdaj pod oznako desetletja tudi vsota vseh treh serij desetletja, enako kot pri mesecih v P1122. Klik obnašanje je nespremenjeno (desetletje = vse serije, stolpec = izbrana serija).
+- QA 263/263 zeleno; tsc 0, eslint 0 problemov.
