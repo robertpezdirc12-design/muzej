@@ -3925,3 +3925,8 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 
 - Oddelek »Spletni muzej« v `p267-griblje-README.md` (integracija P1051–P1125) in oddelek o spletni objavi v povzetku `p272` zdaj omenjata tudi klikljivi vsoti omemb Cholera in Blattern.
 - QA 263/263 zeleno; tsc 0 napak.
+
+### §681 (P1127): Število prikazanih oblik v kazalih priimkov
+
+- Vsako kazalo priimkov zdaj pod naslovom pokaže »prikazanih X od Y oblik« (npr. 30 od 254 ob privzetem prikazu, vse oblike ob razširitvi, manj ob iskanju; `aria-live` za bralnike zaslona).
+- QA 263/263 zeleno; tsc 0, eslint 0 problemov.

@@ -5018,12 +5018,15 @@ function FullTranscripts1797() {
       <div className="mt-2 grid gap-3 sm:grid-cols-2">
         {(
           [
-            [t(`Priimki pokojnih (${FULL_TOTALS.deathSurnameEntries} vpisov, ${FULL_TOTALS.deathSurnameForms} oblik)`, `Surnames of the deceased (${FULL_TOTALS.deathSurnameEntries} entries, ${FULL_TOTALS.deathSurnameForms} forms)`), surnamesDeath],
-            [t(`Priimki očetov pri krstih (${FULL_TOTALS.fatherSurnameEntries} vpisov, ${FULL_TOTALS.fatherSurnameForms} oblik)`, `Fathers' surnames at baptisms (${FULL_TOTALS.fatherSurnameEntries} entries, ${FULL_TOTALS.fatherSurnameForms} forms)`), surnamesFather],
+            [t(`Priimki pokojnih (${FULL_TOTALS.deathSurnameEntries} vpisov, ${FULL_TOTALS.deathSurnameForms} oblik)`, `Surnames of the deceased (${FULL_TOTALS.deathSurnameEntries} entries, ${FULL_TOTALS.deathSurnameForms} forms)`), surnamesDeath, FULL_TOTALS.deathSurnameForms],
+            [t(`Priimki očetov pri krstih (${FULL_TOTALS.fatherSurnameEntries} vpisov, ${FULL_TOTALS.fatherSurnameForms} oblik)`, `Fathers' surnames at baptisms (${FULL_TOTALS.fatherSurnameEntries} entries, ${FULL_TOTALS.fatherSurnameForms} forms)`), surnamesFather, FULL_TOTALS.fatherSurnameForms],
           ] as const
-        ).map(([title, list]) => (
+        ).map(([title, list, forms]) => (
           <div key={title} className="min-w-0 rounded-lg border bg-background/60 p-3">
             <div className="text-xs font-medium text-muted-foreground">{title}</div>
+            <div className="mt-0.5 text-[11px] tabular-nums text-muted-foreground" aria-live="polite">
+              {t(`prikazanih ${list.length} od ${forms} oblik`, `showing ${list.length} of ${forms} forms`)}
+            </div>
             <ul className="mt-2 space-y-1 text-sm">
               {list.map((s) => (
                 <li key={s.surname}>
