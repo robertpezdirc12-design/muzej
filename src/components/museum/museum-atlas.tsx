@@ -5017,7 +5017,9 @@ function FullTranscripts1797() {
         ).map(([k, sk, label]) => (
           <div key={k} className="min-w-0 rounded-lg border bg-background/60 p-3">
             <div className="text-xs font-medium text-muted-foreground">
-              {label}: {FULL_UNCERTAINTY[k].withUncertain}/{FULL_UNCERTAINTY[k].total} {t("z vsaj enim [~]", "with at least one [~]")}
+              {label}: {FULL_UNCERTAINTY[k].withUncertain}/{FULL_UNCERTAINTY[k].total}{" "}
+              {t("z vsaj enim [~]", "with at least one [~]")} (
+              {((FULL_UNCERTAINTY[k].withUncertain / FULL_UNCERTAINTY[k].total) * 100).toFixed(1).replace(".", lang === "si" ? "," : ".")} %)
             </div>
             <button
               onClick={() => {
@@ -5037,7 +5039,22 @@ function FullTranscripts1797() {
             <ul className="mt-2 space-y-1 text-xs">
               {FULL_UNCERTAINTY[k].fields.map((f) => (
                 <li key={f.field} className="flex items-baseline justify-between gap-2">
-                  <span className="font-mono [overflow-wrap:anywhere]">{f.field}</span>
+                  <span className="[overflow-wrap:anywhere]">
+                    {{
+                      datum: t("datum", "date"),
+                      otrok: t("otrok", "child"),
+                      hisa: t("hiša", "house"),
+                      oce: t("oče", "father"),
+                      mati: t("mati", "mother"),
+                      botri: t("botri", "godparents"),
+                      zenin: t("ženin", "groom"),
+                      nevesta: t("nevesta", "bride"),
+                      pokojni: t("pokojni", "deceased"),
+                      spol: t("spol", "sex"),
+                      starost: t("starost", "age"),
+                      vzrok_opomba: t("vzrok / opomba", "cause / note"),
+                    }[f.field] ?? f.field}
+                  </span>
                   <span className="shrink-0 tabular-nums">{f.count}</span>
                 </li>
               ))}
