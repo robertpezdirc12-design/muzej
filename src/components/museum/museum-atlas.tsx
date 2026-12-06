@@ -4656,8 +4656,8 @@ function FullTranscripts1797() {
       <h4 className="mt-5 font-medium">{t("Vpisi po mesecih (sezonskost)", "Entries by month (seasonality)")}</h4>
       <p className="mt-1 text-xs text-muted-foreground">
         {t(
-          `Mesec je bran iz zapisa datuma; ${FULL_MONTHLY.baptism.unknown + FULL_MONTHLY.marriage.unknown + FULL_MONTHLY.death.unknown} vpisov z dvoumnim ali manjkajočim mesecem ni razvrščenih. Poroke se kopičijo februarja (pustni čas), krsti jeseni, mrliči pa poleti — kot zapisano opažanje iz vira.`,
-          `The month is read from the date as written; ${FULL_MONTHLY.baptism.unknown + FULL_MONTHLY.marriage.unknown + FULL_MONTHLY.death.unknown} entries with an ambiguous or missing month are unclassified. Marriages cluster in February (carnival season), baptisms in autumn and deaths in summer — an observation from the source as written.`,
+          `Mesec je bran iz zapisa datuma; ${FULL_MONTHLY.baptism.unknown + FULL_MONTHLY.marriage.unknown + FULL_MONTHLY.death.unknown} vpisov z dvoumnim ali manjkajočim mesecem ni razvrščenih. Poroke se kopičijo februarja (pustni čas), krsti jeseni, mrliči pa poleti — kot zapisano opažanje iz vira. Klik na mesec prikaže vse serije tega meseca (številka pod mesecem je njuna vsota), klik na stolpec pa izbrano serijo.`,
+          `The month is read from the date as written; ${FULL_MONTHLY.baptism.unknown + FULL_MONTHLY.marriage.unknown + FULL_MONTHLY.death.unknown} entries with an ambiguous or missing month are unclassified. Marriages cluster in February (carnival season), baptisms in autumn and deaths in summer — an observation from the source as written. Clicking a month shows all series for that month (the number below the month is their sum); clicking a bar shows the selected series.`,
         )}
       </p>
       <div className="mt-2 space-y-1 text-xs">
@@ -4669,7 +4669,23 @@ function FullTranscripts1797() {
           ] as const
         ).map(([si, en], i) => (
           <div key={si} className="grid grid-cols-[2.5rem_1fr] items-center gap-2">
-            <span className="text-muted-foreground">{lang === "si" ? si : en}</span>
+            <button
+              onClick={() => {
+                setSeries("all");
+                setMonthFilter(String(i + 1));
+                setYearFilter(null);
+                setDecadeFilter(null);
+                setRecLimit(100);
+                document.getElementById("full-records-browser")?.scrollIntoView({ behavior: "smooth", block: "start" });
+              }}
+              className="rounded px-0.5 text-left text-muted-foreground hover:bg-accent hover:text-primary"
+              title={t("Prikaži vse vpise tega meseca", "Show all records in this month")}
+            >
+              <span>{lang === "si" ? si : en}</span>
+              <span className="block text-[10px] tabular-nums">
+                {FULL_MONTHLY.baptism.months[i] + FULL_MONTHLY.marriage.months[i] + FULL_MONTHLY.death.months[i]}
+              </span>
+            </button>
             <div className="space-y-0.5">
               {(
                 [

@@ -9073,3 +9073,8 @@ Branje s22 (534595 B, 2123×1500, md5 **e66f3d8aa2ede04a793bc99f745641a1**) — 
 
 - **UI:** starostne skupine pokažejo delež vseh mrličev; tabela spola po desetletjih ima klikljivo seštevno vrstico (663/683/28).
 - **QA:** **263/263 zeleno**; tsc 0, eslint 0 problemov.
+
+## P1122 — SEZONSKOST: VSOTE MESECEV — 2026-12-05
+
+- **UI:** meseci v sezonskosti pokažejo vsoto vseh serij; klik na mesec odpre vse serije meseca, stolpci posamezno serijo.
+- **QA:** **263/263 zeleno**; tsc 0, eslint 0 problemov.

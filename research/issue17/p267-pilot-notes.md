@@ -3900,3 +3900,8 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 
 - Starostne skupine mrličev zdaj poleg števila pokažejo delež vseh 1374 mrličev (npr. 1–4 let: 304 · 22,1 %). Tabela spola po desetletjih ima seštevno vrstico »Skupaj« (663/683/28); njene celice so klikljive in odprejo vse mrliče izbranega spola brez omejitve desetletja.
 - QA 263/263 zeleno; tsc 0, eslint 0 problemov.
+
+### §676 (P1122): Sezonskost — vsote mesecev in klik na mesec
+
+- Ob vsakem mesecu je zdaj pod kratico tudi vsota vseh treh serij meseca, klik na mesec pa odpre vse serije tega meseca v brskalniku (stolpci še naprej odprejo posamezno serijo). Dodano je pojasnilo v uvodnem besedilu odseka.
+- QA 263/263 zeleno; tsc 0, eslint 0 problemov.
