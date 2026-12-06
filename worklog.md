@@ -9253,3 +9253,14 @@ Branje s22 (534595 B, 2123×1500, md5 **e66f3d8aa2ede04a793bc99f745641a1**) — 
 
 - **Gradivo:** `p267-griblje-README.md` (Spletni muzej) in `p272` povzetek opisujeta integracijo P1051–P1156.
 - **QA:** **263/263 zeleno**; tsc 0 napak.
+
+## P1165 — PREVERBA MRČIŠKIH VPISOV: KNJIGA 01734 (b100–b107) — 2026-12-06
+
+- **Namen:** preverba 203 vrstic z negotovimi branji `[~]` v mrliški knjigi 01734 (seznam `p277-work/control-01734.md`) na povečanih izrezih izvirnih skenov.
+- **Metoda:** kontrolni seznam iz p272 CSV → povečani označeni izrezi (250–1000 %, gamma + autocontrast, ravnilo v belem robu) → tabela Izid (POTRJENO / POPRAVEK / OSTANE `[~]`) → zapis v `p277-griblje-mrlici-preverba-negotovih-branj.md`.
+- **Obdelano:** 7 od 64 slik (b100, b101, b102, b103, b104, b105, b107); **72 preverjenih polj**.
+- **Izid:** 36 POTRJENO, **9 POPRAVEK**, 24 OSTANE `[~]` z zabeleženim razlogom.
+- **Popravki:** b100 Savab→**Swab**, b100 Dorothea→**Thomaſchiz**, b101 Joannes→**Zopiniſch**, b101 Catharina→**Posseg**, b101 Mathia Bosheg→**Posseg**, b101 hiša 9(tudi 16)→**16**, b104 Dora→**Aleſſich**, b105 Ana Kralj→**Bralle**, b105 Georgius→**Grivſin?** (predlog).
+- **Sistemsko:** (1) b100 je dvostranski razpon, Griblje prepletene z drugimi vasmi; (2) od b101 tabelarični obrazec s stolpci za hišo/vero/zakrament/spol; (3) skrajni desni stolpec vsebuje **podpise duhovnikov in opombe o pokopu**, ne vzrokov smrti; (4) b107: Ana Krischan je v viru pod vasjo **»Gaible«**.
+- **Integracija v p271/p272:** še ni izvedena — sledi po zaključku celotne knjige 01734.
+- **Naslednje:** b108–b121.

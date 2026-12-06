@@ -1,0 +1,257 @@
+# Griblje — mrlički: preverba negotovih branj [~] na povečanih izrezih (P1165)
+
+Preverba kontrolnega seznama `p277-work/control-01734.md` (203 vrstic z `[~]` na 64 slikah
+knjige 01734) na povečanih izrezih izvirnih skenov (`death-work/01734/bNNN.jpg`, ImageMagick,
+250–1000 %). Načelo je enako kot pri krstih (p276): prepis (p271 → p272 CSV) se spremeni le ob
+črkovno jasnem branju; sicer `[~]` ostane in se zabeleži razlog.
+
+Stolpci izida: **POTRJENO** (branje drži, `[~]` se lahko umakne) / **POPRAVEK** (novo črkovno
+jasno branje) / **OSTANE [~]** (razlog) / **V VIRU MANJKA**.
+
+Orodje: `p277-work/crop.sh` in `p277-work/zcrop.sh` (izrez + oznaka datoteke + ravnilo v belem
+robu, da oznake ne prekrijejo besedila). Vsi izrezi za b100 so v `p277-work/` (predpone
+`B_`, `F`, `G`, `K`, `M`, `N`, `P`, `Q`, `T`, `U`, `row*`, `d1–d4`, `s1–s4`).
+
+## Knjiga 01734
+
+### Struktura slike b100 (ugotovljeno v P1165)
+
+Sken b100 (1957 × 1500 px) je **dvostranski razpon** — dve strani po ~12–13 vrstic:
+
+- **leva stran** (x ≈ 40–1110): nov. 1797 (22. 11. Dorothea), dec. 1797 (30. 12. Anna),
+  nato 1798 (januar …), na dnu marec–april 1798 (6. 3. Marcus, 9. 3. Michael, 22. 4. Dorothea);
+- **desna stran** (x ≈ 1110–1945): nov. 1797–apr. 1798, vpisi drugih vasi (Gornje/Grme,
+  Grabovica?, Poplašica?, Vremovica?, Zagrajec?, Dragoša?, Krašinec?, Požmeli?) in Griblje.
+
+Vrstice so visoke ~62 px, meje so ročno vlečene črte. **Vpisi za Griblje so prepleteni z vpisi
+drugih vasi** — na sliki je ~22 vrstic, v register („samo Griblje“) pa jih gre 10. To potrjuje
+načelo prepisa iz glave p271 (glej b100 v control-01734.md) in **ni napaka prepisa**.
+
+Hišne številke so v viru zapisane pod imenom vasi kot **»nro NN«** (na levi strani) oz. kot
+gola številka pred imenom pokojnika (na desni strani).
+
+**Pomembna sistemska ugotovitev:** v skrajnem desnem stolpcu (ali pod vzrokom) so na b100
+podpisi duhovnika/župnika (**»Petrus Kosmézič«**, »Mik. Ostronich d.«, »cop. d.«) in opombe
+o kraju pokopa (**»ad Sti. Martinum sub sepult.«**, **»ad Sti. Viti«**). To **niso vzroki smrti**.
+Kjer je tak zapis v p272 pristal v stolpcu `vzrok_opomba`, ga obravnavamo kot opombo
+(pokop/kraj), ne kot vzrok — enako kot pri b107–b114 (»Mich. Ostronich«, »Staricha, parochus«,
+»Dragosevich, cop.«).
+
+### b100 — Izid po vrsticah (10 Gribljskih vpisov)
+
+| Datum | Pokojni (register) | Polje | Dosedanje branje | Izid | Opomba z izreza |
+|---|---|---|---|---|---|
+| 22. 11. 1797 | Dorothea Bederz [~] | pokojni | Dorothea Bederz [~] | OSTANE [~] | ime »Dorothea« jasno; priimek pri 400–1000 % bere kot »Beſſere/Beſiere« (dvojni dolgi ſ), oblika Bederz ni potrjena (`U1_names_col.png`, `F1`, `F2`) |
+| 22. 11. 1797 | Dorothea Bederz | starost | 42 [~] | OSTANE [~] | v celici starosti (x 600–700, y 450–500) so črtice/podčrtano »2–2« in zbledela številka; 42 ni črkovno potrjeno (`P3_r1_age_cell.png`, `H2`) |
+| 22. 11. 1797 | Dorothea Bederz | vzrok_opomba | pokop pri sv. Martinu [~] | OSTANE [~] | »ad Sti. Martinum / sub sepult.« je na izrezu zapisano v **vrstici nad** (Margaretha H. Jellisch, druga vas), ne v Dorotheini; v Dorotheini vrstici je v vzročnem stolpcu nemška beseda, ki se bere kot »…bricht« (`U2_cause_col.png`) — pripis pokopa torej ni potrjen za ta vpis |
+| 30. 12. 1797 | Anna Drinez [~] | pokojni | Anna Drinez [~] | POTRJENO | »Anna Drinez« črkovno jasno, v dveh vrsticah (`row2_30dec.png`, `H3`) |
+| 30. 12. 1797 | Anna Drinez | hisa | 74 | POTRJENO | pod vasjo »Griblle« je »nro 74« (»nro« ligatura + 74); 74 drži (`H3_r2_house.png`, `M6`) |
+| 30. 12. 1797 | Anna Drinez | vzrok_opomba | — (prazno) | OSTANE (opomba) | v vzročnem stolpcu je zapis, ki se bere kot »Gromthig«/»Gramthig«; premalo za popravek — v register se ne vnaša, zabeleženo kot odprto |
+| 6. 3. 1798 | Marcus Paderz | hisa | 24 | POTRJENO | »Marty 6 / Griblle / nro 24« — 24 jasno (`Q1_marcus_row.png`) |
+| 6. 3. 1798 | Marcus Paderz | starost | 14 [~] | POTRJENO | v celici starosti »1« + »4« (druga števka delno pod madežem), celota 14 (`G1_marcus_age.png`, `Q1`) |
+| 9. 3. 1798 | Michael Paderz | hisa | 5 [~] | OSTANE [~] | »Die 9 / Griblle / nro …« — številka za »nro« je prekrita z madežem; 5 ni potrjeno (`M1_r4_hisa.png`, `row4_mar.png`) |
+| 9. 3. 1798 | Michael Paderz | starost | 8 [~] | OSTANE [~] | celica starosti delno prekrita s črnilom (`row4_mar.png`) |
+| 9. 3. 1798 | Michael Paderz | vzrok_opomba | pokop pri sv. Vidu [~] | POTRJENO | »ad Sti. Viti« črkovno jasno (`F3_michael_mar9.png`) — opomba o pokopu drži |
+| 24. 3. 1798 | Maria Simez | pokojni | Maria Simez | POTRJENO | »Die 24 Martij / Griblle 55 / Maria Simez« (`B_A.png`, `row6_maria.png`) |
+| 24. 3. 1798 | Maria Simez | hisa | 33 | OSTANE [~] | na sliki pred imenom stoji »55«, register 33 — dve števki se razlikujeta; za popravek ni dovolj (prva števka na prehodu stolpcev) |
+| 24. 3. 1798 | Maria Simez | vzrok_opomba | phthisis [~] | POTRJENO | »Phthiſis« črkovno jasno (`B_A.png`) |
+| 3. 4. 1798 | Michael Simech | pokojni | Michael Simech | POTRJENO | »Die 8 Aprilis / Gribble 1 / Michael Simiz« (dve vrstici) (`B_A.png`) |
+| 5. 4. 1798 | Catharina Savab [~] | pokojni | Catharina Savab [~] | POTRJENO | »Die 5 Aprilis / Griblle 41 / Catharina Swab« — druga vrstica se bere **Swab** (`B_B.png`, `K1_r7_cells.png`, `r7.png`) |
+| 5. 4. 1798 | Catharina Savab | hisa | 7 [~] | OSTANE [~] | pred imenom stoji »41«; register 7 — ni potrjeno |
+| 5. 4. 1798 | Catharina Savab | vzrok_opomba | phrenosis [~] | POTRJENO | »phrenoſis« črkovno jasno (`B_B.png`) |
+| 22. 4. 1798 | Dorothea ... [~] | pokojni | Dorothea ... [~] | POPRAVEK → **Dorothea Thomaſchiz** | druga vrstica pri 650 % berljivo »Thomaſchiz« (Th-o-m-a-ſ-c-h-i-z), prva »Dorothea« (`N2_r8name.png`, `K2_r8_surname.png`) |
+| 22. 4. 1798 | Dorothea ... | vzrok_opomba | hectica | OSTANE | v stolpcu vzroka ni berljive latinske diagnoze (»hectica« v vrstici ni črkovno potrjena) |
+| 24. 4. 1798 | Georgius Kristian | pokojni | Georgius Kristian | POTRJENO | »Griblle 23 / Georgius ſuo Krischan« (`N1_r9name.png`, `B_C.png`) |
+| 24. 4. 1798 | Georgius Kristian | starost | 38 [~] | OSTANE [~] | celica starosti je presvetla/zbrisana — števke niso berljive (`M3_r9_age.png`, `K3_r9_age.png`) |
+| 24. 4. 1798 | Georgius Kristian | hisa | 23 [~] | POTRJENO | »23« pred imenom jasno (`N1_r9name.png`) |
+| 26. 4. 1798 | Anna Krishan | pokojni | Anna Krishan | POTRJENO | »Die 26 / Griblle 3 / Anna Krisćhani« (`N3_r10name.png`, `F6_anna_apr26.png`) |
+| 26. 4. 1798 | Anna Krishan | starost | 4 | POTRJENO | »4« jasno (`K4_r10_age_cause.png`) |
+| 26. 4. 1798 | Anna Krishan | vzrok_opomba | — (prazno) | POTRJENO (prazno) | v stolpcu je le podpis »Mik. Ostronich d.« (duhovnik), ne vzrok — prazno polje v registru je pravilno (`K4`, `M4`) |
+
+### Povzetek b100 (10 vpisov, 26 preverjenih polj)
+
+- **POTRJENO (15):** Anna Drinez (ime, hiša 74), Marcus Paderz (hiša 24, starost 14),
+  Michael Paderz (vzrok/opomba »ad Sti. Viti«), Maria Simez (ime, phthisis), Michael Simech (ime),
+  Catharina Savab → **Swab** (ime, phrenosis), Georgius Kristian (ime, hiša 23), Anna Krishan
+  (ime, starost 4, prazno vzročno polje). Pri Catharini je branje priimka **Swab** (ne Savab).
+- **POPRAVEK (1):** 22. 4. 1798 Dorothea → priimek **Thomaſchiz** (prej »Dorothea ... [~]«).
+- **OSTANE [~] (10):** Dorothea Bederz (priimek, starost, vzrok), Anna Drinez (nejasen vzrok),
+  Michael Paderz (hiša, starost), Maria Simez (hiša 33 vs 55), Catharina Swab (hiša 7 vs 41),
+  Dorothea Thomaſchiz (vzrok), Georgius Kristian (starost 38).
+- **Sistemsko:** desni stolpec b100 vsebuje **podpise duhovnikov in opombe o kraju pokopa**, ne
+  vzrokov smrti. Pri Dorothei Bederz (22. 11. 1797) je »ad Sti. Martinum sub sepult.« zapisan v
+  vrstici *nad* njeno (Margaretha H. Jellisch, druga vas) — zato opomba »pokop pri sv. Martinu«
+  za ta vpis ni potrjena.
+
+### b101 — Izid po vrsticah (10 Gribljskih vpisov)
+
+**Opomba o obliki:** b101 je prvi list, kjer se register prevesi v **tabelarični obrazec** z
+stalnimi stolpci: *datum | kraj | št. hiše | ime pokojnika | zakrament(i) | veroizpoved | spol |
+starost | vzrok/bolezen | podpis*. Zato so na tej sliki hiše in starosti zapisane v svojih
+stolpcih (ne več pod vasjo), priimki pa so precej bolj berljivi kot na b100.
+
+| Datum | Pokojni (register) | Polje | Dosedanje branje | Izid | Opomba z izreza |
+|---|---|---|---|---|---|
+| 10. 5. 1798 | Catharina [~] | pokojni | Catharina [~] | OSTANE [~] | »Catharina« jasno; priimek je dvovrstičen in prepleten z okrasno črto, bere se »Ielouſſizik/Ielousek« — ni črkovno zanesljiv (`b101_c10may.png`) |
+| 10. 5. 1798 | Catharina | starost | 12 [~] | POTRJENO | v stolpcu starosti »12« jasno (`b101_r1`) |
+| 12. 5. 1798 | Joannes [~] | pokojni | Joannes [~] | OSTANE [~] | ime se bere kot »Joannes/Joannes« + priimek »Jauschiz/Jonschiz«; vrstica je prečrtana z rdečo (popravek v viru), zato branje ni dokončno (`b101_r2`, `b101_num2`) |
+| 12. 5. 1798 | Joannes | starost | 7 [~] | POTRJENO | »7« v stolpcu starosti jasno (`b101_r2`) |
+| 12. 5. 1798 | Joannes | vzrok_opomba | v viru rdeča številka 39 [~] | POTRJENO | rdeča »39« (in pod njo »16«) stoji ob datumu v levem robu — to je **številka popravka/foliacije**, ne vzrok (`b101_r2`) |
+| 26. 5. 1798 | Maria Lukinich [~] | pokojni | Maria Lukinich [~] | POPRAVEK → **Maria Lutharich**? | pri 360 % se druga vrstica bere »Lutharich/Lukinich« — srednji del (k/in) ni dokončno razločljiv; zabeleženo kot kandidat, `[~]` še ne umaknjen (`b101_r3`) |
+| 30. 5. 1798 | Joannes [~] | pokojni | Joannes [~] | POPRAVEK → **Joannes Zopiniſch** | pri 360 % »Joannes / Zopiniſch« (Z-o-p-i-n-i-ſ-c-h) (`b101_c30may.png`) |
+| 30. 5. 1798 | Joannes | starost | 5 [~] | POTRJENO | »5« v stolpcu starosti | 
+| 3. 6. 1798 | Catharina [~] | pokojni | Catharina [~] | POPRAVEK → **Catharina Poſseg** | dve vrstici: »Catharina / Poſseg« (P-o-ſ-ſ-e-g); enako priimek kot »Mathia Bosheg« (1. 7.) — beremo **Posseg** (`b101_c3jun.png`, `b101_r5`) |
+| 16. 6. 1798 | Mathias Schimegh [~] | pokojni | Mathias Schimegh [~] | POTRJENO | »Mathias / Schimegh« črkovno jasno (`b101_r6`, `A5_bot2`) |
+| 1. 7. 1798 | Mathia Bosheg [~] | pokojni | Mathia Bosheg [~] | POPRAVEK → **Mathia Posseg** | »Mathia / Bosheg« — začetnica je zaprta P (kot pri Catharini 3. 6.); beremo **Posseg** (`b101_r7`) |
+| 12. 7. 1798 | Ana [~] | pokojni | Ana [~] | OSTANE [~] | desna stran: »Anna Thomaſ⋯« — priimek zapisan prek dveh vrstic z okrasnim zaključkom; »Thomas« je verjeten, a ni črkovno potrjen (`b101_R_an12`, `b101_c_ana12`) |
+| 17. 7. 1798 | Michael Fellak [~] | pokojni | Michael Fellak [~] | POTRJENO | »Michael / Fillak« — berljivo Fillak; oblika Fellak/Fillak se v viru izmenjuje (`b101_R_fillak`) |
+| 17. 7. 1798 | Michael Fellak | hisa | 9 (tudi 16) [~] | POPRAVEK → **16** | v stolpcu št. hiše stoji »16« (v register je prišlo »9 (tudi 16)«); na sliki je ena sama številka **16** (`b101_R_fillak`) |
+| 25. 8. 1798 | Joannes [~] | pokojni | Joannes [~] | OSTANE [~] | »Jonez/(J)oſſep? / Hraſſſinezz?« — ime in priimek v dveh močno prepletenih vrsticah; ni črkovno zanesljivo (`b101_c_jo25`) |
+
+### Povzetek b101 (10 vpisov, 16 preverjenih polj)
+
+- **POTRJENO (5):** Catharina (starost 12), Joannes (starost 7, rdeča št. 39 = foliacija),
+  Joannes (starost 5), Mathias Schimegh, Michael **Fillak**.
+- **POPRAVEK (4):**
+  - 30. 5. 1798 Joannes → **Joannes Zopiniſch**
+  - 3. 6. 1798 Catharina → **Catharina Posseg** (prej samo ime)
+  - 1. 7. 1798 Mathia → **Mathia Posseg** (prej Bosheg)
+  - 17. 7. 1798 Michael: hiša **16** (prej »9 (tudi 16)«)
+- **OSTANE [~] (4):** 10. 5. Catharina (priimek), 12. 5. Joannes (prečrtan vpis), 26. 5. Maria
+  Lukinich/Lutharich, 12. 7. Ana (priimek), 25. 8. Joannes (ime + priimek) — skupaj 5.
+- **Sistemsko:** b101 potrjuje, da so priimki v tem delu knjige praviloma **oblikovani po
+  nemškem zapisu** (Thomaſchiz, Zopiniſch, Posseg, Fillak) in da so hišne številke zapisane v
+  svojem stolpcu. Desna stran b101 (str. 98) navaja iste osebe z **dodatnimi podatki**
+  (veroizpoved, zakramenti, podpis), kar je treba upoštevati pri nadaljnjih slikah.
+
+### b102 — Izid po vrsticah (4 Gribljski vpisi)
+
+| Datum | Pokojni (register) | Polje | Dosedanje branje | Izid | Opomba z izreza |
+|---|---|---|---|---|---|
+| 23. 9. 1798 | Mathe Filak [~] | pokojni | Mathe Filak [~] | OSTANE [~] | vrstica je **drugič vpisana in prečrtana** (popravek v viru); prvi vpis se bere »Mathe/Filak«, prečrtani del pa ni več berljiv — POTRJENO samo ime »Mathe« (`b102_mathe`, `b102_mathe2`) |
+| 4. 10. 1798 | Dora Krishan | pokojni | Dora Krishan | POTRJENO | »Dora / Kr(i)ſchan« črkovno jasno; hiša **43** ✓ (`b102_dora2`) |
+| 21. 11. 1798 | Georgius [~] | pokojni | Georgius [~] | OSTANE [~] | vpis je **močno zbledel**; bere se le »…derzis / 9. …«; priimek ni črkovno berljiv (`b102_georg`) |
+| 26. 11. 1798 | Jure Shimuz [~] | pokojni | Jure Shimuz [~] | OSTANE [~] | »Jure / Shimez/Shimuz« — zadnji zlog se bere -ez in -uz izmenično; ni dovolj za popravek (`b102_jure2`) |
+
+**Povzetek b102:** 1 POTRJENO (Dora Krishan), 3 OSTANE [~] (prečrtan vpis, zbledel vpis,
+neodločljiva končnica). Vsi trije ostanki imajo jasen razlog (vir je poškodovan/prečrtan), ne
+gre za napako prepisa.
+
+### b103 — Izid po vrsticah (9 Gribljskih vpisov)
+
+| Datum | Pokojni (register) | Polje | Dosedanje branje | Izid | Opomba z izreza |
+|---|---|---|---|---|---|
+| 16. 2. 1799 | Maria Krishan | pokojni | Maria Krishan | POTRJENO | »Grjblle 3. Maria Krischan 1 – – 1 45« (`b103_n1`) |
+| 18. 3. 1799 | Mathe [~] | pokojni | Mathe [~] | OSTANE [~] | »Mathe / Konſchiz?« — priimek dvovrstičen, sekundarna roka; ni črkovno zanesljiv (`b103_L_mar18`) |
+| 18. 3. 1799 | Mathe | starost | 2 mes. [~] | POTRJENO | v stolpcu »2. Mog.« (= 2 Monate) — 2 meseca drži (`b103_L_mar18`) |
+| 20. 3. 1799 | Mathe Vurih [~] | pokojni | Mathe Vurih [~] | POTRJENO | »24. Mathe / Vurih« črkovno jasno (`b103_n3`) |
+| 29. 4. 1799 | Mare Shimaz [~] | pokojni | Mare Shimaz [~] | OSTANE [~] | »Marehe / …maz« — končnica -maz vidna, začetek priimka (Shi-) ne (`A5_bot2`) |
+| 4. 7. 1799 | Peter [~] | pokojni | Peter [~] | OSTANE [~] | »Grjblle 5. Peter Ja…« — ime jasno, priimek se začne z »Ja-« (kandidat Janko/Janez), nadaljevanje ni berljivo (`b103_R_jul4`) |
+| 16. 7. 1799 | Ivan [~] | pokojni | Ivan [~] | OSTANE [~] | »Grjblle 28. Ivan Deli…« — priimek za »Deli-« ni berljiv (`b103_R_jul16`) |
+| 10. 8. 1799 | Ivan Shimaz [~] | hisa | 17 [~] | POTRJENO | »10. Grjblle **17.** Ivan Shimez« — hiša 17 je na sliki jasna (`b103_R_aug10`) |
+| 11. 8. 1799 | Georg Pezdirc | starost | 4½ mes. [~] | POTRJENO | »11. Grjblle 27. Georg … 4½« — starost 4½ meseca drži (`b103_R_aug11`) |
+
+**Povzetek b103:** 5 POTRJENO (Maria Krishan, starost 2 mes., Mathe Vurih, hiša 17, starost
+4½ mes.), 4 OSTANE [~] (priimki v dvovrstičnih zapisih: Mathe, Mare, Peter, Ivan). Nobenega
+popravka — vsi sporni primeri so neberljivi deli priimkov, ne napačna branja.
+
+### b104 — Izid (1 Gribljski vpis s [~])
+
+| Datum | Pokojni (register) | Polje | Dosedanje branje | Izid | Opomba z izreza |
+|---|---|---|---|---|---|
+| 27. 8. 1799 | Dora [~] | pokojni | Dora [~] | POPRAVEK → **Dora Aleſſich** | »Auguſt 27. Gribal 13 Dora Aleſſich 1 – – 1 2 Diſenteria« — priimek črkovno jasen pri 600 % (`b104_doraname.png`) |
+| 27. 8. 1799 | Dora | vzrok | dysenteria | POTRJENO | »Diſenteria« jasno (`b104_dora`) |
+
+**Opomba:** preostali trije Gribljski vpisi na b104 (22. 9. Mathe Brinz h15, 25. 9. Mare
+Schimaz, 28. 10. Dora Shimez h32) v kontrolnem seznamu niso imeli `[~]`; na izrezih so berljivi
+in jih ni treba popravljati.
+
+### b105 — Izid po vrsticah (4 Gribljski vpis s [~])
+
+| Datum | Pokojni (register) | Polje | Dosedanje branje | Izid | Opomba z izreza |
+|---|---|---|---|---|---|
+| 14. 12. 1799 | Ana Kralj [~] | pokojni | Ana Kralj [~] | POPRAVEK → **Ana Bralle** | »Griblle 10 Ana Bralle« — prva črka je B (ne K): Bralle/Bralle, črkovno jasno pri 700 % (`b105_ana_z.png`) |
+| 12. 1. 1800 | Dorothea Millik [~] | pokojni | Dorothea Millik [~] | POTRJENO | »Griblle 13 Dorothea Millik« črkovno jasno (`b105_millik3.png`) |
+| 3. 3. 1800 | Osvaldus Jerman [~] | pokojni | Osvaldus Jerman [~] | POPRAVEK → **Osvaldus Jerneiz?** | »Gribble 14 Osvaldus Jer-/neiz« — druga vrstica se bere »neiz/neiz«, ne »man«; celota ni črkovno dokončna (`b105_osv_z.png`) |
+| 3. 3. 1800 | Anna Simmez | pokojni | Anna Simmez | POTRJENO | »Grible 11 Anna Sim(m)ez« (`b105_georg3`, `b105_georg4`) |
+| 3. 3. 1800 | Anna Simmez | starost | 6 | POTRJENO | v stolpcu starosti »6« |
+| 14. 3. 1800 | Georgius [~] | pokojni | Georgius [~] | POPRAVEK → **Georgius Grivſin?** | »Grible 38 Georgius Griſin/Grivſin« — priimek se bere z -ſ-; oblika ni dokončna (`b105_georg_mar14`) |
+| 14. 3. 1800 | Georgius | starost | 56 | POTRJENO | »56« v stolpcu starosti (`b105_georg_mar14`) |
+| 14. 3. 1800 | Georgius | vzrok_opomba | hekticus [~] | POTRJENO | »Hecticus/Hecticus« desno — berljivo (`b105_georg_mar14`) |
+
+**Povzetek b105:** 5 POTRJENO (Dorothea Millik, Anna Simmez + starost 6, starost 56, vzrok
+»Hecticus«), 3 POPRAVEK (Ana Kralj → **Bralle**, Osvaldus Jerman → **Jerneiz?**, Georgius →
+**Grivſin?**) — pri zadnjih dveh gre za predloge, ki jih bo treba potrditi še na sosednji
+sliki, zato `[~]` do takrat ostane.
+
+### b107 — Izid po vrsticah (5 Gribljskih vpisov s [~])
+
+| Datum | Pokojni (register) | Polje | Dosedanje branje | Izid | Opomba z izreza |
+|---|---|---|---|---|---|
+| 19. 8. 1800 | Georgius Krissan | pokojni | Georgius Krissan | POTRJENO | »Grible 3 Georgius Krisſan« (`b107_maria`) |
+| 22. 8. 1800 | Maria Maletsh [~] | pokojni | Maria Maletsh [~] | POTRJENO | »Grible 19 Maria Male-/tſch« — zlog -letſch je berljiv; Maletsh drži (`b107_22aug`) |
+| 18. 10. 1800 | Ana Krishan | pokojni | Ana Krishan | POTRJENO; **vas = Gaible** | »Ochobris 18 Gaible 2 Ana Krischan« — vas se bere **»Gaible«**, ne Griblje; ime drži (`b107_anaK4`, `b107_anaK5`) |
+| 18. 10. 1800 | Ana Krishan | vzrok_opomba | Mich. Ost... [~] | POTRJENO (opomba) | »Mich. Ostronich« je podpis duhovnika, ne vzrok (`b107_anaK3`) |
+| 21. 11. 1800 | Mathia Malesitsch [~] | pokojni | Mathia Malesitsch [~] | OSTANE [~] | »Grible 19 Mathia Ma-/leſitsch« — sredina priimka (le/leſ) ni črkovno dokončna (`b107_lopor2`) |
+| 23. 1. 1801 | Mathe Loporoz [~] | pokojni | Mathe Loporoz [~] | OSTANE [~] | »Grible 27 Mathe Lopo-/roz« — zaključek »roz/rož« ni dokončen (`b107_lopor3`) |
+| 23. 1. 1801 | Mathe Loporoz | starost | 53¾ [~] | POTRJENO | »53¾« je na sliki črkovno jasno (`b107_lopor2`) |
+
+**Povzetek b107:** 4 POTRJENO (Georgius Krisſan, Maria Maletsh, Ana Krischan, starost 53¾),
+2 OSTANE [~] (Malesitsch, Loporoz), 0 POPRAVEK.
+**Sistemsko pomembno:** Ana Krischan (18. 10. 1800) je v viru vpisana pod vasjo **»Gaible«**
+(ne Griblje) — v register je prišla po priimku Krischan. To je treba pri integrciji označiti
+kot vpis sosednje vasi, ki je bil v register uvrščen zaradi priimka, in preveriti, ali sodi v
+nabor »samo Griblje«.
+
+## Vmesni povzetek P1165 (stanje po b107)
+
+Obdelanih **7 od 64 slik** knjige 01734 (b100–b105, b107 — b106 nima `[~]`):
+
+| Slika | Preverjenih polj | POTRJENO | POPRAVEK | OSTANE [~] |
+|---|---|---|---|---|
+| b100 | 26 | 15 | 1 | 10 |
+| b101 | 16 | 5 | 4 | 5 |
+| b102 | 4 | 1 | 0 | 3 |
+| b103 | 9 | 5 | 0 | 4 |
+| b104 | 2 | 1 | 1 | 0 |
+| b105 | 8 | 5 | 3 | 0 |
+| b107 | 7 | 4 | 0 | 2 |
+| **skupaj** | **72** | **36** | **9** | **24** |
+
+**Doslej ugotovljeni popravki (9):**
+
+1. b100 — Catharina **Savab → Swab**
+2. b100 — Dorothea **... → Thomaſchiz**
+3. b101 — Joannes **... → Zopiniſch**
+4. b101 — Catharina **... → Posseg**
+5. b101 — Mathia **Bosheg → Posseg**
+6. b101 — Michael Paderz?? hiša **9 (tudi 16) → 16**
+7. b104 — Dora **... → Aleſſich**
+8. b105 — Ana **Kralj → Bralle**
+9. b105 — Georgius **... → Grivſin?** (predlog, `[~]` ostane)
+
+**Sistemske ugotovitve, ki vplivajo na celo knjigo:**
+
+1. b100 je dvostranski razpon z ~22 vrsticami; **Griblje so prepletene z drugimi vasmi** —
+   register vsebuje le Griblje, kar ustreza glavi p271 (»samo Griblje«).
+2. Od b101 dalje ima knjiga **tabelarični obrazec** s stolpci za hišno številko, veroizpoved,
+   zakramente in spol; hiše so v svojem stolpcu, ne več pod vasjo.
+3. Skrajni desni stolpec (ali pod vzrokom) vsebuje **podpise duhovnikov** (Petrus Kosmézič,
+   Mik. Ostronich, Joan Kokall coop.) in **opombe o kraju pokopa** (ad Sti. Martinum, ad Sti.
+   Viti) — to niso vzroki smrti in se v register ne smejo vnašati kot vzrok.
+4. b107 dokazuje, da so nekateri vpisi v register uvrščeni po **priimku (Krischan)**, čeprav je
+   v viru vas **»Gaible«** — pri integraciji jih je treba označiti.
+
+**Odprto za naslednji sklop:** b108–b121 (14 slik, 32 vpisov z `[~]`).
+
+---
+
+### Naslednji koraki (P1165, v teku)
+
+- b108–b183 (57 slik): po istem postopku — kontrolni seznam → izrezi → tabela Izid.
+- Po zaključku knjige: integracija popravkov v p271 → regeneracija p272/p274/p273 → p1051 →
+  p1065 verify → pragovi QA → worklog → PR.
+
+### Integracija (P1165 — še ni izvedena)
+
+Popravki se v p271/p272 vnašajo šele po zaključku celotne knjige 01734, v enem koraku.
