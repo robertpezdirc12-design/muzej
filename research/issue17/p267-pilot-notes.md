@@ -3945,3 +3945,8 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 
 - Oddelek »Spletni muzej« v `p267-griblje-README.md` (integracija P1051–P1129) in oddelek o spletni objavi v povzetku `p272` zdaj omenjata deleže knjig in žeton poročnega registra ter kazalnike prikazanih oblik v kazalih (P1127–P1129).
 - QA 263/263 zeleno; tsc 0 napak.
+
+### §685 (P1131): Kazalo pododsekov matrik
+
+- Dolgi odsek »Polni prepis matrik Gribelj 1797–1885« ima pod uvodom kazalo desetih pododsekov (Desetletja, Sezonskost, Poroke, Demografija, Hiše, Priimki, Negotovosti, Imena, Zanimivosti, Brskalnik vpisov) z gladkim pomikom do sidrnih naslovov (`scroll-mt-24` zaradi lepljive glave). Kazalo je označeno kot navigacija (`nav` z `aria-label`).
+- QA 263/263 zeleno; tsc 0, eslint 0 problemov.

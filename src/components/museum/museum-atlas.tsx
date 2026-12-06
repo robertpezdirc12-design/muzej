@@ -4582,7 +4582,32 @@ function FullTranscripts1797() {
         </button>
       </div>
 
-      <h4 className="mt-5 font-medium">{t("Vpisi po desetletjih", "Entries by decade")}</h4>
+      <nav aria-label={t("Pododseki matrik", "Parish register subsections")} className="mt-4 flex flex-wrap gap-1.5 text-xs">
+        {(
+          [
+            [t("Desetletja", "Decades"), "full-decades"],
+            [t("Sezonskost", "Seasonality"), "full-months"],
+            [t("Poroke", "Marriages"), "full-marriages"],
+            [t("Demografija", "Demographics"), "full-demography"],
+            [t("Hiše", "Houses"), "full-houses-table"],
+            [t("Priimki", "Surnames"), "full-surnames"],
+            [t("Negotovosti", "Uncertainties"), "full-uncertainty"],
+            [t("Imena", "Names"), "full-names"],
+            [t("Zanimivosti", "Highlights"), "full-highlights"],
+            [t("Brskalnik vpisov", "Record browser"), "full-records-browser"],
+          ] as const
+        ).map(([label, id]) => (
+          <button
+            key={id}
+            onClick={() => document.getElementById(id)?.scrollIntoView({ behavior: "smooth", block: "start" })}
+            className="rounded-full border px-2.5 py-1 text-muted-foreground hover:bg-accent hover:text-primary"
+          >
+            {label}
+          </button>
+        ))}
+      </nav>
+
+      <h4 id="full-decades" className="mt-5 scroll-mt-24 font-medium">{t("Vpisi po desetletjih", "Entries by decade")}</h4>
       <p className="mt-1 text-xs text-muted-foreground">
         {t(
           "Klik na desetletje prikaže vse njegove vpise (številka pod desetletjem je njihova vsota), klik na obarvani stolpec pa vpise izbrane serije v tem desetletju.",
@@ -4678,7 +4703,7 @@ function FullTranscripts1797() {
         <span>1885</span>
       </div>
 
-      <h4 className="mt-5 font-medium">{t("Vpisi po mesecih (sezonskost)", "Entries by month (seasonality)")}</h4>
+      <h4 id="full-months" className="mt-5 scroll-mt-24 font-medium">{t("Vpisi po mesecih (sezonskost)", "Entries by month (seasonality)")}</h4>
       <p className="mt-1 text-xs text-muted-foreground">
         {t(
           `Mesec je bran iz zapisa datuma; ${FULL_MONTHLY.baptism.unknown + FULL_MONTHLY.marriage.unknown + FULL_MONTHLY.death.unknown} vpisov z dvoumnim ali manjkajočim mesecem ni razvrščenih. Poroke se kopičijo februarja (pustni čas), krsti jeseni, mrliči pa poleti — kot zapisano opažanje iz vira. Klik na mesec prikaže vse serije tega meseca (številka pod mesecem je njuna vsota), klik na stolpec pa izbrano serijo.`,
@@ -4741,7 +4766,7 @@ function FullTranscripts1797() {
         ))}
       </div>
 
-      <h4 className="mt-5 font-medium">{t("Poroke 1828–1873: izvor zakoncev", "Marriages 1828–1873: origin of the spouses")}</h4>
+      <h4 id="full-marriages" className="mt-5 scroll-mt-24 font-medium">{t("Poroke 1828–1873: izvor zakoncev", "Marriages 1828–1873: origin of the spouses")}</h4>
       <p className="mt-1 text-xs text-muted-foreground">
         {t(
           "Šteje se vpisana gribljevska hišna številka zakonca; kraj brez številke ali iz drugega kraja tu ni štet kot gribljevski. Register sam označuje poroko kot znotraj Gribelj, kadar sta oba iz vasi.",
@@ -4807,7 +4832,7 @@ function FullTranscripts1797() {
         ))}
       </div>
 
-      <h4 className="mt-5 font-medium">{t("Mrliči: starost in spol", "Deaths: age and sex")}</h4>
+      <h4 id="full-demography" className="mt-5 scroll-mt-24 font-medium">{t("Mrliči: starost in spol", "Deaths: age and sex")}</h4>
       <p className="mt-1 text-xs text-muted-foreground">
         {t(
           `Starost je razvrščena iz zapisa v vpišu (meseci/dni = manj kot 1 leto); pri ${FULL_DEATH_DEMO.ageUnknown} vpisih starost ni berljiva in je šteta posebej. Gre za opis prepisov, ne za demografsko rekonstrukcijo prebivalstva.`,
@@ -5012,7 +5037,7 @@ function FullTranscripts1797() {
       </p>
 
       <div className="mt-5 flex flex-wrap items-center gap-2">
-        <h4 className="font-medium">{t("Kazalo priimkov (kot so zapisani)", "Surname index (as written)")}</h4>
+        <h4 id="full-surnames" className="scroll-mt-24 font-medium">{t("Kazalo priimkov (kot so zapisani)", "Surname index (as written)")}</h4>
         <input
           value={sq}
           onChange={(e) => setSq(e.target.value)}
@@ -5078,7 +5103,7 @@ function FullTranscripts1797() {
         ))}
       </div>
 
-      <h4 className="mt-5 font-medium">{t("Negotova branja [~] — preglednost prepisa", "Uncertain readings [~] — transcription transparency")}</h4>
+      <h4 id="full-uncertainty" className="mt-5 scroll-mt-24 font-medium">{t("Negotova branja [~] — preglednost prepisa", "Uncertain readings [~] — transcription transparency")}</h4>
       <p className="mt-1 text-xs text-muted-foreground">
         {t(
           "Oznaka [~] pomeni, da je rokopis na tem mestu neenoznačno berljiv; prepis takih mest ne ugiba, ampak negotovost obdrži. Datumi in hišne številke so skoraj povsem zanesljivi — negotovost je večinoma pri kurzivno pisanih imenih in vzrokih smrti.",
@@ -5141,7 +5166,7 @@ function FullTranscripts1797() {
         ))}
       </div>
 
-      <h4 className="mt-5 font-medium">{t("Krstna imena otrok (kot so zapisana)", "Children's baptismal names (as written)")}</h4>
+      <h4 id="full-names" className="mt-5 scroll-mt-24 font-medium">{t("Krstna imena otrok (kot so zapisana)", "Children's baptismal names (as written)")}</h4>
       <p className="mt-1 text-xs text-muted-foreground">
         {t(
           `${FULL_NAMES.counted} od ${FULL_TOTALS.baptisms} krstov ima berljivo krstno ime (${FULL_NAMES.distinct} različnih oblik; ${FULL_NAMES.unnamed} vpisov je brez imena, npr. mrtvorojeni ali krst v sili). Oblike niso združene — Catharina in Katharina, Johann in Joannes štejejo ločeno.`,
@@ -5185,7 +5210,7 @@ function FullTranscripts1797() {
         ))}
       </div>
 
-      <h4 className="mt-5 font-medium">{t("Zanimivosti iz matrik (kot je zapisano)", "Notable entries (as written)")}</h4>
+      <h4 id="full-highlights" className="mt-5 scroll-mt-24 font-medium">{t("Zanimivosti iz matrik (kot je zapisano)", "Notable entries (as written)")}</h4>
       <div className="mt-2 grid gap-3 sm:grid-cols-2">
         <div className="min-w-0 rounded-lg border bg-background/60 p-3">
           <div className="text-xs font-medium text-muted-foreground">{t("Najvišje zapisane starosti ob smrti", "Highest recorded ages at death")}</div>
