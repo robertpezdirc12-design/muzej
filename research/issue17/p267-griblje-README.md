@@ -57,11 +57,11 @@ Zaključni QA obeh serij je dokumentiran v `p267-pilot-notes.md` (krsti §437, m
 
 ---
 
-## Spletni muzej (integracija P1051–P1142)
+## Spletni muzej (integracija P1051–P1144)
 
 Vsi zgornji prepisi so zdaj objavljeni tudi v spletnem muzeju (zavihek **Matrike** → odsek »Polni prepis matrik Gribelj 1797–1885«, dopolnjeno v zavihku **Hiše**). Dolgi odsek ima pod uvodom navigacijsko kazalo enajstih pododsekov (tudi Letni potek) z gladkim pomikom do sidrnih naslovov, na koncu brskalnika pa gumb »Nazaj na kazalo pododsekov«:
 
-- povzetek serij s klikljivimi števnimi karticami z deleži vseh vpisov (kartica hiš navede hiše v vseh treh serijah) in števci po knjigah z deleži serij in žetonom poročnega registra (klik odpre vpise), vpisi po desetletjih in mesecih z vsotami (klik na oznako za vse serije ali stolpec za izbrano serijo), letni grafikon 1797–1885 s krsti, porokami (1828–1873) in mrliči (klik na leto filtrira vpise),
+- povzetek serij s klikljivimi števnimi karticami z deleži vseh vpisov (kartica hiš navede hiše v vseh treh serijah) in števci po knjigah z deleži serij in žetonom poročnega registra (klik odpre vpise), vpisi po desetletjih (z deleži serij v desetletju) in mesecih z vsotami (klik na oznako za vse serije ali stolpec za izbrano serijo), letni grafikon 1797–1885 s krsti, porokami (1828–1873) in mrliči (klik na leto filtrira vpise),
 - demografski pregled mrličev (starostne skupine z deleži in spol po desetletjih s seštevno vrstico ter vsotami desetletij in skupno vsoto — stolpci in celice so klikljivi do zapisov) — opis prepisov, ne rekonstrukcija prebivalstva,
 - izvor zakoncev pri porokah (koliko vpisov ima gribljevsko hišno številko ženina/neveste; kartici »oboje iz Gribelj« in »brez obeh« ter desetletni žetoni so klikljivi, kartice in žetoni pa pokažejo tudi deleže porok),
 - zanimivosti iz prepisov (vse klikljive do zapisov): najstarejši pokojni, omembe Cholera in Blattern po letih in skupaj, trojni mrliški zapis (Stukler 1836), dvojni krsti isti dan istemu paru,
