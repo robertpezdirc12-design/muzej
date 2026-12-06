@@ -4786,14 +4786,16 @@ function FullTranscripts1797() {
                   setRecLimit(100);
                   document.getElementById("full-records-browser")?.scrollIntoView({ behavior: "smooth", block: "start" });
                 }}
-                className="grid w-full grid-cols-[4.5rem_1fr_2.5rem] items-center gap-2 rounded px-0.5 text-left hover:bg-accent"
+                className="grid w-full grid-cols-[4.5rem_1fr_5.2rem] items-center gap-2 rounded px-0.5 text-left hover:bg-accent"
                 title={t("Prikaži te zapise v brskalniku", "Show these records in the browser")}
               >
                 <span className="tabular-nums text-muted-foreground">
                   {g.group === "neznano" ? t("neznano", "unknown") : `${g.group} ${t("let", "yrs")}`}
                 </span>
                 <div className="h-2 rounded bg-rose-700/60" style={{ width: `${Math.max(1, (g.count / 304) * 100)}%` }} />
-                <span className="text-right tabular-nums">{g.count}</span>
+                <span className="text-right tabular-nums">
+                  {g.count} · {((g.count / FULL_TOTALS.deaths) * 100).toFixed(1).replace(".", lang === "si" ? "," : ".")} %
+                </span>
               </button>
             ))}
           </div>
@@ -4855,6 +4857,35 @@ function FullTranscripts1797() {
                 </tr>
               ))}
             </tbody>
+            <tfoot>
+              <tr className="border-t font-semibold">
+                <td className="py-0.5">{t("Skupaj", "Total")}</td>
+                {(
+                  [
+                    ["m", FULL_DEATH_DEMO.decades.reduce((a, d) => a + d.male, 0)],
+                    ["f", FULL_DEATH_DEMO.decades.reduce((a, d) => a + d.female, 0)],
+                    ["unknown", FULL_DEATH_DEMO.decades.reduce((a, d) => a + d.unknown, 0)],
+                  ] as const
+                ).map(([sx, n]) => (
+                  <td key={sx} className="py-0.5 text-right tabular-nums">
+                    <button
+                      onClick={() => {
+                        setSeries("d");
+                        setDecadeFilter(null);
+                        setYearFilter(null);
+                        setSexFilter(sx);
+                        setRecLimit(100);
+                        document.getElementById("full-records-browser")?.scrollIntoView({ behavior: "smooth", block: "start" });
+                      }}
+                      className="rounded px-0.5 hover:bg-accent hover:text-primary"
+                      title={t("Prikaži te zapise v brskalniku", "Show these records in the browser")}
+                    >
+                      {n}
+                    </button>
+                  </td>
+                ))}
+              </tr>
+            </tfoot>
           </table>
         </div>
       </div>
