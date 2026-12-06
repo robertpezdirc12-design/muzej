@@ -203,9 +203,9 @@ sliki, zato `[~]` do takrat ostane.
 kot vpis sosednje vasi, ki je bil v register uvrščen zaradi priimka, in preveriti, ali sodi v
 nabor »samo Griblje«.
 
-## Vmesni povzetek P1165 (stanje po b112)
+## Vmesni povzetek P1165 (stanje po b113)
 
-Obdelanih **12 od 64 slik** knjige 01734 (b100–b105, b107–b112 — b106 nima `[~]`):
+Obdelanih **13 od 64 slik** knjige 01734 (b100–b105, b107–b113 — b106 nima `[~]`):
 
 | Slika | Preverjenih polj | POTRJENO | POPRAVEK | OSTANE [~] |
 |---|---|---|---|---|
@@ -221,7 +221,8 @@ Obdelanih **12 od 64 slik** knjige 01734 (b100–b105, b107–b112 — b106 nima
 | b110 | 26 | 20 | 4 | 2 |
 | b111 | 7 | 7 | 0 | 0 |
 | b112 | 7 | 5 | 2 | 0 |
-| **skupaj** | **118** | **72** | **18** | **28** |
+| b113 | 7 | 7 | 0 | 0 |
+| **skupaj** | **125** | **79** | **18** | **28** |
 
 *Opomba: pri b101 in b107 so števci usklajeni s številom vrstic v tabelah (b101: 14 polj,
 b107: 6 polj); prejšnji seštevek 72 je imel ti dve postavki previsoke za 1 oz. 2.*
@@ -344,6 +345,22 @@ Gradaz, Mlaka, Posemel, Pilofsje, Primsteg).
 **Povzetek b112:** 5 POTRJENO, 1 POPRAVEK (**Lukinirk → Krinirſk**), 1 delno (mesec).
 Pozor: priimek »Krinirſk« je treba preveriti proti drugim vpisom v knjigi (podoben je
 »Grivſin/Grisin« iz b105/b108) — morda gre za različico istega priimka.
+
+### b113 — Izid po vrsticah (2 Gribljska vpisa, 7 polj)
+
+| Datum | Pokojni (register) | Polje | Dosedanje branje | Izid | Opomba z izreza |
+|---|---|---|---|---|---|
+| 12. 3. 1804 | Catharina Fillak | pokojni | (brez `[~]`) | POTRJENO | »Martius 12. Grible 11. Catharina **Fillak**« — priimek s končnico **-llak** (`V1_fillak.png`) |
+| 12. 3. 1804 | Catharina Fillak | hiša | 11 | POTRJENO | hiša **11** jasna |
+| 12. 3. 1804 | Catharina Fillak | starost | 65 | POTRJENO | starost **65** jasna |
+| 12. 3. 1804 | Catharina Fillak | vzrok_opomba | Staricha, parochus [~] | POTRJENO → **podpis duhovnika** | »Staricha parochus« je **podpis** (krajevni župnik), ne vzrok smrti — pri integraciji ne vnašati kot vzrok (`b113_fillak_right.png`) |
+| 19. 6. 1804 | Georgius Jakofzhich [~] | pokojni | Georgius Jakofzhich [~] | POTRJENO | »19. Grible 5 Georgius **Jakofschich**« — priimek se bere s **-schich** (`V2_jakof.png`) |
+| 19. 6. 1804 | Georgius Jakofzhich | hiša | 5 | POTRJENO | hiša **5** jasna |
+| 19. 6. 1804 | Georgius Jakofzhich | starost | ⅙ [~] | POTRJENO | v viru je ulomek **⅙** (mesec dni) — jasno (`b113_jakof_right.png`) |
+
+**Povzetek b113:** **7 POTRJENO, 0 POPRAVEK, 0 OSTANE** — druga čista slika.
+Pomembno za integracijo: »Staricha parochus« pri Catharini Fillak je **podpis duhovnika**,
+ne vzrok smrti (register ga ima v polju vzrok_opomba in bi ga bilo treba izpustiti).
 
 ### Naslednji koraki (P1165, v teku)
 

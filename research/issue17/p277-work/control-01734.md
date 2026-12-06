@@ -117,8 +117,13 @@
 
 ## b113
 
-- **12. 3. 1804** — Catharina Fillak (h. 11, ž, 65): vzrok_opomba: Staricha, parochus [~]
-- **19. 6. 1804** — Georgius Jakofzhich [~] (h. 5, m, ⅙ [~]): pokojni: Georgius Jakofzhich [~]; starost: ⅙ [~]
+**Status: ZAKLJUČENO** (P1165, b113) — 7 polj: **7 POTRJENO, 0 POPRAVEK, 0 OSTANE**
+
+- 12. 3. 1804 — Catharina Fillak (Grible, h. 11, ž, 65): POTRJENO (ime, hiša, starost); »Staricha parochus« = **podpis duhovnika**, ne vzrok
+- 19. 6. 1804 — Georgius Jakofschich (Grible, h. 5, m, ⅙): POTRJENO (ime, hiša, starost ⅙)
+
+**Skupno doslej:** 125 polj — 79 POTRJENO, 18 POPRAVEK, 28 OSTANE [~]
+
 
 ## b114
 
