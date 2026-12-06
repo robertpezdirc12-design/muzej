@@ -5111,8 +5111,8 @@ function FullTranscripts1797() {
       <h4 id="full-uncertainty" className="mt-5 scroll-mt-24 font-medium">{t("Negotova branja [~] — preglednost prepisa", "Uncertain readings [~] — transcription transparency")}</h4>
       <p className="mt-1 text-xs text-muted-foreground">
         {t(
-          "Oznaka [~] pomeni, da je rokopis na tem mestu neenoznačno berljiv; prepis takih mest ne ugiba, ampak negotovost obdrži. Datumi in hišne številke so skoraj povsem zanesljivi — negotovost je večinoma pri kurzivno pisanih imenih in vzrokih smrti.",
-          "The mark [~] means the handwriting is ambiguous at that point; the transcription does not guess but keeps the uncertainty. Dates and house numbers are almost fully reliable — uncertainty lies mostly in cursive names and causes of death.",
+          "Oznaka [~] pomeni, da je rokopis na tem mestu neenoznačno berljiv; prepis takih mest ne ugiba, ampak negotovost obdrži. Datumi in hišne številke so skoraj povsem zanesljivi — negotovost je večinoma pri kurzivno pisanih imenih in vzrokih smrti. Pri vsakem polju sta navedena število vpisov s tem negotovim poljem in njegov delež vseh vpisov serije; vpis ima lahko več negotovih polj hkrati.",
+          "The mark [~] means the handwriting is ambiguous at that point; the transcription does not guess but keeps the uncertainty. Dates and house numbers are almost fully reliable — uncertainty lies mostly in cursive names and causes of death. Each field shows the number of entries with that uncertain field and its share of all entries in the series; an entry may have several uncertain fields at once.",
         )}
       </p>
       <div className="mt-2 grid gap-3 sm:grid-cols-3">
@@ -5163,7 +5163,9 @@ function FullTranscripts1797() {
                       vzrok_opomba: t("vzrok / opomba", "cause / note"),
                     }[f.field] ?? f.field}
                   </span>
-                  <span className="shrink-0 tabular-nums">{f.count}</span>
+                  <span className="shrink-0 tabular-nums">
+                    {f.count} · {((f.count / FULL_UNCERTAINTY[k].total) * 100).toFixed(1).replace(".", lang === "si" ? "," : ".")} %
+                  </span>
                 </li>
               ))}
             </ul>
