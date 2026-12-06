@@ -4617,11 +4617,11 @@ function FullTranscripts1797() {
       <h4 className="mt-5 font-medium">{t("Letni potek 1797–1885", "Year by year, 1797–1885")}</h4>
       <p className="mt-1 text-xs text-muted-foreground">
         {t(
-          "Vsak par stolpcev je eno leto (zeleno krsti, roza mrliči); klik na leto prikaže njegove vpise v brskalniku spodaj. Največ mrličev je vpisanih v letih 1849 (53), 1873 (40) in 1853 (38); v 27 od 89 let je vpisanih mrličev več kot krstov. Gre za opis prepisov — brez sklepa o vzrokih posameznih vrhov.",
-          "Each pair of bars is one year (green baptisms, pink deaths); clicking a year shows its records in the browser below. The most deaths were recorded in 1849 (53), 1873 (40) and 1853 (38); in 27 of 89 years deaths outnumber baptisms. This describes the transcripts — no conclusion is drawn about the causes of individual peaks.",
+          "Vsaka trojica stolpcev je eno leto (zeleno krsti, oranžno poroke, roza mrliči; ista lestvica); klik na leto prikaže njegove vpise v brskalniku spodaj. Poročni register zajema le leta 1828–1873, zato zunaj tega obdobja poročnega stolpca ni. Največ mrličev je vpisanih v letih 1849 (53), 1873 (40) in 1853 (38); v 27 od 89 let je vpisanih mrličev več kot krstov. Gre za opis prepisov — brez sklepa o vzrokih posameznih vrhov.",
+          "Each trio of bars is one year (green baptisms, orange marriages, pink deaths; same scale); clicking a year shows its records in the browser below. The marriage register covers only 1828–1873, so there is no marriage bar outside that period. The most deaths were recorded in 1849 (53), 1873 (40) and 1853 (38); in 27 of 89 years deaths outnumber baptisms. This describes the transcripts — no conclusion is drawn about the causes of individual peaks.",
         )}
       </p>
-      <div className="mt-2 flex h-28 items-end gap-px overflow-hidden" role="img" aria-label={t("Letno število krstov in mrličev 1797–1885", "Yearly baptisms and deaths 1797–1885")}>
+      <div className="mt-2 flex h-28 items-end gap-px overflow-hidden" role="img" aria-label={t("Letno število krstov, porok in mrličev 1797–1885", "Yearly baptisms, marriages and deaths 1797–1885")}>
         {FULL_YEARS.map((r) => (
           <button
             key={r.y}
@@ -4631,13 +4631,19 @@ function FullTranscripts1797() {
               document.getElementById("full-records-browser")?.scrollIntoView({ behavior: "smooth", block: "start" });
             }}
             className={`flex flex-1 items-end gap-px rounded-t hover:bg-accent ${yearFilter === r.y ? "bg-primary/15" : ""}`}
-            title={`${r.y}: ${r.baptism} / ${r.death} — ${t("prikaži vpise", "show records")}`}
-            aria-label={`${r.y}: ${r.baptism} / ${r.death}`}
+            title={`${r.y}: ${r.baptism} / ${r.marriage} / ${r.death} — ${t("prikaži vpise", "show records")}`}
+            aria-label={`${r.y}: ${r.baptism} / ${r.marriage} / ${r.death}`}
           >
-            <div className="w-1/2 rounded-t bg-emerald-600/70" style={{ height: `${Math.max(2, (r.baptism / 53) * 100)}%` }} />
-            <div className="w-1/2 rounded-t bg-rose-700/60" style={{ height: `${Math.max(2, (r.death / 53) * 100)}%` }} />
+            <div className="w-1/3 rounded-t bg-emerald-600/70" style={{ height: `${Math.max(2, (r.baptism / 53) * 100)}%` }} />
+            <div className="w-1/3 rounded-t bg-amber-600/70" style={{ height: `${r.marriage ? Math.max(2, (r.marriage / 53) * 100) : 0}%` }} />
+            <div className="w-1/3 rounded-t bg-rose-700/60" style={{ height: `${Math.max(2, (r.death / 53) * 100)}%` }} />
           </button>
         ))}
+      </div>
+      <div className="mt-1.5 flex gap-4 text-xs text-muted-foreground">
+        <span><span className="mr-1 inline-block h-2 w-2 rounded bg-emerald-600/70" />{t("krsti", "baptisms")}</span>
+        <span><span className="mr-1 inline-block h-2 w-2 rounded bg-amber-600/70" />{t("poroke (1828–1873)", "marriages (1828–1873)")}</span>
+        <span><span className="mr-1 inline-block h-2 w-2 rounded bg-rose-700/60" />{t("mrliči", "deaths")}</span>
       </div>
       <div className="flex justify-between text-[10px] tabular-nums text-muted-foreground">
         <span>1797</span>

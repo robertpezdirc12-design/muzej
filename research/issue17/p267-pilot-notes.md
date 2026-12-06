@@ -3863,3 +3863,8 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 
 - Oddelek »Spletni muzej« v `p267-griblje-README.md` (integracija P1051–P1113) in oddelek o spletni objavi v povzetku `p272` zdaj omenjata tudi filtriranje iz posameznih zapisov brskalnika (serija, leto, hiša, knjiga, `[~]`, dvojni krst), uvedenih v P1111–P1113.
 - QA 263/263 zeleno; tsc 0 napak.
+
+### §669 (P1115): Poroke v letnem grafikonu
+
+- Letni grafikon 1797–1885 ima zdaj tretji stolpec za poroke (oranžno, ista lestvica kot krsti in mrliči, da so velikosti primerljive). Besedilo in legenda izrecno navajata, da poročni register zajema le 1828–1873, zato zunaj tega obdobja poročnega stolpca ni — odsotnost ni podatek o porokah pred 1828 ali po 1873. Naslovi stolpcev zdaj vsebujejo vsa tri števila leta.
+- QA 263/263 zeleno; tsc 0, eslint 0 problemov.

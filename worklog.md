@@ -9038,3 +9038,8 @@ Branje s22 (534595 B, 2123×1500, md5 **e66f3d8aa2ede04a793bc99f745641a1**) — 
 
 - **Gradivo:** `p267-griblje-README.md` (Spletni muzej) in `p272` povzetek opisujeta integracijo P1051–P1113, vključno s filtriranjem iz posameznih zapisov.
 - **QA:** **263/263 zeleno**; tsc 0 napak.
+
+## P1115 — POROKE V LETNEM GRAFIKONU — 2026-12-05
+
+- **UI:** letni grafikon 1797–1885 prikazuje tudi poroke (tretji stolpec, ista lestvica; register zajema 1828–1873) z legendo in vsemi tremi števili v naslovih stolpcev.
+- **QA:** **263/263 zeleno**; tsc 0, eslint 0 problemov.
