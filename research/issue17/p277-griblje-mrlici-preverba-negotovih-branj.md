@@ -203,9 +203,9 @@ sliki, zato `[~]` do takrat ostane.
 kot vpis sosednje vasi, ki je bil v register uvrščen zaradi priimka, in preveriti, ali sodi v
 nabor »samo Griblje«.
 
-## Vmesni povzetek P1165 (stanje po b110)
+## Vmesni povzetek P1165 (stanje po b111)
 
-Obdelanih **10 od 64 slik** knjige 01734 (b100–b105, b107–b110 — b106 nima `[~]`):
+Obdelanih **11 od 64 slik** knjige 01734 (b100–b105, b107–b111 — b106 nima `[~]`):
 
 | Slika | Preverjenih polj | POTRJENO | POPRAVEK | OSTANE [~] |
 |---|---|---|---|---|
@@ -219,7 +219,8 @@ Obdelanih **10 od 64 slik** knjige 01734 (b100–b105, b107–b110 — b106 nima
 | b108 | 4 | 2 | 2 | 0 |
 | b109 | 5 | 2 | 1 | 2 |
 | b110 | 26 | 20 | 4 | 2 |
-| **skupaj** | **104** | **60** | **16** | **28** |
+| b111 | 7 | 7 | 0 | 0 |
+| **skupaj** | **111** | **67** | **16** | **28** |
 
 *Opomba: pri b101 in b107 so števci usklajeni s številom vrstic v tabelah (b101: 14 polj,
 b107: 6 polj); prejšnji seštevek 72 je imel ti dve postavki previsoke za 1 oz. 2.*
@@ -309,6 +310,22 @@ Mathe → **Chathe** (ime), Deklarich → **Deklarh**, Kirishan → **Kriſchan*
 Pozor: Andreas/Mathia **Maletsich** je tu ženska oseba (**Chathe**), kar je treba pri integraciji
 preveriti proti b107 (21. 11. 1800 »Mathia Ma/leſitsch«, moški).
 
+
+### b111 — Izid po vrsticah (2 Gribljska vpisa, 7 polj)
+
+| Datum | Pokojni (register) | Polje | Dosedanje branje | Izid | Opomba z izreza |
+|---|---|---|---|---|---|
+| 12. 11. 1802 | Ana Brintz | pokojni | (brez `[~]`) | POTRJENO | »12. Grible 14. Ana Brintz« — priimek je v viru **Brintz**, kot v registru (`b111_brintz.png`) |
+| 12. 11. 1802 | Ana Brintz | hiša | 14 | POTRJENO | hiša **14** jasna |
+| 12. 11. 1802 | Ana Brintz | starost | 60 [~] | POTRJENO | v stolpcu starosti je **60** (»6o« s prečko) (`b111_age_brintz.png`) |
+| 24. 12. 1802 | Ana Pozderz [~] | pokojni | Ana Pozderz [~] | POTRJENO | »24 grible Ana Pozderz« — priimek s sigo **-rz** (`b111_pozderz.png`) |
+| 24. 12. 1802 | Ana Pozderz | hiša | — | POTRJENO | v vrstici **ni hišne številke** (prazno) — ustreza registru |
+| 24. 12. 1802 | Ana Pozderz | starost | 1½ | POTRJENO | starost **1½** jasna |
+| 24. 12. 1802 | Ana Pozderz | datum | 24. 12. 1802 | POTRJENO | dan **24**, mesec december (»Xber«) |
+
+**Povzetek b111:** **7 POTRJENO, 0 POPRAVEK, 0 OSTANE** — prva povsem čista slika doslej.
+Gribljski vpisi so redki, ker je večina vrstic iz drugih vasi (Niloster, Jergutsche, Krasinty,
+Gradaz, Mlaka, Posemel, Pilofsje, Primsteg).
 
 ### Naslednji koraki (P1165, v teku)
 

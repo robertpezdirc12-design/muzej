@@ -97,8 +97,13 @@
 
 ## b111
 
-- **12. 11. 1802** — Ana Brintz (h. 14, ž, 60 [~]): starost: 60 [~]
-- **24. 12. 1802** — Ana Pozderz [~] (h. —, ž, 1½): pokojni: Ana Pozderz [~]
+**Status: ZAKLJUČENO** (P1165, b111) — 7 polj: **7 POTRJENO, 0 POPRAVEK, 0 OSTANE**
+
+- 12. 11. 1802 — Ana Brintz (Grible, h. 14, ž, **60**): POTRJENO (ime, hiša, starost) — prva povsem čista slika
+- 24. 12. 1802 — Ana Pozderz (grible, h. —, ž, 1½): POTRJENO (ime, brez hiše, starost, datum 24. 12.)
+
+**Skupno doslej:** 111 polj — 67 POTRJENO, 16 POPRAVEK, 28 OSTANE [~]
+
 
 ## b112
 
