@@ -3873,3 +3873,9 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 
 - Kontrola `qa-p1051` zdaj za vsako od 89 let primerja število zapisov brskalnika po serijah z objavljenim letnim potekom `FULL_YEARS` in preveri, da noben zapis nima leta zunaj seznama let. S tem je grafikon iz P1115 (zdaj s porokami) v celoti povezan z zapisi tudi v QA, ne le v neodvisnem verifikatorju.
 - QA 263/263 zeleno; tsc 0, eslint 0 problemov.
+
+### §671 (P1117): Negotova branja — deleži in oznake polj
+
+- Kartice negotovih branj zdaj poleg števila (npr. 948/1374) pokažejo tudi delež vpisov z vsaj enim `[~]` v odstotkih, imena polj pa so berljive dvojezične oznake (oče, botri, vzrok/opomba …) namesto surovih imen stolpcev CSV. Števila so nespremenjena.
+- Opomba: delovno okolje se je med sejama vrnilo na bazni commit; veja je bila obnovljena na `origin/main` (PR #143), predhodne neobjavljene spremembe iz baznega stanja pa so shranjene v git stash z imenom »backup pred obnovo na origin/main (bazni commit residue)«.
+- QA 263/263 zeleno; tsc 0, eslint 0 problemov.
