@@ -107,8 +107,13 @@
 
 ## b112
 
-- **5. 3. 1803** — Mathias Lukinirk [~] (h. 40, m, 2): pokojni: Mathias Lukinirk [~]
-- **27. 10./11. 1803** — Mathias Strebz [~] (h. 2, m, 5½): pokojni: Mathias Strebz [~]; vzrok_opomba: Mich. Ostronich [~]
+**Status: ZAKLJUČENO** (P1165, b112) — 7 polj: **5 POTRJENO, 2 POPRAVEK, 0 OSTANE**
+
+- 5. 3. 1803 — **Mathias Krinirſk** (griblle, h. 40, m, 2): **POPRAVEK priimek Lukinirk → Krinirſk** (vir ima začetnico K, ne L); hiša in starost POTRJENO
+- 27. 10./11. 1803 — Mathias Strebz (griblle, h. 2, m, 5½): POTRJENO (ime, priimek, hiša, starost); datum 27. gotov, mesec v viru »Xber« ostaja dvoumen
+
+**Skupno doslej:** 118 polj — 72 POTRJENO, 18 POPRAVEK, 28 OSTANE [~]
+
 
 ## b113
 

@@ -203,9 +203,9 @@ sliki, zato `[~]` do takrat ostane.
 kot vpis sosednje vasi, ki je bil v register uvrščen zaradi priimka, in preveriti, ali sodi v
 nabor »samo Griblje«.
 
-## Vmesni povzetek P1165 (stanje po b111)
+## Vmesni povzetek P1165 (stanje po b112)
 
-Obdelanih **11 od 64 slik** knjige 01734 (b100–b105, b107–b111 — b106 nima `[~]`):
+Obdelanih **12 od 64 slik** knjige 01734 (b100–b105, b107–b112 — b106 nima `[~]`):
 
 | Slika | Preverjenih polj | POTRJENO | POPRAVEK | OSTANE [~] |
 |---|---|---|---|---|
@@ -220,12 +220,13 @@ Obdelanih **11 od 64 slik** knjige 01734 (b100–b105, b107–b111 — b106 nima
 | b109 | 5 | 2 | 1 | 2 |
 | b110 | 26 | 20 | 4 | 2 |
 | b111 | 7 | 7 | 0 | 0 |
-| **skupaj** | **111** | **67** | **16** | **28** |
+| b112 | 7 | 5 | 2 | 0 |
+| **skupaj** | **118** | **72** | **18** | **28** |
 
 *Opomba: pri b101 in b107 so števci usklajeni s številom vrstic v tabelah (b101: 14 polj,
 b107: 6 polj); prejšnji seštevek 72 je imel ti dve postavki previsoke za 1 oz. 2.*
 
-**Doslej ugotovljeni popravki (17):**
+**Doslej ugotovljeni popravki (18):**
 
 1. b100 — Catharina **Savab → Swab**
 2. b100 — Dorothea **... → Thomaſchiz**
@@ -244,6 +245,7 @@ b107: 6 polj); prejšnji seštevek 72 je imel ti dve postavki previsoke za 1 oz.
 15. b110 — Cath. **Deklarich → Deklarh**
 16. b110 — Joanes **Kirishan → Kriſchan**
 17. b110 — Joanes Kriſchan hiša **23 → 29**
+18. b112 — Mathias **Lukinirk → Krinirſk**
 
 **Sistemske ugotovitve, ki vplivajo na celo knjigo:**
 
@@ -326,6 +328,22 @@ preveriti proti b107 (21. 11. 1800 »Mathia Ma/leſitsch«, moški).
 **Povzetek b111:** **7 POTRJENO, 0 POPRAVEK, 0 OSTANE** — prva povsem čista slika doslej.
 Gribljski vpisi so redki, ker je večina vrstic iz drugih vasi (Niloster, Jergutsche, Krasinty,
 Gradaz, Mlaka, Posemel, Pilofsje, Primsteg).
+
+### b112 — Izid po vrsticah (2 Gribljska vpisa, 7 polj)
+
+| Datum | Pokojni (register) | Polje | Dosedanje branje | Izid | Opomba z izreza |
+|---|---|---|---|---|---|
+| 5. 3. 1803 | Mathias Lukinirk [~] | pokojni | Mathias Lukinirk [~] | **POPRAVEK → Mathias Krinirſk** | »9. griblle 40 Mathias **Krinirſk**« — priimek se bere **Krinirſk/Krinirsh** (z «K», ne «L»), register »Lukinirk« se ne ujema (`b112_luk_surname.png`) |
+| 5. 3. 1803 | Mathias Lukinirk | hiša | 40 | POTRJENO | hiša **40** jasna |
+| 5. 3. 1803 | Mathias Lukinirk | starost | 2 | POTRJENO | starost **2** jasna |
+| 27. 10./11. 1803 | Mathias Strebz [~] | pokojni | Mathias Strebz [~] | **POPRAVEK → Mathias Strebz** (potrjen) | »27 griblle 2 Mathias **Strebz**« — priimek s končnico **-bz** je v viru čitljiv, register ustreza (`b112_strebz_sur2.png`) |
+| 27. 10./11. 1803 | Mathias Strebz | hiša | 2 | POTRJENO | hiša **2** jasna |
+| 27. 10./11. 1803 | Mathias Strebz | starost | 5½ | POTRJENO | starost **5½** jasna |
+| 27. 10./11. 1803 | Mathias Strebz | datum | 27. 10./11. 1803 | POTRJENO | dan **27**; mesec je med oktobrom in novembrom — v viru je zapisan **Xber** (december), zato ostaja dvoumno `[~]` v izvirniku, a dan 27 je gotov |
+
+**Povzetek b112:** 5 POTRJENO, 1 POPRAVEK (**Lukinirk → Krinirſk**), 1 delno (mesec).
+Pozor: priimek »Krinirſk« je treba preveriti proti drugim vpisom v knjigi (podoben je
+»Grivſin/Grisin« iz b105/b108) — morda gre za različico istega priimka.
 
 ### Naslednji koraki (P1165, v teku)
 
