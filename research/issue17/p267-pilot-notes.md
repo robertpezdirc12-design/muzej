@@ -3920,3 +3920,8 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 
 - Omembe »Cholera« (skupaj 16) in »Blattern« (skupaj 5) imajo zdaj za letnimi gumbi klikljivo vsoto, ki prikaže vse omembe bolezni v brskalniku brez omejitve leta. QA ima novi kontroli, da vsota letnih omemb ustreza številu vseh zadetkov izraza v zapisih.
 - QA 263/263 zeleno; tsc 0, eslint 0 problemov.
+
+### §680 (P1126): Dokumentacija posodobljena na stanje P1125
+
+- Oddelek »Spletni muzej« v `p267-griblje-README.md` (integracija P1051–P1125) in oddelek o spletni objavi v povzetku `p272` zdaj omenjata tudi klikljivi vsoti omemb Cholera in Blattern.
+- QA 263/263 zeleno; tsc 0 napak.
