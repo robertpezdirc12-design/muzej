@@ -3940,3 +3940,8 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 
 - Žetoni knjig zdaj poleg števila vpisov pokažejo delež svoje serije (npr. 01729: 516 = 32,5 % krstov). Vrstici žetonov je dodan tudi žeton »poročni register: 242 (1828–1873)«, ki odpre vse poroke v brskalniku — poroke v prepisih nimajo signatur knjig, zato prej v tej vrstici niso bile zastopane.
 - QA 263/263 zeleno; tsc 0, eslint 0 problemov.
+
+### §684 (P1130): Dokumentacija posodobljena na stanje P1129
+
+- Oddelek »Spletni muzej« v `p267-griblje-README.md` (integracija P1051–P1129) in oddelek o spletni objavi v povzetku `p272` zdaj omenjata deleže knjig in žeton poročnega registra ter kazalnike prikazanih oblik v kazalih (P1127–P1129).
+- QA 263/263 zeleno; tsc 0 napak.
