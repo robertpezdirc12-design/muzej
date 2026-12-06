@@ -9138,3 +9138,8 @@ Branje s22 (534595 B, 2123×1500, md5 **e66f3d8aa2ede04a793bc99f745641a1**) — 
 
 - **UI:** naslov »Letni potek 1797–1885« ima sidro `full-years`; kazalo pododsekov (zdaj 11 vnosov) vsebuje tudi »Letni potek« med Desetletji in Sezonskostjo.
 - **QA:** **263/263 zeleno**; tsc 0, eslint 0 problemov.
+
+## P1135 — DOKUMENTACIJA POSODOBLJENA NA P1134 — 2026-12-06
+
+- **Gradivo:** `p267-griblje-README.md` (Spletni muzej) in `p272` povzetek opisujeta integracijo P1051–P1134; kazalo zdaj šteje enajst pododsekov (z Letnim potekom).
+- **QA:** **263/263 zeleno**; tsc 0 napak.
