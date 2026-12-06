@@ -5604,7 +5604,10 @@ function FullTranscripts1797() {
             aria-label={t("Filter po mesecu", "Filter by month")}
           >
             <option value="all">{t("vsi meseci", "all months")}</option>
-            {["januar", "februar", "marec", "april", "maj", "junij", "julij", "avgust", "september", "oktober", "november", "december"].map((m, idx) => (
+            {(lang === "si"
+              ? ["januar", "februar", "marec", "april", "maj", "junij", "julij", "avgust", "september", "oktober", "november", "december"]
+              : ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"]
+            ).map((m, idx) => (
               <option key={m} value={String(idx + 1)}>
                 {m}
               </option>
