@@ -9243,3 +9243,8 @@ Branje s22 (534595 B, 2123×1500, md5 **e66f3d8aa2ede04a793bc99f745641a1**) — 
 
 - **Gradivo:** `p267-griblje-README.md` (Spletni muzej) in `p272` povzetek opisujeta integracijo P1051–P1154 (oznaka meseca ob zapisih).
 - **QA:** **263/263 zeleno**; tsc 0 napak.
+
+## P1156 — IMENA MESECEV V FILTRU PO JEZIKU — 2026-12-06
+
+- **UI:** spustni filter meseca prikaže imena mesecev glede na jezik vmesnika (SI/EN).
+- **QA:** **263/263 zeleno**; tsc 0, eslint 0 problemov.
