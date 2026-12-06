@@ -9078,3 +9078,8 @@ Branje s22 (534595 B, 2123×1500, md5 **e66f3d8aa2ede04a793bc99f745641a1**) — 
 
 - **UI:** meseci v sezonskosti pokažejo vsoto vseh serij; klik na mesec odpre vse serije meseca, stolpci posamezno serijo.
 - **QA:** **263/263 zeleno**; tsc 0, eslint 0 problemov.
+
+## P1123 — VSOTE DESETLETIJ — 2026-12-05
+
+- **UI:** oznake desetletij pokažejo vsoto vpisov vseh treh serij desetletja.
+- **QA:** **263/263 zeleno**; tsc 0, eslint 0 problemov.

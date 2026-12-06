@@ -4561,8 +4561,8 @@ function FullTranscripts1797() {
       <h4 className="mt-5 font-medium">{t("Vpisi po desetletjih", "Entries by decade")}</h4>
       <p className="mt-1 text-xs text-muted-foreground">
         {t(
-          "Klik na desetletje prikaže vse njegove vpise, klik na obarvani stolpec pa vpise izbrane serije v tem desetletju.",
-          "Clicking a decade shows all its records, while clicking a coloured bar shows the selected series within that decade.",
+          "Klik na desetletje prikaže vse njegove vpise (številka pod desetletjem je njihova vsota), klik na obarvani stolpec pa vpise izbrane serije v tem desetletju.",
+          "Clicking a decade shows all its records (the number below the decade is their sum), while clicking a coloured bar shows the selected series within that decade.",
         )}
       </p>
       <div className="mt-2 space-y-1.5 text-xs">
@@ -4578,7 +4578,8 @@ function FullTranscripts1797() {
               className="rounded px-1 text-left tabular-nums text-muted-foreground hover:bg-accent hover:text-primary"
               title={t("Prikaži vpise desetletja v brskalniku", "Show this decade's records in the browser")}
             >
-              {d.decade}.
+              <span>{d.decade}.</span>
+              <span className="block text-[10px]">{d.baptism + d.marriage + d.death}</span>
             </button>
             <div className="space-y-0.5">
               {(
