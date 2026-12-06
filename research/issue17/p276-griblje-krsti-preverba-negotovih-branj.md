@@ -131,3 +131,92 @@ Potrjena branja (Hombitsch, Kreimanin, Chomitsch, Kopez) in popravek Shunibitsch
 prepis `p268-griblje-krsti-1to1.md`; register in izpeljanke so regenerirani (`p270_build_derived.py`):
 kontrolni seznam zdaj 145 vpisov, kazalo očetov 1501/272. Spletni podatki so regenerirani
 (`p1051_build_parish_full.py`), verifikator p1065 zelen, QA 263/263; negotovih vpisov skupaj zdaj 1329.
+
+## Knjiga 01731 (P1163)
+
+| Slika | Datum / otrok | Polje | Dosedanje branje | Izid | Opomba z izreza |
+|---|---|---|---|---|---|
+| b003 | 28. 1. 1848 Katharina | mati | Anna [~] | OSTANE [~] | Kurrent, skelet »Sch…« ni zanesljivo berljiv |
+| b003 | 9. 2. 1848 Mathias | mati | Anna [~] | OSTANE [~] | Kurrent, skelet »G…« ni zanesljivo berljiv |
+| b004 | 9. 3. 1848 Katharina | mati | Katharina [~] | OSTANE [~] | Kurrent; priimek ni zanesljivo berljiv |
+| b004 | 9. 4. 1848 Markus | oče | Georg [~] | OSTANE [~] | Kurrent; priimek ni zanesljivo berljiv |
+| b004 | 9. 5. 1848 Johann | oče | Mathias [~] | OSTANE [~] | Kurrent; priimek ni zanesljivo berljiv |
+| b006 | 5. 9. 1848 Katharina | oče + mati | Georg [~] / Helena [~] | OSTANE [~] | Kurrent; priimka nista zanesljivo berljiva |
+| b006 | 1. 10. 1848 Michael | mati | [~] Kovač [~] | OSTANE [~] | Kurrent; zapis matere ni zanesljivo berljiv |
+| b006 | 16. 10. 1848 Maria | oče + mati | Markus [~] / Katharina [~] | OSTANE [~] | Kurrent; priimka nista zanesljivo berljiva |
+| b008 | 5. 2. 1849 Mathias (nezakonski) | oče | — (nezakonski) | V VIRU MANJKA | stolpec Vater prazen; oče ni vpisan |
+| b008 | 5. 2. 1849 Mathias (nezakonski) | mati | Maria [~] | OSTANE [~] | Kurrent; priimek ni zanesljivo berljiv |
+| b009 | 13. 3. 1849 Katharina | oče | Nikolaus [~] | OSTANE [~] | Kurrent, skelet »L…« ni zanesljivo berljiv |
+| b009 | 2. 4. 1849 Anna (nezakonska) | oče | — (nezakonski) | V VIRU MANJKA | stolpec Vater prazen; oče ni vpisan |
+| b009 | 18. 4. 1849 Anna | mati | Barbara [~] | OSTANE [~] | Kurrent; priimek ni zanesljivo berljiv |
+| b011 | 24. 5. 1849 Barbara | mati | Anna [~] | OSTANE [~] | Kurrent; priimek ni zanesljivo berljiv |
+| b011 | 24. 5. 1849 Margaretha | mati | Margaretha [~] | OSTANE [~] | Kurrent; priimek ni zanesljivo berljiv |
+| b012 | 29. 7. 1849 Maria | oče | — (nezakonski) | V VIRU MANJKA | stolpec Vater prazen; oče ni vpisan |
+| b013 | 1. 9. 1849 Peter (nezakonski) | oče | — (nezakonski) | V VIRU MANJKA | stolpec Vater prazen; oče ni vpisan |
+| b013 | 4. 9. 1849 Mathias | oče | Georg [~] | OSTANE [~] | Kurrent; priimek ni zanesljivo berljiv |
+| b014 | 11. 9. 1849 Michael | oče | — (nezakonski) | V VIRU MANJKA | stolpec Vater prazen; oče ni vpisan |
+| b014 | 17. 10. 1849 N. Klobučar (mrtvorojen) | oče + mati | [~] Klobučar / [~] | OSTANE [~] | Kurrent; zapisa staršev nista zanesljivo berljiva |
+| b015 | 25. 10. 1849 Maria | mati | Anna [~] | OSTANE [~] | Kurrent; priimek ni zanesljivo berljiv |
+| b015 | 8. 11. 1849 Agnes | oče + mati | [~] / Maria [~] | OSTANE [~] | Kurrent; zapisa staršev nista zanesljivo berljiva |
+| b015 | 17. 11. 1849 Anna | mati | Maria [~] | OSTANE [~] | Kurrent; priimek ni zanesljivo berljiv |
+| b016 | 21. 12. 1849 Katharina | oče + mati | Mathias [~] / Maria [~] | OSTANE [~] | Kurrent; priimka nista zanesljivo berljiva |
+| b017 | 20. 1. 1850 Maria | mati | Katharina [~] | OSTANE [~] | Kurrent; priimek ni zanesljivo berljiv |
+| b019 | 20. 4. 1850 N. Milch (mrtvorojen) | oče + mati | [~] Milch / [~] | OSTANE [~] | ob pripisu o mrtvorojenosti; zapisa staršev v Kurrentu nista zanesljivo berljiva |
+| b020 | 16. 5. 1850 Jakob | mati | Agnes [~] | OSTANE [~] | Kurrent; priimek ni zanesljivo berljiv |
+| b024 | 24. 8. 1850 Maria | oče | Joseph [~] | OSTANE [~] | Kurrent; priimek ni zanesljivo berljiv |
+| b026 | 25. 11. 1850 Maria | mati | Anna [~] | OSTANE [~] | Kurrent; priimek ni zanesljivo berljiv |
+| b026 | 17. 12. 1850 Katharina | mati | Katharina [~] | OSTANE [~] | Kurrent; priimek ni zanesljivo berljiv |
+| b026 | 17. 12. 1850 Joseph | mati | Helena [~] | OSTANE [~] | Kurrent; priimek ni zanesljivo berljiv |
+| b029 | 1. 5. 1851 Joseph | oče | Mathias [~] | OSTANE [~] | Kurrent; priimek ni zanesljivo berljiv |
+| b030 | 21. 6. 1851 Margaretha | oče + mati | Mathias [~] / Maria [~] | OSTANE [~] | Kurrent; priimka nista zanesljivo berljiva |
+| b030 | 12. 7. 1851 Anna | oče | [~] | V VIRU MANJKA | stolpec Vater prazen; oče ni vpisan |
+| b030 | 12. 7. 1851 Anna | mati | Maria [~] | OSTANE [~] | Kurrent; priimek ni zanesljivo berljiv |
+| b031 | 10. 9. 1851 Johann | oče | Johann [~] | OSTANE [~] | Kurrent; priimek ni zanesljivo berljiv |
+| b035 | 25. 6. 1852 Katharina | mati | [~] | OSTANE [~] | Kurrent; zapis matere ni zanesljivo berljiv |
+| b039 | 11. 3. 1853 Joseph (nezakonski) | oče | — (nezakonski) | V VIRU MANJKA | stolpec Vater prazen; oče ni vpisan |
+| b039 | 11. 3. 1853 Joseph (nezakonski) | mati | [~] | OSTANE [~] | Kurrent; zapis matere ni zanesljivo berljiv |
+| b039 | 20. 3. 1853 Johann (nezakonski) | oče | — (nezakonski) | V VIRU MANJKA | stolpec Vater prazen; oče ni vpisan |
+| b041 | 24. 6. 1853 Anna | mati | Agnes [~] | OSTANE [~] | Kurrent; priimek ni zanesljivo berljiv |
+| b042 | 30. 8. 1853 Rosalia (nezakonska) | oče | — (nezakonski) | V VIRU MANJKA | stolpec Vater prazen; oče ni vpisan |
+| b042 | 30. 8. 1853 Rosalia (nezakonska) | mati | Anna [~] | OSTANE [~] | Kurrent; priimek ni zanesljivo berljiv |
+| b043 | 21. 12. 1853 Anna | mati | Anna [~] | OSTANE [~] | Kurrent; priimek ni zanesljivo berljiv |
+| b044 | 23. 1. 1854 Margaretha | oče + mati | Anton [~] / Maria [~] | OSTANE [~] | Kurrent; priimka nista zanesljivo berljiva |
+| b046 | 30. 3. 1854 Joseph | oče | Joseph [~] | OSTANE [~] | Kurrent; priimek ni zanesljivo berljiv |
+| b046 | 12. 4. 1854 Anna | oče | [~] | V VIRU MANJKA | stolpec Vater prazen; oče ni vpisan |
+| b046 | 12. 4. 1854 Anna | mati | Maria Klobučar [~] | OSTANE [~] | Kurrent; nadaljevanje zapisa ni zanesljivo berljivo |
+| b046 | 18. 4. 1854 Maria | mati | Maria [~] | OSTANE [~] | Kurrent; priimek ni zanesljivo berljiv |
+| b048 | 9. 8. 1854 Katharina | mati | Anna [~] | OSTANE [~] | Kurrent; priimek ni zanesljivo berljiv |
+| b048 | 23. 8. 1854 Michael | mati | Anna [~] | OSTANE [~] | Kurrent; priimek ni zanesljivo berljiv |
+| b049 | 13. 9. 1854 Maria | oče | Mathias [~] | OSTANE [~] | Kurrent; priimek ni zanesljivo berljiv |
+| b052 | 21. 4. 1855 Georg | mati | Maria [~] | OSTANE [~] | Kurrent; priimek ni zanesljivo berljiv |
+| b057 | 24. 2. 1856 Anna | oče + mati | Markus [~] / Anna [~] | OSTANE [~] | Kurrent; priimka nista zanesljivo berljiva |
+| b058 | 18. 3. 1856 Franziska | oče | Johann [~] | OSTANE [~] | Kurrent; priimek ni zanesljivo berljiv |
+| b070 | 3. 11. 1857 Andreas | oče | — | V VIRU MANJKA | stolpec Vater prazen; oče ni vpisan |
+| b073 | 19. 2. 1858 Anna | oče | — | V VIRU MANJKA | stolpec Vater prazen; oče ni vpisan |
+| b073 | 19. 2. 1858 Maria | oče | — | V VIRU MANJKA | stolpec Vater prazen; oče ni vpisan (dvojčici) |
+| b082 | 15. 4. 1859 Georg | oče | — | V VIRU MANJKA | stolpec Vater prazen; oče ni vpisan |
+| b112 | 18. 3. 1863 Maria | oče | — | V VIRU MANJKA | stolpec Vater prazen; oče ni vpisan |
+| b114 | 18. 6. 1863 Anna | oče | — | V VIRU MANJKA | stolpec Vater prazen; oče ni vpisan |
+| b148 | 16./17. 5. 1867 Maria (nezakonska) | oče | — | V VIRU MANJKA | stolpec Vater prazen; oče ni vpisan |
+
+### Povzetek knjige 01731 (P1163)
+
+Pregledanih vseh 57 kontrolnih vpisov s seznama p270 (37 slik, b003–b148; 62 vrstic v tabeli,
+ker so nekateri vpisi razdeljeni na očetovo in materino polje). Izid: **0 POTRJENO, 0 POPRAVEK,
+45 OSTANE [~], 17 V VIRU MANJKA**.
+
+- **V VIRU MANJKA (17):** pri nezakonskih krstih stolpec Vater v viru ni izpolnjen —
+  b008, b009, b012, b013, b014, b030, b039 (×2), b042, b046,
+  b070, b073 (×2, dvojčici), b082, b112, b114, b148. V prepisu p268 zapisan »—« je torej pravilen.
+- **OSTANE [~] (45):** knjiga je 1848–1854 pisana v Kurrentu; priimki staršev tudi na povečanih
+  izrezih niso zanesljivo berljivi po črkah (npr. b003 »Sch…«/»G…«). Od 1857 (b070 naprej) je
+  pisava latinska in berljiva, a tam so negotova samo manjkajoča očetova polja.
+- Opomba k ujemanju vrstic: na zgodnjih straneh (npr. b003) se vrstice leve (otrok) in desne
+  (starši) strani ne zlijejo vedno enolično — ujemanje je bilo preverjano po datumu, zaporedni
+  številki, kraju, hišni številki in imenu otroka hkrati.
+
+### Integracija (P1163)
+
+Popravkov v p268 ni (nobeno branje se ni spremenilo), zato izpeljanke (p269/p270,
+`parish-full` podatki, QA pragovi) ostanejo nespremenjene: negotovih vpisov skupaj še vedno 1328.
+Naslednje: knjiga 04104, nato mrlički seznam p274.
