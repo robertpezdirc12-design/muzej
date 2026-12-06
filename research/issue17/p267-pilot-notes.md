@@ -3843,3 +3843,8 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 
 - Oddelek »Spletni muzej« v `p267-griblje-README.md` (integracija P1051–P1109) in oddelek o spletni objavi v povzetku `p272` zdaj opisujeta klikljive povzetne kartice, desetletja po serijah, obdobje/delež zadetkov, filter hiš v vseh treh serijah ter imena CSV-datotek iz aktivnih filtrov; verifikator p1065 (42 kontrol) teče tudi v CI.
 - QA 263/263 zeleno; verifikator 42/42; tsc 0 napak.
+
+### §665 (P1111): Klikljive oznake ob zapisih
+
+- Vsak zapis v brskalniku ima zdaj klikljive oznake: hišne številke (`h. N` iz polja `hs`) nastavijo filter hiše, oznaki `[~]` in »dvojni krst« pa vključita pripadajoča filtra. Pri porokah so klikljive hiše obeh zakoncev. QA ima novo kontrolo, da vse vrednosti `hs` obstajajo med 82 hišnimi številkami `FULL_HOUSES`.
+- QA 263/263 zeleno; tsc 0, eslint 0 problemov.
