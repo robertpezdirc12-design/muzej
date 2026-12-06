@@ -9173,3 +9173,8 @@ Branje s22 (534595 B, 2123×1500, md5 **e66f3d8aa2ede04a793bc99f745641a1**) — 
 
 - **Gradivo:** `p267-griblje-README.md` (Spletni muzej) in `p272` povzetek opisujeta integracijo P1051–P1140 (deleži oblik v kazalih).
 - **QA:** **263/263 zeleno**; tsc 0 napak.
+
+## P1142 — VSOTE DESETLETIJ V TABELI SPOLA — 2026-12-06
+
+- **UI:** tabela spola mrličev po desetletjih ima stolpec »Skupaj« (vsota desetletja) in skupno vsoto 1374 v nogi; obe klikljivi do brskalnika.
+- **QA:** **263/263 zeleno**; tsc 0, eslint 0 problemov.

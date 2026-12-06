@@ -4000,3 +4000,8 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 
 - Oddelek »Spletni muzej« v `p267-griblje-README.md` (integracija P1051–P1140) in oddelek o spletni objavi v povzetku `p272` zdaj omenjata deleže oblik v kazalih priimkov (imenovalca 812 in 1500) in krstnih imen (1578).
 - QA 263/263 zeleno; tsc 0 napak.
+
+### §696 (P1142): Vsote desetletij v tabeli spola mrličev
+
+- Tabela »Spol po desetletjih« ima zdaj stolpec »Skupaj« z vsoto mrličev desetletja (klik odpre vse mrliče desetletja brez filtra spola, enako kot klik na oznako desetletja) in skupno vsoto 1374 v nogi (klik odpre vse mrliče).
+- QA 263/263 zeleno; tsc 0, eslint 0 problemov.
