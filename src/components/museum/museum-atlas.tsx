@@ -5133,6 +5133,12 @@ function FullTranscripts1797() {
           ? t("Prikaži prvih 24 imen", "Show the first 24 names")
           : t(`Prikaži vsa imena (${FULL_NAMES.distinct} oblik)`, `Show all names (${FULL_NAMES.distinct} forms)`)}
       </button>
+      <span className="ml-2 text-[11px] tabular-nums text-muted-foreground" aria-live="polite">
+        {t(
+          `prikazanih ${nameAll ? FULL_NAMES.names.length : Math.min(24, FULL_NAMES.names.length)} od ${FULL_NAMES.distinct} oblik`,
+          `showing ${nameAll ? FULL_NAMES.names.length : Math.min(24, FULL_NAMES.names.length)} of ${FULL_NAMES.distinct} forms`,
+        )}
+      </span>
       <div className="mt-2 grid gap-x-6 gap-y-1 text-sm sm:grid-cols-2 lg:grid-cols-3">
         {(nameAll ? FULL_NAMES.names : FULL_NAMES.names.slice(0, 24)).map((n) => (
           <button
