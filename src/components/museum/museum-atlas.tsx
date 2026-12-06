@@ -4713,8 +4713,8 @@ function FullTranscripts1797() {
       <h4 id="full-months" className="mt-5 scroll-mt-24 font-medium">{t("Vpisi po mesecih (sezonskost)", "Entries by month (seasonality)")}</h4>
       <p className="mt-1 text-xs text-muted-foreground">
         {t(
-          `Mesec je bran iz zapisa datuma; ${FULL_MONTHLY.baptism.unknown + FULL_MONTHLY.marriage.unknown + FULL_MONTHLY.death.unknown} vpisov z dvoumnim ali manjkajočim mesecem ni razvrščenih. Poroke se kopičijo februarja (pustni čas), krsti jeseni, mrliči pa poleti — kot zapisano opažanje iz vira. Klik na mesec prikaže vse serije tega meseca (številka pod mesecem je njuna vsota), klik na stolpec pa izbrano serijo.`,
-          `The month is read from the date as written; ${FULL_MONTHLY.baptism.unknown + FULL_MONTHLY.marriage.unknown + FULL_MONTHLY.death.unknown} entries with an ambiguous or missing month are unclassified. Marriages cluster in February (carnival season), baptisms in autumn and deaths in summer — an observation from the source as written. Clicking a month shows all series for that month (the number below the month is their sum); clicking a bar shows the selected series.`,
+          `Mesec je bran iz zapisa datuma; ${FULL_MONTHLY.baptism.unknown + FULL_MONTHLY.marriage.unknown + FULL_MONTHLY.death.unknown} vpisov z dvoumnim ali manjkajočim mesecem ni razvrščenih. Poroke se kopičijo februarja (pustni čas), krsti jeseni, mrliči pa poleti — kot zapisano opažanje iz vira. Klik na mesec prikaže vse serije tega meseca (številka pod mesecem je njuna vsota), klik na stolpec pa izbrano serijo; ob stolpcu je delež serije med vsemi vpisi meseca.`,
+          `The month is read from the date as written; ${FULL_MONTHLY.baptism.unknown + FULL_MONTHLY.marriage.unknown + FULL_MONTHLY.death.unknown} entries with an ambiguous or missing month are unclassified. Marriages cluster in February (carnival season), baptisms in autumn and deaths in summer — an observation from the source as written. Clicking a month shows all series for that month (the number below the month is their sum); clicking a bar shows the selected series; next to each bar is the series' share of all entries in the month.`,
         )}
       </p>
       <div className="mt-2 space-y-1 text-xs">
@@ -4765,7 +4765,9 @@ function FullTranscripts1797() {
                   title={t("Prikaži vpise tega meseca v brskalniku", "Show this month's records in the browser")}
                 >
                   <div className={`h-2 rounded ${cls}`} style={{ width: `${Math.max(1, (n / 176) * 100)}%` }} />
-                  <span className="tabular-nums text-muted-foreground">{n}</span>
+                  <span className="tabular-nums text-muted-foreground">
+                    {n} · {FULL_MONTHLY.baptism.months[i] + FULL_MONTHLY.marriage.months[i] + FULL_MONTHLY.death.months[i] ? ((n / (FULL_MONTHLY.baptism.months[i] + FULL_MONTHLY.marriage.months[i] + FULL_MONTHLY.death.months[i])) * 100).toFixed(1).replace(".", lang === "si" ? "," : ".") : "0"} %
+                  </span>
                 </button>
               ))}
             </div>

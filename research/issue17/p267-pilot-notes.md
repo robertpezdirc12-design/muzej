@@ -4020,3 +4020,8 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 
 - Oddelek »Spletni muzej« v `p267-griblje-README.md` (integracija P1051–P1144) in oddelek o spletni objavi v povzetku `p272` zdaj omenjata deleže serij med vpisi desetletja (P1144).
 - QA 263/263 zeleno; tsc 0 napak.
+
+### §700 (P1146): Deleži serij po mesecih
+
+- Ob vsakem stolpcu v prikazu vpisov po mesecih je zdaj poleg števila tudi delež serije med vsemi vpisi tega meseca (imenovalec je vsota meseca, dodana v P1122; vpisi z neznanim mesecem v delež niso všteti). Uvod pododseka delež pojasni.
+- QA 263/263 zeleno; tsc 0, eslint 0 problemov.
