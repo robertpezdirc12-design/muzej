@@ -3985,3 +3985,8 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 
 - V pregledu negotovih branj `[~]` zdaj vsako polje poleg števila pokaže delež vseh vpisov serije (npr. mrliči: vzrok/opomba 798 = 58,1 %, pokojni 229 = 16,7 %; krsti: botri 193 = 12,2 %; poroke: ženin 117 = 48,3 %). Uvod pojasni, da ima vpis lahko več negotovih polj hkrati.
 - QA 263/263 zeleno; tsc 0, eslint 0 problemov.
+
+### §693 (P1139): Dokumentacija posodobljena na stanje P1138
+
+- Oddelek »Spletni muzej« v `p267-griblje-README.md` (integracija P1051–P1138) in oddelek o spletni objavi v povzetku `p272` zdaj natančneje opisujeta pregled negotovih branj: delež vpisov serije je naveden pri vsakem polju (P1138).
+- QA 263/263 zeleno; tsc 0 napak.
