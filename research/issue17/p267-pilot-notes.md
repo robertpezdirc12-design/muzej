@@ -3910,3 +3910,8 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 
 - V prikazu vpisov po desetletjih je zdaj pod oznako desetletja tudi vsota vseh treh serij desetletja, enako kot pri mesecih v P1122. Klik obnašanje je nespremenjeno (desetletje = vse serije, stolpec = izbrana serija).
 - QA 263/263 zeleno; tsc 0, eslint 0 problemov.
+
+### §678 (P1124): Dokumentacija posodobljena na stanje P1123
+
+- Oddelek »Spletni muzej« v `p267-griblje-README.md` (integracija P1051–P1123) in oddelek o spletni objavi v povzetku `p272` zdaj omenjata vsote desetletij in mesecev ter deleže in seštevno vrstico v demografiji (P1121–P1123).
+- QA 263/263 zeleno; tsc 0 napak.

@@ -57,12 +57,12 @@ Zaključni QA obeh serij je dokumentiran v `p267-pilot-notes.md` (krsti §437, m
 
 ---
 
-## Spletni muzej (integracija P1051–P1119)
+## Spletni muzej (integracija P1051–P1123)
 
 Vsi zgornji prepisi so zdaj objavljeni tudi v spletnem muzeju (zavihek **Matrike** → odsek »Polni prepis matrik Gribelj 1797–1885«, dopolnjeno v zavihku **Hiše**):
 
-- povzetek serij s klikljivimi števnimi karticami in števci po knjigah (klik odpre vpise), vpisi po desetletjih (klik na desetletje ali stolpec serije) in mesecih (sezonskost), letni grafikon 1797–1885 s krsti, porokami (1828–1873) in mrliči (klik na leto filtrira vpise),
-- demografski pregled mrličev (starostne skupine in spol po desetletjih — stolpci in celice so klikljivi do zapisov) — opis prepisov, ne rekonstrukcija prebivalstva,
+- povzetek serij s klikljivimi števnimi karticami in števci po knjigah (klik odpre vpise), vpisi po desetletjih in mesecih z vsotami (klik na oznako za vse serije ali stolpec za izbrano serijo), letni grafikon 1797–1885 s krsti, porokami (1828–1873) in mrliči (klik na leto filtrira vpise),
+- demografski pregled mrličev (starostne skupine z deleži in spol po desetletjih s seštevno vrstico — stolpci in celice so klikljivi do zapisov) — opis prepisov, ne rekonstrukcija prebivalstva,
 - izvor zakoncev pri porokah (koliko vpisov ima gribljevsko hišno številko ženina/neveste; kartici »oboje iz Gribelj« in »brez obeh« ter desetletni žetoni so klikljivi, kartice in žetoni pa pokažejo tudi deleže porok),
 - zanimivosti iz prepisov (vse klikljive do zapisov): najstarejši pokojni, omembe Cholera in Blattern po letih, trojni mrliški zapis (Stukler 1836), dvojni krsti isti dan istemu paru,
 - kazalo krstnih imen otrok (oblike dobesedno, brez združevanja) in kazali priimkov pokojnih ter očetov (klik na priimek filtrira zapise; gumba prikažeta vse oblike — 75 imen, 254 + 271 priimkov),
