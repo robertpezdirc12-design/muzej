@@ -9264,3 +9264,19 @@ Branje s22 (534595 B, 2123×1500, md5 **e66f3d8aa2ede04a793bc99f745641a1**) — 
 - **Sistemsko:** (1) b100 je dvostranski razpon, Griblje prepletene z drugimi vasmi; (2) od b101 tabelarični obrazec s stolpci za hišo/vero/zakrament/spol; (3) skrajni desni stolpec vsebuje **podpise duhovnikov in opombe o pokopu**, ne vzrokov smrti; (4) b107: Ana Krischan je v viru pod vasjo **»Gaible«**.
 - **Integracija v p271/p272:** še ni izvedena — sledi po zaključku celotne knjige 01734.
 - **Naslednje:** b108–b121.
+
+### P1165 — b108–b110 (nadaljevanje preverbe knjige 01734)
+
+- **b108** (4 polja): 2 POTRJENO, 2 POPRAVEK — Ana **Grisin → Grivſin**, Dorothea **Brinz → Fring** + hiša **38 → 35**.
+- **b109** (5 polj): 2 POTRJENO, 1 POPRAVEK — Ana **... → Anna Krisſan** (Otoč); 2 OSTANE [~]
+  (Maria Feliak — vas ni Griblje; Anna Vukamich vs vir »Maria Jaremich«).
+- **b110** (26 polj): 20 POTRJENO, 4 POPRAVEK, 2 OSTANE [~] —
+  **Mathe → Chathe** (Maleſich, ženska oseba), **Deklarich → Deklarh**,
+  **Kirishan → Kriſchan**, hiša **23 → 29**; ostajata starost Barbara Millek in datum Kriſchana (9/17. 9.).
+- **Pomembna metodološka lekcija:** prva ocena pri Anni Jakofschich (b110) je bila napačna —
+  vrstica nad njo (»19 Kresinz 5 Anna Mosser«) je bila druga oseba; šele ponoven pregled celotne
+  vrstice je pokazal »Edem Grible 36«. **Vedno brati celotno vrstico, ne le celice priimka.**
+- **Sistemsko:** vas Griblje se v viru pojavlja kot *Grible / Grjble / Gorible / goribal* — vse je
+  ista vas, to ni razlog za `[~]`.
+- **Stanje:** 10/64 slik, 104 polja, 60 POTRJENO, **16 popravkov**, 28 OSTANE [~].
+- Push na GitHub uspel (`abbe7d8`, `8b49194`, `fd4a522`) — delo je shranjeno v repozitoriju.
