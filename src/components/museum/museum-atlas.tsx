@@ -5072,10 +5072,10 @@ function FullTranscripts1797() {
       <div className="mt-2 grid gap-3 sm:grid-cols-2">
         {(
           [
-            [t(`Priimki pokojnih (${FULL_TOTALS.deathSurnameEntries} vpisov, ${FULL_TOTALS.deathSurnameForms} oblik)`, `Surnames of the deceased (${FULL_TOTALS.deathSurnameEntries} entries, ${FULL_TOTALS.deathSurnameForms} forms)`), surnamesDeath, FULL_TOTALS.deathSurnameForms],
-            [t(`Priimki očetov pri krstih (${FULL_TOTALS.fatherSurnameEntries} vpisov, ${FULL_TOTALS.fatherSurnameForms} oblik)`, `Fathers' surnames at baptisms (${FULL_TOTALS.fatherSurnameEntries} entries, ${FULL_TOTALS.fatherSurnameForms} forms)`), surnamesFather, FULL_TOTALS.fatherSurnameForms],
+            [t(`Priimki pokojnih (${FULL_TOTALS.deathSurnameEntries} vpisov, ${FULL_TOTALS.deathSurnameForms} oblik)`, `Surnames of the deceased (${FULL_TOTALS.deathSurnameEntries} entries, ${FULL_TOTALS.deathSurnameForms} forms)`), surnamesDeath, FULL_TOTALS.deathSurnameForms, FULL_TOTALS.deathSurnameEntries],
+            [t(`Priimki očetov pri krstih (${FULL_TOTALS.fatherSurnameEntries} vpisov, ${FULL_TOTALS.fatherSurnameForms} oblik)`, `Fathers' surnames at baptisms (${FULL_TOTALS.fatherSurnameEntries} entries, ${FULL_TOTALS.fatherSurnameForms} forms)`), surnamesFather, FULL_TOTALS.fatherSurnameForms, FULL_TOTALS.fatherSurnameEntries],
           ] as const
-        ).map(([title, list, forms]) => (
+        ).map(([title, list, forms, entries]) => (
           <div key={title} className="min-w-0 rounded-lg border bg-background/60 p-3">
             <div className="text-xs font-medium text-muted-foreground">{title}</div>
             <div className="mt-0.5 text-[11px] tabular-nums text-muted-foreground" aria-live="polite">
@@ -5097,7 +5097,7 @@ function FullTranscripts1797() {
                   >
                     <span className="[overflow-wrap:anywhere]">{s.surname}</span>
                     <span className="shrink-0 tabular-nums text-muted-foreground">
-                      {s.count}× · {s.from}–{s.to}
+                      {s.count}× ({((s.count / entries) * 100).toFixed(1).replace(".", lang === "si" ? "," : ".")} %) · {s.from}–{s.to}
                     </span>
                   </button>
                 </li>
@@ -5211,7 +5211,7 @@ function FullTranscripts1797() {
           >
             <span>{n.name}</span>
             <span className="shrink-0 tabular-nums text-muted-foreground">
-              {n.count}× · {n.from}–{n.to}
+              {n.count}× ({((n.count / FULL_NAMES.counted) * 100).toFixed(1).replace(".", lang === "si" ? "," : ".")} %) · {n.from}–{n.to}
             </span>
           </button>
         ))}
