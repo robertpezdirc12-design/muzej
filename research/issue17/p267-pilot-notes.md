@@ -4045,3 +4045,8 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 
 - Poročni zapisi, pri katerih sta oba zakonca v registru označena kot iz Gribelj (zastavica `bo`, 96 porok), zdaj v brskalniku nosijo klikljivo oznako »oba iz Gribelj« — enako kot obstoječi oznaki `[~]` in »dvojni krst«; klik vklopi filter »samo oba zakonca iz Gribelj« in serijo porok. Doslej je bila zastavica vidna le v CSV-izvozu in agregatih.
 - QA 263/263 zeleno; tsc 0, eslint 0 problemov.
+
+### §705 (P1151): Dokumentacija posodobljena na stanje P1150
+
+- Oddelek »Spletni muzej« v `p267-griblje-README.md` (integracija P1051–P1150) in oddelek o spletni objavi v povzetku `p272` zdaj omenjata tudi klikljivo oznako »oba iz Gribelj« ob poročnih zapisih (P1150).
+- QA 263/263 zeleno; tsc 0 napak.
