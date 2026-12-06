@@ -296,7 +296,7 @@ potrjuje, da je bil predlog na b105 (Georgius Grivſin?) pravilen.
 | 23. 7. 1801 | Mathe Maletsich | hiša, starost | h. 19, 3½ | POTRJENO (2) | hiša **19** in starost **3½** jasni |
 | 26. 7. 1801 | Joanes Straus [~] | pokojni, hiša, starost | Straus [~], h. 5, 5 | POTRJENO (3) | »Edem Grible 5 Joanet Straus ... 5« (`b110_straus.png`) |
 | 6. 8. 1801 | Barbara Millek | pokojni, vzrok_opomba | — | POTRJENO (2) | »6 grible 20 Barbara Millek«; »Michal Ostronich« = podpis (`b110_millek.png`) |
-| 6. 8. 1801 | Barbara Millek | starost | 2 [~] | OSTANE [~] | v stolpcu starosti je le **½** (morda »1½«), nikjer ni čitljivega »2« — register ne potrjen ne ovržen (`M1_barb_age.png`) |
+| 6. 8. 1801 | Barbara Millek | starost | 2 [~] | OSTANE [~] | v stolpcu starosti je le **½** (morda »1½«), nikjer ni čitljivega »2« — register ne potrjen ne ovržen (`b110_millek.png`) |
 | 27. 8. 1801 | Cath. Deklarich [~] | pokojni | Deklarich [~] | **POPRAVEK → Cath. Deklarh** | »27 Gorible 28. Cath. **Deklarh**« — priimek brez končnice -ich (`b110_deklar.png`) |
 | 27. 8. 1801 | Cath. Deklarich | hiša, starost | h. 28, 2½ | POTRJENO (2) | hiša **28** in starost **2½** jasni |
 | 11. 9. 1801 | Joanes Kirishan [~] | pokojni | Kirishan [~] | **POPRAVEK → Joanes Kriſchan** | v viru »Grible 29 Joanes **Kriſchan**« — priimek z -ſch- (ne Kirishan) (`b110_krischan.png`) |
