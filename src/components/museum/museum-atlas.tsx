@@ -5523,14 +5523,29 @@ function FullTranscripts1797() {
           {shownRecords.map((r, i) => (
             <li key={`${r.s}-${r.y}-${r.date}-${r.title}-${i}`} className="px-3 py-2">
               <div className="flex flex-wrap items-baseline gap-x-2">
-                <span
-                  className={`rounded px-1.5 py-0.5 text-[10px] font-semibold ${
+                <button
+                  onClick={() => {
+                    setSeries(r.s);
+                    setRecLimit(100);
+                  }}
+                  className={`rounded px-1.5 py-0.5 text-[10px] font-semibold hover:underline ${
                     r.s === "b" ? "bg-emerald-600/15 text-emerald-700" : r.s === "m" ? "bg-amber-600/15 text-amber-700" : "bg-rose-700/10 text-rose-700"
                   }`}
+                  title={t("Prikaži samo to serijo", "Show only this series")}
                 >
                   {r.s === "b" ? t("KRST", "BAPT.") : r.s === "m" ? t("POROKA", "MARR.") : t("SMRT", "DEATH")}
-                </span>
-                <span className="font-medium tabular-nums">{r.date}</span>
+                </button>
+                <button
+                  onClick={() => {
+                    setYearFilter(r.y);
+                    setDecadeFilter(null);
+                    setRecLimit(100);
+                  }}
+                  className="rounded px-0.5 font-medium tabular-nums hover:bg-accent hover:text-primary"
+                  title={t("Prikaži vpise tega leta", "Show records from this year")}
+                >
+                  {r.date}
+                </button>
                 <span className="[overflow-wrap:anywhere]">{r.title}</span>
                 {r.hs.map((h) => (
                   <button
