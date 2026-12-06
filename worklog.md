@@ -9088,3 +9088,8 @@ Branje s22 (534595 B, 2123×1500, md5 **e66f3d8aa2ede04a793bc99f745641a1**) — 
 
 - **Gradivo:** `p267-griblje-README.md` (Spletni muzej) in `p272` povzetek opisujeta integracijo P1051–P1123.
 - **QA:** **263/263 zeleno**; tsc 0 napak.
+
+## P1125 — VSOTI OMEMB BOLEZNI — 2026-12-05
+
+- **UI:** »Cholera« (16) in »Blattern« (5) imata klikljivo vsoto vseh let poleg letnih gumbov.
+- **QA:** novi kontroli vsot omemb; **263/263 zeleno**; tsc 0, eslint 0 problemov.
