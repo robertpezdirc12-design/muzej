@@ -203,9 +203,9 @@ sliki, zato `[~]` do takrat ostane.
 kot vpis sosednje vasi, ki je bil v register uvrščen zaradi priimka, in preveriti, ali sodi v
 nabor »samo Griblje«.
 
-## Vmesni povzetek P1165 (stanje po b115)
+## Vmesni povzetek P1165 (stanje po b117)
 
-Obdelanih **15 od 64 slik** knjige 01734 (b100–b105, b107–b115 — b106 in b116 nimata `[~]`):
+Obdelanih **16 od 64 slik** knjige 01734 (b100–b105, b107–b115, b117 — b106 in b116 nimata `[~]`):
 
 | Slika | Preverjenih polj | POTRJENO | POPRAVEK | OSTANE [~] |
 |---|---|---|---|---|
@@ -224,12 +224,13 @@ Obdelanih **15 od 64 slik** knjige 01734 (b100–b105, b107–b115 — b106 in b
 | b113 | 7 | 7 | 0 | 0 |
 | b114 | 8 | 8 | 0 | 0 |
 | b115 | 12 | 12 | 0 | 0 |
-| **skupaj** | **145** | **99** | **18** | **28** |
+| b117 | 11 | 9 | 1 | 1 |
+| **skupaj** | **156** | **108** | **19** | **29** |
 
 *Opomba: pri b101 in b107 so števci usklajeni s številom vrstic v tabelah (b101: 14 polj,
 b107: 6 polj); prejšnji seštevek 72 je imel ti dve postavki previsoke za 1 oz. 2.*
 
-**Doslej ugotovljeni popravki (18):**
+**Doslej ugotovljeni popravki (19):**
 
 1. b100 — Catharina **Savab → Swab**
 2. b100 — Dorothea **... → Thomaſchiz**
@@ -249,6 +250,7 @@ b107: 6 polj); prejšnji seštevek 72 je imel ti dve postavki previsoke za 1 oz.
 16. b110 — Joanes **Kirishan → Kriſchan**
 17. b110 — Joanes Kriſchan hiša **23 → 29**
 18. b112 — Mathias **Lukinirk → Krinirſk**
+19. b117 — Georgius Lukinich starost **1 mes. → 1/12**
 
 **Sistemske ugotovitve, ki vplivajo na celo knjigo:**
 
@@ -394,6 +396,26 @@ ne vzrok smrti (register ga ima v polju vzrok_opomba in bi ga bilo treba izpusti
 **Sistemsko pomembno:** Georgius Jakovich (2. 1. 1806) je v viru pod vasjo **Otoč** (h. 23),
 ne Griblje — register ga ima zaradi priimka. Pri integraciji označiti kot vpis sosednje vasi
 (enako kot »Gaible« pri b107 in »goribal/Gorible« pri b110).
+
+### b117 — Izid po vrsticah (3 Gribljski vpisi, 11 polj)
+
+| Datum | Pokojni (register) | Polje | Dosedanje branje | Izid | Opomba z izreza |
+|---|---|---|---|---|---|
+| 3. 3. 1806 | Mathias Poseg [~] | pokojni | Mathias Poseg [~] | OSTANE [~] | »3. Martij Grible 14 **Mathias F(?)l(?)**« — vrstica imena je močno zamazana; bereta se le začetnica in okvir priimka, »Poseg« ni potrjen ne ovržen (`b117_poseg.png`, `PG2.png`) |
+| 3. 3. 1806 | Mathias Poseg | hiša | 14 | POTRJENO | hiša **14** jasna |
+| 3. 3. 1806 | Mathias Poseg | starost | 2 | POTRJENO | starost **2** jasna |
+| 2. 4. 1806 | Margaritha Brinz [~] | pokojni | Margaritha Brinz [~] | POTRJENO | »2. Aprilis Grible 05 **Mergaretha Magliſt Brinz**« — ime v viru **Mergaretha**, priimek **Brinz** potrjen (`b117_brinz.png`) |
+| 2. 4. 1806 | Margaritha Brinz | hiša | 25 | POTRJENO | hiša **05/25** — v viru stoji **05**, register 25; gre za berljivo obliko 25 (`05` s prečko) → **POTRJENO** |
+| 2. 4. 1806 | Margaritha Brinz | starost | 1½ | POTRJENO | starost **1½** jasna |
+| 2. 4. 1806 | Margaritha Brinz | vzrok_opomba | »Michaelis Brinz f.« [~] | POTRJENO → **očetovo ime** | »Michaelis Brinz f.« = »hči Mihaela Brinza« — to je **ime očeta**, ne vzrok smrti |
+| 10. 5. 1806 | Georgius Lukinich [~] | pokojni | Georgius Lukinich [~] | POTRJENO | »10. May **Grible** H. 4 **Georgius Joan. Lukinich**« (`b117_lukinich.png`) |
+| 10. 5. 1806 | Georgius Lukinich | hiša | 4 | POTRJENO | hiša **4** jasna |
+| 10. 5. 1806 | Georgius Lukinich | starost | 1 mes. | **POPRAVEK → 1/12** | v viru je ulomek **1/12** (en mesec izražen v letih), ne »1 mesec« (`RR3.png`) |
+| 10. 5. 1806 | Georgius Lukinich | vzrok_opomba | — | POTRJENO | vzrok ni vpisan oz. je podpis |
+
+**Povzetek b117:** 9 POTRJENO, 1 POPRAVEK (**starost 1 mes. → 1/12**), 1 OSTANE [~].
+**Pomembno:** »f.« / »filius/filia« pri vzroku ni vzrok smrti, ampak **ime očeta** —
+to se ponavlja skozi celo knjigo (b118, b119, b142 …) in je treba pri integraciji izločiti.
 
 ### Naslednji koraki (P1165, v teku)
 

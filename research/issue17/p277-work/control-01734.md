@@ -144,9 +144,14 @@
 
 ## b117
 
-- **3. 3. 1806** — Mathias Poseg [~] (h. 14, m, 2): pokojni: Mathias Poseg [~]
-- **2. 4. 1806** — Margaritha Brinz [~] (h. 25, ž, 1½): pokojni: Margaritha Brinz [~]; vzrok_opomba: »Michaelis Brinz f.« [~]
-- **10. 5. 1806** — Georgius Lukinich [~] (h. 4, m, 1 mes.): pokojni: Georgius Lukinich [~]
+**Status: ZAKLJUČENO** (P1165, b117) — 11 polj: **9 POTRJENO, 1 POPRAVEK, 1 OSTANE [~]**
+
+- 3. 3. 1806 — Mathias Poseg [~] (Grible, h. 14, m, 2): hiša in starost POTRJENO; **priimek OSTANE [~]** — vrstica imena zamazana, »Poseg« ni potrjen
+- 2. 4. 1806 — Mergaretha Brinz (Grible, h. 05/25, ž, 1½): POTRJENO (ime, priimek, starost); »Michaelis Brinz f.« = **ime očeta**, ne vzrok
+- 10. 5. 1806 — Georgius Joan. Lukinich (Grible, h. 4, m, **1/12**): **POPRAVEK starost 1 mes. → 1/12**
+
+**Skupno doslej:** 156 polj — 108 POTRJENO, 19 POPRAVEK, 29 OSTANE [~]
+
 
 ## b118
 
