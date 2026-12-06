@@ -3965,3 +3965,8 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 
 - Pododsek »Letni potek 1797–1885« je dobil sidro `full-years` in vnos »Letni potek« v navigacijskem kazalu pododsekov (P1131) — doslej je bil edini pododsek brez sidra in vnosa v kazalu; kazalo zdaj šteje enajst pododsekov.
 - QA 263/263 zeleno; tsc 0, eslint 0 problemov.
+
+### §689 (P1135): Dokumentacija posodobljena na stanje P1134
+
+- Oddelek »Spletni muzej« v `p267-griblje-README.md` (integracija P1051–P1134) in oddelek o spletni objavi v povzetku `p272` zdaj pravilno navajata kazalo enajstih pododsekov — po P1134 vsebuje tudi Letni potek.
+- QA 263/263 zeleno; tsc 0 napak.
