@@ -5626,7 +5626,7 @@ function FullTranscripts1797() {
               checked={uncertainOnly}
               onChange={(e) => { setUncertainOnly(e.target.checked); setRecLimit(100); }}
             />
-            {t("samo negotova branja [~] (1329)", "uncertain readings only [~] (1329)")}
+            {t("samo negotova branja [~] (1328)", "uncertain readings only [~] (1328)")}
           </label>
           <label className="flex cursor-pointer items-center gap-1.5 rounded-md border bg-background px-3 py-1.5 text-sm">
             <input

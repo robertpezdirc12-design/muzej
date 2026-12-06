@@ -121,7 +121,7 @@ Skupaj 1586 vpisov; 81 različnih hišnih številk (1–88, ne vse so zasedene);
 | 17. 5. 1809 | Catharina | Joannes Lukenitsch | Anna Bauritsch | 01729 / b090 |
 | 17. 2. 1815 | Barbara | Matheus Hudič | Dora Klepec | 01729 / b127 |
 | 16. 11. 1820 | Georgius | Martin Novak | Anna Stubler | 01729 / b160 |
-| 9. 3. 1834 | Maria | — | Hellena [~] | 01730 / b029 |
+| 9. 3. 1834 | Maria | — | Hellena Strauß | 01730 / b029 |
 | 21. 4. 1847 | Georg (pripis: †14. 8. 1925) | Georg Lustik | Katharina Puja | 01730 / b134 |
 | 7. 7. 1847 | Anna | Mathias Ludwig | Katharina Pošek | 01730 / b135 |
 | 10. 3. 1850 | Joseph | Georg Lustik | Katharina Puja | 01731 / b018 |
