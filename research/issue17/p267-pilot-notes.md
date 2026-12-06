@@ -3884,3 +3884,9 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 
 - Oddelek »Spletni muzej« v `p267-griblje-README.md` (integracija P1051–P1117) in oddelek o spletni objavi v povzetku `p272` zdaj omenjata poroke v letnem grafikonu ter deleže pri pregledu negotovih branj.
 - QA 263/263 zeleno; tsc 0 napak.
+
+### §673 (P1119): Deleži pri izvoru zakoncev
+
+- Kartice izvora zakoncev zdaj poleg števila pokažejo delež vseh 242 porok (oboje iz Gribelj 39,7 %; ženin z gribljevsko hišo 88,4 %; nevesta 47,9 %; brez obeh 3,3 % — sredinski kategoriji se prekrivata v skupini »oboje«). Tudi desetletni žetoni zdaj poleg `oboje/skupaj` pokažejo odstotek.
+- QA ima novo kontrolo, da oznaka registra `bothVillage` in izpeljana zastavica `bothWithHouse`/`bo` štejeta enako (96), da številka na klikljivi kartici vedno ustreza številu zadetkov po kliku.
+- QA 263/263 zeleno; tsc 0, eslint 0 problemov.

@@ -9058,3 +9058,8 @@ Branje s22 (534595 B, 2123×1500, md5 **e66f3d8aa2ede04a793bc99f745641a1**) — 
 
 - **Gradivo:** `p267-griblje-README.md` (Spletni muzej) in `p272` povzetek opisujeta integracijo P1051–P1117.
 - **QA:** **263/263 zeleno**; tsc 0 napak.
+
+## P1119 — DELEŽI PRI IZVORU ZAKONCEV — 2026-12-05
+
+- **UI:** kartice izvora zakoncev in desetletni žetoni porok pokažejo deleže (%) vseh porok oz. porok desetletja.
+- **QA:** nova kontrola `bothVillage = bothWithHouse` (kartica = klik); **263/263 zeleno**; tsc 0, eslint 0 problemov.
