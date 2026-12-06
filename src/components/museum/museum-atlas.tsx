@@ -5455,6 +5455,15 @@ function FullTranscripts1797() {
 
       <div id="full-records-browser" className="mt-5 flex flex-wrap items-center gap-2 scroll-mt-24">
         <h4 className="font-medium">{t("Brskalnik vpisov", "Record browser")}</h4>
+        {rq.trim() !== "" && (
+          <button
+            onClick={() => { setRq(""); setRecLimit(100); }}
+            className="rounded-full border border-primary bg-primary px-3 py-1 text-xs font-medium text-primary-foreground"
+            aria-label={t("Počisti besedilno iskanje", "Clear text search")}
+          >
+            {t("iskanje", "search")} »{rq.trim()}« ×
+          </button>
+        )}
         {houseFilter !== null && (
           <button
             onClick={() => { setHouseFilter(null); setRecLimit(100); }}
