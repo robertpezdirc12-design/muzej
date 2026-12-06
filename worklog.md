@@ -9023,3 +9023,8 @@ Branje s22 (534595 B, 2123×1500, md5 **e66f3d8aa2ede04a793bc99f745641a1**) — 
 
 - **UI:** ob zapisih so klikljive hišne številke (filter hiše) ter oznaki `[~]` in »dvojni krst« (vklop pripadajočega filtra).
 - **QA:** nova kontrola `hs` ⊆ 82 hiš; **263/263 zeleno**; tsc 0, eslint 0 problemov.
+
+## P1112 — KLIKLJIVA SERIJA IN DATUM ZAPISA — 2026-12-05
+
+- **UI:** serijska značka in datum vsakega zapisa nastavita filter serije oz. leta (desetletje se ob letu počisti).
+- **QA:** **263/263 zeleno**; tsc 0, eslint 0 problemov.

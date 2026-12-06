@@ -3848,3 +3848,8 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 
 - Vsak zapis v brskalniku ima zdaj klikljive oznake: hišne številke (`h. N` iz polja `hs`) nastavijo filter hiše, oznaki `[~]` in »dvojni krst« pa vključita pripadajoča filtra. Pri porokah so klikljive hiše obeh zakoncev. QA ima novo kontrolo, da vse vrednosti `hs` obstajajo med 82 hišnimi številkami `FULL_HOUSES`.
 - QA 263/263 zeleno; tsc 0, eslint 0 problemov.
+
+### §666 (P1112): Klikljiva serija in datum zapisa
+
+- Ob vsakem zapisu sta zdaj klikljiva tudi serijska značka (KRST/POROKA/SMRT nastavi filter serije) in datum (nastavi filter leta ter počisti desetletje, da ne pride do praznega preseka filtrov). Skupaj z oznakami hiše, `[~]` in dvojnega krsta (P1111) je vsak zapis v brskalniku izhodišče za nadaljnje filtriranje.
+- QA 263/263 zeleno; tsc 0, eslint 0 problemov.
