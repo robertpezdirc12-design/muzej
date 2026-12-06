@@ -9203,3 +9203,8 @@ Branje s22 (534595 B, 2123×1500, md5 **e66f3d8aa2ede04a793bc99f745641a1**) — 
 
 - **Gradivo:** `p267-griblje-README.md` (Spletni muzej) in `p272` povzetek opisujeta integracijo P1051–P1146 (deleži serij po mesecih).
 - **QA:** **263/263 zeleno**; tsc 0 napak.
+
+## P1148 — NA VRH BRSKALNIKA — 2026-12-06
+
+- **UI:** konec seznama zapisov ima poleg gumba za kazalo pododsekov še gumb »Na vrh brskalnika«.
+- **QA:** **263/263 zeleno**; tsc 0, eslint 0 problemov.
