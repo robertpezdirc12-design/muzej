@@ -4404,11 +4404,25 @@ function FullTranscripts1797() {
     },
     [sq, surnameAll],
   );
-  const [series, setSeries] = useState<"all" | "b" | "m" | "d">("all");
-  const [rq, setRq] = useState("");
+  // P1159: začetni izbor iz deljene povezave (#full-records-browser?...)
+  const hashQ = (() => {
+    try {
+      const h = window.location.hash;
+      return h.startsWith("#full-records-browser?") ? new URLSearchParams(h.slice("#full-records-browser?".length)) : null;
+    } catch {
+      return null;
+    }
+  })();
+  const hashSeries = hashQ?.get("s");
+  const [series, setSeries] = useState<"all" | "b" | "m" | "d">(
+    hashSeries === "b" || hashSeries === "m" || hashSeries === "d" ? hashSeries : "all",
+  );
+  const [rq, setRq] = useState(hashQ?.get("q") ?? "");
   const [houseFilter, setHouseFilter] = useState<string | null>(() => {
     // P1067: klik na štetje v tabeli hiš 1825 odpre Matrike s to hišo
     try {
+      const hq = hashQ?.get("h");
+      if (hq && FULL_HOUSES.some((h) => h.houseNo === hq)) return hq;
       const v = sessionStorage.getItem("p1067-house");
       if (v) sessionStorage.removeItem("p1067-house");
       return v && FULL_HOUSES.some((h) => h.houseNo === v) ? v : null;
@@ -4416,22 +4430,36 @@ function FullTranscripts1797() {
       return null;
     }
   });
-  const [yearFilter, setYearFilter] = useState<number | null>(null);
-  const [bookFilter, setBookFilter] = useState<string>("all");
-  const [uncertainOnly, setUncertainOnly] = useState(false);
-  const [noHouseOnly, setNoHouseOnly] = useState(false);
-  const [sortDir, setSortDir] = useState<"asc" | "desc">("asc");
-  const [twinOnly, setTwinOnly] = useState(false);
-  const [decadeFilter, setDecadeFilter] = useState<number | null>(null);
-  const [monthFilter, setMonthFilter] = useState<string>("all");
-  const [ageFilter, setAgeFilter] = useState<string>("all");
-  const [sexFilter, setSexFilter] = useState<string>("all");
-  const [bothVillageOnly, setBothVillageOnly] = useState(false);
-  const [groomOnly, setGroomOnly] = useState(false);
-  const [brideOnly, setBrideOnly] = useState(false);
+  const [yearFilter, setYearFilter] = useState<number | null>(() => {
+    const y = Number(hashQ?.get("y"));
+    return y >= 1797 && y <= 1885 ? y : null;
+  });
+  const [bookFilter, setBookFilter] = useState<string>(hashQ?.get("book") ?? "all");
+  const [uncertainOnly, setUncertainOnly] = useState(hashQ?.get("u") === "1");
+  const [noHouseOnly, setNoHouseOnly] = useState(hashQ?.get("nh") === "1");
+  const [sortDir, setSortDir] = useState<"asc" | "desc">(hashQ?.get("sort") === "desc" ? "desc" : "asc");
+  const [twinOnly, setTwinOnly] = useState(hashQ?.get("tw") === "1");
+  const [decadeFilter, setDecadeFilter] = useState<number | null>(() => {
+    const d = Number(hashQ?.get("dec"));
+    return d >= 1790 && d <= 1880 ? d : null;
+  });
+  const [monthFilter, setMonthFilter] = useState<string>(hashQ?.get("mo") ?? "all");
+  const [ageFilter, setAgeFilter] = useState<string>(hashQ?.get("ag") ?? "all");
+  const [sexFilter, setSexFilter] = useState<string>(hashQ?.get("sx") ?? "all");
+  const [bothVillageOnly, setBothVillageOnly] = useState(hashQ?.get("bo") === "1");
+  const [groomOnly, setGroomOnly] = useState(hashQ?.get("gh") === "1");
+  const [brideOnly, setBrideOnly] = useState(hashQ?.get("bh") === "1");
+  const [linkCopied, setLinkCopied] = useState(false);
   useEffect(() => {
+    // P1159: ob prihodu prek deljene povezave se pomakni na brskalnik
+    let shared = false;
+    try {
+      shared = window.location.hash.startsWith("#full-records-browser?");
+    } catch {
+      shared = false;
+    }
     // P1067: ob prihodu iz tabele hiš se pomakni na brskalnik vpisov
-    if (houseFilter !== null) {
+    if (shared || houseFilter !== null) {
       const id = window.setTimeout(() => {
         document.getElementById("full-records-browser")?.scrollIntoView({ behavior: "smooth", block: "start" });
       }, 350);
@@ -4459,7 +4487,10 @@ function FullTranscripts1797() {
         (needle === "" || `${r.title} ${r.detail} ${r.date} ${r.book} h. ${r.house}`.toLowerCase().includes(needle)),
     );
   }, [series, rq, houseFilter, yearFilter, bookFilter, uncertainOnly, noHouseOnly, twinOnly, decadeFilter, monthFilter, ageFilter, sexFilter, bothVillageOnly, groomOnly, brideOnly]);
-  const [recLimit, setRecLimit] = useState(100);
+  const [recLimit, setRecLimit] = useState(() => {
+    const n = Number(hashQ?.get("n"));
+    return n > 0 ? n : 100;
+  });
   const orderedRecords = sortDir === "asc" ? records : [...records].reverse();
   const shownRecords = orderedRecords.slice(0, recLimit);
   const recCounts = {
@@ -5747,6 +5778,41 @@ function FullTranscripts1797() {
           className="font-medium text-primary hover:underline"
         >
           {t("Izvozi vse zadetke (CSV)", "Export all matches (CSV)")}
+        </button>
+        {" · "}
+        <button
+          onClick={() => {
+            const params = new URLSearchParams();
+            if (series !== "all") params.set("s", series);
+            if (rq.trim() !== "") params.set("q", rq.trim());
+            if (houseFilter !== null) params.set("h", houseFilter);
+            if (yearFilter !== null) params.set("y", String(yearFilter));
+            if (decadeFilter !== null) params.set("dec", String(decadeFilter));
+            if (monthFilter !== "all") params.set("mo", monthFilter);
+            if (ageFilter !== "all") params.set("ag", ageFilter);
+            if (sexFilter !== "all") params.set("sx", sexFilter);
+            if (bookFilter !== "all") params.set("book", bookFilter);
+            if (uncertainOnly) params.set("u", "1");
+            if (noHouseOnly) params.set("nh", "1");
+            if (twinOnly) params.set("tw", "1");
+            if (bothVillageOnly) params.set("bo", "1");
+            if (groomOnly) params.set("gh", "1");
+            if (brideOnly) params.set("bh", "1");
+            if (sortDir !== "asc") params.set("sort", sortDir);
+            if (recLimit !== 100) params.set("n", String(recLimit));
+            const url = `${window.location.origin}${window.location.pathname}#full-records-browser?${params.toString()}`;
+            try {
+              void navigator.clipboard.writeText(url).then(() => {
+                setLinkCopied(true);
+                window.setTimeout(() => setLinkCopied(false), 2500);
+              });
+            } catch {
+              window.prompt(t("Kopirajte povezavo:", "Copy the link:"), url);
+            }
+          }}
+          className="font-medium text-primary hover:underline"
+        >
+          {linkCopied ? t("Povezava kopirana ✓", "Link copied ✓") : t("Kopiraj povezavo na izbor", "Copy link to this selection")}
         </button>
         {(series !== "all" || rq.trim() !== "" || houseFilter !== null || yearFilter !== null || decadeFilter !== null || monthFilter !== "all" || ageFilter !== "all" || sexFilter !== "all" || bookFilter !== "all" || uncertainOnly || noHouseOnly || twinOnly || bothVillageOnly || groomOnly || brideOnly) && (
           <>
