@@ -9163,3 +9163,8 @@ Branje s22 (534595 B, 2123×1500, md5 **e66f3d8aa2ede04a793bc99f745641a1**) — 
 
 - **Gradivo:** `p267-griblje-README.md` (Spletni muzej) in `p272` povzetek opisujeta integracijo P1051–P1138 (deleži polj negotovih branj).
 - **QA:** **263/263 zeleno**; tsc 0 napak.
+
+## P1140 — DELEŽI OBLIK V KAZALIH PRIIMKOV IN IMEN — 2026-12-06
+
+- **UI:** oblike v kazalih priimkov pokažejo delež vpisov kazala (812 oz. 1500), krstna imena delež od 1578 krstov z imenom.
+- **QA:** **263/263 zeleno**; tsc 0, eslint 0 problemov.

@@ -3990,3 +3990,8 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 
 - Oddelek »Spletni muzej« v `p267-griblje-README.md` (integracija P1051–P1138) in oddelek o spletni objavi v povzetku `p272` zdaj natančneje opisujeta pregled negotovih branj: delež vpisov serije je naveden pri vsakem polju (P1138).
 - QA 263/263 zeleno; tsc 0 napak.
+
+### §694 (P1140): Deleži oblik v kazalih priimkov in imen
+
+- Vsaka oblika v kazalih priimkov zdaj poleg števila pokaže delež vpisov svojega kazala (pokojni: imenovalec 812, npr. Pezdirc 71 = 8,7 %; očetje: 1500, npr. Brinc 99 = 6,6 %), v kazalu krstnih imen pa delež krstov z berljivim imenom (1578, npr. Maria 247 = 15,7 %). Oblike še naprej niso združene in iz deležev ne sledi sklep o istovetnosti oseb.
+- QA 263/263 zeleno; tsc 0, eslint 0 problemov.
