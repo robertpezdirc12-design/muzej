@@ -995,7 +995,7 @@ Skupaj 1586 vpisov; 81 različnih hišnih številk (1–88, ne vse so zasedene);
 | 30. 10. 1854 | Anna | **Johann Pedirz** | Anna Pošek | 01731 / b049 |
 | 13. 1. 1865 | Mathias | Mathias Urik | Maria Dehlić | 01731 / b127 |
 | 8./9. 11. 1874 | Katharina | Johann Pezdirec | Maria Novak | 04104 / b045 |
-| 24./25. 9. 1884 | Georg | Georg Sušteršič [~] | Anna, roj. Jakoščič | 04104 / b183 |
+| 24./25. 9. 1884 | Georg | Georg Šuštaršič | Anna, roj. Jakoščič | 04104 / b183 |
 | 20. 11. 1884 | Johann | Johann Jaklić | Maria Brinc | 04104 / b184 |
 
 ## Griblje 33 — 22 krstov

@@ -65858,8 +65858,8 @@ export const FULL_RECORDS: FullRecord[] = [
       "32"
     ],
     "title": "Georg",
-    "detail": "oče: Georg Sušteršič [~] · mati: Anna, roj. Jakoščič · botri: Georg Segina, Maria Jaklevič",
-    "u": true,
+    "detail": "oče: Georg Šuštaršič · mati: Anna, roj. Jakoščič · botri: Georg Segina, Maria Jaklevič",
+    "u": false,
     "tw": false,
     "mo": 9,
     "ag": null,

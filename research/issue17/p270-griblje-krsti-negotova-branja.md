@@ -9,9 +9,9 @@ Pregled je izpeljan iz registra `p269-griblje-krsti-register.csv` (prepis p268, 
 | 01729 | 516 | 58 | 8 | 14 | 40 | 8 |
 | 01730 | 352 | 66 | 15 | 30 | 57 | 2 |
 | 01731 | 425 | 114 | 21 | 35 | 95 | 0 |
-| 04104 | 293 | 2 | 1 | 0 | 1 | 0 |
+| 04104 | 293 | 1 | 0 | 0 | 1 | 0 |
 
-Kontrolni seznam (očetov ali materin priimek negotov/manjka): **145 vpisov**. Pri preverbi ima prednost očetov priimek, ker nosi družinsko pripadnost otroka v poznejših virih.
+Kontrolni seznam (očetov ali materin priimek negotov/manjka): **144 vpisov**. Pri preverbi ima prednost očetov priimek, ker nosi družinsko pripadnost otroka v poznejših virih.
 
 ## Kontrolni seznam
 
@@ -160,5 +160,4 @@ Kontrolni seznam (očetov ali materin priimek negotov/manjka): **145 vpisov**. P
 | 04104 / b170 | 7. 10. 1883 | Katharina | 51 | — (oče ni vpisan) | Barbara Šimec | očetov priimek |
 | 04104 / b179 | 1./2. 7. 1884 | Anna | 56 | — (oče ni vpisan) | Anna Šimec | očetov priimek |
 | 04104 / b180 | 1. 8. 1884 | Maria | 69 | — (oče ni vpisan) | Maria Brinc | očetov priimek |
-| 04104 / b183 | 24./25. 9. 1884 | Georg | 32 | Georg Sušteršič [~] | Anna, roj. Jakoščič | očetov priimek |
 | 04104 / b190 | 12. 5. 1885 | Johann | 55 | — (oče ni vpisan) | Anna Šimec | očetov priimek |

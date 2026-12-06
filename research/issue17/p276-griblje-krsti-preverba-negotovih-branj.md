@@ -220,3 +220,43 @@ ker so nekateri vpisi razdeljeni na očetovo in materino polje). Izid: **0 POTRJ
 Popravkov v p268 ni (nobeno branje se ni spremenilo), zato izpeljanke (p269/p270,
 `parish-full` podatki, QA pragovi) ostanejo nespremenjene: negotovih vpisov skupaj še vedno 1328.
 Naslednje: knjiga 04104, nato mrlički seznam p274.
+
+## Knjiga 04104 (P1164)
+
+| Slika | Datum / otrok | Polje | Dosedanje branje | Izid | Opomba z izreza |
+|---|---|---|---|---|---|---|
+| b047 | 7./9. 1. 1875 Nicolaus (Mirko) | oče | — (oče ni vpisan) | V VIRU MANJKA | v stolpcu Vater samo črtica »—«; oče ni vpisan |
+| b048 | 13. 1. 1875 Mathias | oče | — (oče ni vpisan) | V VIRU MANJKA | stolpec Vater prazen (mati »Anna Straus, ledig«); oče ni vpisan |
+| b072 | 25. 8. 1876 (brez imena, »Nothgetauft«) | oče | — (oče ni vpisan) | V VIRU MANJKA | v stolpcu Vater samo črtica »—« (mati »Agnes Marin, ledige Magd«); oče ni vpisan |
+| b102 | 2./3. 10. 1878 Johann | oče | — (oče ni vpisan) | V VIRU MANJKA | stolpec Vater prazen; oče ni vpisan |
+| b109 | 19./20. 4. 1879 Georg | oče | — (oče ni vpisan) | V VIRU MANJKA | stolpec Vater prazen (mati »Anna Filak, ledig«); oče ni vpisan |
+| b134 | 1./2. 12. 1880 Barbara | oče | — (oče ni vpisan) | V VIRU MANJKA | stolpec Vater prazen; oče ni vpisan |
+| b138 | 17. 4. 1881 Mathias | oče | — (oče ni vpisan) | V VIRU MANJKA | stolpec Vater prazen (mati »Anna Hušič, ledig«); oče ni vpisan |
+| b148 | 8. 1. 1882 Anna | oče | — (oče ni vpisan) | V VIRU MANJKA | stolpec Vater prazen; oče ni vpisan |
+| b170 | 7. 10. 1883 Katharina | oče | — (oče ni vpisan) | V VIRU MANJKA | stolpec Vater prazen (mati »Barbara Šimec, ledig«); oče ni vpisan |
+| b179 | 1./2. 7. 1884 Anna | oče | — (oče ni vpisan) | V VIRU MANJKA | stolpec Vater prazen; oče ni vpisan |
+| b180 | 1. 8. 1884 Maria | oče | — (oče ni vpisan) | V VIRU MANJKA | stolpec Vater prazen; oče ni vpisan |
+| b183 | 24./25. 9. 1884 Georg | oče | Georg Sušteršič [~] | POPRAVEK | na 350-% povečavi berljivo »Georg Sustaršič« → **Georg Šuštaršič** |
+| b190 | 12. 5. 1885 Johann | oče | — (oče ni vpisan) | V VIRU MANJKA | stolpec Vater prazen; oče ni vpisan |
+
+### Povzetek knjige 04104 (P1164)
+
+Pregledanih vseh 13 kontrolnih vpisov s seznama p270 (13 slik, b047–b190). Izid:
+**0 POTRJENO, 1 POPRAVEK, 0 OSTANE [~], 12 V VIRU MANJKA**.
+
+- **POPRAVEK (1):** b183 (24./25. 9. 1884 Georg) — oče na povečavi berljiv kot
+  »Georg Sustaršič« → v p268 popravljeno v **Georg Šuštaršič** (prej »Sušteršič [~]«).
+- **V VIRU MANJKA (12):** pri vseh preostalih vpisih stolpec Vater v viru ni izpolnjen
+  (črtica »—« pri b047 in b072, sicer prazen stolpec; matere večinoma označene »ledig«).
+  Zapis »— (oče ni vpisan)« v p268 je torej pravilen.
+
+S tem je preverba negotovih branj vseh štirih krstnih knjig (01729, 01730, 01731, 04104)
+zaključena: skupaj 145 kontrolnih vpisov s seznama p270.
+
+### Integracija popravka (P1164)
+
+Popravek **Šuštaršič** je vnesen v p268; regenerirana sta `p270_build_derived.py`
+(kontrolni seznam zdaj 144 vpisov) in generator `p1051_build_parish_full.py`; verifikator
+p1065 zelen. Števec negotovih vpisov: **1328 → 1327** (krsti z vsaj enim [~]: 240 → 239);
+pragova posodobljena v `src/lib/qa-parish-full.ts` in `src/components/museum/museum-atlas.tsx`.
+Naslednje: mrlički seznam p274.
