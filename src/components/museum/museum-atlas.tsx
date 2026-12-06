@@ -5833,7 +5833,13 @@ function FullTranscripts1797() {
           {shownRecords.length === 0 && <li className="px-3 py-2 text-muted-foreground">{t("Ni zadetkov.", "No matches.")}</li>}
         </ul>
       </div>
-      <div className="mt-4 text-center">
+      <div className="mt-4 flex flex-wrap justify-center gap-2 text-center">
+        <button
+          onClick={() => document.getElementById("full-records-browser")?.scrollIntoView({ behavior: "smooth", block: "start" })}
+          className="rounded-full border border-primary/40 px-4 py-1.5 text-sm font-medium text-primary hover:bg-accent"
+        >
+          ↑ {t("Na vrh brskalnika", "Back to the top of the browser")}
+        </button>
         <button
           onClick={() => document.getElementById("full-subsections-nav")?.scrollIntoView({ behavior: "smooth", block: "start" })}
           className="rounded-full border border-primary/40 px-4 py-1.5 text-sm font-medium text-primary hover:bg-accent"

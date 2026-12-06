@@ -4030,3 +4030,8 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 
 - Oddelek »Spletni muzej« v `p267-griblje-README.md` (integracija P1051–P1146) in oddelek o spletni objavi v povzetku `p272` zdaj omenjata deleže serij tudi po mesecih (P1146).
 - QA 263/263 zeleno; tsc 0 napak.
+
+### §702 (P1148): Na vrh brskalnika
+
+- Na koncu seznama zapisov sta zdaj dva gumba: »Na vrh brskalnika« (do naslova brskalnika s filtri) in obstoječi »Nazaj na kazalo pododsekov« (P1132) — prvo je priročno po prikazu vseh zadetkov.
+- QA 263/263 zeleno; tsc 0, eslint 0 problemov.
