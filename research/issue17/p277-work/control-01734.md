@@ -127,8 +127,13 @@
 
 ## b114
 
-- **2. 1. 1805** — Anna Trafschich [~] (h. —, ž, 64): pokojni: Anna Trafschich [~]; vzrok_opomba: Dragosevich, cop. [~]
-- **17. 9. 1805** — Matheus Suab [~] (h. 8, m, 58): pokojni: Matheus Suab [~]
+**Status: ZAKLJUČENO** (P1165, b114) — 8 polj: **8 POTRJENO, 0 POPRAVEK, 0 OSTANE**
+
+- 2. 1. 1805 — Anna Trafschich (Grible, h. —, ž, 64): POTRJENO; »Dragofsouich cop.« = **podpis kaplana**, ne vzrok
+- 17. 9. 1805 — Mathey Suab (Griblle, h. 8, m, 58): POTRJENO — **Suab = Swab** (utrjuje popravek iz b100)
+
+**Skupno doslej:** 133 polj — 87 POTRJENO, 18 POPRAVEK, 28 OSTANE [~]
+
 
 ## b115
 

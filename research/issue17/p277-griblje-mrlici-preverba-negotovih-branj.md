@@ -203,9 +203,9 @@ sliki, zato `[~]` do takrat ostane.
 kot vpis sosednje vasi, ki je bil v register uvrščen zaradi priimka, in preveriti, ali sodi v
 nabor »samo Griblje«.
 
-## Vmesni povzetek P1165 (stanje po b113)
+## Vmesni povzetek P1165 (stanje po b114)
 
-Obdelanih **13 od 64 slik** knjige 01734 (b100–b105, b107–b113 — b106 nima `[~]`):
+Obdelanih **14 od 64 slik** knjige 01734 (b100–b105, b107–b114 — b106 nima `[~]`):
 
 | Slika | Preverjenih polj | POTRJENO | POPRAVEK | OSTANE [~] |
 |---|---|---|---|---|
@@ -222,7 +222,8 @@ Obdelanih **13 od 64 slik** knjige 01734 (b100–b105, b107–b113 — b106 nima
 | b111 | 7 | 7 | 0 | 0 |
 | b112 | 7 | 5 | 2 | 0 |
 | b113 | 7 | 7 | 0 | 0 |
-| **skupaj** | **125** | **79** | **18** | **28** |
+| b114 | 8 | 8 | 0 | 0 |
+| **skupaj** | **133** | **87** | **18** | **28** |
 
 *Opomba: pri b101 in b107 so števci usklajeni s številom vrstic v tabelah (b101: 14 polj,
 b107: 6 polj); prejšnji seštevek 72 je imel ti dve postavki previsoke za 1 oz. 2.*
@@ -361,6 +362,23 @@ Pozor: priimek »Krinirſk« je treba preveriti proti drugim vpisom v knjigi (po
 **Povzetek b113:** **7 POTRJENO, 0 POPRAVEK, 0 OSTANE** — druga čista slika.
 Pomembno za integracijo: »Staricha parochus« pri Catharini Fillak je **podpis duhovnika**,
 ne vzrok smrti (register ga ima v polju vzrok_opomba in bi ga bilo treba izpustiti).
+
+### b114 — Izid po vrsticah (2 Gribljska vpisa, 8 polj)
+
+| Datum | Pokojni (register) | Polje | Dosedanje branje | Izid | Opomba z izreza |
+|---|---|---|---|---|---|
+| 2. 1. 1805 | Anna Trafschich [~] | pokojni | Anna Trafschich [~] | POTRJENO | »2. Grible **Anna Trafschich**« — priimek se bere **Trafschich** (brez »-ich/Trafe-« dvoma) (`T1_trafschich.png`) |
+| 2. 1. 1805 | Anna Trafschich | hiša | — | POTRJENO | v vrstici **ni hišne številke** — ustreza registru |
+| 2. 1. 1805 | Anna Trafschich | starost | 64 | POTRJENO | starost **64** jasna |
+| 2. 1. 1805 | Anna Trafschich | vzrok_opomba | Dragosevich, cop. [~] | POTRJENO → **podpis duhovnika** | »Dragofsouich cop.« je **podpis** (Dragosevich, kaplan), ne vzrok (`b114_traf_vzrok.png`) |
+| 17. 9. 1805 | Matheus Suab [~] | pokojni | Matheus Suab [~] | POTRJENO | »17. Sept. Griblle **8 Mathey ſuab**« — priimek **Suab** (= Swab iz b100!) (`T2_suab.png`) |
+| 17. 9. 1805 | Matheus Suab | hiša | 8 | POTRJENO | hiša **8** jasna |
+| 17. 9. 1805 | Matheus Suab | starost | 58 | POTRJENO | starost **58** jasna |
+| 17. 9. 1805 | Matheus Suab | vzrok_opomba | — | POTRJENO | vzrok nemško (»Franzosung«?) — ni predmet preverbe |
+
+**Povzetek b114:** **8 POTRJENO, 0 POPRAVEK, 0 OSTANE** — tretja čista slika.
+**Pomembno:** »Suab/Swab« se ponavlja (b100 Catharina Savab→Swab) — utrjuje popravek iz b100.
+»Dragofsouich cop.« in »Francis. Gherdourig coop.« sta **podpisa duhovnikov**, ne vzroka.
 
 ### Naslednji koraki (P1165, v teku)
 
