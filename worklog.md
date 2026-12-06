@@ -9068,3 +9068,8 @@ Branje s22 (534595 B, 2123×1500, md5 **e66f3d8aa2ede04a793bc99f745641a1**) — 
 
 - **Gradivo:** `p267-griblje-README.md` (Spletni muzej) in `p272` povzetek opisujeta integracijo P1051–P1119.
 - **QA:** **263/263 zeleno**; tsc 0 napak.
+
+## P1121 — DEMOGRAFIJA: DELEŽI IN SKUPAJ — 2026-12-05
+
+- **UI:** starostne skupine pokažejo delež vseh mrličev; tabela spola po desetletjih ima klikljivo seštevno vrstico (663/683/28).
+- **QA:** **263/263 zeleno**; tsc 0, eslint 0 problemov.

@@ -3895,3 +3895,8 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 
 - Oddelek »Spletni muzej« v `p267-griblje-README.md` (integracija P1051–P1119) in oddelek o spletni objavi v povzetku `p272` zdaj omenjata tudi deleže pri karticah in žetonih izvora zakoncev.
 - QA 263/263 zeleno; tsc 0 napak.
+
+### §675 (P1121): Demografija — deleži in seštevna vrstica spola
+
+- Starostne skupine mrličev zdaj poleg števila pokažejo delež vseh 1374 mrličev (npr. 1–4 let: 304 · 22,1 %). Tabela spola po desetletjih ima seštevno vrstico »Skupaj« (663/683/28); njene celice so klikljive in odprejo vse mrliče izbranega spola brez omejitve desetletja.
+- QA 263/263 zeleno; tsc 0, eslint 0 problemov.
