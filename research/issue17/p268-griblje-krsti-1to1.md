@@ -1899,7 +1899,7 @@ Opomba: na b177 ni gribljskih vpisov.
 | b182 | 3./4. 9. 1884 | Johann | Griblje 20 | Peter Pezdirec | Katharina, roj. Dehlič | Anton Brodarič, Margaretha Požek |
 | b182 | 19. 9. 1884 | Katharina | Griblje 51 | Mathias Urh | Maria Brodarič | Mathias Križan, Anna Pezdirec |
 | b183 | 19. 9. 1884 | Maria | Griblje 57 | Peter Pezdirec | Maria, roj. Županič | Georg Brodarič, Maria Strucelj |
-| b183 | 24./25. 9. 1884 | Georg | Griblje 32 | Georg Sušteršič [~] | Anna, roj. Jakoščič | Georg Segina, Maria Jaklevič |
+| b183 | 24./25. 9. 1884 | Georg | Griblje 32 | Georg Šuštaršič | Anna, roj. Jakoščič | Georg Segina, Maria Jaklevič |
 | b184 | 28. 10. 1884 | (v sili krščen, brez imena) | Griblje 78 | Michael Lozar | Barbara, roj. Starašinič | — |
 | b184 | 31. 10./1. 11. 1884 | Mathias | Griblje 49 | Anton Brodarič | Barbara, roj. Pezdirec | Mathias Dehlič, Anna Šimec |
 | b184 | 20. 11. 1884 | Johann | Griblje 32 | Johann Jaklić | Maria Brinc | Marko Klobučar, Barbara Adlešič |

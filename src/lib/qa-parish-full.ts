@@ -145,8 +145,8 @@ export function parishFullChecks(
     errors.push(`u poroke ≠ ${FULL_UNCERTAINTY.marriage.withUncertain} (${uCount("m")})`);
   if (uCount("d") !== FULL_UNCERTAINTY.death.withUncertain)
     errors.push(`u mrliči ≠ ${FULL_UNCERTAINTY.death.withUncertain} (${uCount("d")})`);
-  if (uCount("b") + uCount("m") + uCount("d") !== 1328)
-    errors.push(`u skupaj ≠ 1328 (${uCount("b") + uCount("m") + uCount("d")})`);
+  if (uCount("b") + uCount("m") + uCount("d") !== 1327)
+    errors.push(`u skupaj ≠ 1327 (${uCount("b") + uCount("m") + uCount("d")})`);
 
   // P1071: zapisi brez hišne številke (hs prazen) = agregati vira
   const nhCount = (s: string) => FULL_RECORDS.filter((r) => r.s === s && r.hs.length === 0).length;
@@ -299,7 +299,7 @@ export function parishFullChecks(
     "P1051: FULL PARISH TRANSCRIPTS OF GRIBLJE 1797–1885 in the museum — baptisms 1586 · marriages 242 (1828–1873) · deaths 1374 · 82 house numbers, 71 in all three series · house mentions only, no genealogical conclusions",
     errors.length === 0,
     errors.length === 0
-      ? "P1051–P1162: 1586/242/1374 ✓ · 82 hiš / 71 v vseh treh ✓ · kazali 812/254 + 1501/272 (prikazanih X/Y, deleži oblik) ✓ · brskalnik in kazalo pododsekov: 3202 vpisov, klikljive povzetne kartice serij/hiš (deleži vpisov), filtri serija/leto/desetletje/mesec/starost/spol/hiša/knjiga/[~]/brez hiše (45)/dvojni krsti (20)/oba iz Gribelj (96) + klikljive oznake serija/leto/hiša/knjiga/[~]/dvojni krst/oba iz Gribelj/starost/spol/mesec ob zapisih + počisti vse + žetoni aktivnih filtrov (tudi iskanje) + prikaži vse + povzetek obdobja/deleža zadetkov + sortiranje, vsote in filter vseh treh serij pri hišah + kazali priimkov in imen v celoti + razčlenitev + sortiranje + CSV (negotovo/mesec/starost/spol/dvojni krst/oba iz Gribelj) + kopiraj povezavo na izbor + kliki knjiga/najstarejši/zanimivosti/desetletje (tudi po serijah, deleži)/sezonskost/demografija/poroke (tudi desetletja)→brskalnik ✓ · demografija 1374 (deleži, skupaj in vsote desetletij) ✓ · sezonskost feb 138 / nov 176 / avg 155 (+ vsote in deleži mesecev) ✓ · [~] mrliči 948 (deleži polj) ✓ · letni potek 89 let (krsti/poroke/mrliči) ✓ · zanimivosti: Krisan 100 + vsoti bolezni ✓ · imena: Maria 247 (deleži oblik) ✓ · poroke: oboje 96/242, ženin 214, nevesta 116 ✓ · verifikator p1065: 46/46 (tudi v CI) ✓ · hiše 1825×matrike: 62 ✓ · README p267 posodobljen (P1156) ✓ · eslint brez opozoril ✓"
+      ? "P1051–P1164: 1586/242/1374 ✓ · 82 hiš / 71 v vseh treh ✓ · kazali 812/254 + 1501/272 (prikazanih X/Y, deleži oblik) ✓ · brskalnik in kazalo pododsekov: 3202 vpisov, klikljive povzetne kartice serij/hiš (deleži vpisov), filtri serija/leto/desetletje/mesec/starost/spol/hiša/knjiga/[~]/brez hiše (45)/dvojni krsti (20)/oba iz Gribelj (96) + klikljive oznake serija/leto/hiša/knjiga/[~]/dvojni krst/oba iz Gribelj/starost/spol/mesec ob zapisih + počisti vse + žetoni aktivnih filtrov (tudi iskanje) + prikaži vse + povzetek obdobja/deleža zadetkov + sortiranje, vsote in filter vseh treh serij pri hišah + kazali priimkov in imen v celoti + razčlenitev + sortiranje + CSV (negotovo/mesec/starost/spol/dvojni krst/oba iz Gribelj) + kopiraj povezavo na izbor + kliki knjiga/najstarejši/zanimivosti/desetletje (tudi po serijah, deleži)/sezonskost/demografija/poroke (tudi desetletja)→brskalnik ✓ · demografija 1374 (deleži, skupaj in vsote desetletij) ✓ · sezonskost feb 138 / nov 176 / avg 155 (+ vsote in deleži mesecev) ✓ · [~] mrliči 948 (deleži polj) ✓ · letni potek 89 let (krsti/poroke/mrliči) ✓ · zanimivosti: Krisan 100 + vsoti bolezni ✓ · imena: Maria 247 (deleži oblik) ✓ · poroke: oboje 96/242, ženin 214, nevesta 116 ✓ · verifikator p1065: 46/46 (tudi v CI) ✓ · hiše 1825×matrike: 62 ✓ · README p267 posodobljen (P1156) ✓ · eslint brez opozoril ✓"
       : errors.join("; "),
   );
 }

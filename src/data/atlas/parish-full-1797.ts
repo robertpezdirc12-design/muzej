@@ -3983,12 +3983,6 @@ export const FULL_SURNAMES_FATHER: FullSurname[] = [
     "to": 1799
   },
   {
-    "surname": "Sušteršič",
-    "count": 1,
-    "from": 1884,
-    "to": 1884
-  },
-  {
     "surname": "Tillak",
     "count": 1,
     "from": 1799,
@@ -4125,6 +4119,12 @@ export const FULL_SURNAMES_FATHER: FullSurname[] = [
     "count": 1,
     "from": 1857,
     "to": 1857
+  },
+  {
+    "surname": "Šuštaršič",
+    "count": 1,
+    "from": 1884,
+    "to": 1884
   }
 ];
 
@@ -4299,7 +4299,7 @@ export interface FullUncertainty { total: number; withUncertain: number; fields:
 export const FULL_UNCERTAINTY: Record<"baptism" | "marriage" | "death", FullUncertainty> = {
   "baptism": {
     "total": 1586,
-    "withUncertain": 240,
+    "withUncertain": 239,
     "fields": [
       {
         "field": "datum",
@@ -4315,7 +4315,7 @@ export const FULL_UNCERTAINTY: Record<"baptism" | "marriage" | "death", FullUnce
       },
       {
         "field": "oce",
-        "count": 45
+        "count": 44
       },
       {
         "field": "mati",
