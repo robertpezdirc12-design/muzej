@@ -81,14 +81,19 @@
 
 ## b110
 
-- **15. 7. 1801** — Georg Brulla [~] (h. 28, m, 7): pokojni: Georg Brulla [~]; vzrok_opomba: Mich. Ostronich [~]
-- **19. 7. 1801** — Anna Jakofschich [~] (h. 36, ž, 3): pokojni: Anna Jakofschich [~]
-- **19. 7. 1801** — Catharina Brulia [~] (h. 37, ž, 1½): pokojni: Catharina Brulia [~]
-- **23. 7. 1801** — Mathe Maletsich [~] (h. 19, m, 3½): pokojni: Mathe Maletsich [~]
-- **26. 7. 1801** — Joanes Straus [~] (h. 5, m, 5): pokojni: Joanes Straus [~]
-- **6. 8. 1801** — Barbara Millek (h. 20, ž, 2 [~]): starost: 2 [~]; vzrok_opomba: Michal Ostronich [~]
-- **27. 8. 1801** — Cath. Deklarich [~] (h. 28, ž, 2½): pokojni: Cath. Deklarich [~]
-- **11. 9. 1801** — Joanes Kirishan [~] (h. 23, m, 7): pokojni: Joanes Kirishan [~]
+**Status: ZAKLJUČENO** (P1165, b110) — 26 polj: **20 POTRJENO, 4 POPRAVEK, 2 OSTANE [~]**
+
+- 15. 7. 1801 — Georg Brulla (»goribal«, h. 28, m, 7): POTRJENO (ime, hiša, starost); *vas zapisana kot varianta Griblje*
+- 19. 7. 1801 — Anna Jakofschich (Grible, h. **36**, ž, 3): POTRJENO (ime, hiša, starost) — vrstica »19 Kresinz 5 Anna Mosser« nad njo ni v registru (vas ni Griblje)
+- 19. 7. 1801 — Catharina Brulia (Grible, h. 37, ž, 1½): POTRJENO (ime, hiša, starost)
+- 23. 7. 1801 — **Chathe Maleſich** (Grible, h. 19, ž, 3½): **POPRAVEK Mathe → Chathe** (ime); hiša in starost POTRJENO
+- 26. 7. 1801 — Joanes Straus (Grible, h. 5, m, 5): POTRJENO (ime, hiša, starost)
+- 6. 8. 1801 — Barbara Millek (grible, h. 20, ž): POTRJENO (ime, hiša, podpis); **starost OSTANE [~]** — v stolpcu je le »½«, »2« ni čitljivo
+- 27. 8. 1801 — **Cath. Deklarh** (Gorible, h. 28, ž, 2½): **POPRAVEK Deklarich → Deklarh**; hiša in starost POTRJENO
+- 11. 9. 1801 — **Joanes Kriſchan** (Grible, h. **29**, m, 7): **POPRAVEK Kirishan → Kriſchan**, **hiša 23 → 29**; starost POTRJENO; **datum OSTANE [~]** (prečrtano 9, nadpisano 17)
+
+**Skupno doslej:** 104 polja — 60 POTRJENO, 16 POPRAVEK, 28 OSTANE [~]
+
 
 ## b111
 

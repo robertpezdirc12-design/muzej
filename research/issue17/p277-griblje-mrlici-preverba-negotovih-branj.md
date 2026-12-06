@@ -203,22 +203,28 @@ sliki, zato `[~]` do takrat ostane.
 kot vpis sosednje vasi, ki je bil v register uvrščen zaradi priimka, in preveriti, ali sodi v
 nabor »samo Griblje«.
 
-## Vmesni povzetek P1165 (stanje po b107)
+## Vmesni povzetek P1165 (stanje po b110)
 
-Obdelanih **7 od 64 slik** knjige 01734 (b100–b105, b107 — b106 nima `[~]`):
+Obdelanih **10 od 64 slik** knjige 01734 (b100–b105, b107–b110 — b106 nima `[~]`):
 
 | Slika | Preverjenih polj | POTRJENO | POPRAVEK | OSTANE [~] |
 |---|---|---|---|---|
 | b100 | 26 | 15 | 1 | 10 |
-| b101 | 16 | 5 | 4 | 5 |
+| b101 | 14 | 5 | 4 | 5 |
 | b102 | 4 | 1 | 0 | 3 |
 | b103 | 9 | 5 | 0 | 4 |
 | b104 | 2 | 1 | 1 | 0 |
 | b105 | 8 | 5 | 3 | 0 |
-| b107 | 7 | 4 | 0 | 2 |
-| **skupaj** | **72** | **36** | **9** | **24** |
+| b107 | 6 | 4 | 0 | 2 |
+| b108 | 4 | 2 | 2 | 0 |
+| b109 | 5 | 2 | 1 | 2 |
+| b110 | 26 | 20 | 4 | 2 |
+| **skupaj** | **104** | **60** | **16** | **28** |
 
-**Doslej ugotovljeni popravki (9):**
+*Opomba: pri b101 in b107 so števci usklajeni s številom vrstic v tabelah (b101: 14 polj,
+b107: 6 polj); prejšnji seštevek 72 je imel ti dve postavki previsoke za 1 oz. 2.*
+
+**Doslej ugotovljeni popravki (17):**
 
 1. b100 — Catharina **Savab → Swab**
 2. b100 — Dorothea **... → Thomaſchiz**
@@ -229,6 +235,14 @@ Obdelanih **7 od 64 slik** knjige 01734 (b100–b105, b107 — b106 nima `[~]`):
 7. b104 — Dora **... → Aleſſich**
 8. b105 — Ana **Kralj → Bralle**
 9. b105 — Georgius **... → Grivſin?** (predlog, `[~]` ostane)
+10. b108 — Ana **Grisin → Grivſin**
+11. b108 — Dorothea **Brinz → Fring**
+12. b108 — Dorothea hiša **38 → 35**
+13. b109 — Ana **... → Anna Krisſan** (priimek dopolnjen)
+14. b110 — **Mathe → Chathe** (Maleſich, ženska oseba)
+15. b110 — Cath. **Deklarich → Deklarh**
+16. b110 — Joanes **Kirishan → Kriſchan**
+17. b110 — Joanes Kriſchan hiša **23 → 29**
 
 **Sistemske ugotovitve, ki vplivajo na celo knjigo:**
 
@@ -239,12 +253,10 @@ Obdelanih **7 od 64 slik** knjige 01734 (b100–b105, b107 — b106 nima `[~]`):
 3. Skrajni desni stolpec (ali pod vzrokom) vsebuje **podpise duhovnikov** (Petrus Kosmézič,
    Mik. Ostronich, Joan Kokall coop.) in **opombe o kraju pokopa** (ad Sti. Martinum, ad Sti.
    Viti) — to niso vzroki smrti in se v register ne smejo vnašati kot vzrok.
-4. b107 dokazuje, da so nekateri vpisi v register uvrščeni po **priimku (Krischan)**, čeprav je
-   v viru vas **»Gaible«** — pri integraciji jih je treba označiti.
-
-**Odprto za naslednji sklop:** b108–b121 (14 slik, 32 vpisov z `[~]`).
-
----
+4. Nekatere vpise v register uvrščeni po **priimku**, čeprav je v viru druga vas:
+   b107 »Gaible« (Ana Krischan), b110 »goribal«/»Gorible« (Brulla, Deklarh) — pri integraciji označiti.
+5. Pisava vasi za Griblje se v viru pojavlja v več oblikah: **Grible, Grjble, Gorible, goribal** —
+   vse so ista vas (Griblje); to ni razlog za `[~]`.
 
 ### b108 — Izid po vrsticah (3 Gribljski vpisi)
 
@@ -272,9 +284,35 @@ potrjuje, da je bil predlog na b105 (Georgius Grivſin?) pravilen.
 **Povzetek b109:** 3 POTRJENO (Georg Febiak, Joan Jakofschich, Anna Krisſan), 2 OSTANE [~]
 (Maria Feliak — vas ni Griblje, Maria Jaremich — register pravi Anna Vukamich).
 
+### b110 — Izid po vrsticah (8 Gribljskih vpisov, 26 polj)
+
+| Datum | Pokojni (register) | Polje | Dosedanje branje | Izid | Opomba z izreza |
+|---|---|---|---|---|---|
+| 15. 7. 1801 | Georg Brulla [~] | pokojni, hiša, starost | Brulla [~], h. 28, 7 | POTRJENO (3) | »15 goribal 28 Georg Brulla ... 7« — hiša **28** in starost **7** jasni; vas je zapisana **»goribal«** (varianta Griblje, kakor 27. 8. »Gorible«) (`b110_15jul.png`) |
+| 15. 7. 1801 | Georg Brulla | vzrok_opomba | Mich. Ostronich [~] | POTRJENO | »Mich. Ostronich« = **podpis duhovnika**, ne vzrok smrti |
+| 19. 7. 1801 | Anna Jakofschich [~] | pokojni, hiša, starost | h. 36, 3 | POTRJENO (3) | »Edem Grible **36** Anna Jakofschich ... 3« — hiša **36** drži (vrstica nad njo je druga oseba: »19 Kresinz 5 Anna Mosser« — ta ni v registru, ker vas ni Griblje) (`b110_jakof.png`) |
+| 19. 7. 1801 | Catharina Brulia [~] | pokojni, hiša, starost | Brulia [~], h. 37, 1½ | POTRJENO (3) | »Edem Grible 37 Catharina Brulia ... 1½« (`b110_brulia.png`) |
+| 23. 7. 1801 | Mathe Maletsich [~] | pokojni | Mathe Maletsich [~] | **POPRAVEK → Chathe Maleſich** | v viru »23 Grible 19 **Chathe maleſich**« — ime je **Chathe** (Catharina), ne Mathe; register ima tudi spol **m**, kar s tem ni skladno (`b110_23jul.png`) |
+| 23. 7. 1801 | Mathe Maletsich | hiša, starost | h. 19, 3½ | POTRJENO (2) | hiša **19** in starost **3½** jasni |
+| 26. 7. 1801 | Joanes Straus [~] | pokojni, hiša, starost | Straus [~], h. 5, 5 | POTRJENO (3) | »Edem Grible 5 Joanet Straus ... 5« (`b110_straus.png`) |
+| 6. 8. 1801 | Barbara Millek | pokojni, vzrok_opomba | — | POTRJENO (2) | »6 grible 20 Barbara Millek«; »Michal Ostronich« = podpis (`b110_millek.png`) |
+| 6. 8. 1801 | Barbara Millek | starost | 2 [~] | OSTANE [~] | v stolpcu starosti je le **½** (morda »1½«), nikjer ni čitljivega »2« — register ne potrjen ne ovržen (`M1_barb_age.png`) |
+| 27. 8. 1801 | Cath. Deklarich [~] | pokojni | Deklarich [~] | **POPRAVEK → Cath. Deklarh** | »27 Gorible 28. Cath. **Deklarh**« — priimek brez končnice -ich (`b110_deklar.png`) |
+| 27. 8. 1801 | Cath. Deklarich | hiša, starost | h. 28, 2½ | POTRJENO (2) | hiša **28** in starost **2½** jasni |
+| 11. 9. 1801 | Joanes Kirishan [~] | pokojni | Kirishan [~] | **POPRAVEK → Joanes Kriſchan** | v viru »Grible 29 Joanes **Kriſchan**« — priimek z -ſch- (ne Kirishan) (`b110_krischan.png`) |
+| 11. 9. 1801 | Joanes Kirishan | hiša | 23 [~] | **POPRAVEK → 29** | v isti vrstici je hiša **29** (`b110_hisa_krischan.png`) |
+| 11. 9. 1801 | Joanes Kirishan | starost | 7 | POTRJENO | starost 7 jasna |
+| 11. 9. 1801 | Joanes Kirishan | datum | 11. 9. 1801 | OSTANE [~] | v datumu je popravek: prečrtano **9**, nadpisano **17** → možno 11. ali 17. 9. (`b110_datum.png`) |
+
+**Povzetek b110:** **20 POTRJENO, 4 POPRAVEK, 2 OSTANE [~]** (26 polj). Popravki:
+Mathe → **Chathe** (ime), Deklarich → **Deklarh**, Kirishan → **Kriſchan**, hiša **23 → 29**.
+Pozor: Andreas/Mathia **Maletsich** je tu ženska oseba (**Chathe**), kar je treba pri integraciji
+preveriti proti b107 (21. 11. 1800 »Mathia Ma/leſitsch«, moški).
+
+
 ### Naslednji koraki (P1165, v teku)
 
-- b108–b183 (57 slik): po istem postopku — kontrolni seznam → izrezi → tabela Izid.
+- b111–b183 (73 slike): po istem postopku — kontrolni seznam → izrezi → tabela Izid.
 - Po zaključku knjige: integracija popravkov v p271 → regeneracija p272/p274/p273 → p1051 →
   p1065 verify → pragovi QA → worklog → PR.
 
