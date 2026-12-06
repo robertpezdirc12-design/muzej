@@ -3935,3 +3935,8 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 
 - Tudi kazalo krstnih imen zdaj ob gumbu pokaže »prikazanih 24 od 75 oblik« oz. vse oblike ob razširitvi (`aria-live`), enak vzorec kot kazali priimkov (P1127).
 - QA 263/263 zeleno; tsc 0, eslint 0 problemov.
+
+### §683 (P1129): Knjige — deleži in žeton poročnega registra
+
+- Žetoni knjig zdaj poleg števila vpisov pokažejo delež svoje serije (npr. 01729: 516 = 32,5 % krstov). Vrstici žetonov je dodan tudi žeton »poročni register: 242 (1828–1873)«, ki odpre vse poroke v brskalniku — poroke v prepisih nimajo signatur knjig, zato prej v tej vrstici niso bile zastopane.
+- QA 263/263 zeleno; tsc 0, eslint 0 problemov.

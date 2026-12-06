@@ -4543,9 +4543,33 @@ function FullTranscripts1797() {
             className="rounded-full border px-2.5 py-1 hover:bg-accent"
             title={t("Prikaži vpise te knjige v brskalniku", "Show this book's records in the browser")}
           >
-            {b.signature}: {b.entries} ({b.from}–{b.to})
+            {b.signature}: {b.entries} (
+            {((b.entries / (b.type === "baptism" ? FULL_TOTALS.baptisms : FULL_TOTALS.deaths)) * 100).toFixed(1).replace(".", lang === "si" ? "," : ".")} %; {b.from}–{b.to})
           </button>
         ))}
+        <button
+          onClick={() => {
+            setSeries("m");
+            setBookFilter("all");
+            setRq("");
+            setHouseFilter(null);
+            setYearFilter(null);
+            setDecadeFilter(null);
+            setMonthFilter("all");
+            setAgeFilter("all");
+            setSexFilter("all");
+            setUncertainOnly(false);
+            setNoHouseOnly(false);
+            setTwinOnly(false);
+            setBothVillageOnly(false);
+            setRecLimit(100);
+            document.getElementById("full-records-browser")?.scrollIntoView({ behavior: "smooth", block: "start" });
+          }}
+          className="rounded-full border px-2.5 py-1 hover:bg-accent"
+          title={t("Prikaži vse poroke v brskalniku (register brez signatur knjig)", "Show all marriages in the browser (register without book signatures)")}
+        >
+          {t("poročni register", "marriage register")}: {FULL_TOTALS.marriages} (1828–1873)
+        </button>
         <button
           onClick={() => {
             setHousesAllSeriesOnly(true);
