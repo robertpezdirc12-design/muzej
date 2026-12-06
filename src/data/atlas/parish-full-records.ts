@@ -22095,8 +22095,8 @@ export const FULL_RECORDS: FullRecord[] = [
       "4"
     ],
     "title": "Maria",
-    "detail": "oče: — · mati: Hellena [~] · botri: Mathias Kohan, Anna Kral",
-    "u": true,
+    "detail": "oče: — · mati: Hellena Strauß · botri: Mathias Kohan, Anna Kral",
+    "u": false,
     "tw": false,
     "mo": 3,
     "ag": null,

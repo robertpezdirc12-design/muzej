@@ -4299,7 +4299,7 @@ export interface FullUncertainty { total: number; withUncertain: number; fields:
 export const FULL_UNCERTAINTY: Record<"baptism" | "marriage" | "death", FullUncertainty> = {
   "baptism": {
     "total": 1586,
-    "withUncertain": 241,
+    "withUncertain": 240,
     "fields": [
       {
         "field": "datum",
@@ -4319,7 +4319,7 @@ export const FULL_UNCERTAINTY: Record<"baptism" | "marriage" | "death", FullUnce
       },
       {
         "field": "mati",
-        "count": 80
+        "count": 79
       },
       {
         "field": "botri",

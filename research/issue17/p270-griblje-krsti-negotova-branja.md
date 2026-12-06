@@ -7,7 +7,7 @@ Pregled je izpeljan iz registra `p269-griblje-krsti-register.csv` (prepis p268, 
 | Knjiga | Vpisov | Vpisov z vsaj enim [~] | [~] pri očetu | [~] pri materi | [~] pri botrih | [~] pri otroku/datumu |
 |---|---:|---:|---:|---:|---:|---:|
 | 01729 | 516 | 58 | 8 | 14 | 40 | 8 |
-| 01730 | 352 | 67 | 15 | 31 | 57 | 2 |
+| 01730 | 352 | 66 | 15 | 30 | 57 | 2 |
 | 01731 | 425 | 114 | 21 | 35 | 95 | 0 |
 | 04104 | 293 | 2 | 1 | 0 | 1 | 0 |
 
@@ -53,7 +53,7 @@ Kontrolni seznam (očetov ali materin priimek negotov/manjka): **145 vpisov**. P
 | 01730 / b005 | 17. 6. 1829 | (brez imena — mrtvorojen [~]) | 22 | — | — | očetov priimek, materin priimek |
 | 01730 / b013 | 25. 6. 1830 | Catharina | 1 | Marcus Jurajščič | Margaretha Jurajščič [~] | materin priimek |
 | 01730 / b021 | 17. 2. 1832 | Mathias | 6 | Joseph Jakoščič | Katharina [~] | materin priimek |
-| 01730 / b029 | 9. 3. 1834 | Maria | 4 | — | Hellena [~] | očetov priimek, materin priimek |
+| 01730 / b029 | 9. 3. 1834 | Maria | 4 | — | Hellena Strauß | očetov priimek |
 | 01730 / b044 | 5. 7. 1836 | Anna | 19 | (oče ni vpisan) | Anna Šimič | očetov priimek |
 | 01730 / b063 | 7. 4. 1839 | Georg (nezakonski) | 67 | (oče ni vpisan) | Anna [~] | očetov priimek, materin priimek |
 | 01730 / b076 | 9. 11. 1840 | Josepha (nezakonska) | 64 | Christian [~] | Theresia Ziegler | očetov priimek |

@@ -61,6 +61,70 @@ OSTANE [~] (razlog) / V VIRU MANJKA.
 
 Naslednje: knjiga 01730 (seznam se nadaljuje), nato 01731 in 04104.
 
+## Knjiga 01730 (P1162)
+
+| Slika | Datum / otrok | Polje | Dosedanje branje | Izid | Opomba z izreza |
+|---|---|---|---|---|---|
+| b005 | 17. 6. 1829 (mrtvorojen) | oče + mati | — | V VIRU MANJKA | čez oba stolpca staršev je le pripis o mrtvorojenosti; starša nista vpisana |
+| b013 | 25. 6. 1830 Catharina | mati | Margaretha Jurajščič [~] | OSTANE [~] | v viru priimek ni Jurajščič: skelet »Pasdephizh« (začetnica P/G negotova) |
+| b021 | 17. 2. 1832 Mathias | mati | Katharina [~] | OSTANE [~] | skelet »Schimentz« (začetni Sch/Ch negotov) |
+| b029 | 9. 3. 1834 Maria | oče | — | V VIRU MANJKA | stolpec Vater prazen (črtica); oče ni vpisan |
+| b029 | 9. 3. 1834 Maria | mati | Hellena [~] | POTRJENO | »Hellena Strauß« — prvi poskus priimka prečrtan, pod njim črkovno berljiv »Strauß« |
+| b044 | 5. 7. 1836 Anna | oče | (oče ni vpisan) | V VIRU MANJKA | stolpec Vater prazen; pri materi pripis o službi (»…Tochter und Magd«), oče ni vpisan |
+| b063 | 7. 4. 1839 Georg (nezakonski) | oče | (oče ni vpisan) | V VIRU MANJKA | stolpec Vater prazen; oče ni vpisan |
+| b063 | 7. 4. 1839 Georg (nezakonski) | mati | Anna [~] | OSTANE [~] | skelet »Shupizh« + daljši pripis (status/kraj) ni zanesljivo berljiv |
+| b076 | 9. 11. 1840 Josepha (nezakonska) | oče | Christian [~] | OSTANE [~] | v stolpcu Vater je le lastnoročna nemška izjava/priznanje očeta (druga roka, Kurrent); podpis ni zanesljivo berljiv |
+| b087 | 23. 1. 1842 Michael (nezakonski) | oče | (oče ni vpisan) | V VIRU MANJKA | stolpec Vater prazen; oče ni vpisan |
+| b103 | 2. 5. 1844 Maria (nezakonska) | oče | (oče ni vpisan) | V VIRU MANJKA | stolpec Vater prazen; oče ni vpisan |
+| b108 | 10. 1. 1845 Maria | oče | (oče ni vpisan) | V VIRU MANJKA | stolpec Vater prazen; oče ni vpisan |
+| b113 | 4. 8. 1845 Jakob | oče | — (oče ni vpisan) | V VIRU MANJKA | stolpec Vater prazen; oče ni vpisan |
+| b113 | 31. 8. 1845 Anna | oče + mati | [~] / Anna [~] | OSTANE [~] | oče: skelet »Wied/Ried…«; materin priimek v viru prečrtan, nadomestni zapis neberljiv |
+| b119 | 24. 1. 1846 Maria | mati | Maria [~] | OSTANE [~] | skelet »Slavi…« v Kurrentu ni zanesljivo berljiv |
+| b121 | 18. 3. 1846 Georg | oče + mati | Mathias [~] / Maria [~] | OSTANE [~] | Kurrent: oče skelet »La…«, mati »De/Do…« — ni zanesljivo berljivo |
+| b122 | 31. 5. 1846 Maria in Anna (dvojčici) | mati | Barbara [~] | OSTANE [~] | skelet »Schini…« v Kurrentu ni zanesljivo berljiv |
+| b125 | 1. 9. 1846 Michael | mati | Katharina [~] | OSTANE [~] | Kurrent, skelet »L…d…« ni zanesljivo berljiv |
+| b125 | 13. 9. 1846 Katharina | oče + mati | Johann [~] / Maria [~] | OSTANE [~] | Kurrent; priimka nista zanesljivo berljiva |
+| b125 | 17. 9. 1846 Anna | oče + mati | Martin [~] / Katharina [~] | OSTANE [~] | Kurrent; priimka nista zanesljivo berljiva |
+| b126 | 4. 10. 1846 Maria | mati | Margaretha [~] | OSTANE [~] | Kurrent; priimek ni zanesljivo berljiv |
+| b126 | 6. 10. 1846 Maria | mati | Maria [~] | OSTANE [~] | Kurrent; priimek ni zanesljivo berljiv |
+| b126 | 18. 10. 1846 Lukas (nezakonski) | oče | — (nezakonski) | V VIRU MANJKA | stolpec Vater prazen; oče ni vpisan |
+| b126 | 18. 10. 1846 Lukas (nezakonski) | mati | Anna [~] | OSTANE [~] | Kurrent; priimek ni zanesljivo berljiv |
+| b127 | 15. 11. 1846 Nikolaus (nezakonski) | oče | — (nezakonski) | V VIRU MANJKA | vpis očeta v stolpcu Vater je v viru prečrtan; mati Katharina, priimek (skelet »Str…«) ostane [~] |
+| b127 | 20. 11. 1846 Katharina | oče + mati | Mathias [~] / Maria [~] | OSTANE [~] | Kurrent; priimka nista zanesljivo berljiva (vpisa sta na sliki b128) |
+| b129 | 8. 12. 1846 Maria | oče + mati | Mathias [~] / Margaretha [~] | OSTANE [~] | Kurrent; priimka nista zanesljivo berljiva |
+| b130 | 28. 12. 1846 Kaspar (nezakonski) | oče | — (nezakonski) | V VIRU MANJKA | stolpec Vater prazen; oče ni vpisan |
+| b131 | 7. 2. 1847 Katharina | mati | Katharina [~] | OSTANE [~] | Kurrent; priimek ni zanesljivo berljiv |
+| b132 | 2. 3. 1847 Maria (nezakonska) | oče | — (nezakonski) | OSTANE [~] | vrstice na razprtini ni mogoče zanesljivo povezati z vpisom (sosednja vrstica Anton Novak / Anna Gregorič); izida ni mogoče potrditi |
+| b133 | 13. 3. 1847 Maria | mati | Maria [~] | OSTANE [~] | Kurrent; priimek ni zanesljivo berljiv |
+| b133 | 14. 3. 1847 Maria | mati | Anna [~] | OSTANE [~] | Kurrent, skelet »Scha…« ni zanesljivo berljiv |
+| b134 | 15. 5. 1847 Anton | oče | Johann [~] | OSTANE [~] | Kurrent; priimek ni zanesljivo berljiv |
+| b134 | 20. 5. 1847 Anton | mati | Katharina [~] | OSTANE [~] | Kurrent; priimek ni zanesljivo berljiv |
+| b135 | 3. 6. 1847 Maria | oče + mati | Markus [~] / Anna [~] | OSTANE [~] | Kurrent; priimka nista zanesljivo berljiva |
+| b136 | 17. 7. 1847 Anna | oče | Lorenz [~] | OSTANE [~] | Kurrent z dodatnim pripisom (stan/kraj); priimek ni zanesljivo berljiv |
+| b137 | 27. 8. 1847 Mathias | mati | Maria [~] | OSTANE [~] | Kurrent; priimek ni zanesljivo berljiv |
+| b138 | 12. 10. 1847 Thomas | oče + mati | Jakob [~] / Maria [~] | OSTANE [~] | Kurrent; priimka nista zanesljivo berljiva |
+| b138 | 14. 10. 1847 Mathias | mati | Katharina [~] | OSTANE [~] | Kurrent; priimek ni zanesljivo berljiv |
+| b138 | 19. 10. 1847 Johann | oče + mati | Joseph [~] / Anna [~] | OSTANE [~] | Kurrent; priimka nista zanesljivo berljiva (vpis na sliki b139) |
+| b138 | 21. 10. 1847 Nikolaus | mati | Katharina [~] | OSTANE [~] | Kurrent, skelet »Tom…« ni zanesljivo berljiv (vpis na sliki b139) |
+| b140 | 15. 11. 1847 Katharina | oče + mati | Johann [~] / Katharina [~] | OSTANE [~] | Kurrent; priimka nista zanesljivo berljiva |
+| b141 | 8. 12. 1847 Agnes | mati | Maria [~] | OSTANE [~] | Kurrent; priimek ni zanesljivo berljiv |
+| b142 | 25. 12. 1847 Johann | oče + mati | Michael [~] / Maria [~] | OSTANE [~] | Kurrent; priimka nista zanesljivo berljiva |
+| b142 | 28. 12. 1847 Maria | oče + mati | Nicolaus [~] / Maria [~] | OSTANE [~] | Kurrent; priimka nista zanesljivo berljiva |
+
+### Povzetek knjige 01730 (42 kontrolnih vpisov)
+
+- **POTRJENO (1 polje):** mati Maria-e (b029) = **Strauß** (prečrtani prvi poskus, pod njim berljivi »Strauß«) — oznaka [~] se lahko umakne.
+- **V VIRU MANJKA:** oče ni vpisan (prazen stolpec Vater) pri b029, b044, b063, b087, b103, b108, b113 Jakob, b126 Lukas, b130; pri b127 Nikolaus je vpis očeta v viru prečrtan; starša mrtvorojenega (b005) nista vpisana.
+- **OSTANE [~] (večina):** prevladujeta dva vzroka — (i) latinski zapisi 1829–1845 z nečitljivim skeletom priimka (b013 »Pasdephizh«, b021 »Schimentz«, b063 »Shupizh«, b076 lastnoročna nemška izjava očeta); (ii) Kurrent 1846–1847 (vpisi b119–b142), kjer priimkov tudi na 340-% povečavi ni mogoče zanesljivo črkovati. Pri b113 (31. 8.) je materin priimek v viru prečrtan, pri b132 vrstice ni mogoče zanesljivo povezati z vpisom.
+- Opomba k slikam: v raztežaju 1846–1847 so nekateri vpisi v prepisu označeni z zaporedno številko slike, dejansko pa so na naslednji sliki (npr. b127 → b128, b138 → b139); v tabeli je to pri teh vpisih zabeleženo.
+
+### Integracija popravka (P1162)
+
+Potrjeno branje Strauß (b029) je vneseno v prepis `p268-griblje-krsti-1to1.md`; register in
+izpeljanke so regenerirani (`p270_build_derived.py`): vpisov z [~] v knjigi 01730 zdaj 66.
+Spletni podatki so regenerirani (`p1051_build_parish_full.py`), verifikator p1065 zelen;
+negotovih vpisov skupaj zdaj 1328. Naslednje: knjiga 01731, nato 04104.
+
 ### Integracija popravkov (P1161)
 
 Potrjena branja (Hombitsch, Kreimanin, Chomitsch, Kopez) in popravek Shunibitsch so vneseni v

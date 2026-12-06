@@ -133,7 +133,7 @@ Na b025 ni gribljskih vpisov.
 |---|---|---|---|---|---|---|
 | b029 | 7. 3. 1834 | Mathias | Griblje 45 | Georg Strauss | Anna Dragoš | Peter Vuk, Barbara Strucelj |
 | b029 | 9. 3. 1834 | Peter | Griblje 64 | Georg Pošek | Dorothea Brinc | Mathias Pidirz, Anna Malešič |
-| b029 | 9. 3. 1834 | Maria | Griblje 4 | — | Hellena [~] | Mathias Kohan, Anna Kral |
+| b029 | 9. 3. 1834 | Maria | Griblje 4 | — | Hellena Strauß | Mathias Kohan, Anna Kral |
 | b029 | 26. 4. 1834 | Georg | Griblje 35 | Nicolaus Krišan | Catharina Filak | Nicolaus Milič, Maria Russ |
 | b030 | 4. 5. 1834 | Peter | Griblje 24 | Mathias Brinc | Maria Deklič | Georg Krišan, Catharina Munič |
 | b030 | 22. 5. 1834 | Peter | Griblje 18 | Peter Šimic | Maria Sterbenc | **Mathias Pidirz** (boter), Barbara Jakoščič |
