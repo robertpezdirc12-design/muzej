@@ -9053,3 +9053,8 @@ Branje s22 (534595 B, 2123×1500, md5 **e66f3d8aa2ede04a793bc99f745641a1**) — 
 
 - **UI:** kartice `[~]` pokažejo delež vpisov z vsaj enim `[~]` (%), polja imajo berljive dvojezične oznake namesto imen stolpcev CSV.
 - **QA:** **263/263 zeleno**; tsc 0, eslint 0 problemov. (Veja pred tem obnovljena na `origin/main` po vrnitvi okolja na bazni commit; stash z varnostno kopijo baznega stanja.)
+
+## P1118 — DOKUMENTACIJA POSODOBLJENA NA P1117 — 2026-12-05
+
+- **Gradivo:** `p267-griblje-README.md` (Spletni muzej) in `p272` povzetek opisujeta integracijo P1051–P1117.
+- **QA:** **263/263 zeleno**; tsc 0 napak.
