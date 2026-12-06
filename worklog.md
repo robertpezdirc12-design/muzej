@@ -9018,3 +9018,8 @@ Branje s22 (534595 B, 2123×1500, md5 **e66f3d8aa2ede04a793bc99f745641a1**) — 
 
 - **Gradivo:** `p267-griblje-README.md` (Spletni muzej) in `p272` povzetek opisujeta celotno integracijo P1051–P1109.
 - **QA:** **263/263 zeleno**; verifikator 42/42; tsc 0 napak.
+
+## P1111 — KLIKLJIVE OZNAKE OB ZAPISIH — 2026-12-05
+
+- **UI:** ob zapisih so klikljive hišne številke (filter hiše) ter oznaki `[~]` in »dvojni krst« (vklop pripadajočega filtra).
+- **QA:** nova kontrola `hs` ⊆ 82 hiš; **263/263 zeleno**; tsc 0, eslint 0 problemov.

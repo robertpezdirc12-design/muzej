@@ -5532,16 +5532,43 @@ function FullTranscripts1797() {
                 </span>
                 <span className="font-medium tabular-nums">{r.date}</span>
                 <span className="[overflow-wrap:anywhere]">{r.title}</span>
-                {r.house && <span className="text-xs text-muted-foreground">h. {r.house}</span>}
+                {r.hs.map((h) => (
+                  <button
+                    key={h}
+                    onClick={() => {
+                      setHouseFilter(h);
+                      setRecLimit(100);
+                    }}
+                    className="rounded bg-primary/10 px-1.5 py-0.5 text-[10px] font-semibold text-primary hover:bg-accent"
+                    title={t("Prikaži vse vpise hiše", "Show all records for this house")}
+                  >
+                    h. {h}
+                  </button>
+                ))}
+                {r.house && r.hs.length === 0 && <span className="text-xs text-muted-foreground">h. {r.house}</span>}
                 {r.u && (
-                  <span className="rounded bg-orange-600/15 px-1.5 py-0.5 text-[10px] font-semibold text-orange-700" title={t("Vsebuje negotovo branje", "Contains an uncertain reading")}>
+                  <button
+                    onClick={() => {
+                      setUncertainOnly(true);
+                      setRecLimit(100);
+                    }}
+                    className="rounded bg-orange-600/15 px-1.5 py-0.5 text-[10px] font-semibold text-orange-700 hover:bg-orange-600/25"
+                    title={t("Vsebuje negotovo branje — prikaži vse take zapise", "Contains an uncertain reading — show all such records")}
+                  >
                     [~]
-                  </span>
+                  </button>
                 )}
                 {r.tw && (
-                  <span className="rounded bg-sky-600/15 px-1.5 py-0.5 text-[10px] font-semibold text-sky-700" title={t("Eden od dveh krstov isti dan istemu paru", "One of two baptisms on the same day to the same parents")}>
+                  <button
+                    onClick={() => {
+                      setTwinOnly(true);
+                      setRecLimit(100);
+                    }}
+                    className="rounded bg-sky-600/15 px-1.5 py-0.5 text-[10px] font-semibold text-sky-700 hover:bg-sky-600/25"
+                    title={t("Eden od dveh krstov isti dan istemu paru — prikaži vse dvojne krste", "One of two baptisms on the same day to the same parents — show all double baptisms")}
+                  >
                     {t("dvojni krst", "double baptism")}
-                  </span>
+                  </button>
                 )}
               </div>
               {r.detail && <div className="mt-0.5 text-xs text-muted-foreground [overflow-wrap:anywhere]">{r.detail}</div>}
