@@ -155,11 +155,16 @@
 
 ## b118
 
-- **21. 5. 1806** — Georgius Klobuchar [~] (h. 45, m, ¼): pokojni: Georgius Klobuchar [~]
-- **27. 5. 1806** — Gregorius Pozderoz [~] (h. 38, m, 94): pokojni: Gregorius Pozderoz [~]
-- **28. 5. 1806** — Petrus Jakovich [~] (h. 8, m, 3): pokojni: Petrus Jakovich [~]; vzrok_opomba: »Petri f.« [~]
-- **2. 7. 1806** — Joannes Pozderz [~] (h. 24, m, 2): pokojni: Joannes Pozderz [~]; vzrok_opomba: »Joannis Pozderz filius« [~]
-- **14. 8. 1806** — Joannes [~] (h. 12, m, 2): pokojni: Joannes [~]; vzrok_opomba: »Nicolai … f.« [~]
+**Status: ZAKLJUČENO** (P1165, b118) — 15 polj: **11 POTRJENO, 3 POPRAVEK, 1 delno**
+
+- 21. 5. 1806 — Georgius Klobuchar (Griblle, h. **4/5→45**, m, ¼): POTRJENO (ime, starost); hiša zapisana kot »4/5«
+- 27. 5. 1806 — **Mergaretha** (v registru »Gregorius Pozderoz«) (**Kloster**, h. **38 → 44**, ž, 94): **POPRAVEK hiša**, ime v viru žensko; **vas Kloster, ne Griblje**
+- 28. 5. 1806 — Petrus Jakopisch (v registru Jakovich) (Griblle, h. 8, m, 3): POTRJENO (hiša, starost); priimek v viru **Jakopisch**
+- 2. 7. 1806 — Joannes Pozderz (Griblle, h. **24 → 21**, m, 2): **POPRAVEK hiša**; »f. Joannis Pozderz« = ime očeta
+- 14. 8. 1806 — Petrus Kralj (v registru »Joannes«) (Griblle, h. **12 → 13**, m): **POPRAVEK hiša**
+
+**Skupno doslej:** 171 polj — 119 POTRJENO, 22 POPRAVEK, 30 OSTANE [~]
+
 
 ## b119
 

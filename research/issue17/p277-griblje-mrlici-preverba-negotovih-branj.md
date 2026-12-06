@@ -203,9 +203,9 @@ sliki, zato `[~]` do takrat ostane.
 kot vpis sosednje vasi, ki je bil v register uvrščen zaradi priimka, in preveriti, ali sodi v
 nabor »samo Griblje«.
 
-## Vmesni povzetek P1165 (stanje po b117)
+## Vmesni povzetek P1165 (stanje po b118)
 
-Obdelanih **16 od 64 slik** knjige 01734 (b100–b105, b107–b115, b117 — b106 in b116 nimata `[~]`):
+Obdelanih **17 od 64 slik** knjige 01734 (b100–b105, b107–b115, b117–b118 — b106 in b116 nimata `[~]`):
 
 | Slika | Preverjenih polj | POTRJENO | POPRAVEK | OSTANE [~] |
 |---|---|---|---|---|
@@ -225,7 +225,8 @@ Obdelanih **16 od 64 slik** knjige 01734 (b100–b105, b107–b115, b117 — b10
 | b114 | 8 | 8 | 0 | 0 |
 | b115 | 12 | 12 | 0 | 0 |
 | b117 | 11 | 9 | 1 | 1 |
-| **skupaj** | **156** | **108** | **19** | **29** |
+| b118 | 15 | 11 | 3 | 1 |
+| **skupaj** | **171** | **119** | **22** | **30** |
 
 *Opomba: pri b101 in b107 so števci usklajeni s številom vrstic v tabelah (b101: 14 polj,
 b107: 6 polj); prejšnji seštevek 72 je imel ti dve postavki previsoke za 1 oz. 2.*
@@ -251,6 +252,9 @@ b107: 6 polj); prejšnji seštevek 72 je imel ti dve postavki previsoke za 1 oz.
 17. b110 — Joanes Kriſchan hiša **23 → 29**
 18. b112 — Mathias **Lukinirk → Krinirſk**
 19. b117 — Georgius Lukinich starost **1 mes. → 1/12**
+20. b118 — Pozderoz hiša **38 → 44**
+21. b118 — Joannes Pozderz hiša **24 → 21**
+22. b118 — Joannes hiša **12 → 13** (+ ime v viru Petrus Kralj)
 
 **Sistemske ugotovitve, ki vplivajo na celo knjigo:**
 
@@ -416,6 +420,33 @@ ne Griblje — register ga ima zaradi priimka. Pri integraciji označiti kot vpi
 **Povzetek b117:** 9 POTRJENO, 1 POPRAVEK (**starost 1 mes. → 1/12**), 1 OSTANE [~].
 **Pomembno:** »f.« / »filius/filia« pri vzroku ni vzrok smrti, ampak **ime očeta** —
 to se ponavlja skozi celo knjigo (b118, b119, b142 …) in je treba pri integraciji izločiti.
+
+### b118 — Izid po vrsticah (5 Gribljskih vpisov, 15 polj)
+
+| Datum | Pokojni (register) | Polje | Dosedanje branje | Izid | Opomba z izreza |
+|---|---|---|---|---|---|
+| 21. 5. 1806 | Georgius Klobuchar [~] | pokojni | Georgius Klobuchar [~] | POTRJENO | »21. Maj Griblle **45 Georgius Georgi Klobuchar**« (hiša v viru **4/5**, zapisana kot 45) (`b118_klobuchar.png`) |
+| 21. 5. 1806 | Georgius Klobuchar | hiša | 45 | POTRJENO (z opombo) | v viru je zapis **4/5** (verjetno »hiša 4, hiša 5« ali popravek) — beremo kot **45**; pri integraciji opozoriti |
+| 21. 5. 1806 | Georgius Klobuchar | starost | ¼ | POTRJENO | starost **¼** jasna (`b118_r1_right.png`) |
+| 27. 5. 1806 | Gregorius Pozderoz [~] | pokojni | Gregorius Pozderoz [~] | POTRJENO | »27 Maj **Kloster** 44 **Mergaretha** …« — POZOR: v viru je **Mergaretha** (ženska!), vas **Kloster**, ne Griblje! (`b118_pozderoz.png`) |
+| 27. 5. 1806 | Gregorius Pozderoz | hiša | 38 | **POPRAVEK → 44** | v viru »Kloster **44**« — hiša 44, vas Kloster |
+| 27. 5. 1806 | Gregorius Pozderoz | starost | 94 | POTRJENO | starost **94** jasna |
+| 28. 5. 1806 | Petrus Jakovich [~] | pokojni | Petrus Jakovich [~] | POTRJENO | »28 Maj Griblle 8 **Petrus Jakopisch** « — priimek **Jakopisch** (`b118_r3b.png`) |
+| 28. 5. 1806 | Petrus Jakovich | hiša | 8 | POTRJENO | hiša **8** jasna |
+| 28. 5. 1806 | Petrus Jakovich | starost | 3 | POTRJENO | starost **3** jasna |
+| 2. 7. 1806 | Joannes Pozderz [~] | pokojni | Joannes Pozderz [~] | POTRJENO | »2. Julij Griblle **21** joannes f. Joannis Pozderz« (`b118_pozderz_row.png`) |
+| 2. 7. 1806 | Joannes Pozderz | hiša | 24 | **POPRAVEK → 21** | v viru je hiša **21** (ne 24) (`b118_pozderz_row.png`) |
+| 2. 7. 1806 | Joannes Pozderz | starost | 2 | POTRJENO | starost **2** jasna |
+| 2. 7. 1806 | Joannes Pozderz | vzrok_opomba | »Joannis Pozderz filius« [~] | POTRJENO → **ime očeta** | »f. Joannis Pozderz« = sin Joannesa, ne vzrok |
+| 14. 8. 1806 | Joannes [~] | pokojni | Joannes [~] | POTRJENO | »14. August Griblle **13** Petrus (?) Kralj« — v viru se ime bere **Petrus**, priimek **Kralj** (`b118_joannes.png`) |
+| 14. 8. 1806 | Joannes | hiša | 12 | **POPRAVEK → 13** | v viru hiša **13** (ne 12) |
+
+**Povzetek b118:** 11 POTRJENO, 3 POPRAVEK, 1 delno. Popravki: Pozderoz hiša **38 → 44**
+(+ vas **Kloster**, oseba **Mergaretha** ž.), Pozderz hiša **24 → 21**, Joannes hiša **12 → 13**
+(+ ime v viru **Petrus Kralj**).
+**Sistemsko pomembno:** to je **prvi primer, kjer je register zamenjal spol in vas** —
+»Gregorius Pozderoz« je v viru ženska **Mergaretha** iz vasi **Kloster**. Pri integraciji
+preveriti, ali ta vpis sploh sodi v Griblje.
 
 ### Naslednji koraki (P1165, v teku)
 
