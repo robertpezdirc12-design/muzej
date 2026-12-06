@@ -57,7 +57,7 @@ Zaključni QA obeh serij je dokumentiran v `p267-pilot-notes.md` (krsti §437, m
 
 ---
 
-## Spletni muzej (integracija P1051–P1138)
+## Spletni muzej (integracija P1051–P1140)
 
 Vsi zgornji prepisi so zdaj objavljeni tudi v spletnem muzeju (zavihek **Matrike** → odsek »Polni prepis matrik Gribelj 1797–1885«, dopolnjeno v zavihku **Hiše**). Dolgi odsek ima pod uvodom navigacijsko kazalo enajstih pododsekov (tudi Letni potek) z gladkim pomikom do sidrnih naslovov, na koncu brskalnika pa gumb »Nazaj na kazalo pododsekov«:
 
@@ -65,7 +65,7 @@ Vsi zgornji prepisi so zdaj objavljeni tudi v spletnem muzeju (zavihek **Matrike
 - demografski pregled mrličev (starostne skupine z deleži in spol po desetletjih s seštevno vrstico — stolpci in celice so klikljivi do zapisov) — opis prepisov, ne rekonstrukcija prebivalstva,
 - izvor zakoncev pri porokah (koliko vpisov ima gribljevsko hišno številko ženina/neveste; kartici »oboje iz Gribelj« in »brez obeh« ter desetletni žetoni so klikljivi, kartice in žetoni pa pokažejo tudi deleže porok),
 - zanimivosti iz prepisov (vse klikljive do zapisov): najstarejši pokojni, omembe Cholera in Blattern po letih in skupaj, trojni mrliški zapis (Stukler 1836), dvojni krsti isti dan istemu paru,
-- kazalo krstnih imen otrok (oblike dobesedno, brez združevanja) in kazali priimkov pokojnih ter očetov (klik na priimek filtrira zapise; gumba prikažeta vse oblike — 75 imen, 254 + 271 priimkov),
+- kazalo krstnih imen otrok (oblike dobesedno, brez združevanja; vsaka oblika z deležem krstov z imenom) in kazali priimkov pokojnih ter očetov (klik na priimek filtrira zapise; vsaka oblika z deležem vpisov svojega kazala; gumba prikažeta vse oblike — 75 imen, 254 + 271 priimkov),
 - tabela 82 hiš skozi tri serije (sortiranje po številki, številu omemb ali prvem letu omembe; filter »samo v vseh treh serijah«; povzetek in vsote prikazanega izbora; gumb »vpisi« odpre zapise hiše); v zavihku Hiše ima tabela protokola 1825 stolpec omemb v matrikah 1797–1885 (prekrivanje številk 62 od 82; klik na štetje odpre zapise hiše — enaka številka ne pomeni iste stavbe/rodbine),
 - pregled negotovih branj `[~]` po serijah in poljih z deleži vpisov serije pri vsakem polju (gumb »prikaži v brskalniku« pri vsaki seriji),
 - **brskalnik vseh 3202 vpisov** s filtri (serija, leto, desetletje, mesec, starostna skupina in spol ob smrti, hiša, knjiga, samo negotova branja `[~]`, samo brez hišne številke, samo dvojni krsti isti dan, samo oba zakonca iz Gribelj, besedilo), žetoni aktivnih filtrov in gumbom »počisti vse filtre«, razčlenitvijo zadetkov po serijah z obdobjem zadetkov in deležem vseh vpisov, sortiranjem (starejši/novejši najprej) in gumboma »Prikaži več«/»Prikaži vse«, oznakama `[~]` in »dvojni krst« ob zapisih, povezavo na izvirni sken na Matricula Online ter izvozom izbora v CSV (stolpci tudi mesec, starostna skupina, spol, dvojni krst, oba iz Gribelj, negotovo; ime datoteke odraža aktivne filtre). Vanj vodijo kliki iz vseh agregatov zgoraj (knjige, leta, desetletja, meseci, demografija, poroke, hiše, priimki, imena, negotova branja, zanimivosti), vsak posamezen zapis pa je izhodišče za filtriranje po seriji, letu, hiši, knjigi, negotovih branjih in dvojnih krstih.

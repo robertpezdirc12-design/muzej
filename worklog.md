@@ -9168,3 +9168,8 @@ Branje s22 (534595 B, 2123×1500, md5 **e66f3d8aa2ede04a793bc99f745641a1**) — 
 
 - **UI:** oblike v kazalih priimkov pokažejo delež vpisov kazala (812 oz. 1500), krstna imena delež od 1578 krstov z imenom.
 - **QA:** **263/263 zeleno**; tsc 0, eslint 0 problemov.
+
+## P1141 — DOKUMENTACIJA POSODOBLJENA NA P1140 — 2026-12-06
+
+- **Gradivo:** `p267-griblje-README.md` (Spletni muzej) in `p272` povzetek opisujeta integracijo P1051–P1140 (deleži oblik v kazalih).
+- **QA:** **263/263 zeleno**; tsc 0 napak.

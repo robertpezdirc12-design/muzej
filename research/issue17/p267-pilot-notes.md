@@ -3995,3 +3995,8 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 
 - Vsaka oblika v kazalih priimkov zdaj poleg števila pokaže delež vpisov svojega kazala (pokojni: imenovalec 812, npr. Pezdirc 71 = 8,7 %; očetje: 1500, npr. Brinc 99 = 6,6 %), v kazalu krstnih imen pa delež krstov z berljivim imenom (1578, npr. Maria 247 = 15,7 %). Oblike še naprej niso združene in iz deležev ne sledi sklep o istovetnosti oseb.
 - QA 263/263 zeleno; tsc 0, eslint 0 problemov.
+
+### §695 (P1141): Dokumentacija posodobljena na stanje P1140
+
+- Oddelek »Spletni muzej« v `p267-griblje-README.md` (integracija P1051–P1140) in oddelek o spletni objavi v povzetku `p272` zdaj omenjata deleže oblik v kazalih priimkov (imenovalca 812 in 1500) in krstnih imen (1578).
+- QA 263/263 zeleno; tsc 0 napak.
