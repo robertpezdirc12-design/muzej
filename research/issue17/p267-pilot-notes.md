@@ -3970,3 +3970,8 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 
 - Oddelek »Spletni muzej« v `p267-griblje-README.md` (integracija P1051–P1134) in oddelek o spletni objavi v povzetku `p272` zdaj pravilno navajata kazalo enajstih pododsekov — po P1134 vsebuje tudi Letni potek.
 - QA 263/263 zeleno; tsc 0 napak.
+
+### §690 (P1136): Deleži na povzetnih karticah serij
+
+- Povzetne kartice serij na vrhu odseka zdaj pod številom pokažejo delež vseh 3202 vpisov (krsti 49,5 %, poroke 7,6 %, mrliči 42,9 %); kartica hišnih številk pod številom navede, koliko hiš nastopa v vseh treh serijah (71 od 82). Kliki kartic so nespremenjeni.
+- QA 263/263 zeleno; tsc 0, eslint 0 problemov.

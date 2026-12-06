@@ -4525,6 +4525,11 @@ function FullTranscripts1797() {
           >
             <div className="text-2xl font-semibold tabular-nums">{n}</div>
             <div className="text-xs text-muted-foreground">{label}</div>
+            <div className="text-[11px] tabular-nums text-muted-foreground">
+              {action === "houses"
+                ? `${FULL_TOTALS.housesAllSeries} ${t("v vseh treh serijah", "in all three series")}`
+                : `${((n / FULL_RECORDS.length) * 100).toFixed(1).replace(".", lang === "si" ? "," : ".")} % ${t("vseh vpisov", "of all records")}`}
+            </div>
           </button>
         ))}
       </div>
