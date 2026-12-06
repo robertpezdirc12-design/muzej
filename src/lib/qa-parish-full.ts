@@ -183,6 +183,13 @@ export function parishFullChecks(
     if (termHits("Cholera", c.y) !== c.count) errors.push(`Cholera ${c.y}: ${termHits("Cholera", c.y)} ≠ ${c.count}`);
   for (const c of FULL_HIGHLIGHTS.blattern)
     if (termHits("Blattern", c.y) !== c.count) errors.push(`Blattern ${c.y}: ${termHits("Blattern", c.y)} ≠ ${c.count}`);
+  // P1125: klikljivi vsoti vseh let = vsota letnih omemb
+  const totalTerm = (term: string) =>
+    FULL_RECORDS.filter((r) => r.s === "d" && `${r.title} ${r.detail} ${r.date} ${r.book} h. ${r.house}`.toLowerCase().includes(term.toLowerCase())).length;
+  if (totalTerm("Cholera") !== FULL_HIGHLIGHTS.cholera.reduce((a, c) => a + c.count, 0))
+    errors.push(`Cholera skupaj: ${totalTerm("Cholera")} ≠ ${FULL_HIGHLIGHTS.cholera.reduce((a, c) => a + c.count, 0)}`);
+  if (totalTerm("Blattern") !== FULL_HIGHLIGHTS.blattern.reduce((a, c) => a + c.count, 0))
+    errors.push(`Blattern skupaj: ${totalTerm("Blattern")} ≠ ${FULL_HIGHLIGHTS.blattern.reduce((a, c) => a + c.count, 0)}`);
   for (const m of FULL_HIGHLIGHTS.multipleDeaths) {
     const y = Number(m.date.split(" ").pop());
     const hits = FULL_RECORDS.filter(
@@ -283,7 +290,7 @@ export function parishFullChecks(
     "P1051: FULL PARISH TRANSCRIPTS OF GRIBLJE 1797–1885 in the museum — baptisms 1586 · marriages 242 (1828–1873) · deaths 1374 · 82 house numbers, 71 in all three series · house mentions only, no genealogical conclusions",
     errors.length === 0,
     errors.length === 0
-      ? "P1051–P1124: 1586/242/1374 ✓ · 82 hiš / 71 v vseh treh ✓ · kazali 812/254 + 1500/271 ✓ · brskalnik: 3202 vpisov, klikljive povzetne kartice serij/hiš, filtri serija/leto/desetletje/mesec/starost/spol/hiša/knjiga/[~]/brez hiše (45)/dvojni krsti (20)/oba iz Gribelj (96) + klikljive oznake serija/leto/hiša/knjiga/[~]/dvojni krst ob zapisih + počisti vse + žetoni aktivnih filtrov + prikaži vse + povzetek obdobja/deleža zadetkov + sortiranje, vsote in filter vseh treh serij pri hišah + kazali priimkov in imen v celoti + razčlenitev + sortiranje + CSV (negotovo/mesec/starost/spol/dvojni krst/oba iz Gribelj) + kliki knjiga/najstarejši/zanimivosti/desetletje (tudi po serijah)/sezonskost/demografija/poroke (tudi desetletja)→brskalnik ✓ · demografija 1374 (deleži in skupaj) ✓ · sezonskost feb 138 / nov 176 / avg 155 (+ vsote mesecev) ✓ · [~] mrliči 948 ✓ · letni potek 89 let (krsti/poroke/mrliči) ✓ · zanimivosti: Krisan 100 ✓ · imena: Maria 247 ✓ · poroke: oboje 96/242 ✓ · verifikator p1065: 42/42 (tudi v CI) ✓ · hiše 1825×matrike: 62 ✓ · README p267 posodobljen (P1123) ✓ · eslint brez opozoril ✓"
+      ? "P1051–P1125: 1586/242/1374 ✓ · 82 hiš / 71 v vseh treh ✓ · kazali 812/254 + 1500/271 ✓ · brskalnik: 3202 vpisov, klikljive povzetne kartice serij/hiš, filtri serija/leto/desetletje/mesec/starost/spol/hiša/knjiga/[~]/brez hiše (45)/dvojni krsti (20)/oba iz Gribelj (96) + klikljive oznake serija/leto/hiša/knjiga/[~]/dvojni krst ob zapisih + počisti vse + žetoni aktivnih filtrov + prikaži vse + povzetek obdobja/deleža zadetkov + sortiranje, vsote in filter vseh treh serij pri hišah + kazali priimkov in imen v celoti + razčlenitev + sortiranje + CSV (negotovo/mesec/starost/spol/dvojni krst/oba iz Gribelj) + kliki knjiga/najstarejši/zanimivosti/desetletje (tudi po serijah)/sezonskost/demografija/poroke (tudi desetletja)→brskalnik ✓ · demografija 1374 (deleži in skupaj) ✓ · sezonskost feb 138 / nov 176 / avg 155 (+ vsote mesecev) ✓ · [~] mrliči 948 ✓ · letni potek 89 let (krsti/poroke/mrliči) ✓ · zanimivosti: Krisan 100 + vsoti bolezni ✓ · imena: Maria 247 ✓ · poroke: oboje 96/242 ✓ · verifikator p1065: 42/42 (tudi v CI) ✓ · hiše 1825×matrike: 62 ✓ · README p267 posodobljen (P1123) ✓ · eslint brez opozoril ✓"
       : errors.join("; "),
   );
 }

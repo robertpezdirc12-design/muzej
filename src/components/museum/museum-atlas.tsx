@@ -5208,6 +5208,23 @@ function FullTranscripts1797() {
                   {c.y} ({c.count})
                 </button>
               ))}
+              <button
+                onClick={() => {
+                  setSeries("d");
+                  setRq("Cholera");
+                  setYearFilter(null);
+                  setHouseFilter(null);
+                  setBookFilter("all");
+                  setUncertainOnly(false);
+                  setNoHouseOnly(false);
+                  setRecLimit(100);
+                  document.getElementById("full-records-browser")?.scrollIntoView({ behavior: "smooth", block: "start" });
+                }}
+                className="mr-1 rounded px-0.5 font-medium text-primary hover:bg-accent hover:underline"
+                title={t("Prikaži vse omembe", "Show all mentions")}
+              >
+                {t("skupaj", "total")} {FULL_HIGHLIGHTS.cholera.reduce((a, c) => a + c.count, 0)}
+              </button>
             </li>
             <li>
               „Blattern“ {t("v vzroku/opombi", "in cause/note")}:{" "}
@@ -5231,6 +5248,23 @@ function FullTranscripts1797() {
                   {c.y} ({c.count})
                 </button>
               ))}
+              <button
+                onClick={() => {
+                  setSeries("d");
+                  setRq("Blattern");
+                  setYearFilter(null);
+                  setHouseFilter(null);
+                  setBookFilter("all");
+                  setUncertainOnly(false);
+                  setNoHouseOnly(false);
+                  setRecLimit(100);
+                  document.getElementById("full-records-browser")?.scrollIntoView({ behavior: "smooth", block: "start" });
+                }}
+                className="mr-1 rounded px-0.5 font-medium text-primary hover:bg-accent hover:underline"
+                title={t("Prikaži vse omembe", "Show all mentions")}
+              >
+                {t("skupaj", "total")} {FULL_HIGHLIGHTS.blattern.reduce((a, c) => a + c.count, 0)}
+              </button>
             </li>
             {FULL_HIGHLIGHTS.multipleDeaths.map((m) => (
               <li key={m.date}>
