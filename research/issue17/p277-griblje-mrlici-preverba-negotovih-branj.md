@@ -203,9 +203,9 @@ sliki, zato `[~]` do takrat ostane.
 kot vpis sosednje vasi, ki je bil v register uvrščen zaradi priimka, in preveriti, ali sodi v
 nabor »samo Griblje«.
 
-## Vmesni povzetek P1165 (stanje po b114)
+## Vmesni povzetek P1165 (stanje po b115)
 
-Obdelanih **14 od 64 slik** knjige 01734 (b100–b105, b107–b114 — b106 nima `[~]`):
+Obdelanih **15 od 64 slik** knjige 01734 (b100–b105, b107–b115 — b106 in b116 nimata `[~]`):
 
 | Slika | Preverjenih polj | POTRJENO | POPRAVEK | OSTANE [~] |
 |---|---|---|---|---|
@@ -223,7 +223,8 @@ Obdelanih **14 od 64 slik** knjige 01734 (b100–b105, b107–b114 — b106 nima
 | b112 | 7 | 5 | 2 | 0 |
 | b113 | 7 | 7 | 0 | 0 |
 | b114 | 8 | 8 | 0 | 0 |
-| **skupaj** | **133** | **87** | **18** | **28** |
+| b115 | 12 | 12 | 0 | 0 |
+| **skupaj** | **145** | **99** | **18** | **28** |
 
 *Opomba: pri b101 in b107 so števci usklajeni s številom vrstic v tabelah (b101: 14 polj,
 b107: 6 polj); prejšnji seštevek 72 je imel ti dve postavki previsoke za 1 oz. 2.*
@@ -379,6 +380,20 @@ ne vzrok smrti (register ga ima v polju vzrok_opomba in bi ga bilo treba izpusti
 **Povzetek b114:** **8 POTRJENO, 0 POPRAVEK, 0 OSTANE** — tretja čista slika.
 **Pomembno:** »Suab/Swab« se ponavlja (b100 Catharina Savab→Swab) — utrjuje popravek iz b100.
 »Dragofsouich cop.« in »Francis. Gherdourig coop.« sta **podpisa duhovnikov**, ne vzroka.
+
+### b115 — Izid po vrsticah (4 Gribljski vpisi, 12 polj)
+
+| Datum | Pokojni (register) | Polje | Dosedanje branje | Izid | Opomba z izreza |
+|---|---|---|---|---|---|
+| 1. 12. 1805 | Nikol Millig [~] | pokojni, hiša, starost | Millig [~], h. 18, 8 | POTRJENO (3) | »Tres Xbris Grible 18 **Nicol. Millig** ... 8« — vse jasno (`U1_millig.png`) |
+| 1. 12. 1805 | Maria Pehlitz [~] | pokojni, hiša, starost | Pehlitz [~], h. 42, 24 | POTRJENO (3) | »Tres Xbr. **Grbille** 42 **Maria Pehlitz** ... 24« — vas zapisana **»Grbille«** (varianta Griblje) (`P_left_top.png`) |
+| 1. 1. 1806 | Barbara Kass [~] | pokojni, hiša, starost | Kass [~], h. 55, 24 | POTRJENO (3) | »1806 Prima Januarii Grible 55 **Barbara Keſs** ... 24« (`P_left_bot.png`) |
+| 2. 1. 1806 | Georgius Jakovich [~] | pokojni, hiša, starost | Jakovich [~], h. 8, 8 | POTRJENO (3) | »2da Januarii **Otoč** 23 Georgius Jakhlivich ... 8« — **vas je Otoč**, ne Griblje! (`U4b_jakovich.png`) |
+
+**Povzetek b115:** **12 POTRJENO, 0 POPRAVEK, 0 OSTANE** — četrta čista slika.
+**Sistemsko pomembno:** Georgius Jakovich (2. 1. 1806) je v viru pod vasjo **Otoč** (h. 23),
+ne Griblje — register ga ima zaradi priimka. Pri integraciji označiti kot vpis sosednje vasi
+(enako kot »Gaible« pri b107 in »goribal/Gorible« pri b110).
 
 ### Naslednji koraki (P1165, v teku)
 
