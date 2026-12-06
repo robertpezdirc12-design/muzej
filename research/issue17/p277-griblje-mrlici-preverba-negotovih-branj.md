@@ -246,6 +246,32 @@ Obdelanih **7 od 64 slik** knjige 01734 (b100–b105, b107 — b106 nima `[~]`):
 
 ---
 
+### b108 — Izid po vrsticah (3 Gribljski vpisi)
+
+| Datum | Pokojni (register) | Polje | Dosedanje branje | Izid | Opomba z izreza |
+|---|---|---|---|---|---|
+| 6. 2. 1801 | Ana Grisin [~] | pokojni | Ana Grisin [~] | POPRAVEK → **Ana Grivſin** | »Grible 7. Ana Grivſin« — končnica -vſin je jasna pri 600 % (enaka oblika kot pri Georgius Grivſin na b105!) (`b108_g1.png`) |
+| 6. 2. 1801 | Ana Grisin | vzrok_opomba | Mich. Ost... [~] | POTRJENO (opomba) | »Mich. Ostronich« = podpis duhovnika, ne vzrok |
+| 9. 2. 1801 | Marko Krisan | starost | 40 [~] | POTRJENO | »Grible 36. marco Krisan ... 40« — starost 40 jasna (`b108_krisan_age.png`) |
+| 20. 2. 1801 | Dorothea Brinz | hisa | 38 [~] | POPRAVEK → **35** | »Grible **35** Dorothea Fring« — na sliki je 35, priimek pa **Fring** (ne Brinz!) (`b108_d20b.png`, `b108_fring.png`) |
+
+**Povzetek b108:** 2 POTRJENO (starost 40 pri Marku, opomba o pokopu), 2 POPRAVEK
+(Ana **Grivſin**, Dorothea **Fring** + hiša **35**). Pozor: »Grivſin« se ponovi iz b105 — to
+potrjuje, da je bil predlog na b105 (Georgius Grivſin?) pravilen.
+
+### b109 — Izid po vrsticah (5 Gribljskih vpisov)
+
+| Datum | Pokojni (register) | Polje | Dosedanje branje | Izid | Opomba z izreza |
+|---|---|---|---|---|---|
+| 14. 6. 1801 | Maria Feliak [~] | pokojni | Maria Feliak [~] | OSTANE [~] | vas »Gnile«?? + »Maria Fe-/liak« — ime je berljivo, priimek pa se bere »Feliak/Feliak«; vas se bere **»Pilatie/Gnilie«**, ne Griblje — zapis je v viru nejasen (`b109_feliak2.png`) |
+| 23. 6. 1801 | Georg Febiak [~] | pokojni | Georg Febiak [~] | POTRJENO | »Grjble 9 Georg Febiak« — priimek črkovno jasno (`b109_febiak_z.png`) |
+| 23. 6. 1801 | Joan Jakofschich [~] | pokojni | Joan Jakofschich [~] | POTRJENO | »Grjble 8 Joan Jakofschich« (`b109_joan_z.png`) |
+| 27. 6. 1801 | Anna Vukamich [~] | pokojni | Anna Vukamich [~] | OSTANE [~] | »Kresim 10 Maria Jare-/mich« — v viru je **Maria**, ne Anna, in priimek se bere **Jaremich**; register se ne ujema z virom → predlog, `[~]` ostane (`b109_vuk.png`) |
+| 9. 7. 1801 | Ana [~] | pokojni | Ana [~] | POPRAVEK → **Anna Krisſan** | »Otoč 11 Anna Krisſan« — priimek je zapisan (prej samo »Ana [~]«), vas je **Otoč** (`b109_ana30.png`) |
+
+**Povzetek b109:** 3 POTRJENO (Georg Febiak, Joan Jakofschich, Anna Krisſan), 2 OSTANE [~]
+(Maria Feliak — vas ni Griblje, Maria Jaremich — register pravi Anna Vukamich).
+
 ### Naslednji koraki (P1165, v teku)
 
 - b108–b183 (57 slik): po istem postopku — kontrolni seznam → izrezi → tabela Izid.

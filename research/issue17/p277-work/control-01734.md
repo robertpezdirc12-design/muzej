@@ -67,17 +67,17 @@
 
 ## b108
 
-- **6. 2. 1801** — Ana Grisin [~] (h. 7, ž, 15): pokojni: Ana Grisin [~]; vzrok_opomba: Mich. Ost... [~]
-- **9. 2. 1801** — Marko Krisan (h. 36, m, 40 [~]): starost: 40 [~]
-- **20. 2. 1801** — Dorothea Brinz (h. 38 [~], ž, 40): hisa: 38 [~]
+- **6. 2. 1801** — Ana Grivſin (h. 7, ž, 15): POPRAVEK Grisin → **Grivſin**; vzrok = podpis duhovnika (opomba)
+- **9. 2. 1801** — Marko Krisan (h. 36, m, 40): POTRJENO starost 40
+- **20. 2. 1801** — Dorothea Fring (h. 35, ž, 40): POPRAVEK Brinz → **Fring**, hiša 38 → **35**
 
 ## b109
 
-- **14. 6. 1801** — Maria Feliak [~] (h. 9, ž, 1): pokojni: Maria Feliak [~]
-- **23. 6. 1801** — Georg Febiak [~] (h. 9, m, 1): pokojni: Georg Febiak [~]
-- **23. 6. 1801** — Joan Jakofschich [~] (h. 8, m, ½): pokojni: Joan Jakofschich [~]
-- **27. 6. 1801** — Anna Vukamich [~] (h. 40, ž, 5): pokojni: Anna Vukamich [~]
-- **9. 7. 1801** — Ana [~] (h. 30, ž, 4): pokojni: Ana [~]
+- **14. 6. 1801** — Maria Feliak [~] (h. 9, ž, 1): vas se bere »Pilatie/Gnilie« — OSTANE [~]
+- **23. 6. 1801** — Georg Febiak (h. 9, m, 1): POTRJENO
+- **23. 6. 1801** — Joan Jakofschich (h. 8, m, ½): POTRJENO
+- **27. 6. 1801** — Anna Vukamich [~] (h. 40, ž, 5): v viru »Maria Jaremich« — OSTANE [~]
+- **9. 7. 1801** — Anna Krisſan (h. 30, ž, 4): POPRAVEK (priimek zapisan; vas Otoč)
 
 ## b110
 
