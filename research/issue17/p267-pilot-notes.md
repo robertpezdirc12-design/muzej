@@ -3950,3 +3950,8 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 
 - Dolgi odsek »Polni prepis matrik Gribelj 1797–1885« ima pod uvodom kazalo desetih pododsekov (Desetletja, Sezonskost, Poroke, Demografija, Hiše, Priimki, Negotovosti, Imena, Zanimivosti, Brskalnik vpisov) z gladkim pomikom do sidrnih naslovov (`scroll-mt-24` zaradi lepljive glave). Kazalo je označeno kot navigacija (`nav` z `aria-label`).
 - QA 263/263 zeleno; tsc 0, eslint 0 problemov.
+
+### §686 (P1132): Vrnitev na kazalo pododsekov
+
+- Na koncu seznama zapisov v brskalniku je zdaj gumb »Nazaj na kazalo pododsekov«, ki gladko pomakne nazaj do navigacijskega kazala (P1131) dolgega odseka matrik.
+- QA 263/263 zeleno; tsc 0, eslint 0 problemov.
