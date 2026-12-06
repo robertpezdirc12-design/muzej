@@ -5783,6 +5783,19 @@ function FullTranscripts1797() {
                     [~]
                   </button>
                 )}
+                {r.bo && (
+                  <button
+                    onClick={() => {
+                      setSeries("m");
+                      setBothVillageOnly(true);
+                      setRecLimit(100);
+                    }}
+                    className="rounded bg-violet-600/15 px-1.5 py-0.5 text-[10px] font-semibold text-violet-700 hover:bg-violet-600/25"
+                    title={t("Oba zakonca sta v registru označena kot iz Gribelj — prikaži vse take poroke", "Both spouses are marked in the register as from Griblje — show all such marriages")}
+                  >
+                    {t("oba iz Gribelj", "both from Griblje")}
+                  </button>
+                )}
                 {r.tw && (
                   <button
                     onClick={() => {
