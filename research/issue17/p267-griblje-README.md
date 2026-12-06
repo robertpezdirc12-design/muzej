@@ -57,9 +57,9 @@ Zaključni QA obeh serij je dokumentiran v `p267-pilot-notes.md` (krsti §437, m
 
 ---
 
-## Spletni muzej (integracija P1051–P1129)
+## Spletni muzej (integracija P1051–P1132)
 
-Vsi zgornji prepisi so zdaj objavljeni tudi v spletnem muzeju (zavihek **Matrike** → odsek »Polni prepis matrik Gribelj 1797–1885«, dopolnjeno v zavihku **Hiše**):
+Vsi zgornji prepisi so zdaj objavljeni tudi v spletnem muzeju (zavihek **Matrike** → odsek »Polni prepis matrik Gribelj 1797–1885«, dopolnjeno v zavihku **Hiše**). Dolgi odsek ima pod uvodom navigacijsko kazalo desetih pododsekov z gladkim pomikom do sidrnih naslovov, na koncu brskalnika pa gumb »Nazaj na kazalo pododsekov«:
 
 - povzetek serij s klikljivimi števnimi karticami in števci po knjigah z deleži serij in žetonom poročnega registra (klik odpre vpise), vpisi po desetletjih in mesecih z vsotami (klik na oznako za vse serije ali stolpec za izbrano serijo), letni grafikon 1797–1885 s krsti, porokami (1828–1873) in mrliči (klik na leto filtrira vpise),
 - demografski pregled mrličev (starostne skupine z deleži in spol po desetletjih s seštevno vrstico — stolpci in celice so klikljivi do zapisov) — opis prepisov, ne rekonstrukcija prebivalstva,

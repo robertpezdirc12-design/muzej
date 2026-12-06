@@ -3955,3 +3955,8 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 
 - Na koncu seznama zapisov v brskalniku je zdaj gumb »Nazaj na kazalo pododsekov«, ki gladko pomakne nazaj do navigacijskega kazala (P1131) dolgega odseka matrik.
 - QA 263/263 zeleno; tsc 0, eslint 0 problemov.
+
+### §687 (P1133): Dokumentacija posodobljena na stanje P1132
+
+- Oddelek »Spletni muzej« v `p267-griblje-README.md` (integracija P1051–P1132) in oddelek o spletni objavi v povzetku `p272` zdaj omenjata tudi kazalo desetih pododsekov z gladkim pomikom (P1131) in gumb »Nazaj na kazalo pododsekov« na koncu brskalnika (P1132).
+- QA 263/263 zeleno; tsc 0 napak.
