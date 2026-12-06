@@ -4615,8 +4615,8 @@ function FullTranscripts1797() {
       <h4 id="full-decades" className="mt-5 scroll-mt-24 font-medium">{t("Vpisi po desetletjih", "Entries by decade")}</h4>
       <p className="mt-1 text-xs text-muted-foreground">
         {t(
-          "Klik na desetletje prikaže vse njegove vpise (številka pod desetletjem je njihova vsota), klik na obarvani stolpec pa vpise izbrane serije v tem desetletju.",
-          "Clicking a decade shows all its records (the number below the decade is their sum), while clicking a coloured bar shows the selected series within that decade.",
+          "Klik na desetletje prikaže vse njegove vpise (številka pod desetletjem je njihova vsota), klik na obarvani stolpec pa vpise izbrane serije v tem desetletju; ob stolpcu je delež serije med vsemi vpisi desetletja.",
+          "Clicking a decade shows all its records (the number below the decade is their sum), while clicking a coloured bar shows the selected series within that decade; next to each bar is the series' share of all entries in the decade.",
         )}
       </p>
       <div className="mt-2 space-y-1.5 text-xs">
@@ -4656,7 +4656,9 @@ function FullTranscripts1797() {
                   title={t("Prikaži vpise te serije in desetletja v brskalniku", "Show this series and decade in the browser")}
                 >
                   <div className={`h-2 rounded ${cls}`} style={{ width: `${Math.max(1, (n / maxDec) * 100)}%` }} />
-                  <span className="tabular-nums text-muted-foreground">{n}</span>
+                  <span className="tabular-nums text-muted-foreground">
+                    {n} · {d.baptism + d.marriage + d.death ? ((n / (d.baptism + d.marriage + d.death)) * 100).toFixed(1).replace(".", lang === "si" ? "," : ".") : "0"} %
+                  </span>
                 </button>
               ))}
             </div>

@@ -4010,3 +4010,8 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 
 - Oddelek »Spletni muzej« v `p267-griblje-README.md` (integracija P1051–P1142) in oddelek o spletni objavi v povzetku `p272` zdaj omenjata vsote desetletij in skupno vsoto v tabeli spola mrličev (P1142).
 - QA 263/263 zeleno; tsc 0 napak.
+
+### §698 (P1144): Deleži serij v desetletjih
+
+- Ob vsakem stolpcu v prikazu vpisov po desetletjih je zdaj poleg števila tudi delež serije med vsemi vpisi desetletja (imenovalec je vsota desetletja, dodana v P1123). Uvod pododseka delež pojasni.
+- QA 263/263 zeleno; tsc 0, eslint 0 problemov.
