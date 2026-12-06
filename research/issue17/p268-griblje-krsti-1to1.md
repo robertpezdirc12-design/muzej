@@ -1993,7 +1993,7 @@ Opomba: branje stare kurzive je pogosto negotovo [~].
 |---|---|---|---|---|---|---|
 | b005 | 4. 5. 1797 | Dorothea | Griblje 13 | Stanislaus Millek | Maria Jastovshich | Michael Poseg, Anna Jastovshich |
 | b005 | 11. 5. 1797 | Joannes | Griblje 35 | Joannes Straus | Barbara Pederz | Stanislaus Krishan, Maria Pederez |
-| b006 | 4. 7. 1797 | Petrus | Griblje 8 | Michael Segina | Anna Hombitsch [~] | Petrus Horvath, Barbara Hobanich |
+| b006 | 4. 7. 1797 | Petrus | Griblje 8 | Michael Segina | Anna Hombitsch | Petrus Horvath, Barbara Hobanich |
 | b006 | 14. 7. 1797 | Barbara | Griblje 11 | Georgius Jutkovich [~] | Catharina Papchich | Georgius Pederz, Catharina Simez |
 | b006 | 3. 8. 1797 | Mathias | Griblje 25 | Georgius Šimec | Anna Šimec | Joanes Pederz, Dorothea Pederez |
 | b006 | 4. 8. 1797 | Anna | Griblje 12 | Mathias Brinc | Catharina Posseg | Mathias Križan, Maria Rus |
@@ -2010,7 +2010,7 @@ Opomba: branje stare kurzive je pogosto negotovo [~].
 | Slika | Datum | Otrok | Hiša | Oče | Mati | Botra / boter |
 |---|---|---|---|---|---|---|
 | b009 | 14. 10. 1797 [~] | Anna | Griblje 29 [~] | Andreas Princz [~] | Dorothea, roj. Paulichich [~] | Marcus Pederer, Dorothea Simec |
-| b009 | 2. 11. 1797 | Martinus | Griblje [~] | Nicolaus ... [~] | Maria Kreimannin [~] | ... [~] |
+| b009 | 2. 11. 1797 | Martinus | Griblje [~] | Nicolaus ... [~] | Maria Kreimanin | ... [~] |
 | b009 | 11. 11. 1797 | Maria | Griblje 22 | Nicolaus Križan | (samo priimek) Felich | Georgius Poderz, Dorothea Princz |
 | b010 | 14. 12. 1797 | Joannes Evangelista | Griblje 14 | Joannes Brinc | Anna Križan | Georgius Šimec, Marina ... [~] |
 | b010 | 29. 12. 1797 | Anna | Griblje 9 | Nicolaus Filak | Anna Staresinich | Nicolaus Jakovchich, Maria Jurich |
@@ -2049,7 +2049,7 @@ Opomba: branje stare kurzive je pogosto negotovo [~].
 | b019 | 30. 11. 1798 | Nicolaus | Griblje 16 | Michael Krijchan | Catharina Strube | Nicolaus Fillak, Catharina Pederz |
 | b019 | 4. 12. 1798 | Mathias | Griblje 24 | Nicolaus Shimaz | Maria Klepez | Gregorius Pederz, Ana Krijchan |
 | b019 | 26./27. 12. 1798 | Catharina | Griblje 26/9 [~] | Nicolaus Jurojevchich | Catharina Krijchan | Mathias Jaslichich [~], Dora Kral |
-| b020 | 15. 1. 1799 | Maria | Griblje 42 | Marco Pederz | Dora Chomitsch [~] | Jure Krijchan, Ana Urich |
+| b020 | 15. 1. 1799 | Maria | Griblje 42 | Marco Pederz | Dora Chomitsch | Jure Krijchan, Ana Urich |
 | b020 | 29. 1. 1799 | Mathe | Griblje 4 | Mathe Josefchich | Dora Burlovich [~] | Michael Josefchich, Ana Fillak |
 | b020 | 24. 2. 1799 | Anna | Griblje 6 | Joannes Vith | Maria, roj. ... [~] | Martinus Prodan, Maria ... [~] |
 
@@ -2410,7 +2410,7 @@ Opomba: branje je pogosto negotovo [~]; oblike priimka zdaj tudi »Pezderz/Pesde
 | b101 | 2. 12. 1810 | Joannes | Griblje 20 | Nicolaus Brinc | Maria Klebec | Nicolaus Brinc, Maria Pezdirc |
 | b101 | 4. 12. 1810 | Nicolaus in Barbara (dvojčka) | Griblje 23 | Matheus Šimec | Catharina Jurajevčič | Stanislaus Križan, Anna Šimec |
 | b101 | 24. 12. 1810 | Joannes | Griblje 20 | Nicolaus Kambiž | Catharina Požek | Georgius Križan, Maria Križan |
-| b101 | 26. 12. 1810 | Mathias | Griblje 1 | Matheus ... [~] | Barbara Gerdeschitsch | Georgius Klebušar, Dorothea Jakovčič |
+| b101 | 26. 12. 1810 | Mathias | Griblje 1 | Matheus Shunibitsch | Barbara Gerdeschitsch | Georgius Klebušar, Dorothea Jakovčič |
 | b101 | 28. 12. 1810 | Mathias | Griblje 54 | Martinus Galathin | Maria Ott | Georgius Šimec, Dora Filak |
 | b102 | 21. 1. 1811 | Georgius | Griblje 10 | Marius Filak | Maria Starešinič | Nicolaus Jakovčič, Maria Urik |
 | b102 | 9. 2. 1811 | Georgius | Griblje 44 | Matheus Filak | Anna Jakovčič | Joannes Pezdirc, Maria Rus |
@@ -2547,7 +2547,7 @@ Opomba: pisava zdaj jasnejša, priimki pogosto s pripono »-itsch/-schitsch«; o
 | Slika | Datum | Otrok | Hiša | Oče | Mati | Botra / boter |
 |---|---|---|---|---|---|---|
 | b137 | 20. 1. 1817 | Mathias | Griblje 10 | Michael Kune | Barbara Jankovitsch | Michael Jakovčič, Catharina Malešič |
-| b137 | 17. 3. 1817 | Georgius | Griblje 49 | Michael Šimec | Dorothea Kopez [~] | Joannes Pesdirz, Dora Pesdirz |
+| b137 | 17. 3. 1817 | Georgius | Griblje 49 | Michael Šimec | Dorothea Kopez | Joannes Pesdirz, Dora Pesdirz |
 | b137 | 22. 3. 1817 | Anna | Griblje 19 | Stanislaus Kral | Catharina Luxenitsch | Michael Šimec, Dora Jakovčič |
 | b138 | 5. 6. 1817 | Petrus | Griblje 45 | Joannes Šimec | Anna Pesdirz | Petrus Pesdirz, Maria Rus |
 | b139 | 28. 6. 1817 | Anna | Griblje 28 | Marcus Križan | Catharina Brinc | Petrus Filak, Maria Wurich |

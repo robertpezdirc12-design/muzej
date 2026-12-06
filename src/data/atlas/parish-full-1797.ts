@@ -22,8 +22,8 @@ export const FULL_TOTALS = {
   "entriesNoHouseDeath": 26,
   "deathSurnameEntries": 812,
   "deathSurnameForms": 254,
-  "fatherSurnameEntries": 1500,
-  "fatherSurnameForms": 271
+  "fatherSurnameEntries": 1501,
+  "fatherSurnameForms": 272
 } as const;
 
 export const FULL_BOOKS: FullBookCount[] = [
@@ -3887,6 +3887,12 @@ export const FULL_SURNAMES_FATHER: FullSurname[] = [
     "to": 1808
   },
   {
+    "surname": "Shunibitsch",
+    "count": 1,
+    "from": 1810,
+    "to": 1810
+  },
+  {
     "surname": "Shupkitsch",
     "count": 1,
     "from": 1811,
@@ -4293,7 +4299,7 @@ export interface FullUncertainty { total: number; withUncertain: number; fields:
 export const FULL_UNCERTAINTY: Record<"baptism" | "marriage" | "death", FullUncertainty> = {
   "baptism": {
     "total": 1586,
-    "withUncertain": 245,
+    "withUncertain": 241,
     "fields": [
       {
         "field": "datum",
@@ -4309,11 +4315,11 @@ export const FULL_UNCERTAINTY: Record<"baptism" | "marriage" | "death", FullUnce
       },
       {
         "field": "oce",
-        "count": 46
+        "count": 45
       },
       {
         "field": "mati",
-        "count": 84
+        "count": 80
       },
       {
         "field": "botri",
