@@ -3858,3 +3858,8 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 
 - Ob zapisu je poleg povezave na sken (Matricula Online) zdaj tudi gumb »vpisi knjige«, ki nastavi filter knjige in serije ter prikaže vse vpise te knjige v brskalniku. QA že potrjuje, da se zapisi vsake knjige ujemajo z agregati `FULL_BOOKS`. Navigacija iz posameznega zapisa je s tem popolna: serija, leto, hiša, knjiga, `[~]`, dvojni krst.
 - QA 263/263 zeleno; tsc 0, eslint 0 problemov.
+
+### §668 (P1114): Dokumentacija posodobljena na stanje P1113
+
+- Oddelek »Spletni muzej« v `p267-griblje-README.md` (integracija P1051–P1113) in oddelek o spletni objavi v povzetku `p272` zdaj omenjata tudi filtriranje iz posameznih zapisov brskalnika (serija, leto, hiša, knjiga, `[~]`, dvojni krst), uvedenih v P1111–P1113.
+- QA 263/263 zeleno; tsc 0 napak.
