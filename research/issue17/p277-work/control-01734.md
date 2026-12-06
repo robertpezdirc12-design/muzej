@@ -176,11 +176,16 @@
 
 ## b121
 
-- **31. 5. 1808** — Maria [~] (h. 29, ž, 4): pokojni: Maria [~]
-- **2. 6. 1808** — Joan Kambisch [~] (h. 20, m, 5 dni): pokojni: Joan Kambisch [~]
-- **4. 6. 1808** — Martin Brinz (h. 21, m, nekaj dni [~]): starost: nekaj dni [~]
-- **11. 9. 1808** — Mathe Vurich (h. 29, m, ½ [~]): starost: ½ [~]
-- **13. 9. 1808** — Anna [~] (h. 46, ž, ½): pokojni: Anna [~]; vzrok_opomba: »filia legitima …« [~]
+**Status: ZAKLJUČENO** (P1165, b121) — 13 polj: **9 POTRJENO, 3 POPRAVEK, 1 delno**
+
+- 17. 6. 1808 — Anna (v viru **Anna Brinz**) (Grible, h. 29, ž, **4 → 30**): **POPRAVEK starost**, ime v viru Brinz
+- 3. 7. 1808 — Joan Kambisch (v viru **Maria Thian**) (Sriblle, h. **20 → 21**, m, 5 dni): **POPRAVEK hiša**; ime v viru žensko!
+- 11. 9. 1808 — Mathe Wurich (Grible, h. 29, m, **½ → 2½**): **POPRAVEK starost**
+- 13. 9. 1808 — Anna (Griblle, h. 46, ž, ½): POTRJENO (hiša, starost); »filia legitima« = zakonska hči
+- 24. 12. 1808 — Catharina Jakofschich (Grible, h. 5, ž, 20): POTRJENO (v kontrolnem seznamu ni bil naveden)
+
+**Skupno doslej:** 198 polj — 142 POTRJENO, 25 POPRAVEK, 31 OSTANE [~]
+
 
 ## b122
 
