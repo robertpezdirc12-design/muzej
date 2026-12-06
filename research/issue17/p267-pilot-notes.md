@@ -3930,3 +3930,8 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 
 - Vsako kazalo priimkov zdaj pod naslovom pokaže »prikazanih X od Y oblik« (npr. 30 od 254 ob privzetem prikazu, vse oblike ob razširitvi, manj ob iskanju; `aria-live` za bralnike zaslona).
 - QA 263/263 zeleno; tsc 0, eslint 0 problemov.
+
+### §682 (P1128): Število prikazanih oblik pri krstnih imenih
+
+- Tudi kazalo krstnih imen zdaj ob gumbu pokaže »prikazanih 24 od 75 oblik« oz. vse oblike ob razširitvi (`aria-live`), enak vzorec kot kazali priimkov (P1127).
+- QA 263/263 zeleno; tsc 0, eslint 0 problemov.

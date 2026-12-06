@@ -9103,3 +9103,8 @@ Branje s22 (534595 B, 2123×1500, md5 **e66f3d8aa2ede04a793bc99f745641a1**) — 
 
 - **UI:** kazali priimkov pokažeta število trenutno prikazanih oblik od vseh (ob iskanju, privzetih 30 ali razširitvi).
 - **QA:** **263/263 zeleno**; tsc 0, eslint 0 problemov.
+
+## P1128 — PRIKAZANIH X OD Y OBLIK (IMENA) — 2026-12-05
+
+- **UI:** kazalo krstnih imen pokaže število prikazanih oblik (24 od 75 oz. vse).
+- **QA:** **263/263 zeleno**; tsc 0, eslint 0 problemov.
