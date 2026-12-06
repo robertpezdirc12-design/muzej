@@ -4055,3 +4055,8 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 
 - Mrliški zapisi zdaj v brskalniku nosijo klikljivi oznaki starostne skupine (`ag`, npr. »starost 1-4«, »starost neznana«) in spola (`sx`: ženska/moški/spol neznan) — klik vklopi ustrezni filter in serijo mrličev. Polji sta bili doslej na voljo le kot filtra in v CSV-izvozu, ne ob zapisih.
 - QA 263/263 zeleno; tsc 0, eslint 0 problemov.
+
+### §707 (P1153): Dokumentacija posodobljena na stanje P1152
+
+- Oddelek »Spletni muzej« v `p267-griblje-README.md` (integracija P1051–P1152) in oddelek o spletni objavi v povzetku `p272` zdaj omenjata tudi klikljivi oznaki starostne skupine in spola ob mrliških zapisih (P1152).
+- QA 263/263 zeleno; tsc 0 napak.
