@@ -4664,7 +4664,7 @@ function FullTranscripts1797() {
         <span><span className="mr-1 inline-block h-2 w-2 rounded bg-rose-700/60" />{t("mrliči", "deaths")}</span>
       </div>
 
-      <h4 className="mt-5 font-medium">{t("Letni potek 1797–1885", "Year by year, 1797–1885")}</h4>
+      <h4 id="full-years" className="mt-5 scroll-mt-24 font-medium">{t("Letni potek 1797–1885", "Year by year, 1797–1885")}</h4>
       <p className="mt-1 text-xs text-muted-foreground">
         {t(
           "Vsaka trojica stolpcev je eno leto (zeleno krsti, oranžno poroke, roza mrliči; ista lestvica); klik na leto prikaže njegove vpise v brskalniku spodaj. Poročni register zajema le leta 1828–1873, zato zunaj tega obdobja poročnega stolpca ni. Največ mrličev je vpisanih v letih 1849 (53), 1873 (40) in 1853 (38); v 27 od 89 let je vpisanih mrličev več kot krstov. Gre za opis prepisov — brez sklepa o vzrokih posameznih vrhov.",
