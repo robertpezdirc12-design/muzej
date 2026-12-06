@@ -5822,6 +5822,21 @@ function FullTranscripts1797() {
                     {r.sx === "f" ? t("ženska", "female") : r.sx === "m" ? t("moški", "male") : t("spol neznan", "sex unknown")}
                   </button>
                 )}
+                <button
+                  onClick={() => {
+                    setSeries(r.s);
+                    setMonthFilter(r.mo === null ? "unknown" : String(r.mo));
+                    setRecLimit(100);
+                  }}
+                  className="rounded bg-indigo-600/15 px-1.5 py-0.5 text-[10px] font-semibold text-indigo-700 hover:bg-indigo-600/25"
+                  title={t("Prikaži vpise te serije v tem mesecu", "Show this series' records in this month")}
+                >
+                  {r.mo === null
+                    ? t("mesec neznan", "month unknown")
+                    : lang === "si"
+                      ? ["jan", "feb", "mar", "apr", "maj", "jun", "jul", "avg", "sep", "okt", "nov", "dec"][r.mo - 1]
+                      : ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"][r.mo - 1]}
+                </button>
                 {r.tw && (
                   <button
                     onClick={() => {

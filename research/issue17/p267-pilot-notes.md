@@ -4060,3 +4060,8 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 
 - Oddelek »Spletni muzej« v `p267-griblje-README.md` (integracija P1051–P1152) in oddelek o spletni objavi v povzetku `p272` zdaj omenjata tudi klikljivi oznaki starostne skupine in spola ob mrliških zapisih (P1152).
 - QA 263/263 zeleno; tsc 0 napak.
+
+### §708 (P1154): Oznaka meseca ob zapisih
+
+- Vsak zapis zdaj v brskalniku nosi klikljivo oznako meseca (`mo`, kratica po jeziku vmesnika); pri 15 vpisih z neznanim mesecem oznaka pravi »mesec neznan«. Klik nastavi serijo zapisa in filter meseca (ali »neznan«). Mesec je bil doslej viden le posredno iz datuma ter kot filter in stolpec v CSV.
+- QA 263/263 zeleno; tsc 0, eslint 0 problemov.
