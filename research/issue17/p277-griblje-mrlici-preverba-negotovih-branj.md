@@ -203,9 +203,9 @@ sliki, zato `[~]` do takrat ostane.
 kot vpis sosednje vasi, ki je bil v register uvrščen zaradi priimka, in preveriti, ali sodi v
 nabor »samo Griblje«.
 
-## Vmesni povzetek P1165 (stanje po b118)
+## Vmesni povzetek P1165 (stanje po b119)
 
-Obdelanih **17 od 64 slik** knjige 01734 (b100–b105, b107–b115, b117–b118 — b106 in b116 nimata `[~]`):
+Obdelanih **18 od 64 slik** knjige 01734 (b100–b105, b107–b115, b117–b119 — b106 in b116 nimata `[~]`):
 
 | Slika | Preverjenih polj | POTRJENO | POPRAVEK | OSTANE [~] |
 |---|---|---|---|---|
@@ -226,7 +226,8 @@ Obdelanih **17 od 64 slik** knjige 01734 (b100–b105, b107–b115, b117–b118 
 | b115 | 12 | 12 | 0 | 0 |
 | b117 | 11 | 9 | 1 | 1 |
 | b118 | 15 | 11 | 3 | 1 |
-| **skupaj** | **171** | **119** | **22** | **30** |
+| b119 | 14 | 14 | 0 | 0 |
+| **skupaj** | **185** | **133** | **22** | **30** |
 
 *Opomba: pri b101 in b107 so števci usklajeni s številom vrstic v tabelah (b101: 14 polj,
 b107: 6 polj); prejšnji seštevek 72 je imel ti dve postavki previsoke za 1 oz. 2.*
@@ -447,6 +448,27 @@ to se ponavlja skozi celo knjigo (b118, b119, b142 …) in je treba pri integrac
 **Sistemsko pomembno:** to je **prvi primer, kjer je register zamenjal spol in vas** —
 »Gregorius Pozderoz« je v viru ženska **Mergaretha** iz vasi **Kloster**. Pri integraciji
 preveriti, ali ta vpis sploh sodi v Griblje.
+
+### b119 — Izid po vrsticah (5 Gribljskih vpisov, 14 polj)
+
+| Datum | Pokojni (register) | Polje | Dosedanje branje | Izid | Opomba z izreza |
+|---|---|---|---|---|---|
+| 16. 3. 1807 | Marcus Jakovich [~] | pokojni | Marcus Jakovich [~] | POTRJENO | »16. Martij Griblle **5 Marcus Jakovuich** je...« — priimek **Jakovuich/Jakovuich**; register »Jakovich« ustreza (`b119_marcus_full.png`) |
+| 16. 3. 1807 | Marcus Jakovich | hiša | 5 | POTRJENO | hiša **5** jasna |
+| 16. 3. 1807 | Marcus Jakovich | starost | 40 | POTRJENO | starost **40** jasna |
+| 31. 3. 1807 | Joannes Hunich [~] | pokojni | Joannes Hunich [~] | POTRJENO | »31. Martij Griblle ... **joannes joannis Hunich filius**« (`b119_hunich_joannes.png`) |
+| 31. 3. 1807 | Joannes Hunich | hiša | — | POTRJENO | v vrstici hiša ni vpisana (prazno) — ustreza registru |
+| 31. 3. 1807 | Joannes Hunich | starost | 5 | POTRJENO | starost **5** jasna |
+| 31. 3. 1807 | Joannes Hunich | vzrok_opomba | »Joannis Hunich filius« [~] | POTRJENO → **ime očeta** | »filius« = sin Joannesa Hunicha, ne vzrok |
+| 31. 3. 1807 | Anna Hunich [~] | pokojni | Anna Hunich [~] | POTRJENO | »31. Martij **Griblle** ... **Anna joannis Hunich filia**« (`b119_hunich_anna.png`) |
+| 31. 3. 1807 | Anna Hunich | hiša | — | POTRJENO | hiša ni vpisana — ustreza registru |
+| 31. 3. 1807 | Anna Hunich | starost | 6 | POTRJENO | starost **6** jasna |
+| 31. 3. 1807 | Anna Hunich | vzrok_opomba | »Joannis Hunich filia« [~] | POTRJENO → **ime očeta** | »filia« = hči Joannesa Hunicha |
+| 10. 5. 1807 | Nicolaus [~] | pokojni, hiša, starost | Nicolaus [~], h. 1, 8 | POTRJENO (3) | »10. May **Griblle** 1 **Nicolaus**« — brez priimka (kot v registru) (`b119_y1.png`) |
+| 30. 8. 1807 | Georgius [~] | pokojni, hiša, starost | Georgius [~], h. 42, 60 | POTRJENO (3) | »30. August **Griblle** 42 **Georgius** ...« — brez priimka (`RR3.png` iz b117 ni relevantno; gledano na celi sliki) |
+
+**Povzetek b119:** **14 POTRJENO, 0 POPRAVEK, 0 OSTANE** — peta čista slika.
+Ponovno potrjeno: »filius/filia« pri vzroku = **ime očeta**, ne vzrok smrti.
 
 ### Naslednji koraki (P1165, v teku)
 
