@@ -9028,3 +9028,8 @@ Branje s22 (534595 B, 2123×1500, md5 **e66f3d8aa2ede04a793bc99f745641a1**) — 
 
 - **UI:** serijska značka in datum vsakega zapisa nastavita filter serije oz. leta (desetletje se ob letu počisti).
 - **QA:** **263/263 zeleno**; tsc 0, eslint 0 problemov.
+
+## P1113 — FILTER KNJIGE OB ZAPISU — 2026-12-05
+
+- **UI:** ob zapisu je poleg povezave Matricula gumb »vpisi knjige« (filter knjige in serije v brskalniku).
+- **QA:** **263/263 zeleno**; tsc 0, eslint 0 problemov.

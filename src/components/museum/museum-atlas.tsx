@@ -5600,6 +5600,22 @@ function FullTranscripts1797() {
                       label
                     );
                   })()}
+                  {r.book && (
+                    <>
+                      {" · "}
+                      <button
+                        onClick={() => {
+                          setBookFilter(r.book);
+                          if (r.s === "b" || r.s === "d") setSeries(r.s);
+                          setRecLimit(100);
+                        }}
+                        className="text-primary hover:underline"
+                        title={t("Prikaži vse vpise te knjige", "Show all records from this book")}
+                      >
+                        {t("vpisi knjige", "book's records")}
+                      </button>
+                    </>
+                  )}
                 </div>
               )}
             </li>

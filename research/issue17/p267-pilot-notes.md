@@ -3853,3 +3853,8 @@ s38 (8) + s39 (8) + s40 (9) + s41 (9) + s42 (8) + s43 (8) + s44 (8) + s45 (9) + 
 
 - Ob vsakem zapisu sta zdaj klikljiva tudi serijska značka (KRST/POROKA/SMRT nastavi filter serije) in datum (nastavi filter leta ter počisti desetletje, da ne pride do praznega preseka filtrov). Skupaj z oznakami hiše, `[~]` in dvojnega krsta (P1111) je vsak zapis v brskalniku izhodišče za nadaljnje filtriranje.
 - QA 263/263 zeleno; tsc 0, eslint 0 problemov.
+
+### §667 (P1113): Filter knjige ob zapisu
+
+- Ob zapisu je poleg povezave na sken (Matricula Online) zdaj tudi gumb »vpisi knjige«, ki nastavi filter knjige in serije ter prikaže vse vpise te knjige v brskalniku. QA že potrjuje, da se zapisi vsake knjige ujemajo z agregati `FULL_BOOKS`. Navigacija iz posameznega zapisa je s tem popolna: serija, leto, hiša, knjiga, `[~]`, dvojni krst.
+- QA 263/263 zeleno; tsc 0, eslint 0 problemov.
