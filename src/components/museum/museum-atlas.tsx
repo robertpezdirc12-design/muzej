@@ -4718,6 +4718,9 @@ function FullTranscripts1797() {
             <>
               <div className="text-2xl font-semibold tabular-nums">{n}</div>
               <div className="text-xs text-muted-foreground">{label}</div>
+              <div className="text-[11px] tabular-nums text-muted-foreground">
+                {((Number(n) / FULL_MARRIAGE_STATS.total) * 100).toFixed(1).replace(".", lang === "si" ? "," : ".")} %
+              </div>
             </>
           );
           return act ? (
@@ -4758,7 +4761,7 @@ function FullTranscripts1797() {
             className="rounded-full border px-2.5 py-1 tabular-nums hover:bg-accent"
             title={t("Prikaži poroke desetletja z obema iz Gribelj", "Show this decade's marriages with both spouses from Griblje")}
           >
-            {d.decade}.: {d.both}/{d.total} {t("oboje", "both")}
+            {d.decade}.: {d.both}/{d.total} {t("oboje", "both")} ({d.total ? Math.round((d.both / d.total) * 100) : 0} %)
           </button>
         ))}
       </div>
