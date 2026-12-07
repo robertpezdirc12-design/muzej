@@ -789,7 +789,7 @@ Popravki za knjigo **01734** so vneseni v prepis, register in izpeljane preglede
 | `[~]` pri hiši | 8 | **6** |
 | `[~]` pri starosti | 34 | **30** |
 
-**Obseg celotnega registra:** 948 → 937 (po 01734) → **895** vpisov z `[~]` (od **1375**; stanje po delih 1–8 knjige 01735).
+**Obseg celotnega registra:** 948 → 937 (po 01734) → **890** vpisov z `[~]` (od **1375**; stanje po delih 1–9 knjige 01735).
 
 **Končni izid preverbe 01734:** 36/64 slik, **301 preverjenih polj —
 236 POTRJENO, 29 POPRAVEK, 36 OSTANE `[~]`**.
@@ -1002,7 +1002,7 @@ ne sklepati na »en s« — preveri, ali je zadnja črka kurentni ſ.
 | 6. 1. 1832 | Georg Lopanz | datum, pokojni, hiša, spol, starost, vzrok | h. 54, 78, Altersschwäche [~] | POTRJENO (6) | »**6. dto Grible 54 Georg Lopanz**« … **78** … Altersschwäche |
 | 10. 1. 1832 | Catharina Dohligt | datum, pokojni, hiša | h. 33 | POTRJENO (3) | »**10. dto Grible 33 Catharina Dohligt**« |
 | 10. 1. 1832 | Catharina Dohligt | starost | [~] | **DOPOLNJENO → 11 f.** | v viru »**11 f.**« |
-| 10. 1. 1832 | Catharina Dohligt | vzrok | vzrok (nem.) [~] | OSTANE `[~]` — berljivo »Boljih« | ni prepoznavna bolezen |
+| 10. 1. 1832 | Catharina Dohligt | vzrok | vzrok (nem.) [~] | OSTANE `[~]` — berljivo »Bullich« | ni prepoznavna bolezen; ista beseda se ponovi v b021 |
 | 10. 1. 1832 | Catharina Dohligt | spol | ž | OSTANE ž + opomba | v stolpcu Geschlecht je vpisan »1« pri **moškem**, ime pa žensko — navzkrižje v viru, brez sklepa |
 | 11. 2. 1832 | Marco Klobushar | datum, pokojni, hiša, spol, starost | h. 47, 57 | POTRJENO (5) | »**11. dto Grible 47 Marco Klobushar**« … **57** |
 | 11. 2. 1832 | Marco Klobushar | vzrok | Wassersucht [~] | **POPRAVEK → Schlaffsucht** | v viru »Schlaffsucht« |
@@ -1097,3 +1097,50 @@ Podpira tudi 01734 b107 »Mathe Loporoz [~]« (1801).
 (prejšnji zapis v tem dokumentu »44/45« je bil napačen — pravilna številka za vse tri knjige je **45**, od tega
 **26 z `[~]`**). Po delih 1–8 so vsi vpisi **1831–1836** preverjeni; nepreverjenih ostaja **12**, vsi iz let
 **1837–1856**: b050, b060, b062, b078, b083, b084, b117, b128, b129, b140 (×2), b143.
+### Del 9: b026–b028 (februar 1833 – januar 1834) — 12 vpisov — **PREVERJENO IN VNESENO**
+
+| datum | pokojni | polje | register | izid | vir |
+|---|---|---|---|---|---|
+| 1. 3. 1833 | Barbara Lukinigh | vsa polja | h. 7, 51, Auszehrung [~] | POTRJENO (6) | »**1. März Grible 7 Barbara Lukinigh**« … **51** … Auszehrung |
+| 7. 4. 1833 | Catharina Filak | vsa polja | h. 61, 59, Abzehrung [~] | POTRJENO (6) | »**7. April Grible 61 Catharina Filak**« … **59** … Abzehrung |
+| 11. 4. 1833 | Johann Dohlig | **priimek** | Dohlig | **POPRAVEK → Dehlig** | v viru »Johann Dehlig« (enako kot 30. 10. 1832) |
+| 11. 4. 1833 | Johann Dehlig | datum, hiša, starost, vzrok | h. 33, 64, Abzehrung [~] | POTRJENO (4) | »11. dto Grible 33 … **64** … Abzehrung« |
+| 11. 4. 1833 | Johann Dehlig | spol | m | opomba | v viru je oznaka »1« v **ženskem** stolpcu (kurentna oblika imena ostaja) |
+| 19. 7. 1833 | Dorothea Pebdirz | **priimek** | Pebdirz | **POPRAVEK → Pebriz** | v viru »Dorothea Pebriz« (tudi 20. 12.) |
+| 19. 7. 1833 | Dorothea Pebriz | datum, hiša, spol, starost | h. 59, 62 | POTRJENO (4) | »**19. dto Grible 59 Dorothea Pebriz**« … **62** |
+| 19. 7. 1833 | Dorothea Pebriz | **vzrok** | Entkräftung [~] | **POPRAVEK → Gallenfieber** | v viru »Gallenfieber« |
+| 28. 8. 1833 | Marcus Filak | **ime in priimek** | Marcus Filak [~] | **POPRAVEK → Marius Tilak** | v viru »**Marius Tilak**« (T s prečko, ne F) |
+| 28. 8. 1833 | Marius Tilak | datum, hiša, spol, starost, vzrok | h. 16, 21, Abzehrung [~] | POTRJENO (5) | »28. dto Grible 16 Marius Tilak« … **21** |
+| 1. 9. 1833 | Mathias Pesdirz [~] | **datum** | 1. 9. | **POPRAVEK → 7. 9.** | v viru »**7. September**« |
+| 1. 9. 1833 | Mathias Pesdirz [~] | hiša, spol, starost, vzrok | h. 54, 10 dni, Schwäche [~] | POTRJENO (4) | »Grible **54** … **10 Tag** … Schwäche« |
+| 20. 10. 1833 | Katarina Malezhizh [~] | ime | Malezhizh [~] | ostane `[~]` | v viru »Maleſhigh« — nič bolj zanesljivo |
+| 20. 10. 1833 | Katarina Malezhizh [~] | **vzrok** | vzrok (nem.) [~] | **DOPOLNJENO → hitziges Friesel** | v viru »hitziges Friesel/Fraisn« (stisnjeno, zato `[~]`) |
+| 20. 10. 1833 | Katarina Malezhizh [~] | datum, hiša, spol, starost | h. 30, 60 | POTRJENO (4) | »**20. October Grible 30 Katarina …**« … **60.** |
+| 30. 10. 1833 | Nicol. Shimiz | datum, ime, hiša, spol, starost | h. 50, 63 | POTRJENO (5) | »**30. dto Grible 50 Nicol. Shimiz**« … **63.** |
+| 30. 10. 1833 | Nicol. Shimiz | **vzrok** | Entkräftung [~] | **POPRAVEK → Schlagfluß** | v viru »Schlagfluß« |
+| 2. 12. 1833 | Maria Krishan | vsa polja | h. 3, 59, Lungenentzündung [~] | POTRJENO (6) | »**2. December Grible 3 Maria Krishan**« … **59** … Lungenentzündung |
+| 6. 12. 1833 | Georg Krishan | datum, ime, hiša, spol, vzrok | h. 31, Schwäche [~] | POTRJENO (5) | »**6. dto Grible 31 Georg Krishan**« … Schwäche |
+| 6. 12. 1833 | Georg Krishan | **starost** | 7 tednov [~] | **POPRAVEK → 11** (brez enote), ostane `[~]` | v viru »**11**«, enota ni zapisana |
+| 30. 12. 1833 | Anna Pebdirz | **datum** | 30. 12. | **POPRAVEK → 20. 12.** | v viru »**20. dto**« |
+| 30. 12. 1833 | Anna Pebdirz | **priimek** | Pebdirz | **POPRAVEK → Pebriz** | v viru »Anna Pebriz« |
+| 30. 12. 1833 | Anna Pebdirz | **starost** | 5 mes. | **POPRAVEK → 5 let** | v viru »**5 f.**« |
+| 30. 12. 1833 | Anna Pebdirz | **vzrok** | Auszehrung [~] | **POPRAVEK → Fraisen** | v viru »Fraisen« |
+| 30. 12. 1833 | Anna Pebriz | hiša | h. 41 | POTRJENO (1) | »Grible **41**« |
+| 30. 12. 1833 | Anna Pebriz | spol | ž | opomba | v viru je oznaka »1« v **moškem** stolpcu |
+| 3. 1. 1834 | Nicolaus Kambizh | vsa polja | h. 23, 52, Abzehrung [~] | POTRJENO (6) | »**3. Januar 1834 Gradaz 23 Nicolaus Kambizh**« … **52.** |
+
+**Povzetek dela 9:** **57 POTRJENO / 11 POPRAVEK / 1 DOPOLNJENO / 1 ostane `[~]` / 2 opombi k spolu** (72 polj).
+
+**Novo metodološko pravilo (pomembno):** stolpca spola sta **Männlich (levo) | Weiblich (desno)** — dokazano v glavi
+registra (b026, b028: »Männs|lich.«, »Weibs|lich.«). Ker se zaradi nagiba strani stolpci v fiksni x-mreži premikajo,
+je treba **meje stolpcev določiti lokalno** (detekcija navpičnih črt v pasu vrstice), ne po fiksnih koordinatah.
+S to metodo so bila ponovno preverjena prejšnja »navzkrižja spola« in **držijo**: b018 (Catharina Dohligt) in
+b020 (Cath. Krishan) imata »1« v levem, moškem stolpcu; enako b028 (Anna Pebriz). V delu 9 je navzkrižij dve:
+11. 4. 1833 (Johann Dehlig, moški, označen žensko) in 20. 12. 1833 (Anna Pebriz, ženska, označena moško).
+
+**Popravek v delu 6 (beseda vzroka):** pri b018 10. 1. 1832 se neberljivi vzrok z boljšim izrezom glasi
+»**Bullich**« (ne »Boljih«); beseda se ponovi tudi v b021 (15. 6. 1833, h. 4) in ostaja `[~]` — ni prepoznavna bolezen.
+
+**Pravilo 6 (novo) — `Pebdirz`/`Pesdirz`:** v viru se ta družina piše **`Pebriz`** in **`Pesdriz`** (brez »d« pred
+»r« oziroma z »r« pred »i«); register je vseskozi `Pebdirz`/`Pesdirz`. Kjer je branje jasno (b027, b028), je
+popravljeno na `Pebriz`; kjer je i/r dvoumen (b027 Mathias Pesdriz), priimek ostaja zapisan v registrski obliki z opombo.

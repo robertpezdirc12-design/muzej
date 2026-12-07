@@ -9265,6 +9265,28 @@ Branje s22 (534595 B, 2123×1500, md5 **e66f3d8aa2ede04a793bc99f745641a1**) — 
 - **Integracija v p271/p272:** še ni izvedena — sledi po zaključku celotne knjige 01734.
 - **Naslednje:** b108–b121.
 
+### P1175 — knjiga 01735, del 9 (b026–b028) — 2026-12-06
+
+**Izid dela 9 (12 vpisov, 72 polj):** 57 POTRJENO, **11 POPRAVEK**, 1 DOPOLNJENO, 1 ostane `[~]`, 2 opombi k spolu.
+
+- **b026:** Barbara Lukinigh (51, Auszehrung) in Catharina Filak (59, Abzehrung) v celoti potrjeni;
+  **Dohlig → Dehlig** (11. 4., 64, Abzehrung), v viru spol označen žensko (opomba).
+- **b027:** **Pebdirz → Pebriz** in **Entkräftung → Gallenfieber** (19. 7., 62); **Marcus Filak → Marius Tilak**
+  (28. 8., 21, Abzehrung); **datum 1. 9. → 7. 9.** (Mathias Pesdirz, 10 dni, Schwäche).
+- **b028:** 20. 10. Katarina Malezhizh — vzrok **dopolnjen: hitziges Friesel** (ime ostane `[~]`); 30. 10. Nicol. Shimiz
+  — **Entkräftung → Schlagfluß** (50, 63); 2. 12. Maria Krishan (3, 59, Lungenentzündung) potrjena; 6. 12. Georg Krishan
+  — starost **7 tednov → 11** brez enote (ostane `[~]`); 20. 12. Anna Pebriz — **datum 30. 12. → 20. 12.**,
+  **Pebdirz → Pebriz**, **5 mes. → 5 let**, **Auszehrung → Fraisen**; 3. 1. 1834 Nicolaus Kambizh (23, 52) potrjen.
+
+**Metodološko (novo pravilo):** stolpca spola sta **Männlich levo | Weiblich desno** (dokaz: glava registra b026/b028).
+Meje stolpcev je treba določiti **lokalno** (detekcija navpičnic v pasu vrstice), ker se zaradi nagiba premikajo.
+S to metodo so preverjena prejšnja navzkrižja spola: b018, b020 in b028 **držijo**.
+
+**Popravek v delu 6:** neberljivi vzrok pri b018 (10. 1. 1832) se glasi »**Bullich**« (ne »Boljih«); ponovi se v b021.
+
+**Učinek:** `[~]` 01735 **549 → 544**, skupaj **895 → 890** (od 1375); kazalo ostaja **819/261**
+(Pebdirz se zlije v Pebriz, nova oblika Tilak); p1051/p1065 **46/46 zeleno**.
+
 ### P1174 — knjiga 01735, del 8 (b023–b025) + popravek Loparz — 2026-12-06
 
 **Izid dela 8 (12 vpisov, 72 polj):** 59 POTRJENO, **11 POPRAVEK**, 1 DOPOLNJENO, 1 opomba.

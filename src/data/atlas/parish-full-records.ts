@@ -20560,7 +20560,7 @@ export const FULL_RECORDS: FullRecord[] = [
       "33"
     ],
     "title": "Catharina Dohligt",
-    "detail": "ž · 11 let · Boljih [~]; v stolpcu Geschlecht je pri moškem označen »1« (navzkrižje z imenom)",
+    "detail": "ž · 11 let · Bullich [~]; v stolpcu Geschlecht je pri moškem označen »1« (navzkrižje z imenom)",
     "u": true,
     "tw": false,
     "mo": 1,
@@ -21257,33 +21257,12 @@ export const FULL_RECORDS: FullRecord[] = [
       "7"
     ],
     "title": "Barbara Lukinigh",
-    "detail": "ž · 51 let · Auszehrung [~]",
-    "u": true,
+    "detail": "ž · 51 let · Auszehrung",
+    "u": false,
     "tw": false,
     "mo": 3,
     "ag": "50-69",
     "sx": "f",
-    "bo": false,
-    "gh": false,
-    "bh": false
-  },
-  {
-    "s": "d",
-    "y": 1833,
-    "date": "1. 9. 1833",
-    "book": "01735",
-    "img": "b027",
-    "house": "54",
-    "hs": [
-      "54"
-    ],
-    "title": "Mathias Pesdirz [~]",
-    "detail": "m · 10 dni let · Schwäche [~]",
-    "u": true,
-    "tw": false,
-    "mo": 9,
-    "ag": "<1",
-    "sx": "m",
     "bo": false,
     "gh": false,
     "bh": false
@@ -21298,9 +21277,9 @@ export const FULL_RECORDS: FullRecord[] = [
     "hs": [
       "33"
     ],
-    "title": "Johann Dohlig",
-    "detail": "m · 64 let · Abzehrung [~]",
-    "u": true,
+    "title": "Johann Dehlig",
+    "detail": "m · 64 let · Abzehrung; v registru Dohlig; v viru spol označen kot ženski (opomba)",
+    "u": false,
     "tw": false,
     "mo": 4,
     "ag": "50-69",
@@ -21361,8 +21340,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "hs": [
       "59"
     ],
-    "title": "Dorothea Pebdirz",
-    "detail": "ž · 62 let · Entkräftung [~]; v viru »Dorothea Pebdirz«",
+    "title": "Dorothea Pebriz",
+    "detail": "ž · 62 let · Gallenfieber; v registru Pebdirz, Entkräftung [~]",
     "u": true,
     "tw": false,
     "mo": 7,
@@ -21383,8 +21362,8 @@ export const FULL_RECORDS: FullRecord[] = [
       "3"
     ],
     "title": "Maria Krishan",
-    "detail": "ž · 59 let · Lungenentzündung [~]",
-    "u": true,
+    "detail": "ž · 59 let · Lungenentzündung",
+    "u": false,
     "tw": false,
     "mo": 12,
     "ag": "50-69",
@@ -21404,11 +21383,32 @@ export const FULL_RECORDS: FullRecord[] = [
       "30"
     ],
     "title": "Katarina Malezhizh [~]",
-    "detail": "ž · 60 let · vzrok (nem.) [~]",
+    "detail": "ž · 60 let · hitziges Friesel [~]; v registru vzrok (nem.) [~]; v viru »Maleſhigh«",
     "u": true,
     "tw": false,
     "mo": 10,
     "ag": "50-69",
+    "sx": "f",
+    "bo": false,
+    "gh": false,
+    "bh": false
+  },
+  {
+    "s": "d",
+    "y": 1833,
+    "date": "20. 12. 1833",
+    "book": "01735",
+    "img": "b028",
+    "house": "41",
+    "hs": [
+      "41"
+    ],
+    "title": "Anna Pebriz",
+    "detail": "ž · 5 let · Fraisen; v registru 30. 12., Pebdirz, 5 mes., Auszehrung [~]; v viru spol označen kot moški (opomba)",
+    "u": true,
+    "tw": false,
+    "mo": 12,
+    "ag": "neznano",
     "sx": "f",
     "bo": false,
     "gh": false,
@@ -21445,8 +21445,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "hs": [
       "16"
     ],
-    "title": "Marcus Filak",
-    "detail": "m · 21 let · Abzehrung [~]",
+    "title": "Marius Tilak",
+    "detail": "m · 21 let · Abzehrung; v registru Marcus Filak [~]",
     "u": true,
     "tw": false,
     "mo": 8,
@@ -21467,33 +21467,12 @@ export const FULL_RECORDS: FullRecord[] = [
       "50"
     ],
     "title": "Nicol. Shimiz",
-    "detail": "m · 63 let · Entkräftung [~]",
+    "detail": "m · 63 let · Schlagfluß; v registru Entkräftung [~]",
     "u": true,
     "tw": false,
     "mo": 10,
     "ag": "50-69",
     "sx": "m",
-    "bo": false,
-    "gh": false,
-    "bh": false
-  },
-  {
-    "s": "d",
-    "y": 1833,
-    "date": "30. 12. 1833",
-    "book": "01735",
-    "img": "b028",
-    "house": "41",
-    "hs": [
-      "41"
-    ],
-    "title": "Anna Pebdirz",
-    "detail": "ž · 5 mes. let · Auszehrung [~]; v viru »Anna Pebdirz«",
-    "u": true,
-    "tw": false,
-    "mo": 12,
-    "ag": "<1",
-    "sx": "f",
     "bo": false,
     "gh": false,
     "bh": false
@@ -21530,11 +21509,11 @@ export const FULL_RECORDS: FullRecord[] = [
       "31"
     ],
     "title": "Georg Krishan",
-    "detail": "m · 7 tednov [~] let · Schwäche [~]",
+    "detail": "m · 11 [~] let · Schwäche; v registru starost 7 tednov [~]",
     "u": true,
     "tw": false,
     "mo": 12,
-    "ag": "<1",
+    "ag": "5-14",
     "sx": "m",
     "bo": false,
     "gh": false,
@@ -21572,12 +21551,33 @@ export const FULL_RECORDS: FullRecord[] = [
       "61"
     ],
     "title": "Catharina Filak",
-    "detail": "ž · 59 let · Abzehrung [~]",
-    "u": true,
+    "detail": "ž · 59 let · Abzehrung",
+    "u": false,
     "tw": false,
     "mo": 4,
     "ag": "50-69",
     "sx": "f",
+    "bo": false,
+    "gh": false,
+    "bh": false
+  },
+  {
+    "s": "d",
+    "y": 1833,
+    "date": "7. 9. 1833",
+    "book": "01735",
+    "img": "b027",
+    "house": "54",
+    "hs": [
+      "54"
+    ],
+    "title": "Mathias Pesdirz [~]",
+    "detail": "m · 10 dni let · Schwäche; v registru 1. 9. [~]",
+    "u": true,
+    "tw": false,
+    "mo": 9,
+    "ag": "<1",
+    "sx": "m",
     "bo": false,
     "gh": false,
     "bh": false
@@ -22435,8 +22435,8 @@ export const FULL_RECORDS: FullRecord[] = [
       "23"
     ],
     "title": "Nicolaus Kambizh",
-    "detail": "m · 52 let · Abzehrung [~]",
-    "u": true,
+    "detail": "m · 52 let · Abzehrung",
+    "u": false,
     "tw": false,
     "mo": 1,
     "ag": "50-69",

@@ -987,7 +987,7 @@ export const FULL_SURNAMES_DEATH: FullSurname[] = [
   },
   {
     "surname": "Filak",
-    "count": 28,
+    "count": 27,
     "from": 1798,
     "to": 1878
   },
@@ -1226,6 +1226,12 @@ export const FULL_SURNAMES_DEATH: FullSurname[] = [
     "to": 1817
   },
   {
+    "surname": "Dehlig",
+    "count": 3,
+    "from": 1832,
+    "to": 1833
+  },
+  {
     "surname": "Jakofschich",
     "count": 3,
     "from": 1801,
@@ -1320,12 +1326,6 @@ export const FULL_SURNAMES_DEATH: FullSurname[] = [
     "count": 2,
     "from": 1802,
     "to": 1803
-  },
-  {
-    "surname": "Dehlig",
-    "count": 2,
-    "from": 1832,
-    "to": 1832
   },
   {
     "surname": "Dohligt",
@@ -1448,7 +1448,7 @@ export const FULL_SURNAMES_DEATH: FullSurname[] = [
     "to": 1798
   },
   {
-    "surname": "Pebdirz",
+    "surname": "Pebriz",
     "count": 2,
     "from": 1833,
     "to": 1833
@@ -1668,12 +1668,6 @@ export const FULL_SURNAMES_DEATH: FullSurname[] = [
     "count": 1,
     "from": 1826,
     "to": 1826
-  },
-  {
-    "surname": "Dohlig",
-    "count": 1,
-    "from": 1833,
-    "to": 1833
   },
   {
     "surname": "Dohlitsch",
@@ -2418,6 +2412,12 @@ export const FULL_SURNAMES_DEATH: FullSurname[] = [
     "count": 1,
     "from": 1798,
     "to": 1798
+  },
+  {
+    "surname": "Tilak",
+    "count": 1,
+    "from": 1833,
+    "to": 1833
   },
   {
     "surname": "Tillak",
@@ -4180,7 +4180,7 @@ export const FULL_DEATH_DEMO: FullDeathDemo = {
   "ageGroups": [
     {
       "group": "<1",
-      "count": 216
+      "count": 214
     },
     {
       "group": "1-4",
@@ -4188,7 +4188,7 @@ export const FULL_DEATH_DEMO: FullDeathDemo = {
     },
     {
       "group": "5-14",
-      "count": 126
+      "count": 127
     },
     {
       "group": "15-29",
@@ -4212,7 +4212,7 @@ export const FULL_DEATH_DEMO: FullDeathDemo = {
     },
     {
       "group": "neznano",
-      "count": 55
+      "count": 56
     }
   ],
   "decades": [
@@ -4277,7 +4277,7 @@ export const FULL_DEATH_DEMO: FullDeathDemo = {
       "unknown": 1
     }
   ],
-  "ageUnknown": 55
+  "ageUnknown": 56
 };
 
 export interface FullMonthly { months: number[]; unknown: number }
@@ -4389,7 +4389,7 @@ export const FULL_UNCERTAINTY: Record<"baptism" | "marriage" | "death", FullUnce
   },
   "death": {
     "total": 1375,
-    "withUncertain": 895,
+    "withUncertain": 890,
     "fields": [
       {
         "field": "datum",
@@ -4413,7 +4413,7 @@ export const FULL_UNCERTAINTY: Record<"baptism" | "marriage" | "death", FullUnce
       },
       {
         "field": "vzrok_opomba",
-        "count": 754
+        "count": 749
       }
     ]
   }

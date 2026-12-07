@@ -689,7 +689,7 @@ pri 20. 11. (Maria Shunizh) vzrok ni berljiv (videti kot »B…rung«), register
 | b017 | 3. 12. 1831 | Michael Brinz | 24 | m | 55 | Schlaffsucht; v registru Wassersucht [~] |
 | b017 | 5. 12. 1831 | Anna Shimiz | 60 | ž | 66 | Schwäche |
 | b018 | 6. 1. 1832 | Georg Loparz | 54 | m | 78 | Altersschwäche |
-| b018 | 10. 1. 1832 | Catharina Dohligt | 33 | ž | 11 | Boljih [~]; v stolpcu Geschlecht je pri moškem označen »1« (navzkrižje z imenom) |
+| b018 | 10. 1. 1832 | Catharina Dohligt | 33 | ž | 11 | Bullich [~]; v stolpcu Geschlecht je pri moškem označen »1« (navzkrižje z imenom) |
 | b019 | 11. 2. 1832 | Marco Klobushar | 47 | m | 57 | Schlaffsucht; v registru Wassersucht [~] |
 | b019 | 24. 2. 1832 | Nicol. Shimiz | 49 | m | 28 | Lungenentzündung |
 | b019 | 29. 2. 1832 | Margareth Krishan | 66 | ž | 24 | Auszehrung |
@@ -700,7 +700,7 @@ pri 20. 11. (Maria Shunizh) vzrok ni berljiv (videti kot »B…rung«), register
 *Preverjanje (P1172):* oba `Wassersucht [~]` sta v viru **Schlaffsucht** (3. 12. Michael Brinz, 11. 2. Marco Klobushar) —
 to je že 6. in 7. primer iste zamenjave v knjigi 01735. Vsi ostali vzroki (Schwäche, Altersschwäche,
 Lungenentzündung, Auszehrung) so v viru berljivi in potrjeni. Pri 10. 1. (Catharina Dohligt) je starost v viru
-**11 let**; vzrok se bere kot **»Boljih«**, kar ni prepoznavna bolezen, zato ostaja `[~]`; v stolpcu Geschlecht
+**11 let**; vzrok se bere kot **»Bullich«**, kar ni prepoznavna bolezen, zato ostaja `[~]`; v stolpcu Geschlecht
 je pri moškem vpisan »1«, čeprav je ime žensko — prepisano, brez sklepa.
 
 ## Knjiga 01735, del 7: slike b020–b022 (marec 1832 – oktober 1832)
@@ -763,20 +763,35 @@ s čimer odpade `[~]` pri b014. Podpira to tudi 01734 b107 »Mathe Loporoz [~]«
 
 | Slika | Datum | Pokojni/-a | Hiša | Spol | Starost | Vzrok / opomba |
 |---|---|---|---|---|---|---|
-| b026 | 1. 3. 1833 | Barbara Lukinigh | 7 | ž | 51 | Auszehrung [~] |
-| b026 | 7. 4. 1833 | Catharina Filak | 61 | ž | 59 | Abzehrung [~] |
-| b026 | 11. 4. 1833 | Johann Dohlig | 33 | m | 64 | Abzehrung [~] |
-| b027 | 19. 7. 1833 | Dorothea Pebdirz | 59 | ž | 62 | Entkräftung [~]; v viru »Dorothea Pebdirz« |
-| b027 | 28. 8. 1833 | Marcus Filak | 16 | m | 21 | Abzehrung [~] |
-| b027 | 1. 9. 1833 | Mathias Pesdirz [~] | 54 | m | 10 dni | Schwäche [~] |
-| b028 | 20. 10. 1833 | Katarina Malezhizh [~] | 30 | ž | 60 | vzrok (nem.) [~] |
-| b028 | 30. 10. 1833 | Nicol. Shimiz | 50 | m | 63 | Entkräftung [~] |
-| b028 | 2. 12. 1833 | Maria Krishan | 3 | ž | 59 | Lungenentzündung [~] |
-| b028 | 6. 12. 1833 | Georg Krishan | 31 | m | 7 tednov [~] | Schwäche [~] |
-| b028 | 30. 12. 1833 | Anna Pebdirz | 41 | ž | 5 mes. | Auszehrung [~]; v viru »Anna Pebdirz« |
-| b028 | 3. 1. 1834 | Nicolaus Kambizh | 23 | m | 52 | Abzehrung [~] |
+| b026 | 1. 3. 1833 | Barbara Lukinigh | 7 | ž | 51 | Auszehrung |
+| b026 | 7. 4. 1833 | Catharina Filak | 61 | ž | 59 | Abzehrung |
+| b026 | 11. 4. 1833 | Johann Dehlig | 33 | m | 64 | Abzehrung; v registru Dohlig; v viru spol označen kot ženski (opomba) |
+| b027 | 19. 7. 1833 | Dorothea Pebriz | 59 | ž | 62 | Gallenfieber; v registru Pebdirz, Entkräftung [~] |
+| b027 | 28. 8. 1833 | Marius Tilak | 16 | m | 21 | Abzehrung; v registru Marcus Filak [~] |
+| b027 | 7. 9. 1833 | Mathias Pesdirz [~] | 54 | m | 10 dni | Schwäche; v registru 1. 9. [~] |
+| b028 | 20. 10. 1833 | Katarina Malezhizh [~] | 30 | ž | 60 | hitziges Friesel [~]; v registru vzrok (nem.) [~]; v viru »Maleſhigh« |
+| b028 | 30. 10. 1833 | Nicol. Shimiz | 50 | m | 63 | Schlagfluß; v registru Entkräftung [~] |
+| b028 | 2. 12. 1833 | Maria Krishan | 3 | ž | 59 | Lungenentzündung |
+| b028 | 6. 12. 1833 | Georg Krishan | 31 | m | 11 [~] | Schwäche; v registru starost 7 tednov [~] |
+| b028 | 20. 12. 1833 | Anna Pebriz | 41 | ž | 5 let | Fraisen; v registru 30. 12., Pebdirz, 5 mes., Auszehrung [~]; v viru spol označen kot moški (opomba) |
+| b028 | 3. 1. 1834 | Nicolaus Kambizh | 23 | m | 52 | Abzehrung |
 
 **Opažanja dela 9 (01735):** 12 gribljskih vpisov. Izpuščen (ni Griblje): Andre Pesdirz iz Podzemlja (5. 12. 1833, h. 3, 63) — zabeležen le tu, brez sklepov.
+
+*Preverjanje (P1175):* 12 vpisov × 6 polj = **72 polj**: **57 POTRJENO / 11 POPRAVEK / 1 DOPOLNJENO / 1 ostane `[~]` / 2 opombi k spolu**.
+Popravki: **Dohlig → Dehlig** (11. 4. 1833); **Pebdirz → Pebriz** (19. 7. in 20. 12.); **Entkräftung → Gallenfieber**
+(19. 7.) in **Entkräftung → Schlagfluß** (30. 10.); **Marcus Filak → Marius Tilak** (28. 8.); datum **1. 9. → 7. 9.**
+(Mathias Pesdirz); **30. 12. → 20. 12.**, **5 mes. → 5 let** in **Auszehrung → Fraisen** (Anna Pebriz);
+**7 tednov → 11** brez enote (Georg Krishan, ostane `[~]`). Dopolnjen vzrok: 20. 10. = **hitziges Friesel** (v registru neberljiv).
+Mesorek: pri 20. 10. ostaja ime `[~]` (vir »Maleſhigh«).
+
+**Metodološko opozorilo (preverjeno v glavi registra):** stolpca Geschlecht sta **Männlich (levo) | Weiblich (desno)** —
+preverjeno v glavi registra b026 in b028 in z lokalno detekcijo navpičnih črt. S to metodo so bila ponovno preverjena
+tudi prejšnja »navzkrižja spola« in **držijo**: b018 (Catharina Dohligt) in b020 (Cath. Krishan) imata oznako »1«
+v **levem, moškem** stolpcu, b028 (Anna Pebriz) prav tako. Stolpca se zaradi nagiba strani v fiksni x-mreži premikata,
+zato je treba meje stolpcev določiti na vsaki strani posebej.
+V delu 9 sta navzkrižji dve: 11. 4. 1833 (Johann Dehlig, moški, označen žensko) in 20. 12. 1833 (Anna Pebriz, ženska,
+označena moško).
 
 ## Knjiga 01735, del 10: slike b029–b031 (januar 1834 – avgust 1834)
 
