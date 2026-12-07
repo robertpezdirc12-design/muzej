@@ -456,8 +456,12 @@
 
 ## b178
 
-- **1. 10. 1827** — Johann Verbitsch [~] (h. 64, m, 3½): pokojni: Johann Verbitsch [~]; vzrok_opomba: Auszehrung [~]
-- **30. 11. 1827** — Anna Shelko (h. 60, ž, 24): vzrok_opomba: vzrok (nem.) [~]
+**Status: ZAKLJUČENO** (P1165, b178) — 4 polja: **4 POTRJENO, 0 POPRAVEK, 0 OSTANE**
+
+- 1. 10. 1827 — Johann Verbitsch [~] (Grible, h. 64, m, 3½): vse potrjeno (v viru Verbiſch)
+
+**Skupno doslej:** 297 polj — 231 POTRJENO, 29 POPRAVEK, 37 OSTANE [~]
+
 
 ## b179
 
