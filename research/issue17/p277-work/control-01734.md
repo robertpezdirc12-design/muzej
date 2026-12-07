@@ -424,11 +424,13 @@
 
 ## b174
 
-- **17. 7. 1826** — Georg Schinitz [~] (h. 38, m, 2½): pokojni: Georg Schinitz [~]; vzrok_opomba: vzrok (nem.) [~]
-- **28. 7. 1826** — Marko Pezdirc (h. 52, m, 4 mes.): vzrok_opomba: Auszehrung [~]; v viru »Marko Pezdirc«; spol po imenu
-- **2. 9. 1826** — Anna Imbischitsch [~] (h. 60, ž, 35): pokojni: Anna Imbischitsch [~]; vzrok_opomba: Auszehrung [~]
-- **15. 9. 1826** — Catharina Hlebez (h. 2, ž, 10): vzrok_opomba: Schwäche [~]
-- **20. 9. 1826** — Bare Kurre (h. 10, ž, 45): vzrok_opomba: Auszehrung [~]; ime »Bare« kot v viru
+**Status: ZAKLJUČENO** (P1165, b174) — 8 polj: **8 POTRJENO, 0 POPRAVEK, 0 OSTANE**
+
+- 17. 7. 1826 — Georg Schinitz [~] (Grible, h. 38, m, 2½) — vse potrjeno
+- 2. 9. 1826 — Anna Imbischitsch [~] (Grible, h. 60, ž, 35) — vse potrjeno
+
+**Skupno doslej:** 289 polj — 223 POTRJENO, 29 POPRAVEK, 37 OSTANE [~]
+
 
 ## b175
 

@@ -203,9 +203,9 @@ sliki, zato `[~]` do takrat ostane.
 kot vpis sosednje vasi, ki je bil v register uvrščen zaradi priimka, in preveriti, ali sodi v
 nabor »samo Griblje«.
 
-## Vmesni povzetek P1165 (stanje po b173)
+## Vmesni povzetek P1165 (stanje po b174)
 
-Obdelanih **32 od 64 slik** knjige 01734 (b100–b105, b107–b115, b117–b119, b121–b126, b129–b130, b135, b158, b165, b170–b171, b173 — b106, b116, b120 nimajo `[~]`):
+Obdelanih **33 od 64 slik** knjige 01734 (b100–b105, b107–b115, b117–b119, b121–b126, b129–b130, b135, b158, b165, b170–b171, b173–b174 — b106, b116, b120 nimajo `[~]`):
 
 | Slika | Preverjenih polj | POTRJENO | POPRAVEK | OSTANE [~] |
 |---|---|---|---|---|
@@ -241,7 +241,8 @@ Obdelanih **32 od 64 slik** knjige 01734 (b100–b105, b107–b115, b117–b119,
 | b170 | 4 | 4 | 0 | 0 |
 | b171 | 8 | 7 | 1 | 0 |
 | b173 | 20 | 20 | 0 | 0 |
-| **skupaj** | **281** | **215** | **29** | **37** |
+| b174 | 8 | 8 | 0 | 0 |
+| **skupaj** | **289** | **223** | **29** | **37** |
 
 *Opomba: pri b101 in b107 so števci usklajeni s številom vrstic v tabelah (b101: 14 polj,
 b107: 6 polj); prejšnji seštevek 72 je imel ti dve postavki previsoke za 1 oz. 2.*
@@ -689,6 +690,21 @@ stolpci niso več enaki kot pri b100–b126; pri nadaljnjih slikah (b130+) upoš
 **Povzetek b173:** 20 POTRJENO, 0 POPRAVEK, 0 OSTANE — vsi 5 vpisov v celoti potrjeni.
 **Opomba:** pri b173 se je izkazalo, da je **desna stran premaknjena glede na levo** (vrstice niso poravnane 1:1);
 za starosti je treba uporabiti izrez po **y-sredini leve vrstice**, ne po pasovih.
+
+### b174 — Izid po vrsticah (2 Gribljska vpisa s [~], 8 polj)
+
+| Datum | Pokojni (register) | Polje | Dosedanje branje | Izid | Opomba z izreza |
+|---|---|---|---|---|---|
+| 17. 7. 1826 | Georg Schinitz [~] | pokojni | Georg Schinitz [~] | POTRJENO | »17ta July **Grible 38 Georg Schinitz**« — ime in priimek **jasno berljiva** (`b174_schinitz.png`) |
+| 17. 7. 1826 | Georg Schinitz [~] | hiša | 38 | POTRJENO | Haus Nr. = **38** |
+| 17. 7. 1826 | Georg Schinitz [~] | starost | 2½ | POTRJENO | »**2½ Jahr**« (`b174_age_schinitz.png`) |
+| 17. 7. 1826 | Georg Schinitz [~] | spol | m | POTRJENO | Männlich ✓ |
+| 2. 9. 1826 | Anna Imbischitsch [~] | pokojni | Anna Imbischitsch [~] | POTRJENO | »2ta Septembris **Grible 60 Anna Imbischitsch**« — jasno (`b174_c0_y880.png`) |
+| 2. 9. 1826 | Anna Imbischitsch [~] | hiša | 60 | POTRJENO | Haus Nr. = **60** |
+| 2. 9. 1826 | Anna Imbischitsch [~] | starost | 35 | POTRJENO | »**35 Jahr**« (`b174_age_imbisch.png`) |
+| 2. 9. 1826 | Anna Imbischitsch [~] | spol | ž | POTRJENO | Weiblich ✓ |
+
+**Povzetek b174:** 8 POTRJENO, 0 POPRAVEK, 0 OSTANE.
 
 ### Naslednji koraki (P1165, v teku)
 
