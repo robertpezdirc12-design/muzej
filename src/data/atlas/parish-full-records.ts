@@ -850,9 +850,9 @@ export const FULL_RECORDS: FullRecord[] = [
     "hs": [
       "12"
     ],
-    "title": "Mathia Bosheg [~]",
+    "title": "Mathia Poſseg",
     "detail": "m · 2 let",
-    "u": true,
+    "u": false,
     "tw": false,
     "mo": 7,
     "ag": "1-4",
@@ -951,8 +951,10 @@ export const FULL_RECORDS: FullRecord[] = [
     "date": "17. 7. 1798",
     "book": "01734",
     "img": "b101",
-    "house": "9 (tudi 16) [~]",
-    "hs": [],
+    "house": "16",
+    "hs": [
+      "16"
+    ],
     "title": "Michael Fellak [~]",
     "detail": "m · 2½ let",
     "u": true,
@@ -993,9 +995,9 @@ export const FULL_RECORDS: FullRecord[] = [
     "img": "b100",
     "house": "",
     "hs": [],
-    "title": "Dorothea ... [~]",
+    "title": "Dorothea Thomaſchiz",
     "detail": "ž · 72 let · hectica",
-    "u": true,
+    "u": false,
     "tw": false,
     "mo": 4,
     "ag": "70-89",
@@ -1178,9 +1180,9 @@ export const FULL_RECORDS: FullRecord[] = [
     "hs": [
       "12"
     ],
-    "title": "Catharina [~]",
+    "title": "Catharina Poſseg",
     "detail": "ž · 9 let",
-    "u": true,
+    "u": false,
     "tw": false,
     "mo": 6,
     "ag": "5-14",
@@ -1199,7 +1201,7 @@ export const FULL_RECORDS: FullRecord[] = [
     "hs": [
       "6"
     ],
-    "title": "Joannes [~]",
+    "title": "Joannes Zopiniſch",
     "detail": "m · 5 [~] let · kraj zapisan »Drible«",
     "u": true,
     "tw": false,
@@ -1239,7 +1241,7 @@ export const FULL_RECORDS: FullRecord[] = [
     "img": "b100",
     "house": "7 [~]",
     "hs": [],
-    "title": "Catharina Savab [~]",
+    "title": "Catharina Swab",
     "detail": "ž · 31 let · phrenosis [~]",
     "u": true,
     "tw": false,
@@ -1718,9 +1720,9 @@ export const FULL_RECORDS: FullRecord[] = [
     "hs": [
       "10"
     ],
-    "title": "Ana Kralj [~]",
+    "title": "Ana Bralle",
     "detail": "ž · 7 let",
-    "u": true,
+    "u": false,
     "tw": false,
     "mo": 12,
     "ag": "5-14",
@@ -1905,7 +1907,7 @@ export const FULL_RECORDS: FullRecord[] = [
     "hs": [
       "13"
     ],
-    "title": "Dora [~]",
+    "title": "Dora Aleſſich [~]",
     "detail": "ž · 2 let · dysenteria",
     "u": true,
     "tw": false,
@@ -2367,7 +2369,7 @@ export const FULL_RECORDS: FullRecord[] = [
     "hs": [
       "38"
     ],
-    "title": "Georgius [~]",
+    "title": "Georgius Grivſin [~]",
     "detail": "m · 56 let · hekticus [~]",
     "u": true,
     "tw": false,
@@ -2972,13 +2974,13 @@ export const FULL_RECORDS: FullRecord[] = [
     "date": "11. 9. 1801",
     "book": "01734",
     "img": "b110",
-    "house": "23",
+    "house": "29",
     "hs": [
-      "23"
+      "29"
     ],
-    "title": "Joanes Kirishan [~]",
+    "title": "Joanes Kriſchan",
     "detail": "m · 7 let",
-    "u": true,
+    "u": false,
     "tw": false,
     "mo": 9,
     "ag": "5-14",
@@ -3119,11 +3121,13 @@ export const FULL_RECORDS: FullRecord[] = [
     "date": "20. 2. 1801",
     "book": "01734",
     "img": "b108",
-    "house": "38 [~]",
-    "hs": [],
-    "title": "Dorothea Brinz",
+    "house": "35",
+    "hs": [
+      "35"
+    ],
+    "title": "Dorothea Fring",
     "detail": "ž · 40 let",
-    "u": true,
+    "u": false,
     "tw": false,
     "mo": 2,
     "ag": "30-49",
@@ -3222,17 +3226,17 @@ export const FULL_RECORDS: FullRecord[] = [
     "date": "23. 7. 1801",
     "book": "01734",
     "img": "b110",
-    "house": "14",
+    "house": "19",
     "hs": [
-      "14"
+      "19"
     ],
-    "title": "Johan Brinz",
-    "detail": "m · ½ let · »eodem die«",
-    "u": false,
+    "title": "Chathe Maleſich [~]",
+    "detail": "m [~] · 3½ let · »ut supra«; ime v viru **Chathe** (Catharina) — spol v registru (m) se s tem ne sklada",
+    "u": true,
     "tw": false,
     "mo": 7,
-    "ag": "<1",
-    "sx": "m",
+    "ag": "1-4",
+    "sx": null,
     "bo": false,
     "gh": false,
     "bh": false
@@ -3243,16 +3247,16 @@ export const FULL_RECORDS: FullRecord[] = [
     "date": "23. 7. 1801",
     "book": "01734",
     "img": "b110",
-    "house": "19",
+    "house": "14",
     "hs": [
-      "19"
+      "14"
     ],
-    "title": "Mathe Maletsich [~]",
-    "detail": "m · 3½ let · »ut supra«",
-    "u": true,
+    "title": "Johan Brinz",
+    "detail": "m · ½ let · »eodem die«",
+    "u": false,
     "tw": false,
     "mo": 7,
-    "ag": "1-4",
+    "ag": "<1",
     "sx": "m",
     "bo": false,
     "gh": false,
@@ -3352,9 +3356,9 @@ export const FULL_RECORDS: FullRecord[] = [
     "hs": [
       "28"
     ],
-    "title": "Cath. Deklarich [~]",
+    "title": "Cath. Deklarh",
     "detail": "ž · 2½ let",
-    "u": true,
+    "u": false,
     "tw": false,
     "mo": 8,
     "ag": "1-4",
@@ -3373,7 +3377,7 @@ export const FULL_RECORDS: FullRecord[] = [
     "hs": [
       "7"
     ],
-    "title": "Ana Grisin [~]",
+    "title": "Ana Grivſin",
     "detail": "ž · 15 let · Mich. Ost... [~]",
     "u": true,
     "tw": false,
@@ -3457,9 +3461,9 @@ export const FULL_RECORDS: FullRecord[] = [
     "hs": [
       "30"
     ],
-    "title": "Ana [~]",
+    "title": "Ana Krisſan",
     "detail": "ž · 4 let",
-    "u": true,
+    "u": false,
     "tw": false,
     "mo": 7,
     "ag": "1-4",
@@ -4314,9 +4318,9 @@ export const FULL_RECORDS: FullRecord[] = [
     "hs": [
       "40"
     ],
-    "title": "Mathias Lukinirk [~]",
+    "title": "Mathias Krinirſk",
     "detail": "m · 2 let",
-    "u": true,
+    "u": false,
     "tw": false,
     "mo": 3,
     "ag": "1-4",
@@ -5718,7 +5722,7 @@ export const FULL_RECORDS: FullRecord[] = [
       "4"
     ],
     "title": "Georgius Lukinich [~]",
-    "detail": "m · 1 mes. let · v viru starost »1/12«",
+    "detail": "m · 1/12 let · v viru starost »1/12«",
     "u": true,
     "tw": false,
     "mo": 5,
@@ -5734,9 +5738,9 @@ export const FULL_RECORDS: FullRecord[] = [
     "date": "14. 8. 1806",
     "book": "01734",
     "img": "b118",
-    "house": "12",
+    "house": "13",
     "hs": [
-      "12"
+      "13"
     ],
     "title": "Joannes [~]",
     "detail": "m · 2 let · »Nicolai … f.« [~]",
@@ -5818,9 +5822,9 @@ export const FULL_RECORDS: FullRecord[] = [
     "date": "2. 7. 1806",
     "book": "01734",
     "img": "b118",
-    "house": "24",
+    "house": "21",
     "hs": [
-      "24"
+      "21"
     ],
     "title": "Joannes Pozderz [~]",
     "detail": "m · 2 let · »Joannis Pozderz filius« [~]",
@@ -5965,9 +5969,9 @@ export const FULL_RECORDS: FullRecord[] = [
     "date": "27. 5. 1806",
     "book": "01734",
     "img": "b118",
-    "house": "38",
+    "house": "44",
     "hs": [
-      "38"
+      "44"
     ],
     "title": "Gregorius Pozderoz [~]",
     "detail": "m · 94 let",
@@ -7037,11 +7041,11 @@ export const FULL_RECORDS: FullRecord[] = [
       "29"
     ],
     "title": "Mathe Vurich",
-    "detail": "m · ½ [~] let",
-    "u": true,
+    "detail": "m · 2½ let",
+    "u": false,
     "tw": false,
     "mo": 9,
-    "ag": "<1",
+    "ag": "1-4",
     "sx": "m",
     "bo": false,
     "gh": false,
@@ -7603,8 +7607,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "hs": [
       "37"
     ],
-    "title": "Marco Desdiz [~]",
-    "detail": "m · [~] let",
+    "title": "Marco Desditz",
+    "detail": "m · [~] let · starost ni vpisana v viru",
     "u": true,
     "tw": false,
     "mo": 8,
@@ -8587,11 +8591,11 @@ export const FULL_RECORDS: FullRecord[] = [
       "43"
     ],
     "title": "Dorothea Jachlitsch [~]",
-    "detail": "ž · 35 let · Joan Kure, parochus",
+    "detail": "ž · 25 let · Joan Kure, parochus",
     "u": true,
     "tw": false,
     "mo": 10,
-    "ag": "30-49",
+    "ag": "15-29",
     "sx": "f",
     "bo": false,
     "gh": false,
@@ -9111,9 +9115,9 @@ export const FULL_RECORDS: FullRecord[] = [
     "hs": [
       "58"
     ],
-    "title": "Catharina Klobuscheg [~]",
+    "title": "Catharina Klobuchar",
     "detail": "ž · 40 let",
-    "u": true,
+    "u": false,
     "tw": false,
     "mo": 6,
     "ag": "30-49",
@@ -16030,11 +16034,11 @@ export const FULL_RECORDS: FullRecord[] = [
       "68"
     ],
     "title": "Anna Wurich [~]",
-    "detail": "ž · 2 [~] let · Schwäche [~]",
+    "detail": "ž · 2 mes. let · Schwäche [~]",
     "u": true,
     "tw": false,
     "mo": 12,
-    "ag": "1-4",
+    "ag": "<1",
     "sx": "f",
     "bo": false,
     "gh": false,

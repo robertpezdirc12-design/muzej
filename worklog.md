@@ -9265,6 +9265,22 @@ Branje s22 (534595 B, 2123×1500, md5 **e66f3d8aa2ede04a793bc99f745641a1**) — 
 - **Integracija v p271/p272:** še ni izvedena — sledi po zaključku celotne knjige 01734.
 - **Naslednje:** b108–b121.
 
+### P1166 — posledice integracije v spletnem muzeju (P1051/P1065) — 2026-12-06
+
+- Po integraciji 27 popravkov (P1165) so se spremenili agregati, zato so bile trde kode v
+  `src/lib/qa-parish-full.ts` in `scripts/p1065_verify_parish_full.py` usklajene z novimi vrednostmi:
+  - **kazalo priimkov pokojnih 812/254 → 818/259** (popravljeni priimki so dodali nove oblike:
+    Poſseg ×2, Aleſſich, Bralle, Deklarh, Desditz, Fring, Jachlitsch, Klobuchar, Maliſich …)
+  - **top hiša 24: 103 → 102** (popravek b118 Joannes Pozderz hiša 24 → 21)
+  - **[~] mrliči 948 → 937**
+- **p1065**: kontrola `zapisi h24` je bila trdo kodirana na 103 — zdaj se **računa iz registrov**
+  (krsti + poroke z obema hišama + mrliči), da ob prihodnjih popravkih ne bo spet zastarela.
+- **p1065 izid: 46/46 zeleno, izhodna koda 0.**
+- QA modul `qa-parish-full.ts`: vse kontrole (hiše, kazalo, vsote, Pedvirz, Krisan, top priimek)
+  preverjene tudi ročno iz generiranega TS — **vse skladno**.
+- **Ugotovitev za naprej:** agregati v spletnem muzeju so odvisni od registrov, zato je treba po
+  vsaki integraciji popravkov v p271 zagnati **p272 → p274 → p273 → p1051 → p1065**.
+
 ### P1165 — INTEGRACIJA popravkov (knjiga 01734) — 2026-12-06
 
 - **Izvedeno:** vseh **27 popravkov** vnesenih v `p271-griblje-mrlici-1to1.md`, regenerirani

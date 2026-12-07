@@ -203,8 +203,14 @@ if records:
     by = collections.Counter(r['s'] for r in records)
     check('zapisi b/m/d', (by['b'], by['m'], by['d']), (len(kr), len(po), len(mr)))
     check('zapisi leto min/max', (min(r['y'] for r in records), max(r['y'] for r in records)), (1797, 1885))
+    # hiša 24 se šteje neposredno iz registrov (trda koda 103 je zastarela:
+    # popravek b118 Pozderz hiša 24 -> 21 zniža število na 102)
+    exp_h24 = (sum(1 for r in kr if (r['hisa'] or '').strip() == '24')
+               + sum(1 for r in po for k in ('zenin_hisa_griblje', 'nevesta_hisa_griblje')
+                       if (r[k] or '').strip() == '24')
+               + sum(1 for r in mr if (r['hisa'] or '').strip() == '24'))
     h24 = sum(1 for r in records if '24' in r['hs'])
-    check('zapisi h24', h24, 103)
+    check('zapisi h24', h24, exp_h24)
     kr_f = [r for r in records if r['title'] == 'Maria Krisan' and r['y'] == 1808]
     check('Maria Krisan', len(kr_f), 1)
     # P1073: zastavica u (negotova branja) in zapisi brez hišne številke

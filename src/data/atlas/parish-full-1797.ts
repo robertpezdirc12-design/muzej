@@ -19,9 +19,9 @@ export const FULL_TOTALS = {
   "baptismHouses": 81,
   "deathHouses": 79,
   "entriesNoHouseBaptism": 11,
-  "entriesNoHouseDeath": 26,
-  "deathSurnameEntries": 812,
-  "deathSurnameForms": 254,
+  "entriesNoHouseDeath": 24,
+  "deathSurnameEntries": 818,
+  "deathSurnameForms": 259,
   "fatherSurnameEntries": 1501,
   "fatherSurnameForms": 272
 } as const;
@@ -256,8 +256,8 @@ export const FULL_HOUSES: FullHouse[] = [
     "houseNo": "12",
     "baptisms": 20,
     "marriages": 4,
-    "deaths": 17,
-    "total": 41,
+    "deaths": 16,
+    "total": 40,
     "series": 3,
     "firstYear": 1797,
     "lastYear": 1877
@@ -266,8 +266,8 @@ export const FULL_HOUSES: FullHouse[] = [
     "houseNo": "13",
     "baptisms": 25,
     "marriages": 4,
-    "deaths": 24,
-    "total": 53,
+    "deaths": 25,
+    "total": 54,
     "series": 3,
     "firstYear": 1797,
     "lastYear": 1885
@@ -296,8 +296,8 @@ export const FULL_HOUSES: FullHouse[] = [
     "houseNo": "16",
     "baptisms": 14,
     "marriages": 2,
-    "deaths": 14,
-    "total": 30,
+    "deaths": 15,
+    "total": 31,
     "series": 3,
     "firstYear": 1798,
     "lastYear": 1885
@@ -346,8 +346,8 @@ export const FULL_HOUSES: FullHouse[] = [
     "houseNo": "21",
     "baptisms": 23,
     "marriages": 5,
-    "deaths": 21,
-    "total": 49,
+    "deaths": 22,
+    "total": 50,
     "series": 3,
     "firstYear": 1797,
     "lastYear": 1885
@@ -366,8 +366,8 @@ export const FULL_HOUSES: FullHouse[] = [
     "houseNo": "23",
     "baptisms": 24,
     "marriages": 4,
-    "deaths": 19,
-    "total": 47,
+    "deaths": 18,
+    "total": 46,
     "series": 3,
     "firstYear": 1798,
     "lastYear": 1873
@@ -376,8 +376,8 @@ export const FULL_HOUSES: FullHouse[] = [
     "houseNo": "24",
     "baptisms": 56,
     "marriages": 6,
-    "deaths": 41,
-    "total": 103,
+    "deaths": 40,
+    "total": 102,
     "series": 3,
     "firstYear": 1797,
     "lastYear": 1885
@@ -426,8 +426,8 @@ export const FULL_HOUSES: FullHouse[] = [
     "houseNo": "29",
     "baptisms": 32,
     "marriages": 10,
-    "deaths": 26,
-    "total": 68,
+    "deaths": 27,
+    "total": 69,
     "series": 3,
     "firstYear": 1797,
     "lastYear": 1883
@@ -486,8 +486,8 @@ export const FULL_HOUSES: FullHouse[] = [
     "houseNo": "35",
     "baptisms": 27,
     "marriages": 8,
-    "deaths": 15,
-    "total": 50,
+    "deaths": 16,
+    "total": 51,
     "series": 3,
     "firstYear": 1797,
     "lastYear": 1885
@@ -516,8 +516,8 @@ export const FULL_HOUSES: FullHouse[] = [
     "houseNo": "38",
     "baptisms": 19,
     "marriages": 2,
-    "deaths": 10,
-    "total": 31,
+    "deaths": 9,
+    "total": 30,
     "series": 3,
     "firstYear": 1798,
     "lastYear": 1881
@@ -576,8 +576,8 @@ export const FULL_HOUSES: FullHouse[] = [
     "houseNo": "44",
     "baptisms": 24,
     "marriages": 6,
-    "deaths": 22,
-    "total": 52,
+    "deaths": 23,
+    "total": 53,
     "series": 3,
     "firstYear": 1803,
     "lastYear": 1879
@@ -975,7 +975,7 @@ export const FULL_SURNAMES_DEATH: FullSurname[] = [
   },
   {
     "surname": "Brinz",
-    "count": 57,
+    "count": 56,
     "from": 1799,
     "to": 1867
   },
@@ -1124,12 +1124,6 @@ export const FULL_SURNAMES_DEATH: FullSurname[] = [
     "to": 1836
   },
   {
-    "surname": "Kralj",
-    "count": 5,
-    "from": 1799,
-    "to": 1881
-  },
-  {
     "surname": "Princ",
     "count": 5,
     "from": 1881,
@@ -1170,6 +1164,12 @@ export const FULL_SURNAMES_DEATH: FullSurname[] = [
     "count": 4,
     "from": 1806,
     "to": 1840
+  },
+  {
+    "surname": "Kralj",
+    "count": 4,
+    "from": 1827,
+    "to": 1881
   },
   {
     "surname": "Krisan",
@@ -1346,6 +1346,12 @@ export const FULL_SURNAMES_DEATH: FullSurname[] = [
     "to": 1885
   },
   {
+    "surname": "Grivſin",
+    "count": 2,
+    "from": 1800,
+    "to": 1801
+  },
+  {
     "surname": "Hlebez",
     "count": 2,
     "from": 1824,
@@ -1380,6 +1386,12 @@ export const FULL_SURNAMES_DEATH: FullSurname[] = [
     "count": 2,
     "from": 1880,
     "to": 1881
+  },
+  {
+    "surname": "Klobuchar",
+    "count": 2,
+    "from": 1806,
+    "to": 1811
   },
   {
     "surname": "Kramer",
@@ -1472,6 +1484,12 @@ export const FULL_SURNAMES_DEATH: FullSurname[] = [
     "to": 1873
   },
   {
+    "surname": "Poſseg",
+    "count": 2,
+    "from": 1798,
+    "to": 1798
+  },
+  {
     "surname": "Schunitsch",
     "count": 2,
     "from": 1816,
@@ -1520,6 +1538,12 @@ export const FULL_SURNAMES_DEATH: FullSurname[] = [
     "to": 1875
   },
   {
+    "surname": "Aleſſich",
+    "count": 1,
+    "from": 1799,
+    "to": 1799
+  },
+  {
     "surname": "Alle-",
     "count": 1,
     "from": 1842,
@@ -1562,10 +1586,10 @@ export const FULL_SURNAMES_DEATH: FullSurname[] = [
     "to": 1809
   },
   {
-    "surname": "Bosheg",
+    "surname": "Bralle",
     "count": 1,
-    "from": 1798,
-    "to": 1798
+    "from": 1799,
+    "to": 1799
   },
   {
     "surname": "Brinza",
@@ -1622,13 +1646,13 @@ export const FULL_SURNAMES_DEATH: FullSurname[] = [
     "to": 1817
   },
   {
-    "surname": "Deklarich",
+    "surname": "Deklarh",
     "count": 1,
     "from": 1801,
     "to": 1801
   },
   {
-    "surname": "Desdiz",
+    "surname": "Desditz",
     "count": 1,
     "from": 1809,
     "to": 1809
@@ -1706,6 +1730,12 @@ export const FULL_SURNAMES_DEATH: FullSurname[] = [
     "to": 1830
   },
   {
+    "surname": "Fring",
+    "count": 1,
+    "from": 1801,
+    "to": 1801
+  },
+  {
     "surname": "Gabrijan",
     "count": 1,
     "from": 1880,
@@ -1728,12 +1758,6 @@ export const FULL_SURNAMES_DEATH: FullSurname[] = [
     "count": 1,
     "from": 1841,
     "to": 1841
-  },
-  {
-    "surname": "Grisin",
-    "count": 1,
-    "from": 1801,
-    "to": 1801
   },
   {
     "surname": "Handlinger",
@@ -1874,12 +1898,6 @@ export const FULL_SURNAMES_DEATH: FullSurname[] = [
     "to": 1806
   },
   {
-    "surname": "Kirishan",
-    "count": 1,
-    "from": 1801,
-    "to": 1801
-  },
-  {
     "surname": "Klemenič",
     "count": 1,
     "from": 1883,
@@ -1896,18 +1914,6 @@ export const FULL_SURNAMES_DEATH: FullSurname[] = [
     "count": 1,
     "from": 1864,
     "to": 1864
-  },
-  {
-    "surname": "Klobuchar",
-    "count": 1,
-    "from": 1806,
-    "to": 1806
-  },
-  {
-    "surname": "Klobuscheg",
-    "count": 1,
-    "from": 1811,
-    "to": 1811
   },
   {
     "surname": "Klobutshar",
@@ -1932,6 +1938,12 @@ export const FULL_SURNAMES_DEATH: FullSurname[] = [
     "count": 1,
     "from": 1825,
     "to": 1825
+  },
+  {
+    "surname": "Krinirſk",
+    "count": 1,
+    "from": 1803,
+    "to": 1803
   },
   {
     "surname": "Krischam",
@@ -1968,6 +1980,18 @@ export const FULL_SURNAMES_DEATH: FullSurname[] = [
     "count": 1,
     "from": 1798,
     "to": 1798
+  },
+  {
+    "surname": "Krisſan",
+    "count": 1,
+    "from": 1801,
+    "to": 1801
+  },
+  {
+    "surname": "Kriſchan",
+    "count": 1,
+    "from": 1801,
+    "to": 1801
   },
   {
     "surname": "Kukar",
@@ -2018,12 +2042,6 @@ export const FULL_SURNAMES_DEATH: FullSurname[] = [
     "to": 1833
   },
   {
-    "surname": "Lukinirk",
-    "count": 1,
-    "from": 1803,
-    "to": 1803
-  },
-  {
     "surname": "Lukinizh",
     "count": 1,
     "from": 1831,
@@ -2054,16 +2072,16 @@ export const FULL_SURNAMES_DEATH: FullSurname[] = [
     "to": 1800
   },
   {
-    "surname": "Maletsich",
-    "count": 1,
-    "from": 1801,
-    "to": 1801
-  },
-  {
     "surname": "Malezhizh",
     "count": 1,
     "from": 1833,
     "to": 1833
+  },
+  {
+    "surname": "Maleſich",
+    "count": 1,
+    "from": 1801,
+    "to": 1801
   },
   {
     "surname": "Malleshitsch",
@@ -2282,12 +2300,6 @@ export const FULL_SURNAMES_DEATH: FullSurname[] = [
     "to": 1812
   },
   {
-    "surname": "Savab",
-    "count": 1,
-    "from": 1798,
-    "to": 1798
-  },
-  {
     "surname": "Schimaz",
     "count": 1,
     "from": 1799,
@@ -2390,6 +2402,18 @@ export const FULL_SURNAMES_DEATH: FullSurname[] = [
     "to": 1805
   },
   {
+    "surname": "Swab",
+    "count": 1,
+    "from": 1798,
+    "to": 1798
+  },
+  {
+    "surname": "Thomaſchiz",
+    "count": 1,
+    "from": 1798,
+    "to": 1798
+  },
+  {
     "surname": "Tillak",
     "count": 1,
     "from": 1811,
@@ -2478,6 +2502,12 @@ export const FULL_SURNAMES_DEATH: FullSurname[] = [
     "count": 1,
     "from": 1841,
     "to": 1841
+  },
+  {
+    "surname": "Zopiniſch",
+    "count": 1,
+    "from": 1798,
+    "to": 1798
   },
   {
     "surname": "~]",
@@ -4150,11 +4180,11 @@ export const FULL_DEATH_DEMO: FullDeathDemo = {
     },
     {
       "group": "15-29",
-      "count": 137
+      "count": 138
     },
     {
       "group": "30-49",
-      "count": 192
+      "count": 191
     },
     {
       "group": "50-69",
@@ -4182,9 +4212,9 @@ export const FULL_DEATH_DEMO: FullDeathDemo = {
     },
     {
       "decade": 1800,
-      "male": 55,
+      "male": 54,
       "female": 58,
-      "unknown": 1
+      "unknown": 2
     },
     {
       "decade": 1810,
@@ -4347,7 +4377,7 @@ export const FULL_UNCERTAINTY: Record<"baptism" | "marriage" | "death", FullUnce
   },
   "death": {
     "total": 1374,
-    "withUncertain": 948,
+    "withUncertain": 937,
     "fields": [
       {
         "field": "datum",
@@ -4355,19 +4385,19 @@ export const FULL_UNCERTAINTY: Record<"baptism" | "marriage" | "death", FullUnce
       },
       {
         "field": "pokojni",
-        "count": 229
+        "count": 216
       },
       {
         "field": "hisa",
-        "count": 13
+        "count": 11
       },
       {
         "field": "spol",
-        "count": 26
+        "count": 27
       },
       {
         "field": "starost",
-        "count": 73
+        "count": 71
       },
       {
         "field": "vzrok_opomba",
@@ -4946,7 +4976,7 @@ export const FULL_HIGHLIGHTS: FullHighlights = {
       "name": "Gregorius Pozderoz [~]",
       "year": 1806,
       "age": 94,
-      "house": "38",
+      "house": "44",
       "book": "01734",
       "img": "b118"
     },
