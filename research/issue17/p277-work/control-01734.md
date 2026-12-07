@@ -202,7 +202,12 @@
 
 ## b123
 
-- **17. 3. 1810** — Catharina Chitleg [~] (h. 18, ž, 2 mes.): pokojni: Catharina Chitleg [~]
+**Status: ZAKLJUČENO** (P1165, b123) — 4 polja: **2 POTRJENO, 2 POPRAVEK**
+
+- 17. 3. 1810 — **Dorothea Schimez** (v registru »Catharina Chitleg«) (Grible, h. 18, ž, **48**): **POPRAVEK imena in starosti** — register ima napačno osebo (Catharina Chitleg, 2 mes.); vir: Dorothea Schimez, 48 let
+
+**Skupno doslej:** 217 polj — 155 POTRJENO, 28 POPRAVEK, 34 OSTANE [~]
+
 
 ## b124
 
