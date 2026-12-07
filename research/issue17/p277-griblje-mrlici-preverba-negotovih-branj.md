@@ -203,9 +203,9 @@ sliki, zato `[~]` do takrat ostane.
 kot vpis sosednje vasi, ki je bil v register uvrščen zaradi priimka, in preveriti, ali sodi v
 nabor »samo Griblje«.
 
-## Vmesni povzetek P1165 (stanje po b125)
+## Vmesni povzetek P1165 (stanje po b126)
 
-Obdelanih **23 od 64 slik** knjige 01734 (b100–b105, b107–b115, b117–b119, b121–b125 — b106, b116, b120 nimajo `[~]`):
+Obdelanih **24 od 64 slik** knjige 01734 (b100–b105, b107–b115, b117–b119, b121–b126 — b106, b116, b120 nimajo `[~]`):
 
 | Slika | Preverjenih polj | POTRJENO | POPRAVEK | OSTANE [~] |
 |---|---|---|---|---|
@@ -232,7 +232,8 @@ Obdelanih **23 od 64 slik** knjige 01734 (b100–b105, b107–b115, b117–b119,
 | b123 | 4 | 3 | 0 | 1 |
 | b124 | 6 | 4 | 1 | 1 |
 | b125 | 3 | 2 | 1 | 0 |
-| **skupaj** | **226** | **162** | **28** | **36** |
+| b126 | 3 | 2 | 0 | 1 |
+| **skupaj** | **229** | **164** | **28** | **37** |
 
 *Opomba: pri b101 in b107 so števci usklajeni s številom vrstic v tabelah (b101: 14 polj,
 b107: 6 polj); prejšnji seštevek 72 je imel ti dve postavki previsoke za 1 oz. 2.*
@@ -562,6 +563,16 @@ Lekcija: pri ozkih pasovih vedno preveri **datum v vrstici** (»die 17a«), ne l
 | 10. 6. 1811 | Catharina Klobuscheg [~] | priimek | Klobuscheg [~] | **POPRAVEK → Klobuchar** | v viru berem **Klobuchar** (končnica **-char**), ne »-scheg«; priimek je v knjigi potrjen že pri b118 (Georgius Klobuchar). Srednja gotovost končnice (`b125_TARGET.png`, `b125_KN1.png`) |
 
 **Povzetek b125:** 2 POTRJENO, 1 POPRAVEK (Klobuscheg **→ Klobuchar**).
+
+### b126 — Izid po vrsticah (1 Gribljski vpis s [~], 3 polja)
+
+| Datum | Pokojni (register) | Polje | Dosedanje branje | Izid | Opomba z izreza |
+|---|---|---|---|---|---|
+| 21. 1. 1812 | Catharina Lubinitz [~] | hiša | 19 | POTRJENO | »Die 21ma **Grüblen 19** Cath. Lubinitz …« — hiša **19** jasna (`b126_R_lubinitz.png`, `b126_HISA.png`) |
+| 21. 1. 1812 | Catharina Lubinitz [~] | starost | 65 | POTRJENO | v viru **65.** s piko (`b126_R_lubinitz.png`) |
+| 21. 1. 1812 | Catharina Lubinitz [~] | priimek | Lubinitz [~] | OSTANE [~] | v viru »Lubinitſh / Lubinitz« — zadnji znaki (dolgi s + končnica) ne omogočajo ločitve med **-itz** in **-itsch**; nad imenom je še tilde-abreviatura (`b126_FULLNAME.png`) |
+
+**Povzetek b126:** 2 POTRJENO, 0 POPRAVEK, 1 OSTANE [~] (priimek Lubinitz/Lubinitsch).
 
 ### Naslednji koraki (P1165, v teku)
 
