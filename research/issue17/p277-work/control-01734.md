@@ -439,8 +439,12 @@
 
 ## b176
 
-- **1. 12. 1826** — Anne Krishan (h. 44, ž, 76): vzrok_opomba: vzrok (nem.) [~]
-- **16. 1. 1827** — Bara des Mathias Laissen [~] (h. 36, ž, ½): pokojni: Bara des Mathias Laissen [~]; vzrok_opomba: Fraisen [~]; oblika zapisa z »des« kot v viru
+**Status: ZAKLJUČENO** (P1165, b176) — 4 polja: **4 POTRJENO, 0 POPRAVEK, 0 OSTANE**
+
+- 16. 1. 1827 — Bara des Mathias Laissen [~] (Grible, h. 36, ž, ½): vse potrjeno; »des« je del vira, ne napaka
+
+**Skupno doslej:** 293 polj — 227 POTRJENO, 29 POPRAVEK, 37 OSTANE [~]
+
 
 ## b177
 

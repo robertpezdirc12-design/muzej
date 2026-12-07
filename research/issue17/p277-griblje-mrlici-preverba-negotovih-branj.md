@@ -203,9 +203,9 @@ sliki, zato `[~]` do takrat ostane.
 kot vpis sosednje vasi, ki je bil v register uvrščen zaradi priimka, in preveriti, ali sodi v
 nabor »samo Griblje«.
 
-## Vmesni povzetek P1165 (stanje po b174)
+## Vmesni povzetek P1165 (stanje po b176)
 
-Obdelanih **33 od 64 slik** knjige 01734 (b100–b105, b107–b115, b117–b119, b121–b126, b129–b130, b135, b158, b165, b170–b171, b173–b174 — b106, b116, b120 nimajo `[~]`):
+Obdelanih **34 od 64 slik** knjige 01734 (b100–b105, b107–b115, b117–b119, b121–b126, b129–b130, b135, b158, b165, b170–b171, b173–b174, b176 — b106, b116, b120 nimajo `[~]`):
 
 | Slika | Preverjenih polj | POTRJENO | POPRAVEK | OSTANE [~] |
 |---|---|---|---|---|
@@ -242,7 +242,8 @@ Obdelanih **33 od 64 slik** knjige 01734 (b100–b105, b107–b115, b117–b119,
 | b171 | 8 | 7 | 1 | 0 |
 | b173 | 20 | 20 | 0 | 0 |
 | b174 | 8 | 8 | 0 | 0 |
-| **skupaj** | **289** | **223** | **29** | **37** |
+| b176 | 4 | 4 | 0 | 0 |
+| **skupaj** | **293** | **227** | **29** | **37** |
 
 *Opomba: pri b101 in b107 so števci usklajeni s številom vrstic v tabelah (b101: 14 polj,
 b107: 6 polj); prejšnji seštevek 72 je imel ti dve postavki previsoke za 1 oz. 2.*
@@ -705,6 +706,18 @@ za starosti je treba uporabiti izrez po **y-sredini leve vrstice**, ne po pasovi
 | 2. 9. 1826 | Anna Imbischitsch [~] | spol | ž | POTRJENO | Weiblich ✓ |
 
 **Povzetek b174:** 8 POTRJENO, 0 POPRAVEK, 0 OSTANE.
+
+### b176 — Izid po vrsticah (1 Gribljski vpis s [~], 4 polja)
+
+| Datum | Pokojni (register) | Polje | Dosedanje branje | Izid | Opomba z izreza |
+|---|---|---|---|---|---|
+| 16. 1. 1827 | Bara des Mathias Laissen [~] | pokojni | Bara des Mathias Laissen [~] | POTRJENO | »16. Jänner **Grible 36 Bara des Mathias Laissen**« — v viru je dobesedno **»Bara des Mathias Laissen«** (brez priimka; ime + očetovo ime) — register prepisuje zvesto (`b176_d2_y970.png`, `b176_NAME.png`) |
+| 16. 1. 1827 | Bara des Mathias Laissen [~] | hiša | 36 | POTRJENO | Haus Nr. = **36** |
+| 16. 1. 1827 | Bara des Mathias Laissen [~] | starost | ½ | POTRJENO | »**½ Jahr**« (`b176_AGE.png`) |
+| 16. 1. 1827 | Bara des Mathias Laissen [~] | spol | ž | POTRJENO | Weiblich ✓; vzrok **Fraisen** ✓ |
+
+**Povzetek b176:** 4 POTRJENO, 0 POPRAVEK, 0 OSTANE.
+**Opomba:** »des« v imenu ni napaka prepisa — tako piše vir.
 
 ### Naslednji koraki (P1165, v teku)
 
