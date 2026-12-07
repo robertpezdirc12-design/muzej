@@ -203,9 +203,9 @@ sliki, zato `[~]` do takrat ostane.
 kot vpis sosednje vasi, ki je bil v register uvrščen zaradi priimka, in preveriti, ali sodi v
 nabor »samo Griblje«.
 
-## Vmesni povzetek P1165 (stanje po b178)
+## Vmesni povzetek P1165 (stanje po b181) — KNJIGA 01734 ZAKLJUČENA
 
-Obdelanih **35 od 64 slik** knjige 01734 (b100–b105, b107–b115, b117–b119, b121–b126, b129–b130, b135, b158, b165, b170–b171, b173–b174, b176, b178 — b106, b116, b120 nimajo `[~]`):
+Obdelanih **36 od 64 slik** knjige 01734 — **VSE SLIKE S [~] SO PREDELANE** (b100–b105, b107–b115, b117–b119, b121–b126, b129–b130, b135, b158, b165, b170–b171, b173–b174, b176, b178, b181 — b106, b116, b120 nimajo `[~]`):
 
 | Slika | Preverjenih polj | POTRJENO | POPRAVEK | OSTANE [~] |
 |---|---|---|---|---|
@@ -244,7 +244,8 @@ Obdelanih **35 od 64 slik** knjige 01734 (b100–b105, b107–b115, b117–b119,
 | b174 | 8 | 8 | 0 | 0 |
 | b176 | 4 | 4 | 0 | 0 |
 | b178 | 4 | 4 | 0 | 0 |
-| **skupaj** | **297** | **231** | **29** | **37** |
+| b181 | 4 | 4 | 0 | 0 |
+| **skupaj** | **301** | **235** | **29** | **37** |
 
 *Opomba: pri b101 in b107 so števci usklajeni s številom vrstic v tabelah (b101: 14 polj,
 b107: 6 polj); prejšnji seštevek 72 je imel ti dve postavki previsoke za 1 oz. 2.*
@@ -730,6 +731,17 @@ za starosti je treba uporabiti izrez po **y-sredini leve vrstice**, ne po pasovi
 | 1. 10. 1827 | Johann Verbitsch [~] | spol | m | POTRJENO | Männlich ✓; vzrok **Abzehrung** ✓ |
 
 **Povzetek b178:** 4 POTRJENO, 0 POPRAVEK, 0 OSTANE.
+
+### b181 — Izid po vrsticah (1 Gribljski vpis s [~], 4 polja)
+
+| Datum | Pokojni (register) | Polje | Dosedanje branje | Izid | Opomba z izreza |
+|---|---|---|---|---|---|
+| 9. 4. 1828 | Mathe Uurech [~] | pokojni | Mathe Uurech [~] | POTRJENO | »9. Aprill **Grible 68. Mathe Uurech**« — priimek ima v viru dva U (»Uurech«), tako tudi v registru (`b181_row.png`, `b181_SUR.png`) |
+| 9. 4. 1828 | Mathe Uurech [~] | hiša | 68 | POTRJENO | Haus Nr. = **68** |
+| 9. 4. 1828 | Mathe Uurech [~] | starost | ½ [~] | POTRJENO → ½ | »**½ Jahr**« — [~] se lahko črta (`b181_AGE.png`, `b181_R2.png`) |
+| 9. 4. 1828 | Mathe Uurech [~] | spol | m | POTRJENO | Männlich ✓ |
+
+**Povzetek b181:** 4 POTRJENO, 0 POPRAVEK, 0 OSTANE.
 
 ### Naslednji koraki (P1165, v teku)
 

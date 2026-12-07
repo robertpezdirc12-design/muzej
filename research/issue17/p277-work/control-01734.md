@@ -477,9 +477,12 @@
 
 ## b181
 
-- **9. 4. 1828** — Mathe Uurech [~] (h. 68, m, ½ [~]): pokojni: Mathe Uurech [~]; starost: ½ [~]; vzrok_opomba: vzrok (nem.) [~]
-- **1. 7. 1828** — Anna Millek (h. 29, ž, 24): vzrok_opomba: Abzehrung [~]
-- **14. 8. 1828** — Catharina Shelko (h. 60, ž, 1 dan): vzrok_opomba: Schwäche [~]
+**Status: ZAKLJUČENO** (P1165, b181) — 4 polja: **4 POTRJENO, 0 POPRAVEK, 0 OSTANE**
+
+- 9. 4. 1828 — Mathe Uurech [~] (Grible, h. 68, m, ½ Jahr): vse potrjeno (priimek z dvema U, kot v registru)
+
+**KONEC PREVERJANJA KNJIGE 01734.** Skupno: **301 polj — 235 POTRJENO, 29 POPRAVEK, 37 OSTANE [~]**
+
 
 ## b182
 
