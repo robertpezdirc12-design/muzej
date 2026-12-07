@@ -203,9 +203,9 @@ sliki, zato `[~]` do takrat ostane.
 kot vpis sosednje vasi, ki je bil v register uvrščen zaradi priimka, in preveriti, ali sodi v
 nabor »samo Griblje«.
 
-## Vmesni povzetek P1165 (stanje po b170)
+## Vmesni povzetek P1165 (stanje po b171)
 
-Obdelanih **30 od 64 slik** knjige 01734 (b100–b105, b107–b115, b117–b119, b121–b126, b129–b130, b135, b158, b165, b170 — b106, b116, b120 nimajo `[~]`):
+Obdelanih **31 od 64 slik** knjige 01734 (b100–b105, b107–b115, b117–b119, b121–b126, b129–b130, b135, b158, b165, b170–b171 — b106, b116, b120 nimajo `[~]`):
 
 | Slika | Preverjenih polj | POTRJENO | POPRAVEK | OSTANE [~] |
 |---|---|---|---|---|
@@ -239,7 +239,8 @@ Obdelanih **30 od 64 slik** knjige 01734 (b100–b105, b107–b115, b117–b119,
 | b158 | 4 | 4 | 0 | 0 |
 | b165 | 4 | 4 | 0 | 0 |
 | b170 | 4 | 4 | 0 | 0 |
-| **skupaj** | **253** | **188** | **28** | **37** |
+| b171 | 8 | 7 | 1 | 0 |
+| **skupaj** | **261** | **195** | **29** | **37** |
 
 *Opomba: pri b101 in b107 so števci usklajeni s številom vrstic v tabelah (b101: 14 polj,
 b107: 6 polj); prejšnji seštevek 72 je imel ti dve postavki previsoke za 1 oz. 2.*
@@ -274,6 +275,7 @@ b107: 6 polj); prejšnji seštevek 72 je imel ti dve postavki previsoke za 1 oz.
 26. b122 — Marco **Desdiz → Desditz**
 27. b124 — Jachlitsch starost **35 → 25**
 28. b125 — **Klobuscheg → Klobuchar**
+29. b171 — Wurich starost **2 → 2 meseca**
 
 **Sistemske ugotovitve, ki vplivajo na celo knjigo:**
 
@@ -647,6 +649,21 @@ stolpci niso več enaki kot pri b100–b126; pri nadaljnjih slikah (b130+) upoš
 | 30. 7. 1825 | Nicolaus Huszizh [~] | spol | m | POTRJENO | Männlich ✓; vzrok v nemščini (»natürlichen«?) — register [~], ostaja kot v registru |
 
 **Povzetek b170:** 4 POTRJENO, 0 POPRAVEK, 0 OSTANE (za preverjena polja).
+
+### b171 — Izid po vrsticah (2 Gribljska vpisa s [~], 8 polj)
+
+| Datum | Pokojni (register) | Polje | Dosedanje branje | Izid | Opomba z izreza |
+|---|---|---|---|---|---|
+| 14. 12. 1825 | Stane Krajl [~] | pokojni | Stane Krajl [~] | POTRJENO | »14ta 9br **Grible 17 Stane Krajl**« — ime in priimek **jasno berljiva** (`b171_krajl.png`) |
+| 14. 12. 1825 | Stane Krajl [~] | hiša | 17 | POTRJENO | Haus Nr. = **17** |
+| 14. 12. 1825 | Stane Krajl [~] | starost | 40 | POTRJENO | »**40**« (`b171_krajl_RT.png`) |
+| 14. 12. 1825 | Stane Krajl [~] | spol | m | POTRJENO | Männlich ✓ |
+| 22. 12. 1825 | Anna Wurich [~] | pokojni | Anna Wurich [~] | POTRJENO | »22ta 9br **Grible 68 Anna Wurich**« — jasno (`b171_w2.png`) |
+| 22. 12. 1825 | Anna Wurich [~] | hiša | 68 | POTRJENO | Haus Nr. = **68** |
+| 22. 12. 1825 | Anna Wurich [~] | starost | 2 [~] | **POPRAVEK → 2 meseca** | v viru »**2 Monat**« (meseca), ne 2 leti — starost je dojenček, kar ustreza vzroku Schwäche (`b171_AGE_wurich.png`) |
+| 22. 12. 1825 | Anna Wurich [~] | spol | ž | POTRJENO | Weiblich ✓ |
+
+**Povzetek b171:** 7 POTRJENO, 1 POPRAVEK (Wurich starost **2 → 2 meseca**).
 
 ### Naslednji koraki (P1165, v teku)
 

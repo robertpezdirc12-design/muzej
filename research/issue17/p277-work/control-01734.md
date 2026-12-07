@@ -396,12 +396,13 @@
 
 ## b171
 
-- **17. 10. 1825** — Peter Klobushar (h. 46, m, 50): vzrok_opomba: vzrok (nem.) [~]
-- **4. 11. 1825** — Georg Brinz (h. 24, m, 4): vzrok_opomba: vzrok (nem.) [~]
-- **17. 11. 1825** — Maria Shimz (h. 49, ž, 24): vzrok_opomba: Geschwulst [~]
-- **14. 12. 1825** — Stane Krajl [~] (h. 17, m, 40): pokojni: Stane Krajl [~]; vzrok_opomba: vzrok (nem.) [~]
-- **22. 12. 1825** — Anna Wurich [~] (h. 68, ž, 2 [~]): pokojni: Anna Wurich [~]; starost: 2 [~]; vzrok_opomba: Schwäche [~]
-- **24. 12. 1825** — Michael Klobushar (h. 48, m, 1 dan): vzrok_opomba: vzrok (nem.) [~]
+**Status: ZAKLJUČENO** (P1165, b171) — 8 polj: **7 POTRJENO, 1 POPRAVEK, 0 OSTANE**
+
+- 14. 12. 1825 — Stane Krajl [~] (Grible, h. 17, m, 40): vse potrjeno
+- 22. 12. 1825 — Anna Wurich [~] (Grible, h. 68, ž, **2 meseca**): hiša 68 ✓; **POPRAVEK starost 2 → 2 meseca** (v viru »2 Monat«)
+
+**Skupno doslej:** 261 polj — 195 POTRJENO, 29 POPRAVEK, 37 OSTANE [~]
+
 
 ## b172
 
