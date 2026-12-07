@@ -203,9 +203,9 @@ sliki, zato `[~]` do takrat ostane.
 kot vpis sosednje vasi, ki je bil v register uvrščen zaradi priimka, in preveriti, ali sodi v
 nabor »samo Griblje«.
 
-## Vmesni povzetek P1165 (stanje po b129)
+## Vmesni povzetek P1165 (stanje po b130)
 
-Obdelanih **25 od 64 slik** knjige 01734 (b100–b105, b107–b115, b117–b119, b121–b126, b129 — b106, b116, b120 nimajo `[~]`):
+Obdelanih **26 od 64 slik** knjige 01734 (b100–b105, b107–b115, b117–b119, b121–b126, b129–b130 — b106, b116, b120 nimajo `[~]`):
 
 | Slika | Preverjenih polj | POTRJENO | POPRAVEK | OSTANE [~] |
 |---|---|---|---|---|
@@ -234,7 +234,8 @@ Obdelanih **25 od 64 slik** knjige 01734 (b100–b105, b107–b115, b117–b119,
 | b125 | 3 | 2 | 1 | 0 |
 | b126 | 3 | 2 | 0 | 1 |
 | b129 | 4 | 4 | 0 | 0 |
-| **skupaj** | **233** | **168** | **28** | **37** |
+| b130 | 4 | 4 | 0 | 0 |
+| **skupaj** | **237** | **172** | **28** | **37** |
 
 *Opomba: pri b101 in b107 so števci usklajeni s številom vrstic v tabelah (b101: 14 polj,
 b107: 6 polj); prejšnji seštevek 72 je imel ti dve postavki previsoke za 1 oz. 2.*
@@ -587,6 +588,17 @@ Lekcija: pri ozkih pasovih vedno preveri **datum v vrstici** (»die 17a«), ne l
 **Povzetek b129:** 4 POTRJENO, 0 POPRAVEK, 0 OSTANE.
 **Opomba:** b129 ima **drugačen format tabele** (Jahr/Monat, Stadt/Dorf, Haus Nr., Nahme, Religion/pater-filius, Geschlecht, Lebensjahre, Krankheit) —
 stolpci niso več enaki kot pri b100–b126; pri nadaljnjih slikah (b130+) upoštevati novo postavitev.
+
+### b130 — Izid po vrsticah (1 Gribljski vpis s [~], 4 polja)
+
+| Datum | Pokojni (register) | Polje | Dosedanje branje | Izid | Opomba z izreza |
+|---|---|---|---|---|---|
+| 29. 6. 1813 | Maria Keishan [~] | pokojni | Maria Keishan [~] | POTRJENO | »Die 29t **Gribble** 1. **Maria) Keishan.**« — priimek je **jasno berljiv** Keishan; oklepaj za imenom je del pisave (`b130_SUR.png`) |
+| 29. 6. 1813 | Maria Keishan [~] | hiša | 1 | POTRJENO | stolpec Haus Nr. = **1.** (`b130_HN.png`) |
+| 29. 6. 1813 | Maria Keishan [~] | starost | 80 | POTRJENO | »**80.**« v stolpcu Lebensjahre (`b130_RT.png`) |
+| 29. 6. 1813 | Maria Keishan [~] | spol | ž | POTRJENO | Weiblich ✓ (»1.«); vzrok **Senectus** (= starost, ne bolezen) ✓ |
+
+**Povzetek b130:** 4 POTRJENO, 0 POPRAVEK, 0 OSTANE.
 
 ### Naslednji koraki (P1165, v teku)
 
