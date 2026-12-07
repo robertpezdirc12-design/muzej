@@ -203,9 +203,9 @@ sliki, zato `[~]` do takrat ostane.
 kot vpis sosednje vasi, ki je bil v register uvrščen zaradi priimka, in preveriti, ali sodi v
 nabor »samo Griblje«.
 
-## Vmesni povzetek P1165 (stanje po b130)
+## Vmesni povzetek P1165 (stanje po b135)
 
-Obdelanih **26 od 64 slik** knjige 01734 (b100–b105, b107–b115, b117–b119, b121–b126, b129–b130 — b106, b116, b120 nimajo `[~]`):
+Obdelanih **27 od 64 slik** knjige 01734 (b100–b105, b107–b115, b117–b119, b121–b126, b129–b130, b135 — b106, b116, b120 nimajo `[~]`):
 
 | Slika | Preverjenih polj | POTRJENO | POPRAVEK | OSTANE [~] |
 |---|---|---|---|---|
@@ -235,7 +235,8 @@ Obdelanih **26 od 64 slik** knjige 01734 (b100–b105, b107–b115, b117–b119,
 | b126 | 3 | 2 | 0 | 1 |
 | b129 | 4 | 4 | 0 | 0 |
 | b130 | 4 | 4 | 0 | 0 |
-| **skupaj** | **237** | **172** | **28** | **37** |
+| b135 | 4 | 4 | 0 | 0 |
+| **skupaj** | **241** | **176** | **28** | **37** |
 
 *Opomba: pri b101 in b107 so števci usklajeni s številom vrstic v tabelah (b101: 14 polj,
 b107: 6 polj); prejšnji seštevek 72 je imel ti dve postavki previsoke za 1 oz. 2.*
@@ -599,6 +600,17 @@ stolpci niso več enaki kot pri b100–b126; pri nadaljnjih slikah (b130+) upoš
 | 29. 6. 1813 | Maria Keishan [~] | spol | ž | POTRJENO | Weiblich ✓ (»1.«); vzrok **Senectus** (= starost, ne bolezen) ✓ |
 
 **Povzetek b130:** 4 POTRJENO, 0 POPRAVEK, 0 OSTANE.
+
+### b135 — Izid po vrsticah (1 Gribljski vpis s [~], 4 polja)
+
+| Datum | Pokojni (register) | Polje | Dosedanje branje | Izid | Opomba z izreza |
+|---|---|---|---|---|---|
+| 9. 10. 1814 | Nicolaus Shunitsch [~] | pokojni | Nicolaus Shunitsch [~] | POTRJENO (z opombo) | »Die 9na **Grible** 1. **Nicolaus Shunitſ(ch)**« — ime jasno; priimek začetek **Shunit-** jasen, končnica zavita/skrajšana; register »Shunitsch« je skladen (`b135_SUR2.png`, `b135_SUR3.png`) |
+| 9. 10. 1814 | Nicolaus Shunitsch [~] | hiša | 1 | POTRJENO | Haus Nr. = **1.** (`b135_r1.png`) |
+| 9. 10. 1814 | Nicolaus Shunitsch [~] | starost | 50 | POTRJENO | »**50.**« v Lebensjahre (`b135_RT2.png`) |
+| 9. 10. 1814 | Nicolaus Shunitsch [~] | spol | m | POTRJENO | Männlich ✓; vzrok **febres** ✓ |
+
+**Povzetek b135:** 4 POTRJENO, 0 POPRAVEK, 0 OSTANE.
 
 ### Naslednji koraki (P1165, v teku)
 
