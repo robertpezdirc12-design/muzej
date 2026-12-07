@@ -203,9 +203,9 @@ sliki, zato `[~]` do takrat ostane.
 kot vpis sosednje vasi, ki je bil v register uvrščen zaradi priimka, in preveriti, ali sodi v
 nabor »samo Griblje«.
 
-## Vmesni povzetek P1165 (stanje po b126)
+## Vmesni povzetek P1165 (stanje po b129)
 
-Obdelanih **24 od 64 slik** knjige 01734 (b100–b105, b107–b115, b117–b119, b121–b126 — b106, b116, b120 nimajo `[~]`):
+Obdelanih **25 od 64 slik** knjige 01734 (b100–b105, b107–b115, b117–b119, b121–b126, b129 — b106, b116, b120 nimajo `[~]`):
 
 | Slika | Preverjenih polj | POTRJENO | POPRAVEK | OSTANE [~] |
 |---|---|---|---|---|
@@ -233,7 +233,8 @@ Obdelanih **24 od 64 slik** knjige 01734 (b100–b105, b107–b115, b117–b119,
 | b124 | 6 | 4 | 1 | 1 |
 | b125 | 3 | 2 | 1 | 0 |
 | b126 | 3 | 2 | 0 | 1 |
-| **skupaj** | **229** | **164** | **28** | **37** |
+| b129 | 4 | 4 | 0 | 0 |
+| **skupaj** | **233** | **168** | **28** | **37** |
 
 *Opomba: pri b101 in b107 so števci usklajeni s številom vrstic v tabelah (b101: 14 polj,
 b107: 6 polj); prejšnji seštevek 72 je imel ti dve postavki previsoke za 1 oz. 2.*
@@ -573,6 +574,19 @@ Lekcija: pri ozkih pasovih vedno preveri **datum v vrstici** (»die 17a«), ne l
 | 21. 1. 1812 | Catharina Lubinitz [~] | priimek | Lubinitz [~] | OSTANE [~] | v viru »Lubinitſh / Lubinitz« — zadnji znaki (dolgi s + končnica) ne omogočajo ločitve med **-itz** in **-itsch**; nad imenom je še tilde-abreviatura (`b126_FULLNAME.png`) |
 
 **Povzetek b126:** 2 POTRJENO, 0 POPRAVEK, 1 OSTANE [~] (priimek Lubinitz/Lubinitsch).
+
+### b129 — Izid po vrsticah (1 Gribljski vpis s [~], 4 polja)
+
+| Datum | Pokojni (register) | Polje | Dosedanje branje | Izid | Opomba z izreza |
+|---|---|---|---|---|---|
+| 5. 3. 1813 | Clara Dozhkovitsch [~] | pokojni | Clara Dozhkovitsch [~] | POTRJENO (z varianto) | »Die 5ta **Grible** Clara Dozhkowitſ(ch)« — jedro priimka **Dozhkowit-** se ujema; končnica skrajšana/zavita (`b129_NAME2.png`) |
+| 5. 3. 1813 | Clara Dozhkovitsch [~] | hiša | — | POTRJENO | stolpec »Haus Nr.« je **prazen** — register pravilno navaja, da hišna št. ni vpisana (`b129_r1.png`) |
+| 5. 3. 1813 | Clara Dozhkovitsch [~] | starost | 42 | POTRJENO | »**42.**« jasno v stolpcu Lebensjahre (`b129_RIGHT_top.png`) |
+| 5. 3. 1813 | Clara Dozhkovitsch [~] | spol | ž | POTRJENO | v stolpcu Weiblich oznaka »1.« (`b129_RIGHT_top.png`) |
+
+**Povzetek b129:** 4 POTRJENO, 0 POPRAVEK, 0 OSTANE.
+**Opomba:** b129 ima **drugačen format tabele** (Jahr/Monat, Stadt/Dorf, Haus Nr., Nahme, Religion/pater-filius, Geschlecht, Lebensjahre, Krankheit) —
+stolpci niso več enaki kot pri b100–b126; pri nadaljnjih slikah (b130+) upoštevati novo postavitev.
 
 ### Naslednji koraki (P1165, v teku)
 

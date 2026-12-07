@@ -242,7 +242,13 @@
 
 ## b129
 
-- **5. 3. 1813** — Clara Dozhkovitsch [~] (h. —, ž, 42): pokojni: Clara Dozhkovitsch [~]
+**Status: ZAKLJUČENO** (P1165, b129) — 4 polja: **4 POTRJENO, 0 POPRAVEK, 0 OSTANE**
+
+- 5. 3. 1813 — Clara Dozhkovitsch [~] (Grible, h. —, ž, 42): ime/priimek ✓ (v viru Dozhkowitſ), hiša pravilno prazna ✓, starost 42 ✓, spol ž ✓, vzrok Cancrena ✓
+- **Nova postavitev tabele od b129 dalje:** Jahr/Monat | Stadt/Dorf | Haus Nr. | Nahme | Religion (pater/filius) | Geschlecht (m/w) | Lebensjahre | Krankheit
+
+**Skupno doslej:** 233 polj — 168 POTRJENO, 28 POPRAVEK, 37 OSTANE [~]
+
 
 ## b130
 
