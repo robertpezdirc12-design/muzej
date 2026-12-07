@@ -4,7 +4,7 @@ Izpeljano programsko iz registra `p272-griblje-mrlici-register.csv` (prepis `p27
 
 **Metodologija:** priimki so šteti **tako, kot so zapisani** — različne oblike (npr. Brinz/Brine, Krishan/Križan, Pesdirz/Peddirz/Pedvirz/Pezdirc) **niso združene** in iz štetja ne sledi noben sklep o istovetnosti oseb ali družin. Šteje se priimek pokojnega, kot je zapisan v stolpcu z imenom; pri otrocih brez zapisanega priimka (»sin/hči …«) vpis v kazalu ni štet. Negotova branja [~] so ohranjena.
 
-Skupaj 1374 vpisov; v kazalu 818 vpisov pod 259 zapisi priimkov.
+Skupaj 1374 vpisov; v kazalu 818 vpisov pod 262 zapisi priimkov.
 
 - **Pezdirc** — 71× (1799–1883)
 - **Brinz** — 56× (1799–1867)
@@ -30,8 +30,8 @@ Skupaj 1374 vpisov; v kazalu 818 vpisov pod 259 zapisi priimkov.
 - **Klobuzhar** — 6× (1841–1849)
 - **Krall** — 6× (1806–1841)
 - **Krischan** — 6× (1809–1814)
-- **Peddirz** — 6× (1827–1835)
 - **Poshek** — 6× (1825–1836)
+- **Peddirz** — 5× (1827–1835)
 - **Princ** — 5× (1881–1885)
 - **Schimez** — 5× (1798–1817)
 - **Shunizh** — 5× (1831–1843)
@@ -46,12 +46,10 @@ Skupaj 1374 vpisov; v kazalu 818 vpisov pod 259 zapisi priimkov.
 - **Petriz** — 4× (1840–1843)
 - **Pezek** — 4× (1881–1885)
 - **Urh** — 4× (1882–1885)
-- **Urih** — 4× (1824–1835)
 - **Wurich** — 4× (1814–1826)
 - **Zeljko** — 4× (1878–1882)
 - **Brulla** — 3× (1801–1817)
 - **Dohlig** — 3× (1832–1833)
-- **Dohligt** — 3× (1830–1834)
 - **Jakofschich** — 3× (1801–1808)
 - **Kure** — 3× (1880–1884)
 - **Kurre** — 3× (1826–1831)
@@ -65,8 +63,10 @@ Skupaj 1374 vpisov; v kazalu 818 vpisov pod 259 zapisi priimkov.
 - **Shelko** — 3× (1827–1828)
 - **Shimz** — 3× (1824–1825)
 - **Shunitsch** — 3× (1814–1821)
+- **Urih** — 3× (1824–1835)
 - **Bordarič** — 2× (1883–1884)
 - **Brintz** — 2× (1802–1803)
+- **Dohligt** — 2× (1832–1834)
 - **Dragač** — 2× (1857–1859)
 - **Dragoš** — 2× (1884–1885)
 - **Grivſin** — 2× (1800–1801)
@@ -117,6 +117,7 @@ Skupaj 1374 vpisov; v kazalu 818 vpisov pod 259 zapisi priimkov.
 - **Burghart** — 1× (1818–1818)
 - **Butala** — 1× (1825–1825)
 - **Chitleg** — 1× (1810–1810)
+- **Dehligl** — 1× (1830–1830)
 - **Dehlitsch** — 1× (1814–1814)
 - **Deithlbich** — 1× (1817–1817)
 - **Deklarh** — 1× (1801–1801)
@@ -210,6 +211,7 @@ Skupaj 1374 vpisov; v kazalu 818 vpisov pod 259 zapisi priimkov.
 - **Orh** — 1× (1841–1841)
 - **Pahor** — 1× (1809–1809)
 - **Pakshek** — 1× (1842–1842)
+- **Pedirz** — 1× (1830–1830)
 - **Pehlitz** — 1× (1805–1805)
 - **Pehlizh** — 1× (1841–1841)
 - **Perdirz** — 1× (1836–1836)
@@ -256,6 +258,7 @@ Skupaj 1374 vpisov; v kazalu 818 vpisov pod 259 zapisi priimkov.
 - **Verbizha** — 1× (1838–1838)
 - **Veseligh** — 1× (1831–1831)
 - **Vich** — 1× (1833–1833)
+- **Vrih** — 1× (1830–1830)
 - **Vukamich** — 1× (1801–1801)
 - **Vurih** — 1× (1799–1799)
 - **Willik** — 1× (1824–1824)

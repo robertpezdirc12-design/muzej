@@ -584,17 +584,24 @@ Vsi trije vzroki »Auszehrung« so v viru **Lungenentzündung**; hiša pri Petru
 
 | Slika | Datum | Pokojni/-a | Hiša | Spol | Starost | Vzrok / opomba |
 |---|---|---|---|---|---|---|
-| b005 | 2. 9. 1829 | Anne Krishan | 31 | ž | 4 | Ruhr [~] |
-| b005 | 15. 9. 1829 | Peter Krishan | 31 | m | 9 mes. | Fraisen [~] |
-| b005 | 12. 10. 1829 | Miha Kurre | 10 | m | 8 dni | Fraisen [~]; ime »Miha« kot v viru |
-| b006 | 12. 11. 1829 | Mathe Jakofshizh | 13 | m | 4 | vzrok (nem.) [~] |
-| b006 | 4. 12. 1829 | Anna Urich | 32 | ž | 2 | Fraisen [~] |
-| b007 | 31. 3. 1830 | Marcus Dohligt [~] | 33 | m | 35 | Kollik [~] |
-| b007 | 10. 4. 1830 | Johann Urih | 68 | m | 24 | Fraisen [~] |
-| b007 | 14. 5. 1830 | Georg Krishan | 63 | m | 44 | Fraisen [~] |
-| b007 | 19. 5. 1830 | Nicolaus Peddirz | 11 | m | 25 | Auszehrung [~]; v viru »Nicolaus Peddirz« |
+| b005 | 2. 9. 1829 | Anne Krishan | 31 | ž | 4 | Ruhr |
+| b005 | 16. 9. 1829 | Peter Krishan | 31 | m | 9 Monat | Fraisen |
+| b005 | 12. 10. 1829 | Miha Kurre | 10 | m | 8 Tage | Fraisen; ime »Miha« kot v viru |
+| b006 | 12. 11. 1829 | Mathe Jakofshizh | 13 | m | 4 | vzrok (nem.) [~]; ime v viru »Mathe Jahofshizh« |
+| b006 | 4. 12. 1829 | Anna Urich | 32 | ž | 2 | Fraisen |
+| b007 | 31. 3. 1830 | Marcus Dehligl [~] | 33 | m | 35 | Kollik [~] |
+| b007 | 12. 4. 1830 | Johann Vrih [~] | 68 | m | 24 | Fraisen |
+| b007 | 14. 5. 1830 | Georg Krishan | 63 | m | 44 | Fraisen |
+| b007 | 19. 5. 1830 | Nicolaus Pedirz | 11 | m | 25 | Auszehrung |
 
 **Opažanja dela 2 (01735):** 9 gribljskih vpisov.
+
+*Preverjanje (P1168):* b005 ima **tri** gribljske vpise (2. 9. Anne Krishan, 16. 9. Peter Krishan,
+12. 10. Miha Kurre) — vsi trije v celoti potrjeni, starost 16. 9. je v viru »9 Monat«.
+b006: 12. 11. Mathe (v viru »Mathe Jahofshizh«, 4, vzrok nejasen) in 4. 12. Anna Urich (2, Fraisen).
+b007: register je imel **»10. 4. 1830 Johann Urih h68«**, ki v viru **ne obstaja** — med 31. 3. in
+14. 5. je samo `12. April Grible 68. Johann Vrih` (isti človek, napačen datum v registru).
+Priimek pri 31. 3. je v viru **Dehligl** (ne Dohligt); pri 19. 5. **Pedirz** (ne Peddirz).
 
 ## Knjiga 01735, del 3: slike b008–b010 (maj 1830 – februar 1831)
 

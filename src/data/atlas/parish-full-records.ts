@@ -18282,11 +18282,11 @@ export const FULL_RECORDS: FullRecord[] = [
       "10"
     ],
     "title": "Miha Kurre",
-    "detail": "m · 8 dni let · Fraisen [~]; ime »Miha« kot v viru",
-    "u": true,
+    "detail": "m · 8 Tage let · Fraisen; ime »Miha« kot v viru",
+    "u": false,
     "tw": false,
     "mo": 10,
-    "ag": "<1",
+    "ag": "neznano",
     "sx": "m",
     "bo": false,
     "gh": false,
@@ -18303,7 +18303,7 @@ export const FULL_RECORDS: FullRecord[] = [
       "13"
     ],
     "title": "Mathe Jakofshizh",
-    "detail": "m · 4 let · vzrok (nem.) [~]",
+    "detail": "m · 4 let · vzrok (nem.) [~]; ime v viru »Mathe Jahofshizh«",
     "u": true,
     "tw": false,
     "mo": 11,
@@ -18337,7 +18337,7 @@ export const FULL_RECORDS: FullRecord[] = [
   {
     "s": "d",
     "y": 1829,
-    "date": "15. 9. 1829",
+    "date": "16. 9. 1829",
     "book": "01735",
     "img": "b005",
     "house": "31",
@@ -18345,11 +18345,11 @@ export const FULL_RECORDS: FullRecord[] = [
       "31"
     ],
     "title": "Peter Krishan",
-    "detail": "m · 9 mes. let · Fraisen [~]",
-    "u": true,
+    "detail": "m · 9 Monat let · Fraisen",
+    "u": false,
     "tw": false,
     "mo": 9,
-    "ag": "<1",
+    "ag": "neznano",
     "sx": "m",
     "bo": false,
     "gh": false,
@@ -18387,8 +18387,8 @@ export const FULL_RECORDS: FullRecord[] = [
       "31"
     ],
     "title": "Anne Krishan",
-    "detail": "ž · 4 let · Ruhr [~]",
-    "u": true,
+    "detail": "ž · 4 let · Ruhr",
+    "u": false,
     "tw": false,
     "mo": 9,
     "ag": "1-4",
@@ -18471,8 +18471,8 @@ export const FULL_RECORDS: FullRecord[] = [
       "32"
     ],
     "title": "Anna Urich",
-    "detail": "ž · 2 let · Fraisen [~]",
-    "u": true,
+    "detail": "ž · 2 let · Fraisen",
+    "u": false,
     "tw": false,
     "mo": 12,
     "ag": "1-4",
@@ -18949,27 +18949,6 @@ export const FULL_RECORDS: FullRecord[] = [
   {
     "s": "d",
     "y": 1830,
-    "date": "10. 4. 1830",
-    "book": "01735",
-    "img": "b007",
-    "house": "68",
-    "hs": [
-      "68"
-    ],
-    "title": "Johann Urih",
-    "detail": "m · 24 let · Fraisen [~]",
-    "u": true,
-    "tw": false,
-    "mo": 4,
-    "ag": "15-29",
-    "sx": "m",
-    "bo": false,
-    "gh": false,
-    "bh": false
-  },
-  {
-    "s": "d",
-    "y": 1830,
     "date": "10. 6. 1830",
     "book": "01735",
     "img": "b008",
@@ -18984,6 +18963,27 @@ export const FULL_RECORDS: FullRecord[] = [
     "mo": 6,
     "ag": "1-4",
     "sx": "f",
+    "bo": false,
+    "gh": false,
+    "bh": false
+  },
+  {
+    "s": "d",
+    "y": 1830,
+    "date": "12. 4. 1830",
+    "book": "01735",
+    "img": "b007",
+    "house": "68",
+    "hs": [
+      "68"
+    ],
+    "title": "Johann Vrih [~]",
+    "detail": "m · 24 let · Fraisen",
+    "u": true,
+    "tw": false,
+    "mo": 4,
+    "ag": "15-29",
+    "sx": "m",
     "bo": false,
     "gh": false,
     "bh": false
@@ -19020,8 +19020,8 @@ export const FULL_RECORDS: FullRecord[] = [
       "63"
     ],
     "title": "Georg Krishan",
-    "detail": "m · 44 let · Fraisen [~]",
-    "u": true,
+    "detail": "m · 44 let · Fraisen",
+    "u": false,
     "tw": false,
     "mo": 5,
     "ag": "30-49",
@@ -19040,9 +19040,9 @@ export const FULL_RECORDS: FullRecord[] = [
     "hs": [
       "11"
     ],
-    "title": "Nicolaus Peddirz",
-    "detail": "m · 25 let · Auszehrung [~]; v viru »Nicolaus Peddirz«",
-    "u": true,
+    "title": "Nicolaus Pedirz",
+    "detail": "m · 25 let · Auszehrung",
+    "u": false,
     "tw": false,
     "mo": 5,
     "ag": "15-29",
@@ -19103,7 +19103,7 @@ export const FULL_RECORDS: FullRecord[] = [
     "hs": [
       "33"
     ],
-    "title": "Marcus Dohligt [~]",
+    "title": "Marcus Dehligl [~]",
     "detail": "m · 35 let · Kollik [~]",
     "u": true,
     "tw": false,

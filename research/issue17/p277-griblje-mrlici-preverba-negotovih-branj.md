@@ -845,3 +845,39 @@ Todesart | Versehen oder nicht | Nahmen des eingehenden Priesters`. Starost je t
    Ker sta to dve različni bolezni (jetika/tuberkuloza proti pljučnici), je to vsebinsko pomembno
    za demografsko sliko; pri 3 od 5 vpisov dela 1 je bil vzrok napačen.
 
+### Del 2: b005–b007 (september 1829 – maj 1830) — 9 gribljskih vpisov, 45 polj — **PREVERJENO**
+
+| Datum | Pokojni (register) | Polje | Dosedanje branje | Izid | Opomba z izreza |
+|---|---|---|---|---|---|
+| 2. 9. 1829 | Anne Krishan | datum, pokojni, hiša | h. 31 | POTRJENO (3) | »**2. Septembris Grible 31. Anne Krishan**« |
+| 2. 9. 1829 | Anne Krishan | starost, vzrok | 4, Ruhr [~] | POTRJENO (2) | »**4 Jahre** … Ruhr« |
+| 15. 9. 1829 | Peter Krishan | **datum** | 15. 9. | **POPRAVEK → 16. 9.** | v viru »**16. September**« (šestka z repom) |
+| 15. 9. 1829 | Peter Krishan | pokojni, hiša, starost | h. 31, 9 mes. | POTRJENO (3) | »Grible **31.** Peter Krishan … **9 Monat**« |
+| 12. 10. 1829 | Miha Kurre | datum, pokojni, hiša | h. 10 | POTRJENO (3) | »**12. October Grible 10. Miha Kurre**« |
+| 12. 10. 1829 | Miha Kurre | starost, vzrok | 8 dni, Fraisen [~] | POTRJENO (2) | »**8 Tage** … Fraisen« |
+| 12. 11. 1829 | Mathe Jakofshizh | pokojni, hiša, starost | h. 13, 4 | POTRJENO (3) | »**12. Novembris Grible 13. Mathe Jahofshizh** … **4 Jahre**« |
+| 12. 11. 1829 | Mathe Jakofshizh | vzrok | »vzrok (nem.) [~]« | **OSTANE `[~]`** | bolezen ni berljiva (`Gesner`/`Gichter`?) — zavestno negotovo |
+| 4. 12. 1829 | Anna Urich | datum, pokojni, hiša | h. 32 | POTRJENO (3) | »**4. Xbris Grible 32. Anna Urich**« |
+| 4. 12. 1829 | Anna Urich | starost, vzrok | 2, Fraisen [~] | POTRJENO (2) | »**2 Jahre** … Fraisen« |
+| 31. 3. 1830 | Marcus Dohligt [~] | pokojni | Marcus Dohligt | **POPRAVEK → Marcus Dehligl** | v viru »Marcus **Dehligl**« |
+| 31. 3. 1830 | Marcus Dehligl | datum, hiša, starost | 31. 3., h. 33, 35 | POTRJENO (3) | »**31. März Grible 33. Marcus Dehligl**« · 35 (levo od »Kollik«, ne 55) |
+| 10. 4. 1830 | Johann Urih | **datum** | 10. 4. | **POPRAVEK → 12. 4.** | v viru »**12. April**«; vpisa z datumom 10. 4. **ni na sliki** (med 31. 3. in 14. 5. je en sam vpis) |
+| 10. 4. 1830 | Johann Urih | pokojni | Johann Urih | **POPRAVEK → Johann Vrih `[~]`** | v viru »Johann **Vrih**« (V-začetnica) |
+| 10. 4. 1830 | Johann Vrih | hiša, starost, vzrok | h. 68, 24, Fraisen [~] | POTRJENO (3) | »Grible **68** … **24** … Fraisen« |
+| 14. 5. 1830 | Georg Krishan | datum, pokojni, hiša | h. 63 | POTRJENO (3) | »**14. Mai Grible 63. Georg Krishan**« |
+| 14. 5. 1830 | Georg Krishan | starost, vzrok | 44, Fraisen [~] | POTRJENO (2) | »**44** … Fraisen« |
+| 19. 5. 1830 | Nicolaus Peddirz | pokojni | Nicolaus Peddirz | **POPRAVEK → Nicolaus Pedirz** | v viru »Nicolaus **Pedirz**« |
+| 19. 5. 1830 | Nicolaus Pedirz | datum, hiša, starost, vzrok | 19. 5., h. 11, 25, Auszehrung [~] | POTRJENO (4) | »**19. Mai Grible 11. Nicolaus Pedirz** … **25** … Auszehrung« |
+
+**Povzetek dela 2:** **34 POTRJENO / 5 POPRAVEK / 1 OSTANE `[~]`** (40 preverjenih polj).
+
+**Ponavljajoči se vzorec (pomemben za nadaljevanje):**
+1. **Register je vpis »izumil«.** Pri b007 ima register vpis `10. 4. 1830 Johann Urih h68 24` —
+   v viru tega datuma **ni**; obstaja le `12. April … Johann Vrih`. Skoraj zagotovo je šlo za
+   napačno prepisan dan (10 ↔ 12), ne za manjkajoč vpis. **Preden razglasiš »manjkajoč vpis«,
+   preveri, ali je isti človek zapisan pod sosednjim datumom.**
+2. **Starost je v viru vedno z enoto** (»4 Jahre«, »9 Monat«, »8 Tage«) — register je te enote
+   občasno pretvoril ali izpustil. Pri zapisu v register enoto obdrži.
+3. **Bolezni se v tem delu pišejo zelo berljivo** (Ruhr, Fraisen, Auszehrung, Kollik) — večina
+   oznak `[~]` pri vzroku je bila nepotrebna; ostaja le ena (b006 Mathe) in še ta je dvomljiva.
+

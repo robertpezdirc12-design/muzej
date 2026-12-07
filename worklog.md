@@ -9265,6 +9265,30 @@ Branje s22 (534595 B, 2123×1500, md5 **e66f3d8aa2ede04a793bc99f745641a1**) — 
 - **Integracija v p271/p272:** še ni izvedena — sledi po zaključku celotne knjige 01734.
 - **Naslednje:** b108–b121.
 
+### P1168 — knjiga 01735, del 2 (b005–b007) — 2026-12-06
+
+**Izid dela 2 (9 gribljskih vpisov, 40 polj):** 34 POTRJENO, 5 POPRAVEK, 1 OSTANE `[~]`.
+- **b005** (3 vpisi) — vsi potrjeni; 15. 9. → **16. 9.** (v viru »16. September«);
+  starost »9 mes.« = v viru **»9 Monat«**, »8 dni« = **»8 Tage«**.
+- **b006** (2 vpisa) — 12. 11. Mathe (v viru **»Mathe Jahofshizh«**, 4) potrjen razen vzroka,
+  ki ostaja `[~]`; 4. 12. Anna Urich v celoti potrjena.
+- **b007** (4 vpisi):
+  - 31. 3. priimek **Dohligt → Dehligl** (v viru »Marcus Dehligl«)
+  - **register je vpis »izumil«:** ima `10. 4. 1830 Johann Urih h68 24`, v viru pa je le
+    `12. April … Johann Vrih` → datum **10. 4. → 12. 4.**, priimek **Urih → Vrih**
+  - 14. 5. Georg Krishan in 19. 5. Nicolaus **Peddirz → Pedirz** potrjeni
+
+**Učinek:** 01735 **589 → 583** vpisov z `[~]`; skupaj **935 → 929** (od 1374).
+Kazalo priimkov pokojnih **259 → 262 oblik** (novi: Dehligl, Pedirz, Vrih) — usklajeno v QA.
+p1051/p1065 **46/46 zeleno**.
+
+**Ponavljajoči se vzorec (za nadaljevanje):**
+- Register občasno **izumi vpis** z napačnim dnem (10 ↔ 12). Preden razglasiš »manjkajoč vpis«,
+  preveri, ali je isti človek pod sosednjim datumom.
+- Starost je v viru **vedno z enoto** (Jahre/Monat/Tage/Stunde) — obdrži jo pri prepisu.
+- Bolezni v tem delu so berljive (Ruhr, Fraisen, Auszehrung, Kollik) — oznake `[~]` pri vzrokih
+  so bile večinoma nepotrebne.
+
 ### P1168 — knjiga 01735, del 1 (b002–b004) — 2026-12-06
 
 **Začetek sistematičnega pregleda knjige 01735** (1829–1856; 602 vpisov na 138 slikah, 591 z `[~]`).
