@@ -21,7 +21,7 @@ export const FULL_TOTALS = {
   "entriesNoHouseBaptism": 11,
   "entriesNoHouseDeath": 24,
   "deathSurnameEntries": 819,
-  "deathSurnameForms": 261,
+  "deathSurnameForms": 263,
   "fatherSurnameEntries": 1501,
   "fatherSurnameForms": 272
 } as const;
@@ -993,7 +993,7 @@ export const FULL_SURNAMES_DEATH: FullSurname[] = [
   },
   {
     "surname": "Pesdirz",
-    "count": 26,
+    "count": 25,
     "from": 1815,
     "to": 1841
   },
@@ -1040,12 +1040,6 @@ export const FULL_SURNAMES_DEATH: FullSurname[] = [
     "to": 1885
   },
   {
-    "surname": "Strauss",
-    "count": 12,
-    "from": 1816,
-    "to": 1836
-  },
-  {
     "surname": "Brine",
     "count": 11,
     "from": 1873,
@@ -1062,6 +1056,12 @@ export const FULL_SURNAMES_DEATH: FullSurname[] = [
     "count": 11,
     "from": 1799,
     "to": 1831
+  },
+  {
+    "surname": "Strauss",
+    "count": 11,
+    "from": 1816,
+    "to": 1836
   },
   {
     "surname": "Milek",
@@ -2222,6 +2222,12 @@ export const FULL_SURNAMES_DEATH: FullSurname[] = [
     "to": 1839
   },
   {
+    "surname": "Pesdriz",
+    "count": 1,
+    "from": 1834,
+    "to": 1834
+  },
+  {
     "surname": "Petshek",
     "count": 1,
     "from": 1841,
@@ -2388,6 +2394,12 @@ export const FULL_SURNAMES_DEATH: FullSurname[] = [
     "count": 1,
     "from": 1811,
     "to": 1811
+  },
+  {
+    "surname": "Strauß",
+    "count": 1,
+    "from": 1834,
+    "to": 1834
   },
   {
     "surname": "Strebz",
@@ -4180,7 +4192,7 @@ export const FULL_DEATH_DEMO: FullDeathDemo = {
   "ageGroups": [
     {
       "group": "<1",
-      "count": 214
+      "count": 215
     },
     {
       "group": "1-4",
@@ -4212,7 +4224,7 @@ export const FULL_DEATH_DEMO: FullDeathDemo = {
     },
     {
       "group": "neznano",
-      "count": 56
+      "count": 55
     }
   ],
   "decades": [
@@ -4277,7 +4289,7 @@ export const FULL_DEATH_DEMO: FullDeathDemo = {
       "unknown": 1
     }
   ],
-  "ageUnknown": 56
+  "ageUnknown": 55
 };
 
 export interface FullMonthly { months: number[]; unknown: number }
@@ -4389,7 +4401,7 @@ export const FULL_UNCERTAINTY: Record<"baptism" | "marriage" | "death", FullUnce
   },
   "death": {
     "total": 1375,
-    "withUncertain": 890,
+    "withUncertain": 885,
     "fields": [
       {
         "field": "datum",
@@ -4409,11 +4421,11 @@ export const FULL_UNCERTAINTY: Record<"baptism" | "marriage" | "death", FullUnce
       },
       {
         "field": "starost",
-        "count": 67
+        "count": 66
       },
       {
         "field": "vzrok_opomba",
-        "count": 749
+        "count": 744
       }
     ]
   }

@@ -22183,8 +22183,8 @@ export const FULL_RECORDS: FullRecord[] = [
       "29"
     ],
     "title": "Maria Milik",
-    "detail": "ž · 15 let · Abzehrung [~]",
-    "u": true,
+    "detail": "ž · 15 let · Abzehrung",
+    "u": false,
     "tw": false,
     "mo": 3,
     "ag": "15-29",
@@ -22196,7 +22196,7 @@ export const FULL_RECORDS: FullRecord[] = [
   {
     "s": "d",
     "y": 1834,
-    "date": "19. 6. 1834",
+    "date": "13. 6. 1834",
     "book": "01735",
     "img": "b031",
     "house": "67",
@@ -22204,7 +22204,7 @@ export const FULL_RECORDS: FullRecord[] = [
       "67"
     ],
     "title": "Peter Poshek",
-    "detail": "m · 2 mes. let · Schwäche [~]",
+    "detail": "m · 2 mes. let · Schwäche; v registru 19. 6. [~]",
     "u": true,
     "tw": false,
     "mo": 6,
@@ -22224,8 +22224,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "hs": [
       "71"
     ],
-    "title": "Peter Strauss",
-    "detail": "m · 12 let · Scharlachfieber [~]",
+    "title": "Peter Strauß",
+    "detail": "m · 12 let · Geschwulstfieber; v registru Scharlachfieber [~]",
     "u": true,
     "tw": false,
     "mo": 7,
@@ -22246,32 +22246,11 @@ export const FULL_RECORDS: FullRecord[] = [
       "5"
     ],
     "title": "Anna Augel [~]",
-    "detail": "ž · 11 dni let · Fraisen [~]",
+    "detail": "ž · 11 dni let · Schwäche; v registru Fraisen [~]",
     "u": true,
     "tw": false,
     "mo": 8,
     "ag": "<1",
-    "sx": "f",
-    "bo": false,
-    "gh": false,
-    "bh": false
-  },
-  {
-    "s": "d",
-    "y": 1834,
-    "date": "20. 6. 1834",
-    "book": "01735",
-    "img": "b031",
-    "house": "33",
-    "hs": [
-      "33"
-    ],
-    "title": "Anna Dohligt",
-    "detail": "ž · 20 [~] let · Schwäche [~]",
-    "u": true,
-    "tw": false,
-    "mo": 6,
-    "ag": "15-29",
     "sx": "f",
     "bo": false,
     "gh": false,
@@ -22287,8 +22266,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "hs": [
       "40"
     ],
-    "title": "Marius Pesdirz",
-    "detail": "m · 3 let · Bräune [~]; v viru »Marius Pesdirz«",
+    "title": "Marius Pesdriz",
+    "detail": "m · 3½ let · vzrok [~] (berljivo »Lähmung«); v registru 3, Bräune [~]",
     "u": true,
     "tw": false,
     "mo": 8,
@@ -22309,8 +22288,8 @@ export const FULL_RECORDS: FullRecord[] = [
       "34"
     ],
     "title": "Anna Filak",
-    "detail": "ž · 60 let · Lungenentzündung [~]",
-    "u": true,
+    "detail": "ž · 60 let · Lungenentzündung",
+    "u": false,
     "tw": false,
     "mo": 1,
     "ag": "50-69",
@@ -22330,8 +22309,8 @@ export const FULL_RECORDS: FullRecord[] = [
       "4"
     ],
     "title": "Catharina Novak",
-    "detail": "ž · 62 let · Lungenentzündung [~]",
-    "u": true,
+    "detail": "ž · 62 let · Lungenentzündung",
+    "u": false,
     "tw": false,
     "mo": 3,
     "ag": "50-69",
@@ -22351,7 +22330,7 @@ export const FULL_RECORDS: FullRecord[] = [
       "67"
     ],
     "title": "Maria Popizh",
-    "detail": "ž · 18 let · vzrok (nem.) [~]",
+    "detail": "ž · 18 let · Lungenentzündung; v registru vzrok (nem.) [~]",
     "u": true,
     "tw": false,
     "mo": 5,
@@ -22414,11 +22393,11 @@ export const FULL_RECORDS: FullRecord[] = [
       "35"
     ],
     "title": "Georg Krishan",
-    "detail": "m · [~] let · Schwäche [~]",
+    "detail": "m · 2 dni let · Schwäche; v registru starost [~]",
     "u": true,
     "tw": false,
     "mo": 4,
-    "ag": "neznano",
+    "ag": "<1",
     "sx": "m",
     "bo": false,
     "gh": false,
@@ -22456,12 +22435,33 @@ export const FULL_RECORDS: FullRecord[] = [
       "18"
     ],
     "title": "Peter Shimiz",
-    "detail": "m · 8 dni let · Schwäche [~]",
-    "u": true,
+    "detail": "m · 8 dni let · Schwäche",
+    "u": false,
     "tw": false,
     "mo": 5,
     "ag": "<1",
     "sx": "m",
+    "bo": false,
+    "gh": false,
+    "bh": false
+  },
+  {
+    "s": "d",
+    "y": 1834,
+    "date": "30. 6. 1834",
+    "book": "01735",
+    "img": "b031",
+    "house": "33",
+    "hs": [
+      "33"
+    ],
+    "title": "Anna Dohligt",
+    "detail": "ž · 20 [~] let · Schwäche; v registru 20. 6. [~]; starost v viru »2/20 Tags«",
+    "u": true,
+    "tw": false,
+    "mo": 6,
+    "ag": "15-29",
+    "sx": "f",
     "bo": false,
     "gh": false,
     "bh": false
@@ -22477,7 +22477,7 @@ export const FULL_RECORDS: FullRecord[] = [
       "10"
     ],
     "title": "Nicolaus Mraoving [~]",
-    "detail": "m · 1 let · Ruhr [~]",
+    "detail": "m · 1 let · Ruhr [~]; v viru »Mraving«; spol v viru ni jasen",
     "u": true,
     "tw": false,
     "mo": 7,
@@ -22582,8 +22582,8 @@ export const FULL_RECORDS: FullRecord[] = [
       "53"
     ],
     "title": "Maria Pesdirz",
-    "detail": "ž · 5 dni let · Schwäche [~]; v viru »Maria Pesdirz«",
-    "u": true,
+    "detail": "ž · 5 dni let · Schwäche; v viru se bere tudi »Pesriz«",
+    "u": false,
     "tw": false,
     "mo": 6,
     "ag": "<1",

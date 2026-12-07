@@ -4,13 +4,13 @@ Izpeljano programsko iz registra `p272-griblje-mrlici-register.csv` (prepis `p27
 
 **Metodologija:** priimki so šteti **tako, kot so zapisani** — različne oblike (npr. Brinz/Brine, Krishan/Križan, Pesdirz/Peddirz/Pedvirz/Pezdirc) **niso združene** in iz štetja ne sledi noben sklep o istovetnosti oseb ali družin. Šteje se priimek pokojnega, kot je zapisan v stolpcu z imenom; pri otrocih brez zapisanega priimka (»sin/hči …«) vpis v kazalu ni štet. Negotova branja [~] so ohranjena.
 
-Skupaj 1375 vpisov; v kazalu 819 vpisov pod 261 zapisi priimkov.
+Skupaj 1375 vpisov; v kazalu 819 vpisov pod 263 zapisi priimkov.
 
 - **Pezdirc** — 71× (1799–1883)
 - **Brinz** — 56× (1799–1867)
 - **Krishan** — 48× (1798–1846)
 - **Filak** — 27× (1798–1878)
-- **Pesdirz** — 26× (1815–1841)
+- **Pesdirz** — 25× (1815–1841)
 - **Pedvirz** — 24× (1842–1855)
 - **Shimiz** — 22× (1831–1845)
 - **Jakofzhizh** — 18× (1824–1847)
@@ -18,10 +18,10 @@ Skupaj 1375 vpisov; v kazalu 819 vpisov pod 261 zapisi priimkov.
 - **Klobushar** — 12× (1823–1835)
 - **Križan** — 12× (1857–1874)
 - **Simec** — 12× (1878–1885)
-- **Strauss** — 12× (1816–1836)
 - **Brine** — 11× (1873–1876)
 - **Krizan** — 11× (1878–1885)
 - **Shimez** — 11× (1799–1831)
+- **Strauss** — 11× (1816–1836)
 - **Milek** — 10× (1828–1884)
 - **Millek** — 10× (1801–1874)
 - **Stukler** — 10× (1836–1885)
@@ -215,6 +215,7 @@ Skupaj 1375 vpisov; v kazalu 819 vpisov pod 261 zapisi priimkov.
 - **Pehlizh** — 1× (1841–1841)
 - **Perdirz** — 1× (1836–1836)
 - **Pesdirza** — 1× (1839–1839)
+- **Pesdriz** — 1× (1834–1834)
 - **Petshek** — 1× (1841–1841)
 - **Pilla** — 1× (1819–1819)
 - **Pirshnizka** — 1× (1844–1844)
@@ -243,6 +244,7 @@ Skupaj 1375 vpisov; v kazalu 819 vpisov pod 261 zapisi priimkov.
 - **Stenzel** — 1× (1838–1838)
 - **Stotveya** — 1× (1838–1838)
 - **Strausch** — 1× (1811–1811)
+- **Strauß** — 1× (1834–1834)
 - **Strebz** — 1× (1803–1803)
 - **Suab** — 1× (1805–1805)
 - **Swab** — 1× (1798–1798)

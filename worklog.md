@@ -9265,6 +9265,26 @@ Branje s22 (534595 B, 2123×1500, md5 **e66f3d8aa2ede04a793bc99f745641a1**) — 
 - **Integracija v p271/p272:** še ni izvedena — sledi po zaključku celotne knjige 01734.
 - **Naslednje:** b108–b121.
 
+### P1176 — knjiga 01735, del 10 (b029–b031) — 2026-12-06
+
+**Izid dela 10 (13 vpisov, 78 polj):** 65 POTRJENO, **5 POPRAVEK**, 2 DOPOLNJENO, 3 ostane `[~]`, 3 opombe.
+
+- **b029 — prva slika brez popravka po delu 3:** Anna Filak (h. 34, 60, Lungenentzündung), Maria Milik (h. 29, 15,
+  Abzehrung) in Catharina Novak (h. 4, 62, Lungenentzündung) v celoti potrjene.
+- **b030:** Georg Krishan (29. 4., h. 35) — starost **dopolnjena: 2 dni**; Maria Popizh (25. 5., h. 67, 18) —
+  vzrok **dopolnjen: Lungenentzündung**; Peter Shimiz (30. 5., 8 dni) potrjen; Maria Pesdirz (9. 6., 5 dni) potrjena
+  (ime v viru »Pesriz«, brez popravka).
+- **b031:** **datum 19. 6. → 13. 6.** (Peter Poshek) in **20. 6. → 30. 6.** (Anna Dohligt); vzrok
+  **Scharlachfieber → Geschwulstfieber** (Peter Strauß, 19. 7.); **Fraisen → Schwäche** (Anna Augel, 2. 8.);
+  starost **3 → 3½ f.** (Marius Pesdriz, 20. 8.). Ostajajo `[~]`: starost Anna Dohligt (»2/20 Tags«),
+  vzrok Nicolaus Mraoving (Ruhr), vzrok Marius Pesdriz (»Lähmung«/Bräune).
+
+**Novo pravilo v p277:** na b029–b031 se desna stran premakne za **do eno vrstico**; vsako vrednost je treba
+preveriti s kontrolo na sosednji vrstici z znanim podatkom — sicer se pripiše sosedova starost.
+
+**Učinek:** `[~]` 01735 **544 → 539**, skupaj **890 → 885** (od 1375); kazalo **819/261 → 819/263**
+(novi obliki Pesdriz in Strauß); p1051/p1065 **46/46 zeleno**.
+
 ### P1175 — knjiga 01735, del 9 (b026–b028) — 2026-12-06
 
 **Izid dela 9 (12 vpisov, 72 polj):** 57 POTRJENO, **11 POPRAVEK**, 1 DOPOLNJENO, 1 ostane `[~]`, 2 opombi k spolu.

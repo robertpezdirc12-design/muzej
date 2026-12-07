@@ -789,7 +789,7 @@ Popravki za knjigo **01734** so vneseni v prepis, register in izpeljane preglede
 | `[~]` pri hiši | 8 | **6** |
 | `[~]` pri starosti | 34 | **30** |
 
-**Obseg celotnega registra:** 948 → 937 (po 01734) → **890** vpisov z `[~]` (od **1375**; stanje po delih 1–9 knjige 01735).
+**Obseg celotnega registra:** 948 → 937 (po 01734) → **885** vpisov z `[~]` (od **1375**; stanje po delih 1–10 knjige 01735).
 
 **Končni izid preverbe 01734:** 36/64 slik, **301 preverjenih polj —
 236 POTRJENO, 29 POPRAVEK, 36 OSTANE `[~]`**.
@@ -1144,3 +1144,43 @@ b020 (Cath. Krishan) imata »1« v levem, moškem stolpcu; enako b028 (Anna Pebr
 **Pravilo 6 (novo) — `Pebdirz`/`Pesdirz`:** v viru se ta družina piše **`Pebriz`** in **`Pesdriz`** (brez »d« pred
 »r« oziroma z »r« pred »i«); register je vseskozi `Pebdirz`/`Pesdirz`. Kjer je branje jasno (b027, b028), je
 popravljeno na `Pebriz`; kjer je i/r dvoumen (b027 Mathias Pesdriz), priimek ostaja zapisan v registrski obliki z opombo.
+### Del 10: b029–b031 (januar 1834 – avgust 1834) — 13 vpisov — **PREVERJENO IN VNESENO**
+
+| datum | pokojni | polje | register | izid | vir |
+|---|---|---|---|---|---|
+| 24. 1. 1834 | Anna Filak | vsa polja | h. 34, 60, Lungenentzündung [~] | POTRJENO (6) | »**24. dto Grible 34 Anna Filak**« … **60** … Lungenentzündung |
+| 12. 3. 1834 | Maria Milik | vsa polja | h. 29, 15, Abzehrung [~] | POTRJENO (6) | »**12. März Grible 29 Maria Milik**« … **15.** … Abzehrung |
+| 25. 3. 1834 | Catharina Novak | vsa polja | h. 4, 62, Lungenentzündung [~] | POTRJENO (6) | »**25. dto Grible 4 Catharina Novak**« … **62** |
+| 29. 4. 1834 | Georg Krishan | datum, ime, hiša, spol, vzrok | h. 35, Schwäche [~] | POTRJENO (5) | »**29. dto Grible 35 Georg Krishan**« … Schwäche |
+| 29. 4. 1834 | Georg Krishan | **starost** | [~] | **DOPOLNJENO → 2 dni** | v viru »**2 Tag**« |
+| 25. 5. 1834 | Maria Popizh | datum, ime, hiša, spol, starost | h. 67, 18 Jahre | POTRJENO (5) | »**25. dto Grible 67 Maria Popizh**« … **18 Jahre** |
+| 25. 5. 1834 | Maria Popizh | **vzrok** | vzrok (nem.) [~] | **DOPOLNJENO → Lungenentzündung** | v viru »Lungenentzündung« |
+| 30. 5. 1834 | Peter Shimiz | vsa polja | h. 18, 8 dni, Schwäche [~] | POTRJENO (6) | »**30. dto Grible 18 Peter Shimiz**« … **8 Tag** … Schwäche |
+| 9. 6. 1834 | Maria Pesdirz | datum, hiša, spol, starost, vzrok | h. 53, 5 dni, Schwäche [~] | POTRJENO (5) | »**9. dto Grible 53 Maria Pesriz**« … **5 Tag** … Schwäche |
+| 9. 6. 1834 | Maria Pesdirz | ime | Pesdirz | opomba | v viru »Pesriz«/»Pesdirz« — i/r dvoumen, zato brez popravka |
+| 19. 6. 1834 | Peter Poshek | **datum** | 19. 6. | **POPRAVEK → 13. 6.** | v viru »**13. dto**« |
+| 19. 6. 1834 | Peter Poshek | ime, hiša, spol, starost, vzrok | h. 67, 2 mes., Schwäche [~] | POTRJENO (5) | »Grible **67** … **2 Monat** … Schwäche« |
+| 20. 6. 1834 | Anna Dohligt | **datum** | 20. 6. | **POPRAVEK → 30. 6.** | v viru »**30. dto**« |
+| 20. 6. 1834 | Anna Dohligt | ime, hiša, spol, vzrok | h. 33, Schwäche [~] | POTRJENO (4) | »30. dto Grible **33 Anna Dohligt**« … Schwäche |
+| 20. 6. 1834 | Anna Dohligt | starost | 20 [~] | ostane `[~]` | v viru »2/20 Tags« — številka in enota nista jasni |
+| 19. 7. 1834 | Peter Strauss | datum, ime, hiša, spol, starost | h. 71, 12 | POTRJENO (5) | »**19. dto Grible 71 Peter Strauß**« … **12 f.** |
+| 19. 7. 1834 | Peter Strauss | **vzrok** | Scharlachfieber [~] | **POPRAVEK → Geschwulstfieber** | v viru »**Geschwulstfieber**« (ne Scharlach-) |
+| 30. 7. 1834 | Nicolaus Mraoving [~] | datum, hiša, starost, vzrok | h. 10, 1 f., Ruhr [~] | POTRJENO (4) | »**30. dto Grible 10 Nicolaus Mraving**« … **1 f.** … Ruhr |
+| 30. 7. 1834 | Nicolaus Mraoving [~] | ime, spol | Mraoving [~], m | opombi | v viru »Mraving«; spol v viru ni jasno označen |
+| 2. 8. 1834 | Anna Augel [~] | datum, hiša, spol, starost | h. 5, 11 dni | POTRJENO (4) | »**2. Auguſt Grible 5** …« … **11 Tag** |
+| 2. 8. 1834 | Anna Augel [~] | ime | Augel [~] | ostane `[~]` | ime v viru ni bilo v celoti razbrano |
+| 2. 8. 1834 | Anna Augel [~] | **vzrok** | Fraisen [~] | **POPRAVEK → Schwäche** | v viru »Schwäche« |
+| 20. 8. 1834 | Marius Pesdriz | datum, ime, hiša, spol | h. 40 | POTRJENO (4) | »**20. dto Grible 40 Marius Pesiriz**« |
+| 20. 8. 1834 | Marius Pesdriz | **starost** | 3 | **POPRAVEK → 3½ f.** | v viru »**3½ f.**« (enako pravilo kot »32 = 3½«) |
+| 20. 8. 1834 | Marius Pesdriz | vzrok | Bräune [~] | ostane `[~]` | v viru berljivo kot »Lähmung« — dve branji, brez sklepa |
+
+**Povzetek dela 10:** **65 POTRJENO / 5 POPRAVEK / 2 DOPOLNJENO / 3 ostane `[~]` / 3 opombe** (78 polj).
+Prvič po delu 3 je ena slika (**b029**) potrjena **brez enega samega popravka** (vse tri vrstice, 18 polj).
+
+**Pravilo 7 (novo) — poravnava na gosto pisanih straneh:** na straneh b029–b031 se desna stran mestoma premakne za
+**do eno vrstico** glede na levo (najbolj pri b031, y > 1100). Zato je treba vsakič preveriti, ali je vrednost v istem
+pasu kot ime, s kontrolo na sosednji vrstici z znanim podatkom (npr. h. 32 Nicol. Augel, 6 f. Abzehrung). Brez te
+kontrole se zgodi, da se pripiše sosedova starost — pri b031 se je to skoraj zgodilo pri Mariusu Pesdrizu.
+
+**Pravilo 3 (Wassersucht) v tem delu ni bilo na vrsti** — v b029–b031 ni nobenega vpisa z vzrokom Wassersucht;
+prvi tak je šele b050 (1837).

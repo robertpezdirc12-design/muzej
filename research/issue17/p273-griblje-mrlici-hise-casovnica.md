@@ -841,7 +841,7 @@ Skupaj 1375 vpisov; 79 različnih hišnih številk; 24 vpisov je brez berljive h
 - 30. 10. 1832 — Mathias Dehlig (m, 70) [01735 b023]
 - 30. 10. 1832 — Mathias Dehlig (m, 2) [01735 b023]
 - 11. 4. 1833 — Johann Dehlig (m, 64) [01735 b026]
-- 20. 6. 1834 — Anna Dohligt (ž, 20 [~]) [01735 b031]
+- 30. 6. 1834 — Anna Dohligt (ž, 20 [~]) [01735 b031]
 - 11. 8. 1841 — Katharina Pehlizh [~] (ž, 1) [01735 b068]
 - 1. 8. 1843 — Georg Dohlitsch [~] (m, ½ [~]) [01735 b079]
 - 20. 5. 1846 — Joseph [priimek ~] (m, [~]) [01735 b091]
@@ -903,7 +903,7 @@ Skupaj 1375 vpisov; 79 različnih hišnih številk; 24 vpisov je brez berljive h
 - 21. 9. 1809 — Jorra Schimetz (ž, 2) [01734 b122]
 - 24. 4. 1811 — Ivan Schimez (m, 1) [01734 b124]
 - 20. 10. 1812 — Maria Schimez (ž, 17) [01734 b128]
-- 29. 4. 1834 — Georg Krishan (m, [~]) [01735 b030]
+- 29. 4. 1834 — Georg Krishan (m, 2 dni) [01735 b030]
 - 24. 9. 1841 — Maria Filak (ž, 52) [01735 b069]
 - 28. 2. 1845 — Anna Shimiz (ž, 60) [01735 b086]
 - 6. 4. 1847 — Peter [priimek ~] (m, 65) [01735 b098]
@@ -1002,7 +1002,7 @@ Skupaj 1375 vpisov; 79 različnih hišnih številk; 24 vpisov je brez berljive h
 - 5. 3. 1803 — Mathias Krinirſk (m, 2) [01734 b112]
 - 15. 3. 1803 — Ana Pezdirc (ž, 60) [01734 b112]
 - 12. 12. 1832 — Mathias Pesdirz (m, 73) [01735 b024]
-- 20. 8. 1834 — Marius Pesdirz (m, 3) [01735 b031]
+- 20. 8. 1834 — Marius Pesdriz (m, 3½) [01735 b031]
 - 30. 8. 1834 — Dorothea Peddirz (ž, 64) [01735 b032]
 - 28. 10. 1834 — Mathias Shunzhizh [~] (m, 70) [01735 b032]
 - 24. 8. 1835 — Matthias Peddirz (m, 1½) [01735 b038]
@@ -1477,7 +1477,7 @@ Skupaj 1375 vpisov; 79 različnih hišnih številk; 24 vpisov je brez berljive h
 
 - 4. 6. 1830 — Anna Poshek (ž, 3½) [01735 b008]
 - 25. 5. 1834 — Maria Popizh (ž, 18) [01735 b030]
-- 19. 6. 1834 — Peter Poshek (m, 2 mes.) [01735 b031]
+- 13. 6. 1834 — Peter Poshek (m, 2 mes.) [01735 b031]
 - 14. 6. 1835 — Karl Janeshizh [~] (m, 50) [01735 b035]
 - 11. 5. 1854 — Georg [priimek ~] (m, 63) [01735 b132]
 - 17. 8. 1855 — Dorothea [priimek ~] (ž, 62) [01735 b139]
@@ -1532,7 +1532,7 @@ Skupaj 1375 vpisov; 79 različnih hišnih številk; 24 vpisov je brez berljive h
 
 ## Hiša 71 (4)
 
-- 19. 7. 1834 — Peter Strauss (m, 12) [01735 b031]
+- 19. 7. 1834 — Peter Strauß (m, 12) [01735 b031]
 - 7. 5. 1863 — Joanes [priimek ~] (m, 33) [04106 b037]
 - 22. 6. 1864 — Anna [priimek ~] (ž, 1) [04106 b042]
 - 12. 8. 1874 — Johann [priimek ~] (m, 19) [04106 b125]

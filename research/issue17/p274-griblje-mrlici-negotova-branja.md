@@ -9,10 +9,10 @@ Opomba: obseg 1845–1856 (knjiga 01735, slike b086–b143) je bil v zaključnem
 | Knjiga | Vseh vpisov | Z [~] | Delež |
 |---|---:|---:|---:|
 | 01734 | 342 | 192 | 56% |
-| 01735 | 603 | 544 | 90% |
+| 01735 | 603 | 539 | 89% |
 | 04106 | 430 | 154 | 36% |
 
-Skupaj: 890 od 1375 vpisov ima vsaj eno oznako [~]. Največ jih je pri vzroku smrti (798) — nemški kurzivni nazivi bolezni so pogosto le delno berljivi; pri imenu/priimku je negotovih 229 vrstic.
+Skupaj: 885 od 1375 vpisov ima vsaj eno oznako [~]. Največ jih je pri vzroku smrti (798) — nemški kurzivni nazivi bolezni so pogosto le delno berljivi; pri imenu/priimku je negotovih 229 vrstic.
 
 Datumskih [~] je le še 5 in so vse vsebinsko utemeljene (ostanejo): 01734 b162 (10. 3. 1822) in b173 (3. 5. 1826) ter 04106 b183 (1. 6. 1882) — dan/mesec v viru negotov; 04106 b059 (1866) in b084 (1870) — mrtvorojena otroka, v viru zapisan samo datum pokopa.
 
@@ -24,8 +24,8 @@ Datumskih [~] je le še 5 in so vse vsebinsko utemeljene (ostanejo): 01734 b162 
 | ime/priimek | 214 |
 | hisa | 11 |
 | spol | 27 |
-| starost | 67 |
-| vzrok/opomba | 749 |
+| starost | 66 |
+| vzrok/opomba | 744 |
 
 ## Vrstice z negotovim priimkom ali imenom (izsek, prvih 100)
 
