@@ -365,22 +365,22 @@ knjiga,slika,datum,pokojni,hisa,spol,starost,vzrok_opomba
 01735,b010,14. 12. 1830,Anna Pesdirz,20,ž,24,Brand
 01735,b010,12. 2. 1831,Michael Kurre,10,m,37,vzrok (nem.) [~]
 01735,b010,18. 2. 1831,Michael Krischan,66,m,61,Altersschwäche
-01735,b011,18. 3. 1831,Marco Krishan,66,m,6,Fraisen [~]
-01735,b011,30. 3. 1831,Anna Klobushar,46,ž,25,Nervenfieber [~]
-01735,b011,30. 3. 1831,Mathias Krishan,66,m,2,Fraisen [~]
-01735,b011,8. 4. 1831,Nicolaus Krishan,66,m,4,Fraisen [~]
-01735,b011,10. 4. 1831,Magdalena Veseligh [~],18,ž,96,Altersschwäche [~]
-01735,b011,20. 5. 1831,Cath. Brinz,24,ž,10 dni,Fraisen [~]
-01735,b011,29. 5. 1831,Johann Pesdirz,42,m,3,Fraisen [~]; v viru »Johann Pesdirz«
-01735,b011,3. 6. 1831,Marco Pesdirz,20,m,1,Abzehrung [~]; v viru »Marco Pesdirz«
-01735,b012,20. 7. 1831,Georg Pesdirz,50,m,1½,Fraisen [~]; v viru »Georg Pesdirz«
-01735,b012,14. 8. 1831,Johann Pesdirz,51,m,79,Entkräftung [~]; v viru »Johann Pesdirz«
-01735,b012,17. 8. 1831,Maria Krishan,31,ž,2 mes.,Ruhr [~]
-01735,b012,21. 8. 1831,Valentin Kramer,59,m,49,Nervenfieber [~]
-01735,b013,21. 8. 1831,Susana Kramer,59,ž,45,Auszehrung [~]
-01735,b013,25. 8. 1831,Anna Shimez,39,ž,54,Auszehrung [~]
-01735,b013,29. 8. 1831,Georg Lukinizh,7,m,10,Wassersucht [~]
-01735,b013,31. 8. 1831,Nicol. Peddirz,11,m,22,vzrok (nem.) [~]; v viru »Nicol. Peddirz«
+01735,b011,18. 3. 1831,Marco Krishan,66,m,6,Fraisen
+01735,b011,30. 3. 1831,Anna Klobushar,46,ž,25,Nervenfieber
+01735,b011,30. 3. 1831,Mathias Krishan,66,m,2,Fraisen
+01735,b011,8. 4. 1831,Nicolaus Krishan,66,m,4,Fraisen
+01735,b011,10. 4. 1831,Magdalena Veseligh [~],18,ž,96,Altersschwäche; v viru starost brez enote
+01735,b011,20. 5. 1831,Cath. Brinz,24,ž,10 Tage,Fraisen
+01735,b011,29. 5. 1831,Johann Pesdirz,42,m,3,Fraisen; v viru »Johann Pesdirz«
+01735,b011,3. 6. 1831,Marco Pesdirz,20,m,1,Abzehrung; v viru »Marco Pesdirz«
+01735,b012,20. 7. 1831,Georg Pesdirz,50,m,1½,Fraisen; v viru »Georg Pesdirz«
+01735,b012,14. 8. 1831,Johann Pesdirz,51,m,79,Entkräftung; v viru »Johann Pesdirz«
+01735,b012,17. 8. 1831,Maria Krishan,31,ž,2 Monat,Zahn; v registru Ruhr [~]
+01735,b012,21. 8. 1831,Valentin Kramer,59,m,49,Nervenfieber
+01735,b013,21. 8. 1831,Susana Kramer,59,ž,45,Auszehrung
+01735,b013,25. 8. 1831,Anna Shimez,39,ž,54,Auszehrung
+01735,b013,29. 8. 1831,Georg Lukinizh,7,m,10,Schlaffsucht; v registru Wassersucht [~]
+01735,b013,31. 8. 1831,Nicol. Peddirz,11,m,3,Auszehrung; v viru »Nicol. Peddirz«
 01735,b014,26. 9. 1831,Georg Pesdirz,11,m,54,Wassersucht [~]; v viru »Georg Pesdirz«
 01735,b014,2. 10. 1831,Dorothea Lopanz [~],54,ž,7,Scharlachfieber [~]
 01735,b016,3. 11. 1831,Barbara Strauss,45,ž,62,Altersschwäche [~]

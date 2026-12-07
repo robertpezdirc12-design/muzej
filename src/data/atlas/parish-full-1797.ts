@@ -4180,11 +4180,11 @@ export const FULL_DEATH_DEMO: FullDeathDemo = {
   "ageGroups": [
     {
       "group": "<1",
-      "count": 218
+      "count": 216
     },
     {
       "group": "1-4",
-      "count": 306
+      "count": 307
     },
     {
       "group": "5-14",
@@ -4192,7 +4192,7 @@ export const FULL_DEATH_DEMO: FullDeathDemo = {
     },
     {
       "group": "15-29",
-      "count": 138
+      "count": 137
     },
     {
       "group": "30-49",
@@ -4212,7 +4212,7 @@ export const FULL_DEATH_DEMO: FullDeathDemo = {
     },
     {
       "group": "neznano",
-      "count": 54
+      "count": 56
     }
   ],
   "decades": [
@@ -4277,7 +4277,7 @@ export const FULL_DEATH_DEMO: FullDeathDemo = {
       "unknown": 1
     }
   ],
-  "ageUnknown": 54
+  "ageUnknown": 56
 };
 
 export interface FullMonthly { months: number[]; unknown: number }
@@ -4389,7 +4389,7 @@ export const FULL_UNCERTAINTY: Record<"baptism" | "marriage" | "death", FullUnce
   },
   "death": {
     "total": 1375,
-    "withUncertain": 923,
+    "withUncertain": 910,
     "fields": [
       {
         "field": "datum",
@@ -4413,7 +4413,7 @@ export const FULL_UNCERTAINTY: Record<"baptism" | "marriage" | "death", FullUnce
       },
       {
         "field": "vzrok_opomba",
-        "count": 783
+        "count": 769
       }
     ]
   }

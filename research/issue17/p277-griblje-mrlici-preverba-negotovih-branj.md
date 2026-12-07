@@ -789,7 +789,7 @@ Popravki za knjigo **01734** so vneseni v prepis, register in izpeljane preglede
 | `[~]` pri hiši | 8 | **6** |
 | `[~]` pri starosti | 34 | **30** |
 
-**Obseg celotnega registra:** 948 → 937 (po 01734) → **923** vpisov z `[~]` (od **1375**; stanje po delih 1–3 knjige 01735).
+**Obseg celotnega registra:** 948 → 937 (po 01734) → **910** vpisov z `[~]` (od **1375**; stanje po delih 1–4 knjige 01735).
 
 **Končni izid preverbe 01734:** 36/64 slik, **301 preverjenih polj —
 236 POTRJENO, 29 POPRAVEK, 36 OSTANE `[~]`**.
@@ -928,3 +928,39 @@ pred sklepanjem o »manjkajočem« ali »odvečnem« vpisu je treba preveriti ce
 boleznih (Fraisen, Ruhr) je dvomestna starost pri ženski sumljiva — **vedno preveri enoto (J./f.) v viru**;
 v tem delu so vse starosti zapisane z enoto in polovico (3½, 2, ¾, 3).
 
+### Del 4: b011–b013 (marec 1831 – avgust 1831) — 16 vpisov — **PREVERJENO IN VNESENO**
+
+| datum | pokojni | polje | register | izid | vir |
+|---|---|---|---|---|---|
+| 18. 3. 1831 | Marco Krishan | datum, pokojni, hiša, spol, starost, vzrok | h. 66, 6, Fraisen [~] | POTRJENO (6) | »**18. dto Grible 66 Marco Krishan**« … **6 f.** … Fraisen |
+| 30. 3. 1831 | Anna Klobushar | datum, pokojni, hiša, spol, starost, vzrok | h. 46, 25, Nervenfieber [~] | POTRJENO (6) | »**30. dto Grible 46 Anna Klobushar**« … **25 f.** … Nervenfieber |
+| 30. 3. 1831 | Mathias Krishan | datum, pokojni, hiša, spol, starost, vzrok | h. 66, 2, Fraisen [~] | POTRJENO (6) | »**30. dto Grible 66 Mathias Krishan**« … **2 f.** |
+| 8. 4. 1831 | Nicolaus Krishan | datum, pokojni, hiša, spol, starost, vzrok | h. 66, 4, Fraisen [~] | POTRJENO (6) | »**8. dto Grible 66 Nicolaus Krishan**« … **4 f.** |
+| 10. 4. 1831 | Magdalena Veseligh [~] | datum, hiša, spol, starost, vzrok | h. 18, 96, Altersschwäche [~] | POTRJENO (5) | »**10. dto Grible 18 Magdalena Veseligh**« … **96** (brez enote!) … Altersschwäche |
+| 10. 4. 1831 | Magdalena Veseligh [~] | priimek | Veseligh | OSTANE `[~]` | kurziva, priimek ni enoznačen |
+| 20. 5. 1831 | Cath. Brinz | datum, pokojni, hiša, spol, starost, vzrok | h. 24, 10 dni, Fraisen [~] | POTRJENO (6) | »**20. dto Grible 24 Cath. Brinz**« … **10 Tage** … Fraisen |
+| 29. 5. 1831 | Johann Pesdirz | datum, pokojni, hiša, spol, starost, vzrok | h. 42, 3, Fraisen [~] | POTRJENO (6) | »**29. dto Grible 42 Johann Pesdirz**« … **3 f.** |
+| 3. 6. 1831 | Marco Pesdirz | datum, pokojni, hiša, spol, starost, vzrok | h. 20, 1, Abzehrung [~] | POTRJENO (6) | »**3. Juni Grible 20 Marco Pesdirz**« … **1 f.** … Abzehrung |
+| 20. 7. 1831 | Georg Pesdirz | datum, pokojni, hiša, spol, starost, vzrok | h. 50, 1½, Fraisen [~] | POTRJENO (6) | »**20. dto Grible 50 Georg Pesdirz**« … **1½ f.** |
+| 14. 8. 1831 | Johann Pesdirz | datum, pokojni, hiša, spol, starost, vzrok | h. 51, 79, Entkräftung [~] | POTRJENO (6) | »**14. dto Grible 51 Johann Pesdirz**« … **79** … Entkräftung |
+| 17. 8. 1831 | Maria Krishan | datum, pokojni, hiša, spol, starost | h. 31, 2 mes. | POTRJENO (5) | »**17. dto Grible 31 Maria Krishan**« … **2 Monat** |
+| 17. 8. 1831 | Maria Krishan | vzrok | Ruhr [~] | **POPRAVEK → Zahn** | enaka oblika (»Zahn«) kot pri vrsticah z 8 leti in 11 meseci na isti strani |
+| 21. 8. 1831 | Valentin Kramer | datum, pokojni, hiša, spol, starost, vzrok | h. 59, 49, Nervenfieber [~] | POTRJENO (6) | »**21. dto Grible 59 Valentin Kramer**« … **49** … Nervenfieber |
+| 21. 8. 1831 | Susana Kramer | datum, pokojni, hiša, spol, starost, vzrok | h. 59, 45, Auszehrung [~] | POTRJENO (6) | »**21. August Grible 59 Susana Kramer**« … **45 f.** … Auszehrung |
+| 25. 8. 1831 | Anna Shimez | datum, pokojni, hiša, spol, starost, vzrok | h. 39, 54, Auszehrung [~] | POTRJENO (6) | »**25. dto Grible 39 Anna Shimez**« … **54** … Auszehrung |
+| 29. 8. 1831 | Georg Lukinizh | datum, pokojni, hiša, spol, starost | h. 7, 10 | POTRJENO (5) | »**29. dto Grible 7 Georg Lukinizh**« … **10.** |
+| 29. 8. 1831 | Georg Lukinizh | vzrok | Wassersucht [~] | **POPRAVEK → Schlaffsucht** | v viru »Schlaffsucht« (ne Wassersucht) |
+| 31. 8. 1831 | Nicol. Peddirz | datum, pokojni, hiša, spol | h. 11 | POTRJENO (4) | »**31. dto Grible 11 Nicol. Peddirz**« |
+| 31. 8. 1831 | Nicol. Peddirz | starost | 22 | **POPRAVEK → 3 f.** | v viru »**3. f.**« (isti rokopis kot »3. f.« dve vrstici niže) |
+| 31. 8. 1831 | Nicol. Peddirz | vzrok | vzrok (nem.) [~] | **POPRAVEK → Auszehrung** | v viru Auszehrung |
+
+**Povzetek dela 4:** **93 POTRJENO / 3 POPRAVEK / 1 OSTANE `[~]`** (97 preverjenih polj); 16 vpisov = toliko kot v registru.
+
+**Posebnost b011:** stran ima **18 vrstic** in kar **osem** gribljskih vpisov. Vrstica `24. dto` ni gribljjska:
+v polju za kraj je namesto vasi **opomba** (»Zu Preisfeld geboren, und in die … Grube im Graben …«), v polju za ime pa
+»… von Greiffig« — torej pokop osebe iz druge fare, brez hišne številke. Register te vrstice nima, kar se tokrat ujema.
+
+**Metodološka opomba (pomembna za b012):** pri b012 sta si leva in desna stran **zasukani** — tiskane črte leve strani
+ležijo do **24 px** više/nize kot desne (naklon ≈ 3,6°). Če se bere po skupnih mejah, se zamenjata sosednji vrstici.
+Zanesljivo je le branje **v enem samem pasu čez obe strani** (izrez cele širine strani), kjer sta leva in desna celica
+iste vrstice v isti višini. Pri b013 (brez zasuka) ta metoda potrdi iste vrednosti.

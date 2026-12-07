@@ -9265,6 +9265,28 @@ Branje s22 (534595 B, 2123×1500, md5 **e66f3d8aa2ede04a793bc99f745641a1**) — 
 - **Integracija v p271/p272:** še ni izvedena — sledi po zaključku celotne knjige 01734.
 - **Naslednje:** b108–b121.
 
+### P1170 — knjiga 01735, del 4 (b011–b013) — 2026-12-06
+
+**Izid dela 4 (16 vpisov, 97 polj):** 93 POTRJENO, **3 POPRAVEK**, 1 OSTANE `[~]`.
+
+- **b011** (18 vrstic, **8 gribljskih**): vsi vpisi potrjeni — Marco/Mathias/Nicolaus **Krishan** (vsi h. 66),
+  Anna Klobushar (h. 46), Magdalena Veseligh (h. 18, 96 — v viru **brez enote**), Cath. Brinz (h. 24, 10 Tage),
+  Johann Pesdirz (h. 42), Marco Pesdirz (h. 20). Vrstica `24. dto` **ni** gribljjska (v polju za kraj opomba
+  »Zu Preisfeld geboren … im Graben«) — register je tudi nima.
+- **b012** (4 vpisi): Georg Pesdirz (h. 50, 1½), Johann Pesdirz (h. 51, 79) potrjena;
+  **17. 8. Maria Krishan: starost »2 Monat« potrjena, vzrok Ruhr → Zahn** (enaka oblika kot pri 8-letniku
+  in 11-mesečniku na isti strani); Valentin Kramer (h. 59, 49) potrjen.
+- **b013** (4 vpisi): Susana Kramer (h. 59, 45) in Anna Shimez (h. 39, 54) potrjeni;
+  **29. 8. Georg Lukinizh: Wassersucht → Schlaffsucht**; **31. 8. Nicol. Peddirz: starost 22 → 3 f.,
+  vzrok neberljiv → Auszehrung**.
+
+**Učinek:** `[~]` 01735 **577 → 564**; skupaj **923 → 910** (od 1375). Kazalo in število vpisov nespremenjena
+(819/261, 1375); p1051/p1065 **46/46 zeleno**.
+
+**Nova metodološka ugotovitev (b012):** leva in desna stran istega skena sta lahko **zasukani** (tu do 24 px,
+≈ 3,6°). Branje po skupnih mejah zamenja sosednji vrstici. Zanesljivo je le branje **v enem pasu čez obe strani**
+(izrez cele širine), kjer sta leva in desna celica iste vrstice v isti višini.
+
 ### P1169 — knjiga 01735, del 3 (b008–b010) — 2026-12-06
 
 **Izid dela 3:** v viru **10 gribljskih vpisov**, register jih je imel **9** → 35 POTRJENO,
