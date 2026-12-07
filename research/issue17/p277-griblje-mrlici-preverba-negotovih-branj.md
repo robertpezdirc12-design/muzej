@@ -203,9 +203,9 @@ sliki, zato `[~]` do takrat ostane.
 kot vpis sosednje vasi, ki je bil v register uvrščen zaradi priimka, in preveriti, ali sodi v
 nabor »samo Griblje«.
 
-## Vmesni povzetek P1165 (stanje po b158)
+## Vmesni povzetek P1165 (stanje po b165)
 
-Obdelanih **28 od 64 slik** knjige 01734 (b100–b105, b107–b115, b117–b119, b121–b126, b129–b130, b135, b158 — b106, b116, b120 nimajo `[~]`):
+Obdelanih **29 od 64 slik** knjige 01734 (b100–b105, b107–b115, b117–b119, b121–b126, b129–b130, b135, b158, b165 — b106, b116, b120 nimajo `[~]`):
 
 | Slika | Preverjenih polj | POTRJENO | POPRAVEK | OSTANE [~] |
 |---|---|---|---|---|
@@ -237,7 +237,8 @@ Obdelanih **28 od 64 slik** knjige 01734 (b100–b105, b107–b115, b117–b119,
 | b130 | 4 | 4 | 0 | 0 |
 | b135 | 4 | 4 | 0 | 0 |
 | b158 | 4 | 4 | 0 | 0 |
-| **skupaj** | **245** | **180** | **28** | **37** |
+| b165 | 4 | 4 | 0 | 0 |
+| **skupaj** | **249** | **184** | **28** | **37** |
 
 *Opomba: pri b101 in b107 so števci usklajeni s številom vrstic v tabelah (b101: 14 polj,
 b107: 6 polj); prejšnji seštevek 72 je imel ti dve postavki previsoke za 1 oz. 2.*
@@ -623,6 +624,17 @@ stolpci niso več enaki kot pri b100–b126; pri nadaljnjih slikah (b130+) upoš
 | 20. 6. 1817 | Maria Deithlbich [~] | spol | ž | POTRJENO | Weiblich ✓; vzrok **Phthisis** (register »Ptisis« = ista beseda, zapisana okrnjeno) |
 
 **Povzetek b158:** 4 POTRJENO, 0 POPRAVEK, 0 OSTANE.
+
+### b165 — Izid po vrsticah (1 Gribljski vpis s [~], 4 polja)
+
+| Datum | Pokojni (register) | Polje | Dosedanje branje | Izid | Opomba z izreza |
+|---|---|---|---|---|---|
+| 30. 7. 1823 | Jacob Lipanizh [~] | pokojni | Jacob Lipanizh [~] | POTRJENO (z opombo) | »Die 30ma **Grible 58** Jacob Lipanizh« — ime **Jacob** jasno; priimek berem »Lipaniž / Lipamizh« — **n/m ni ločljiv**, register Lipanizh je skladen (`b165_NAME.png`, `b165_END.png`) |
+| 30. 7. 1823 | Jacob Lipanizh [~] | hiša | 58 | POTRJENO | Haus Nr. = **58** (`b165_band1_y620.png`) |
+| 30. 7. 1823 | Jacob Lipanizh [~] | starost | 72 | POTRJENO | »**72 Jahr**« v Lebensjahre (`b165_RT.png`) |
+| 30. 7. 1823 | Jacob Lipanizh [~] | spol | m | POTRJENO | Männlich ✓; vzrok **Abzehrung** ✓ |
+
+**Povzetek b165:** 4 POTRJENO, 0 POPRAVEK, 0 OSTANE.
 
 ### Naslednji koraki (P1165, v teku)
 

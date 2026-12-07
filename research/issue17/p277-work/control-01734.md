@@ -349,12 +349,12 @@
 
 ## b165
 
-- **19. 4. 1823** — Catharina Krishan (h. 66, ž, 60): vzrok_opomba: vzrok (nem.) [~]
-- **30. 7. 1823** — Jacob Lipanizh [~] (h. 58, m, 72): pokojni: Jacob Lipanizh [~]; vzrok_opomba: Abzehrung [~]
-- **16. 9. 1823** — Mathias Pesdirz (h. 42, m, 2): vzrok_opomba: vzrok (nem.) [~]; v viru »Mathias Pesdirz«
-- **16. 9. 1823** — Peter Klobushar (h. 48, m, 1½): vzrok_opomba: Abzehrung [~]
-- **4. 11. 1823** — Anna Jakovzhizh (h. 13, ž, 62): vzrok_opomba: vzrok (nem.) [~]
-- **7. 11. 1823** — Petrus Shimez (h. 55, m, 83 [~]): starost: 83 [~]; vzrok_opomba: vzrok (nem.) [~]
+**Status: ZAKLJUČENO** (P1165, b165) — 4 polja: **4 POTRJENO, 0 POPRAVEK, 0 OSTANE**
+
+- 30. 7. 1823 — Jacob Lipanizh [~] (Grible, h. 58, m, 72): ime Jacob ✓, priimek Lipaniž/Lipamizh skladen z registrom (n/m ni ločljiv), hiša 58 ✓, starost 72 ✓, spol m ✓, vzrok Abzehrung ✓
+
+**Skupno doslej:** 249 polj — 184 POTRJENO, 28 POPRAVEK, 37 OSTANE [~]
+
 
 ## b166
 
