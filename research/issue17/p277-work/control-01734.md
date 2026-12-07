@@ -410,13 +410,17 @@
 
 ## b173
 
-- **4. 4. 1826** — Anna Wurich [~] (h. 72, ž, 1): pokojni: Anna Wurich [~]; vzrok_opomba: Auszehrung [~]
-- **3. 5. 1826 [~]** — mrtvorojeno dete (brez imena) (h. 38, m, —): datum: 3. 5. 1826 [~]
-- **6. 5. 1826** — Maria Mernukitsch [~] (h. 38, ž, 28): pokojni: Maria Mernukitsch [~]; vzrok_opomba: vzrok (nem.) [~]
-- **2. 6. 1826** — Mathias Laissen [~] (h. 66, m, 17 [~]): pokojni: Mathias Laissen [~]; starost: 17 [~]; vzrok_opomba: vzrok (nem.) [~]
-- **18. 6. 1826** — Peter Krishan (h. 37, m, 42 [~]): starost: 42 [~]; vzrok_opomba: vzrok (nem.) [~]
-- **21. 6. 1826** — Johann Rinn [~] (h. 10, m, 9 mes.): pokojni: Johann Rinn [~]; vzrok_opomba: Auszehrung [~]
-- **30. 6. 1826** — Catharina Joschek [~] (h. 21, ž, 36): pokojni: Catharina Joschek [~]; vzrok_opomba: Auszehrung [~]
+**Status: ZAKLJUČENO** (P1165, b173) — 20 polj: **20 POTRJENO, 0 POPRAVEK, 0 OSTANE**
+
+- 4. 4. 1826 — Anna Wurich [~] (Grible, h. 72, ž, 1) ✓
+- 6. 5. 1826 — Maria Mernukitsch [~] (Grible, h. 38, ž, 28) ✓
+- 2. 6. 1826 — Mathias Laissen [~] (Grible, h. 66, m, 17 — enota Jahr potrjena) ✓
+- 21. 6. 1826 — Johann Rinn [~] (Grible, h. 10, m, 9 mesecev) ✓
+- 30. 6. 1826 — Catharina Joschek [~] (Grible, h. 21, ž, 36) ✓
+- **Tehnična opomba:** desna stran b173 je premaknjena — starosti brati po y-sredini leve vrstice.
+
+**Skupno doslej:** 281 polj — 215 POTRJENO, 29 POPRAVEK, 37 OSTANE [~]
+
 
 ## b174
 

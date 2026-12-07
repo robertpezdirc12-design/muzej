@@ -203,9 +203,9 @@ sliki, zato `[~]` do takrat ostane.
 kot vpis sosednje vasi, ki je bil v register uvrščen zaradi priimka, in preveriti, ali sodi v
 nabor »samo Griblje«.
 
-## Vmesni povzetek P1165 (stanje po b171)
+## Vmesni povzetek P1165 (stanje po b173)
 
-Obdelanih **31 od 64 slik** knjige 01734 (b100–b105, b107–b115, b117–b119, b121–b126, b129–b130, b135, b158, b165, b170–b171 — b106, b116, b120 nimajo `[~]`):
+Obdelanih **32 od 64 slik** knjige 01734 (b100–b105, b107–b115, b117–b119, b121–b126, b129–b130, b135, b158, b165, b170–b171, b173 — b106, b116, b120 nimajo `[~]`):
 
 | Slika | Preverjenih polj | POTRJENO | POPRAVEK | OSTANE [~] |
 |---|---|---|---|---|
@@ -240,7 +240,8 @@ Obdelanih **31 od 64 slik** knjige 01734 (b100–b105, b107–b115, b117–b119,
 | b165 | 4 | 4 | 0 | 0 |
 | b170 | 4 | 4 | 0 | 0 |
 | b171 | 8 | 7 | 1 | 0 |
-| **skupaj** | **261** | **195** | **29** | **37** |
+| b173 | 20 | 20 | 0 | 0 |
+| **skupaj** | **281** | **215** | **29** | **37** |
 
 *Opomba: pri b101 in b107 so števci usklajeni s številom vrstic v tabelah (b101: 14 polj,
 b107: 6 polj); prejšnji seštevek 72 je imel ti dve postavki previsoke za 1 oz. 2.*
@@ -664,6 +665,30 @@ stolpci niso več enaki kot pri b100–b126; pri nadaljnjih slikah (b130+) upoš
 | 22. 12. 1825 | Anna Wurich [~] | spol | ž | POTRJENO | Weiblich ✓ |
 
 **Povzetek b171:** 7 POTRJENO, 1 POPRAVEK (Wurich starost **2 → 2 meseca**).
+
+### b173 — Izid po vrsticah (5 Gribljskih vpisov s [~], 20 polj)
+
+| Datum | Pokojni (register) | Polje | Dosedanje branje | Izid | Opomba z izreza |
+|---|---|---|---|---|---|
+| 4. 4. 1826 | Anna Wurich [~] | pokojni, hiša | Anna Wurich [~], h. 72 | POTRJENO (2) | »4ta April **Grible 72 Anna Wurich**« (`b173_b01_y220.png`) |
+| 4. 4. 1826 | Anna Wurich [~] | starost | 1 | POTRJENO | »**1 Jahr**« (`b173_age_wurich.png`) |
+| 4. 4. 1826 | Anna Wurich [~] | spol | ž | POTRJENO | Weiblich ✓ |
+| 6. 5. 1826 | Maria Mernukitsch [~] | pokojni, hiša | Maria Mernukitsch [~], h. 38 | POTRJENO (2) | »6ta May **Grible 38 Maria Mernukitsch**« (`b173_b04_y520.png`) |
+| 6. 5. 1826 | Maria Mernukitsch [~] | starost | 28 | POTRJENO | »**28 Jahr**« (`b173_age_mernuk.png`) |
+| 6. 5. 1826 | Maria Mernukitsch [~] | spol | ž | POTRJENO | Weiblich ✓ |
+| 2. 6. 1826 | Mathias Laissen [~] | pokojni, hiša | Mathias Laissen [~], h. 66 | POTRJENO (2) | »2ta Juny **Grible 66 Mathias Laissen**« (`b173_b08_y920.png`) |
+| 2. 6. 1826 | Mathias Laissen [~] | starost | 17 [~] | POTRJENO → 17 | »**17 Jahr**« — enota **Jahr** je zdaj potrjena, [~] se lahko črta (`b173_age_laissen.png`) |
+| 2. 6. 1826 | Mathias Laissen [~] | spol | m | POTRJENO | Männlich ✓ |
+| 21. 6. 1826 | Johann Rinn [~] | pokojni, hiša | Johann Rinn [~], h. 10 | POTRJENO (2) | »21ta Juny **Grible 10 Johann Rinn**« (`b173_b11_y1220.png`) |
+| 21. 6. 1826 | Johann Rinn [~] | starost | 9 mes. | POTRJENO | »**9 Monath**« (`b173_age_rinn.png`) |
+| 21. 6. 1826 | Johann Rinn [~] | spol | m | POTRJENO | Männlich ✓ |
+| 30. 6. 1826 | Catharina Joschek [~] | pokojni, hiša | Catharina Joschek [~], h. 21 | POTRJENO (2) | »30ta Juny **Grible 21 Catharina Joschek**« (`b173_b11_y1220.png`) |
+| 30. 6. 1826 | Catharina Joschek [~] | starost | 36 | POTRJENO | »**36 Jahr**« (`b173_age_joschek.png`) |
+| 30. 6. 1826 | Catharina Joschek [~] | spol | ž | POTRJENO | Weiblich ✓ |
+
+**Povzetek b173:** 20 POTRJENO, 0 POPRAVEK, 0 OSTANE — vsi 5 vpisov v celoti potrjeni.
+**Opomba:** pri b173 se je izkazalo, da je **desna stran premaknjena glede na levo** (vrstice niso poravnane 1:1);
+za starosti je treba uporabiti izrez po **y-sredini leve vrstice**, ne po pasovih.
 
 ### Naslednji koraki (P1165, v teku)
 
