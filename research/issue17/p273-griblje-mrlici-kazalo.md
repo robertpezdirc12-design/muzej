@@ -4,7 +4,7 @@ Izpeljano programsko iz registra `p272-griblje-mrlici-register.csv` (prepis `p27
 
 **Metodologija:** priimki so šteti **tako, kot so zapisani** — različne oblike (npr. Brinz/Brine, Krishan/Križan, Pesdirz/Peddirz/Pedvirz/Pezdirc) **niso združene** in iz štetja ne sledi noben sklep o istovetnosti oseb ali družin. Šteje se priimek pokojnega, kot je zapisan v stolpcu z imenom; pri otrocih brez zapisanega priimka (»sin/hči …«) vpis v kazalu ni štet. Negotova branja [~] so ohranjena.
 
-Skupaj 1375 vpisov; v kazalu 819 vpisov pod 261 zapisi priimkov.
+Skupaj 1375 vpisov; v kazalu 819 vpisov pod 260 zapisi priimkov.
 
 - **Pezdirc** — 71× (1799–1883)
 - **Brinz** — 56× (1799–1867)
@@ -12,7 +12,7 @@ Skupaj 1375 vpisov; v kazalu 819 vpisov pod 261 zapisi priimkov.
 - **Filak** — 28× (1798–1878)
 - **Pesdirz** — 26× (1815–1841)
 - **Pedvirz** — 24× (1842–1855)
-- **Shimiz** — 21× (1831–1845)
+- **Shimiz** — 22× (1831–1845)
 - **Jakofzhizh** — 18× (1824–1847)
 - **Klobučar** — 17× (1861–1884)
 - **Klobushar** — 12× (1823–1835)
@@ -233,7 +233,6 @@ Skupaj 1375 vpisov; v kazalu 819 vpisov pod 261 zapisi priimkov.
 - **Schimegh** — 1× (1798–1798)
 - **Schinitz** — 1× (1826–1826)
 - **Schlager** — 1× (1809–1809)
-- **Shemiz** — 1× (1832–1832)
 - **Shimitz** — 1× (1819–1819)
 - **Shimoz** — 1× (1832–1832)
 - **Shimuz** — 1× (1798–1798)

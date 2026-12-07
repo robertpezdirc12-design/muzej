@@ -1295,7 +1295,7 @@ Skupaj 1375 vpisov; 79 različnih hišnih številk; 24 vpisov je brez berljive h
 ## Hiša 56 (9)
 
 - 21. 3. 1825 — Anna Butala (ž, 22) [01734 b169]
-- 23. 8. 1832 — Maria Shemiz (ž, 2) [01735 b021]
+- 22. 8. 1832 — Maria Shimiz (ž, 2½) [01735 b021]
 - 26. 10. 1832 — Peter Shimoz (m, 2 mes.) [01735 b023]
 - 14. 2. 1837 — Maria Shimiz (ž, 68) [01735 b046]
 - 4. 11. 1846 — sin [oče ~] (brez imena) (m, —) [01735 b094]

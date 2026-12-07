@@ -789,7 +789,7 @@ Popravki za knjigo **01734** so vneseni v prepis, register in izpeljane preglede
 | `[~]` pri hiši | 8 | **6** |
 | `[~]` pri starosti | 34 | **30** |
 
-**Obseg celotnega registra:** 948 → 937 (po 01734) → **904** vpisov z `[~]` (od **1375**; stanje po delih 1–6 knjige 01735).
+**Obseg celotnega registra:** 948 → 937 (po 01734) → **900** vpisov z `[~]` (od **1375**; stanje po delih 1–7 knjige 01735).
 
 **Končni izid preverbe 01734:** 36/64 slik, **301 preverjenih polj —
 236 POTRJENO, 29 POPRAVEK, 36 OSTANE `[~]`**.
@@ -1017,3 +1017,33 @@ ne sklepati na »en s« — preveri, ali je zadnja črka kurentni ſ.
 (b013 29. 8. 1831, b014 26. 9. 1831, b016 13. 11. 1831, b017 3. 12. 1831, b019 11. 2. 1832 + dva v delu 4).
 Preostali nepreverjeni `Wassersucht [~]` v 01735 za 1832–1833: **b021 6. 6. 1832 Josepha Wältrich, b023 21. 11. 1832
 Cath. Filak, b024 12. 12. 1832 Mathias Pesdirz, b024 25. 12. 1832 Cath. Krishan, b025 6. 2. 1833 Maria Lopanz**.
+### Del 7: b020–b022 (marec – oktober 1832) — 8 vpisov — **PREVERJENO IN VNESENO**
+
+| datum | pokojni | polje | register | izid | vir |
+|---|---|---|---|---|---|
+| 7. 4. 1832 | Maria Klobushar | datum, pokojni, hiša, spol, starost, vzrok | h. 46, 56, Lungenentzündung [~] | POTRJENO (6) | »**7. dto Grible 46 Maria Klobushar**« … **56** … Lungenentzündung |
+| 15. 5. 1832 | Cath. Krishan | datum, pokojni, hiša, starost, vzrok | h. 57, 61, Abzehrung [~] | POTRJENO (5) | »**15. dto Grible 57 Cath. Krishan**« … **61** … Abzehrung |
+| 15. 5. 1832 | Cath. Krishan | spol | ž | OSTANE ž + opomba | v stolpcu Geschlecht je pri **moškem** »1« pri ženskem imenu (2. tak primer po b018) |
+| 6. 6. 1832 | Josepha Wältrich [~] | datum, pokojni, hiša, spol, starost | h. 60, 46 | POTRJENO (5) | »**6. Juni Grible 60 Josepha Wältrich**« … **46** |
+| 6. 6. 1832 | Josepha Wältrich [~] | vzrok | Wassersucht [~] | **POPRAVEK → Schlaffsucht** | v viru »Schlaffsucht« (8. primer) |
+| 22. 8. 1832 | Maria Shemiz | **datum** | 23. 8. | **POPRAVEK → 22. 8.** | v viru »**22. dto**« (med 15. in 27. avgustom) |
+| 22. 8. 1832 | Maria Shemiz | **pokojni** | Maria Shemiz | **POPRAVEK → Maria Shimiz** | v viru »Maria **Shimiz**« (enako kot b017/b019) |
+| 22. 8. 1832 | Maria Shimiz | hiša, spol | h. 56, ž | POTRJENO (2) | »Grible **56**« |
+| 22. 8. 1832 | Maria Shimiz | **starost** | 2 | **POPRAVEK → 2½ f.** | v viru »**2½ f.**« |
+| 22. 8. 1832 | Maria Shimiz | **vzrok** | Ruhr [~] | **POPRAVEK → Zahn** | v viru »**Zahn**« |
+| 2. 9. 1832 | Georg Holzel | datum, pokojni, hiša, spol, starost | h. 59, 38 | POTRJENO (5) | »**2. dto Grible 59 Georg Holzel**« … **38.** |
+| 2. 9. 1832 | Georg Holzel | vzrok | Nervenfieber [~] | **POPRAVEK → Lungenentzündung** | v viru »Lungenentzündung« |
+| 17. 9. 1832 | Anna Filak | datum, pokojni, hiša, spol, starost, vzrok | h. 61, 1½, Fraisen [~] | POTRJENO (6) | »**17. dto Grible 61 Anna Filak**« … **1½ f.** … Fraisen |
+| 9. 10. 1832 | Dorothea Strauss | datum, pokojni, hiša, spol, starost | h. 45, 2 | POTRJENO (5) | »**9. October Grible 45 Dorothea Strauß**« … **2 f.** |
+| 9. 10. 1832 | Dorothea Strauss | vzrok | Würmer [~] | **POPRAVEK → Blattern** | v viru »Blattern« |
+| 17. 10. 1832 | Margareth Urih | datum, pokojni, hiša, spol, starost, vzrok | h. 32, 76, Altersschwäche [~] | POTRJENO (6) | »**17. dto Grible 32 Margareth Urih**« … **76** … Altersschwäche |
+
+**Povzetek dela 7:** **44 POTRJENO / 7 POPRAVEK / 1 opomba k spolu** (52 preverjenih polj); 8 vpisov = toliko kot v registru.
+
+**Največji popravek dela:** vpis 22. 8. 1832 (Maria Shimiz) je imel napačne **štiri** podatke hkrati (datum, priimek,
+starost, vzrok) — register ga je vodil kot `23. 8. Shemiz, 2, Ruhr`. Pravilo: ko se pri enem vpisu ne ujema **datum**,
+je treba preveriti **vse** celice te vrstice, ne le datuma.
+
+**Pravilo 3 (Wassersucht = Schlaffsucht):** zdaj **8 potrjenih primerov**. Preostali nepreverjeni `Wassersucht [~]`:
+b023 21. 11. 1832 Cath. Filak, b024 12. 12. 1832 Mathias Pesdirz, b024 25. 12. 1832 Cath. Krishan, b025 6. 2. 1833
+Maria Lopanz — vsi v delu 8.

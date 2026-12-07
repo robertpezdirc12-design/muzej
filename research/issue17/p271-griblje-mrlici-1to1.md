@@ -707,16 +707,23 @@ je pri moškem vpisan »1«, čeprav je ime žensko — prepisano, brez sklepa.
 
 | Slika | Datum | Pokojni/-a | Hiša | Spol | Starost | Vzrok / opomba |
 |---|---|---|---|---|---|---|
-| b020 | 7. 4. 1832 | Maria Klobushar | 46 | ž | 56 | Lungenentzündung [~] |
-| b020 | 15. 5. 1832 | Cath. Krishan | 57 | ž | 61 | Abzehrung [~] |
-| b021 | 6. 6. 1832 | Josepha Wältrich [~] | 60 | ž | 46 | Wassersucht [~] |
-| b021 | 23. 8. 1832 | Maria Shemiz | 56 | ž | 2 | Ruhr [~] |
-| b022 | 2. 9. 1832 | Georg Holzel | 59 | m | 38 | Nervenfieber [~] |
-| b022 | 17. 9. 1832 | Anna Filak | 61 | ž | 1½ | Fraisen [~] |
-| b022 | 9. 10. 1832 | Dorothea Strauss | 45 | ž | 2 | Würmer [~] |
-| b022 | 17. 10. 1832 | Margareth Urih | 32 | ž | 76 | Altersschwäche [~] |
+| b020 | 7. 4. 1832 | Maria Klobushar | 46 | ž | 56 | Lungenentzündung |
+| b020 | 15. 5. 1832 | Cath. Krishan | 57 | ž | 61 | Abzehrung; v stolpcu Geschlecht je pri moškem označen »1« (navzkrižje z imenom) |
+| b021 | 6. 6. 1832 | Josepha Wältrich [~] | 60 | ž | 46 | Schlaffsucht; v registru Wassersucht [~] |
+| b021 | 22. 8. 1832 | Maria Shimiz | 56 | ž | 2½ | Zahn; v registru 23. 8., Shemiz, 2, Ruhr [~] |
+| b022 | 2. 9. 1832 | Georg Holzel | 59 | m | 38 | Lungenentzündung; v registru Nervenfieber [~] |
+| b022 | 17. 9. 1832 | Anna Filak | 61 | ž | 1½ | Fraisen |
+| b022 | 9. 10. 1832 | Dorothea Strauss | 45 | ž | 2 | Blattern; v registru Würmer [~] |
+| b022 | 17. 10. 1832 | Margareth Urih | 32 | ž | 76 | Altersschwäche |
 
 **Opažanja dela 7 (01735):** 8 gribljskih vpisov.
+
+*Preverjanje (P1173):* 6. 6. (Josepha Wältrich) je vzrok v viru **Schlaffsucht** — 8. primer zamenjave z »Wassersucht«.
+Pri **22. 8.** (v registru 23. 8.) je v viru `22. dto Grible 56 Maria Shimiz … 2½ f. … Zahn` — popravljeni so
+**datum (23. → 22.), priimek (Shemiz → Shimiz), starost (2 → 2½) in vzrok (Ruhr → Zahn)**.
+Pri 2. 9. je vzrok v viru **Lungenentzündung** (ne Nervenfieber), pri 9. 10. **Blattern** (ne Würmer).
+V stolpcu Geschlecht je pri 15. 5. (Cath. Krishan) vpisan »1« pri moškem, čeprav je ime žensko — enako navzkrižje
+kot pri Catharini Dohligt (b018); prepisano, brez sklepa.
 
 ## Knjiga 01735, del 8: slike b023–b025 (oktober 1832 – februar 1833)
 

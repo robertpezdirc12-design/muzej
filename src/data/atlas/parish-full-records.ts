@@ -20665,8 +20665,8 @@ export const FULL_RECORDS: FullRecord[] = [
       "57"
     ],
     "title": "Cath. Krishan",
-    "detail": "ž · 61 let · Abzehrung [~]",
-    "u": true,
+    "detail": "ž · 61 let · Abzehrung; v stolpcu Geschlecht je pri moškem označen »1« (navzkrižje z imenom)",
+    "u": false,
     "tw": false,
     "mo": 5,
     "ag": "50-69",
@@ -20686,8 +20686,8 @@ export const FULL_RECORDS: FullRecord[] = [
       "32"
     ],
     "title": "Margareth Urih",
-    "detail": "ž · 76 let · Altersschwäche [~]",
-    "u": true,
+    "detail": "ž · 76 let · Altersschwäche",
+    "u": false,
     "tw": false,
     "mo": 10,
     "ag": "70-89",
@@ -20707,8 +20707,8 @@ export const FULL_RECORDS: FullRecord[] = [
       "61"
     ],
     "title": "Anna Filak",
-    "detail": "ž · 1½ let · Fraisen [~]",
-    "u": true,
+    "detail": "ž · 1½ let · Fraisen",
+    "u": false,
     "tw": false,
     "mo": 9,
     "ag": "1-4",
@@ -20728,7 +20728,7 @@ export const FULL_RECORDS: FullRecord[] = [
       "59"
     ],
     "title": "Georg Holzel",
-    "detail": "m · 38 let · Nervenfieber [~]",
+    "detail": "m · 38 let · Lungenentzündung; v registru Nervenfieber [~]",
     "u": true,
     "tw": false,
     "mo": 9,
@@ -20762,15 +20762,15 @@ export const FULL_RECORDS: FullRecord[] = [
   {
     "s": "d",
     "y": 1832,
-    "date": "23. 8. 1832",
+    "date": "22. 8. 1832",
     "book": "01735",
     "img": "b021",
     "house": "56",
     "hs": [
       "56"
     ],
-    "title": "Maria Shemiz",
-    "detail": "ž · 2 let · Ruhr [~]",
+    "title": "Maria Shimiz",
+    "detail": "ž · 2½ let · Zahn; v registru 23. 8., Shemiz, 2, Ruhr [~]",
     "u": true,
     "tw": false,
     "mo": 8,
@@ -20938,7 +20938,7 @@ export const FULL_RECORDS: FullRecord[] = [
       "60"
     ],
     "title": "Josepha Wältrich [~]",
-    "detail": "ž · 46 let · Wassersucht [~]",
+    "detail": "ž · 46 let · Schlaffsucht; v registru Wassersucht [~]",
     "u": true,
     "tw": false,
     "mo": 6,
@@ -20959,8 +20959,8 @@ export const FULL_RECORDS: FullRecord[] = [
       "46"
     ],
     "title": "Maria Klobushar",
-    "detail": "ž · 56 let · Lungenentzündung [~]",
-    "u": true,
+    "detail": "ž · 56 let · Lungenentzündung",
+    "u": false,
     "tw": false,
     "mo": 4,
     "ag": "50-69",
@@ -20980,7 +20980,7 @@ export const FULL_RECORDS: FullRecord[] = [
       "45"
     ],
     "title": "Dorothea Strauss",
-    "detail": "ž · 2 let · Würmer [~]",
+    "detail": "ž · 2 let · Blattern; v registru Würmer [~]",
     "u": true,
     "tw": false,
     "mo": 10,

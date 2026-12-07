@@ -9265,6 +9265,25 @@ Branje s22 (534595 B, 2123×1500, md5 **e66f3d8aa2ede04a793bc99f745641a1**) — 
 - **Integracija v p271/p272:** še ni izvedena — sledi po zaključku celotne knjige 01734.
 - **Naslednje:** b108–b121.
 
+### P1173 — knjiga 01735, del 7 (b020–b022) — 2026-12-06
+
+**Izid dela 7 (8 vpisov, 52 polj):** 44 POTRJENO, **7 POPRAVEK**, 1 opomba k spolu.
+
+- **b020:** 7. 4. Maria Klobushar (h. 46, 56, Lungenentzündung) potrjena; 15. 5. Cath. Krishan (h. 57, 61, Abzehrung)
+  potrjena, a je v stolpcu Geschlecht pri **moškem** označen »1« pri ženskem imenu (2. tak primer).
+- **b021:** 6. 6. Josepha Wältrich (h. 60, 46) — vzrok **Wassersucht → Schlaffsucht** (8. primer).
+  **22. 8. Maria Shimiz: štirje popravki hkrati** — datum **23. → 22.**, priimek **Shemiz → Shimiz**,
+  starost **2 → 2½**, vzrok **Ruhr → Zahn**.
+- **b022:** 2. 9. Georg Holzel (h. 59, 38) — vzrok **Nervenfieber → Lungenentzündung**; 17. 9. Anna Filak
+  (h. 61, 1½, Fraisen) potrjena; 9. 10. Dorothea Strauss (h. 45, 2) — vzrok **Würmer → Blattern**;
+  17. 10. Margareth Urih (h. 32, 76, Altersschwäche) potrjena.
+
+**Učinek:** `[~]` 01735 **558 → 554**, skupaj **904 → 900** (od 1375). Kazalo **819/261 → 819/260**
+(Shemiz → Shimiz, ena oblika priimka manj); p1051/p1065 **46/46 zeleno**.
+
+**Pravilo (v p277):** če se pri vpisu ne ujema **datum**, je treba preveriti **vse** celice te vrstice —
+pri 22. 8. so bile napačne štiri od šestih.
+
 ### P1172 — knjiga 01735, del 6 (b017–b019) — 2026-12-06
 
 **Izid dela 6 (8 vpisov, 54 polj):** 49 POTRJENO, **2 POPRAVEK**, 1 DOPOLNJENO, 2 OSTANE `[~]`.

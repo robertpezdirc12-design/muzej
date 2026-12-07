@@ -21,7 +21,7 @@ export const FULL_TOTALS = {
   "entriesNoHouseBaptism": 11,
   "entriesNoHouseDeath": 24,
   "deathSurnameEntries": 819,
-  "deathSurnameForms": 261,
+  "deathSurnameForms": 260,
   "fatherSurnameEntries": 1501,
   "fatherSurnameForms": 272
 } as const;
@@ -1005,7 +1005,7 @@ export const FULL_SURNAMES_DEATH: FullSurname[] = [
   },
   {
     "surname": "Shimiz",
-    "count": 21,
+    "count": 22,
     "from": 1831,
     "to": 1845
   },
@@ -2328,12 +2328,6 @@ export const FULL_SURNAMES_DEATH: FullSurname[] = [
     "count": 1,
     "from": 1809,
     "to": 1809
-  },
-  {
-    "surname": "Shemiz",
-    "count": 1,
-    "from": 1832,
-    "to": 1832
   },
   {
     "surname": "Shimitz",
@@ -4389,7 +4383,7 @@ export const FULL_UNCERTAINTY: Record<"baptism" | "marriage" | "death", FullUnce
   },
   "death": {
     "total": 1375,
-    "withUncertain": 904,
+    "withUncertain": 900,
     "fields": [
       {
         "field": "datum",
@@ -4413,7 +4407,7 @@ export const FULL_UNCERTAINTY: Record<"baptism" | "marriage" | "death", FullUnce
       },
       {
         "field": "vzrok_opomba",
-        "count": 763
+        "count": 759
       }
     ]
   }
@@ -5024,6 +5018,10 @@ export const FULL_HIGHLIGHTS: FullHighlights = {
     }
   ],
   "blattern": [
+    {
+      "y": 1832,
+      "count": 1
+    },
     {
       "y": 1874,
       "count": 2
