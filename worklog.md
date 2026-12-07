@@ -9265,6 +9265,27 @@ Branje s22 (534595 B, 2123×1500, md5 **e66f3d8aa2ede04a793bc99f745641a1**) — 
 - **Integracija v p271/p272:** še ni izvedena — sledi po zaključku celotne knjige 01734.
 - **Naslednje:** b108–b121.
 
+### P1171 — knjiga 01735, del 5 (b014–b016) + preklic popravka Straus — 2026-12-06
+
+**Izid dela 5 (5 vpisov, 34 polj):** 30 POTRJENO, **2 POPRAVEK**, 2 OSTANE `[~]`.
+- **b014:** 26. 9. Georg Pesdirz (h. 11, 54) potrjen, vzrok **Wassersucht → Schlaffsucht**;
+  2. 10. Dorothea Lopanz (h. 54, 7) potrjena, vzrok ostaja `[~]` (jasna le končnica »…fieber«,
+  začetek berljiv kot »Brauslaus-«; register: Scharlachfieber). Dve vrstici na strani sta v viru **prečrtani**.
+- **b016:** 3. 11. Barbara Strauss (h. 45, 62, Altersschwäche) potrjena; 13. 11. Catharina Strauss (h. 45, 11)
+  potrjena, vzrok **Wassersucht → Schlaffsucht**; 20. 11. Maria Shunizh (h. 1, 62) potrjena, vzrok neberljiv `[~]`.
+- **b015** brez gribljskih vpisov.
+
+**PREKLIC popravka iz P1169:** priimek je v viru zapisan **`Strauß`** (kurentni ſ/ß) — transkripcija se vrača
+na **Strauss** (b008, 10. 6. 1830). Posledica: Strauss 11× → **12×**, Straus 3× → **2×**; število oblik (261)
+in vpisov v kazalu (819) se ne spremeni.
+
+**Novi pravili (v p277):**
+- **»Wassersucht« v registru = pogosto napačno prepisana »Schlaffsucht«** (4 primeri v delih 4–5) → register ima
+  **44 vpisov z Wassersucht**, vse velja ciljno preveriti (prednostno `[~]` in leta 1829–1836).
+- **Končni ſ/ß v priimkih** (Strauß, Weiß …) ni »en s« — ne »popravljati« zapisa brez povečave.
+
+**Učinek:** `[~]` 01735 **564 → 563**, skupaj **910 → 909** (od 1375). p1051/p1065 **46/46 zeleno**.
+
 ### P1170 — knjiga 01735, del 4 (b011–b013) — 2026-12-06
 
 **Izid dela 4 (16 vpisov, 97 polj):** 93 POTRJENO, **3 POPRAVEK**, 1 OSTANE `[~]`.

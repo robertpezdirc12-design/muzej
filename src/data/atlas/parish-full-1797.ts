@@ -1040,6 +1040,12 @@ export const FULL_SURNAMES_DEATH: FullSurname[] = [
     "to": 1885
   },
   {
+    "surname": "Strauss",
+    "count": 12,
+    "from": 1816,
+    "to": 1836
+  },
+  {
     "surname": "Brine",
     "count": 11,
     "from": 1873,
@@ -1056,12 +1062,6 @@ export const FULL_SURNAMES_DEATH: FullSurname[] = [
     "count": 11,
     "from": 1799,
     "to": 1831
-  },
-  {
-    "surname": "Strauss",
-    "count": 11,
-    "from": 1816,
-    "to": 1836
   },
   {
     "surname": "Milek",
@@ -1310,12 +1310,6 @@ export const FULL_SURNAMES_DEATH: FullSurname[] = [
     "to": 1821
   },
   {
-    "surname": "Straus",
-    "count": 3,
-    "from": 1801,
-    "to": 1879
-  },
-  {
     "surname": "Urih",
     "count": 3,
     "from": 1824,
@@ -1518,6 +1512,12 @@ export const FULL_SURNAMES_DEATH: FullSurname[] = [
     "count": 2,
     "from": 1798,
     "to": 1801
+  },
+  {
+    "surname": "Straus",
+    "count": 2,
+    "from": 1801,
+    "to": 1879
   },
   {
     "surname": "Urich",
@@ -4389,7 +4389,7 @@ export const FULL_UNCERTAINTY: Record<"baptism" | "marriage" | "death", FullUnce
   },
   "death": {
     "total": 1375,
-    "withUncertain": 910,
+    "withUncertain": 909,
     "fields": [
       {
         "field": "datum",
@@ -4413,7 +4413,7 @@ export const FULL_UNCERTAINTY: Record<"baptism" | "marriage" | "death", FullUnce
       },
       {
         "field": "vzrok_opomba",
-        "count": 769
+        "count": 768
       }
     ]
   }

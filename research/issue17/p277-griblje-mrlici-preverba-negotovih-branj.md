@@ -789,7 +789,7 @@ Popravki za knjigo **01734** so vneseni v prepis, register in izpeljane preglede
 | `[~]` pri hiši | 8 | **6** |
 | `[~]` pri starosti | 34 | **30** |
 
-**Obseg celotnega registra:** 948 → 937 (po 01734) → **910** vpisov z `[~]` (od **1375**; stanje po delih 1–4 knjige 01735).
+**Obseg celotnega registra:** 948 → 937 (po 01734) → **909** vpisov z `[~]` (od **1375**; stanje po delih 1–5 knjige 01735).
 
 **Končni izid preverbe 01734:** 36/64 slik, **301 preverjenih polj —
 236 POTRJENO, 29 POPRAVEK, 36 OSTANE `[~]`**.
@@ -893,7 +893,7 @@ Todesart | Versehen oder nicht | Nahmen des eingehenden Priesters`. Starost je t
 | 4. 6. 1830 | Anna Poshek | datum, pokojni, hiša | 67 | POTRJENO (3) | »**4. dto Grible 67 Anna Poshek**« |
 | 4. 6. 1830 | Anna Poshek | starost | 32 | **POPRAVEK → 3½ J.** | v viru »**3½ J.**« |
 | 4. 6. 1830 | Anna Poshek | vzrok | Ruhr [~] | **POPRAVEK → Fraisen** | v viru Fraisen |
-| 10. 6. 1830 | Maria Strauss | pokojni | Maria Strauss | **POPRAVEK → Maria Straus** | v viru »Maria **Straus**« (en s) |
+| 10. 6. 1830 | Maria Strauss | pokojni | Maria Strauss | POTRJENO | v viru »Maria **Strauß**« (kurentni ſ/ß) — popravek P1169 »z enim s« je bil **napačen**, preklican v P1171 |
 | 10. 6. 1830 | Maria Straus | datum, hiša, starost, vzrok | 72, 3, Fraisen [~] | POTRJENO (4) | »**10. dto Grible 72 Maria Straus**« … **3 J.** … Fraisen |
 | **4. 7. 1830** | **Math. Filak [~]** | **ves vpis** | — | **NOV VPIS (v registru ga ni)** | »**4. Juli Grible 34 Math. Filak**«, ¾ J., Ruhr [~] |
 | 8. 7. 1830 | Anna Brinz | datum, pokojni, hiša, starost | 23, 3 | POTRJENO (4) | »**8. dto Grible 23 Anna Brinz**« … **3 J.** |
@@ -906,7 +906,7 @@ Todesart | Versehen oder nicht | Nahmen des eingehenden Priesters`. Starost je t
 | 18. 2. 1831 | Michael Krishan | pokojni | Michael Krishan | **POPRAVEK → Michael Krischan** | »**18. dto Grible 66 Michael Krischan**« |
 | 18. 2. 1831 | Michael Krischan | datum, hiša, starost, vzrok | 66, 61, Altersschwäche [~] | POTRJENO (4) | **61** … Altersschwäche |
 
-**Povzetek dela 3:** **35 POTRJENO / 8 POPRAVEK / 2 OSTANE `[~]`** (45 preverjenih polj registra)
+**Povzetek dela 3:** **36 POTRJENO / 7 POPRAVEK / 2 OSTANE `[~]`** (45 preverjenih polj registra)
 **+ 1 NOV VPIS** (5 polj: 3 potrjena, 2 `[~]`) → v register dodanih **10** vpisov namesto 9.
 
 **Kako je bil nov vpis najden (metoda, ki jo velja ponoviti):**
@@ -964,3 +964,30 @@ v polju za kraj je namesto vasi **opomba** (»Zu Preisfeld geboren, und in die �
 ležijo do **24 px** više/nize kot desne (naklon ≈ 3,6°). Če se bere po skupnih mejah, se zamenjata sosednji vrstici.
 Zanesljivo je le branje **v enem samem pasu čez obe strani** (izrez cele širine strani), kjer sta leva in desna celica
 iste vrstice v isti višini. Pri b013 (brez zasuka) ta metoda potrdi iste vrednosti.
+### Del 5: b014–b016 (september – november 1831) — 5 vpisov — **PREVERJENO IN VNESENO**
+
+| datum | pokojni | polje | register | izid | vir |
+|---|---|---|---|---|---|
+| 26. 9. 1831 | Georg Pesdirz | datum, pokojni, hiša, spol, starost | h. 11, 54 | POTRJENO (5) | »**26. dto Grible 11 Georg Pesdirz**« … **54** |
+| 26. 9. 1831 | Georg Pesdirz | vzrok | Wassersucht [~] | **POPRAVEK → Schlaffsucht** | v viru »**Schlaffsucht**« |
+| 2. 10. 1831 | Dorothea Lopanz [~] | datum, hiša, spol, starost | h. 54, 7 | POTRJENO (4) | »**2. dto Grible 54 Dorothea Lopanz**« … **7 f.** |
+| 2. 10. 1831 | Dorothea Lopanz [~] | vzrok | Scharlachfieber [~] | `[~]` — **Brauslausfieber [~]** | jasna je le končnica »…fieber«; začetek berljiv kot »Brauslaus-«, register: Scharlachfieber |
+| 3. 11. 1831 | Barbara Strauss | datum, pokojni, hiša, spol, starost, vzrok | h. 45, 62, Altersschwäche [~] | POTRJENO (6) | »**3. dto Grible 45 Barbara Strauß**« … **62.** … Altersschwäche |
+| 13. 11. 1831 | Catharina Strauss | datum, pokojni, hiša, spol, starost | h. 45, 11 | POTRJENO (5) | »**13. dto Grible 45 Catharina Strauß**« … **11.** |
+| 13. 11. 1831 | Catharina Strauss | vzrok | Wassersucht [~] | **POPRAVEK → Schlaffsucht** | v viru »**Schlaffsucht**« |
+| 20. 11. 1831 | Maria Shunizh | datum, pokojni, hiša, spol, starost | h. 1, 62 | POTRJENO (5) | »**20. dto Grible 1 Maria Shunizh**« … **62.** |
+| 20. 11. 1831 | Maria Shunizh | vzrok | Schwäche [~] | `[~]` — **neberljivo** | videti kot »B…rung«; register navaja Schwäche, potrditi ni mogoče |
+
+**Povzetek dela 5:** **30 POTRJENO / 2 POPRAVEK / 2 OSTANE `[~]`** (34 preverjenih polj); 5 vpisov = toliko kot v registru.
+Na b014 sta dve vrstici (2. in 3. `dto`) v viru **prečrtani** in nista šteti.
+
+**Novo pravilo 3 — »Wassersucht« v registru je pogosto napačno prepisana »Schlaffsucht«.** V delih 4–5 so štirje
+primeri (29. 8. Georg Lukinizh, 26. 9. Georg Pesdirz, 13. 11. Catharina Strauss in še en v delu 4), pri katerih register
+navaja `Wassersucht [~]`, vir pa piše **`Schlaffsucht`** (v tem obdobju je to zelo berljiva beseda s tremi zankami
+na začetku in koncem `-sucht`). Register ima 44 vpisov z vzrokom Wassersucht — **vse velja ciljno preveriti**;
+prednostno tiste z `[~]` in tiste iz let 1829–1836.
+
+**Novo pravilo 4 — »Strauß« se v viru piše s kurentnim ſ/ß.** Priimek, ki ga transkribiramo kot *Strauss*, je v viru
+zapisan `Strauß` (dolgi ſ z zanko navzdol). Popravek P1169, ki je pri b008 (10. 6. 1830) iz *Strauss* naredil *Straus*,
+je bil **napačen** in je preklican; transkripcija je vrnjena na *Strauss*. Pri priimkih s končnim ſ/ß (Strauß, Weiß …)
+ne sklepati na »en s« — preveri, ali je zadnja črka kurentni ſ.

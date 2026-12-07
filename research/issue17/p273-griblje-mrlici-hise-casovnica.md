@@ -1540,7 +1540,7 @@ Skupaj 1375 vpisov; 79 različnih hišnih številk; 24 vpisov je brez berljive h
 ## Hiša 72 (10)
 
 - 4. 4. 1826 — Anna Wurich [~] (ž, 1) [01734 b173]
-- 10. 6. 1830 — Maria Straus (ž, 3) [01735 b008]
+- 10. 6. 1830 — Maria Strauss (ž, 3) [01735 b008]
 - 18. 9. 1865 — Michael [priimek ~] (m, 6 dni) [04106 b050]
 - 11. 10. 1869 — Katharina [priimek ~] (ž, 1) [04106 b079]
 - [~] 1870 (pokop 23. 7. 1870) — N. [priimek ~] (mrtvorojeni otrok) ([~], —) [04106 b084]

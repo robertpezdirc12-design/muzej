@@ -610,7 +610,7 @@ Priimek pri 31. 3. je v viru **Dehligl** (ne Dohligt); pri 19. 5. **Pedirz** (ne
 | b008 | 30. 5. 1830 | Anna Krischan | 62 | ž | 3½ | Fraisen |
 | b008 | 2. 6. 1830 | Nicolaus Flok | 61 | m | 2 | Fraisen; v viru vzrok zapisan »do« (okrajšava za Fraisen) |
 | b008 | 4. 6. 1830 | Anna Poshek | 67 | ž | 3½ | Fraisen |
-| b008 | 10. 6. 1830 | Maria Straus | 72 | ž | 3 | Fraisen |
+| b008 | 10. 6. 1830 | Maria Strauss | 72 | ž | 3 | Fraisen; vir piše »Strauß« |
 | b008 | 4. 7. 1830 | Math. Filak [~] | 34 | m | ¾ | Ruhr [~]; vpisa v registru ni |
 | b008 | 8. 7. 1830 | Anna Brinz | 23 | ž | 3 | Ruhr [~] |
 | b009 | 5. 8. 1830 | Mathias Poshek | 21 | m | 2 | Fraisen |
@@ -625,7 +625,8 @@ Priimek pri 31. 3. je v viru **Dehligl** (ne Dohligt); pri 19. 5. **Pedirz** (ne
 pojavi, priimek Filak v 01735 šele od b022/1832, torej vpisa ni mogoče pripisati drugi osebi).
 Dva vpisa je register napačno prepisal kot **32**, v viru pa je **3½ J.** (otroka, Fraisen):
 30. 5. (»Anna Krischan«, v registru »Anna Kashan«) in 4. 6. (Anna Poshek). Nadalje: 18. 2. je v viru
-**Krischan** (ne Krishan), 10. 6. **Straus** z enim s (ne Strauss), 5. 8. **Mathias** (ne Matthias,
+**Krischan** (ne Krishan), 10. 6. **Strauß** (transkribirano *Strauss* — popravek P1169 »z enim s« je bil napačen,
+popravljen v P1171), 5. 8. **Mathias** (ne Matthias,
 in ne »Goshek«), starost pri Floku je **2 J.** (ne 2½). Vzrok pri 4. 6. je v viru **Fraisen** (register:
 Ruhr); pri 12. 2. 1831 (Kurre) vzrok ostaja neberljiv tudi pri 12–18× povečavi, zato `[~]`.
 Pri 8. 7. (Brinz) in 4. 7. (Filak) je oblika vzroka na sliki podobna obliki pri 30. 5. (Fraisen),
@@ -666,13 +667,20 @@ vzrok **Auszehrung** (register: neberljiv). Ostane le `[~]` pri priimku Veseligh
 
 | Slika | Datum | Pokojni/-a | Hiša | Spol | Starost | Vzrok / opomba |
 |---|---|---|---|---|---|---|
-| b014 | 26. 9. 1831 | Georg Pesdirz | 11 | m | 54 | Wassersucht [~]; v viru »Georg Pesdirz« |
-| b014 | 2. 10. 1831 | Dorothea Lopanz [~] | 54 | ž | 7 | Scharlachfieber [~] |
-| b016 | 3. 11. 1831 | Barbara Strauss | 45 | ž | 62 | Altersschwäche [~] |
-| b016 | 13. 11. 1831 | Catharina Strauss | 45 | ž | 11 | Wassersucht [~] |
-| b016 | 20. 11. 1831 | Maria Shunizh | 1 | ž | 62 | Schwäche [~] |
+| b014 | 26. 9. 1831 | Georg Pesdirz | 11 | m | 54 | Schlaffsucht; v registru Wassersucht [~]; v viru »Georg Pesdirz« |
+| b014 | 2. 10. 1831 | Dorothea Lopanz [~] | 54 | ž | 7 | Brauslausfieber [~]; v registru Scharlachfieber [~] |
+| b016 | 3. 11. 1831 | Barbara Strauss | 45 | ž | 62 | Altersschwäche; vir piše »Strauß« |
+| b016 | 13. 11. 1831 | Catharina Strauss | 45 | ž | 11 | Schlaffsucht; v registru Wassersucht [~]; vir piše »Strauß« |
+| b016 | 20. 11. 1831 | Maria Shunizh | 1 | ž | 62 | vzrok (nem.) [~]; v registru Schwäche [~] |
 
 **Opažanja dela 5 (01735):** 5 gribljskih vpisov; na sliki b015 gribljskih vpisov ni. Izpuščen (ni Griblje): Georg Pesdirz iz Krasinca (8. 10. 1831, h. 3, 2 dni) — zabeležen le tu, brez sklepov.
+
+*Preverjanje (P1171):* **register je »Schlaffsucht« dvakrat prepisal kot »Wassersucht«** (26. 9. Georg Pesdirz, 13. 11.
+Catharina Strauss) — v viru je obakrat jasno `Schlaffsucht`. Priimek pri obeh Straussovih je v viru zapisan
+**»Strauß«** (kurentni ſ/ß), zato transkripcija ostaja *Strauss*; popravek iz P1169 (»Straus«) je bil napačen in je preklican.
+Na b014 sta dve vrstici (2. in 3. dto) v viru **prečrtani** in nista šteti. Pri 2. 10. (Dorothea Lopanz) je v vzroku
+jasna le končnica **…fieber** (začetek berljiv kot »Brauslaus-«, register: Scharlachfieber) — zato `[~]`;
+pri 20. 11. (Maria Shunizh) vzrok ni berljiv (videti kot »B…rung«), register navaja Schwäche — zato `[~]`.
 
 ## Knjiga 01735, del 6: slike b017–b019 (november 1831 – marec 1832)
 

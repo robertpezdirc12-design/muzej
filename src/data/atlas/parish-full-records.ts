@@ -18956,8 +18956,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "hs": [
       "72"
     ],
-    "title": "Maria Straus",
-    "detail": "ž · 3 let · Fraisen",
+    "title": "Maria Strauss",
+    "detail": "ž · 3 let · Fraisen; vir piše »Strauß«",
     "u": false,
     "tw": false,
     "mo": 6,
@@ -19567,7 +19567,7 @@ export const FULL_RECORDS: FullRecord[] = [
       "45"
     ],
     "title": "Catharina Strauss",
-    "detail": "ž · 11 let · Wassersucht [~]",
+    "detail": "ž · 11 let · Schlaffsucht; v registru Wassersucht [~]; vir piše »Strauß«",
     "u": true,
     "tw": false,
     "mo": 11,
@@ -19672,7 +19672,7 @@ export const FULL_RECORDS: FullRecord[] = [
       "54"
     ],
     "title": "Dorothea Lopanz [~]",
-    "detail": "ž · 7 let · Scharlachfieber [~]",
+    "detail": "ž · 7 let · Brauslausfieber [~]; v registru Scharlachfieber [~]",
     "u": true,
     "tw": false,
     "mo": 10,
@@ -19693,7 +19693,7 @@ export const FULL_RECORDS: FullRecord[] = [
       "1"
     ],
     "title": "Maria Shunizh",
-    "detail": "ž · 62 let · Schwäche [~]",
+    "detail": "ž · 62 let · vzrok (nem.) [~]; v registru Schwäche [~]",
     "u": true,
     "tw": false,
     "mo": 11,
@@ -19819,7 +19819,7 @@ export const FULL_RECORDS: FullRecord[] = [
       "11"
     ],
     "title": "Georg Pesdirz",
-    "detail": "m · 54 let · Wassersucht [~]; v viru »Georg Pesdirz«",
+    "detail": "m · 54 let · Schlaffsucht; v registru Wassersucht [~]; v viru »Georg Pesdirz«",
     "u": true,
     "tw": false,
     "mo": 9,
@@ -19882,8 +19882,8 @@ export const FULL_RECORDS: FullRecord[] = [
       "45"
     ],
     "title": "Barbara Strauss",
-    "detail": "ž · 62 let · Altersschwäche [~]",
-    "u": true,
+    "detail": "ž · 62 let · Altersschwäche; vir piše »Strauß«",
+    "u": false,
     "tw": false,
     "mo": 11,
     "ag": "50-69",
