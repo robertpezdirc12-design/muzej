@@ -189,11 +189,16 @@
 
 ## b122
 
-- **1. 4. 1809** — Maria Pahor [~] (h. 32, ž, 51): pokojni: Maria Pahor [~]
-- **21. 4. 1809** — Maria Galatia [~] (h. 12, ž, 35): pokojni: Maria Galatia [~]
-- **5. 4. 1809** — Joan Lukinitsch [~] (h. 4, m, 5): pokojni: Joan Lukinitsch [~]
-- **13. 8. 1809** — Marco Desdiz [~] (h. 37, m, [~]): pokojni: Marco Desdiz [~]; starost: [~]
-- **18. 9. 1809** — Mathia Krischan (h. 62, m, 2 dni [~]): starost: 2 dni [~]
+**Status: ZAKLJUČENO** (P1165, b122) — 15 polj: **11 POTRJENO, 1 POPRAVEK, 3 OSTANE [~]**
+
+- 1. 4. 1809 — Maria Pahor (Griblle, h. 32, ž, 51): POTRJENO (ime, hiša, starost)
+- 21. 4. 1809 — Maria Galatia (Griblle, h. 12, ž, 35): POTRJENO (ime, hiša, starost)
+- 5. 4. 1809 — Joan Lukinisch (Griblle, h. 4, m, 5): POTRJENO; priimek v viru **Lukinisch**
+- 13. 8. 1809 — **Marco Desditz** (Griblle, h. 37, m): **POPRAVEK Desdiz → Desditz**; **starost OSTANE [~]** — v viru ni vpisana
+- 18. 9. 1809 — Mathia Krischan (Griblle, h. 62, m): POTRJENO (ime, hiša); **starost OSTANE [~]** — v viru ni vpisana
+
+**Skupno doslej:** 213 polj — 153 POTRJENO, 26 POPRAVEK, 34 OSTANE [~]
+
 
 ## b123
 

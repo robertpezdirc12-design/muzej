@@ -203,9 +203,9 @@ sliki, zato `[~]` do takrat ostane.
 kot vpis sosednje vasi, ki je bil v register uvrščen zaradi priimka, in preveriti, ali sodi v
 nabor »samo Griblje«.
 
-## Vmesni povzetek P1165 (stanje po b121)
+## Vmesni povzetek P1165 (stanje po b122)
 
-Obdelanih **19 od 64 slik** knjige 01734 (b100–b105, b107–b115, b117–b119, b121 — b106, b116, b120 nimajo `[~]`):
+Obdelanih **20 od 64 slik** knjige 01734 (b100–b105, b107–b115, b117–b119, b121–b122 — b106, b116, b120 nimajo `[~]`):
 
 | Slika | Preverjenih polj | POTRJENO | POPRAVEK | OSTANE [~] |
 |---|---|---|---|---|
@@ -228,7 +228,8 @@ Obdelanih **19 od 64 slik** knjige 01734 (b100–b105, b107–b115, b117–b119,
 | b118 | 15 | 11 | 3 | 1 |
 | b119 | 14 | 14 | 0 | 0 |
 | b121 | 13 | 9 | 3 | 1 |
-| **skupaj** | **198** | **142** | **25** | **31** |
+| b122 | 15 | 11 | 1 | 3 |
+| **skupaj** | **213** | **153** | **26** | **34** |
 
 *Opomba: pri b101 in b107 so števci usklajeni s številom vrstic v tabelah (b101: 14 polj,
 b107: 6 polj); prejšnji seštevek 72 je imel ti dve postavki previsoke za 1 oz. 2.*
@@ -260,6 +261,7 @@ b107: 6 polj); prejšnji seštevek 72 je imel ti dve postavki previsoke za 1 oz.
 23. b121 — Anna starost **4 → 30** (+ ime v viru Anna Brinz)
 24. b121 — Kambisch hiša **20 → 21** (+ ime v viru Maria Thian)
 25. b121 — Vurich starost **½ → 2½**
+26. b122 — Marco **Desdiz → Desditz**
 
 **Sistemske ugotovitve, ki vplivajo na celo knjigo:**
 
@@ -496,6 +498,23 @@ Ponovno potrjeno: »filius/filia« pri vzroku = **ime očeta**, ne vzrok smrti.
 **Pomembno:** v b121 je register očitno **napačno pripisal imena** — npr. »Joan Kambisch«
 je v viru **Maria Thian**, »Anna« je **Anna Brinz**. To kaže na resne napake v prepisu tega dela
 knjige; pri integraciji preveriti celotno b121.
+
+### b122 — Izid po vrsticah (5 Gribljskih vpisov, 15 polj)
+
+| Datum | Pokojni (register) | Polje | Dosedanje branje | Izid | Opomba z izreza |
+|---|---|---|---|---|---|
+| 1. 4. 1809 | Maria Pahor [~] | pokojni, hiša, starost | Pahor [~], h. 32, 51 | POTRJENO (3) | »Prima Aprilis **Griblle 32 Maria Pahor** … 51« — vse jasno (`b122_pahor.png`) |
+| 21. 4. 1809 | Maria Galatia [~] | pokojni, hiša, starost | Galatia [~], h. 12, 35 | POTRJENO (3) | »21 Aprilis **Griblle 12 Maria Galatia** … 35« (`b122_galatia.png`) |
+| 5. 4. 1809 | Joan Lukinitsch [~] | pokojni, hiša, starost | Lukinitsch [~], h. 4, 5 | POTRJENO (3) | »5ta Aprilis **Griblle 4 Joan Lukinisch** … 5« — priimek v viru **Lukinisch** (en -t-) (`b122_lukinisch.png`) |
+| 13. 8. 1809 | Marco Desdiz [~] | pokojni, hiša | Desdiz [~], h. 37 | **POPRAVEK → Marco Desditz** | »13 Aug **Griblle 37 Marco Desditz**« — priimek s končnico **-tz** (`b122_desdiz.png`) |
+| 13. 8. 1809 | Marco Desdiz | starost | [~] | OSTANE [~] | v stolpcu starosti je le opomba/podpis »Cui super…«, številka **ni vpisana** — register je nima, vir je nima (`b122_desdiz_age.png`) |
+| 18. 9. 1809 | Mathia Krischan | pokojni, hiša | (brez `[~]` v imenu) | POTRJENO (2) | »18 Sept **Griblle 62 Mathia Krischan**« (`b122_krischan.png`) |
+| 18. 9. 1809 | Mathia Krischan | starost | 2 dni [~] | OSTANE [~] | v stolpcu starosti je le »obijt/…« (podpis), starost **ni vpisana**; »2 dni« ni potrjeno (`b122_krischan_age.png`) |
+
+**Povzetek b122:** 11 POTRJENO, 1 POPRAVEK (**Desdiz → Desditz**), 3 OSTANE [~]
+(obe starosti nista vpisani, Lukinitsch beremo kot Lukinisch).
+**Pomembno:** v tem delu knjige so starosti pogosto **izpuščene** — če jih register ima,
+gre za podatek iz drugega vira (verjetno iz matične knjige), ne iz tega prepisa.
 
 ### Naslednji koraki (P1165, v teku)
 
