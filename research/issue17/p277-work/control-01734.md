@@ -387,10 +387,12 @@
 
 ## b170
 
-- **6. 5. 1825** — Barbara Fillak (h. 28, ž, 1½): vzrok_opomba: vzrok (nem.) [~]
-- **10. 5. 1825** — Anna Krishan (h. 31, ž, 8): vzrok_opomba: vzrok (nem.) [~]; spol po imenu
-- **7. 7. 1825** — Catharina Brinz (h. 28, ž, 58): vzrok_opomba: vzrok (nem.) [~]
-- **30. 7. 1825** — Nicolaus Huszizh [~] (h. 44, m, 26): pokojni: Nicolaus Huszizh [~]; vzrok_opomba: vzrok (nem.) [~]
+**Status: ZAKLJUČENO** (P1165, b170) — 4 polja: **4 POTRJENO, 0 POPRAVEK, 0 OSTANE**
+
+- 30. 7. 1825 — Nicolaus Huszizh [~] (Grible, h. 44, m, 26): ime/priimek ✓ (v viru Husizh, register Huszizh), hiša 44 ✓, starost 26 ✓, spol m ✓
+
+**Skupno doslej:** 253 polj — 188 POTRJENO, 28 POPRAVEK, 37 OSTANE [~]
+
 
 ## b171
 

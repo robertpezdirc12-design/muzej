@@ -203,9 +203,9 @@ sliki, zato `[~]` do takrat ostane.
 kot vpis sosednje vasi, ki je bil v register uvrščen zaradi priimka, in preveriti, ali sodi v
 nabor »samo Griblje«.
 
-## Vmesni povzetek P1165 (stanje po b165)
+## Vmesni povzetek P1165 (stanje po b170)
 
-Obdelanih **29 od 64 slik** knjige 01734 (b100–b105, b107–b115, b117–b119, b121–b126, b129–b130, b135, b158, b165 — b106, b116, b120 nimajo `[~]`):
+Obdelanih **30 od 64 slik** knjige 01734 (b100–b105, b107–b115, b117–b119, b121–b126, b129–b130, b135, b158, b165, b170 — b106, b116, b120 nimajo `[~]`):
 
 | Slika | Preverjenih polj | POTRJENO | POPRAVEK | OSTANE [~] |
 |---|---|---|---|---|
@@ -238,7 +238,8 @@ Obdelanih **29 od 64 slik** knjige 01734 (b100–b105, b107–b115, b117–b119,
 | b135 | 4 | 4 | 0 | 0 |
 | b158 | 4 | 4 | 0 | 0 |
 | b165 | 4 | 4 | 0 | 0 |
-| **skupaj** | **249** | **184** | **28** | **37** |
+| b170 | 4 | 4 | 0 | 0 |
+| **skupaj** | **253** | **188** | **28** | **37** |
 
 *Opomba: pri b101 in b107 so števci usklajeni s številom vrstic v tabelah (b101: 14 polj,
 b107: 6 polj); prejšnji seštevek 72 je imel ti dve postavki previsoke za 1 oz. 2.*
@@ -635,6 +636,17 @@ stolpci niso več enaki kot pri b100–b126; pri nadaljnjih slikah (b130+) upoš
 | 30. 7. 1823 | Jacob Lipanizh [~] | spol | m | POTRJENO | Männlich ✓; vzrok **Abzehrung** ✓ |
 
 **Povzetek b165:** 4 POTRJENO, 0 POPRAVEK, 0 OSTANE.
+
+### b170 — Izid po vrsticah (1 Gribljski vpis s [~], 4 polja)
+
+| Datum | Pokojni (register) | Polje | Dosedanje branje | Izid | Opomba z izreza |
+|---|---|---|---|---|---|
+| 30. 7. 1825 | Nicolaus Huszizh [~] | pokojni | Nicolaus Huszizh [~] | POTRJENO | »30. **Grible 44 Nicolaus Husizh**« — ime jasno; priimek v viru **Husizh** (en -sz-), register »Huszizh« — ista oblika zapisa (`b170_row.png`) |
+| 30. 7. 1825 | Nicolaus Huszizh [~] | hiša | 44 | POTRJENO | Haus Nr. = **44** (`b170_row.png`) |
+| 30. 7. 1825 | Nicolaus Huszizh [~] | starost | 26 | POTRJENO | »**26**« v Lebensjahre (`b170_RT.png`) |
+| 30. 7. 1825 | Nicolaus Huszizh [~] | spol | m | POTRJENO | Männlich ✓; vzrok v nemščini (»natürlichen«?) — register [~], ostaja kot v registru |
+
+**Povzetek b170:** 4 POTRJENO, 0 POPRAVEK, 0 OSTANE (za preverjena polja).
 
 ### Naslednji koraki (P1165, v teku)
 
