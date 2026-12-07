@@ -222,7 +222,12 @@
 
 ## b125
 
-- **10. 6. 1811** — Catharina Klobuscheg [~] (h. 58, ž, 40): pokojni: Catharina Klobuscheg [~]
+**Status: ZAKLJUČENO** (P1165, b125) — 3 polja: **2 POTRJENO, 1 POPRAVEK**
+
+- 10. 6. 1811 — Catharina **Klobuchar** [~] (Grible, h. 58, ž, 40): hiša 58 ✓, starost 40 ✓; **POPRAVEK priimek Klobuscheg → Klobuchar** (v viru -char; ista družina kot b118 Georgius Klobuchar)
+
+**Skupno doslej:** 226 polj — 162 POTRJENO, 28 POPRAVEK, 36 OSTANE [~]
+
 
 ## b126
 

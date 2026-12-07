@@ -203,9 +203,9 @@ sliki, zato `[~]` do takrat ostane.
 kot vpis sosednje vasi, ki je bil v register uvrščen zaradi priimka, in preveriti, ali sodi v
 nabor »samo Griblje«.
 
-## Vmesni povzetek P1165 (stanje po b124)
+## Vmesni povzetek P1165 (stanje po b125)
 
-Obdelanih **22 od 64 slik** knjige 01734 (b100–b105, b107–b115, b117–b119, b121–b124 — b106, b116, b120 nimajo `[~]`):
+Obdelanih **23 od 64 slik** knjige 01734 (b100–b105, b107–b115, b117–b119, b121–b125 — b106, b116, b120 nimajo `[~]`):
 
 | Slika | Preverjenih polj | POTRJENO | POPRAVEK | OSTANE [~] |
 |---|---|---|---|---|
@@ -231,7 +231,8 @@ Obdelanih **22 od 64 slik** knjige 01734 (b100–b105, b107–b115, b117–b119,
 | b122 | 15 | 11 | 1 | 3 |
 | b123 | 4 | 3 | 0 | 1 |
 | b124 | 6 | 4 | 1 | 1 |
-| **skupaj** | **223** | **160** | **27** | **36** |
+| b125 | 3 | 2 | 1 | 0 |
+| **skupaj** | **226** | **162** | **28** | **36** |
 
 *Opomba: pri b101 in b107 so števci usklajeni s številom vrstic v tabelah (b101: 14 polj,
 b107: 6 polj); prejšnji seštevek 72 je imel ti dve postavki previsoke za 1 oz. 2.*
@@ -265,6 +266,7 @@ b107: 6 polj); prejšnji seštevek 72 je imel ti dve postavki previsoke za 1 oz.
 25. b121 — Vurich starost **½ → 2½**
 26. b122 — Marco **Desdiz → Desditz**
 27. b124 — Jachlitsch starost **35 → 25**
+28. b125 — **Klobuscheg → Klobuchar**
 
 **Sistemske ugotovitve, ki vplivajo na celo knjigo:**
 
@@ -550,6 +552,16 @@ Lekcija: pri ozkih pasovih vedno preveri **datum v vrstici** (»die 17a«), ne l
 
 **Povzetek b124:** 4 POTRJENO, 1 POPRAVEK (Jachlitsch starost **35 → 25**), 1 OSTANE [~]
 (priimek Strausch/Strauch).
+
+### b125 — Izid po vrsticah (1 Gribljski vpis s [~], 3 polja)
+
+| Datum | Pokojni (register) | Polje | Dosedanje branje | Izid | Opomba z izreza |
+|---|---|---|---|---|---|
+| 10. 6. 1811 | Catharina Klobuscheg [~] | hiša | 58 | POTRJENO | »Die 10t **Gribble 58.** Cath. Klobu…« — hiša **58** jasna (`b125_TARGET.png`, `b125_R2 K2`) |
+| 10. 6. 1811 | Catharina Klobuscheg [~] | starost | 40 | POTRJENO | v viru **40** (jasno, »40« s piko) — `b125_age.png` |
+| 10. 6. 1811 | Catharina Klobuscheg [~] | priimek | Klobuscheg [~] | **POPRAVEK → Klobuchar** | v viru berem **Klobuchar** (končnica **-char**), ne »-scheg«; priimek je v knjigi potrjen že pri b118 (Georgius Klobuchar). Srednja gotovost končnice (`b125_TARGET.png`, `b125_KN1.png`) |
+
+**Povzetek b125:** 2 POTRJENO, 1 POPRAVEK (Klobuscheg **→ Klobuchar**).
 
 ### Naslednji koraki (P1165, v teku)
 
