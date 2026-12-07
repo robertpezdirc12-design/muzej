@@ -2,7 +2,7 @@
 
 Za vsako gribljsko hišno številko so kronološko navedeni vsi mrliči iz mrliških knjig župnije Podzemelj (01734, 01735, 04106; Matricula Online), pri katerih je vpisana ta hiša. Imena so prepisana, kot so zapisana v viru (prepis `p271-griblje-mrlici-1to1.md`, register `p272-griblje-mrlici-register.csv`); negotova branja [~]. Omemba iste hiše skozi desetletja sama po sebi ne dokazuje sorodstva ali neprekinjenega bivanja iste rodbine — gre za prepis vira, brez rodoslovnih sklepov.
 
-Skupaj 1374 vpisov; 79 različnih hišnih številk; 24 vpisov je brez berljive hišne številke (navedeni na koncu).
+Skupaj 1375 vpisov; 79 različnih hišnih številk; 24 vpisov je brez berljive hišne številke (navedeni na koncu).
 
 ## Hiša 1 (29)
 
@@ -534,7 +534,7 @@ Skupaj 1374 vpisov; 79 različnih hišnih številk; 24 vpisov je brez berljive h
 - 4. 6. 1808 — Martin Brinz (m, nekaj dni [~]) [01734 b121]
 - 31. 7. 1808 — Maria Krisan (ž, 100) [01734 b121]
 - 30. 6. 1826 — Catharina Joschek [~] (ž, 36) [01734 b173]
-- 5. 8. 1830 — Matthias Poshek (m, 2) [01735 b009]
+- 5. 8. 1830 — Mathias Poshek (m, 2) [01735 b009]
 - 7. 12. 1834 — Ursula Koll (ž, 49) [01735 b033]
 - 11. 10. 1835 — Nicolaus Poshek (m, 56) [01735 b038]
 - 25. 2. 1847 — Anna [priimek ~] (ž, 24) [01735 b097]
@@ -858,11 +858,12 @@ Skupaj 1374 vpisov; 79 različnih hišnih številk; 24 vpisov je brez berljive h
 - 25. 8. 1874 — Katharina Križan (ž, 60) [04106 b125]
 - 29. 6. 1878 — Johann [priimek ~] (m, 3) [04106 b155]
 
-## Hiša 34 (33)
+## Hiša 34 (34)
 
 - 11. 4. 1808 — Anna Filak (ž, 4) [01734 b120]
 - 6. 5. 1809 — Dorothea Pezdirc (ž, 80) [01734 b122]
 - 24. 12. 1817 — Georg Fillak (m, 79) [01734 b137]
+- 4. 7. 1830 — Math. Filak [~] (m, ¾) [01735 b008]
 - 21. 11. 1832 — Cath. Filak (ž, 6) [01735 b023]
 - 24. 1. 1834 — Anna Filak (ž, 60) [01735 b029]
 - 20. 8. 1836 — Mathias Filak (m, 71) [01735 b044]
@@ -1364,7 +1365,7 @@ Skupaj 1374 vpisov; 79 različnih hišnih številk; 24 vpisov je brez berljive h
 
 ## Hiša 61 (11)
 
-- 2. 6. 1830 — Nicolaus Flok [~] (m, 2½) [01735 b008]
+- 2. 6. 1830 — Nicolaus Flok (m, 2) [01735 b008]
 - 17. 9. 1832 — Anna Filak (ž, 1½) [01735 b022]
 - 7. 4. 1833 — Catharina Filak (ž, 59) [01735 b026]
 - 20. 9. 1838 — Nicolaus Filak (m, 1½) [01735 b053]
@@ -1383,7 +1384,7 @@ Skupaj 1374 vpisov; 79 različnih hišnih številk; 24 vpisov je brez berljive h
 - 30. 8. 1816 — Anna Krishan (ž, 4) [01734 b155]
 - 23. 11. 1816 — Barbara Krishan (ž, 82) [01734 b156]
 - 15. 6. 1820 — Catharina Krishan (ž, 8 mes.) [01734 b144]
-- 30. 5. 1830 — Anna Kashan [~] (ž, 32) [01735 b008]
+- 30. 5. 1830 — Anna Krischan (ž, 3½) [01735 b008]
 - 25. 12. 1832 — Cath. Krishan (ž, 57) [01735 b024]
 - 27. 9. 1834 — Nicol. Krishan (m, 60) [01735 b032]
 - 7. 11. 1841 — Johann Gluzizh [~] (m, 15) [01735 b070]
@@ -1457,7 +1458,7 @@ Skupaj 1374 vpisov; 79 različnih hišnih številk; 24 vpisov je brez berljive h
 - 18. 8. 1822 — Catharina Krischam (ž, 1½) [01734 b163]
 - 19. 4. 1823 — Catharina Krishan (ž, 60) [01734 b165]
 - 2. 6. 1826 — Mathias Laissen [~] (m, 17 [~]) [01734 b173]
-- 18. 2. 1831 — Michael Krishan (m, 61) [01735 b010]
+- 18. 2. 1831 — Michael Krischan (m, 61) [01735 b010]
 - 18. 3. 1831 — Marco Krishan (m, 6) [01735 b011]
 - 30. 3. 1831 — Mathias Krishan (m, 2) [01735 b011]
 - 8. 4. 1831 — Nicolaus Krishan (m, 4) [01735 b011]
@@ -1474,7 +1475,7 @@ Skupaj 1374 vpisov; 79 različnih hišnih številk; 24 vpisov je brez berljive h
 
 ## Hiša 67 (10)
 
-- 4. 6. 1830 — Anna Poshek (ž, 32) [01735 b008]
+- 4. 6. 1830 — Anna Poshek (ž, 3½) [01735 b008]
 - 25. 5. 1834 — Maria Popizh (ž, 18) [01735 b030]
 - 19. 6. 1834 — Peter Poshek (m, 2 mes.) [01735 b031]
 - 14. 6. 1835 — Karl Janeshizh [~] (m, 50) [01735 b035]
@@ -1539,7 +1540,7 @@ Skupaj 1374 vpisov; 79 različnih hišnih številk; 24 vpisov je brez berljive h
 ## Hiša 72 (10)
 
 - 4. 4. 1826 — Anna Wurich [~] (ž, 1) [01734 b173]
-- 10. 6. 1830 — Maria Strauss (ž, 3) [01735 b008]
+- 10. 6. 1830 — Maria Straus (ž, 3) [01735 b008]
 - 18. 9. 1865 — Michael [priimek ~] (m, 6 dni) [04106 b050]
 - 11. 10. 1869 — Katharina [priimek ~] (ž, 1) [04106 b079]
 - [~] 1870 (pokop 23. 7. 1870) — N. [priimek ~] (mrtvorojeni otrok) ([~], —) [04106 b084]

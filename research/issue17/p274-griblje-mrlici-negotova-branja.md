@@ -9,10 +9,10 @@ Opomba: obseg 1845–1856 (knjiga 01735, slike b086–b143) je bil v zaključnem
 | Knjiga | Vseh vpisov | Z [~] | Delež |
 |---|---:|---:|---:|
 | 01734 | 342 | 192 | 56% |
-| 01735 | 602 | 583 | 97% |
+| 01735 | 603 | 577 | 96% |
 | 04106 | 430 | 154 | 36% |
 
-Skupaj: 929 od 1374 vpisov ima vsaj eno oznako [~]. Največ jih je pri vzroku smrti (798) — nemški kurzivni nazivi bolezni so pogosto le delno berljivi; pri imenu/priimku je negotovih 229 vrstic.
+Skupaj: 923 od 1375 vpisov ima vsaj eno oznako [~]. Največ jih je pri vzroku smrti (798) — nemški kurzivni nazivi bolezni so pogosto le delno berljivi; pri imenu/priimku je negotovih 229 vrstic.
 
 Datumskih [~] je le še 5 in so vse vsebinsko utemeljene (ostanejo): 01734 b162 (10. 3. 1822) in b173 (3. 5. 1826) ter 04106 b183 (1. 6. 1882) — dan/mesec v viru negotov; 04106 b059 (1866) in b084 (1870) — mrtvorojena otroka, v viru zapisan samo datum pokopa.
 
@@ -21,11 +21,11 @@ Datumskih [~] je le še 5 in so vse vsebinsko utemeljene (ostanejo): 01734 b162 
 | Polje | Vrstic z [~] |
 |---|---:|
 | datum | 5 |
-| ime/priimek | 216 |
+| ime/priimek | 215 |
 | hisa | 11 |
 | spol | 27 |
 | starost | 68 |
-| vzrok/opomba | 789 |
+| vzrok/opomba | 783 |
 
 ## Vrstice z negotovim priimkom ali imenom (izsek, prvih 100)
 
@@ -115,8 +115,7 @@ Datumskih [~] je le še 5 in so vse vsebinsko utemeljene (ostanejo): 01734 b162 
 - 9. 4. 1828 — Mathe Uurech [~] (h. 68) [01734 b181]
 - 31. 3. 1830 — Marcus Dehligl [~] (h. 33) [01735 b007]
 - 12. 4. 1830 — Johann Vrih [~] (h. 68) [01735 b007]
-- 30. 5. 1830 — Anna Kashan [~] (h. 62) [01735 b008]
-- 2. 6. 1830 — Nicolaus Flok [~] (h. 61) [01735 b008]
+- 4. 7. 1830 — Math. Filak [~] (h. 34) [01735 b008]
 - 10. 4. 1831 — Magdalena Veseligh [~] (h. 18) [01735 b011]
 - 2. 10. 1831 — Dorothea Lopanz [~] (h. 54) [01735 b014]
 - 6. 6. 1832 — Josepha Wältrich [~] (h. 60) [01735 b021]
@@ -129,3 +128,4 @@ Datumskih [~] je le še 5 in so vse vsebinsko utemeljene (ostanejo): 01734 b162 
 - 14. 6. 1835 — Karl Janeshizh [~] (h. 67) [01735 b035]
 - 16. 3. 1836 — Margareth Stukler [~] (h. 30) [01735 b040]
 - 20. 12. 1837 — Jana Matuziz [~] (h. 7) [01735 b050]
+- 2. 6. 1838 — Johann Stenzel [~] (h. 5) [01735 b051]

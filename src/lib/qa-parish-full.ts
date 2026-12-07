@@ -5,7 +5,7 @@ import { ATLAS_HOUSES } from "@/data/atlas/houses";
 /**
  * P1051 — QA: polni prepisi matrik Gribelj 1797–1885 (agregati).
  * Kontrole proti zaključenim registrom p269/p267/p272 (PR #76/#77):
- * krsti 1586, poroke 242, mrliči 1374; 82 hiš, 71 v vseh treh serijah.
+ * krsti 1586, poroke 242, mrliči 1375; 82 hiš, 71 v vseh treh serijah.
  */
 export function parishFullChecks(
   push: (id: string, titleSi: string, titleEn: string, pass: boolean, detail: string) => void,
@@ -13,7 +13,7 @@ export function parishFullChecks(
   const errors: string[] = [];
   if (FULL_TOTALS.baptisms !== 1586) errors.push(`krsti ≠ 1586 (${FULL_TOTALS.baptisms})`);
   if (FULL_TOTALS.marriages !== 242) errors.push(`poroke ≠ 242 (${FULL_TOTALS.marriages})`);
-  if (FULL_TOTALS.deaths !== 1374) errors.push(`mrliči ≠ 1374 (${FULL_TOTALS.deaths})`);
+  if (FULL_TOTALS.deaths !== 1375) errors.push(`mrliči ≠ 1375 (${FULL_TOTALS.deaths})`);
   if (FULL_TOTALS.houses !== 82) errors.push(`hiše ≠ 82 (${FULL_TOTALS.houses})`);
   if (FULL_TOTALS.housesAllSeries !== 71) errors.push(`hiše-v-vseh-treh ≠ 71 (${FULL_TOTALS.housesAllSeries})`);
   if (FULL_TOTALS.baptismHouses !== 81) errors.push(`krstne hiše ≠ 81 (${FULL_TOTALS.baptismHouses})`);
@@ -21,7 +21,7 @@ export function parishFullChecks(
   if (FULL_HOUSES.length !== 82) errors.push(`FULL_HOUSES ≠ 82 (${FULL_HOUSES.length})`);
 
   const bookSum = FULL_BOOKS.reduce((a, b) => a + b.entries, 0);
-  if (bookSum !== 1586 + 1374) errors.push(`vsota knjig ≠ 2960 (${bookSum})`);
+  if (bookSum !== 1586 + 1375) errors.push(`vsota knjig ≠ 2961 (${bookSum})`);
   const sigExpect: Record<string, number> = {
     "01729": 516, "01730": 352, "01731": 425, "04104": 293,
     "01734": 342, "01735": 602, "04106": 430,
@@ -37,8 +37,8 @@ export function parishFullChecks(
     (a, d) => ({ b: a.b + d.baptism, m: a.m + d.marriage, d: a.d + d.death }),
     { b: 0, m: 0, d: 0 },
   );
-  if (decSum.b !== 1586 || decSum.m !== 242 || decSum.d !== 1374)
-    errors.push(`desetletja vsote ≠ 1586/242/1374 (${decSum.b}/${decSum.m}/${decSum.d})`);
+  if (decSum.b !== 1586 || decSum.m !== 242 || decSum.d !== 1375)
+    errors.push(`desetletja vsote ≠ 1586/242/1375 (${decSum.b}/${decSum.m}/${decSum.d})`);
 
   const houseSum = FULL_HOUSES.reduce(
     (a, h) => ({ b: a.b + h.baptisms, m: a.m + h.marriages, d: a.d + h.deaths }),
@@ -47,8 +47,8 @@ export function parishFullChecks(
   // hišne vsote + vpisi brez hišne številke morajo dati skupne vsote
   if (houseSum.b + FULL_TOTALS.entriesNoHouseBaptism !== 1586)
     errors.push(`hiše-krsti + brez-hiše ≠ 1586 (${houseSum.b}+${FULL_TOTALS.entriesNoHouseBaptism})`);
-  if (houseSum.d + FULL_TOTALS.entriesNoHouseDeath !== 1374)
-    errors.push(`hiše-mrliči + brez-hiše ≠ 1374 (${houseSum.d}+${FULL_TOTALS.entriesNoHouseDeath})`);
+  if (houseSum.d + FULL_TOTALS.entriesNoHouseDeath !== 1375)
+    errors.push(`hiše-mrliči + brez-hiše ≠ 1375 (${houseSum.d}+${FULL_TOTALS.entriesNoHouseDeath})`);
   for (const h of FULL_HOUSES) {
     if (h.total !== h.baptisms + h.marriages + h.deaths) errors.push(`h${h.houseNo}: total neskladen`);
     if (h.series !== [h.baptisms, h.marriages, h.deaths].filter((n) => n > 0).length)
@@ -66,12 +66,13 @@ export function parishFullChecks(
 
   // P1052: kazali priimkov (metodologija p270/p273 — oblike dobesedno)
   // kazalo priimkov pokojnih se je po integraciji 27 popravkov (P1166) spremenilo:
-  // 812/254 -> 818/259 (P1166) -> 818/262 (P1168: novi Dehligl, Pedirz, Vrih)
-  if (FULL_TOTALS.deathSurnameEntries !== 818 || FULL_TOTALS.deathSurnameForms !== 262)
-    errors.push(`kazalo mrličev ≠ 818/262 (${FULL_TOTALS.deathSurnameEntries}/${FULL_TOTALS.deathSurnameForms})`);
+  // 812/254 -> 818/259 (P1166) -> 818/262 (P1168: Dehligl, Pedirz, Vrih)
+  // -> 819/261 (P1169: nov vpis Filak; Kashan -> Krischan, zato ena oblika priimka manj)
+  if (FULL_TOTALS.deathSurnameEntries !== 819 || FULL_TOTALS.deathSurnameForms !== 261)
+    errors.push(`kazalo mrličev ≠ 819/261 (${FULL_TOTALS.deathSurnameEntries}/${FULL_TOTALS.deathSurnameForms})`);
   if (FULL_TOTALS.fatherSurnameEntries !== 1501 || FULL_TOTALS.fatherSurnameForms !== 272)
     errors.push(`kazalo očetov ≠ 1501/272 (${FULL_TOTALS.fatherSurnameEntries}/${FULL_TOTALS.fatherSurnameForms})`);
-  if (FULL_SURNAMES_DEATH.length !== 262) errors.push(`FULL_SURNAMES_DEATH ≠ 262 (${FULL_SURNAMES_DEATH.length})`);
+  if (FULL_SURNAMES_DEATH.length !== 261) errors.push(`FULL_SURNAMES_DEATH ≠ 261 (${FULL_SURNAMES_DEATH.length})`);
   if (FULL_SURNAMES_DEATH[0]?.surname !== "Pezdirc" || FULL_SURNAMES_DEATH[0]?.count !== 71)
     errors.push(`top priimek pokojnih ≠ Pezdirc/71 (${FULL_SURNAMES_DEATH[0]?.surname}/${FULL_SURNAMES_DEATH[0]?.count})`);
   if (FULL_SURNAMES_FATHER[0]?.surname !== "Brinc" || FULL_SURNAMES_FATHER[0]?.count !== 99)
@@ -86,9 +87,9 @@ export function parishFullChecks(
   // P1053: brskalnik vpisov — vsi posamezni vpisi treh registrov
   const bySeries = { b: 0, m: 0, d: 0 };
   for (const r of FULL_RECORDS) bySeries[r.s]++;
-  if (FULL_RECORDS.length !== 3202) errors.push(`FULL_RECORDS ≠ 3202 (${FULL_RECORDS.length})`);
-  if (bySeries.b !== 1586 || bySeries.m !== 242 || bySeries.d !== 1374)
-    errors.push(`vpisi po serijah ≠ 1586/242/1374 (${bySeries.b}/${bySeries.m}/${bySeries.d})`);
+  if (FULL_RECORDS.length !== 3203) errors.push(`FULL_RECORDS ≠ 3203 (${FULL_RECORDS.length})`);
+  if (bySeries.b !== 1586 || bySeries.m !== 242 || bySeries.d !== 1375)
+    errors.push(`vpisi po serijah ≠ 1586/242/1375 (${bySeries.b}/${bySeries.m}/${bySeries.d})`);
   if (Math.min(...FULL_RECORDS.map((r) => r.y)) !== 1797) errors.push("vpisi: najzgodnejše leto ≠ 1797");
   if (Math.max(...FULL_RECORDS.map((r) => r.y)) !== 1885) errors.push("vpisi: najpoznejše leto ≠ 1885");
   // P1111: vse hišne številke v zapisih (hs, klikljive ob zapisu) obstajajo v FULL_HOUSES
@@ -107,7 +108,7 @@ export function parishFullChecks(
 
   // P1054: demografija mrličev (opis prepisov, brez rekonstrukcije prebivalstva)
   const ageSum = FULL_DEATH_DEMO.ageGroups.reduce((a, g) => a + g.count, 0);
-  if (ageSum !== 1374) errors.push(`starostne skupine ≠ 1374 (${ageSum})`);
+  if (ageSum !== 1375) errors.push(`starostne skupine ≠ 1375 (${ageSum})`);
   const ageOf = (g: string) => FULL_DEATH_DEMO.ageGroups.find((x) => x.group === g)?.count;
   if (ageOf("<1") !== 219 || ageOf("1-4") !== 304 || ageOf("90+") !== 6 || ageOf("neznano") !== 52)
     errors.push(`starostne skupine neskladne (<1=${ageOf("<1")}, 1-4=${ageOf("1-4")}, 90+=${ageOf("90+")}, neznano=${ageOf("neznano")})`);
@@ -125,8 +126,8 @@ export function parishFullChecks(
     errors.push(`meseci krsti ≠ 1586 (${mSum("baptism")}+${FULL_MONTHLY.baptism.unknown})`);
   if (mSum("marriage") + FULL_MONTHLY.marriage.unknown !== 242)
     errors.push(`meseci porok ≠ 242 (${mSum("marriage")}+${FULL_MONTHLY.marriage.unknown})`);
-  if (mSum("death") + FULL_MONTHLY.death.unknown !== 1374)
-    errors.push(`meseci mrličev ≠ 1374 (${mSum("death")}+${FULL_MONTHLY.death.unknown})`);
+  if (mSum("death") + FULL_MONTHLY.death.unknown !== 1375)
+    errors.push(`meseci mrličev ≠ 1375 (${mSum("death")}+${FULL_MONTHLY.death.unknown})`);
   if (FULL_MONTHLY.marriage.months[1] !== 138) errors.push(`poroke feb ≠ 138 (${FULL_MONTHLY.marriage.months[1]})`);
   if (FULL_MONTHLY.baptism.months[10] !== 176) errors.push(`krsti nov ≠ 176 (${FULL_MONTHLY.baptism.months[10]})`);
   if (FULL_MONTHLY.death.months[7] !== 155) errors.push(`mrliči avg ≠ 155 (${FULL_MONTHLY.death.months[7]})`);
@@ -298,11 +299,11 @@ export function parishFullChecks(
 
   push(
     "qa-p1051-parish-full-1797-1885",
-    "P1051: POLNI PREPISI MATRIK GRIBLJE 1797–1885 v muzeju — krsti 1586 (01729/01730/01731/04104) · poroke 242 (1828–1873) · mrliči 1374 (01734/01735/04106) · 82 hišnih številk, 71 v vseh treh serijah · samo omembe hiš, brez rodoslovnih sklepov",
-    "P1051: FULL PARISH TRANSCRIPTS OF GRIBLJE 1797–1885 in the museum — baptisms 1586 · marriages 242 (1828–1873) · deaths 1374 · 82 house numbers, 71 in all three series · house mentions only, no genealogical conclusions",
+    "P1051: POLNI PREPISI MATRIK GRIBLJE 1797–1885 v muzeju — krsti 1586 (01729/01730/01731/04104) · poroke 242 (1828–1873) · mrliči 1375 (01734/01735/04106) · 82 hišnih številk, 71 v vseh treh serijah · samo omembe hiš, brez rodoslovnih sklepov",
+    "P1051: FULL PARISH TRANSCRIPTS OF GRIBLJE 1797–1885 in the museum — baptisms 1586 · marriages 242 (1828–1873) · deaths 1375 · 82 house numbers, 71 in all three series · house mentions only, no genealogical conclusions",
     errors.length === 0,
     errors.length === 0
-      ? "P1051–P1168: 1586/242/1374 ✓ · 82 hiš / 71 v vseh treh ✓ · kazali 818/262 + 1501/272 (prikazanih X/Y, deleži oblik) ✓ · brskalnik in kazalo pododsekov: 3202 vpisov, klikljive povzetne kartice serij/hiš (deleži vpisov), filtri serija/leto/desetletje/mesec/starost/spol/hiša/knjiga/[~]/brez hiše (45)/dvojni krsti (20)/oba iz Gribelj (96) + klikljive oznake serija/leto/hiša/knjiga/[~]/dvojni krst/oba iz Gribelj/starost/spol/mesec ob zapisih + počisti vse + žetoni aktivnih filtrov (tudi iskanje) + prikaži vse + povzetek obdobja/deleža zadetkov + sortiranje, vsote in filter vseh treh serij pri hišah + kazali priimkov in imen v celoti + razčlenitev + sortiranje + CSV (negotovo/mesec/starost/spol/dvojni krst/oba iz Gribelj) + kopiraj povezavo na izbor + kliki knjiga/najstarejši/zanimivosti/desetletje (tudi po serijah, deleži)/sezonskost/demografija/poroke (tudi desetletja)→brskalnik ✓ · demografija 1374 (deleži, skupaj in vsote desetletij) ✓ · sezonskost feb 138 / nov 176 / avg 155 (+ vsote in deleži mesecev) ✓ · [~] mrliči 929 (deleži polj) ✓ · letni potek 89 let (krsti/poroke/mrliči) ✓ · zanimivosti: Krisan 100 + vsoti bolezni ✓ · imena: Maria 247 (deleži oblik) ✓ · poroke: oboje 96/242, ženin 214, nevesta 116 ✓ · verifikator p1065: 46/46 (tudi v CI) ✓ · hiše 1825×matrike: 62 ✓ · README p267 posodobljen (P1156) ✓ · eslint brez opozoril ✓"
+      ? "P1051–P1169: 1586/242/1375 ✓ · 82 hiš / 71 v vseh treh ✓ · kazali 819/261 + 1501/272 (prikazanih X/Y, deleži oblik) ✓ · brskalnik in kazalo pododsekov: 3203 vpisov, klikljive povzetne kartice serij/hiš (deleži vpisov), filtri serija/leto/desetletje/mesec/starost/spol/hiša/knjiga/[~]/brez hiše (45)/dvojni krsti (20)/oba iz Gribelj (96) + klikljive oznake serija/leto/hiša/knjiga/[~]/dvojni krst/oba iz Gribelj/starost/spol/mesec ob zapisih + počisti vse + žetoni aktivnih filtrov (tudi iskanje) + prikaži vse + povzetek obdobja/deleža zadetkov + sortiranje, vsote in filter vseh treh serij pri hišah + kazali priimkov in imen v celoti + razčlenitev + sortiranje + CSV (negotovo/mesec/starost/spol/dvojni krst/oba iz Gribelj) + kopiraj povezavo na izbor + kliki knjiga/najstarejši/zanimivosti/desetletje (tudi po serijah, deleži)/sezonskost/demografija/poroke (tudi desetletja)→brskalnik ✓ · demografija 1375 (deleži, skupaj in vsote desetletij) ✓ · sezonskost feb 138 / nov 176 / avg 155 (+ vsote in deleži mesecev) ✓ · [~] mrliči 923 (deleži polj) ✓ · letni potek 89 let (krsti/poroke/mrliči) ✓ · zanimivosti: Krisan 100 + vsoti bolezni ✓ · imena: Maria 247 (deleži oblik) ✓ · poroke: oboje 96/242, ženin 214, nevesta 116 ✓ · verifikator p1065: 46/46 (tudi v CI) ✓ · hiše 1825×matrike: 62 ✓ · README p267 posodobljen (P1156) ✓ · eslint brez opozoril ✓"
       : errors.join("; "),
   );
 }

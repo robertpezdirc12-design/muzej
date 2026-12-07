@@ -789,7 +789,7 @@ Popravki za knjigo **01734** so vneseni v prepis, register in izpeljane preglede
 | `[~]` pri hiši | 8 | **6** |
 | `[~]` pri starosti | 34 | **30** |
 
-**Obseg celotnega registra:** 948 → **937** vpisov z `[~]` (od 1374).
+**Obseg celotnega registra:** 948 → 937 (po 01734) → **923** vpisov z `[~]` (od **1375**; stanje po delih 1–3 knjige 01735).
 
 **Končni izid preverbe 01734:** 36/64 slik, **301 preverjenih polj —
 236 POTRJENO, 29 POPRAVEK, 36 OSTANE `[~]`**.
@@ -804,7 +804,7 @@ Popravki za knjigo **01734** so vneseni v prepis, register in izpeljane preglede
 5. **`7ber`/`7bris` = september**, `8bris` = oktober, `Xber` = december. Ne zamenjuj `7` z `X`.
 6. Pri integraciji vedno uporabi assert na točno eno pojavitev ciljnega niza.
 
-## Knjiga 01735 (1829–1856, 602 vpisov na 138 slikah)
+## Knjiga 01735 (1829–1856, 603 vpisov na 138 slikah)
 
 **Izhodišče:** 591 od 602 vpisov ima vsaj eno oznako `[~]`. Knjiga 01735 je bila v zaključnem QA
 pregledana le na ravni priimkov in vzrokov smrti (§587–§599) — sistematičnega pregleda po slikah
@@ -880,4 +880,51 @@ Todesart | Versehen oder nicht | Nahmen des eingehenden Priesters`. Starost je t
    občasno pretvoril ali izpustil. Pri zapisu v register enoto obdrži.
 3. **Bolezni se v tem delu pišejo zelo berljivo** (Ruhr, Fraisen, Auszehrung, Kollik) — večina
    oznak `[~]` pri vzroku je bila nepotrebna; ostaja le ena (b006 Mathe) in še ta je dvomljiva.
+
+### Del 3: b008–b010 (maj 1830 – februar 1831) — 9 vpisov v registru, **10 v viru** — **PREVERJENO IN VNESENO**
+
+| datum | pokojni | polje | register | izid | vir |
+|---|---|---|---|---|---|
+| 30. 5. 1830 | Anna Kashan [~] | pokojni | Anna Kashan | **POPRAVEK → Anna Krischan** | »30. mai Grible 62 **Anna Krischan**« |
+| 30. 5. 1830 | Anna Krischan | datum, hiša, vzrok | 62, Fraisen [~] | POTRJENO (3) | »**30. mai Grible 62**« … Fraisen |
+| 30. 5. 1830 | Anna Krischan | starost | 32 | **POPRAVEK → 3½ J.** | v viru »**3½ J.**« — glej pravilo 2 spodaj |
+| 2. 6. 1830 | Nicolaus Flok | datum, pokojni, hiša, vzrok | 61, Fraisen [~] | POTRJENO (4) | »**2. Juni Grible 61 Nicolaus Flok**« … v vzroku »**do**« (= Fraisen) |
+| 2. 6. 1830 | Nicolaus Flok | starost | 2½ | **POPRAVEK → 2 J.** | v viru »**2 J.**« |
+| 4. 6. 1830 | Anna Poshek | datum, pokojni, hiša | 67 | POTRJENO (3) | »**4. dto Grible 67 Anna Poshek**« |
+| 4. 6. 1830 | Anna Poshek | starost | 32 | **POPRAVEK → 3½ J.** | v viru »**3½ J.**« |
+| 4. 6. 1830 | Anna Poshek | vzrok | Ruhr [~] | **POPRAVEK → Fraisen** | v viru Fraisen |
+| 10. 6. 1830 | Maria Strauss | pokojni | Maria Strauss | **POPRAVEK → Maria Straus** | v viru »Maria **Straus**« (en s) |
+| 10. 6. 1830 | Maria Straus | datum, hiša, starost, vzrok | 72, 3, Fraisen [~] | POTRJENO (4) | »**10. dto Grible 72 Maria Straus**« … **3 J.** … Fraisen |
+| **4. 7. 1830** | **Math. Filak [~]** | **ves vpis** | — | **NOV VPIS (v registru ga ni)** | »**4. Juli Grible 34 Math. Filak**«, ¾ J., Ruhr [~] |
+| 8. 7. 1830 | Anna Brinz | datum, pokojni, hiša, starost | 23, 3 | POTRJENO (4) | »**8. dto Grible 23 Anna Brinz**« … **3 J.** |
+| 8. 7. 1830 | Anna Brinz | vzrok | Ruhr [~] | OSTANE `[~]` | oblika na sliki enaka kot pri 30. 5. (Fraisen), zato vrednosti iz registra ne potrjujemo ne ovržemo |
+| 5. 8. 1830 | Matthias Poshek | pokojni | Matthias Poshek | **POPRAVEK → Mathias Poshek** | »**5. August Grible 21 Mathias Poshek**« (primerjava pisave s 4. 6. ovrže tudi branje »Goshek«) |
+| 5. 8. 1830 | Mathias Poshek | datum, hiša, starost, vzrok | 21, 2, Fraisen [~] | POTRJENO (4) | **2 J.** … Fraisen |
+| 14. 12. 1830 | Anna Pesdirz | datum, pokojni, hiša, starost, vzrok | 20, 24, Brand [~] | POTRJENO (5) | »**14. Xbris Grible 20 Anna Pesdirz**« … **24** … Brand |
+| 12. 2. 1831 | Michael Kurre | datum, pokojni, hiša, starost | 10, 37 | POTRJENO (4) | »**12. Februar Grible 10 Michael Kurre**« … **37** |
+| 12. 2. 1831 | Michael Kurre | vzrok | vzrok (nem.) [~] | OSTANE `[~]` | neberljivo tudi pri 12–18× povečavi (8 poskusov: unsharp, median, binarizacija) |
+| 18. 2. 1831 | Michael Krishan | pokojni | Michael Krishan | **POPRAVEK → Michael Krischan** | »**18. dto Grible 66 Michael Krischan**« |
+| 18. 2. 1831 | Michael Krischan | datum, hiša, starost, vzrok | 66, 61, Altersschwäche [~] | POTRJENO (4) | **61** … Altersschwäche |
+
+**Povzetek dela 3:** **35 POTRJENO / 8 POPRAVEK / 2 OSTANE `[~]`** (45 preverjenih polj registra)
+**+ 1 NOV VPIS** (5 polj: 3 potrjena, 2 `[~]`) → v register dodanih **10** vpisov namesto 9.
+
+**Kako je bil nov vpis najden (metoda, ki jo velja ponoviti):**
+1. Najprej se preberejo **vse tiskane vodoravne črte** na obeh straneh iste slike (Hough/morphology
+   po stolpcih z nizkimi zahtevami) in se primerjajo — levo in desno se mora ujemati število vrstic
+   (b008: 18 vrstic, obe strani). Šele ko je mreža potrjena, se bere po vrsticah.
+2. Vsaka vrstica se prebere **v celoti** (datum + kraj + hiša + ime na levi, spol + starost + vzrok na desni).
+   Če se število gribljskih vrstic v viru in v registru razlikuje, **manjka vpis v registru**, ne v viru.
+3. Vpis se preveri po treh neodvisnih poteh: (a) ali je hiša (34) v tistem letu še kje zapisana,
+   (b) ali se priimek (Filak) v tej knjigi pojavi prej (ne prej kot b022 / 17. 9. 1832),
+   (c) ali se ujema kronologija sosednjih datumov (10. 6. → 4. 7. → 8. 7.).
+
+**Novo pravilo 1 — register lahko vpis tudi IZPUSTI.** Pri b007 je register vpis *izumil* (napačen dan),
+pri b008 pa ga je **izpustil** (4. 7. 1830, Math. Filak). Oboje pomeni isto: register ni popoln seznam;
+pred sklepanjem o »manjkajočem« ali »odvečnem« vpisu je treba preveriti celo leto in sosednje datume.
+
+**Novo pravilo 2 — `32` v registru je lahko napačno prepisana `3½`.** Dvakrat na isti strani
+(30. 5. Anna Krischan, 4. 6. Anna Poshek) je register zapisal `32`, vir pa `3½ J.`. Pri otroških
+boleznih (Fraisen, Ruhr) je dvomestna starost pri ženski sumljiva — **vedno preveri enoto (J./f.) v viru**;
+v tem delu so vse starosti zapisane z enoto in polovico (3½, 2, ¾, 3).
 

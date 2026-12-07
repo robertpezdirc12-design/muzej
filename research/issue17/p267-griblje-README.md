@@ -47,7 +47,7 @@ Poleg porok sta zdaj prepisani tudi celotni gribljski seriji krstov in mrličev:
 | `p268-griblje-krsti-1to1.md` | Krsti 1:1: **1586 vpisov** (01729, 01730, 01731, 04104) |
 | `p269-griblje-krsti-register.csv` / `p269-griblje-krsti-kazalo.md` | Strojno berljiv register krstov in kazalo priimkov |
 | `p270-griblje-krsti-hise-casovnica.md` | Krsti po hišah kronološko (81 hiš) |
-| `p271-griblje-mrlici-1to1.md` | Mrliči 1:1: **1374 vpisov** (01734, 01735, 04106), z zaključnim QA |
+| `p271-griblje-mrlici-1to1.md` | Mrliči 1:1: **1375 vpisov** (01734, 01735, 04106), z zaključnim QA in preverbo 01735 (P1166–P1169) |
 | `p272-griblje-mrlici-register.csv` | Strojno berljiv register mrličev (generator `p272_build_mrlici_csv.py`) |
 | `p273-griblje-mrlici-hise-casovnica.md` / `p273-griblje-mrlici-kazalo.md` | Mrliči po hišah kronološko in kazalo priimkov pokojnih (generator `p273_build_mrlici_derived.py`) |
 | `p274-griblje-mrlici-negotova-branja.md` | Pregled negotovih branj [~] pri mrličih po knjigah in poljih (generator `p274_build_mrlici_negotova.py`) |

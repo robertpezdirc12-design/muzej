@@ -4,7 +4,7 @@
 Viri (research/issue17):
 - p269-griblje-krsti-register.csv   krsti 1797-1885 (1586)
 - p267-griblje-register.csv         poroke 1828-1873 (242; hiša = omemba pri ženinu/nevesti)
-- p272-griblje-mrlici-register.csv  mrliči 1797-1885 (1374)
+- p272-griblje-mrlici-register.csv  mrliči 1797-1885 (1375)
 
 Izhod: src/data/atlas/parish-full-1797.ts
 POZOR: štejejo se samo omembe hišnih številk; brez sklepov o istovetnosti

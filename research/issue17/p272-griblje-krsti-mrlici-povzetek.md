@@ -5,7 +5,7 @@
 ## Ključne številke
 
 - **Krsti: 1586 vpisov** (1797–1885) — knjige 01729 (516), 01730 (352), 01731 (425), 04104 (293); 81 različnih hišnih številk.
-- **Mrliči: 1374 vpisov** (1797–1885) — knjige 01734 (342), 01735 (602), 04106 (430); 79 različnih hišnih številk; po spolu 683 žensk in 663 moških (pri preostalih spol v viru ni enoznačno zapisan).
+- **Mrliči: 1375 vpisov** (1797–1885) — knjige 01734 (342), 01735 (603), 04106 (430); 79 različnih hišnih številk; po spolu 684 žensk in 663 moških (pri preostalih spol v viru ni enoznačno zapisan).
 - Skupaj s porokami (242 porok 1828–1873, gl. `p267-griblje-muzej-povzetek.md`) gradivo pokriva vse tri matične serije za Griblje.
 
 ## Vpisi po desetletjih
@@ -16,7 +16,7 @@
 | 1800. | 165 | 114 |
 | 1810. | 162 | 93 |
 | 1820. | 147 | 103 |
-| 1830. | 168 | 154 |
+| 1830. | 168 | 155 |
 | 1840. | 238 | 241 |
 | 1850. | 183 | 240 |
 | 1860. | 159 | 122 |
@@ -28,7 +28,7 @@
 ## Hiše z največ vpisi
 
 - Krsti: h. 24 (56), h. 1 (42), h. 6 (41), h. 20 (38), h. 18 (37).
-- Mrliči: h. 28 (42), h. 24 (41), h. 34 (33), h. 3, 20 in 19 (po 30).
+- Mrliči: h. 28 (42), h. 24 (41), h. 34 (34), h. 3, 20 in 19 (po 30).
 
 Popolne časovnice po hišah za krste so v `p270-griblje-krsti-hise-casovnica.md`; mrliški register je v `p272-griblje-mrlici-register.csv`.
 
@@ -54,4 +54,4 @@ Popolne časovnice po hišah za krste so v `p270-griblje-krsti-hise-casovnica.md
 
 ## Spletna objava (P1051–P1156, 2026-12-06)
 
-Vse zgornje vsebine so objavljene v spletnem muzeju (zavihek **Matrike** → »Polni prepis matrik Gribelj 1797–1885«, dopolnjeno v zavihku **Hiše**): kazalo enajstih pododsekov (tudi Letni potek) z gladkim pomikom in gumba »Na vrh brskalnika« in »Nazaj na kazalo pododsekov« na koncu brskalnika, števci po knjigah, desetletja in sezonskost (z deleži serij), letni grafikon 1797–1885, demografija mrličev (starost z deleži, spol po desetletjih z vsotami), izvor zakoncev pri porokah, 82 hiš (sortiranje, filter vseh treh serij in vsote prikazanega izbora), kazali priimkov in krstnih imen (prikaz vseh oblik, vsaka oblika z deležem), klikljive povzetne kartice serij z deleži vseh vpisov, zanimivosti, pregled negotovih branj `[~]` z deleži vpisov pri vsakem polju ter brskalnik vseh 3202 vpisov s filtri (serija, leto, desetletje, mesec, starost in spol ob smrti, hiša, knjiga, samo negotova branja `[~]`, samo brez hišne številke, samo dvojni krsti, samo oba zakonca iz Gribelj, besedilo; žetoni aktivnih filtrov in gumb »počisti vse filtre«), kamor vodijo kliki iz vseh agregatnih prikazov in iz posameznih zapisov (serija, leto, hiša, knjiga, `[~]`, dvojni krst, oba iz Gribelj, starost in spol pri mrličih, mesec), povezavami na skene Matricula Online in izvozom CSV (ime datoteke iz aktivnih filtrov). Podatke generira `scripts/p1051_build_parish_full.py`; skladnost preverjata kontrola `qa-p1051` (263 kontrol QA) in neodvisna skripta `scripts/p1065_verify_parish_full.py` (42 kontrol).
+Vse zgornje vsebine so objavljene v spletnem muzeju (zavihek **Matrike** → »Polni prepis matrik Gribelj 1797–1885«, dopolnjeno v zavihku **Hiše**): kazalo enajstih pododsekov (tudi Letni potek) z gladkim pomikom in gumba »Na vrh brskalnika« in »Nazaj na kazalo pododsekov« na koncu brskalnika, števci po knjigah, desetletja in sezonskost (z deleži serij), letni grafikon 1797–1885, demografija mrličev (starost z deleži, spol po desetletjih z vsotami), izvor zakoncev pri porokah, 82 hiš (sortiranje, filter vseh treh serij in vsote prikazanega izbora), kazali priimkov in krstnih imen (prikaz vseh oblik, vsaka oblika z deležem), klikljive povzetne kartice serij z deleži vseh vpisov, zanimivosti, pregled negotovih branj `[~]` z deleži vpisov pri vsakem polju ter brskalnik vseh 3203 vpisov s filtri (serija, leto, desetletje, mesec, starost in spol ob smrti, hiša, knjiga, samo negotova branja `[~]`, samo brez hišne številke, samo dvojni krsti, samo oba zakonca iz Gribelj, besedilo; žetoni aktivnih filtrov in gumb »počisti vse filtre«), kamor vodijo kliki iz vseh agregatnih prikazov in iz posameznih zapisov (serija, leto, hiša, knjiga, `[~]`, dvojni krst, oba iz Gribelj, starost in spol pri mrličih, mesec), povezavami na skene Matricula Online in izvozom CSV (ime datoteke iz aktivnih filtrov). Podatke generira `scripts/p1051_build_parish_full.py`; skladnost preverjata kontrola `qa-p1051` (263 kontrol QA) in neodvisna skripta `scripts/p1065_verify_parish_full.py` (46 kontrol).

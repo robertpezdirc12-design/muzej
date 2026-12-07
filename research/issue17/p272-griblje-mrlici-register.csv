@@ -355,15 +355,16 @@ knjiga,slika,datum,pokojni,hisa,spol,starost,vzrok_opomba
 01735,b007,12. 4. 1830,Johann Vrih [~],68,m,24,Fraisen
 01735,b007,14. 5. 1830,Georg Krishan,63,m,44,Fraisen
 01735,b007,19. 5. 1830,Nicolaus Pedirz,11,m,25,Auszehrung
-01735,b008,30. 5. 1830,Anna Kashan [~],62,ž,32,Fraisen [~]
-01735,b008,2. 6. 1830,Nicolaus Flok [~],61,m,2½,Fraisen [~]
-01735,b008,4. 6. 1830,Anna Poshek,67,ž,32,Ruhr [~]
-01735,b008,10. 6. 1830,Maria Strauss,72,ž,3,Fraisen [~]
+01735,b008,30. 5. 1830,Anna Krischan,62,ž,3½,Fraisen
+01735,b008,2. 6. 1830,Nicolaus Flok,61,m,2,Fraisen; v viru vzrok zapisan »do« (okrajšava za Fraisen)
+01735,b008,4. 6. 1830,Anna Poshek,67,ž,3½,Fraisen
+01735,b008,10. 6. 1830,Maria Straus,72,ž,3,Fraisen
+01735,b008,4. 7. 1830,Math. Filak [~],34,m,¾,Ruhr [~]; vpisa v registru ni
 01735,b008,8. 7. 1830,Anna Brinz,23,ž,3,Ruhr [~]
-01735,b009,5. 8. 1830,Matthias Poshek,21,m,2,Fraisen [~]
-01735,b010,14. 12. 1830,Anna Pesdirz,20,ž,24,Brand [~]; v viru »Anna Pesdirz«
+01735,b009,5. 8. 1830,Mathias Poshek,21,m,2,Fraisen
+01735,b010,14. 12. 1830,Anna Pesdirz,20,ž,24,Brand
 01735,b010,12. 2. 1831,Michael Kurre,10,m,37,vzrok (nem.) [~]
-01735,b010,18. 2. 1831,Michael Krishan,66,m,61,Altersschwäche [~]
+01735,b010,18. 2. 1831,Michael Krischan,66,m,61,Altersschwäche
 01735,b011,18. 3. 1831,Marco Krishan,66,m,6,Fraisen [~]
 01735,b011,30. 3. 1831,Anna Klobushar,46,ž,25,Nervenfieber [~]
 01735,b011,30. 3. 1831,Mathias Krishan,66,m,2,Fraisen [~]

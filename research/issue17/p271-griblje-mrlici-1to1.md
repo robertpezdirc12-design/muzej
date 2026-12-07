@@ -607,17 +607,29 @@ Priimek pri 31. 3. je v viru **Dehligl** (ne Dohligt); pri 19. 5. **Pedirz** (ne
 
 | Slika | Datum | Pokojni/-a | Hiša | Spol | Starost | Vzrok / opomba |
 |---|---|---|---|---|---|---|
-| b008 | 30. 5. 1830 | Anna Kashan [~] | 62 | ž | 32 | Fraisen [~] |
-| b008 | 2. 6. 1830 | Nicolaus Flok [~] | 61 | m | 2½ | Fraisen [~] |
-| b008 | 4. 6. 1830 | Anna Poshek | 67 | ž | 32 | Ruhr [~] |
-| b008 | 10. 6. 1830 | Maria Strauss | 72 | ž | 3 | Fraisen [~] |
+| b008 | 30. 5. 1830 | Anna Krischan | 62 | ž | 3½ | Fraisen |
+| b008 | 2. 6. 1830 | Nicolaus Flok | 61 | m | 2 | Fraisen; v viru vzrok zapisan »do« (okrajšava za Fraisen) |
+| b008 | 4. 6. 1830 | Anna Poshek | 67 | ž | 3½ | Fraisen |
+| b008 | 10. 6. 1830 | Maria Straus | 72 | ž | 3 | Fraisen |
+| b008 | 4. 7. 1830 | Math. Filak [~] | 34 | m | ¾ | Ruhr [~]; vpisa v registru ni |
 | b008 | 8. 7. 1830 | Anna Brinz | 23 | ž | 3 | Ruhr [~] |
-| b009 | 5. 8. 1830 | Matthias Poshek | 21 | m | 2 | Fraisen [~] |
-| b010 | 14. 12. 1830 | Anna Pesdirz | 20 | ž | 24 | Brand [~]; v viru »Anna Pesdirz« |
+| b009 | 5. 8. 1830 | Mathias Poshek | 21 | m | 2 | Fraisen |
+| b010 | 14. 12. 1830 | Anna Pesdirz | 20 | ž | 24 | Brand |
 | b010 | 12. 2. 1831 | Michael Kurre | 10 | m | 37 | vzrok (nem.) [~] |
-| b010 | 18. 2. 1831 | Michael Krishan | 66 | m | 61 | Altersschwäche [~] |
+| b010 | 18. 2. 1831 | Michael Krischan | 66 | m | 61 | Altersschwäche |
 
-**Opažanja dela 3 (01735):** 9 gribljskih vpisov.
+**Opažanja dela 3 (01735):** 10 gribljskih vpisov (register jih ima 9).
+
+*Preverjanje (P1169):* register za to obdobje vodi **9** vpisov, vir pa **10** — register **izpusti**
+`4. Juli Grible 34 Math. Filak` (na sliki b008 med 10. 6. in 8. 7.; hiša 34 se v letu 1830 drugje ne
+pojavi, priimek Filak v 01735 šele od b022/1832, torej vpisa ni mogoče pripisati drugi osebi).
+Dva vpisa je register napačno prepisal kot **32**, v viru pa je **3½ J.** (otroka, Fraisen):
+30. 5. (»Anna Krischan«, v registru »Anna Kashan«) in 4. 6. (Anna Poshek). Nadalje: 18. 2. je v viru
+**Krischan** (ne Krishan), 10. 6. **Straus** z enim s (ne Strauss), 5. 8. **Mathias** (ne Matthias,
+in ne »Goshek«), starost pri Floku je **2 J.** (ne 2½). Vzrok pri 4. 6. je v viru **Fraisen** (register:
+Ruhr); pri 12. 2. 1831 (Kurre) vzrok ostaja neberljiv tudi pri 12–18× povečavi, zato `[~]`.
+Pri 8. 7. (Brinz) in 4. 7. (Filak) je oblika vzroka na sliki podobna obliki pri 30. 5. (Fraisen),
+zato vrednost iz registra (Ruhr) ostaja označena `[~]`.
 
 ## Knjiga 01735, del 4: slike b011–b013 (marec 1831 – avgust 1831)
 

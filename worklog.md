@@ -9265,6 +9265,39 @@ Branje s22 (534595 B, 2123×1500, md5 **e66f3d8aa2ede04a793bc99f745641a1**) — 
 - **Integracija v p271/p272:** še ni izvedena — sledi po zaključku celotne knjige 01734.
 - **Naslednje:** b108–b121.
 
+### P1169 — knjiga 01735, del 3 (b008–b010) — 2026-12-06
+
+**Izid dela 3:** v viru **10 gribljskih vpisov**, register jih je imel **9** → 35 POTRJENO,
+8 POPRAVEK, 2 OSTANE `[~]` (45 polj registra) **+ 1 NOV VPIS** (5 polj).
+
+- **b008** (18 vrstic na obeh straneh; gribljskih 6):
+  - 30. 5. Anna **Kashan → Krischan**, starost **32 → 3½ J.**
+  - 2. 6. Nicolaus Flok, starost **2½ → 2 J.** (vzrok v viru »do« = Fraisen)
+  - 4. 6. Anna Poshek, starost **32 → 3½ J.**, vzrok **Ruhr → Fraisen**
+  - 10. 6. Maria **Strauss → Straus** (en s), sicer potrjeno
+  - **4. 7. Math. Filak h34, ¾ J., Ruhr `[~]` — vpisa v registru NI** (nov vpis)
+  - 8. 7. Anna Brinz h23, 3 J. potrjeno; vzrok ostaja `Ruhr [~]` (oblika enaka kot pri Fraisen)
+- **b009:** 5. 8. **Mathias** Poshek h21, 2 J., Fraisen — potrjeno (tudi proti branju »Goshek«).
+- **b010:** 14. 12. Anna Pesdirz h20, 24, Brand potrjeno; 12. 2. 1831 Michael Kurre h10, 37 potrjeno,
+  vzrok neberljiv (8 poskusov, 12–18×) → `[~]`; 18. 2. Michael **Krishan → Krischan** h66, 61,
+  Altersschwäche potrjeno.
+
+**Učinek:** 01735 **583 → 577** vpisov z `[~]`; skupaj **929 → 923** (od **1375**).
+Kazalo priimkov pokojnih **818/262 → 819/261** (nov vpis Filak; Kashan → Krischan, zato ena oblika
+priimka manj); 01735 **602 → 603** vpisov. p1051/p1065 **46/46 zeleno**, 12/12 invarijant v QA.
+
+**Dve novi pravili (v p277):**
+- **Register lahko vpis IZPUSTI** (ne le izumi): b008 ima 6 gribljskih vrstic, register 5.
+  Pred sklepanjem preveri **celo leto** in sosednje datume (hiša 34 se leta 1830 ne pojavi drugje;
+  priimek Filak v 01735 šele od b022 / 17. 9. 1832).
+- **`32` v registru = napačno prepisana `3½`** (dvakrat na isti strani). Pri otroških boleznih
+  (Fraisen/Ruhr) je dvomestna starost pri otroku sumljiva — obvezno preveri enoto (J./f.).
+
+**Metoda, ki je delovala:** Hough/morphology po stolpcih za **vse tiskane vodoravne črte** na obeh
+straneh iste slike (b008: 18 vrstic levo in desno), šele nato branje po vrsticah z mejami
+B=[305,359,424,483,545,605,669,731,789,842,902,961,1020,1073,1134,1192,1254,1316,1376].
+Fiksna mreža 52 px se **ni** obnesla (višine vrstic 52–66 px).
+
 ### P1168 — knjiga 01735, del 2 (b005–b007) — 2026-12-06
 
 **Izid dela 2 (9 gribljskih vpisov, 40 polj):** 34 POTRJENO, 5 POPRAVEK, 1 OSTANE `[~]`.

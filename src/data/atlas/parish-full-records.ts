@@ -18956,9 +18956,9 @@ export const FULL_RECORDS: FullRecord[] = [
     "hs": [
       "72"
     ],
-    "title": "Maria Strauss",
-    "detail": "ž · 3 let · Fraisen [~]",
-    "u": true,
+    "title": "Maria Straus",
+    "detail": "ž · 3 let · Fraisen",
+    "u": false,
     "tw": false,
     "mo": 6,
     "ag": "1-4",
@@ -18999,8 +18999,8 @@ export const FULL_RECORDS: FullRecord[] = [
       "20"
     ],
     "title": "Anna Pesdirz",
-    "detail": "ž · 24 let · Brand [~]; v viru »Anna Pesdirz«",
-    "u": true,
+    "detail": "ž · 24 let · Brand",
+    "u": false,
     "tw": false,
     "mo": 12,
     "ag": "15-29",
@@ -19061,9 +19061,9 @@ export const FULL_RECORDS: FullRecord[] = [
     "hs": [
       "61"
     ],
-    "title": "Nicolaus Flok [~]",
-    "detail": "m · 2½ let · Fraisen [~]",
-    "u": true,
+    "title": "Nicolaus Flok",
+    "detail": "m · 2 let · Fraisen; v viru vzrok zapisan »do« (okrajšava za Fraisen)",
+    "u": false,
     "tw": false,
     "mo": 6,
     "ag": "1-4",
@@ -19082,12 +19082,12 @@ export const FULL_RECORDS: FullRecord[] = [
     "hs": [
       "62"
     ],
-    "title": "Anna Kashan [~]",
-    "detail": "ž · 32 let · Fraisen [~]",
-    "u": true,
+    "title": "Anna Krischan",
+    "detail": "ž · 3½ let · Fraisen",
+    "u": false,
     "tw": false,
     "mo": 5,
-    "ag": "30-49",
+    "ag": "1-4",
     "sx": "f",
     "bo": false,
     "gh": false,
@@ -19125,12 +19125,33 @@ export const FULL_RECORDS: FullRecord[] = [
       "67"
     ],
     "title": "Anna Poshek",
-    "detail": "ž · 32 let · Ruhr [~]",
-    "u": true,
+    "detail": "ž · 3½ let · Fraisen",
+    "u": false,
     "tw": false,
     "mo": 6,
-    "ag": "30-49",
+    "ag": "1-4",
     "sx": "f",
+    "bo": false,
+    "gh": false,
+    "bh": false
+  },
+  {
+    "s": "d",
+    "y": 1830,
+    "date": "4. 7. 1830",
+    "book": "01735",
+    "img": "b008",
+    "house": "34",
+    "hs": [
+      "34"
+    ],
+    "title": "Math. Filak [~]",
+    "detail": "m · ¾ let · Ruhr [~]; vpisa v registru ni",
+    "u": true,
+    "tw": false,
+    "mo": 7,
+    "ag": "<1",
+    "sx": "m",
     "bo": false,
     "gh": false,
     "bh": false
@@ -19145,9 +19166,9 @@ export const FULL_RECORDS: FullRecord[] = [
     "hs": [
       "21"
     ],
-    "title": "Matthias Poshek",
-    "detail": "m · 2 let · Fraisen [~]",
-    "u": true,
+    "title": "Mathias Poshek",
+    "detail": "m · 2 let · Fraisen",
+    "u": false,
     "tw": false,
     "mo": 8,
     "ag": "1-4",
@@ -19608,9 +19629,9 @@ export const FULL_RECORDS: FullRecord[] = [
     "hs": [
       "66"
     ],
-    "title": "Michael Krishan",
-    "detail": "m · 61 let · Altersschwäche [~]",
-    "u": true,
+    "title": "Michael Krischan",
+    "detail": "m · 61 let · Altersschwäche",
+    "u": false,
     "tw": false,
     "mo": 2,
     "ag": "50-69",
