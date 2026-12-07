@@ -186,8 +186,8 @@ export const FULL_HOUSES: FullHouse[] = [
     "houseNo": "5",
     "baptisms": 26,
     "marriages": 2,
-    "deaths": 24,
-    "total": 52,
+    "deaths": 23,
+    "total": 51,
     "series": 3,
     "firstYear": 1798,
     "lastYear": 1885
@@ -286,8 +286,8 @@ export const FULL_HOUSES: FullHouse[] = [
     "houseNo": "15",
     "baptisms": 16,
     "marriages": 2,
-    "deaths": 10,
-    "total": 28,
+    "deaths": 11,
+    "total": 29,
     "series": 3,
     "firstYear": 1799,
     "lastYear": 1882
@@ -406,8 +406,8 @@ export const FULL_HOUSES: FullHouse[] = [
     "houseNo": "27",
     "baptisms": 12,
     "marriages": 6,
-    "deaths": 14,
-    "total": 32,
+    "deaths": 15,
+    "total": 33,
     "series": 3,
     "firstYear": 1799,
     "lastYear": 1884
@@ -506,8 +506,8 @@ export const FULL_HOUSES: FullHouse[] = [
     "houseNo": "37",
     "baptisms": 29,
     "marriages": 4,
-    "deaths": 26,
-    "total": 59,
+    "deaths": 25,
+    "total": 58,
     "series": 3,
     "firstYear": 1798,
     "lastYear": 1884
@@ -4224,8 +4224,8 @@ export const FULL_DEATH_DEMO: FullDeathDemo = {
     },
     {
       "decade": 1820,
-      "male": 55,
-      "female": 48,
+      "male": 54,
+      "female": 49,
       "unknown": 0
     },
     {
@@ -4377,7 +4377,7 @@ export const FULL_UNCERTAINTY: Record<"baptism" | "marriage" | "death", FullUnce
   },
   "death": {
     "total": 1374,
-    "withUncertain": 937,
+    "withUncertain": 935,
     "fields": [
       {
         "field": "datum",
@@ -4385,7 +4385,7 @@ export const FULL_UNCERTAINTY: Record<"baptism" | "marriage" | "death", FullUnce
       },
       {
         "field": "pokojni",
-        "count": 216
+        "count": 215
       },
       {
         "field": "hisa",
@@ -4397,11 +4397,11 @@ export const FULL_UNCERTAINTY: Record<"baptism" | "marriage" | "death", FullUnce
       },
       {
         "field": "starost",
-        "count": 71
+        "count": 68
       },
       {
         "field": "vzrok_opomba",
-        "count": 798
+        "count": 796
       }
     ]
   }

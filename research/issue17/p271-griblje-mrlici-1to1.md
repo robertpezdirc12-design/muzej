@@ -567,13 +567,18 @@ V tem delu knjige so vzroki smrti deloma vpisani nemško (v kurzivi); prepisani 
 
 | Slika | Datum | Pokojni/-a | Hiša | Spol | Starost | Vzrok / opomba |
 |---|---|---|---|---|---|---|
-| b002 | 29. 1. 1829 | Johann Millek | 22 | m | 72 [~] | vzrok (nem.) [~] |
-| b003 | 17. 5. 1829 | Mare Jakofzhizh | 13 | m | 1 [~] | Fraisen [~] |
-| b003 | 31. 5. 1829 | Tom Jakofzhizh [~] | 5 | m | 60 [~] | vzrok (nem.) [~] |
-| b004 | 28. 7. 1829 | Peter Krishan | 37 | m | 3 | Auszehrung [~] |
-| b004 | 12. 8. 1829 | Johann Brinz | 26 | m | 1½ | Auszehrung [~] |
+| b002 | 29. 1. 1829 | Johann Millek | 22 | m | 72 | Schwindsucht |
+| b003 | 17. 5. 1829 | Mare Jakofzhizh | 13 | m | 1¼ | Fraisen |
+| b004 | 21. 5. 1829 | Dore Jakofzhizh | 15 | ž | 60 | Lungenentzündung [~] |
+| b004 | 28. 7. 1829 | Peter Krishan | 27 | m | 3 | Lungenentzündung [~] |
+| b004 | 12. 8. 1829 | Johann Brinz | 26 | m | 1½ | Lungenentzündung [~] |
 
 **Opažanja dela 1 (01735):** 5 gribljskih vpisov. Knjiga 01735 se začne z letom 1829 (tiskan obrazec »Sterb-Register«); slike b002–b004 so njene prve vpisne strani. Izpuščen (ni Griblje): Jure Pesdirz iz Kaplišča (19. 6. 1829, h. 4, 24) — zabeležen le tu, brez sklepov.
+
+*Preverjanje (P1168):* b002 ima **en sam** gribljski vpis (29. 1., Johann Millek h22, 72, Schwindsucht).
+Vpis, ki je bil prej pripisan b003 (»31. 5. Tom Jakofzhizh«), je v resnici **na b004 z datumom 21. 5.**,
+oseba pa je **Dore Jakofzhizh** (ženska, 60 let, h15) — b003 ima le **en** gribljski vpis (17. 5.).
+Vsi trije vzroki »Auszehrung« so v viru **Lungenentzündung**; hiša pri Petru Krishanu je **27** (ne 37).
 
 ## Knjiga 01735, del 2: slike b005–b007 (september 1829 – maj 1830)
 

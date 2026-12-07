@@ -18324,7 +18324,7 @@ export const FULL_RECORDS: FullRecord[] = [
       "26"
     ],
     "title": "Johann Brinz",
-    "detail": "m · 1½ let · Auszehrung [~]",
+    "detail": "m · 1½ let · Lungenentzündung [~]",
     "u": true,
     "tw": false,
     "mo": 8,
@@ -18366,8 +18366,8 @@ export const FULL_RECORDS: FullRecord[] = [
       "13"
     ],
     "title": "Mare Jakofzhizh",
-    "detail": "m · 1 [~] let · Fraisen [~]",
-    "u": true,
+    "detail": "m · 1¼ let · Fraisen",
+    "u": false,
     "tw": false,
     "mo": 5,
     "ag": "1-4",
@@ -18400,15 +18400,36 @@ export const FULL_RECORDS: FullRecord[] = [
   {
     "s": "d",
     "y": 1829,
+    "date": "21. 5. 1829",
+    "book": "01735",
+    "img": "b004",
+    "house": "15",
+    "hs": [
+      "15"
+    ],
+    "title": "Dore Jakofzhizh",
+    "detail": "ž · 60 let · Lungenentzündung [~]",
+    "u": true,
+    "tw": false,
+    "mo": 5,
+    "ag": "50-69",
+    "sx": "f",
+    "bo": false,
+    "gh": false,
+    "bh": false
+  },
+  {
+    "s": "d",
+    "y": 1829,
     "date": "28. 7. 1829",
     "book": "01735",
     "img": "b004",
-    "house": "37",
+    "house": "27",
     "hs": [
-      "37"
+      "27"
     ],
     "title": "Peter Krishan",
-    "detail": "m · 3 let · Auszehrung [~]",
+    "detail": "m · 3 let · Lungenentzündung [~]",
     "u": true,
     "tw": false,
     "mo": 7,
@@ -18429,32 +18450,11 @@ export const FULL_RECORDS: FullRecord[] = [
       "22"
     ],
     "title": "Johann Millek",
-    "detail": "m · 72 [~] let · vzrok (nem.) [~]",
-    "u": true,
+    "detail": "m · 72 let · Schwindsucht",
+    "u": false,
     "tw": false,
     "mo": 1,
     "ag": "70-89",
-    "sx": "m",
-    "bo": false,
-    "gh": false,
-    "bh": false
-  },
-  {
-    "s": "d",
-    "y": 1829,
-    "date": "31. 5. 1829",
-    "book": "01735",
-    "img": "b003",
-    "house": "5",
-    "hs": [
-      "5"
-    ],
-    "title": "Tom Jakofzhizh [~]",
-    "detail": "m · 60 [~] let · vzrok (nem.) [~]",
-    "u": true,
-    "tw": false,
-    "mo": 5,
-    "ag": "50-69",
     "sx": "m",
     "bo": false,
     "gh": false,

@@ -122,7 +122,7 @@ Skupaj 1374 vpisov; 79 različnih hišnih številk; 24 vpisov je brez berljive h
 - 4. 4. 1870 — Janez [priimek ~] (m, 2½) [04106 b082]
 - 15. 5. 1884 — Barbara Dragoš [~] (ž, 1 mes.) [04106 b194]
 
-## Hiša 5 (24)
+## Hiša 5 (23)
 
 - 10. 5. 1798 — Catharina [~] (ž, 12 [~]) [01734 b101]
 - 4. 7. 1799 — Peter [~] (m, 2) [01734 b103]
@@ -132,7 +132,6 @@ Skupaj 1374 vpisov; 79 različnih hišnih številk; 24 vpisov je brez berljive h
 - 14. 4. 1807 — Mathias Jakovich (m, 8) [01734 b119]
 - 24. 4. 1807 — Maria Jakovich (ž, 3) [01734 b119]
 - 24. 9. 1808 — Catharina Jakofschich (ž, 70) [01734 b121]
-- 31. 5. 1829 — Tom Jakofzhizh [~] (m, 60 [~]) [01735 b003]
 - 2. 8. 1834 — Anna Augel [~] (ž, 11 dni) [01735 b031]
 - 2. 6. 1838 — Johann Stenzel [~] (m, 1) [01735 b051]
 - 8. 8. 1845 — Anna [priimek ~] (ž, 1) [01735 b088]
@@ -336,7 +335,7 @@ Skupaj 1374 vpisov; 79 različnih hišnih številk; 24 vpisov je brez berljive h
 - 7. 2. 1804 — Anna Poscheg (ž, 1) [01734 b113]
 - 14. 8. 1806 — Joannes [~] (m, 2) [01734 b118]
 - 4. 11. 1823 — Anna Jakovzhizh (ž, 62) [01734 b165]
-- 17. 5. 1829 — Mare Jakofzhizh (m, 1 [~]) [01735 b003]
+- 17. 5. 1829 — Mare Jakofzhizh (m, 1¼) [01735 b003]
 - 12. 11. 1829 — Mathe Jakofshizh (m, 4) [01735 b006]
 - 18. 11. 1835 — Kath. Jakofzhizh (ž, 17) [01735 b038]
 - 27. 1. 1848 — Mathias [priimek ~] (m, 34) [01735 b101]
@@ -381,12 +380,13 @@ Skupaj 1374 vpisov; 79 različnih hišnih številk; 24 vpisov je brez berljive h
 - 26. 6. 1878 — Barbara Pezdirc (ž, 10 mes.) [04106 b155]
 - 8. 11. 1878 — Mathias Pezdirc (m, 44) [04106 b157]
 
-## Hiša 15 (10)
+## Hiša 15 (11)
 
 - 22. 9. 1799 — Mathe Brinz (m, 24) [01734 b104]
 - 18. 5. 1800 — Maria Brinz (ž, ½) [01734 b106]
 - 21. 7. 1820 — Margaretha Krall (ž, 1½) [01734 b144]
 - 17. 3. 1821 — Joanes Jankel (m, ¼) [01734 b148]
+- 21. 5. 1829 — Dore Jakofzhizh (ž, 60) [01735 b004]
 - 6. 1. 1847 — Georg [priimek ~] (m, 53) [01735 b095]
 - 12. 8. 1850 — Eva [priimek ~] (ž, nekaj ur) [01735 b115]
 - 10. 3. 1865 — Maria [priimek ~] (ž, 43) [04106 b047]
@@ -559,7 +559,7 @@ Skupaj 1374 vpisov; 79 različnih hišnih številk; 24 vpisov je brez berljive h
 - 17. 2. 1815 — Anna Brinz (ž, 70) [01734 b150]
 - 8. 1. 1818 — Maria Mullig (ž, 52) [01734 b138]
 - 16. 2. 1828 — Johann Milek (m, 50) [01734 b180]
-- 29. 1. 1829 — Johann Millek (m, 72 [~]) [01735 b002]
+- 29. 1. 1829 — Johann Millek (m, 72) [01735 b002]
 - 25. 3. 1838 — Anna Milek (ž, 57) [01735 b051]
 - 12. 9. 1839 — Anna Milich [~] (ž, 28) [01735 b057]
 - 1. 1. 1869 — Anna [priimek ~] (ž, 22) [04106 b075]
@@ -676,13 +676,14 @@ Skupaj 1374 vpisov; 79 različnih hišnih številk; 24 vpisov je brez berljive h
 - 31. 12. 1873 — Maria Brine (ž, 52) [04106 b119]
 - 17. 5. 1876 — Peter Brine (m, 36) [04106 b137]
 
-## Hiša 27 (14)
+## Hiša 27 (15)
 
 - 11. 8. 1799 — Georg Pezdirc (m, 4½ mes. [~]) [01734 b103]
 - 23. 1. 1801 — Mathe Loporoz [~] (m, 53¾ [~]) [01734 b107]
 - 23. 8. 1801 — Ana Pezdirc (ž, 11) [01734 b110]
 - 7. 10. 1814 — Anna Krischan (ž, 28) [01734 b134]
 - 21. 4. 1821 — Catarina Malleschitsch (ž, 51) [01734 b148]
+- 28. 7. 1829 — Peter Krishan (m, 3) [01735 b004]
 - 28. 11. 1838 — Nicolaus Mavrovigh [~] (m, 59) [01735 b053]
 - 22. 7. 1839 — Johann Maloshizh [~] (m, 48) [01735 b056]
 - 28. 9. 1840 — Maria [priimek ~] (ž, 20 ur) [01735 b063]
@@ -937,7 +938,7 @@ Skupaj 1374 vpisov; 79 različnih hišnih številk; 24 vpisov je brez berljive h
 - 10. 2. 1883 — Martin Klemenič [~] (m, 13) [04106 b186]
 - 21. 7. 1883 — Johann Krizan (m, 79) [04106 b189]
 
-## Hiša 37 (26)
+## Hiša 37 (25)
 
 - 25. 8. 1798 — Joannes [~] (m, 6) [01734 b101]
 - 19. 7. 1801 — Catharina Brulia [~] (ž, 1½) [01734 b110]
@@ -947,7 +948,6 @@ Skupaj 1374 vpisov; 79 različnih hišnih številk; 24 vpisov je brez berljive h
 - 23. 3. 1823 — Anna Krishan (ž, ½) [01734 b164]
 - 18. 6. 1826 — Peter Krishan (m, 42 [~]) [01734 b173]
 - 6. 11. 1826 — Georg Krishan (m, 2½) [01734 b175]
-- 28. 7. 1829 — Peter Krishan (m, 3) [01735 b004]
 - 26. 10. 1838 — Catharina Hrassizh [~] (ž, 6) [01735 b053]
 - 28. 10. 1844 — Nicolaus Musizh [~] (m, 2½) [01735 b085]
 - 7. 4. 1846 — Maria [priimek ~] (ž, 24) [01735 b090]

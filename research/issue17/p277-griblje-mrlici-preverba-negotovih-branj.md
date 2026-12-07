@@ -804,3 +804,44 @@ Popravki za knjigo **01734** so vneseni v prepis, register in izpeljane preglede
 5. **`7ber`/`7bris` = september**, `8bris` = oktober, `Xber` = december. Ne zamenjuj `7` z `X`.
 6. Pri integraciji vedno uporabi assert na točno eno pojavitev ciljnega niza.
 
+## Knjiga 01735 (1829–1856, 602 vpisov na 138 slikah)
+
+**Izhodišče:** 591 od 602 vpisov ima vsaj eno oznako `[~]`. Knjiga 01735 je bila v zaključnem QA
+pregledana le na ravni priimkov in vzrokov smrti (§587–§599) — sistematičnega pregleda po slikah
+še ni bilo. Pregled poteka v delih, kot so opredeljeni v `p271` (del 1: b002–b004 itd.).
+
+**Posebnost knjige:** od leta 1829 je **tiskan obrazec** `Sterb-Register` z drugačno postavitvijo
+stolpcev: `Jahr, Monat und Tag | Stadt, Markt, oder Dorf | Haus No. | Nahmen des Verstorbenen |
+Religion (Kathol./Akath.)`. Na desni strani: `Geschlecht (Manns/Weibs) | Alter | Krankheit und
+Todesart | Versehen oder nicht | Nahmen des eingehenden Priesters`. Starost je torej zapisana
+**z enoto** (»72 J.«, »1¼ Jahr«, »8 Tage«, »½ Stunde«), nasprotno od starejše knjige 01734.
+
+### Del 1: b002–b004 (januar–avgust 1829) — 5 gribljskih vpisov, 24 polj — **PREVERJENO**
+
+| Datum | Pokojni (register) | Polje | Dosedanje branje | Izid | Opomba z izreza |
+|---|---|---|---|---|---|
+| 29. 1. 1829 | Johann Millek | pokojni, hiša, starost | h. 22, 72 | POTRJENO (3) | »29. Jan. **Grible 22. Johann Millek** … **72 J.**« (`B002_ime_hisa.png`, `B002_priimek.png`) |
+| 29. 1. 1829 | Johann Millek | vzrok | »vzrok (nem.) [~]« | **DOPOLNJENO → Schwindsucht** | v viru »**Schwindl Sucht** mitz.« (`Z_b002_vzrok.png`) |
+| 17. 5. 1829 | Mare Jakofzhizh | pokojni, hiša | h. 13 | POTRJENO (2) | »**17 May Grible 13.** Mare Jakofzhizh« (`B003_mare_row.png`) |
+| 17. 5. 1829 | Mare Jakofzhizh | starost | 1 [~] | **POPRAVEK → 1¼** | v viru »**1¼ Jahr**« (`B003_starost_14.png`) |
+| 17. 5. 1829 | Mare Jakofzhizh | vzrok | Fraisen [~] | POTRJENO | »Fraisen« jasno (`Z_b003_vzrok.png`) |
+| — | — | **slika** | »b003 31. 5. Tom Jakofzhizh« | **POPRAVEK → b004 21. 5. Dore Jakofzhizh** | spodnji del b003 je **prazen**; vpis je na b004: »**21 May Grible 15. Dore Jakofzhizh**« (`B004_r1_dore.png`) |
+| 21. 5. 1829 | Dore Jakofzhizh | hiša | 5 | **POPRAVEK → 15** | v viru »Grible **15.**« |
+| 21. 5. 1829 | Dore Jakofzhizh | spol | m | **POPRAVEK → ž** | ime **Dore** je žensko; v stolpcu Geschlecht je označeno **Weibs** |
+| 21. 5. 1829 | Dore Jakofzhizh | starost | 60 [~] | POTRJENO | »**60 J.**« (`B004_r1_right.png`) |
+| 21. 5. 1829 | Dore Jakofzhizh | vzrok | »vzrok (nem.) [~]« | **DOPOLNJENO → Lungenentzündung** | v viru »Lungenentzündung mitz.« |
+| 28. 7. 1829 | Peter Krishan | pokojni, starost | 3 | POTRJENO (2) | »**28 July Grible 27. Peter Krishan** … **3 Jahr**« (`B004_krishan_L.png`, `_R.png`) |
+| 28. 7. 1829 | Peter Krishan | hiša | 37 | **POPRAVEK → 27** | v viru »Grible **27.**« — števka 2, ne 3 |
+| 28. 7. 1829 | Peter Krishan | vzrok | Auszehrung [~] | **POPRAVEK → Lungenentzündung** | v viru »Lungenentzündung« |
+| 12. 8. 1829 | Johann Brinz | pokojni, hiša, starost | h. 26, 1½ | POTRJENO (3) | »**12. August Grible 26. Johann Brinz** … **1½ Jahr**« (`B004_brinz_L.png`) |
+| 12. 8. 1829 | Johann Brinz | vzrok | Auszehrung [~] | **POPRAVEK → Lungenentzündung** | v viru »Lungenentzündung« (`B004_brinz_R.png`) |
+
+**Povzetek dela 1:** **10 POTRJENO / 2 DOPOLNJENO / 9 POPRAVEK / 0 OSTANE** (21 preverjenih polj + 3 dopolnila).
+**Ključni ugotovitvi:**
+1. **Vrstice so bile pripisane napačni sliki in napačnemu človeku** — cel vpis »31. 5. Tom
+   Jakofzhizh h5 60 m« je v resnici **21. 5. Dore Jakofzhizh h15 60 ž**. To je napaka istega tipa
+   kot pri b121/b123 v knjigi 01734: branje sosednje vrstice/pripis napačni sliki.
+2. **Vzrok smrti »Auszehrung« se je pri treh vpisih izkazal za »Lungenentzündung«** (pljučnica).
+   Ker sta to dve različni bolezni (jetika/tuberkuloza proti pljučnici), je to vsebinsko pomembno
+   za demografsko sliko; pri 3 od 5 vpisov dela 1 je bil vzrok napačen.
+

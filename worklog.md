@@ -9265,6 +9265,29 @@ Branje s22 (534595 B, 2123×1500, md5 **e66f3d8aa2ede04a793bc99f745641a1**) — 
 - **Integracija v p271/p272:** še ni izvedena — sledi po zaključku celotne knjige 01734.
 - **Naslednje:** b108–b121.
 
+### P1168 — knjiga 01735, del 1 (b002–b004) — 2026-12-06
+
+**Začetek sistematičnega pregleda knjige 01735** (1829–1856; 602 vpisov na 138 slikah, 591 z `[~]`).
+
+**Nova postavitev vira:** od 1829 je **tiskan obrazec** `Sterb-Register` z drugačnimi stolpci
+(`Jahr, Monat und Tag | Stadt/Markt/Dorf | Haus No. | Nahmen | Religion`, desno
+`Geschlecht | Alter | Krankheit und Todesart | Versehen | Nahmen des Priesters`).
+Starost je zapisana **z enoto** (»72 J.«, »1¼ Jahr«, »8 Tage«, »½ Stunde«).
+
+**Izid dela 1 (b002–b004, 5 gribljskih vpisov):** 10 POTRJENO, 2 DOPOLNJENO, 9 POPRAVEK.
+- **b002** (edini vpis): Johann Millek h22, 72 — vse potrjeno; vzrok `Schwindsucht` (prej »[~]«).
+- **b003** (edini vpis): Mare Jakofzhizh h13 — starost **1 → 1¼** (v viru »1¼ Jahr«).
+- **KLJUČNA NAPAKA:** vpis »b003 31. 5. 1829 Tom Jakofzhizh h5 60 m« **ne obstaja** — spodnji del
+  b003 je prazen. V resnici je na **b004, 21. 5. 1829, Dore Jakofzhizh, h15, 60 let, ženska**.
+  Datum, ime, hiša, spol IN slika so bili napačni. Ista past kot b121/b123 v 01734.
+- **b004 Peter Krishan:** hiša **37 → 27** (v viru »Grible 27.«).
+- **vzrok `Auszehrung` → `Lungenentzündung`** pri treh vpisih (Peter Krishan, Johann Brinz,
+  Dore Jakofzhizh). Vsebinsko pomembno: jetika proti pljučnici sta različni bolezni.
+
+**Učinek:** 01735 **591 → 589** vpisov z `[~]`; celoten register **937 → 935** (od 1374).
+Po poljih: ime/priimek 216→215, starost 71→68, vzrok 798→796.
+p272/p274/p273 regenerirani, p1051/p1065 **46/46 zeleno**.
+
 ### P1167 — b121: preverjanje datumov pred zaključkom (2 nova popravka, 1 ovržena domneva)
 
 **Kontekst:** po integraciji je ostalo odprto vprašanje datumov b121 — p271 je imel datume v
