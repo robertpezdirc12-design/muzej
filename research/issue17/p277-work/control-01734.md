@@ -306,8 +306,12 @@
 
 ## b158
 
-- **20. 6. 1817** — Maria Deithlbich [~] (h. 33, ž, 24): pokojni: Maria Deithlbich [~]
-- **8. 7. 1817** — Maria Krishan (h. 3, ž, 24): vzrok_opomba: Ptisis [~]
+**Status: ZAKLJUČENO** (P1165, b158) — 4 polja: **4 POTRJENO, 0 POPRAVEK, 0 OSTANE**
+
+- 20. 6. 1817 — Maria Deithlbich [~] (Grible, h. 33, ž, 24): vse potrjeno — ime/priimek jasno berljiva in skladna z registrom, hiša 33 ✓, starost 24 ✓, spol ž ✓, vzrok Phthisis (= register »Ptisis«)
+
+**Skupno doslej:** 245 polj — 180 POTRJENO, 28 POPRAVEK, 37 OSTANE [~]
+
 
 ## b159
 
