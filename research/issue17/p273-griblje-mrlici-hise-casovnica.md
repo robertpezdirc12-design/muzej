@@ -837,7 +837,7 @@ Skupaj 1375 vpisov; 79 različnih hišnih številk; 24 vpisov je brez berljive h
 - 4. 8. 1806 — Petrus Kral (m, 60) [01734 b118]
 - 20. 6. 1817 — Maria Deithlbich [~] (ž, 24) [01734 b158]
 - 31. 3. 1830 — Marcus Dehligl [~] (m, 35) [01735 b007]
-- 10. 1. 1832 — Catharina Dohligt (ž, [~]) [01735 b018]
+- 10. 1. 1832 — Catharina Dohligt (ž, 11) [01735 b018]
 - 30. 10. 1832 — Mathias Dohlig (m, 70) [01735 b023]
 - 30. 10. 1832 — Mathias Dohlig (m, 2) [01735 b023]
 - 11. 4. 1833 — Johann Dohlig (m, 64) [01735 b026]

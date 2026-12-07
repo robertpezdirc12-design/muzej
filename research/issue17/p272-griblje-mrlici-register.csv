@@ -386,14 +386,14 @@ knjiga,slika,datum,pokojni,hisa,spol,starost,vzrok_opomba
 01735,b016,3. 11. 1831,Barbara Strauss,45,ž,62,Altersschwäche; vir piše »Strauß«
 01735,b016,13. 11. 1831,Catharina Strauss,45,ž,11,Schlaffsucht; v registru Wassersucht [~]; vir piše »Strauß«
 01735,b016,20. 11. 1831,Maria Shunizh,1,ž,62,vzrok (nem.) [~]; v registru Schwäche [~]
-01735,b017,3. 12. 1831,Michael Brinz,24,m,55,Wassersucht [~]
-01735,b017,5. 12. 1831,Anna Shimiz,60,ž,66,Schwäche [~]
-01735,b018,6. 1. 1832,Georg Lopanz,54,m,78,Altersschwäche [~]
-01735,b018,10. 1. 1832,Catharina Dohligt,33,ž,[~],vzrok (nem.) [~]
-01735,b019,11. 2. 1832,Marco Klobushar,47,m,57,Wassersucht [~]
-01735,b019,24. 2. 1832,Nicol. Shimiz,49,m,28,Lungenentzündung [~]
-01735,b019,29. 2. 1832,Margareth Krishan,66,ž,24,Auszehrung [~]
-01735,b019,10. 3. 1832,Nicol. Jakofzhizh,12,m,68,Altersschwäche [~]
+01735,b017,3. 12. 1831,Michael Brinz,24,m,55,Schlaffsucht; v registru Wassersucht [~]
+01735,b017,5. 12. 1831,Anna Shimiz,60,ž,66,Schwäche
+01735,b018,6. 1. 1832,Georg Lopanz,54,m,78,Altersschwäche
+01735,b018,10. 1. 1832,Catharina Dohligt,33,ž,11,Boljih [~]; v stolpcu Geschlecht je pri moškem označen »1« (navzkrižje z imenom)
+01735,b019,11. 2. 1832,Marco Klobushar,47,m,57,Schlaffsucht; v registru Wassersucht [~]
+01735,b019,24. 2. 1832,Nicol. Shimiz,49,m,28,Lungenentzündung
+01735,b019,29. 2. 1832,Margareth Krishan,66,ž,24,Auszehrung
+01735,b019,10. 3. 1832,Nicol. Jakofzhizh,12,m,68,Altersschwäche
 01735,b020,7. 4. 1832,Maria Klobushar,46,ž,56,Lungenentzündung [~]
 01735,b020,15. 5. 1832,Cath. Krishan,57,ž,61,Abzehrung [~]
 01735,b021,6. 6. 1832,Josepha Wältrich [~],60,ž,46,Wassersucht [~]

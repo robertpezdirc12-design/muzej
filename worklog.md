@@ -9265,6 +9265,25 @@ Branje s22 (534595 B, 2123×1500, md5 **e66f3d8aa2ede04a793bc99f745641a1**) — 
 - **Integracija v p271/p272:** še ni izvedena — sledi po zaključku celotne knjige 01734.
 - **Naslednje:** b108–b121.
 
+### P1172 — knjiga 01735, del 6 (b017–b019) — 2026-12-06
+
+**Izid dela 6 (8 vpisov, 54 polj):** 49 POTRJENO, **2 POPRAVEK**, 1 DOPOLNJENO, 2 OSTANE `[~]`.
+- **b017:** 3. 12. Michael Brinz (h. 24, 55) — vzrok **Wassersucht → Schlaffsucht**; 5. 12. Anna Shimiz (h. 60, 66)
+  vsa polja potrjena (Schwäche).
+- **b018:** 6. 1. Georg Lopanz (h. 54, 78, Altersschwäche) potrjen; 10. 1. Catharina Dohligt (h. 33) —
+  starost **dopolnjena na 11 let**, vzrok ostaja `[~]` (berljivo »Boljih«), v stolpcu Geschlecht je pri moškem
+  vpisan »1« pri ženskem imenu (navzkrižje v viru, zabeleženo brez sklepa).
+- **b019:** 11. 2. Marco Klobushar (h. 47, 57) — vzrok **Wassersucht → Schlaffsucht**; 24. 2. Nicol. Shimiz
+  (h. 49, 28, Lungenentzündung), 29. 2. Margareth Krishan (h. 66, 24, Auszehrung) in 10. 3. Nicol. Jakofzhizh
+  (h. 12, 68, Altersschwäche) v celoti potrjeni.
+
+**Pravilo »Wassersucht = Schlaffsucht«:** zdaj **7 potrjenih primerov** v 01735. Preostalih 5 nepreverjenih
+`Wassersucht [~]` (1832–1833): b021 Josepha Wältrich, b023 Cath. Filak, b024 Mathias Pesdirz in Cath. Krishan,
+b025 Maria Lopanz — cilj delov 7–8.
+
+**Učinek:** `[~]` 01735 **563 → 558**, skupaj **909 → 904** (od 1375); kazalo 819/261 nespremenjeno;
+p1051/p1065 **46/46 zeleno**.
+
 ### P1171 — knjiga 01735, del 5 (b014–b016) + preklic popravka Straus — 2026-12-06
 
 **Izid dela 5 (5 vpisov, 34 polj):** 30 POTRJENO, **2 POPRAVEK**, 2 OSTANE `[~]`.

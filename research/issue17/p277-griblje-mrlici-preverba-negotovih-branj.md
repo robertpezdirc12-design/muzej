@@ -789,7 +789,7 @@ Popravki za knjigo **01734** so vneseni v prepis, register in izpeljane preglede
 | `[~]` pri hiši | 8 | **6** |
 | `[~]` pri starosti | 34 | **30** |
 
-**Obseg celotnega registra:** 948 → 937 (po 01734) → **909** vpisov z `[~]` (od **1375**; stanje po delih 1–5 knjige 01735).
+**Obseg celotnega registra:** 948 → 937 (po 01734) → **904** vpisov z `[~]` (od **1375**; stanje po delih 1–6 knjige 01735).
 
 **Končni izid preverbe 01734:** 36/64 slik, **301 preverjenih polj —
 236 POTRJENO, 29 POPRAVEK, 36 OSTANE `[~]`**.
@@ -991,3 +991,29 @@ prednostno tiste z `[~]` in tiste iz let 1829–1836.
 zapisan `Strauß` (dolgi ſ z zanko navzdol). Popravek P1169, ki je pri b008 (10. 6. 1830) iz *Strauss* naredil *Straus*,
 je bil **napačen** in je preklican; transkripcija je vrnjena na *Strauss*. Pri priimkih s končnim ſ/ß (Strauß, Weiß …)
 ne sklepati na »en s« — preveri, ali je zadnja črka kurentni ſ.
+### Del 6: b017–b019 (november 1831 – marec 1832) — 8 vpisov — **PREVERJENO IN VNESENO**
+
+| datum | pokojni | polje | register | izid | vir |
+|---|---|---|---|---|---|
+| 3. 12. 1831 | Michael Brinz | datum, pokojni, hiša, spol, starost | h. 24, 55 | POTRJENO (5) | »**2. dto Grible 24 Michael Brinz**« … **55.** |
+| 3. 12. 1831 | Michael Brinz | vzrok | Wassersucht [~] | **POPRAVEK → Schlaffsucht** | v viru »**Schlaffsucht**« |
+| 5. 12. 1831 | Anna Shimiz | datum, pokojni, hiša, spol, starost | h. 60, 66 | POTRJENO (5) | »**5. dto Grible 60 Anna Shimiz**« … **66** |
+| 5. 12. 1831 | Anna Shimiz | vzrok | Schwäche [~] | POTRJENO | v viru Schwäche |
+| 6. 1. 1832 | Georg Lopanz | datum, pokojni, hiša, spol, starost, vzrok | h. 54, 78, Altersschwäche [~] | POTRJENO (6) | »**6. dto Grible 54 Georg Lopanz**« … **78** … Altersschwäche |
+| 10. 1. 1832 | Catharina Dohligt | datum, pokojni, hiša | h. 33 | POTRJENO (3) | »**10. dto Grible 33 Catharina Dohligt**« |
+| 10. 1. 1832 | Catharina Dohligt | starost | [~] | **DOPOLNJENO → 11 f.** | v viru »**11 f.**« |
+| 10. 1. 1832 | Catharina Dohligt | vzrok | vzrok (nem.) [~] | OSTANE `[~]` — berljivo »Boljih« | ni prepoznavna bolezen |
+| 10. 1. 1832 | Catharina Dohligt | spol | ž | OSTANE ž + opomba | v stolpcu Geschlecht je vpisan »1« pri **moškem**, ime pa žensko — navzkrižje v viru, brez sklepa |
+| 11. 2. 1832 | Marco Klobushar | datum, pokojni, hiša, spol, starost | h. 47, 57 | POTRJENO (5) | »**11. dto Grible 47 Marco Klobushar**« … **57** |
+| 11. 2. 1832 | Marco Klobushar | vzrok | Wassersucht [~] | **POPRAVEK → Schlaffsucht** | v viru »Schlaffsucht« |
+| 24. 2. 1832 | Nicol. Shimiz | datum, pokojni, hiša, spol, starost, vzrok | h. 49, 28, Lungenentzündung [~] | POTRJENO (6) | »**24. dto Grible 49 Nicol. Shimiz**« … **28** … Lungenentzündung |
+| 29. 2. 1832 | Margareth Krishan | datum, pokojni, hiša, spol, starost, vzrok | h. 66, 24, Auszehrung [~] | POTRJENO (6) | »**29. dto Grible 66 Margareth Krishan**« … **24** … Auszehrung |
+| 10. 3. 1832 | Nicol. Jakofzhizh | datum, pokojni, hiša, spol, starost, vzrok | h. 12, 68, Altersschwäche [~] | POTRJENO (6) | »**10. dto Grible 12 Nicol. Jakofzhizh**« … **68** … Altersschwäche |
+
+**Povzetek dela 6:** **49 POTRJENO / 2 POPRAVEK / 1 DOPOLNJENO / 2 OSTANE `[~]`** (54 preverjenih polj);
+8 vpisov = toliko kot v registru. (29. 2. 1832 je veljaven datum — 1832 je prestopno leto.)
+
+**Pravilo 3 se potrjuje:** »Wassersucht« v registru = »Schlaffsucht« v viru, zdaj **7 primerov** v knjigi 01735
+(b013 29. 8. 1831, b014 26. 9. 1831, b016 13. 11. 1831, b017 3. 12. 1831, b019 11. 2. 1832 + dva v delu 4).
+Preostali nepreverjeni `Wassersucht [~]` v 01735 za 1832–1833: **b021 6. 6. 1832 Josepha Wältrich, b023 21. 11. 1832
+Cath. Filak, b024 12. 12. 1832 Mathias Pesdirz, b024 25. 12. 1832 Cath. Krishan, b025 6. 2. 1833 Maria Lopanz**.

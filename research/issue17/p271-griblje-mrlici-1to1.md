@@ -686,16 +686,22 @@ pri 20. 11. (Maria Shunizh) vzrok ni berljiv (videti kot »B…rung«), register
 
 | Slika | Datum | Pokojni/-a | Hiša | Spol | Starost | Vzrok / opomba |
 |---|---|---|---|---|---|---|
-| b017 | 3. 12. 1831 | Michael Brinz | 24 | m | 55 | Wassersucht [~] |
-| b017 | 5. 12. 1831 | Anna Shimiz | 60 | ž | 66 | Schwäche [~] |
-| b018 | 6. 1. 1832 | Georg Lopanz | 54 | m | 78 | Altersschwäche [~] |
-| b018 | 10. 1. 1832 | Catharina Dohligt | 33 | ž | [~] | vzrok (nem.) [~] |
-| b019 | 11. 2. 1832 | Marco Klobushar | 47 | m | 57 | Wassersucht [~] |
-| b019 | 24. 2. 1832 | Nicol. Shimiz | 49 | m | 28 | Lungenentzündung [~] |
-| b019 | 29. 2. 1832 | Margareth Krishan | 66 | ž | 24 | Auszehrung [~] |
-| b019 | 10. 3. 1832 | Nicol. Jakofzhizh | 12 | m | 68 | Altersschwäche [~] |
+| b017 | 3. 12. 1831 | Michael Brinz | 24 | m | 55 | Schlaffsucht; v registru Wassersucht [~] |
+| b017 | 5. 12. 1831 | Anna Shimiz | 60 | ž | 66 | Schwäche |
+| b018 | 6. 1. 1832 | Georg Lopanz | 54 | m | 78 | Altersschwäche |
+| b018 | 10. 1. 1832 | Catharina Dohligt | 33 | ž | 11 | Boljih [~]; v stolpcu Geschlecht je pri moškem označen »1« (navzkrižje z imenom) |
+| b019 | 11. 2. 1832 | Marco Klobushar | 47 | m | 57 | Schlaffsucht; v registru Wassersucht [~] |
+| b019 | 24. 2. 1832 | Nicol. Shimiz | 49 | m | 28 | Lungenentzündung |
+| b019 | 29. 2. 1832 | Margareth Krishan | 66 | ž | 24 | Auszehrung |
+| b019 | 10. 3. 1832 | Nicol. Jakofzhizh | 12 | m | 68 | Altersschwäche |
 
 **Opažanja dela 6 (01735):** 8 gribljskih vpisov.
+
+*Preverjanje (P1172):* oba `Wassersucht [~]` sta v viru **Schlaffsucht** (3. 12. Michael Brinz, 11. 2. Marco Klobushar) —
+to je že 6. in 7. primer iste zamenjave v knjigi 01735. Vsi ostali vzroki (Schwäche, Altersschwäche,
+Lungenentzündung, Auszehrung) so v viru berljivi in potrjeni. Pri 10. 1. (Catharina Dohligt) je starost v viru
+**11 let**; vzrok se bere kot **»Boljih«**, kar ni prepoznavna bolezen, zato ostaja `[~]`; v stolpcu Geschlecht
+je pri moškem vpisan »1«, čeprav je ime žensko — prepisano, brez sklepa.
 
 ## Knjiga 01735, del 7: slike b020–b022 (marec 1832 – oktober 1832)
 
