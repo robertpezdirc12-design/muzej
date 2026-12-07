@@ -9,10 +9,10 @@ Opomba: obseg 1845–1856 (knjiga 01735, slike b086–b143) je bil v zaključnem
 | Knjiga | Vseh vpisov | Z [~] | Delež |
 |---|---:|---:|---:|
 | 01734 | 342 | 192 | 56% |
-| 01735 | 603 | 554 | 92% |
+| 01735 | 603 | 549 | 91% |
 | 04106 | 430 | 154 | 36% |
 
-Skupaj: 900 od 1375 vpisov ima vsaj eno oznako [~]. Največ jih je pri vzroku smrti (798) — nemški kurzivni nazivi bolezni so pogosto le delno berljivi; pri imenu/priimku je negotovih 229 vrstic.
+Skupaj: 895 od 1375 vpisov ima vsaj eno oznako [~]. Največ jih je pri vzroku smrti (798) — nemški kurzivni nazivi bolezni so pogosto le delno berljivi; pri imenu/priimku je negotovih 229 vrstic.
 
 Datumskih [~] je le še 5 in so vse vsebinsko utemeljene (ostanejo): 01734 b162 (10. 3. 1822) in b173 (3. 5. 1826) ter 04106 b183 (1. 6. 1882) — dan/mesec v viru negotov; 04106 b059 (1866) in b084 (1870) — mrtvorojena otroka, v viru zapisan samo datum pokopa.
 
@@ -21,11 +21,11 @@ Datumskih [~] je le še 5 in so vse vsebinsko utemeljene (ostanejo): 01734 b162 
 | Polje | Vrstic z [~] |
 |---|---:|
 | datum | 5 |
-| ime/priimek | 215 |
+| ime/priimek | 214 |
 | hisa | 11 |
 | spol | 27 |
 | starost | 67 |
-| vzrok/opomba | 759 |
+| vzrok/opomba | 754 |
 
 ## Vrstice z negotovim priimkom ali imenom (izsek, prvih 100)
 
@@ -117,7 +117,6 @@ Datumskih [~] je le še 5 in so vse vsebinsko utemeljene (ostanejo): 01734 b162 
 - 12. 4. 1830 — Johann Vrih [~] (h. 68) [01735 b007]
 - 4. 7. 1830 — Math. Filak [~] (h. 34) [01735 b008]
 - 10. 4. 1831 — Magdalena Veseligh [~] (h. 18) [01735 b011]
-- 2. 10. 1831 — Dorothea Lopanz [~] (h. 54) [01735 b014]
 - 6. 6. 1832 — Josepha Wältrich [~] (h. 60) [01735 b021]
 - 1. 9. 1833 — Mathias Pesdirz [~] (h. 54) [01735 b027]
 - 20. 10. 1833 — Katarina Malezhizh [~] (h. 30) [01735 b028]
@@ -129,3 +128,4 @@ Datumskih [~] je le še 5 in so vse vsebinsko utemeljene (ostanejo): 01734 b162 
 - 16. 3. 1836 — Margareth Stukler [~] (h. 30) [01735 b040]
 - 20. 12. 1837 — Jana Matuziz [~] (h. 7) [01735 b050]
 - 2. 6. 1838 — Johann Stenzel [~] (h. 5) [01735 b051]
+- 16. 9. 1838 — Margarett Verbizha [~] (h. 64) [01735 b053]

@@ -668,7 +668,7 @@ vzrok **Auszehrung** (register: neberljiv). Ostane le `[~]` pri priimku Veseligh
 | Slika | Datum | Pokojni/-a | Hiša | Spol | Starost | Vzrok / opomba |
 |---|---|---|---|---|---|---|
 | b014 | 26. 9. 1831 | Georg Pesdirz | 11 | m | 54 | Schlaffsucht; v registru Wassersucht [~]; v viru »Georg Pesdirz« |
-| b014 | 2. 10. 1831 | Dorothea Lopanz [~] | 54 | ž | 7 | Brauslausfieber [~]; v registru Scharlachfieber [~] |
+| b014 | 2. 10. 1831 | Dorothea Loparz | 54 | ž | 7 | Brauslausfieber [~]; v registru Scharlachfieber [~] |
 | b016 | 3. 11. 1831 | Barbara Strauss | 45 | ž | 62 | Altersschwäche; vir piše »Strauß« |
 | b016 | 13. 11. 1831 | Catharina Strauss | 45 | ž | 11 | Schlaffsucht; v registru Wassersucht [~]; vir piše »Strauß« |
 | b016 | 20. 11. 1831 | Maria Shunizh | 1 | ž | 62 | vzrok (nem.) [~]; v registru Schwäche [~] |
@@ -688,7 +688,7 @@ pri 20. 11. (Maria Shunizh) vzrok ni berljiv (videti kot »B…rung«), register
 |---|---|---|---|---|---|---|
 | b017 | 3. 12. 1831 | Michael Brinz | 24 | m | 55 | Schlaffsucht; v registru Wassersucht [~] |
 | b017 | 5. 12. 1831 | Anna Shimiz | 60 | ž | 66 | Schwäche |
-| b018 | 6. 1. 1832 | Georg Lopanz | 54 | m | 78 | Altersschwäche |
+| b018 | 6. 1. 1832 | Georg Loparz | 54 | m | 78 | Altersschwäche |
 | b018 | 10. 1. 1832 | Catharina Dohligt | 33 | ž | 11 | Boljih [~]; v stolpcu Geschlecht je pri moškem označen »1« (navzkrižje z imenom) |
 | b019 | 11. 2. 1832 | Marco Klobushar | 47 | m | 57 | Schlaffsucht; v registru Wassersucht [~] |
 | b019 | 24. 2. 1832 | Nicol. Shimiz | 49 | m | 28 | Lungenentzündung |
@@ -729,20 +729,35 @@ kot pri Catharini Dohligt (b018); prepisano, brez sklepa.
 
 | Slika | Datum | Pokojni/-a | Hiša | Spol | Starost | Vzrok / opomba |
 |---|---|---|---|---|---|---|
-| b023 | 26. 10. 1832 | Peter Shimoz | 56 | m | 2 mes. | Schwäche [~] |
-| b023 | 30. 10. 1832 | Mathias Dohlig | 33 | m | 70 | Altersschwäche [~] |
-| b023 | 30. 10. 1832 | Mathias Dohlig | 33 | m | 2 | Würmer [~]; drugi vpis istega dne in hiše, brez sklepa |
-| b023 | 12. 11. 1832 | Anna Shimiz | 49 | ž | 23 | Würmer [~] |
-| b023 | 21. 11. 1832 | Cath. Filak | 34 | ž | 6 | Wassersucht [~] |
-| b024 | 12. 12. 1832 | Mathias Pesdirz | 40 | m | 73 | Wassersucht [~]; v viru »Mathias Pesdirz« |
-| b024 | 25. 12. 1832 | Cath. Krishan | 62 | ž | 57 | Wassersucht [~] |
-| b024 | 12. 1. 1833 | Nicolaus Vich | 68 | m | 87 | Lungenentzündung [~] |
-| b025 | 17. 1. 1833 | Maria Brinz | 28 | ž | 20 | vzrok (nem.) [~]; ime v viru popravljeno iz Nicolaus |
-| b025 | 24. 1. 1833 | Catharina Lopanz | 54 | ž | 72 | Altersschwäche [~] |
-| b025 | 5. 2. 1833 | Barbara Burghard | 70 | ž | 68 | Altersschwäche [~] |
-| b025 | 6. 2. 1833 | Maria Lopanz | 54 | ž | 41 | Wassersucht [~] |
+| b023 | 26. 10. 1832 | Peter Shimoz | 56 | m | 2 mes. | Schwäche; v viru »Peter Shimez« (vokal nejasen) |
+| b023 | 30. 10. 1832 | Mathias Dehlig | 33 | m | 70 | Altersschwäche; v registru Dohlig, v viru Dehlig |
+| b023 | 30. 10. 1832 | Mathias Dehlig | 33 | m | 2 | Blattern; v registru Würmer [~]; drugi vpis istega dne in hiše (stari oče in vnuk) |
+| b023 | 12. 11. 1832 | Anna Shimiz | 49 | ž | 23 | Blattern; v registru Würmer [~] |
+| b023 | 21. 11. 1832 | Cath. Filak | 34 | ž | 6 | Zahn; v registru Wassersucht [~] |
+| b024 | 12. 12. 1832 | Mathias Pesdirz | 40 | m | 73 | Schlaffsucht; v registru Wassersucht [~]; v viru se bere tudi »Pesdriz« |
+| b024 | 25. 12. 1832 | Cath. Krishan | 62 | ž | 57 | Schlaffsucht; v registru Wassersucht [~] |
+| b024 | 12. 1. 1833 | Nicolaus Vich | 68 | m | 87 | Lungenentzündung |
+| b025 | 17. 1. 1833 | Maria Brinz | 28 | ž | 20 | Kindbettfieber; v registru vzrok (nem.) [~]; ime v viru popravljeno iz Nicolaus |
+| b025 | 24. 1. 1833 | Catharina Loparz | 54 | ž | 72 | Altersschwäche; v registru Lopanz |
+| b025 | 5. 2. 1833 | Barbara Burghard | 70 | ž | 68 | Altersschwäche |
+| b025 | 6. 2. 1833 | Maria Loparz | 54 | ž | 41 | Schlaffsucht; v registru Wassersucht [~] |
 
 **Opažanja dela 8 (01735):** 12 gribljskih vpisov.
+
+*Preverjanje (P1174):* 12 vpisov × 6 polj = **72 polj**: **59 POTRJENO / 11 POPRAVEK / 1 DOPOLNJENO / 1 opomba**.
+Popravki: **Wassersucht → Schlaffsucht** pri 12. 12. (Mathias Pesdirz), 25. 12. (Cath. Krishan) in 6. 2. 1833
+(Maria Loparz); **Wassersucht → Zahn** pri 21. 11. 1832 (Cath. Filak) — edini Wassersucht-vpis, ki ni
+Schlaffsucht; **Würmer → Blattern** pri 30. 10. (Mathias Dehlig, 2 leti) in 12. 11. (Anna Shimiz);
+**Dohlig → Dehlig** (30. 10., dvakrat); **Lopanz → Loparz** (24. 1. in 6. 2. 1833). Dopolnjeno: vzrok
+17. 1. 1833 (Maria Brinz) = **Kindbettfieber** (v registru neberljiv). Vzrok 26. 10. (Peter Shimoz) = Schwäche potrjen.
+S tem so **vsi vpisi z vzrokom Wassersucht v letih 1831–1836 v knjigi 01735 preverjeni**; nepreverjeni ostajajo le še
+tisti iz 1837 in pozneje (b050, b060, b062, b078, b083, b084, b117, b128, b129, b140 ×2, b143).
+
+**Popravek, ki sega v prejšnje dele — priimek Loparz:** v viru se priimek dosledno končuje na **-rz**, ne na **-nz**:
+b014 (2. 10. 1831, »Dorothea Loparz«), b018 (6. 1. 1832, »Georg Loparz«), b025 (24. 1. in 6. 2. 1833,
+»Catharina Loparz«, »Maria Loparz«) — štirje zgledi iste roke, v vseh je črka med »a« in »z« jasno **r**
+(prim. »-n-« v »Catharina« v isti vrstici). Zato je register popravljen **Lopanz → Loparz** tudi pri b014 in b018,
+s čimer odpade `[~]` pri b014. Podpira to tudi 01734 b107 »Mathe Loporoz [~]« (1801).
 
 ## Knjiga 01735, del 9: slike b026–b028 (februar 1833 – januar 1834)
 

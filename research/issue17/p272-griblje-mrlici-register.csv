@@ -382,13 +382,13 @@ knjiga,slika,datum,pokojni,hisa,spol,starost,vzrok_opomba
 01735,b013,29. 8. 1831,Georg Lukinizh,7,m,10,Schlaffsucht; v registru Wassersucht [~]
 01735,b013,31. 8. 1831,Nicol. Peddirz,11,m,3,Auszehrung; v viru »Nicol. Peddirz«
 01735,b014,26. 9. 1831,Georg Pesdirz,11,m,54,Schlaffsucht; v registru Wassersucht [~]; v viru »Georg Pesdirz«
-01735,b014,2. 10. 1831,Dorothea Lopanz [~],54,ž,7,Brauslausfieber [~]; v registru Scharlachfieber [~]
+01735,b014,2. 10. 1831,Dorothea Loparz,54,ž,7,Brauslausfieber [~]; v registru Scharlachfieber [~]
 01735,b016,3. 11. 1831,Barbara Strauss,45,ž,62,Altersschwäche; vir piše »Strauß«
 01735,b016,13. 11. 1831,Catharina Strauss,45,ž,11,Schlaffsucht; v registru Wassersucht [~]; vir piše »Strauß«
 01735,b016,20. 11. 1831,Maria Shunizh,1,ž,62,vzrok (nem.) [~]; v registru Schwäche [~]
 01735,b017,3. 12. 1831,Michael Brinz,24,m,55,Schlaffsucht; v registru Wassersucht [~]
 01735,b017,5. 12. 1831,Anna Shimiz,60,ž,66,Schwäche
-01735,b018,6. 1. 1832,Georg Lopanz,54,m,78,Altersschwäche
+01735,b018,6. 1. 1832,Georg Loparz,54,m,78,Altersschwäche
 01735,b018,10. 1. 1832,Catharina Dohligt,33,ž,11,Boljih [~]; v stolpcu Geschlecht je pri moškem označen »1« (navzkrižje z imenom)
 01735,b019,11. 2. 1832,Marco Klobushar,47,m,57,Schlaffsucht; v registru Wassersucht [~]
 01735,b019,24. 2. 1832,Nicol. Shimiz,49,m,28,Lungenentzündung
@@ -402,18 +402,18 @@ knjiga,slika,datum,pokojni,hisa,spol,starost,vzrok_opomba
 01735,b022,17. 9. 1832,Anna Filak,61,ž,1½,Fraisen
 01735,b022,9. 10. 1832,Dorothea Strauss,45,ž,2,Blattern; v registru Würmer [~]
 01735,b022,17. 10. 1832,Margareth Urih,32,ž,76,Altersschwäche
-01735,b023,26. 10. 1832,Peter Shimoz,56,m,2 mes.,Schwäche [~]
-01735,b023,30. 10. 1832,Mathias Dohlig,33,m,70,Altersschwäche [~]
-01735,b023,30. 10. 1832,Mathias Dohlig,33,m,2,"Würmer [~]; drugi vpis istega dne in hiše, brez sklepa"
-01735,b023,12. 11. 1832,Anna Shimiz,49,ž,23,Würmer [~]
-01735,b023,21. 11. 1832,Cath. Filak,34,ž,6,Wassersucht [~]
-01735,b024,12. 12. 1832,Mathias Pesdirz,40,m,73,Wassersucht [~]; v viru »Mathias Pesdirz«
-01735,b024,25. 12. 1832,Cath. Krishan,62,ž,57,Wassersucht [~]
-01735,b024,12. 1. 1833,Nicolaus Vich,68,m,87,Lungenentzündung [~]
-01735,b025,17. 1. 1833,Maria Brinz,28,ž,20,vzrok (nem.) [~]; ime v viru popravljeno iz Nicolaus
-01735,b025,24. 1. 1833,Catharina Lopanz,54,ž,72,Altersschwäche [~]
-01735,b025,5. 2. 1833,Barbara Burghard,70,ž,68,Altersschwäche [~]
-01735,b025,6. 2. 1833,Maria Lopanz,54,ž,41,Wassersucht [~]
+01735,b023,26. 10. 1832,Peter Shimoz,56,m,2 mes.,Schwäche; v viru »Peter Shimez« (vokal nejasen)
+01735,b023,30. 10. 1832,Mathias Dehlig,33,m,70,"Altersschwäche; v registru Dohlig, v viru Dehlig"
+01735,b023,30. 10. 1832,Mathias Dehlig,33,m,2,Blattern; v registru Würmer [~]; drugi vpis istega dne in hiše (stari oče in vnuk)
+01735,b023,12. 11. 1832,Anna Shimiz,49,ž,23,Blattern; v registru Würmer [~]
+01735,b023,21. 11. 1832,Cath. Filak,34,ž,6,Zahn; v registru Wassersucht [~]
+01735,b024,12. 12. 1832,Mathias Pesdirz,40,m,73,Schlaffsucht; v registru Wassersucht [~]; v viru se bere tudi »Pesdriz«
+01735,b024,25. 12. 1832,Cath. Krishan,62,ž,57,Schlaffsucht; v registru Wassersucht [~]
+01735,b024,12. 1. 1833,Nicolaus Vich,68,m,87,Lungenentzündung
+01735,b025,17. 1. 1833,Maria Brinz,28,ž,20,Kindbettfieber; v registru vzrok (nem.) [~]; ime v viru popravljeno iz Nicolaus
+01735,b025,24. 1. 1833,Catharina Loparz,54,ž,72,Altersschwäche; v registru Lopanz
+01735,b025,5. 2. 1833,Barbara Burghard,70,ž,68,Altersschwäche
+01735,b025,6. 2. 1833,Maria Loparz,54,ž,41,Schlaffsucht; v registru Wassersucht [~]
 01735,b026,1. 3. 1833,Barbara Lukinigh,7,ž,51,Auszehrung [~]
 01735,b026,7. 4. 1833,Catharina Filak,61,ž,59,Abzehrung [~]
 01735,b026,11. 4. 1833,Johann Dohlig,33,m,64,Abzehrung [~]

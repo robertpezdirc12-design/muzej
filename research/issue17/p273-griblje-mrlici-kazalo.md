@@ -4,7 +4,7 @@ Izpeljano programsko iz registra `p272-griblje-mrlici-register.csv` (prepis `p27
 
 **Metodologija:** priimki so šteti **tako, kot so zapisani** — različne oblike (npr. Brinz/Brine, Krishan/Križan, Pesdirz/Peddirz/Pedvirz/Pezdirc) **niso združene** in iz štetja ne sledi noben sklep o istovetnosti oseb ali družin. Šteje se priimek pokojnega, kot je zapisan v stolpcu z imenom; pri otrocih brez zapisanega priimka (»sin/hči …«) vpis v kazalu ni štet. Negotova branja [~] so ohranjena.
 
-Skupaj 1375 vpisov; v kazalu 819 vpisov pod 260 zapisi priimkov.
+Skupaj 1375 vpisov; v kazalu 819 vpisov pod 261 zapisi priimkov.
 
 - **Pezdirc** — 71× (1799–1883)
 - **Brinz** — 56× (1799–1867)
@@ -41,7 +41,7 @@ Skupaj 1375 vpisov; v kazalu 819 vpisov pod 260 zapisi priimkov.
 - **Kral** — 4× (1806–1840)
 - **Kralj** — 4× (1827–1881)
 - **Krisan** — 4× (1801–1808)
-- **Lopanz** — 4× (1831–1833)
+- **Loparz** — 4× (1831–1833)
 - **Papič** — 4× (1885–1885)
 - **Petriz** — 4× (1840–1843)
 - **Pezek** — 4× (1881–1885)
@@ -49,7 +49,6 @@ Skupaj 1375 vpisov; v kazalu 819 vpisov pod 260 zapisi priimkov.
 - **Wurich** — 4× (1814–1826)
 - **Zeljko** — 4× (1878–1882)
 - **Brulla** — 3× (1801–1817)
-- **Dohlig** — 3× (1832–1833)
 - **Jakofschich** — 3× (1801–1808)
 - **Kure** — 3× (1880–1884)
 - **Kurre** — 3× (1826–1831)
@@ -66,6 +65,7 @@ Skupaj 1375 vpisov; v kazalu 819 vpisov pod 260 zapisi priimkov.
 - **Urih** — 3× (1824–1835)
 - **Bordarič** — 2× (1883–1884)
 - **Brintz** — 2× (1802–1803)
+- **Dehlig** — 2× (1832–1832)
 - **Dohligt** — 2× (1832–1834)
 - **Dragač** — 2× (1857–1859)
 - **Dragoš** — 2× (1884–1885)
@@ -123,6 +123,7 @@ Skupaj 1375 vpisov; v kazalu 819 vpisov pod 260 zapisi priimkov.
 - **Deklarh** — 1× (1801–1801)
 - **Desditz** — 1× (1809–1809)
 - **dete** — 1× (1826–1826)
+- **Dohlig** — 1× (1833–1833)
 - **Dohlitsch** — 1× (1843–1843)
 - **Dozhkovitsch** — 1× (1813–1813)
 - **Dragos** — 1× (1877–1877)

@@ -789,7 +789,7 @@ Popravki za knjigo **01734** so vneseni v prepis, register in izpeljane preglede
 | `[~]` pri hiši | 8 | **6** |
 | `[~]` pri starosti | 34 | **30** |
 
-**Obseg celotnega registra:** 948 → 937 (po 01734) → **900** vpisov z `[~]` (od **1375**; stanje po delih 1–7 knjige 01735).
+**Obseg celotnega registra:** 948 → 937 (po 01734) → **895** vpisov z `[~]` (od **1375**; stanje po delih 1–8 knjige 01735).
 
 **Končni izid preverbe 01734:** 36/64 slik, **301 preverjenih polj —
 236 POTRJENO, 29 POPRAVEK, 36 OSTANE `[~]`**.
@@ -1047,3 +1047,53 @@ je treba preveriti **vse** celice te vrstice, ne le datuma.
 **Pravilo 3 (Wassersucht = Schlaffsucht):** zdaj **8 potrjenih primerov**. Preostali nepreverjeni `Wassersucht [~]`:
 b023 21. 11. 1832 Cath. Filak, b024 12. 12. 1832 Mathias Pesdirz, b024 25. 12. 1832 Cath. Krishan, b025 6. 2. 1833
 Maria Lopanz — vsi v delu 8.
+### Del 8: b023–b025 (oktober 1832 – februar 1833) — 12 vpisov — **PREVERJENO IN VNESENO**
+
+| datum | pokojni | polje | register | izid | vir |
+|---|---|---|---|---|---|
+| 26. 10. 1832 | Peter Shimoz | datum, ime, hiša, spol, starost, vzrok | h. 56, 2 mes., Schwäche [~] | POTRJENO (5) + opomba | »**26. dto Grible 56 Peter Shimez**« … **2 Monat** … Schwäche — vokal v priimku nejasen, zato brez popravka |
+| 30. 10. 1832 | Mathias Dohlig (70) | datum, hiša, spol, starost, vzrok | h. 33, 70, Altersschwäche [~] | POTRJENO (5) | »**30. dto Grible 33 Mathias Dehlig**« … **70** … Altersschwäche |
+| 30. 10. 1832 | Mathias Dohlig (70) | **priimek** | Dohlig | **POPRAVEK → Dehlig** | v viru dvakrat »Dehlig« |
+| 30. 10. 1832 | Mathias Dohlig (2) | datum, hiša, spol, starost | h. 33, 2 | POTRJENO (4) | »**30. dto Grible 33 Mathias Dehlig**« … **2.** |
+| 30. 10. 1832 | Mathias Dohlig (2) | **priimek** | Dohlig | **POPRAVEK → Dehlig** | isto |
+| 30. 10. 1832 | Mathias Dehlig (2) | **vzrok** | Würmer [~] | **POPRAVEK → Blattern** | v viru »Blattern« |
+| 12. 11. 1832 | Anna Shimiz | datum, ime, hiša, spol, starost | h. 49, 23 | POTRJENO (5) | »**12. dto Grible 49 Anna Shimiz**« … **23 f.** |
+| 12. 11. 1832 | Anna Shimiz | **vzrok** | Würmer [~] | **POPRAVEK → Blattern** | v viru »Blattern« |
+| 21. 11. 1832 | Cath. Filak | datum, ime, hiša, spol, starost | h. 34, 6 | POTRJENO (5) | »**21. dto Grible 34 Cath. Filak**« … **6** |
+| 21. 11. 1832 | Cath. Filak | **vzrok** | Wassersucht [~] | **POPRAVEK → Zahn** | v viru »Zahn« — **edini Wassersucht-vpis, ki NI Schlaffsucht** |
+| 12. 12. 1832 | Mathias Pesdirz | datum, ime, hiša, spol, starost | h. 40, 73 | POTRJENO (5) | »**12. dto Grible 40 Mathias Pesdriz**« … **73** (i/r se bere tudi obratno, zato priimek brez popravka) |
+| 12. 12. 1832 | Mathias Pesdirz | **vzrok** | Wassersucht [~] | **POPRAVEK → Schlaffsucht** | v viru »Schlaffsucht« (9. primer) |
+| 25. 12. 1832 | Cath. Krishan | datum, ime, hiša, spol, starost | h. 62, 57 | POTRJENO (5) | »**25. dto Grible 62 Cath. Krishan**« … **57** |
+| 25. 12. 1832 | Cath. Krishan | **vzrok** | Wassersucht [~] | **POPRAVEK → Schlaffsucht** | 10. primer |
+| 12. 1. 1833 | Nicolaus Vich | vsa polja | h. 68, 87, Lungenentzündung [~] | POTRJENO (6) | »**12. dto Grible 68 Nicolaus Vich**« … **87.** |
+| 17. 1. 1833 | Maria Brinz | datum, ime, hiša, spol, starost | h. 28, 20, ime popravljeno iz Nicolaus | POTRJENO (5) | »17. dto Grible 28 ~~Nicolaus~~ **Maria Brinz**« … **20** |
+| 17. 1. 1833 | Maria Brinz | **vzrok** | vzrok (nem.) [~] | **DOPOLNJENO → Kindbettfieber** | v viru »Kindbettfieber« |
+| 24. 1. 1833 | Catharina Lopanz | datum, hiša, spol, starost, vzrok | h. 54, 72, Altersschwäche [~] | POTRJENO (5) | »**24. dto Grible 54 Catharina Loparz**« … **72** |
+| 24. 1. 1833 | Catharina Lopanz | **priimek** | Lopanz | **POPRAVEK → Loparz** | v viru »-rz« (glej spodaj) |
+| 5. 2. 1833 | Barbara Burghard | vsa polja | h. 70, 68, Altersschwäche [~] | POTRJENO (6) | »**5. Februar Grible 70 Barbara Burghard**« … **68** |
+| 6. 2. 1833 | Maria Lopanz | datum, hiša, spol, starost | h. 54, 41 | POTRJENO (4) | »**6. dto Grible 54 Maria Loparz**« … **41** |
+| 6. 2. 1833 | Maria Lopanz | **priimek** | Lopanz | **POPRAVEK → Loparz** | v viru »-rz« |
+| 6. 2. 1833 | Maria Loparz | **vzrok** | Wassersucht [~] | **POPRAVEK → Schlaffsucht** | 11. primer |
+
+**Povzetek dela 8:** **59 POTRJENO / 11 POPRAVEK / 1 DOPOLNJENO / 1 opomba** (72 polj).
+
+**Pravilo 3 (Wassersucht) — dopolnjeno:** od 5 preostalih kandidatov so **4 v viru `Schlaffsucht`**, eden pa
+(**21. 11. 1832, Cath. Filak, 6 let**) nosi vzrok **`Zahn`**. Pravilo torej ni »Wassersucht = vedno Schlaffsucht«,
+ampak »**Wassersucht v registru = prevod, ki ga je treba preveriti; v 1831–1836 je 11× Schlaffsucht, 1× Zahn**«.
+Razlika je smiselna: `Zahn` (zobanje) je otroška diagnoza in jo otrok te starosti tudi dobi, `Schlaffsucht`
+(slabost/paraliza) pa odrasli. Pri odraslih v tej knjigi Wassersucht **ni** nikoli pravilna.
+
+**Pravilo 5 (novo) — `Blattern`:** beseda se v tej roki začne s kurentnim **B**, ki je videti kot »Dl«; potrjeno
+s primerjavo treh zgledov v enem pasu (b022 Dorothea Strauss, b023 Mathias Dehlig, b023 Anna Shimiz) — vsi trije
+se glasijo **Blattern**, register pa je dvakrat zapisal `Würmer`. Za naprej: `Würmer` v registru pri otrocih =
+sum na `Blattern`; vedno preveri.
+
+**Popravek, ki sega v prejšnje dele — `Lopanz` → `Loparz`:** štirje zgledi iste roke (b014 2. 10. 1831 Dorothea,
+b018 6. 1. 1832 Georg, b025 24. 1. in 6. 2. 1833 Catharina in Maria) imajo med »a« in »z« jasno **r** — prim.
+»-n-« v besedi »Catharina« v isti vrstici. Register je vseskozi pisal `Lopanz`; popravljeno, `[~]` pri b014 odpade.
+Podpira tudi 01734 b107 »Mathe Loporoz [~]« (1801).
+
+**Stanje Wassersucht po delu 8:** v knjigi 01735 je bilo **23** vpisov z vzrokom Wassersucht, od tega **22 z `[~]`**
+(prejšnji zapis v tem dokumentu »44/45« je bil napačen — pravilna številka za vse tri knjige je **45**, od tega
+**26 z `[~]`**). Po delih 1–8 so vsi vpisi **1831–1836** preverjeni; nepreverjenih ostaja **12**, vsi iz let
+**1837–1856**: b050, b060, b062, b078, b083, b084, b117, b128, b129, b140 (×2), b143.

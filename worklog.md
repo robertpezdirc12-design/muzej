@@ -9265,6 +9265,30 @@ Branje s22 (534595 B, 2123×1500, md5 **e66f3d8aa2ede04a793bc99f745641a1**) — 
 - **Integracija v p271/p272:** še ni izvedena — sledi po zaključku celotne knjige 01734.
 - **Naslednje:** b108–b121.
 
+### P1174 — knjiga 01735, del 8 (b023–b025) + popravek Loparz — 2026-12-06
+
+**Izid dela 8 (12 vpisov, 72 polj):** 59 POTRJENO, **11 POPRAVEK**, 1 DOPOLNJENO, 1 opomba.
+
+- **b023:** 26. 10. Peter Shimoz (h. 56, 2 mes., Schwäche) potrjen; **Dohlig → Dehlig** pri obeh 30. 10.
+  (Mathias 70 in Mathias 2); **Würmer → Blattern** pri 30. 10. (2 leti) in 12. 11. (Anna Shimiz);
+  21. 11. Cath. Filak — **Wassersucht → Zahn** (edini Wassersucht-vpis, ki ni Schlaffsucht).
+- **b024:** 12. 12. Mathias Pesdirz — **Wassersucht → Schlaffsucht**; 25. 12. Cath. Krishan — enako;
+  12. 1. 1833 Nicolaus Vich (h. 68, 87) potrjen.
+- **b025:** 17. 1. 1833 Maria Brinz (h. 28, 20) — vzrok **dopolnjen: Kindbettfieber**; 24. 1. Catharina in
+  6. 2. Maria **Lopanz → Loparz**; 6. 2. Maria — **Wassersucht → Schlaffsucht** (11. primer); 5. 2. Barbara
+  Burghard (h. 70, 68) potrjena.
+
+**Retroaktivno (sega v dela 5 in 6):** priimek **Lopanz → Loparz** tudi pri b014 (2. 10. 1831 Dorothea) in
+b018 (6. 1. 1832 Georg) — štirje zgledi iste roke imajo jasno **-rz**; `[~]` pri b014 odpade.
+
+**Novo pravilo v p277:** `Blattern` se v tej roki začne s kurentnim B, ki je videti kot »Dl« — `Würmer` v registru
+pri otrocih = sum na `Blattern`. Pravilo 3 popravljeno: Wassersucht v 1831–1836 = 11× Schlaffsucht **in 1× Zahn**
+(otrok, 6 let) — pri odraslih Wassersucht ni nikoli pravilna.
+
+**Učinek:** `[~]` 01735 **554 → 549**, skupaj **900 → 895** (od 1375); kazalo **819/260 → 819/261**
+(nova oblika Dehlig, Lopanz se je zlil v Loparz); p1051/p1065 **46/46 zeleno**. Vsi vpisi Wassersucht 1831–1836
+v knjigi 01735 so preverjeni; nepreverjenih ostaja 12 (1837–1856).
+
 ### P1173 — knjiga 01735, del 7 (b020–b022) — 2026-12-06
 
 **Izid dela 7 (8 vpisov, 52 polj):** 44 POTRJENO, **7 POPRAVEK**, 1 opomba k spolu.

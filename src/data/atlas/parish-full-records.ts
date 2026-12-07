@@ -19671,7 +19671,7 @@ export const FULL_RECORDS: FullRecord[] = [
     "hs": [
       "54"
     ],
-    "title": "Dorothea Lopanz [~]",
+    "title": "Dorothea Loparz",
     "detail": "ž · 7 let · Brauslausfieber [~]; v registru Scharlachfieber [~]",
     "u": true,
     "tw": false,
@@ -20623,7 +20623,7 @@ export const FULL_RECORDS: FullRecord[] = [
       "49"
     ],
     "title": "Anna Shimiz",
-    "detail": "ž · 23 let · Würmer [~]",
+    "detail": "ž · 23 let · Blattern; v registru Würmer [~]",
     "u": true,
     "tw": false,
     "mo": 11,
@@ -20644,7 +20644,7 @@ export const FULL_RECORDS: FullRecord[] = [
       "40"
     ],
     "title": "Mathias Pesdirz",
-    "detail": "m · 73 let · Wassersucht [~]; v viru »Mathias Pesdirz«",
+    "detail": "m · 73 let · Schlaffsucht; v registru Wassersucht [~]; v viru se bere tudi »Pesdriz«",
     "u": true,
     "tw": false,
     "mo": 12,
@@ -20749,7 +20749,7 @@ export const FULL_RECORDS: FullRecord[] = [
       "34"
     ],
     "title": "Cath. Filak",
-    "detail": "ž · 6 let · Wassersucht [~]",
+    "detail": "ž · 6 let · Zahn; v registru Wassersucht [~]",
     "u": true,
     "tw": false,
     "mo": 11,
@@ -20812,7 +20812,7 @@ export const FULL_RECORDS: FullRecord[] = [
       "62"
     ],
     "title": "Cath. Krishan",
-    "detail": "ž · 57 let · Wassersucht [~]",
+    "detail": "ž · 57 let · Schlaffsucht; v registru Wassersucht [~]",
     "u": true,
     "tw": false,
     "mo": 12,
@@ -20833,8 +20833,8 @@ export const FULL_RECORDS: FullRecord[] = [
       "56"
     ],
     "title": "Peter Shimoz",
-    "detail": "m · 2 mes. let · Schwäche [~]",
-    "u": true,
+    "detail": "m · 2 mes. let · Schwäche; v viru »Peter Shimez« (vokal nejasen)",
+    "u": false,
     "tw": false,
     "mo": 10,
     "ag": "<1",
@@ -20874,9 +20874,9 @@ export const FULL_RECORDS: FullRecord[] = [
     "hs": [
       "33"
     ],
-    "title": "Mathias Dohlig",
-    "detail": "m · 70 let · Altersschwäche [~]",
-    "u": true,
+    "title": "Mathias Dehlig",
+    "detail": "m · 70 let · Altersschwäche; v registru Dohlig, v viru Dehlig",
+    "u": false,
     "tw": false,
     "mo": 10,
     "ag": "70-89",
@@ -20895,8 +20895,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "hs": [
       "33"
     ],
-    "title": "Mathias Dohlig",
-    "detail": "m · 2 let · Würmer [~]; drugi vpis istega dne in hiše, brez sklepa",
+    "title": "Mathias Dehlig",
+    "detail": "m · 2 let · Blattern; v registru Würmer [~]; drugi vpis istega dne in hiše (stari oče in vnuk)",
     "u": true,
     "tw": false,
     "mo": 10,
@@ -20916,7 +20916,7 @@ export const FULL_RECORDS: FullRecord[] = [
     "hs": [
       "54"
     ],
-    "title": "Georg Lopanz",
+    "title": "Georg Loparz",
     "detail": "m · 78 let · Altersschwäche",
     "u": false,
     "tw": false,
@@ -21320,8 +21320,8 @@ export const FULL_RECORDS: FullRecord[] = [
       "68"
     ],
     "title": "Nicolaus Vich",
-    "detail": "m · 87 let · Lungenentzündung [~]",
-    "u": true,
+    "detail": "m · 87 let · Lungenentzündung",
+    "u": false,
     "tw": false,
     "mo": 1,
     "ag": "70-89",
@@ -21341,7 +21341,7 @@ export const FULL_RECORDS: FullRecord[] = [
       "28"
     ],
     "title": "Maria Brinz",
-    "detail": "ž · 20 let · vzrok (nem.) [~]; ime v viru popravljeno iz Nicolaus",
+    "detail": "ž · 20 let · Kindbettfieber; v registru vzrok (nem.) [~]; ime v viru popravljeno iz Nicolaus",
     "u": true,
     "tw": false,
     "mo": 1,
@@ -21424,9 +21424,9 @@ export const FULL_RECORDS: FullRecord[] = [
     "hs": [
       "54"
     ],
-    "title": "Catharina Lopanz",
-    "detail": "ž · 72 let · Altersschwäche [~]",
-    "u": true,
+    "title": "Catharina Loparz",
+    "detail": "ž · 72 let · Altersschwäche; v registru Lopanz",
+    "u": false,
     "tw": false,
     "mo": 1,
     "ag": "70-89",
@@ -21509,8 +21509,8 @@ export const FULL_RECORDS: FullRecord[] = [
       "70"
     ],
     "title": "Barbara Burghard",
-    "detail": "ž · 68 let · Altersschwäche [~]",
-    "u": true,
+    "detail": "ž · 68 let · Altersschwäche",
+    "u": false,
     "tw": false,
     "mo": 2,
     "ag": "50-69",
@@ -21550,8 +21550,8 @@ export const FULL_RECORDS: FullRecord[] = [
     "hs": [
       "54"
     ],
-    "title": "Maria Lopanz",
-    "detail": "ž · 41 let · Wassersucht [~]",
+    "title": "Maria Loparz",
+    "detail": "ž · 41 let · Schlaffsucht; v registru Wassersucht [~]",
     "u": true,
     "tw": false,
     "mo": 2,

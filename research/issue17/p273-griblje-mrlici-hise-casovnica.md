@@ -838,8 +838,8 @@ Skupaj 1375 vpisov; 79 različnih hišnih številk; 24 vpisov je brez berljive h
 - 20. 6. 1817 — Maria Deithlbich [~] (ž, 24) [01734 b158]
 - 31. 3. 1830 — Marcus Dehligl [~] (m, 35) [01735 b007]
 - 10. 1. 1832 — Catharina Dohligt (ž, 11) [01735 b018]
-- 30. 10. 1832 — Mathias Dohlig (m, 70) [01735 b023]
-- 30. 10. 1832 — Mathias Dohlig (m, 2) [01735 b023]
+- 30. 10. 1832 — Mathias Dehlig (m, 70) [01735 b023]
+- 30. 10. 1832 — Mathias Dehlig (m, 2) [01735 b023]
 - 11. 4. 1833 — Johann Dohlig (m, 64) [01735 b026]
 - 20. 6. 1834 — Anna Dohligt (ž, 20 [~]) [01735 b031]
 - 11. 8. 1841 — Katharina Pehlizh [~] (ž, 1) [01735 b068]
@@ -1269,10 +1269,10 @@ Skupaj 1375 vpisov; 79 različnih hišnih številk; 24 vpisov je brez berljive h
 
 ## Hiša 54 (12)
 
-- 2. 10. 1831 — Dorothea Lopanz [~] (ž, 7) [01735 b014]
-- 6. 1. 1832 — Georg Lopanz (m, 78) [01735 b018]
-- 24. 1. 1833 — Catharina Lopanz (ž, 72) [01735 b025]
-- 6. 2. 1833 — Maria Lopanz (ž, 41) [01735 b025]
+- 2. 10. 1831 — Dorothea Loparz (ž, 7) [01735 b014]
+- 6. 1. 1832 — Georg Loparz (m, 78) [01735 b018]
+- 24. 1. 1833 — Catharina Loparz (ž, 72) [01735 b025]
+- 6. 2. 1833 — Maria Loparz (ž, 41) [01735 b025]
 - 1. 9. 1833 — Mathias Pesdirz [~] (m, 10 dni) [01735 b027]
 - 10. 7. 1843 — Maria Petriz (ž, 3½) [01735 b079]
 - 18. 2. 1848 — hči N. Michala [~] (brez imena) (ž, —) [01735 b102]

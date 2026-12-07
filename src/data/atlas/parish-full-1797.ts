@@ -21,7 +21,7 @@ export const FULL_TOTALS = {
   "entriesNoHouseBaptism": 11,
   "entriesNoHouseDeath": 24,
   "deathSurnameEntries": 819,
-  "deathSurnameForms": 260,
+  "deathSurnameForms": 261,
   "fatherSurnameEntries": 1501,
   "fatherSurnameForms": 272
 } as const;
@@ -1178,7 +1178,7 @@ export const FULL_SURNAMES_DEATH: FullSurname[] = [
     "to": 1808
   },
   {
-    "surname": "Lopanz",
+    "surname": "Loparz",
     "count": 4,
     "from": 1831,
     "to": 1833
@@ -1224,12 +1224,6 @@ export const FULL_SURNAMES_DEATH: FullSurname[] = [
     "count": 3,
     "from": 1801,
     "to": 1817
-  },
-  {
-    "surname": "Dohlig",
-    "count": 3,
-    "from": 1832,
-    "to": 1833
   },
   {
     "surname": "Jakofschich",
@@ -1326,6 +1320,12 @@ export const FULL_SURNAMES_DEATH: FullSurname[] = [
     "count": 2,
     "from": 1802,
     "to": 1803
+  },
+  {
+    "surname": "Dehlig",
+    "count": 2,
+    "from": 1832,
+    "to": 1832
   },
   {
     "surname": "Dohligt",
@@ -1668,6 +1668,12 @@ export const FULL_SURNAMES_DEATH: FullSurname[] = [
     "count": 1,
     "from": 1826,
     "to": 1826
+  },
+  {
+    "surname": "Dohlig",
+    "count": 1,
+    "from": 1833,
+    "to": 1833
   },
   {
     "surname": "Dohlitsch",
@@ -4383,7 +4389,7 @@ export const FULL_UNCERTAINTY: Record<"baptism" | "marriage" | "death", FullUnce
   },
   "death": {
     "total": 1375,
-    "withUncertain": 900,
+    "withUncertain": 895,
     "fields": [
       {
         "field": "datum",
@@ -4391,7 +4397,7 @@ export const FULL_UNCERTAINTY: Record<"baptism" | "marriage" | "death", FullUnce
       },
       {
         "field": "pokojni",
-        "count": 215
+        "count": 214
       },
       {
         "field": "hisa",
@@ -4407,7 +4413,7 @@ export const FULL_UNCERTAINTY: Record<"baptism" | "marriage" | "death", FullUnce
       },
       {
         "field": "vzrok_opomba",
-        "count": 759
+        "count": 754
       }
     ]
   }
@@ -5020,7 +5026,7 @@ export const FULL_HIGHLIGHTS: FullHighlights = {
   "blattern": [
     {
       "y": 1832,
-      "count": 1
+      "count": 3
     },
     {
       "y": 1874,
