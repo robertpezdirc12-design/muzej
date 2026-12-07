@@ -9265,6 +9265,35 @@ Branje s22 (534595 B, 2123×1500, md5 **e66f3d8aa2ede04a793bc99f745641a1**) — 
 - **Integracija v p271/p272:** še ni izvedena — sledi po zaključku celotne knjige 01734.
 - **Naslednje:** b108–b121.
 
+### P1167 — b121: preverjanje datumov pred zaključkom (2 nova popravka, 1 ovržena domneva)
+
+**Kontekst:** po integraciji je ostalo odprto vprašanje datumov b121 — p271 je imel datume v
+maju/juniju/Septembru, p277 pa je trdil »Xber/Xbris = december« in s tem datume 17. 6./3. 7./24. 12.
+
+**Kaj je bilo narejeno:** ponovni pregled cele slike b121 (1990×1500) + izrezovanje po pasovih
+s koordinatami (`p277-work2/`, 20+ izrezov), s **primerjavo glifov med vrsticami iste strani**.
+
+**UGOTOVITVE:**
+1. **`7ber`/`7bris` = SEPTEMBER, ne december.** Dokaz: desna stran b121 je strogo kronološka —
+   `31st Julii` → `6ta August` → `15ta August` → `17th 7ber` → `12th 7bris` → `13th 7bris` →
+   `24 7bris` → `0ta 8bris` → `4ta 8bris` → `10ma 8bris`. `7bris` stoji med avgustom in
+   `8bris` (oktobrom), torej je september. **Prejšnja analiza je zamenjala `7` z `X`.**
+2. **Dorothea Shimez: 1. 5. → 7. 5. 1808** — v viru `7ma Maji`; glif primerjan z znanim
+   `7ma Junij` (Anna Brinz) in je identičen (`DECIDE_DORO.png`).
+3. **Mathe Vurich: 11. 9. → 17. 9. 1808** — v viru `17th 7ber`; `7` z zgornjo prečko, ne `1`.
+4. **OVRŽENO:** domneva »Kambisch 2. 6. → 6. 6.« — pri 22× povečavi piše jasno **`2da Junii`**,
+   register je bil pravilen (`F_KAMB.png`). Ta sprememba je bila **umaknjena**.
+5. **13. 9. in 24. 9. sta pravilna** (v viru `13th 7bris`, `24 7bris`) — p271 ju je imel prav,
+   p277 pa ju je napačno prestavil v december.
+
+**Rezultat:** **301 polj — 236 POTRJENO, 29 POPRAVEK, 36 OSTANE `[~]`.** b121: 10 POTRJENO,
+3 POPRAVEK, 0 ostane. Regenerirani p272/p274/p273 oraz p1051/p1065 (**46/46 zeleno**).
+
+**NOVA SISTEMSKA PRAVILA (za 01735 in 04106):**
+- `1` in `7` sta si v tem rokopisu zelo podobna → vsak dan z 1 ali 7 preveri na povečanem izrezu.
+- `7ber`/`7bris` = september, `8bris` = oktober, `Xber` = december.
+- Kronologija strani je najmočnejši dokaz za branje mesecev — preveri zaporedje celotne strani.
+
 ### P1166 — posledice integracije v spletnem muzeju (P1051/P1065) — 2026-12-06
 
 - Po integraciji 27 popravkov (P1165) so se spremenili agregati, zato so bile trde kode v

@@ -195,14 +195,14 @@ Opomba: na b116 (desna stran, januar–februar) ni gribljskih vpisov; na b117 je
 | b120 | 26. 10. 1807 | Catharina Klepaz | 36 | ž | 90 | Fran. Bogovich, coop. loci |
 | b120 | 20. 3. 1808 | Joannes Krisan | 30 | m | 65 |  |
 | b120 | 11. 4. 1808 | Anna Filak | 34 | ž | 4 | »Joannis Filak f.l.« |
-| b121 | 1. 5. 1808 | Dorothea Shimez | 35 | ž | 65 |  |
+| b121 | 7. 5. 1808 | Dorothea Shimez | 35 | ž | 65 | v viru »7ma Maji« |
 | b121 | 27. 5. 1808 | Matheus Krisan | 23 | m | 2 dni | v viru »2 die« |
 | b121 | 31. 5. 1808 | Maria [~] | 29 | ž | 4 | »Nicolai … filia legitima« |
-| b121 | 2. 6. 1808 | Joan Kambisch [~] | 20 | m | 5 dni | v viru »5 dies« |
+| b121 | 2. 6. 1808 | Joan Kambisch [~] | 20 | m | 5 dni | v viru »2da Junii … 5 dies« |
 | b121 | 4. 6. 1808 | Martin Brinz | 21 | m | nekaj dni [~] |  |
 | b121 | 7. 6. 1808 | Anna Brinz | 29 | ž | 30 | Fran. Bogovich, coop. loci |
 | b121 | 31. 7. 1808 | Maria Krisan | 21 | ž | 100 | Fran. Bogovich, coop. loci |
-| b121 | 11. 9. 1808 | Mathe Vurich | 29 | m | 2½ |  |
+| b121 | 17. 9. 1808 | Mathe Vurich | 29 | m | 2½ | v viru »17th 7bris« (7ber = september) |
 | b121 | 13. 9. 1808 | Anna [~] | 46 | ž | ½ | »filia legitima …« [~] |
 | b121 | 24. 9. 1808 | Catharina Jakofschich | 5 | ž | 70 | Joan. Kure, parochus loci |
 

@@ -6991,27 +6991,6 @@ export const FULL_RECORDS: FullRecord[] = [
   {
     "s": "d",
     "y": 1808,
-    "date": "1. 5. 1808",
-    "book": "01734",
-    "img": "b121",
-    "house": "35",
-    "hs": [
-      "35"
-    ],
-    "title": "Dorothea Shimez",
-    "detail": "ž · 65 let",
-    "u": false,
-    "tw": false,
-    "mo": 5,
-    "ag": "50-69",
-    "sx": "f",
-    "bo": false,
-    "gh": false,
-    "bh": false
-  },
-  {
-    "s": "d",
-    "y": 1808,
     "date": "11. 4. 1808",
     "book": "01734",
     "img": "b120",
@@ -7026,27 +7005,6 @@ export const FULL_RECORDS: FullRecord[] = [
     "mo": 4,
     "ag": "1-4",
     "sx": "f",
-    "bo": false,
-    "gh": false,
-    "bh": false
-  },
-  {
-    "s": "d",
-    "y": 1808,
-    "date": "11. 9. 1808",
-    "book": "01734",
-    "img": "b121",
-    "house": "29",
-    "hs": [
-      "29"
-    ],
-    "title": "Mathe Vurich",
-    "detail": "m · 2½ let",
-    "u": false,
-    "tw": false,
-    "mo": 9,
-    "ag": "1-4",
-    "sx": "m",
     "bo": false,
     "gh": false,
     "bh": false
@@ -7075,6 +7033,27 @@ export const FULL_RECORDS: FullRecord[] = [
   {
     "s": "d",
     "y": 1808,
+    "date": "17. 9. 1808",
+    "book": "01734",
+    "img": "b121",
+    "house": "29",
+    "hs": [
+      "29"
+    ],
+    "title": "Mathe Vurich",
+    "detail": "m · 2½ let · v viru »17th 7bris« (7ber = september)",
+    "u": false,
+    "tw": false,
+    "mo": 9,
+    "ag": "1-4",
+    "sx": "m",
+    "bo": false,
+    "gh": false,
+    "bh": false
+  },
+  {
+    "s": "d",
+    "y": 1808,
     "date": "2. 6. 1808",
     "book": "01734",
     "img": "b121",
@@ -7083,7 +7062,7 @@ export const FULL_RECORDS: FullRecord[] = [
       "20"
     ],
     "title": "Joan Kambisch [~]",
-    "detail": "m · 5 dni let · v viru »5 dies«",
+    "detail": "m · 5 dni let · v viru »2da Junii … 5 dies«",
     "u": true,
     "tw": false,
     "mo": 6,
@@ -7215,6 +7194,27 @@ export const FULL_RECORDS: FullRecord[] = [
     "mo": 6,
     "ag": "<1",
     "sx": "m",
+    "bo": false,
+    "gh": false,
+    "bh": false
+  },
+  {
+    "s": "d",
+    "y": 1808,
+    "date": "7. 5. 1808",
+    "book": "01734",
+    "img": "b121",
+    "house": "35",
+    "hs": [
+      "35"
+    ],
+    "title": "Dorothea Shimez",
+    "detail": "ž · 65 let · v viru »7ma Maji«",
+    "u": false,
+    "tw": false,
+    "mo": 5,
+    "ag": "50-69",
+    "sx": "f",
     "bo": false,
     "gh": false,
     "bh": false

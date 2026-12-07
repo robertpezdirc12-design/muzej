@@ -743,7 +743,7 @@ Skupaj 1374 vpisov; 79 različnih hišnih številk; 24 vpisov je brez berljive h
 - 11. 9. 1801 — Joanes Kriſchan (m, 7) [01734 b110]
 - 31. 5. 1808 — Maria [~] (ž, 4) [01734 b121]
 - 7. 6. 1808 — Anna Brinz (ž, 30) [01734 b121]
-- 11. 9. 1808 — Mathe Vurich (m, 2½) [01734 b121]
+- 17. 9. 1808 — Mathe Vurich (m, 2½) [01734 b121]
 - 10. 10. 1816 — Maria Millik (ž, 38) [01734 b156]
 - 9. 1. 1819 — Jochan Milley (m, 13 dni) [01734 b140]
 - 5. 1. 1824 — Anna Willik (ž, 7 dni) [01734 b166]
@@ -897,7 +897,7 @@ Skupaj 1374 vpisov; 79 različnih hišnih številk; 24 vpisov je brez berljive h
 
 - 20. 2. 1801 — Dorothea Fring (ž, 40) [01734 b108]
 - 8. 2. 1802 — Chatarina Pezdirc (ž, 60) [01734 b111]
-- 1. 5. 1808 — Dorothea Shimez (ž, 65) [01734 b121]
+- 7. 5. 1808 — Dorothea Shimez (ž, 65) [01734 b121]
 - 21. 9. 1809 — Jorra Schimetz (ž, 2) [01734 b122]
 - 24. 4. 1811 — Ivan Schimez (m, 1) [01734 b124]
 - 20. 10. 1812 — Maria Schimez (ž, 17) [01734 b128]
