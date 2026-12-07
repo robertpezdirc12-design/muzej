@@ -9265,6 +9265,28 @@ Branje s22 (534595 B, 2123×1500, md5 **e66f3d8aa2ede04a793bc99f745641a1**) — 
 - **Integracija v p271/p272:** še ni izvedena — sledi po zaključku celotne knjige 01734.
 - **Naslednje:** b108–b121.
 
+### P1165 — INTEGRACIJA popravkov (knjiga 01734) — 2026-12-06
+
+- **Izvedeno:** vseh **27 popravkov** vnesenih v `p271-griblje-mrlici-1to1.md`, regenerirani
+  `p272` (CSV), `p274` (negotova branja) in `p273` (hiše + kazalo).
+- **Učinek (knjiga 01734):** vpisov z vsaj eno `[~]` **203 → 192**; pri imenu/priimku **96 → 84**,
+  pri hiši **8 → 6**, pri starosti **34 → 30**. Celoten register: **948 → 937** od 1374 vpisov.
+- **POPRAVEK LASTNE NAPAKE (druga ponovitev istega vzorca):** ob integraciji se je izkazalo, da so
+  **trije od 29 domnevnih popravkov napačni** — posledica napačne poravnave vrstic pri b121
+  (enako kot pri b123):
+  - »Anna starost 4 → 30« — **napačno**; starost 4 je pravilna (30 pripada »7ma Junij Anna Brinz«)
+  - »Kambisch hiša 20 → 21 + ime Maria Thian« — **napačno**; hiša 20 in Joan Kambisch sta pravilna
+  - trditev, da »register v b121 zamenjuje imena«, je **ovržena** — p271 je za b121 pravilen
+- **Končni izid preverbe 01734:** 36/64 slik, **301 preverjenih polj — 238 POTRJENO,
+  27 POPRAVEK, 36 OSTANE `[~]`**.
+- **METODOLOŠKA PRAVILA (obvezna za nadaljnje knjige 01735, 04106):**
+  1. Pri vsakem izrezu najprej preveri **datum v vrstici** (»die 17a«), šele nato ime.
+  2. Ozki pasovi brez datuma zanesljivo povzročijo branje sosednje vrstice — uporabljaj
+     **označene pasove s koordinatami** in preveri celo vrstico.
+  3. Če se izid ne ujema z registrom, **najprej preveri svojo poravnavo**, ne registra.
+  4. Pri integraciji vedno uporabi assert na točno eno pojavitev ciljnega niza.
+- Push na GitHub uspel.
+
 ### P1165 — b111–b181 (zaključek preverbe knjige 01734)
 
 - **Obdelane slike:** b111, b112, b113, b114, b115, b117, b118, b119, b121–b126, b129, b130, b135, b158, b165, b170–b171, b173–b174, b176, b178, b181

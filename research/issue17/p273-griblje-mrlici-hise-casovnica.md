@@ -2,7 +2,7 @@
 
 Za vsako gribljsko hišno številko so kronološko navedeni vsi mrliči iz mrliških knjig župnije Podzemelj (01734, 01735, 04106; Matricula Online), pri katerih je vpisana ta hiša. Imena so prepisana, kot so zapisana v viru (prepis `p271-griblje-mrlici-1to1.md`, register `p272-griblje-mrlici-register.csv`); negotova branja [~]. Omemba iste hiše skozi desetletja sama po sebi ne dokazuje sorodstva ali neprekinjenega bivanja iste rodbine — gre za prepis vira, brez rodoslovnih sklepov.
 
-Skupaj 1374 vpisov; 79 različnih hišnih številk; 26 vpisov je brez berljive hišne številke (navedeni na koncu).
+Skupaj 1374 vpisov; 79 različnih hišnih številk; 24 vpisov je brez berljive hišne številke (navedeni na koncu).
 
 ## Hiša 1 (29)
 
@@ -99,7 +99,7 @@ Skupaj 1374 vpisov; 79 različnih hišnih številk; 26 vpisov je brez berljive h
 ## Hiša 4 (23)
 
 - 18. 3. 1799 — Mathe [~] (m, 2 mes. [~]) [01734 b103]
-- 10. 5. 1806 — Georgius Lukinich [~] (m, 1 mes.) [01734 b117]
+- 10. 5. 1806 — Georgius Lukinich [~] (m, 1/12) [01734 b117]
 - 5. 4. 1809 — Joan Lukinitsch [~] (m, 5) [01734 b122]
 - 7. 6. 1809 — Catharina Luxenitsch (ž, 14 dni) [01734 b122]
 - 8. 2. 1811 — Nicolaus Filak (m, 2½) [01734 b124]
@@ -151,7 +151,7 @@ Skupaj 1374 vpisov; 79 različnih hišnih številk; 26 vpisov je brez berljive h
 
 ## Hiša 6 (26)
 
-- 30. 5. 1798 — Joannes [~] (m, 5 [~]) [01734 b101]
+- 30. 5. 1798 — Joannes Zopiniſch (m, 5 [~]) [01734 b101]
 - 21. 7. 1806 — Dorothea Vurich (ž, 1½) [01734 b116]
 - 13. 5. 1807 — Michael Jakovich (m, 2) [01734 b119]
 - 29. 4. 1811 — Mathe Jakouschitsch (m, 1½) [01734 b124]
@@ -181,7 +181,7 @@ Skupaj 1374 vpisov; 79 različnih hišnih številk; 26 vpisov je brez berljive h
 ## Hiša 7 (19)
 
 - 12. 7. 1798 — Ana [~] (ž, 1) [01734 b101]
-- 6. 2. 1801 — Ana Grisin [~] (ž, 15) [01734 b108]
+- 6. 2. 1801 — Ana Grivſin (ž, 15) [01734 b108]
 - 22. 6. 1804 — Catharina Pezdirc (ž, 14 dni) [01734 b113]
 - 24. 8. 1814 — Maria Wurich (ž, 47) [01734 b134]
 - 8. 2. 1815 — Georgius Wurich (m, 31½ [~]) [01734 b150]
@@ -254,7 +254,7 @@ Skupaj 1374 vpisov; 79 različnih hišnih številk; 26 vpisov je brez berljive h
 
 ## Hiša 10 (25)
 
-- 14. 12. 1799 — Ana Kralj [~] (ž, 7) [01734 b105]
+- 14. 12. 1799 — Ana Bralle (ž, 7) [01734 b105]
 - 9. 3. 1801 — Maria Kraal (ž, 56) [01734 b108]
 - 19. 7. 1806 — Catharina Kral (ž, 30) [01734 b118]
 - 21. 7. 1806 — Anna Kral (ž, 2) [01734 b118]
@@ -310,11 +310,10 @@ Skupaj 1374 vpisov; 79 različnih hišnih številk; 26 vpisov je brez berljive h
 - 9. 1. 1874 — Katharina Zunic (ž, 16 dni) [04106 b119]
 - 24. 12. 1875 — Catharina Zunic (geb. Pezdirc) (ž, 65) [04106 b134]
 
-## Hiša 12 (17)
+## Hiša 12 (16)
 
-- 3. 6. 1798 — Catharina [~] (ž, 9) [01734 b101]
-- 1. 7. 1798 — Mathia Bosheg [~] (m, 2) [01734 b101]
-- 14. 8. 1806 — Joannes [~] (m, 2) [01734 b118]
+- 3. 6. 1798 — Catharina Poſseg (ž, 9) [01734 b101]
+- 1. 7. 1798 — Mathia Poſseg (m, 2) [01734 b101]
 - 16. 8. 1807 — Georg Fillak (m, 8) [01734 b120]
 - 21. 4. 1809 — Maria Galatia [~] (ž, 35) [01734 b122]
 - 10. 3. 1832 — Nicol. Jakofzhizh (m, 68) [01735 b019]
@@ -330,11 +329,12 @@ Skupaj 1374 vpisov; 79 različnih hišnih številk; 26 vpisov je brez berljive h
 - 28. 5. 1876 — Anton [priimek ~] (m, 2½) [04106 b137]
 - 1. 11. 1877 — Catharina Dragos (ž, 71) [04106 b148]
 
-## Hiša 13 (24)
+## Hiša 13 (25)
 
-- 27. 8. 1799 — Dora [~] (ž, 2) [01734 b104]
+- 27. 8. 1799 — Dora Aleſſich [~] (ž, 2) [01734 b104]
 - 12. 1. 1800 — Dorothea Millik [~] (ž, 63) [01734 b105]
 - 7. 2. 1804 — Anna Poscheg (ž, 1) [01734 b113]
+- 14. 8. 1806 — Joannes [~] (m, 2) [01734 b118]
 - 4. 11. 1823 — Anna Jakovzhizh (ž, 62) [01734 b165]
 - 17. 5. 1829 — Mare Jakofzhizh (m, 1 [~]) [01735 b003]
 - 12. 11. 1829 — Mathe Jakofshizh (m, 4) [01735 b006]
@@ -394,8 +394,9 @@ Skupaj 1374 vpisov; 79 različnih hišnih številk; 26 vpisov je brez berljive h
 - 20. 10. 1878 — Anna Muc [~] (ž, 5) [04106 b156]
 - 9. 5. 1881 — Ana Simec (ž, 33) [04106 b174]
 
-## Hiša 16 (14)
+## Hiša 16 (15)
 
+- 17. 7. 1798 — Michael Fellak [~] (m, 2½) [01734 b101]
 - 14. 12. 1799 — Ivan Krishan (m, 6) [01734 b105]
 - 14. 5. 1807 — Nicolaus Posegh (m, 1) [01734 b119]
 - 23. 7. 1809 — Michael Boscheg (m, 80) [01734 b122]
@@ -465,7 +466,7 @@ Skupaj 1374 vpisov; 79 različnih hišnih številk; 26 vpisov je brez berljive h
 
 - 22. 8. 1800 — Maria Maletsh [~] (ž, 60) [01734 b107]
 - 21. 11. 1800 — Mathia Malesitsch [~] (m, 70) [01734 b107]
-- 23. 7. 1801 — Mathe Maletsich [~] (m, 3½) [01734 b110]
+- 23. 7. 1801 — Chathe Maleſich [~] (m [~], 3½) [01734 b110]
 - 21. 9. 1806 — Mathias Krall (m, 5) [01734 b118]
 - 25. 5. 1811 — Ivan Kambitsch (m, ½) [01734 b125]
 - 21. 1. 1812 — Catharina Lubinitz [~] (ž, 65) [01734 b126]
@@ -527,8 +528,9 @@ Skupaj 1374 vpisov; 79 različnih hišnih številk; 26 vpisov je brez berljive h
 - 10. 1. 1882 — Anna Pezdirc (ž, 5 mes.) [04106 b180]
 - 20. 1. 1883 — Anna Pezdirc (ž, 70) [04106 b186]
 
-## Hiša 21 (21)
+## Hiša 21 (22)
 
+- 2. 7. 1806 — Joannes Pozderz [~] (m, 2) [01734 b118]
 - 4. 6. 1808 — Martin Brinz (m, nekaj dni [~]) [01734 b121]
 - 31. 7. 1808 — Maria Krisan (ž, 100) [01734 b121]
 - 30. 6. 1826 — Catharina Joschek [~] (ž, 36) [01734 b173]
@@ -568,10 +570,9 @@ Skupaj 1374 vpisov; 79 različnih hišnih številk; 26 vpisov je brez berljive h
 - 14. 4. 1876 — Johann Brine (m, 5) [04106 b136]
 - 29. 8. 1880 — Georg Milek [~] (m, 1) [04106 b169]
 
-## Hiša 23 (19)
+## Hiša 23 (18)
 
 - 29. 4. 1799 — Mare Shimaz [~] (ž, 54) [01734 b103]
-- 11. 9. 1801 — Joanes Kirishan [~] (m, 7) [01734 b110]
 - 27. 5. 1808 — Matheus Krisan (m, 2 dni) [01734 b121]
 - 25. 7. 1824 — Maria Brinz (ž, 9/12) [01734 b167]
 - 4. 9. 1824 — Georg des Mathias Brinz (m, 2) [01734 b167]
@@ -590,11 +591,10 @@ Skupaj 1374 vpisov; 79 različnih hišnih številk; 26 vpisov je brez berljive h
 - 3. 4. 1871 — Georg [priimek ~] (m, 74) [04106 b088]
 - 16. 12. 1873 — Mathias Brine (m, 94) [04106 b119]
 
-## Hiša 24 (41)
+## Hiša 24 (40)
 
 - 6. 3. 1798 — Marcus Paderz (m, 14 [~]) [01734 b100]
 - 20. 3. 1799 — Mathe Vurih [~] (m, 50) [01734 b103]
-- 2. 7. 1806 — Joannes Pozderz [~] (m, 2) [01734 b118]
 - 26. 9. 1806 — Anna Schimetz (ž, 1½) [01734 b116]
 - 28. 12. 1812 — Anna Millek (ž, 3½) [01734 b128]
 - 20. 2. 1819 — Catharina Brinz (ž, 78) [01734 b141]
@@ -697,7 +697,7 @@ Skupaj 1374 vpisov; 79 različnih hišnih številk; 26 vpisov je brez berljive h
 
 - 16. 7. 1799 — Ivan [~] (m, 4) [01734 b103]
 - 15. 7. 1801 — Georg Brulla [~] (m, 7) [01734 b110]
-- 27. 8. 1801 — Cath. Deklarich [~] (ž, 2½) [01734 b110]
+- 27. 8. 1801 — Cath. Deklarh (ž, 2½) [01734 b110]
 - 22. 5. 1809 — Catharina Krischann (ž, 48) [01734 b122]
 - 17. 4. 1812 — Georg Krischan (m, 50) [01734 b126]
 - 22. 9. 1816 — Petrus Jakofschitsch (m, 60) [01734 b155]
@@ -738,11 +738,12 @@ Skupaj 1374 vpisov; 79 različnih hišnih številk; 26 vpisov je brez berljive h
 - 28. 3. 1874 — Maria Brine (ž, 62) [04106 b120]
 - 5. 5. 1878 — Maria Simec (ž, 37) [04106 b154]
 
-## Hiša 29 (26)
+## Hiša 29 (27)
 
+- 11. 9. 1801 — Joanes Kriſchan (m, 7) [01734 b110]
 - 31. 5. 1808 — Maria [~] (ž, 4) [01734 b121]
 - 7. 6. 1808 — Anna Brinz (ž, 30) [01734 b121]
-- 11. 9. 1808 — Mathe Vurich (m, ½ [~]) [01734 b121]
+- 11. 9. 1808 — Mathe Vurich (m, 2½) [01734 b121]
 - 10. 10. 1816 — Maria Millik (ž, 38) [01734 b156]
 - 9. 1. 1819 — Jochan Milley (m, 13 dni) [01734 b140]
 - 5. 1. 1824 — Anna Willik (ž, 7 dni) [01734 b166]
@@ -770,7 +771,7 @@ Skupaj 1374 vpisov; 79 različnih hišnih številk; 26 vpisov je brez berljive h
 ## Hiša 30 (18)
 
 - 29. 12. 1799 — Anna Brinz (ž, 30) [01734 b105]
-- 9. 7. 1801 — Ana [~] (ž, 4) [01734 b109]
+- 9. 7. 1801 — Ana Krisſan (ž, 4) [01734 b109]
 - 20. 3. 1808 — Joannes Krisan (m, 65) [01734 b120]
 - 17. 7. 1819 — Georg Malleshitsch (m, 40) [01734 b142]
 - 20. 10. 1833 — Katarina Malezhizh [~] (ž, 60) [01735 b028]
@@ -892,8 +893,9 @@ Skupaj 1374 vpisov; 79 različnih hišnih številk; 26 vpisov je brez berljive h
 - 26. 3. 1880 — Anna Simec (ž, 63) [04106 b166]
 - 1. 8. 1882 — Mathias Simec (m, 20) [04106 b184]
 
-## Hiša 35 (15)
+## Hiša 35 (16)
 
+- 20. 2. 1801 — Dorothea Fring (ž, 40) [01734 b108]
 - 8. 2. 1802 — Chatarina Pezdirc (ž, 60) [01734 b111]
 - 1. 5. 1808 — Dorothea Shimez (ž, 65) [01734 b121]
 - 21. 9. 1809 — Jorra Schimetz (ž, 2) [01734 b122]
@@ -939,7 +941,7 @@ Skupaj 1374 vpisov; 79 različnih hišnih številk; 26 vpisov je brez berljive h
 
 - 25. 8. 1798 — Joannes [~] (m, 6) [01734 b101]
 - 19. 7. 1801 — Catharina Brulia [~] (ž, 1½) [01734 b110]
-- 13. 8. 1809 — Marco Desdiz [~] (m, [~]) [01734 b122]
+- 13. 8. 1809 — Marco Desditz (m, [~]) [01734 b122]
 - 20. 3. 1811 — Ivan Pezdirc (m, 2½) [01734 b124]
 - 16. 8. 1822 — Dorothea Krissann (ž, 5) [01734 b163]
 - 23. 3. 1823 — Anna Krishan (ž, ½) [01734 b164]
@@ -964,11 +966,10 @@ Skupaj 1374 vpisov; 79 različnih hišnih številk; 26 vpisov je brez berljive h
 - 3. 7. 1882 — Michael Kusic [~] (m, 74) [04106 b183]
 - 9. 12. 1883 — Maria Kusic (ž, 3) [04106 b192]
 
-## Hiša 38 (10)
+## Hiša 38 (9)
 
 - 25. 12. 1799 — Chatharina Pezdirc (ž, 80) [01734 b105]
-- 14. 3. 1800 — Georgius [~] (m, 56) [01734 b105]
-- 27. 5. 1806 — Gregorius Pozderoz [~] (m, 94) [01734 b118]
+- 14. 3. 1800 — Georgius Grivſin [~] (m, 56) [01734 b105]
 - 3. 5. 1826 [~] — mrtvorojeno dete (brez imena) (m, —) [01734 b173]
 - 6. 5. 1826 — Maria Mernukitsch [~] (ž, 28) [01734 b173]
 - 17. 7. 1826 — Georg Schinitz [~] (m, 2½) [01734 b174]
@@ -997,7 +998,7 @@ Skupaj 1374 vpisov; 79 različnih hišnih številk; 26 vpisov je brez berljive h
 
 - 27. 6. 1801 — Anna Vukamich [~] (ž, 5) [01734 b109]
 - 12. 12. 1802 — Georgius Lukanitsch (m, 60) [01734 b111]
-- 5. 3. 1803 — Mathias Lukinirk [~] (m, 2) [01734 b112]
+- 5. 3. 1803 — Mathias Krinirſk (m, 2) [01734 b112]
 - 15. 3. 1803 — Ana Pezdirc (ž, 60) [01734 b112]
 - 12. 12. 1832 — Mathias Pesdirz (m, 73) [01735 b024]
 - 20. 8. 1834 — Marius Pesdirz (m, 3) [01735 b031]
@@ -1055,7 +1056,7 @@ Skupaj 1374 vpisov; 79 različnih hišnih številk; 26 vpisov je brez berljive h
 ## Hiša 43 (12)
 
 - 4. 10. 1798 — Dora Krishan (ž, 54) [01734 b102]
-- 25. 10. 1810 — Dorothea Jachlitsch [~] (ž, 35) [01734 b124]
+- 25. 10. 1810 — Dorothea Jachlitsch [~] (ž, 25) [01734 b124]
 - 14. 9. 1848 — Georg [priimek ~] (m, 6) [01735 b104]
 - 31. 12. 1848 — Maria [priimek ~] (ž, 31) [01735 b104]
 - 24. 4. 1849 — Markus [priimek ~] (m, nekaj dni) [01735 b106]
@@ -1067,9 +1068,10 @@ Skupaj 1374 vpisov; 79 različnih hišnih številk; 26 vpisov je brez berljive h
 - 21. 10. 1873 — Nicolaus [priimek ~] (m, 62) [04106 b116]
 - 17. 8. 1884 — Johann [priimek ~] (m, 8 mes.) [04106 b196]
 
-## Hiša 44 (22)
+## Hiša 44 (23)
 
 - 20. 1. 1803 — Georgig Krishan (m, 55) [01734 b111]
+- 27. 5. 1806 — Gregorius Pozderoz [~] (m, 94) [01734 b118]
 - 1. 3. 1811 — Marcus Filak (m, 7) [01734 b124]
 - 4. 3. 1811 — Mare Filak (ž, ½) [01734 b124]
 - 21. 3. 1816 — Catharina Jakoftschitsch (ž, 1) [01734 b153]
@@ -1317,7 +1319,7 @@ Skupaj 1374 vpisov; 79 različnih hišnih številk; 26 vpisov je brez berljive h
 
 ## Hiša 58 (10)
 
-- 10. 6. 1811 — Catharina Klobuscheg [~] (ž, 40) [01734 b125]
+- 10. 6. 1811 — Catharina Klobuchar (ž, 40) [01734 b125]
 - 8. 3. 1816 — Mathias Gallovez (m, 14) [01734 b153]
 - 30. 7. 1823 — Jacob Lipanizh [~] (m, 72) [01734 b165]
 - 8. 4. 1825 — Anna Lipanizh (ž, 36) [01734 b169]
@@ -1486,7 +1488,7 @@ Skupaj 1374 vpisov; 79 različnih hišnih številk; 26 vpisov je brez berljive h
 ## Hiša 68 (18)
 
 - 16. 12. 1824 — Maria Urih (ž, 48) [01734 b168]
-- 22. 12. 1825 — Anna Wurich [~] (ž, 2 [~]) [01734 b171]
+- 22. 12. 1825 — Anna Wurich [~] (ž, 2 mes.) [01734 b171]
 - 9. 4. 1828 — Mathe Uurech [~] (m, ½ [~]) [01734 b181]
 - 10. 4. 1830 — Johann Urih (m, 24) [01735 b007]
 - 12. 1. 1833 — Nicolaus Vich (m, 87) [01735 b024]
@@ -1589,18 +1591,16 @@ Skupaj 1374 vpisov; 79 različnih hišnih številk; 26 vpisov je brez berljive h
 
 - 3. 10. 1841 — Josepha Zoiren [~] (ž, 1) [01735 b069]
 
-## Brez hišne številke (26)
+## Brez hišne številke (24)
 
 - 22. 11. 1797 — Dorothea Bederz [~] (ž, 42 [~]) [01734 b100]
 - 9. 3. 1798 — Michael Paderz (m, 8 [~]) [01734 b100]
 - 3. 4. 1798 — Michael Simech (m, 1) [01734 b100]
-- 5. 4. 1798 — Catharina Savab [~] (ž, 31) [01734 b100]
-- 22. 4. 1798 — Dorothea ... [~] (ž, 72) [01734 b100]
+- 5. 4. 1798 — Catharina Swab (ž, 31) [01734 b100]
+- 22. 4. 1798 — Dorothea Thomaſchiz (ž, 72) [01734 b100]
 - 24. 4. 1798 — Georgius Kristian (m, 38 [~]) [01734 b100]
-- 17. 7. 1798 — Michael Fellak [~] (m, 2½) [01734 b101]
 - 10. 8. 1799 — Ivan Shimaz [~] (m, 1) [01734 b103]
 - 25. 9. 1799 — Mare Schimaz (ž, 60) [01734 b104]
-- 20. 2. 1801 — Dorothea Brinz (ž, 40) [01734 b108]
 - 24. 12. 1802 — Ana Pozderz [~] (ž, 1½) [01734 b111]
 - 2. 1. 1805 — Anna Trafschich [~] (ž, 64) [01734 b114]
 - 31. 3. 1807 — Joannes Hunich [~] (m, 5) [01734 b119]

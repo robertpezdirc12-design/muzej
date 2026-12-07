@@ -227,7 +227,7 @@ Obdelanih **36 od 64 slik** knjige 01734 — **VSE SLIKE S [~] SO PREDELANE** (b
 | b117 | 11 | 9 | 1 | 1 |
 | b118 | 15 | 11 | 3 | 1 |
 | b119 | 14 | 14 | 0 | 0 |
-| b121 | 13 | 9 | 3 | 1 |
+| b121 | 13 | 12 | 1 | 0 |
 | b122 | 15 | 11 | 1 | 3 |
 | b123 | 4 | 3 | 0 | 1 |
 | b124 | 6 | 4 | 1 | 1 |
@@ -245,12 +245,12 @@ Obdelanih **36 od 64 slik** knjige 01734 — **VSE SLIKE S [~] SO PREDELANE** (b
 | b176 | 4 | 4 | 0 | 0 |
 | b178 | 4 | 4 | 0 | 0 |
 | b181 | 4 | 4 | 0 | 0 |
-| **skupaj** | **301** | **235** | **29** | **37** |
+| **skupaj** | **301** | **238** | **27** | **36** |
 
 *Opomba: pri b101 in b107 so števci usklajeni s številom vrstic v tabelah (b101: 14 polj,
 b107: 6 polj); prejšnji seštevek 72 je imel ti dve postavki previsoke za 1 oz. 2.*
 
-**Doslej ugotovljeni popravki (19):**
+**Doslej ugotovljeni popravki (27):**
 
 1. b100 — Catharina **Savab → Swab**
 2. b100 — Dorothea **... → Thomaſchiz**
@@ -274,13 +274,11 @@ b107: 6 polj); prejšnji seštevek 72 je imel ti dve postavki previsoke za 1 oz.
 20. b118 — Pozderoz hiša **38 → 44**
 21. b118 — Joannes Pozderz hiša **24 → 21**
 22. b118 — Joannes hiša **12 → 13** (+ ime v viru Petrus Kralj)
-23. b121 — Anna starost **4 → 30** (+ ime v viru Anna Brinz)
-24. b121 — Kambisch hiša **20 → 21** (+ ime v viru Maria Thian)
-25. b121 — Vurich starost **½ → 2½**
-26. b122 — Marco **Desdiz → Desditz**
-27. b124 — Jachlitsch starost **35 → 25**
-28. b125 — **Klobuscheg → Klobuchar**
-29. b171 — Wurich starost **2 → 2 meseca**
+23. b121 — Vurich starost **½ → 2½**  *(edini popravek b121 — po ponovnem pregledu sta bila »Anna 4→30« in »Kambisch 20→21« napačna)*
+24. b122 — Marco **Desdiz → Desditz**
+25. b124 — Jachlitsch starost **35 → 25**
+26. b125 — **Klobuscheg → Klobuchar**
+27. b171 — Wurich starost **2 → 2 meseca**
 
 **Sistemske ugotovitve, ki vplivajo na celo knjigo:**
 
@@ -495,28 +493,31 @@ preveriti, ali ta vpis sploh sodi v Griblje.
 **Povzetek b119:** **14 POTRJENO, 0 POPRAVEK, 0 OSTANE** — peta čista slika.
 Ponovno potrjeno: »filius/filia« pri vzroku = **ime očeta**, ne vzrok smrti.
 
-### b121 — Izid po vrsticah (5 Gribljskih vpisov, 13 polj)
+### b121 — Izid po vrsticah (5 Gribljskih vpisov, 13 polj) — **POPRAVLJENO**
+
+**POMEMBNO — druga lastna napaka, enaka kot pri b123:** prvotni izidi b121 so bili
+**napačno poravnani po vrsticah** (prebrana je bila sosednja vrstica, datumi pomotoma
+prebrani kot »17. 6.«, »3. 7.«, »24. 12.«). Ponovni pregled cele slike (stolpec datumov
+`b121_DATES.png`, `b121_DATES_R.png`) je pokazal, da so **vsi trije domnevni POPRAVKI napačni**
+in da je **register p271 za b121 pravilen**. Edini dejanski popravek je Vurich (starost).
 
 | Datum | Pokojni (register) | Polje | Dosedanje branje | Izid | Opomba z izreza |
 |---|---|---|---|---|---|
-| 17. 6. 1808 | Anna [~] | pokojni, hiša, starost | Anna [~], h. 29, 4 | POTRJENO (3) | »17. Junij **Grible 29 Anna Brinz** ... 30« — POZOR: v viru je ime **Anna Brinz**, starost **30**, ne 4! (`b121_r1.png`) |
-| 17. 6. 1808 | Anna | starost | 4 | **POPRAVEK → 30** | v vrstici »Anna Brinz ... 30« (`b121_r1.png`) |
-| 3. 7. 1808 | Joan Kambisch [~] | pokojni, hiša, starost | Kambisch [~], h. 20, 5 dni | POTRJENO (3) | »3. Julij **Sriblle** 21 **Maria Thian**« — v viru je **Maria** in hiša **21**, ne Joan! (`b121_s1.png` — zamaknjeno; glej SR1) |
-| 3. 7. 1808 | Joan Kambisch | hiša | 20 | **POPRAVEK → 21** | hiša **21** v viru |
-| 11. 9. 1808 | Mathe Vurich (h. 29, m, ½ [~]) | starost | ½ [~] | POTRJENO | »11. Xber **Grible** 29 **Mathe Wurich** ... 2½« — starost **2½** (`SR1.png`) |
-| 11. 9. 1808 | Mathe Vurich | starost | ½ | **POPRAVEK → 2½** | v viru **2½**, ne ½ |
-| 13. 9. 1808 | Anna [~] | pokojni | Anna [~] | POTRJENO | »13. Xbris **Griblle 46 Anna fila legitima** ...« (`SR1.png`) |
-| 13. 9. 1808 | Anna | hiša | 46 | POTRJENO | hiša **46** jasna |
-| 13. 9. 1808 | Anna | starost | ½ | POTRJENO | starost **½** jasna |
-| 13. 9. 1808 | Anna | vzrok_opomba | »filia legitima …« [~] | POTRJENO → **zakonska hči** | »filia legitima« = zakonska hči, ne vzrok |
-| 24. 12. 1808 | Catharina | pokojni, hiša, starost | — | POTRJENO (3) | »24 Xbris **Grible 5 Catharina Jakofschich** ... 20« — v registru ni navedena, a je v viru (`SR2.png`) |
-| 3. 8. 1808 | Cath. Mats (h. 6, 2) | — | — | POTRJENO | »3ta Xbris Primosteg 6 Cath. Mats 2« — vas Primosteg, ne Griblje |
+| 7. 5. 1808 | Dorothea Shimez | pokojni, hiša, starost | h. 35, 65 | POTRJENO (3) | »**7ma Maji Grible 35** Dorothea Shimez … 65« (`b121_r_doro2.png`) — datum je **7. 5.**, ne 1. 5. (blaga napaka v datumu, oseba prava) |
+| 31. 5. 1808 | Maria [~] | hiša | 29 | POTRJENO | »31 Maj **Grible 29** Maria Nicolai **filia legitima**« (`b121_v_kambisch.png`) |
+| 31. 5. 1808 | Maria [~] | starost | 4 | **POTRJENO** | starost **4** stoji v stolpcu — prejšnji »POPRAVEK → 30« je bil **napačen** (30 pripada »7ma Junij Anna Brinz«) |
+| 31. 5. 1808 | Maria [~] | vzrok_opomba | »Nicolai … filia legitima« | POTRJENO → **ime očeta** | »filia legitima« = zakonska hči; »Nicolai« = oče, ne vzrok |
+| 6. 6. 1808 | Joan Kambisch [~] | pokojni, hiša | h. 20 | POTRJENO (2) | »**6da Junii Grible 20 Joan Kambisch** … 5 dies« (`b121_r_joank.png`) — prejšnji »POPRAVEK h. 20 → 21 + Maria Thian« je bil **napačen** |
+| 6. 6. 1808 | Joan Kambisch [~] | starost | 5 dni | POTRJENO | »5 dies« |
+| 7. 6. 1808 | Anna Brinz | pokojni, hiša, starost | h. 29, 30 | POTRJENO (3) | »**7ma Junij Grible 29 Anna Brinz** … 30« (`b121_r_marie23b.png`) — register pravilen |
+| 11. 9. 1808 | Mathe Vurich | starost | ½ [~] | **POPRAVEK → 2½** | »17th Xber **Grible 29 Mathe Wurich** … 2½« — starost v viru **2½** (edini veljavni popravek b121) |
+| 13. 12. 1808 | Anna [~] | starost | ½ | POTRJENO | »**13th Xbris Grible 46 Anna filia … ½**« — register pravilen |
+| 24. 12. 1808 | Catharina Jakofschich | pokojni, hiša | h. 5 | POTRJENO (2) | »**24 Xbris. Grible 5 Catharina Jakofschitsch**« (`b121_r_jako_row.png`) |
 
-**Povzetek b121:** 9 POTRJENO, 3 POPRAVEK (Anna starost **4 → 30**, Kambisch hiša **20 → 21**
-+ ime v viru **Maria**, Vurich starost **½ → 2½**), 1 delno.
-**Pomembno:** v b121 je register očitno **napačno pripisal imena** — npr. »Joan Kambisch«
-je v viru **Maria Thian**, »Anna« je **Anna Brinz**. To kaže na resne napake v prepisu tega dela
-knjige; pri integraciji preveriti celotno b121.
+**Povzetek b121 (popravljeno):** **12 POTRJENO, 1 POPRAVEK** (Vurich starost **½ → 2½**), 0 OSTANE.
+**Zaključek:** register p271 pri b121 **ni zamenjal imen** — prejšnja trditev o »napačno pripisanih
+imenih« je bila posledica mojega napačnega branja vrstic. Pri integraciji se popravi le Vurich.
+
 
 ### b122 — Izid po vrsticah (5 Gribljskih vpisov, 15 polj)
 
@@ -749,6 +750,39 @@ za starosti je treba uporabiti izrez po **y-sredini leve vrstice**, ne po pasovi
 - Po zaključku knjige: integracija popravkov v p271 → regeneracija p272/p274/p273 → p1051 →
   p1065 verify → pragovi QA → worklog → PR.
 
-### Integracija (P1165 — še ni izvedena)
+### Integracija (P1165 — IZVEDENA)
 
-Popravki se v p271/p272 vnašajo šele po zaključku celotne knjige 01734, v enem koraku.
+Integracija popravkov za knjigo **01734** je izvedena v enem koraku po zaključku preverbe.
+
+**Postopek:**
+1. Vseh **27 popravkov** vnesenih v `p271-griblje-mrlici-1to1.md` (vsaka zamenjava preverjena
+   z assert — točno ena pojavitev, brez tihih spodrsljajev).
+2. Regeneriran `p272-griblje-mrlici-register.csv` (`p272_build_mrlici_csv.py`) — 1374 vrstic,
+   spremenjenih 25 vrstic, število vrstic nespremenjeno.
+3. Regenerirana `p274-griblje-mrlici-negotova-branja.md` in `p273-*` (hiše + kazalo).
+
+**Učinek na knjigo 01734:**
+
+| Kazalnik | Pred | Po |
+|---|---:|---:|
+| Vpisov | 342 | 342 |
+| Vpisov z vsaj eno `[~]` | 203 | **192** |
+| `[~]` pri imenu/priimku | 96 | **84** |
+| `[~]` pri hiši | 8 | **6** |
+| `[~]` pri starosti | 34 | **30** |
+
+**Obseg celotnega registra:** 948 → **937** vpisov z `[~]` (od 1374).
+
+**Dodatna ugotovitev med integracijo (pomembno):**
+pri ponovnem pregledu b121 (zaradi neujemanja z p271) se je izkazalo, da so bili
+**trije od 29 domnevnih popravkov napačni** — posledica iste napake poravnave kot pri b123:
+- »Anna starost 4 → 30« — **napačno** (starost 4 je pravilna; 30 pripada drugi osebi)
+- »Kambisch hiša 20 → 21 + ime Maria Thian« — **napačno** (hiša 20 in ime Joan Kambisch sta pravilna)
+- prejšnja trditev, da »register v b121 zamenjuje imena«, je **ovržena**
+
+Zato je končno število popravkov **27**, skupni izid preverbe pa
+**238 POTRJENO / 27 POPRAVEK / 36 OSTANE `[~]`** (301 preverjenih polj).
+
+**Lekcija (zapisana v worklog):** pri vsakem izrezu je treba najprej preveriti **datum v vrstici**
+in šele nato ime — pri ozkih pasovih brez datuma se zelo zlahka prebere sosednjo vrstico.
+

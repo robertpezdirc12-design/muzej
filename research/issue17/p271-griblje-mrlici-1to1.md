@@ -16,8 +16,8 @@ Opomba: obrazec je tabelaričen (»Sterb-Buch«): datum pokopa, kraj, hišna št
 | b100 | 9. 3. 1798 | Michael Paderz | 5 [~] | m | 8 [~] | pokop pri sv. Vidu [~] |
 | b100 | 24. 3. 1798 | Maria Simez | 33 | ž | 60 | phthisis [~] |
 | b100 | 3. 4. 1798 | Michael Simech |  | m | 1 |  |
-| b100 | 5. 4. 1798 | Catharina Savab [~] | 7 [~] | ž | 31 | phrenosis [~] |
-| b100 | 22. 4. 1798 | Dorothea ... [~] |  | ž | 72 | hectica |
+| b100 | 5. 4. 1798 | Catharina Swab | 7 [~] | ž | 31 | phrenosis [~] |
+| b100 | 22. 4. 1798 | Dorothea Thomaſchiz |  | ž | 72 | hectica |
 | b100 | 24. 4. 1798 | Georgius Kristian | 23 [~] | m | 38 [~] |  |
 | b100 | 26. 4. 1798 | Anna Krishan | 3 | ž | 4 |  |
 
@@ -30,13 +30,13 @@ Opomba: obrazec je tabelaričen (»Sterb-Buch«): datum pokopa, kraj, hišna št
 | b101 | 10. 5. 1798 | Catharina [~] | 5 | ž | 12 [~] |  |
 | b101 | 12. 5. 1798 | Joannes [~] | 8 | m | 7 [~] | v viru tudi rdeča številka 39 [~] |
 | b101 | 26. 5. 1798 | Maria Lukinich [~] | 20 | ž | 5 |  |
-| b101 | 30. 5. 1798 | Joannes [~] | 6 | m | 5 [~] | kraj zapisan »Drible« |
-| b101 | 3. 6. 1798 | Catharina [~] | 12 | ž | 9 |  |
+| b101 | 30. 5. 1798 | Joannes Zopiniſch | 6 | m | 5 [~] | kraj zapisan »Drible« |
+| b101 | 3. 6. 1798 | Catharina Poſseg | 12 | ž | 9 |  |
 | b101 | 16. 6. 1798 | Mathias Schimegh [~] | 17 | m | 2 |  |
-| b101 | 1. 7. 1798 | Mathia Bosheg [~] | 12 | m | 2 |  |
+| b101 | 1. 7. 1798 | Mathia Poſseg | 12 | m | 2 |  |
 | b101 | 6. 7. 1798 | Michael Schimez | 17 | m | 1 |  |
 | b101 | 12. 7. 1798 | Ana [~] | 7 | ž | 1 |  |
-| b101 | 17. 7. 1798 | Michael Fellak [~] | 9 (tudi 16) [~] | m | 2½ |  |
+| b101 | 17. 7. 1798 | Michael Fellak [~] | 16 | m | 2½ |  |
 | b101 | 25. 8. 1798 | Joannes [~] | 37 | m | 6 |  |
 | b102 | 23. 9. 1798 | Mathe Filak [~] | 9 | m | 3 |  |
 | b102 | 4. 10. 1798 | Dora Krishan | 43 | ž | 54 |  |
@@ -58,11 +58,11 @@ Opomba: obrazec je tabelaričen (»Sterb-Buch«): datum pokopa, kraj, hišna št
 
 | Slika | Datum | Pokojni/-a | Hiša | Spol | Starost | Vzrok / opomba |
 |---|---|---|---|---|---|---|
-| b104 | 27. 8. 1799 | Dora [~] | 13 | ž | 2 | dysenteria |
+| b104 | 27. 8. 1799 | Dora Aleſſich [~] | 13 | ž | 2 | dysenteria |
 | b104 | 22. 9. 1799 | Mathe Brinz | 15 | m | 24 |  |
 | b104 | 25. 9. 1799 | Mare Schimaz |  | ž | 60 |  |
 | b104 | 28. 10. 1799 | Dora Shimez | 32 | ž | 14 |  |
-| b105 | 14. 12. 1799 | Ana Kralj [~] | 10 | ž | 7 |  |
+| b105 | 14. 12. 1799 | Ana Bralle | 10 | ž | 7 |  |
 | b105 | 14. 12. 1799 | Ivan Krishan | 16 | m | 6 | vermes |
 | b105 | 25. 12. 1799 | Chatharina Pezdirc | 38 | ž | 80 | senectus |
 | b105 | 29. 12. 1799 | Anna Brinz | 30 | ž | 30 | febres |
@@ -70,7 +70,7 @@ Opomba: obrazec je tabelaričen (»Sterb-Buch«): datum pokopa, kraj, hišna št
 | b105 | 13. 2. 1800 | Michael Brinz | 18 | m | 32 | febres |
 | b105 | 3. 3. 1800 | Osvaldus Jerman [~] | 14 | m | 60 | senectus |
 | b105 | 3. 3. 1800 | Anna Simmez | 11 | ž | 6 | febres |
-| b105 | 14. 3. 1800 | Georgius [~] | 38 | m | 56 | hekticus [~] |
+| b105 | 14. 3. 1800 | Georgius Grivſin [~] | 38 | m | 56 | hekticus [~] |
 | b106 | 18. 5. 1800 | Maria Brinz | 15 | ž | ½ | vermes |
 | b106 | 2. 6. 1800 | Mare Shimez | 17 | ž | 1 |  |
 
@@ -87,9 +87,9 @@ Opomba: v tem delu knjige zadnji stolpec ne navaja vzroka smrti, temveč duhovni
 | b107 | 18. 10. 1800 | Ana Krishan | 2 | ž | 71 | Mich. Ost... [~] |
 | b107 | 21. 11. 1800 | Mathia Malesitsch [~] | 19 | m | 70 | Joan Kokall, coop. |
 | b107 | 23. 1. 1801 | Mathe Loporoz [~] | 27 | m | 53¾ [~] | Joan Kokall, coop. |
-| b108 | 6. 2. 1801 | Ana Grisin [~] | 7 | ž | 15 | Mich. Ost... [~] |
+| b108 | 6. 2. 1801 | Ana Grivſin | 7 | ž | 15 | Mich. Ost... [~] |
 | b108 | 9. 2. 1801 | Marko Krisan | 36 | m | 40 [~] | Joan Kokall, coop. |
-| b108 | 20. 2. 1801 | Dorothea Brinz | 38 [~] | ž | 40 |  |
+| b108 | 20. 2. 1801 | Dorothea Fring | 35 | ž | 40 |  |
 | b108 | 9. 3. 1801 | Maria Kraal | 10 | ž | 56 |  |
 | b108 | 10. 3. 1801 | Anna Simez | 11 | ž | 36 |  |
 | b109 | 14. 6. 1801 | Maria Feliak [~] | 9 | ž | 1 | Joan Kokall, coop. |
@@ -98,7 +98,7 @@ Opomba: v tem delu knjige zadnji stolpec ne navaja vzroka smrti, temveč duhovni
 | b109 | 24. 6. 1801 | Mathe Brinz | 18 | m | 3 |  |
 | b109 | 27. 6. 1801 | Anna Vukamich [~] | 40 | ž | 5 |  |
 | b109 | 2. 7. 1801 | Joanes Shimez | 39 | m | 4 |  |
-| b109 | 9. 7. 1801 | Ana [~] | 30 | ž | 4 |  |
+| b109 | 9. 7. 1801 | Ana Krisſan | 30 | ž | 4 |  |
 
 **Opažanja dela 4 (01734):** 17 gribljskih vpisov. Pri dveh vpisih na b109 je datum zapisan samo z »eodem die«, zato je dan označen `[~]`.
 
@@ -109,7 +109,7 @@ Opomba: v tem delu knjige zadnji stolpec ne navaja vzroka smrti, temveč duhovni
 | b110 | 15. 7. 1801 | Georg Brulla [~] | 28 | m | 7 | Mich. Ostronich [~] |
 | b110 | 19. 7. 1801 | Anna Jakofschich [~] | 36 | ž | 3 | »eodem die« |
 | b110 | 19. 7. 1801 | Catharina Brulia [~] | 37 | ž | 1½ | »eodem die« |
-| b110 | 23. 7. 1801 | Mathe Maletsich [~] | 19 | m | 3½ | »ut supra« |
+| b110 | 23. 7. 1801 | Chathe Maleſich [~] | 19 | m [~] | 3½ | »ut supra«; ime v viru **Chathe** (Catharina) — spol v registru (m) se s tem ne sklada |
 | b110 | 23. 7. 1801 | Anna Brinz | 14 | ž | 4 | »eodem die« |
 | b110 | 23. 7. 1801 | Johan Brinz | 14 | m | ½ | »eodem die« |
 | b110 | 26. 7. 1801 | Joanes Straus [~] | 5 | m | 5 | Johan Kokall, coop. |
@@ -117,14 +117,14 @@ Opomba: v tem delu knjige zadnji stolpec ne navaja vzroka smrti, temveč duhovni
 | b110 | 6. 8. 1801 | Barbara Millek | 20 | ž | 2 [~] | Michal Ostronich [~] |
 | b110 | 12. 8. 1801 | Maria Brinz | 14 | ž | 7 | Johan Kokall, coop. |
 | b110 | 23. 8. 1801 | Ana Pezdirc | 27 | ž | 11 | Joanes Kokall, coop. |
-| b110 | 27. 8. 1801 | Cath. Deklarich [~] | 28 | ž | 2½ |  |
-| b110 | 11. 9. 1801 | Joanes Kirishan [~] | 23 | m | 7 |  |
+| b110 | 27. 8. 1801 | Cath. Deklarh | 28 | ž | 2½ |  |
+| b110 | 11. 9. 1801 | Joanes Kriſchan | 29 | m | 7 |  |
 | b111 | 8. 2. 1802 | Chatarina Pezdirc | 35 | ž | 60 |  |
 | b111 | 12. 11. 1802 | Ana Brintz | 14 | ž | 60 [~] |  |
 | b111 | 12. 12. 1802 | Georgius Lukanitsch | 40 | m | 60 | Michael Ostronitsch |
 | b111 | 24. 12. 1802 | Ana Pozderz [~] |  | ž | 1½ |  |
 | b111 | 20. 1. 1803 | Georgig Krishan | 44 | m | 55 |  |
-| b112 | 5. 3. 1803 | Mathias Lukinirk [~] | 40 | m | 2 |  |
+| b112 | 5. 3. 1803 | Mathias Krinirſk | 40 | m | 2 |  |
 | b112 | 15. 3. 1803 | Ana Pezdirc | 40 | ž | 60 | M. Starika, parochus |
 | b112 | 30. 8. 1803 | Dorothea Fillak | 9 | ž | 2 |  |
 | b112 | 27. 10./11. 1803 | Mathias Strebz [~] | 2 | m | 5½ | Mich. Ostronich [~] |
@@ -160,15 +160,15 @@ Opomba: na b116 (desna stran, januar–februar) ni gribljskih vpisov; na b117 je
 |---|---|---|---|---|---|---|
 | b117 | 3. 3. 1806 | Mathias Poseg [~] | 14 | m | 2 | Fran. Bogovich, coop. loci |
 | b117 | 2. 4. 1806 | Margaritha Brinz [~] | 25 | ž | 1½ | »Michaelis Brinz f.« [~] |
-| b117 | 10. 5. 1806 | Georgius Lukinich [~] | 4 | m | 1 mes. | v viru starost »1/12« |
+| b117 | 10. 5. 1806 | Georgius Lukinich [~] | 4 | m | 1/12 | v viru starost »1/12« |
 | b118 | 21. 5. 1806 | Georgius Klobuchar [~] | 45 | m | ¼ | »Georgi … f.l.« |
-| b118 | 27. 5. 1806 | Gregorius Pozderoz [~] | 38 | m | 94 |  |
+| b118 | 27. 5. 1806 | Gregorius Pozderoz [~] | 44 | m | 94 |  |
 | b118 | 28. 5. 1806 | Petrus Jakovich [~] | 8 | m | 3 | »Petri f.« [~] |
-| b118 | 2. 7. 1806 | Joannes Pozderz [~] | 24 | m | 2 | »Joannis Pozderz filius« [~] |
+| b118 | 2. 7. 1806 | Joannes Pozderz [~] | 21 | m | 2 | »Joannis Pozderz filius« [~] |
 | b118 | 19. 7. 1806 | Catharina Kral | 10 | ž | 30 | Fran. Bogovich, coop. loci |
 | b118 | 21. 7. 1806 | Anna Kral | 10 | ž | 2 | »Joannis Kral f.l.« |
 | b118 | 4. 8. 1806 | Petrus Kral | 33 | m | 60 |  |
-| b118 | 14. 8. 1806 | Joannes [~] | 12 | m | 2 | »Nicolai … f.« [~] |
+| b118 | 14. 8. 1806 | Joannes [~] | 13 | m | 2 | »Nicolai … f.« [~] |
 | b118 | 21. 9. 1806 | Mathias Krall | 19 | m | 5 |  |
 | b118 | 6. 9. 1806 | Anna Krall | 10 | ž | 30 | vrstni red datumov kot v viru |
 | b118 | 24. 12. 1806 | Catharina Poseg | 11 | ž | 35 |  |
@@ -202,7 +202,7 @@ Opomba: na b116 (desna stran, januar–februar) ni gribljskih vpisov; na b117 je
 | b121 | 4. 6. 1808 | Martin Brinz | 21 | m | nekaj dni [~] |  |
 | b121 | 7. 6. 1808 | Anna Brinz | 29 | ž | 30 | Fran. Bogovich, coop. loci |
 | b121 | 31. 7. 1808 | Maria Krisan | 21 | ž | 100 | Fran. Bogovich, coop. loci |
-| b121 | 11. 9. 1808 | Mathe Vurich | 29 | m | ½ [~] |  |
+| b121 | 11. 9. 1808 | Mathe Vurich | 29 | m | 2½ |  |
 | b121 | 13. 9. 1808 | Anna [~] | 46 | ž | ½ | »filia legitima …« [~] |
 | b121 | 24. 9. 1808 | Catharina Jakofschich | 5 | ž | 70 | Joan. Kure, parochus loci |
 
@@ -220,7 +220,7 @@ Opomba: na b116 (desna stran, januar–februar) ni gribljskih vpisov; na b117 je
 | b122 | 22. 5. 1809 | Catharina Krischann | 28 | ž | 48 |  |
 | b122 | 7. 6. 1809 | Catharina Luxenitsch | 4 | ž | 14 dni | v viru »14 dies« |
 | b122 | 23. 7. 1809 | Michael Boscheg | 16 | m | 80 | Vincenz Brajer, coop. |
-| b122 | 13. 8. 1809 | Marco Desdiz [~] | 37 | m | [~] |  |
+| b122 | 13. 8. 1809 | Marco Desditz | 37 | m | [~] | starost ni vpisana v viru |
 | b122 | 20. 8. 1809 | Mathe Schimetz | 14 | m | 1 |  |
 | b122 | 18. 9. 1809 | Mathia Krischan | 62 | m | 2 dni [~] |  |
 | b122 | 21. 9. 1809 | Jorra Schimetz | 35 | ž | 2 |  |
@@ -233,7 +233,7 @@ Opomba: na b116 (desna stran, januar–februar) ni gribljskih vpisov; na b117 je
 | b123 | 22. 6. 1810 | Anna Malleschitsch | 57 | ž | 1½ |  |
 | b123 | 20. 8. 1810 | Anna Fesdiz | 11 | ž | 4 | v viru »Anna Fesdiz«; Vincenz Brajer, coop. |
 | b124 | 23. 10. 1810 | Nicol Fillak | 32 | m | 45 | Michael Mallitsch, coop. |
-| b124 | 25. 10. 1810 | Dorothea Jachlitsch [~] | 43 | ž | 35 | Joan Kure, parochus |
+| b124 | 25. 10. 1810 | Dorothea Jachlitsch [~] | 43 | ž | 25 | Joan Kure, parochus |
 | b124 | 8. 2. 1811 | Nicolaus Filak | 4 | m | 2½ |  |
 | b124 | 1. 3. 1811 | Marcus Filak | 44 | m | 7 |  |
 | b124 | 4. 3. 1811 | Mare Filak | 44 | ž | ½ |  |
@@ -255,7 +255,7 @@ Opomba: na b116 (desna stran, januar–februar) ni gribljskih vpisov; na b117 je
 | b125 | 15. 5. 1811 | Joan Brinz | 20 | m | 6 mes. | Michael Mallitsch, coop. |
 | b125 | 25. 5. 1811 | Catharina Pezdirc | 52 | ž | ½ | v viru »Cathy PesdorZ« |
 | b125 | 25. 5. 1811 | Ivan Kambitsch | 19 | m | ½ |  |
-| b125 | 10. 6. 1811 | Catharina Klobuscheg [~] | 58 | ž | 40 |  |
+| b125 | 10. 6. 1811 | Catharina Klobuchar | 58 | ž | 40 |  |
 | b125 | 29. 7. 1811 | Georg Brinz | 20 | m | 2½ |  |
 | b125 | 7. 9. 1811 | Joannes Tillak | 22 | m | 50 |  |
 | b125 | 3. 12. 1811 | Marko Pezdirc | 53 | m | 70 | v viru »Marko Pezdirc« |
@@ -492,7 +492,7 @@ V tem delu knjige so vzroki smrti deloma vpisani nemško (v kurzivi); prepisani 
 | b171 | 4. 11. 1825 | Georg Brinz | 24 | m | 4 | vzrok (nem.) [~] |
 | b171 | 17. 11. 1825 | Maria Shimz | 49 | ž | 24 | Geschwulst [~] |
 | b171 | 14. 12. 1825 | Stane Krajl [~] | 17 | m | 40 | vzrok (nem.) [~] |
-| b171 | 22. 12. 1825 | Anna Wurich [~] | 68 | ž | 2 [~] | Schwäche [~] |
+| b171 | 22. 12. 1825 | Anna Wurich [~] | 68 | ž | 2 mes. | Schwäche [~] |
 | b171 | 24. 12. 1825 | Michael Klobushar | 48 | m | 1 dan | vzrok (nem.) [~] |
 | b171 | 28. 12. 1825 | Marko Klobushar | 48 | m | 2 dni | vzrok ni vpisan |
 | b172 | 9. 2. 1826 | Georg Klobushar | 48 | m | 49 | vzrok (nem.) [~] |
