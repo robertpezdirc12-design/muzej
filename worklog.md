@@ -9265,6 +9265,26 @@ Branje s22 (534595 B, 2123×1500, md5 **e66f3d8aa2ede04a793bc99f745641a1**) — 
 - **Integracija v p271/p272:** še ni izvedena — sledi po zaključku celotne knjige 01734.
 - **Naslednje:** b108–b121.
 
+### P1165 — b111–b181 (zaključek preverbe knjige 01734)
+
+- **Obdelane slike:** b111, b112, b113, b114, b115, b117, b118, b119, b121–b126, b129, b130, b135, b158, b165, b170–b171, b173–b174, b176, b178, b181
+  (b106, b116, b120 nimajo vpisov z `[~]`).
+- **Skupni izid knjige 01734:** **36/64 slik, 301 polj — 235 POTRJENO, 29 POPRAVEK, 37 OSTANE `[~]`**.
+- **POPRAVKI (20 novih, skupaj 29):**
+  - b112 Krinirſk; b117 Lukinich starost 1 mes.→1/12; b118 **Pozderoz h38→44**, **Pozderz h24→21**, Joannes h12→13;
+  - b121 **Anna starost 4→30** (vir: Anna Brinz), **Kambisch h20→21** (vir: Maria Thian), Vurich ½→2½;
+  - b122 Desdiz→**Desditz**; b124 Jachlitsch starost **35→25**; b125 **Klobuscheg→Klobuchar**; b171 Wurich **2→2 meseca**.
+- **Pomembne ugotovitve:**
+  - **Register v tem delu napačno pripisuje imena in spol** (b118 Mergaretha/Gregorius, b121 Joan Kambisch/Maria Thian, b123 zamenjava osebe) — pri integraciji obvezno preveriti celotne vrstice.
+  - **Starosti so pogosto izpuščene** v viru (b122) — če register starost ima, izvira drugje; ne izsiljevati branja.
+  - **Vas Grible** se piše tudi *Grüblen / Grübble / Gribble / Sriblle* — ista vas.
+  - Od **b129** dalje je **nova postavitev tabele** (Jahr/Monat | Stadt/Dorf | Haus Nr. | Nahme | Religion pater/filius | Geschlecht | Lebensjahre | Krankheit).
+  - **Desna stran je pogosto zamaknjena** glede na levo — starosti brati po y-sredini leve vrstice, ne po pasovih (b173).
+  - **»f.« / »filia« ni vzrok smrti** — je oznaka otroka; pri integraciji izločiti iz vzrok_opomba.
+- **Metodološka lekcija (b123):** prvo branje je bilo **napačno poravnano** — prebrana je bila sosednja vrstica in objavljen napačen »POPRAVEK → Dorothea Schimez«; popravljeno v commitu `b353d43`. **Vedno preveri datum v vrstici (»die 17a«), ne le imena.**
+- **Stanje:** knjiga 01734 **v celoti preverjena**. Sledi integracija popravkov v p271 → regeneracija p272/p274/p273 → p1051 → p1065 → PR.
+- Push na GitHub uspel (`b353d43` … `8c5ef15`).
+
 ### P1165 — b108–b110 (nadaljevanje preverbe knjige 01734)
 
 - **b108** (4 polja): 2 POTRJENO, 2 POPRAVEK — Ana **Grisin → Grivſin**, Dorothea **Brinz → Fring** + hiša **38 → 35**.
