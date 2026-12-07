@@ -203,9 +203,9 @@ sliki, zato `[~]` do takrat ostane.
 kot vpis sosednje vasi, ki je bil v register uvrščen zaradi priimka, in preveriti, ali sodi v
 nabor »samo Griblje«.
 
-## Vmesni povzetek P1165 (stanje po b123)
+## Vmesni povzetek P1165 (stanje po b124)
 
-Obdelanih **21 od 64 slik** knjige 01734 (b100–b105, b107–b115, b117–b119, b121–b123 — b106, b116, b120 nimajo `[~]`):
+Obdelanih **22 od 64 slik** knjige 01734 (b100–b105, b107–b115, b117–b119, b121–b124 — b106, b116, b120 nimajo `[~]`):
 
 | Slika | Preverjenih polj | POTRJENO | POPRAVEK | OSTANE [~] |
 |---|---|---|---|---|
@@ -230,7 +230,8 @@ Obdelanih **21 od 64 slik** knjige 01734 (b100–b105, b107–b115, b117–b119,
 | b121 | 13 | 9 | 3 | 1 |
 | b122 | 15 | 11 | 1 | 3 |
 | b123 | 4 | 3 | 0 | 1 |
-| **skupaj** | **217** | **156** | **26** | **35** |
+| b124 | 6 | 4 | 1 | 1 |
+| **skupaj** | **223** | **160** | **27** | **36** |
 
 *Opomba: pri b101 in b107 so števci usklajeni s številom vrstic v tabelah (b101: 14 polj,
 b107: 6 polj); prejšnji seštevek 72 je imel ti dve postavki previsoke za 1 oz. 2.*
@@ -263,6 +264,7 @@ b107: 6 polj); prejšnji seštevek 72 je imel ti dve postavki previsoke za 1 oz.
 24. b121 — Kambisch hiša **20 → 21** (+ ime v viru Maria Thian)
 25. b121 — Vurich starost **½ → 2½**
 26. b122 — Marco **Desdiz → Desditz**
+27. b124 — Jachlitsch starost **35 → 25**
 
 **Sistemske ugotovitve, ki vplivajo na celo knjigo:**
 
@@ -534,6 +536,20 @@ prebral sem sosednjo vrstico »5. 3. 1810 Grible 51 Dorothea Schimez 45« in jo 
 ciljnemu vpisu ter objavil napačen »POPRAVEK → Dorothea Schimez / starost 48«. Ta vrstica je v
 registru **že pravilna** (3. 3. 1810, Dorothea Schimez, h. 51, 45) in ni predmet preverbe.
 Lekcija: pri ozkih pasovih vedno preveri **datum v vrstici** (»die 17a«), ne le imena.
+
+### b124 — Izid po vrsticah (2 Gribljska vpisa s [~], 6 polj)
+
+| Datum | Pokojni (register) | Polje | Dosedanje branje | Izid | Opomba z izreza |
+|---|---|---|---|---|---|
+| 25. 10. 1810 | Dorothea Jachlitsch [~] | hiša | 43 | POTRJENO | »25ta **Grible 43** Doroth. Jachlisch …« — hiša **43** jasna (`b124_J_row.png`) |
+| 25. 10. 1810 | Dorothea Jachlitsch [~] | starost | 35 | **POPRAVEK → 25** | v viru je **25** (ne 35); cifra ima vodoravno osnovo značilno za 2, enako kot v datumu »25ta« (`b124_ONLY_jachl.png`, `b124_J_tail.png`) — branje oteženo, srednja gotovost |
+| 25. 10. 1810 | Dorothea Jachlitsch [~] | priimek | Jachlitsch [~] | POTRJENO (z opombo) | v viru »Jachlisch« — končnica **-isch**, ne -itsch (pogosta pisna varianta, ne druga oseba) (`b124_J_row.png`) |
+| 23. 4. 1811 | Ivan Strausch [~] | hiša | 48 | POTRJENO | »die 23ta **Grible 48.** Ivan Strauch …« — hiša **48** jasna (`b124_S_row.png`) |
+| 23. 4. 1811 | Ivan Strausch [~] | starost | 1½ | POTRJENO | v viru **1½** (`b124_STRAUSCH_full.png`) |
+| 23. 4. 1811 | Ivan Strausch [~] | priimek | Strausch [~] | OSTANE [~] | v viru berem »Strauch« (končnica -ch); ali je -sch ali -ch, ni mogoče ločiti — ne izsiljujem popravka (`b124_STRAUSCH_full.png`) |
+
+**Povzetek b124:** 4 POTRJENO, 1 POPRAVEK (Jachlitsch starost **35 → 25**), 1 OSTANE [~]
+(priimek Strausch/Strauch).
 
 ### Naslednji koraki (P1165, v teku)
 

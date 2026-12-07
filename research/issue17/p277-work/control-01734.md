@@ -212,9 +212,13 @@
 
 ## b124
 
-- **25. 10. 1810** — Dorothea Jachlitsch [~] (h. 43, ž, 35): pokojni: Dorothea Jachlitsch [~]
-- **23. 4. 1811** — Ivan Strausch [~] (h. 48, m, 1½): pokojni: Ivan Strausch [~]
-- **3. 5. 1811** — Mathe Brinz (h. 26, m, 6 [~]): starost: 6 [~]
+**Status: ZAKLJUČENO** (P1165, b124) — 6 polj: **4 POTRJENO, 1 POPRAVEK, 1 OSTANE [~]**
+
+- 25. 10. 1810 — Dorothea Jachlitsch [~] (Grible, h. 43, ž, **25**): hiša 43 ✓; **POPRAVEK starost 35 → 25** (srednja gotovost); priimek v viru »Jachlisch« (-isch varianta) ✓ z opombo
+- 23. 4. 1811 — Ivan Strausch [~] (Grible, h. 48, m, 1½): hiša 48 ✓, starost 1½ ✓; priimek**OSTANE [~]** (Strauch/Strausch ni ločljivo)
+
+**Skupno doslej:** 223 polj — 160 POTRJENO, 27 POPRAVEK, 36 OSTANE [~]
+
 
 ## b125
 
