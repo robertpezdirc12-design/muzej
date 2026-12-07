@@ -229,8 +229,8 @@ Obdelanih **21 od 64 slik** knjige 01734 (b100–b105, b107–b115, b117–b119,
 | b119 | 14 | 14 | 0 | 0 |
 | b121 | 13 | 9 | 3 | 1 |
 | b122 | 15 | 11 | 1 | 3 |
-| b123 | 4 | 2 | 2 | 0 |
-| **skupaj** | **217** | **155** | **28** | **34** |
+| b123 | 4 | 3 | 0 | 1 |
+| **skupaj** | **217** | **156** | **26** | **35** |
 
 *Opomba: pri b101 in b107 so števci usklajeni s številom vrstic v tabelah (b101: 14 polj,
 b107: 6 polj); prejšnji seštevek 72 je imel ti dve postavki previsoke za 1 oz. 2.*
@@ -263,8 +263,6 @@ b107: 6 polj); prejšnji seštevek 72 je imel ti dve postavki previsoke za 1 oz.
 24. b121 — Kambisch hiša **20 → 21** (+ ime v viru Maria Thian)
 25. b121 — Vurich starost **½ → 2½**
 26. b122 — Marco **Desdiz → Desditz**
-27. b123 — **Catharina Chitleg → Dorothea Schimez** (celo ime!)
-28. b123 — starost **2 mes. → 48 let**
 
 **Sistemske ugotovitve, ki vplivajo na celo knjigo:**
 
@@ -519,19 +517,23 @@ knjige; pri integraciji preveriti celotno b121.
 **Pomembno:** v tem delu knjige so starosti pogosto **izpuščene** — če jih register ima,
 gre za podatek iz drugega vira (verjetno iz matične knjige), ne iz tega prepisa.
 
-### b123 — Izid po vrsticah (1 Gribljski vpis, 4 polja)
+### b123 — Izid po vrsticah (1 Gribljski vpis s [~], 4 polja)
 
 | Datum | Pokojni (register) | Polje | Dosedanje branje | Izid | Opomba z izreza |
 |---|---|---|---|---|---|
-| 17. 3. 1810 | Catharina Chitleg [~] | pokojni | Catharina Chitleg [~] | **POPRAVEK → Dorothea Schimez** | »März die 17 **Grible 18 Dorothea Schimez**« — register ima **Catharino Chitleg**! (`b123_schimez.png`) |
-| 17. 3. 1810 | Catharina Chitleg | hiša | 18 | POTRJENO | hiša **18** jasna (`b123_hisa.png`) |
-| 17. 3. 1810 | Catharina Chitleg | starost | 2 mes. | **POPRAVEK → 48** | v viru je starost **48**, ne 2 meseca! (`b123_age.png`) |
-| 17. 3. 1810 | Catharina Chitleg | spol | ž | POTRJENO | žensko (Dorothea) — spol ustreza |
+| 17. 3. 1810 | Catharina Chitleg [~] | hiša | 18 | POTRJENO | »die 17a **Grible 18** Catharina …« — hiša **18** jasna (`b123_x_hisa.png`) |
+| 17. 3. 1810 | Catharina Chitleg [~] | starost | 2 mes. | POTRJENO | v viru »**2 menses**« (`b123_x_starost.png`) |
+| 17. 3. 1810 | Catharina Chitleg [~] | spol | ž | POTRJENO | žensko (Catharina) |
+| 17. 3. 1810 | Catharina Chitleg [~] | priimek | Chitleg [~] | OSTANE [~] | v viru berem »Chateg / Chiateg« (končnica -eg); ujemanje s »Chitleg« ni zanesljivo — črke med Ch- in -eg ostajajo nejasne (`b123_x_ime.png`) |
 
-**Povzetek b123:** 2 POTRJENO, 2 POPRAVEK — **ime Catharina Chitleg → Dorothea Schimez**
-in **starost 2 mes. → 48 let**.
-**Zelo pomembno:** to je največja doslej ugotovljena napaka — register je zamenjal **celo osebo**
-(ime, priimek in starost). Vpis je treba pri integraciji v celoti popraviti.
+**Povzetek b123:** 3 POTRJENO, 0 POPRAVEK, 1 OSTANE [~] — register je za ta vpis pravilen
+(hiša 18, starost 2 meseca); le priimek ostaja negotov.
+
+**POMEMBNO — popravek lastne napake (P1165):** prvo branje b123 je bilo **napačno poravnano**;
+prebral sem sosednjo vrstico »5. 3. 1810 Grible 51 Dorothea Schimez 45« in jo pomotoma pripisal
+ciljnemu vpisu ter objavil napačen »POPRAVEK → Dorothea Schimez / starost 48«. Ta vrstica je v
+registru **že pravilna** (3. 3. 1810, Dorothea Schimez, h. 51, 45) in ni predmet preverbe.
+Lekcija: pri ozkih pasovih vedno preveri **datum v vrstici** (»die 17a«), ne le imena.
 
 ### Naslednji koraki (P1165, v teku)
 

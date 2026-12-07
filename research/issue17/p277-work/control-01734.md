@@ -202,11 +202,12 @@
 
 ## b123
 
-**Status: ZAKLJUČENO** (P1165, b123) — 4 polja: **2 POTRJENO, 2 POPRAVEK**
+**Status: ZAKLJUČENO** (P1165, b123) — 4 polja: **3 POTRJENO, 0 POPRAVEK, 1 OSTANE [~]**
 
-- 17. 3. 1810 — **Dorothea Schimez** (v registru »Catharina Chitleg«) (Grible, h. 18, ž, **48**): **POPRAVEK imena in starosti** — register ima napačno osebo (Catharina Chitleg, 2 mes.); vir: Dorothea Schimez, 48 let
+- 17. 3. 1810 — Catharina Chitleg [~] (Grible, h. 18, ž, 2 mes.): hiša 18 ✓, starost »2 menses« ✓, spol ✓; priimek ostaja [~] (v viru berem Chateg/Chiateg)
+- **Popravek lastne napake:** prvo branje b123 je bilo napačno poravnano (prebrana sosednja vrstica 3. 3. 1810 Dorothea Schimez h.51/45, ki je v registru že pravilna). Noben POPRAVEK v b123.
 
-**Skupno doslej:** 217 polj — 155 POTRJENO, 28 POPRAVEK, 34 OSTANE [~]
+**Skupno doslej:** 217 polj — 156 POTRJENO, 26 POPRAVEK, 35 OSTANE [~]
 
 
 ## b124
